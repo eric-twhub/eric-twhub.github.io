@@ -74,7 +74,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 10545,
+  "med": 10425,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2026-12-05&inbound=ISG-TPE&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
@@ -119,12 +119,12 @@
  },
  {
   "slug": "2026-11-29-taipei-fukuoka",
-  "title": "台北飛福岡 NT$5,340 來回含稅｜台灣虎航 12/28 出發",
+  "title": "台北飛福岡 NT$4,940 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
   "c": "福岡",
   "_oiata": "TPE",
   "_diata": "FUK",
-  "price": 5340,
+  "price": 4940,
   "air": "台灣虎航",
   "dep": "2026-12-28",
   "ret": "2027-01-07",
@@ -132,9 +132,9 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,563（10 天有紀錄），這張低 29%"
+   "12 月出發的票，每天最便宜的平均要 NT$7,764（10 天有紀錄），這張低 36%"
   ],
-  "med": 13639,
+  "med": 14407,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
@@ -144,7 +144,7 @@
    "days": 10
   },
   "mbase": {
-   "avg": 7563,
+   "avg": 7764,
    "days": 10,
    "month": 12
   },
@@ -167,7 +167,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 5957,
+  "med": 6257,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-NGO&departureDate=2026-12-07&inbound=NGO-RMQ&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "名古屋",
   "cslug": "nagoya",
@@ -178,12 +178,12 @@
  },
  {
   "slug": "2026-11-29-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,808 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,458 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5808,
+  "price": 5458,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -192,7 +192,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11695,
+  "med": 11520,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -269,13 +269,13 @@
  },
  {
   "slug": "2026-11-29-transfer-fukuoka-kumamoto",
-  "title": "飛福岡轉乘去熊本，比直飛省 NT$3,118",
+  "title": "飛福岡轉乘去熊本，比直飛省 NT$3,518",
   "o": "台灣",
   "c": "熊本",
   "via": "福岡",
-  "price": 7572,
+  "price": 7172,
   "air": "飛福岡再轉乘",
-  "fl_price": 5340,
+  "fl_price": 4940,
   "fl_rt": true,
   "fl_to": "福岡",
   "tr_twd": 1116,
@@ -285,7 +285,7 @@
   "stops": "九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$3,118"
+   "比直飛省 NT$3,518"
   ],
   "med": 10690,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
