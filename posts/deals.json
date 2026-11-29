@@ -60,22 +60,22 @@
  },
  {
   "slug": "2026-11-30-taipei-ishigaki",
-  "title": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/05 出發",
+  "title": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/09 出發",
   "o": "台北",
   "c": "石垣島",
   "_oiata": "TPE",
   "_diata": "ISG",
   "price": 3613,
   "air": "台灣虎航",
-  "dep": "2026-12-05",
-  "ret": "2026-12-09",
+  "dep": "2026-12-09",
+  "ret": "2026-12-25",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000"
   ],
   "med": 10545,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2026-12-05&inbound=ISG-TPE&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2026-12-09&inbound=ISG-TPE&returnDate=2026-12-25&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
   "usual": null,
@@ -98,7 +98,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,016（28 天有紀錄），這張低 51%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,000（28 天有紀錄），這張低 51%"
   ],
   "med": 8988,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
@@ -110,7 +110,7 @@
    "days": 29
   },
   "mbase": {
-   "avg": 8016,
+   "avg": 8000,
    "days": 28,
    "month": 12
   },
@@ -119,12 +119,12 @@
  },
  {
   "slug": "2026-11-30-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,458 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,808 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5458,
+  "price": 5808,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -133,7 +133,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11520,
+  "med": 11695,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
