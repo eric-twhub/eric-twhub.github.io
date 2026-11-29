@@ -134,7 +134,7 @@
      "days": 4,
      "gb": 3.0,
      "label": "3GB",
-     "price": 171,
+     "price": 172,
      "throttle": null
     },
     {
@@ -142,7 +142,7 @@
      "days": 5,
      "gb": 1.0,
      "label": "1GB",
-     "price": 111,
+     "price": 112,
      "throttle": null
     },
     {
@@ -150,7 +150,7 @@
      "days": 5,
      "gb": 3.0,
      "label": "3GB",
-     "price": 214,
+     "price": 215,
      "throttle": null
     },
     {
@@ -206,7 +206,7 @@
      "days": 9,
      "gb": 1.0,
      "label": "1GB",
-     "price": 200,
+     "price": 201,
      "throttle": null
     },
     {
@@ -246,7 +246,7 @@
      "days": 11,
      "gb": 3.0,
      "label": "3GB",
-     "price": 471,
+     "price": 472,
      "throttle": null
     },
     {
@@ -262,7 +262,7 @@
      "days": 12,
      "gb": 3.0,
      "label": "3GB",
-     "price": 514,
+     "price": 515,
      "throttle": null
     },
     {
@@ -270,7 +270,7 @@
      "days": 13,
      "gb": 1.0,
      "label": "1GB",
-     "price": 289,
+     "price": 290,
      "throttle": null
     },
     {
@@ -278,7 +278,7 @@
      "days": 13,
      "gb": 3.0,
      "label": "3GB",
-     "price": 557,
+     "price": 558,
      "throttle": null
     },
     {
@@ -318,7 +318,7 @@
      "days": 16,
      "gb": 1.0,
      "label": "1GB",
-     "price": 356,
+     "price": 357,
      "throttle": null
     },
     {
@@ -326,7 +326,7 @@
      "days": 16,
      "gb": 3.0,
      "label": "3GB",
-     "price": 685,
+     "price": 686,
      "throttle": null
     },
     {
@@ -334,7 +334,7 @@
      "days": 17,
      "gb": 1.0,
      "label": "1GB",
-     "price": 378,
+     "price": 379,
      "throttle": null
     },
     {
@@ -342,7 +342,7 @@
      "days": 17,
      "gb": 3.0,
      "label": "3GB",
-     "price": 728,
+     "price": 729,
      "throttle": null
     },
     {
@@ -358,7 +358,7 @@
      "days": 18,
      "gb": 3.0,
      "label": "3GB",
-     "price": 771,
+     "price": 772,
      "throttle": null
     },
     {
@@ -366,7 +366,7 @@
      "days": 19,
      "gb": 1.0,
      "label": "1GB",
-     "price": 423,
+     "price": 424,
      "throttle": null
     },
     {
@@ -374,7 +374,7 @@
      "days": 19,
      "gb": 3.0,
      "label": "3GB",
-     "price": 814,
+     "price": 815,
      "throttle": null
     },
     {
@@ -382,7 +382,7 @@
      "days": 20,
      "gb": 1.0,
      "label": "1GB",
-     "price": 445,
+     "price": 446,
      "throttle": null
     },
     {
@@ -390,7 +390,7 @@
      "days": 20,
      "gb": 3.0,
      "label": "3GB",
-     "price": 857,
+     "price": 858,
      "throttle": null
     },
     {
@@ -398,7 +398,7 @@
      "days": 21,
      "gb": 1.0,
      "label": "1GB",
-     "price": 467,
+     "price": 468,
      "throttle": null
     },
     {
@@ -406,7 +406,7 @@
      "days": 21,
      "gb": 3.0,
      "label": "3GB",
-     "price": 900,
+     "price": 901,
      "throttle": null
     },
     {
@@ -422,7 +422,7 @@
      "days": 22,
      "gb": 3.0,
      "label": "3GB",
-     "price": 942,
+     "price": 944,
      "throttle": null
     },
     {
@@ -430,7 +430,7 @@
      "days": 23,
      "gb": 1.0,
      "label": "1GB",
-     "price": 512,
+     "price": 513,
      "throttle": null
     },
     {
@@ -438,7 +438,7 @@
      "days": 23,
      "gb": 3.0,
      "label": "3GB",
-     "price": 985,
+     "price": 987,
      "throttle": null
     },
     {
@@ -446,7 +446,7 @@
      "days": 24,
      "gb": 1.0,
      "label": "1GB",
-     "price": 534,
+     "price": 535,
      "throttle": null
     },
     {
@@ -454,7 +454,7 @@
      "days": 24,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1028,
+     "price": 1030,
      "throttle": null
     },
     {
@@ -462,7 +462,7 @@
      "days": 25,
      "gb": 1.0,
      "label": "1GB",
-     "price": 556,
+     "price": 557,
      "throttle": null
     },
     {
@@ -470,7 +470,7 @@
      "days": 25,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1071,
+     "price": 1073,
      "throttle": null
     },
     {
@@ -486,7 +486,7 @@
      "days": 26,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1114,
+     "price": 1115,
      "throttle": null
     },
     {
@@ -494,7 +494,7 @@
      "days": 27,
      "gb": 1.0,
      "label": "1GB",
-     "price": 601,
+     "price": 602,
      "throttle": null
     },
     {
@@ -502,7 +502,7 @@
      "days": 27,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1157,
+     "price": 1158,
      "throttle": null
     },
     {
@@ -510,7 +510,7 @@
      "days": 28,
      "gb": 1.0,
      "label": "1GB",
-     "price": 623,
+     "price": 624,
      "throttle": null
     },
     {
@@ -518,7 +518,7 @@
      "days": 28,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1200,
+     "price": 1201,
      "throttle": null
     },
     {
@@ -526,7 +526,7 @@
      "days": 29,
      "gb": 1.0,
      "label": "1GB",
-     "price": 645,
+     "price": 646,
      "throttle": null
     },
     {
@@ -534,7 +534,7 @@
      "days": 29,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1242,
+     "price": 1244,
      "throttle": null
     },
     {
@@ -550,7 +550,7 @@
      "days": 30,
      "gb": 3.0,
      "label": "3GB",
-     "price": 1285,
+     "price": 1287,
      "throttle": null
     },
     {
@@ -582,7 +582,7 @@
      "days": 1,
      "gb": 5.0,
      "label": "5GB",
-     "price": 146,
+     "price": 147,
      "throttle": null
     },
     {
@@ -614,7 +614,7 @@
      "days": 2,
      "gb": 3.0,
      "label": "3GB",
-     "price": 76,
+     "price": 77,
      "throttle": null
     },
     {
@@ -654,7 +654,7 @@
      "days": 3,
      "gb": 3.0,
      "label": "3GB",
-     "price": 77,
+     "price": 78,
      "throttle": null
     },
     {
@@ -726,7 +726,7 @@
      "days": 7,
      "gb": 3.0,
      "label": "3GB",
-     "price": 82,
+     "price": 83,
      "throttle": null
     },
     {
@@ -742,7 +742,7 @@
      "days": 7,
      "gb": 10.0,
      "label": "10GB",
-     "price": 213,
+     "price": 214,
      "throttle": null
     },
     {
@@ -782,7 +782,7 @@
      "days": 10,
      "gb": 20.0,
      "label": "20GB",
-     "price": 354,
+     "price": 355,
      "throttle": null
     },
     {
@@ -806,7 +806,7 @@
      "days": 15,
      "gb": 20.0,
      "label": "20GB",
-     "price": 372,
+     "price": 373,
      "throttle": null
     },
     {
@@ -814,7 +814,7 @@
      "days": 15,
      "gb": 50.0,
      "label": "50GB",
-     "price": 829,
+     "price": 830,
      "throttle": null
     },
     {
@@ -838,7 +838,7 @@
      "days": 20,
      "gb": 20.0,
      "label": "20GB",
-     "price": 391,
+     "price": 392,
      "throttle": null
     },
     {
@@ -846,7 +846,7 @@
      "days": 20,
      "gb": 50.0,
      "label": "50GB",
-     "price": 872,
+     "price": 873,
      "throttle": null
     },
     {
@@ -862,7 +862,7 @@
      "days": 25,
      "gb": 10.0,
      "label": "10GB",
-     "price": 255,
+     "price": 256,
      "throttle": null
     },
     {
@@ -870,7 +870,7 @@
      "days": 25,
      "gb": 20.0,
      "label": "20GB",
-     "price": 411,
+     "price": 412,
      "throttle": null
     },
     {
@@ -878,7 +878,7 @@
      "days": 25,
      "gb": 50.0,
      "label": "50GB",
-     "price": 917,
+     "price": 918,
      "throttle": null
     },
     {
@@ -902,7 +902,7 @@
      "days": 30,
      "gb": 20.0,
      "label": "20GB",
-     "price": 432,
+     "price": 433,
      "throttle": null
     },
     {
@@ -910,7 +910,7 @@
      "days": 30,
      "gb": 50.0,
      "label": "50GB",
-     "price": 964,
+     "price": 965,
      "throttle": null
     },
     {
@@ -950,7 +950,7 @@
      "days": 5,
      "gb": null,
      "label": "不限流量",
-     "price": 390,
+     "price": 391,
      "throttle": null
     },
     {
@@ -958,7 +958,7 @@
      "days": 6,
      "gb": null,
      "label": "不限流量",
-     "price": 454,
+     "price": 455,
      "throttle": null
     },
     {
@@ -974,7 +974,7 @@
      "days": 8,
      "gb": null,
      "label": "不限流量",
-     "price": 591,
+     "price": 592,
      "throttle": null
     },
     {
@@ -982,7 +982,7 @@
      "days": 9,
      "gb": null,
      "label": "不限流量",
-     "price": 666,
+     "price": 667,
      "throttle": null
     },
     {
@@ -990,7 +990,7 @@
      "days": 10,
      "gb": null,
      "label": "不限流量",
-     "price": 739,
+     "price": 740,
      "throttle": null
     },
     {
@@ -998,7 +998,7 @@
      "days": 11,
      "gb": null,
      "label": "不限流量",
-     "price": 813,
+     "price": 814,
      "throttle": null
     },
     {
@@ -1006,7 +1006,7 @@
      "days": 12,
      "gb": null,
      "label": "不限流量",
-     "price": 887,
+     "price": 889,
      "throttle": null
     },
     {
@@ -1014,7 +1014,7 @@
      "days": 13,
      "gb": null,
      "label": "不限流量",
-     "price": 961,
+     "price": 963,
      "throttle": null
     },
     {
@@ -1022,7 +1022,7 @@
      "days": 14,
      "gb": null,
      "label": "不限流量",
-     "price": 1035,
+     "price": 1037,
      "throttle": null
     },
     {
@@ -1030,7 +1030,7 @@
      "days": 15,
      "gb": null,
      "label": "不限流量",
-     "price": 1109,
+     "price": 1111,
      "throttle": null
     },
     {
@@ -1038,7 +1038,7 @@
      "days": 16,
      "gb": null,
      "label": "不限流量",
-     "price": 1171,
+     "price": 1173,
      "throttle": null
     },
     {
@@ -1046,7 +1046,7 @@
      "days": 17,
      "gb": null,
      "label": "不限流量",
-     "price": 1232,
+     "price": 1234,
      "throttle": null
     },
     {
@@ -1054,7 +1054,7 @@
      "days": 18,
      "gb": null,
      "label": "不限流量",
-     "price": 1291,
+     "price": 1293,
      "throttle": null
     },
     {
@@ -1062,7 +1062,7 @@
      "days": 19,
      "gb": null,
      "label": "不限流量",
-     "price": 1350,
+     "price": 1351,
      "throttle": null
     },
     {
@@ -1070,7 +1070,7 @@
      "days": 20,
      "gb": null,
      "label": "不限流量",
-     "price": 1406,
+     "price": 1408,
      "throttle": null
     },
     {
@@ -1078,7 +1078,7 @@
      "days": 21,
      "gb": null,
      "label": "不限流量",
-     "price": 1462,
+     "price": 1464,
      "throttle": null
     },
     {
@@ -1086,7 +1086,7 @@
      "days": 22,
      "gb": null,
      "label": "不限流量",
-     "price": 1516,
+     "price": 1518,
      "throttle": null
     },
     {
@@ -1094,7 +1094,7 @@
      "days": 23,
      "gb": null,
      "label": "不限流量",
-     "price": 1569,
+     "price": 1571,
      "throttle": null
     },
     {
@@ -1102,7 +1102,7 @@
      "days": 24,
      "gb": null,
      "label": "不限流量",
-     "price": 1621,
+     "price": 1624,
      "throttle": null
     },
     {
@@ -1110,7 +1110,7 @@
      "days": 25,
      "gb": null,
      "label": "不限流量",
-     "price": 1672,
+     "price": 1674,
      "throttle": null
     },
     {
@@ -1118,7 +1118,7 @@
      "days": 26,
      "gb": null,
      "label": "不限流量",
-     "price": 1721,
+     "price": 1724,
      "throttle": null
     },
     {
@@ -1126,7 +1126,7 @@
      "days": 27,
      "gb": null,
      "label": "不限流量",
-     "price": 1770,
+     "price": 1772,
      "throttle": null
     },
     {
@@ -1134,7 +1134,7 @@
      "days": 28,
      "gb": null,
      "label": "不限流量",
-     "price": 1817,
+     "price": 1819,
      "throttle": null
     },
     {
@@ -1142,7 +1142,7 @@
      "days": 29,
      "gb": null,
      "label": "不限流量",
-     "price": 1863,
+     "price": 1865,
      "throttle": null
     },
     {
@@ -1150,7 +1150,7 @@
      "days": 30,
      "gb": null,
      "label": "不限流量",
-     "price": 1908,
+     "price": 1910,
      "throttle": null
     }
    ],
@@ -1564,7 +1564,7 @@
      "days": 3,
      "gb": 5.0,
      "label": "5 GB",
-     "price": 374,
+     "price": 372,
      "throttle": null
     },
     {
@@ -1572,7 +1572,7 @@
      "days": 3,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 457,
+     "price": 455,
      "throttle": null
     },
     {
@@ -1580,7 +1580,7 @@
      "days": 5,
      "gb": 3.0,
      "label": "3 GB",
-     "price": 311,
+     "price": 310,
      "throttle": null
     },
     {
@@ -1588,7 +1588,7 @@
      "days": 5,
      "gb": 5.0,
      "label": "5 GB",
-     "price": 374,
+     "price": 372,
      "throttle": null
     },
     {
@@ -1596,7 +1596,7 @@
      "days": 5,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 457,
+     "price": 455,
      "throttle": null
     },
     {
@@ -1604,7 +1604,7 @@
      "days": 7,
      "gb": 3.0,
      "label": "3 GB",
-     "price": 342,
+     "price": 341,
      "throttle": null
     },
     {
@@ -1612,7 +1612,7 @@
      "days": 7,
      "gb": 5.0,
      "label": "5 GB",
-     "price": 415,
+     "price": 414,
      "throttle": null
     },
     {
@@ -1620,7 +1620,7 @@
      "days": 7,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 457,
+     "price": 455,
      "throttle": null
     },
     {
@@ -1628,7 +1628,7 @@
      "days": 10,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 519,
+     "price": 517,
      "throttle": null
     },
     {
@@ -1636,7 +1636,7 @@
      "days": 10,
      "gb": 20.0,
      "label": "20 GB",
-     "price": 789,
+     "price": 786,
      "throttle": null
     },
     {
@@ -1644,7 +1644,7 @@
      "days": 10,
      "gb": 30.0,
      "label": "30 GB",
-     "price": 1090,
+     "price": 1086,
      "throttle": null
     },
     {
@@ -1652,7 +1652,7 @@
      "days": 15,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 519,
+     "price": 517,
      "throttle": null
     },
     {
@@ -1660,7 +1660,7 @@
      "days": 15,
      "gb": 20.0,
      "label": "20 GB",
-     "price": 789,
+     "price": 786,
      "throttle": null
     },
     {
@@ -1668,7 +1668,7 @@
      "days": 15,
      "gb": 30.0,
      "label": "30 GB",
-     "price": 1090,
+     "price": 1086,
      "throttle": null
     },
     {
@@ -1676,7 +1676,7 @@
      "days": 20,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 623,
+     "price": 621,
      "throttle": null
     },
     {
@@ -1684,7 +1684,7 @@
      "days": 20,
      "gb": 20.0,
      "label": "20 GB",
-     "price": 893,
+     "price": 890,
      "throttle": null
     },
     {
@@ -1692,7 +1692,7 @@
      "days": 20,
      "gb": 30.0,
      "label": "30 GB",
-     "price": 1193,
+     "price": 1190,
      "throttle": null
     },
     {
@@ -1700,7 +1700,7 @@
      "days": 30,
      "gb": 10.0,
      "label": "10 GB",
-     "price": 726,
+     "price": 724,
      "throttle": null
     },
     {
@@ -1708,7 +1708,7 @@
      "days": 30,
      "gb": 20.0,
      "label": "20 GB",
-     "price": 996,
+     "price": 993,
      "throttle": null
     },
     {
@@ -1716,7 +1716,7 @@
      "days": 30,
      "gb": 30.0,
      "label": "30 GB",
-     "price": 1245,
+     "price": 1241,
      "throttle": null
     }
    ],
@@ -1988,7 +1988,7 @@
      "days": 30,
      "gb": 1.5,
      "label": "每日1.5 GB",
-     "price": 758,
+     "price": 759,
      "throttle": null
     },
     {
@@ -2004,7 +2004,7 @@
      "days": 5,
      "gb": null,
      "label": "無限流量",
-     "price": 491,
+     "price": 492,
      "throttle": null
     },
     {
@@ -2012,7 +2012,7 @@
      "days": 7,
      "gb": null,
      "label": "無限流量",
-     "price": 663,
+     "price": 664,
      "throttle": null
     },
     {
@@ -2020,7 +2020,7 @@
      "days": 15,
      "gb": null,
      "label": "無限流量",
-     "price": 1207,
+     "price": 1208,
      "throttle": null
     },
     {
@@ -2028,7 +2028,7 @@
      "days": 30,
      "gb": null,
      "label": "無限流量",
-     "price": 1207,
+     "price": 1208,
      "throttle": null
     }
    ],
@@ -2447,5 +2447,5 @@
    "五個商品沒有一個在所有項目都贏。證據最厚、最便宜、退款最寬的那個，商品名自稱原生網路，安裝步驟卻要你開漫遊，說法自相矛盾。"
   ]
  },
- "prices_checked": "2026-11-23"
+ "prices_checked": "2026-11-29"
 }
