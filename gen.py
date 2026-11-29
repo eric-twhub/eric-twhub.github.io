@@ -22668,8 +22668,20 @@ if os.path.exists('cobrand-cards.json'):
                 f'<li><b>{html.escape(t)}。</b>{html.escape(b)}'
                 + (f'（{_xs(u, n)}）' if u else '') + '</li>'
                 for t, b, u, n in _XP['notes'])
+            # 2026-11-30 使用者選「補進國泰聯名卡頁」：航空公司自己的會員活動（年末里數加碼等），end 過了自動不顯示。
+            _xpromo = [x for x in _XP.get('promos', []) if x['end'] >= TODAY]
             _xp_html = (
-                f'<h2 id="other-cards">不辦聯名卡：刷{html.escape(A["short"])}用哪張卡</h2>'
+                (f'<h2 id="promos">{html.escape(A["short"])}會員的期間限定活動</h2>'
+                 '<ul class="xl">' + ''.join(
+                     f'<li><div class="xh"><span class="xn">{html.escape(x["title"])}</span>'
+                     f'<span class="xbadge on">要先登記</span></div>'
+                     + ''.join(f'<div class="xt">{html.escape(l)}</div>' for l in x['lines'])
+                     + f'<div class="xw">{_xs(x["src"], x["src_name"])}'
+                     + (f'・{_xs(x["src2"], x["src2_name"])}' if x.get('src2') else '') + '</div></li>'
+                     for x in _xpromo) + '</ul>'
+                 + f'<p class="disc">細節以{html.escape(A["short"])}官網條款為準，核對於 {max(x["checked"] for x in _xpromo)}。</p>'
+                 if _xpromo else '')
+                + f'<h2 id="other-cards">不辦聯名卡：刷{html.escape(A["short"])}用哪張卡</h2>'
                 + (f'<p class="lede">不是聯名卡、只限{html.escape(A["short"])}的優惠：</p>'
                    '<ul class="xl">' + ''.join(_deal_li(dict(x, airlines=None)) for x in _xown) + '</ul>'
                    if _xown else '')
