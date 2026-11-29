@@ -1890,6 +1890,7 @@ def topnav(cur=''):
             + link('/japan-maid-cafe/', '🎀 女僕咖啡廳怎麼玩')
             + link('/tokyo/yakatabune/', '🏮 東京屋形船怎麼訂')
             + link('/japan-pachinko/', '🎰 柏青哥的規定與規矩')
+            + link('/japan-poker/', '🃏 日本撲克店怎麼玩')
             + link('/japan-game-center/', '🧸 日本夾娃娃與遊戲中心')
             + link('/japan-tateyama-kurobe/', '🏔️ 立山黑部開放時間與交通')
             + link('/japan-kamikochi/', '🌲 上高地開放時間與怎麼去')
@@ -3291,7 +3292,7 @@ _STK_PREFIX = sorted({
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -34981,6 +34982,97 @@ if os.path.exists('pachinko.json'):
     pages.append(('/japan-pachinko/', 0.6))
     print('   柏青哥頁：法規', len(PK['law']), '則、答辯書', len(PK['exchange']), '則')
 
+# ---------- 日本撲克店（不賭錢的アミューズメントポーカー） ----------
+# 資料在 poker.json，只收店家官網、e-Gov 法條、警察廳／警視廳／大阪府警頁、業界團體原文；新聞只用日文原文。
+# 2026-11-29 使用者選「照做、並列原文」：錦標賽獎品那段把店家官網、法條、警察廳講話、業界指引並排，不下合法或違法的結論。
+# 有 Klook／KKday 商品（NEKOKAJI 秋葉原），不在 _NO_KLOOK：店內不賭錢、Klook 自己在賣。
+if os.path.exists('poker.json'):
+    PO = json.load(open('poker.json', encoding='utf-8'))
+    if _KK1 is None:
+        _KK1 = {str(x) for x in json.load(open('kkday-1pct.json', encoding='utf-8'))['ids']}
+    _po_lk = lambda u, t='官網': f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(t)}</a>'
+
+    def _po_list(xs):
+        return '<ul class="xl">' + ''.join(
+            f'<li><div class="xh"><span class="xn">{html.escape(x["name"])}</span></div>'
+            f'<div class="xt">{html.escape(x["text"])}</div>'
+            + (f'<div class="xw">{_po_lk(x["src"], x.get("src_t", "出處"))}'
+               + (f'・{_po_lk(x["src2"], x.get("src2_t", "出處 2"))}' if x.get('src2') else '') + '</div>' if x.get('src') else '')
+            + '</li>' for x in xs) + '</ul>'
+
+    _po_shops = PO['shops']
+    _po_pr = []
+    for it in PO.get('products') or []:
+        if it['provider'] == 'kkday' and str(it['id']) in _KK1:
+            raise SystemExit(f'撲克頁：KKday 商品 {it["id"]} 在 1% 清單裡')
+        _po_pr.append(it)
+    _po_tbl = ('<div class="tw"><table><thead><tr><th>店</th><th>地點</th><th>第一次怎麼收費</th><th>新手教學</th><th>營業時間</th><th>特色</th></tr></thead><tbody>'
+               + ''.join(f'<tr><td>{_po_lk(s["url"], s["name"])}<br><small>{html.escape(s["ja"])}</small></td><td>{html.escape(s["area"])}</td>'
+                         f'<td>{html.escape(s["fee_t"])}</td><td>{html.escape(s["lesson"])}</td><td>{html.escape(s["hours"])}</td>'
+                         f'<td>{html.escape(s["theme"])}</td></tr>' for s in _po_shops)
+               + '</tbody></table></div>')
+    _po_maid = [s['name'] for s in _po_shops if '女僕' in s['theme']]
+    _po_faq = [
+        ('在日本玩德州撲克會違法嗎？',
+         '有風營法許可、只用遊戲籌碼、籌碼不換錢也不換獎品的店，警視廳寫這類「アミューズメントカジノ」的「カジノ」不等於賭博。'
+         '賭現金就是刑法的賭博罪，客人也會被抓：2026 年東京新宿、岡山都有客人被以賭博現行犯逮捕的案子，多半是介紹制、直接賭錢的地下店。'),
+        ('撲克店贏了可以換錢或換獎品嗎？',
+         '不行。風營法第 23 條第 2 項禁止這類店依遊戲結果給獎品，也禁止讓客人把籌碼帶出店外。'
+         '警視廳 2025 年 12 月檢查 80 家店，48 家有違規，包括籌碼換飲料、換成可在付費服務使用的點數。'),
+        ('在日本玩撲克要花多少錢？',
+         '多半是入場費或一杯飲料，加上買遊戲籌碼。官網寫的例子：NEKOKAJI 秋葉原 2,000 円不限時，但籌碼變少離店要按每 $1 補 10 円；'
+         'アキバギルド 入場 1,000 円加 $150 籌碼 2,000 円；秋葉原カジノクエスト 合計 3,000 円起。'),
+        ('秋葉原有女僕荷官的撲克店嗎？',
+         f'有，本頁收的有 {"、".join(_po_maid)}。NEKOKAJI 秋葉原官網寫有會說英語、韓語的店員，官方繁中頁寫目前沒有會說中文的店員。'),
+        ('幾歲可以進撲克店？',
+         '風營法規定晚上 10 點到早上 6 點不能讓未滿 18 歲的人進店；東京都條例另外規定晚上 6 點到 10 點未滿 16 歲要家長陪同。'
+         '各店自己的規定常比法律嚴，Klook、KKday 的 NEKOKAJI 商品都寫 18 歲以上。'),
+        ('不會規則也可以去嗎？',
+         '本頁收的店官網都寫新手可以去：NEKOKAJI 秋葉原、GoodGame Poker Live、D.D Poker 的新手講習免費，m HOLD\'EM 目黒的新手講習 3,300 円。'),
+    ]
+    _po_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _po_faq]},
+                        ensure_ascii=False)
+    write('japan-poker/index.html',
+      head(f'日本德州撲克店怎麼玩：東京 {len(_po_shops)} 家不賭錢的撲克店、費用、新手教學與法規（秋葉原女僕荷官）',
+           '在日本玩德州撲克（アミューズメントポーカー）先看這篇：秋葉原 NEKOKAJI、アキバギルド等女僕荷官店與渋谷、新宿、目黒、高田馬場的撲克店，'
+           '官網寫的入場費、籌碼費、新手講習、營業時間；風營法為什麼不能換錢換獎品、未滿 18 歲的限制，以及警方取締賭博的案例。',
+           'japan-poker/',
+           '<script type="application/ld+json">' + _po_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本撲克店', None)])
+      + '<h1>日本德州撲克店：不賭錢怎麼玩、費用與規定</h1>'
+      + '<p class="lede">日本有不少只用遊戲籌碼玩德州撲克的店（アミューズメントポーカー），在法律上和遊戲中心同一類，籌碼不能換錢也不能換獎品。'
+        '秋葉原還有女僕荷官從零開始教的店。'
+        f'下面整理東京 {len(_po_shops)} 家店官網寫的費用和規定，以及法條和警方的說法，查證於 {PO["checked"]}。</p>'
+      + '<div class="today"><div class="tday">先看這一條</div><div class="tans">籌碼不能換錢，也不能換獎品</div>'
+        '<div class="tsub">風營法第 23 條第 2 項。要你賭現金、或說贏了可以換錢的，就不是這種店，客人也會被以賭博罪逮捕。</div></div>'
+      + '<div class="tldr"><ul>'
+        '<li><b>費用是入場費加籌碼</b>：多半 2,000～3,500 円起，NEKOKAJI 秋葉原籌碼變少離店時還要補錢。</li>'
+        '<li><b>新手可以去</b>：多數店有新手講習，有幾家免費。</li>'
+        '<li><b>未滿 18 歲晚上 10 點後不能進</b>：店家自己的規定可能更嚴。</li>'
+        '</ul></div>'
+      + f'<h2>{len(_po_shops)} 家店比一比</h2>' + _po_tbl
+      + '<p class="disc">「官方沒寫」是官網找不到，不代表沒有。價格以店頭為準。</p>'
+      + ''.join(f'<h2>{html.escape(s["name"])}（{html.escape(s["ja"])}）</h2><p>{html.escape(s["area"])}・{_po_lk(s["url"])}</p>'
+                + _po_list(s['points']) for s in _po_shops)
+      + '<h2>Klook、KKday 商品頁和官網不一樣的地方</h2><p>下面是 NEKOKAJI 秋葉原的商品頁和店家官網寫法不同的地方，以官網為準。</p>'
+      + '<ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in PO['platform_diff']) + '</ul>'
+      + adbox_tickets(_po_pr, 'poker', '日本撲克體驗', '秋葉原貓耳女僕荷官的新手體驗、高田馬場訂位',
+                      '內容和價格以 Klook、KKday 商品頁為準，本站不另外標價；店內收費見上面官網整理。')
+      + '<h2>法律怎麼規定</h2>' + _po_list(PO['law'])
+      + '<h2>錦標賽的獎品</h2><p>不少店有付費參加的錦標賽，名次好的可以拿到點數、參加權或獎盃。'
+        '下面把店家寫的獎品、法條、警察廳講話和業界指引並列，本站不判斷哪一種合不合法。只想玩玩看的話，一般桌和新手講習就夠了。</p>'
+      + _po_list(PO['prizes'])
+      + '<h2>警方取締的案例</h2><p>下面多半是介紹制、直接賭現金的地下店，客人也被逮捕；最後兩則是沒有許可辦比賽，以及警視廳檢查合法營業的店。</p>'
+      + _po_list(PO['cases'])
+      + '<h2>官方沒寫的事</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in PO['unknown']) + '</ul>'
+      + '<h2>查過但沒收的店</h2><ul class="pick">' + ''.join(f'<li><b>{html.escape(x["name"])}</b>：{html.escape(x["why"])}</li>' for x in PO['excluded']) + '</ul>'
+      + faq_visible(_po_faq)
+      + f'<p class="disc">店家資訊以各店官網為準，法規以 e-Gov 法令檢索的現行條文為準，查證於 {PO["checked"]}。</p>'
+      + foot())
+    pages.append(('/japan-poker/', 0.6))
+    print('   撲克頁：', len(_po_shops), '家店、商品', len(_po_pr), '個、取締案例', len(PO['cases']), '則')
+
 # ---------- JR Pass 劃位 ----------
 # 資料在 jrpass.json，只收 japanrailpass.net 與 JR 東海外國人頁原文。
 # 開放劃位日由讀者在瀏覽器裡選日期算（乘車日前一個月的同一天），前一個月沒有那一天就照實寫官網沒寫。
@@ -37079,6 +37171,7 @@ SEARCH_SYN = [
     ['刺青', '紋身', '纹身', 'タトゥー', 'tattoo', '入れ墨', '刺青泡湯', '刺青溫泉', '紋身泡溫泉', '刺青貼紙', '錢湯', '銭湯', 'sento', '公共澡堂', '大眾澡堂'],
     ['女僕', '女僕咖啡', '女僕咖啡廳', '女仆咖啡', '女仆咖啡厅', '女僕餐廳', 'メイドカフェ', 'メイド喫茶', 'maid cafe', 'maidcafe', 'maidreamin', 'めいどりーみん', 'at-home cafe', 'あっとほぉーむカフェ', '萌え萌えキュン', '萌萌揪', '秋葉原女僕'],
     ['柏青哥', '小鋼珠', '小钢珠', 'パチンコ', 'ぱちんこ', 'pachinko', '柏青嫂', '柏青哥店', '日本柏青哥', 'パチスロ', '柏青斯洛', '彈珠機', '弹珠机', '三店方式'],
+    ['撲克', '扑克', '德州撲克', '德州扑克', '德撲', '德扑', 'ポーカー', 'テキサスホールデム', 'ホールデム', 'poker', 'texas holdem', "texas hold'em", 'holdem', '撲克店', '撲克室', 'アミューズメントカジノ', 'アミューズメントポーカー', '日本賭場', '日本カジノ', 'nekokaji', 'ネコカジ', '貓耳女僕', '猫耳女仆', '女僕荷官', '女僕發牌員', '荷官', 'ディーラー', 'アキバギルド', 'カジノクエスト', 'ggpl', 'goodgame poker'],
     ['夾娃娃', '夹娃娃', '娃娃機', '娃娃机', '夾娃娃機', '夹娃娃机', '抓娃娃', '夾公仔', '夹公仔', '保夾', '保夹', 'クレーンゲーム', 'UFOキャッチャー', 'ufoキャッチャー', 'プライズ', '景品', 'ゲームセンター', 'ゲーセン', 'game center', 'gamecenter', '遊戲中心', '游戏中心', '遊樂場', '電玩中心', '电玩中心', '電子遊樂場', '大型電玩', 'arcade', 'GiGO', 'gigo', 'ギーゴ', 'ラウンドワン', 'Round1', 'round1', 'round 1', 'ナムコ', 'namco', 'タイトー', 'taito', 'taito station', 'タイトーステーション', '代幣', 'メダルゲーム', '線上夾娃娃', 'オンクレ'],
     ['立山黑部', '立山黒部', '立山黑部阿爾卑斯路線', '立山黒部アルペンルート', 'アルペンルート', 'alpine route', 'tateyama', 'tateyama kurobe', '黑部立山', '黑部水壩', '黒部ダム', '黑部峽谷', '雪之大谷', '雪の大谷', '雪牆', '雪墙', '雪壁', '室堂', '扇沢', '扇澤', '立山駅', '立山站', '立山黑部開山'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
