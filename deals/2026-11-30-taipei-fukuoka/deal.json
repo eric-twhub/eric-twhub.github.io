@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-11-30-taipei-fukuoka",
- "generated": "2026-11-30 06:16",
+ "generated": "2026-11-30 07:24",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -26,30 +26,11 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$7,903（10 天有紀錄），這張低 27%"
+  "12 月出發的票，每天最便宜的平均要 NT$7,978（10 天有紀錄），這張低 28%"
  ],
  "med": 14407,
  "n_rt": 24,
  "others": [
-  {
-   "o": "TPE",
-   "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 6257,
-   "dep": "2026-12-28",
-   "ret": "2027-01-01",
-   "dept": "06:45",
-   "rett": "10:55",
-   "rt": true,
-   "tr": 0,
-   "dur": 300,
-   "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "FUK",
@@ -85,6 +66,25 @@
    "dur_to": 140,
    "gate": "Farera",
    "url": "https://www.aviasales.com/search/TPE2712FUK05011?t=AK17983728001798384800000140TPEFUK17991654001799171700000165FUKTPE_d46702b9e638686b72cd2773134ea440_16929&search_date=26112026&expected_price_uuid=01a218c9-d64c-8040-2552-5c52bdfeb030&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bQ_4z0-9hGrgNL6n2NKWCg&expected_price_source=share&expected_price_currency=twd&expected_price=6791&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6803,
+   "dep": "2026-12-28",
+   "ret": "2027-01-01",
+   "dept": "06:45",
+   "rett": "10:55",
+   "rt": true,
+   "tr": 0,
+   "dur": 300,
+   "dur_to": 135,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }

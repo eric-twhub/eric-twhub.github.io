@@ -440,8 +440,8 @@
   {
    "slug": "deals-2026-11-30-taipei-ishigaki",
    "url": "/deals/2026-11-30-taipei-ishigaki/",
-   "h1": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/09 出發",
-   "title": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/09 出發"
+   "h1": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/15 出發",
+   "title": "台北飛石垣島 NT$3,613 來回含稅｜台灣虎航 12/15 出發"
   },
   {
    "slug": "deals-2026-11-30-taichung-okinawa",
@@ -456,6 +456,12 @@
    "title": "高雄飛沖繩 NT$3,894 來回含稅｜台灣虎航 12/29 出發"
   },
   {
+   "slug": "deals-2026-11-30-taipei-miyazaki",
+   "url": "/deals/2026-11-30-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,458 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,458 來回含稅｜台灣虎航 12/14 出發"
+  },
+  {
    "slug": "deals-2026-11-30-taichung-nagoya",
    "url": "/deals/2026-11-30-taichung-nagoya/",
    "h1": "台中飛名古屋 NT$5,740 來回含稅｜台灣虎航 12/07 出發",
@@ -466,12 +472,6 @@
    "url": "/deals/2026-11-30-taipei-fukuoka/",
    "h1": "台北飛福岡 NT$5,740 來回含稅｜台灣虎航 12/29 出發",
    "title": "台北飛福岡 NT$5,740 來回含稅｜台灣虎航 12/29 出發"
-  },
-  {
-   "slug": "deals-2026-11-30-taipei-miyazaki",
-   "url": "/deals/2026-11-30-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,808 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,808 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-11-30-taipei-tokyo",
@@ -627,7 +627,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 11 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 9 組"
   },
   {
    "slug": "japan-card-register",
