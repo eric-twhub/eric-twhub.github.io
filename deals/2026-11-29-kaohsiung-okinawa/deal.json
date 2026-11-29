@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-11-29-kaohsiung-okinawa",
- "generated": "2026-11-29 07:01",
+ "generated": "2026-11-29 16:41",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "okinawa",
@@ -27,8 +27,8 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 4419,
- "n_rt": 6,
+ "med": 3394,
+ "n_rt": 5,
  "others": [
   {
    "o": "KHH",
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 3894,
+   "price": 3394,
    "dep": "2026-12-17",
    "ret": "2027-01-15",
    "dept": "17:30",
@@ -55,7 +55,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 3894,
+   "price": 3394,
    "dep": "2026-12-17",
    "ret": "2027-01-08",
    "dept": "17:30",
@@ -74,17 +74,18 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4944,
+   "price": 4989,
    "dep": "2026-12-17",
-   "ret": "2027-01-06",
+   "ret": "2027-01-13",
    "dept": "17:30",
    "rett": "12:40",
    "rt": true,
    "tr": 0,
    "dur": 200,
    "dur_to": 85,
-   "gate": "Farera",
-   "url": "https://www.aviasales.com/search/KHH1712OKA06011?t=GK17975286001797537300000085KHHOKA17992392001799242500000115OKAKHH_33d8aa8eb044d5c8280d3f387db2294d_12307&search_date=22112026&expected_price_uuid=01a201c6-0034-8040-2c19-2d835a8591ae&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0GGUOfC2XSM5uKz1TX2u9g&expected_price_source=share&expected_price_currency=twd&expected_price=4944&marker=775639"
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-17&inbound=OKA-KHH&returnDate=2027-01-13&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }
