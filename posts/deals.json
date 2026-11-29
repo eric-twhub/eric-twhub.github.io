@@ -35,22 +35,22 @@
  },
  {
   "slug": "2026-11-30-kaohsiung-okinawa",
-  "title": "高雄飛沖繩 NT$3,394 來回含稅｜台灣虎航 12/29 出發",
+  "title": "高雄飛沖繩 NT$3,394 來回含稅｜台灣虎航 12/17 出發",
   "o": "高雄",
   "c": "沖繩",
   "_oiata": "KHH",
   "_diata": "OKA",
   "price": 3394,
   "air": "台灣虎航",
-  "dep": "2026-12-29",
-  "ret": "2027-01-08",
+  "dep": "2026-12-17",
+  "ret": "2027-01-15",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 3394,
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-29&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
+  "med": 3644,
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-17&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": null,
@@ -156,19 +156,19 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$7,949（10 天有紀錄），這張低 22%"
+   "12 月出發的票，每天最便宜的平均要 NT$7,987（10 天有紀錄），這張低 22%"
   ],
   "med": 14407,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-29&inbound=FUK-TPE&returnDate=2027-01-05&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 6257,
+   "lo": 6634,
    "hi": 9245,
    "days": 10
   },
   "mbase": {
-   "avg": 7949,
+   "avg": 7987,
    "days": 10,
    "month": 12
   },
@@ -189,9 +189,9 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$9,759（7 天有紀錄），這張低 19%"
+   "12 月出發的票，每天最便宜的平均要 NT$9,772（7 天有紀錄），這張低 19%"
   ],
-  "med": 13878,
+  "med": 13300,
   "url": "https://www.aviasales.com/search/TPE2812NRT11011?t=GK17984682001798482600000180TPENRT17996562001799668200000260NRTTPE_3bc17244e81355db713647f4b9e8d7ca_19733&search_date=23112026&expected_price_uuid=01a208b1-d898-8031-2990-36ac07feaa32&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Idkzqb8yS8OOWFGtpoeFA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7920&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
@@ -201,12 +201,12 @@
    "days": 7
   },
   "mbase": {
-   "avg": 9759,
+   "avg": 9772,
    "days": 7,
    "month": 12
   },
   "rank": 3,
-  "n": 28
+  "n": 27
  },
  {
   "slug": "2026-11-30-transfer-fukuoka-kumamoto",
