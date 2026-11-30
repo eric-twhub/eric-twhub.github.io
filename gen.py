@@ -1894,6 +1894,7 @@ def topnav(cur=''):
             + link('/japan-game-center/', '🧸 日本夾娃娃與遊戲中心')
             + link('/japan-tateyama-kurobe/', '🏔️ 立山黑部開放時間與交通')
             + link('/japan-kamikochi/', '🌲 上高地開放時間與怎麼去')
+            + (link('/kumamoto/ouenwari/', '🏨 熊本補助（熊本復興應援割）怎麼用') if os.path.exists('kumamoto-ouenwari.json') else '')
             + link('/japan-ghibli-park/', '🌳 吉卜力公園門票怎麼買')
             + link('/japan-ghibli-museum/', '🏛️ 吉卜力美術館門票怎麼買')
             + link('/japan-chiikawa-park/', '🐹 吉伊卡哇樂園門票怎麼買')
@@ -2200,6 +2201,7 @@ _AD_MAP = [
     ('japan-transit-card', 'transport'),
     ('japan-jr-pass', 'transport'), ('japan-shinkansen-luggage', 'transport'), ('japan-smart-ex', 'transport'), ('japan-disney-dpa', 'activity'),
     ('japan-tateyama-kurobe', 'activity'), ('japan-kamikochi', 'activity'),
+    ('kumamoto/ouenwari', 'esim'),
     ('taiwan-airport-parking', 'transfer'),
     ('japan-flight-fuji', 'activity2'),
     ('hotel-price-check', 'transfer'), ('threads-japan', 'activity2'),
@@ -3292,7 +3294,7 @@ _STK_PREFIX = sorted({
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -3859,6 +3861,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
             body += (f'<p class="lede">要去看藏王樹冰？'
                      f'<a href="{U("/japan-zao-juhyo/")}">纜車票價、夜間點燈哪幾天、宮城側雪怪車怎麼訂、從仙台怎麼去</a>'
                      f'（官網原文整理：夜間雪上車 7 天前開賣、山形站回程末班比點燈結束早）。</p>')
+        if slug == 'kumamoto' and os.path.exists('kumamoto-ouenwari.json'):
+            body += (f'<p class="lede">要住熊本？'
+                     f'<a href="{U("/kumamoto/ouenwari/")}">熊本ふっこう応援割：住宿最多折 60%、台灣旅客也能用、在哪裡訂</a>'
+                     f'（官方整理：上限算每人每趟、只能從官方名單上的通路訂）。</p>')
         if slug in ('miyazaki', 'kumamoto') and os.path.exists('takachiho.json'):
             body += (f'<p class="lede">要去高千穗峽划船？'
                      f'<a href="{U("/miyazaki/takachiho-gorge/")}">哪天開放預約、一艘多少錢、訂不到怎麼辦、從{name}怎麼去</a>'
@@ -35547,6 +35553,99 @@ if os.path.exists('kamikochi.json'):
     pages.append(('/japan-kamikochi/', 0.6))
     print('   上高地頁：', _kk_tday, _kk_tans)
 
+# ---------- 熊本ふっこう応援割（熊本縣住宿補助） ----------
+# 資料在 kumamoto-ouenwari.json，只收熊本縣與官方特設網站寫明的事。頂部框依今天落在哪一段自動切：
+# 開賣前／預約中／住宿期間中／已結束。OTA 販售狀態會變，checked 超過 7 天建置時提醒回查。
+if os.path.exists('kumamoto-ouenwari.json'):
+    KO = json.load(open('kumamoto-ouenwari.json', encoding='utf-8'))
+    _ko_w = KO['waves'][-1]
+    _ko_sale, _ko_f, _ko_t = _alp_d(_ko_w['sale']), _alp_d(_ko_w['stay_from']), _alp_d(_ko_w['stay_to'])
+    _ko_w1 = KO['waves'][0]
+    _ko_y = lambda n: f'{n:,} 日圓'
+    _ko_ck = _alp_d(KO['checked'])
+    if _alp_today < _ko_sale:
+        _ko_tday, _ko_tans = f'{_ko_w["name"]}還沒開賣', f'{_alp_md(_ko_sale)} 起陸續開賣（還有 {(_ko_sale - _alp_today).days} 天）'
+        _ko_tsub = f'住宿期間 {_alp_ymd(_ko_f)} 入住～{_alp_ymd(_ko_t)} 退房，每家開賣日不同。'
+    elif _alp_today < _ko_f:
+        _ko_tday, _ko_tans = f'{_ko_w["name"]}預約中', f'住 {_alp_ymd(_ko_f)} 入住～{_alp_ymd(_ko_t)} 退房'
+        _ko_tsub = '各家陸續開賣，預算用完就停，每家賣完的時間不同。'
+    elif _alp_today <= _ko_t:
+        _n = (_ko_t - _alp_today).days
+        _ko_tday, _ko_tans = f'{_ko_w["name"]}住宿期間中', f'到 {_alp_ymd(_ko_t)} 退房' + ('，今天最後一天' if _n == 0 else f'（還有 {_n} 天）')
+        _ko_tsub = '預算用完就停，還能不能訂要看各家網站。'
+    else:
+        _ko_tday, _ko_tans = f'{_ko_w["name"]}已結束', f'住宿期間到 {_alp_ymd(_ko_t)} 退房為止'
+        _ko_tsub = '下一波如果公布，以熊本縣官方特設網站為準。'
+    _ko_st = {'完売': '已售完', '販売中': '販售中', '販売開始前': '還沒開賣'}
+    _ko_cap_tbl = ('<div class="tw"><table><thead><tr><th>訂的是什麼</th><th>每人每趟最多折</th></tr></thead><tbody>'
+                   + ''.join(f'<tr><td>{html.escape(a)}</td><td>{_ko_y(b)}</td></tr>' for a, b in KO['caps'])
+                   + '</tbody></table></div>')
+    _ko_ex = [(p, min(p * KO['rate'] // 100, KO['caps'][0][1])) for p in (20000, 30000, 50000)]
+    _ko_ex_txt = '；'.join(f'每人 {_ko_y(p)} 折 {_ko_y(d)}、付 {_ko_y(p - d)}' for p, d in _ko_ex)
+    _ko_ota_tbl = ('<div class="tw"><table><thead><tr><th>訂房網站</th><th>第 1 彈</th></tr></thead><tbody>'
+                   + ''.join(f'<tr><td>{_alp_lk(u, n)}</td><td>{_ko_st.get(s, s)}</td></tr>' for n, u, s in KO['ota'])
+                   + '</tbody></table></div>')
+    _ko_H = KO['hotels']
+    _ko_faq = [
+        ('台灣人可以用熊本補助（熊本ふっこう応援割）嗎？',
+         '可以。官方寫的對象是「全國 47 都道府縣的居民，以及從海外來日本旅行的旅客」。要從參加活動的住宿、旅行社或訂房網站，訂寫明應援割的方案，入住時在利用證明書上簽名。'),
+        (f'熊本應援割{_ko_w["name"]}是哪幾天？',
+         f'{_alp_ymd(_ko_f)} 入住到 {_alp_ymd(_ko_t)} 退房的住宿，{_alp_ymd(_ko_sale)} 起各家陸續開賣，預算用完就結束。'),
+        ('熊本應援割最多折多少？是每晚嗎？',
+         f'折旅行或住宿費的 {KO["rate"]}%，上限是每人每趟：只訂住宿 2 萬日圓、交通＋住宿 1 晚 2 萬日圓、2 晚以上 3 萬日圓、住宿跨 2 個縣以上的周遊行程 3.5 萬日圓。不是每晚各折一次。'),
+        ('可以用 Agoda、Booking.com、Klook 訂熊本應援割嗎？',
+         f'官方 OTA 名單（{KO["checked"]} 查）沒有 Agoda、Booking.com、Klook、KKday。名單上有樂天旅遊、Jalan、一休、Rurubu、Trip.com 日本版等日本網站，也可以直接向參加的住宿訂。'),
+        ('熊本應援割第 1 彈還訂得到嗎？',
+         f'第 1 彈是 {_alp_ymd(_alp_d(_ko_w1["stay_from"]))}～{_alp_ymd(_alp_d(_ko_w1["stay_to"]))} 退房的住宿，樂天旅遊、Jalan、一休的名額已經賣完，參加的 {_ko_H["count"]} 家住宿裡有 {_ko_H["w1_soldout"]} 家賣完。'),
+    ]
+    write('kumamoto/ouenwari/index.html',
+      head(f'熊本補助 {_ko_f.year}：熊本ふっこう応援割{_ko_w["name"]} {_alp_md(_ko_f)}～{_alp_md(_ko_t)} 住宿最多折 {KO["rate"]}%，台灣人能用嗎、在哪訂（官方整理）',
+           f'熊本縣住宿補助（熊本復興應援割）{_ko_w["name"]}：{_alp_ymd(_ko_f)} 入住～{_alp_ymd(_ko_t)} 退房，{_alp_md(_ko_sale)} 起陸續開賣；'
+           f'折 {KO["rate"]}%、每人每趟上限 2 萬～3.5 萬日圓不是每晚；海外旅客可以用，只能從官方名單上的住宿、旅行社與日本訂房網站訂，入住要簽利用證明書。',
+           'kumamoto/ouenwari/', _alp_ld(_ko_faq))
+      + topnav() + crumbs([('首頁', '/'), ('熊本', '/kumamoto/'), ('熊本補助', None)])
+      + '<h1>熊本補助：熊本ふっこう応援割怎麼用</h1>'
+      + '<p class="lede">熊本縣為了熊本地震後的觀光復甦，推出住宿與旅行費最多折 '
+        f'{KO["rate"]}% 的「熊本ふっこう応援割」，從海外來的旅客也能用。下面整理熊本縣與官方特設網站寫的規則，查證於 {KO["checked"]}。</p>'
+      + f'<div class="today"><div class="tday">{html.escape(_ko_tday)}</div><div class="tans">{html.escape(_ko_tans)}</div><div class="tsub">{html.escape(_ko_tsub)}</div></div>'
+      + '<div class="tldr"><ul>'
+        '<li><b>台灣旅客可以用</b>：官方寫明包含從海外來的旅客。</li>'
+        '<li><b>上限算每人每趟</b>：不是每晚，只訂住宿最多折 2 萬日圓。</li>'
+        '<li><b>只能從名單上的通路訂</b>：Agoda、Booking.com、Klook、KKday 不在官方名單上。</li>'
+        '<li><b>入住時要簽名</b>：在利用證明書上簽名才算數。</li>'
+        '</ul></div>'
+      + '<h2>住哪幾天、什麼時候開賣</h2>'
+      + '<div class="tw"><table><thead><tr><th></th><th>住宿期間</th><th>開賣</th></tr></thead><tbody>'
+      + ''.join(f'<tr><td>{w["name"]}</td><td>{_alp_ymd(_alp_d(w["stay_from"]))} 入住～{_alp_ymd(_alp_d(w["stay_to"]))} 退房</td>'
+                f'<td>{_alp_ymd(_alp_d(w["sale"]))} 起陸續</td></tr>' for w in KO['waves'])
+      + '</tbody></table></div>'
+      + '<p>每家住宿、旅行社的開賣日不同，預算用完就停。官方請大家不要在開賣前打電話問。'
+        f'（{_alp_lk(KO["src"]["site"], "官方特設網站")}）</p>'
+      + f'<h2>折多少</h2><p>折旅行或住宿費的 {KO["rate"]}%，上限如下。上限是每一份旅行契約、每個人算一次，住幾晚都一樣。</p>'
+      + _ko_cap_tbl
+      + f'<p>例如只訂住宿：{_ko_ex_txt}。</p>'
+      + '<h2>在哪裡訂</h2>'
+      + '<p>官方列了三種：直接向參加的住宿訂（電話或官網）、向參加的旅行社訂、從參加的訂房網站（OTA）訂。都要選方案名稱寫明「熊本ふっこう応援割」的方案。</p>'
+      + f'<h3>訂房網站</h3><p>官方名單上的 {len(KO["ota"])} 家都是日本的網站或日本法人。'
+        f'{_ko_w["name"]}在官方 11/27 更新時每一家都還沒開賣，下表是第 1 彈的狀態，可以看出哪幾家賣得快。</p>'
+      + _ko_ota_tbl
+      + f'<p>（{_alp_lk(KO["src"]["ota"], "官方 OTA 名單")}，最新狀態請看各網站）</p>'
+      + f'<h3>直接訂住宿</h3><p>參加的住宿有 {_ko_H["count"]} 家，熊本市、阿蘇、黑川溫泉所在的南小國町、人吉、天草都有。'
+        f'第 1 彈有 {_ko_H["w1_soldout"]} 家已經賣完。（{_alp_lk(KO["src"]["hotel"], "官方住宿名單")}）</p>'
+      + f'<h3>旅行社</h3><p>名單上都是日本的旅行社，多半在熊本縣與九州。（{_alp_lk(KO["src"]["agency"], "官方旅行社名單")}）</p>'
+      + '<h2>入住時</h2><p>官方寫：要在入住時，在利用證明書上簽名，才會套用折扣。</p>'
+      + '<h2>官方還沒寫或寫法不同的事</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in KO['unknown']) + '</ul>'
+      + f'<p>同一趟常一起看的：<a href="{U("/kumamoto/")}">熊本機票（高雄、台南直飛）</a>、'
+        f'<a href="{U("/kumamoto/observation-decks/")}">熊本觀景台</a>、<a href="{U("/miyazaki/takachiho-gorge/")}">高千穗峽划船</a>。</p>'
+      + faq_visible(_ko_faq)
+      + f'<p class="disc">以熊本縣與熊本ふっこう応援割官方特設網站為準，查證於 {KO["checked"]}。'
+        f'（{_alp_lk(KO["src"]["pref"], "熊本縣公告")}）</p>'
+      + foot())
+    pages.append(('/kumamoto/ouenwari/', 0.6))
+    print('   熊本補助頁：', _ko_tday, _ko_tans)
+    if (_alp_today - _ko_ck).days > 7 and _alp_today <= _ko_t:
+        print(f'   ⚠ 熊本應援割的販售狀態已經 {(_alp_today - _ko_ck).days} 天沒回查（{KO["checked"]}）：OTA 名單與住宿數會變，更新 kumamoto-ouenwari.json')
+
 # ---------- 東京迪士尼尊享卡（DPA） ----------
 # 資料在 dpa.json，只收東京迪士尼官網與官方 FAQ。價格逐項列，有 to 的項目過期自動不顯示，
 # from 在未來的標「X 起」。頂部的價格範圍從目前顯示的項目算，不寫死。
@@ -37276,6 +37375,7 @@ SEARCH_SYN = [
     ['撲克', '扑克', '德州撲克', '德州扑克', '德撲', '德扑', 'ポーカー', 'テキサスホールデム', 'ホールデム', 'poker', 'texas holdem', "texas hold'em", 'holdem', '撲克店', '撲克室', 'アミューズメントカジノ', 'アミューズメントポーカー', '日本賭場', '日本カジノ', 'nekokaji', 'ネコカジ', '貓耳女僕', '猫耳女仆', '女僕荷官', '女僕發牌員', '荷官', 'ディーラー', 'アキバギルド', 'カジノクエスト', 'ggpl', 'goodgame poker'],
     ['夾娃娃', '夹娃娃', '娃娃機', '娃娃机', '夾娃娃機', '夹娃娃机', '抓娃娃', '夾公仔', '夹公仔', '保夾', '保夹', 'クレーンゲーム', 'UFOキャッチャー', 'ufoキャッチャー', 'プライズ', '景品', 'ゲームセンター', 'ゲーセン', 'game center', 'gamecenter', '遊戲中心', '游戏中心', '遊樂場', '電玩中心', '电玩中心', '電子遊樂場', '大型電玩', 'arcade', 'GiGO', 'gigo', 'ギーゴ', 'ラウンドワン', 'Round1', 'round1', 'round 1', 'ナムコ', 'namco', 'タイトー', 'taito', 'taito station', 'タイトーステーション', '代幣', 'メダルゲーム', '線上夾娃娃', 'オンクレ'],
     ['立山黑部', '立山黒部', '立山黑部阿爾卑斯路線', '立山黒部アルペンルート', 'アルペンルート', 'alpine route', 'tateyama', 'tateyama kurobe', '黑部立山', '黑部水壩', '黒部ダム', '黑部峽谷', '雪之大谷', '雪の大谷', '雪牆', '雪墙', '雪壁', '室堂', '扇沢', '扇澤', '立山駅', '立山站', '立山黑部開山'],
+    ['熊本補助', '熊本 補助', '熊本補貼', '熊本住宿補助', '熊本旅遊補助', '熊本應援割', '熊本应援割', '熊本応援割', '熊本復興割', '熊本复兴割', '熊本復興應援割', 'ふっこう応援割', '熊本ふっこう応援割', '九州ふっこう応援割', '九州復興割', '九州應援割', '復興割', '應援割', '应援割', '応援割', '住宿補助', '旅遊補助', '旅行支援', 'ouenwari', 'kumamoto ouenwari'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
     ['屋形船', 'やかたぶね', 'yakatabune', '屋型船', '東京灣遊船', '東京灣晚餐', '隅田川遊船', '隅田川屋形船', '晚餐遊船', '東京遊船晚餐'],
     ['賽馬', '赛马', '競馬', '竞马', '賭馬', '馬券', '马券', '買馬券', '有馬記念', '有馬紀念', '有马记念', '日本盃', '日本杯', 'ジャパンカップ', 'japan cup', 'JRA', 'keiba', '大井競馬', '中山競馬場', '東京競馬場', '夜間賽馬', '看賽馬'],

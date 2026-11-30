@@ -1,0 +1,48 @@
+{
+  "_說明": "熊本ふっこう応援割（熊本縣住宿補助）。只收熊本縣與官方特設網站寫明的事。OTA 名單的販售狀態會變，checked 超過 7 天建置時會提醒回查；第 2 彈 stay_to 過後頁面頂部自動改成已結束。",
+  "checked": "2026-11-30",
+  "src": {
+    "site": "https://kumamoto-ouenwari.com/",
+    "ota": "https://kumamoto-ouenwari.com/ota-list.html",
+    "hotel": "https://kumamoto-ouenwari.com/accommodation-list.html",
+    "agency": "https://kumamoto-ouenwari.com/travel-list.html",
+    "pref": "https://www.pref.kumamoto.jp/soshiki/208/279956.html"
+  },
+  "rate": 60,
+  "caps": [
+    ["只訂住宿", 20000],
+    ["交通＋住宿 1 晚", 20000],
+    ["交通＋住宿 2 晚以上", 30000],
+    ["住宿地跨 2 個縣以上的周遊行程", 35000]
+  ],
+  "waves": [
+    {"name": "第 1 彈", "sale": "2026-09-15", "stay_from": "2026-10-01", "stay_to": "2026-12-26"},
+    {"name": "第 2 彈", "sale": "2026-12-01", "stay_from": "2027-01-04", "stay_to": "2027-02-22"}
+  ],
+  "hotels": {"count": 977, "w1_on": 691, "w1_soldout": 286},
+  "ota": [
+    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売"],
+    ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "完売"],
+    ["一休", "https://www.ikyu.com/", "完売"],
+    ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "販売中"],
+    ["Trip.com 日本版（jp.trip.com）", "https://jp.trip.com/?locale=ja_jp", "販売中"],
+    ["ANA 旅行", "https://www.ana.co.jp/ja/jp/domestic/theme/kyushu-ouen/", "販売中"],
+    ["J-TRIP（ジェイトリップ）", "https://www.jtrip.co.jp/j-kyushu/sp/fukko-ouenwari/", "販売中"],
+    ["NEEDS TOUR（ニーズツアー）", "https://www.needstour.com/kyushu/fukko-oenwari/", "販売中"],
+    ["Yukoyuko（ゆこゆこ）", "https://corporate.japanet.co.jp/yukoyuko/", "販売中"],
+    ["e-myholiday（スカイツアーズ）", "https://www.e-myholiday.com/", "完売"],
+    ["Jumbo Tours（ジャンボツアーズ）", "https://www.jumbotours.co.jp/company/", "完売"],
+    ["イーウェル（企業福利 WELBOX）", "https://www.ewel.co.jp/products/welbox", "販売中"],
+    ["NAVITIME（ナビタイムジャパン）", "https://corporate.navitime.co.jp/", "販売開始前"],
+    ["令和トラベル", "https://www.reiwatravel.co.jp/", "販売開始前"]
+  ],
+  "unknown": [
+    "日本媒體寫「1 晚最多 2 萬日圓」，官方特設網站寫的是「每一份旅行契約、每人」2 萬日圓。以官方為準：上限算每人每趟，住幾晚都一樣。",
+    "直接向住宿訂（電話或官網）時，折扣在訂房時扣還是退房時扣，官方沒有寫給旅客的說明，要問住宿。",
+    "海外旅客入住時除了在利用證明書上簽名，要不要出示護照，官方沒有寫。",
+    "日本訂房網站能不能用海外信用卡、要不要日本地址或電話，是各網站自己的規定，官方名單沒寫。",
+    "Trip.com 在名單上的是日本法人與日文版網站，繁體中文版有沒有同樣的應援割方案，官方沒有寫。",
+    "第 1 彈的縣府公告寫「已經預約的旅行商品不適用」，第 2 彈的公告沒有另外寫。要用應援割，請訂方案名稱寫明「熊本ふっこう応援割」的方案。",
+    "九州其他縣也有各自的「九州ふっこう応援割」，期間與通路名單和熊本不同，本頁只整理熊本縣。"
+  ]
+}
