@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-11-30-taipei-fukuoka",
- "generated": "2026-11-30 20:43",
+ "generated": "2026-11-30 22:55",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4936,
+  "price": 5336,
   "dep": "2026-12-29",
   "ret": "2027-01-05",
   "dept": "13:40",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$7,597（10 天有紀錄），這張低 35%"
+  "12 月出發的票，每天最便宜的平均要 NT$7,715（9 天有紀錄），這張低 31%"
  ],
- "med": 14001,
- "n_rt": 24,
+ "med": 14201,
+ "n_rt": 22,
  "others": [
   {
    "o": "TPE",
@@ -53,10 +53,29 @@
   {
    "o": "TPE",
    "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6398,
+   "dep": "2026-12-28",
+   "ret": "2027-01-01",
+   "dept": "06:45",
+   "rett": "10:55",
+   "rt": true,
+   "tr": 0,
+   "dur": 300,
+   "dur_to": 135,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
    "air": "AK",
    "airname": "馬來西亞亞航",
    "cls": "lcc",
-   "price": 6634,
+   "price": 6717,
    "dep": "2026-12-28",
    "ret": "2027-01-07",
    "dept": "12:00",
@@ -66,25 +85,7 @@
    "dur": 310,
    "dur_to": 140,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16532&search_date=29112026&expected_price_uuid=01a22776-646b-8040-a321-f75dce0c9c1a&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6634&marker=775639"
-  },
-  {
-   "o": "TPE",
-   "d": "FUK",
-   "air": "AK",
-   "airname": "馬來西亞亞航",
-   "cls": "lcc",
-   "price": 6791,
-   "dep": "2026-12-27",
-   "ret": "2027-01-05",
-   "dept": "12:00",
-   "rett": "16:10",
-   "rt": true,
-   "tr": 0,
-   "dur": 305,
-   "dur_to": 140,
-   "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE2712FUK05011?t=AK17983728001798384800000140TPEFUK17991654001799171700000165FUKTPE_d46702b9e638686b72cd2773134ea440_16929&search_date=26112026&expected_price_uuid=01a218c9-d64c-8040-2552-5c52bdfeb030&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bQ_4z0-9hGrgNL6n2NKWCg&expected_price_source=share&expected_price_currency=twd&expected_price=6791&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16800&search_date=30112026&expected_price_uuid=01a22cca-f556-8040-a1dd-e07738e0e15e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6717&marker=775639"
   }
  ]
 }
