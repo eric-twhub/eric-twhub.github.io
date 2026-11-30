@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-11-30-taichung-nagoya",
- "generated": "2026-11-30 07:24",
+ "generated": "2026-11-30 17:48",
  "kind": "fare",
  "origin": "taichung",
  "city": "nagoya",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5740,
+  "price": 5194,
   "dep": "2026-12-07",
   "ret": "2026-12-09",
   "dept": "16:45",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 7538,
+ "med": 7535,
  "n_rt": 4,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6803,
+   "price": 6798,
    "dep": "2026-12-30",
    "ret": "2027-01-04",
    "dept": "16:45",
