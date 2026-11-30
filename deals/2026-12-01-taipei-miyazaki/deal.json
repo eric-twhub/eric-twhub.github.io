@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "slug": "2026-12-01-taipei-miyazaki",
+ "generated": "2026-12-01 00:30",
+ "kind": "fare",
+ "origin": "taipei",
+ "city": "miyazaki",
+ "fare": {
+  "o": "TPE",
+  "d": "KMI",
+  "air": "IT",
+  "airname": "台灣虎航",
+  "cls": "lcc",
+  "price": 5127,
+  "dep": "2026-12-14",
+  "ret": "2026-12-21",
+  "dept": "06:20",
+  "rett": "10:30",
+  "rt": true,
+  "tr": 0,
+  "dur": 270,
+  "dur_to": 120,
+  "gate": "Tigerair Taiwan",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
+  "ta_rt_sum": true
+ },
+ "reasons": [
+  "廉航低於 NT$6,000"
+ ],
+ "med": 11355,
+ "n_rt": 2,
+ "others": [
+  {
+   "o": "TPE",
+   "d": "KMI",
+   "air": "NH",
+   "airname": "全日空",
+   "cls": "fsc",
+   "price": 17583,
+   "dep": "2026-12-14",
+   "ret": "2026-12-21",
+   "dept": "13:30",
+   "rett": "19:40",
+   "rt": true,
+   "tr": 3,
+   "dur": 1445,
+   "dur_to": 285,
+   "gate": "Wingie",
+   "url": "https://www.aviasales.com/search/TSA1412KMI21121?t=NH17972550001797281100000375TSAHNDKMI17978820001797942600001070KMIFUKHNDTSA_957289f6d39960c26528f3fb8d5c87b2_43756&search_date=28112026&expected_price_uuid=01a22047-3ee9-8030-26c3-c6f10eaf37c7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=b2eDuYuvQeyjND5ZICVweQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=17583&marker=775639"
+  }
+ ]
+}

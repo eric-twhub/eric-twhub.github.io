@@ -1,12 +1,12 @@
 [
  {
-  "slug": "2026-11-30-taichung-okinawa",
-  "title": "台中飛沖繩 NT$2,534 來回含稅｜台灣虎航 12/21 出發",
+  "slug": "2026-12-01-taichung-okinawa",
+  "title": "台中飛沖繩 NT$2,934 來回含稅｜台灣虎航 12/21 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 2534,
+  "price": 2934,
   "air": "台灣虎航",
   "dep": "2026-12-21",
   "ret": "2026-12-24",
@@ -14,19 +14,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,006（29 天有紀錄），這張低 68%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,037（29 天有紀錄），這張低 63%"
   ],
   "med": 8957,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4850,
+   "lo": 5350,
    "hi": 9367,
    "days": 29
   },
   "mbase": {
-   "avg": 8006,
+   "avg": 8037,
    "days": 29,
    "month": 12
   },
@@ -34,7 +34,7 @@
   "n": 84
  },
  {
-  "slug": "2026-11-30-taipei-okinawa",
+  "slug": "2026-12-01-taipei-okinawa",
   "title": "台北飛沖繩 NT$2,992 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
   "c": "沖繩",
@@ -48,7 +48,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,588（8 天有紀錄），這張低 35%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,721（8 天有紀錄），這張低 37%"
   ],
   "med": 11424,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -60,7 +60,7 @@
    "days": 8
   },
   "mbase": {
-   "avg": 4588,
+   "avg": 4721,
    "days": 8,
    "month": 12
   },
@@ -68,7 +68,7 @@
   "n": 18
  },
  {
-  "slug": "2026-11-30-kaohsiung-okinawa",
+  "slug": "2026-12-01-kaohsiung-okinawa",
   "title": "高雄飛沖繩 NT$3,392 來回含稅｜台灣虎航 12/29 出發",
   "o": "高雄",
   "c": "沖繩",
@@ -93,13 +93,13 @@
   "n": 4
  },
  {
-  "slug": "2026-11-30-taipei-ishigaki",
-  "title": "台北飛石垣島 NT$3,610 來回含稅｜台灣虎航 12/15 出發",
+  "slug": "2026-12-01-taipei-ishigaki",
+  "title": "台北飛石垣島 NT$3,850 來回含稅｜台灣虎航 12/15 出發",
   "o": "台北",
   "c": "石垣島",
   "_oiata": "TPE",
   "_diata": "ISG",
-  "price": 3610,
+  "price": 3850,
   "air": "台灣虎航",
   "dep": "2026-12-15",
   "ret": "2026-12-19",
@@ -108,7 +108,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 10423,
+  "med": 10543,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2026-12-15&inbound=ISG-TPE&returnDate=2026-12-19&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
@@ -118,13 +118,13 @@
   "n": 4
  },
  {
-  "slug": "2026-11-30-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$4,927 來回含稅｜台灣虎航 12/14 出發",
+  "slug": "2026-12-01-taipei-miyazaki",
+  "title": "台北飛宮崎 NT$5,127 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 4927,
+  "price": 5127,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -133,7 +133,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11255,
+  "med": 11355,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -143,7 +143,7 @@
   "n": 2
  },
  {
-  "slug": "2026-11-30-taichung-nagoya",
+  "slug": "2026-12-01-taichung-nagoya",
   "title": "台中飛名古屋 NT$5,494 來回含稅｜台灣虎航 12/07 出發",
   "o": "台中",
   "c": "名古屋",
@@ -158,7 +158,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 8184,
+  "med": 7735,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-NGO&departureDate=2026-12-07&inbound=NGO-RMQ&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "名古屋",
   "cslug": "nagoya",
@@ -168,41 +168,7 @@
   "n": 4
  },
  {
-  "slug": "2026-11-30-taipei-fukuoka",
-  "title": "台北飛福岡 NT$5,794 來回含稅｜台灣虎航 12/29 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 5794,
-  "air": "台灣虎航",
-  "dep": "2026-12-29",
-  "ret": "2027-01-05",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,973（9 天有紀錄），這張低 27%"
-  ],
-  "med": 14201,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-29&inbound=FUK-TPE&returnDate=2027-01-05&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 6398,
-   "hi": 9245,
-   "days": 9
-  },
-  "mbase": {
-   "avg": 7973,
-   "days": 9,
-   "month": 12
-  },
-  "rank": 1,
-  "n": 22
- },
- {
-  "slug": "2026-11-30-kaohsiung-fukuoka",
+  "slug": "2026-12-01-kaohsiung-fukuoka",
   "title": "高雄飛福岡 NT$5,852 來回含稅｜台灣虎航 12/30 出發",
   "o": "高雄",
   "c": "福岡",
@@ -227,27 +193,60 @@
   "n": 6
  },
  {
-  "slug": "2026-11-30-transfer-fukuoka-kumamoto",
-  "title": "飛福岡轉乘去熊本，比直飛省 NT$2,664",
+  "slug": "2026-12-01-taipei-fukuoka",
+  "title": "台北飛福岡 NT$6,194 來回含稅｜台灣虎航 12/29 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 6194,
+  "air": "台灣虎航",
+  "dep": "2026-12-29",
+  "ret": "2027-01-05",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "12 月出發的票，每天最便宜的平均要 NT$7,889（9 天有紀錄），這張低 21%"
+  ],
+  "med": 14201,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-29&inbound=FUK-TPE&returnDate=2027-01-05&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 6398,
+   "hi": 9098,
+   "days": 9
+  },
+  "mbase": {
+   "avg": 7889,
+   "days": 9,
+   "month": 12
+  },
+  "rank": 1,
+  "n": 22
+ },
+ {
+  "slug": "2026-12-01-transfer-fukuoka-kumamoto",
+  "title": "飛福岡轉乘去熊本，比直飛省 NT$2,452",
   "o": "台灣",
   "c": "熊本",
   "via": "福岡",
-  "price": 8026,
+  "price": 8082,
   "air": "飛福岡再轉乘",
-  "fl_price": 5794,
+  "fl_price": 5852,
   "fl_rt": true,
   "fl_to": "福岡",
-  "tr_twd": 1116,
+  "tr_twd": 1115,
   "tr_mode": "九州新幹線",
-  "dep": "2026-12-29",
+  "dep": "2026-12-30",
   "ret": "",
   "stops": "九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$2,664"
+   "比直飛省 NT$2,452"
   ],
-  "med": 10690,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-29&inbound=FUK-TPE&returnDate=2027-01-05&type=return&adult=1&language=zh-TW",
+  "med": 10534,
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2026-12-30&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "熊本",
   "cslug": "kumamoto"
  }
