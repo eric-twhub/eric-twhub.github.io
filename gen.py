@@ -28177,8 +28177,10 @@ if os.path.exists('cards.json'):
               + '</div>'
               + '<h2>常見問題</h2>' + sf_html
               + (f'<p class="disc">領券頁：<a href="{html.escape(st["src"])}" '
-                 f'rel="nofollow noopener" target="_blank">{html.escape(st["src_name"])}</a>，'
-                 f'查證於 {CP["checked"]}。</p>' if st.get('src') else '')
+                 f'rel="nofollow noopener" target="_blank">{html.escape(st["src_name"])}</a>'
+                 + (f'（另見 <a href="{html.escape(st["src2"])}" rel="nofollow noopener" '
+                    f'target="_blank">{html.escape(st["src2_name"])}</a>）' if st.get('src2') else '')
+                 + f'，查證於 {st.get("src_checked") or CP["checked"]}。</p>' if st.get('src') else '')
               + f'<p class="disc">本頁為公開資訊整理。折扣幅度與券的取得管道查證於 '
                 f'{st.get("checked") or CP["checked"]}，'
                 f'由店家隨時調整，請以店家當期公告為準。本站不提供折價券本身，'

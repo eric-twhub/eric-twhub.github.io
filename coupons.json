@@ -432,7 +432,8 @@
     "單筆折扣金額上限 ¥10,000",
     "不可與其他優惠併用",
     "部分商品折扣率不同或不適用，結帳前問店員",
-    "發券頁寫多慶屋新制下的免稅手續費是 0 日圓；在機場領現金要另付退稅業者的手續費"
+    "發券頁寫多慶屋新制下的免稅手續費是 0 日圓；在機場領現金要另付退稅業者的手續費",
+    "多慶屋官網另有海外發行 JCB 卡 9 折：單筆付款滿 ¥5,000、每次最多折 ¥10,000、到 2027/4/30；官網寫不能和其他折扣或券併用，所以和這張券二選一，刷 JCB 的折扣率比券高"
    ],
    "steps": [
     [
@@ -449,6 +450,7 @@
    "form": "live",
    "form_note": "結帳前出示券畫面給收銀人員",
    "src_updated": "2026-11-12",
+   "_jcb_src": "https://www.takeya.co.jp/shop/zh-hant/about-takeya/foreigners/servicejp/ （日文原文「海外発行JCBカードご利用で 10%OFF」，2026-11-30 查證）",
    "_舊資料修正": "原本寫「最高 12%、JCB 卡另有加碼」，2026-09-27 回查官方發券頁沒有這個說法，已改為頁面實際公告的 5–7%。",
    "expires": "2027-04-30",
    "src_checked": "2026-11-13"
@@ -474,7 +476,9 @@
     "不適用：酒類、香菸、POSA 卡、遊戲機主機、單件未稅 ¥100,000 以上的商品、有官方價格限制的商品",
     "不適用的品牌：Apple、勞力士、Nintendo Switch 與 PlayStation 5 主機，以及其他指定精品",
     "不能和其他折扣、服務或 majica 卡併用",
-    "截圖無效，結帳時要用手機開著發券頁出示"
+    "截圖無效，結帳時要用手機開著發券頁出示",
+    "官方券頁寫適用日本的 Don Quijote、Apita、Piago（部分店除外），每次免稅結帳限用一次",
+    "官方券頁的日文說明寫，券用 Cookie 記錄使用次數，瀏覽器關掉 Cookie 可能用不了券（繁中說明沒寫這句）"
    ],
    "steps": [
     [
@@ -486,13 +490,16 @@
      7
     ]
    ],
-   "src": "https://livejapan.com/public/operation/coupon/donki/zh-tw.html",
-   "src_name": "LIVE JAPAN 官方發券頁（繁中）",
+   "src": "https://japanportal.donki-global.com/coupon/?ptcd=0000000103",
+   "src_name": "唐吉訶德官方優惠券頁（繁中）",
+   "src2": "https://livejapan.com/public/operation/coupon/donki/zh-tw.html",
+   "src2_name": "LIVE JAPAN 發券頁",
+   "_src_改官網": "2026-11-30 改用唐吉訶德自己的券頁（donki-global.com/zhtw 首頁連過去，券圖檔名 renewal202611）；不適用品牌清單（Apple、勞力士等）只有 LIVE JAPAN 頁有寫，所以留作 src2",
    "form": "tap",
-   "form_note": "點擊橫幅才會啟用條碼。官方明文「Screenshots are NOT accepted」",
+   "form_note": "點擊橫幅才會啟用條碼，官方寫明截圖不能用",
    "src_updated": "2026-11-05",
    "steps_tax": "incl",
-   "src_checked": "2026-11-18"
+   "src_checked": "2026-11-30"
   },
   {
    "name": "Alpen 運動用品",
