@@ -1920,6 +1920,8 @@ def topnav(cur=''):
             + link('/tokyo/autumn-leaves/', '🍁 東京賞楓要買票的地方')
             + link('/tokyo/christmas-market/', '🎄 東京聖誕市集門票與日期')
             + link('/tokyo/observation-decks/', '🌃 東京觀景台開放時間與門票')
+            + (link('/tokyo/oshiage-food/', '🍜 押上站（晴空塔）美食') if os.path.exists('oshiage-food.json') else '')
+            + (link('/tokyo/kinshicho-food/', '🍜 錦糸町站美食') if os.path.exists('kinshicho-food.json') else '')
             + link('/kanto/observation-decks/', '🗼 首都圈觀景台（橫濱、千葉、江之島）')
             + link('/kansai/observation-decks/', '🌆 關西觀景台開放時間與門票')
             + link('/kyoto/observation-decks/', '⛩️ 京都觀景台開放時間與門票')
@@ -3294,7 +3296,7 @@ _STK_PREFIX = sorted({
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -3849,6 +3851,11 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<a href="{U("/tokyo/worth-flying-for/")}">東京值得為它再飛一次的 45 家店</a>'
                      f'（Threads 上七千多則回覆挑出來的，每家都查過官方地址與公休，'
                      f'其中一家已經歇業）。</p>')
+        if slug == 'tokyo' and os.path.exists('oshiage-food.json'):
+            body += (f'<p class="lede">住晴空塔、錦糸町一帶的話：'
+                     f'<a href="{U("/tokyo/oshiage-food/")}">押上站美食</a>、'
+                     f'<a href="{U("/tokyo/kinshicho-food/")}">錦糸町站美食</a>'
+                     f'（Tabelog 高分與百名店，每站 30 家以上）。</p>')
         if slug in ('nagasaki', 'fukuoka') and os.path.exists('htb.json'):
             body += (f'<p class="lede">要去豪斯登堡？'
                      f'<a href="{U("/nagasaki/huis-ten-bosch/")}">門票價格、哪些日子比較貴、住園區飯店隔天免費</a>'
@@ -35646,6 +35653,157 @@ if os.path.exists('kumamoto-ouenwari.json'):
     if (_alp_today - _ko_ck).days > 7 and _alp_today <= _ko_t:
         print(f'   ⚠ 熊本應援割的販售狀態已經 {(_alp_today - _ko_ck).days} 天沒回查（{KO["checked"]}）：OTA 名單與住宿數會變，更新 kumamoto-ouenwari.json')
 
+# ---------- 車站周邊美食（押上、錦糸町，每站一頁） ----------
+# 資料在 <slug>-food.json：Tabelog 站別排名依分數排序取前段，正餐與甜點咖啡分開。
+# 分數、評論數、預算、公休都是 checked 當天列表頁的值，超過 35 天建置時提醒回查。
+# 住宿版位是這頁自己的（data-ad="auto"，_ad_inject 就不再插通用的），
+# 只放 Trip.com 以該站為中心的列表裡 500 公尺內、8.8 分以上、100 則評論以上的，不寫價格。
+_FD_GENRE = {
+    '焼き鳥': '燒鳥', '鳥料理': '雞料理', 'ラーメン': '拉麵', 'つけ麺': '沾麵', 'うなぎ': '鰻魚',
+    'アジア・エスニック': '南洋料理', 'カレー': '咖哩', '牛料理': '牛肉料理', 'もつ焼き': '烤內臟串',
+    'ビストロ': '小酒館', 'ワインバー': '葡萄酒吧', 'ダイニングバー': '餐酒館', 'レストラン': '餐廳',
+    '焼肉': '燒肉', 'ホルモン': '烤內臟', '中華料理': '中菜', '飲茶・点心': '港點', 'ビュッフェ': '自助餐',
+    'パスタ': '義大利麵', 'ピザ': '披薩', '鉄板焼き': '鐵板燒', 'ステーキ': '牛排', '海鮮': '海鮮',
+    'フレンチ': '法式', 'イタリアン': '義式', '居酒屋': '居酒屋', 'ビアホール': '啤酒餐廳', '餃子': '餃子',
+    '日本料理': '日本料理', 'もんじゃ焼き': '文字燒', 'お好み焼き': '大阪燒', '食堂': '定食',
+    'ジェラート・アイスクリーム': '冰淇淋', 'ソフトクリーム': '霜淇淋', 'パン': '麵包', 'カフェ': '咖啡廳',
+    '喫茶店': '喫茶店', 'ケーキ': '蛋糕', 'ジューススタンド': '果汁', '洋菓子': '西點', 'とんかつ': '炸豬排',
+    '寿司': '壽司', '麺類': '麵', '油そば・まぜそば': '拌麵', '串揚げ': '炸串', '創作料理': '創意料理',
+    'そば': '蕎麥麵', 'くじら料理': '鯨魚料理', 'うどん': '烏龍麵', 'スペイン料理': '西班牙菜', 'バル': '小酒館',
+    '馬肉料理': '馬肉料理', '甘味処': '甜品店', 'かき氷': '刨冰', '釜飯': '釜飯', 'パンケーキ': '鬆餅',
+    '和菓子': '和菓子', 'どら焼き': '銅鑼燒', '大福': '大福',
+}
+_FD_AWARD = {'焼き鳥': '燒鳥', 'うなぎ': '鰻魚', 'アジア・エスニック': '南洋料理', 'アイス・ジェラート': '冰淇淋',
+             'お好み焼き': '大阪燒', 'スペイン料理': '西班牙菜', '餃子': '餃子', '和菓子・甘味処': '和菓子・甜品',
+             'カフェ': '咖啡廳', '喫茶店': '喫茶店'}
+_FD_DAY = {'月曜日': '週一', '火曜日': '週二', '水曜日': '週三', '木曜日': '週四', '金曜日': '週五',
+           '土曜日': '週六', '日曜日': '週日', '祝日': '國定假日'}
+_FD_ST = {'本所吾妻橋駅': '本所吾妻橋站', 'とうきょうスカイツリー駅': '東京晴空塔站', '京成曳舟駅': '京成曳舟站',
+          '曳舟駅': '曳舟站', '住吉駅': '住吉站', '亀戸駅': '龜戶站'}
+
+def _fd_yen(s):
+    """Tabelog 的預算區間「1k～1,999」「～999」寫成日圓。"""
+    a, _, b = s.partition('～')
+    a = a.replace('k', ',000') if a else ''
+    return f'¥{b} 以內' if not a else f'¥{a}～{b}'
+
+def _fd_award(a):
+    g, _, rest = a.rpartition(' ')
+    tag = g.replace(' TOKYO', '').replace(' EAST', '')
+    zh = _FD_AWARD.get(tag, tag)
+    area = ' 東京' if 'TOKYO' in g else ' EAST' if 'EAST' in g else ''
+    return f'百名店 {rest}（{zh}{area}）'
+
+def _fd_li(r, st):
+    url = f'https://tabelog.com/{r["path"]}/{r["id"]}/'
+    genre = '・'.join(_FD_GENRE.get(g, g) for g in r['genre'])
+    where = f'{st}站 {r["dist"]}m' + (f'（離{_FD_ST.get(r["near"][0], r["near"][0])} {r["near"][1]}m 更近）' if r['near'] else '')
+    money = []
+    money.append(f'晚餐 {_fd_yen(r["dinner"])}' if r['dinner'] else '晚餐預算 Tabelog 沒寫')
+    money.append(f'午餐 {_fd_yen(r["lunch"])}' if r['lunch'] else '午餐預算 Tabelog 沒寫')
+    hol = ('公休 ' + '、'.join(_FD_DAY.get(d, d) for d in r['holiday'].split('、'))) if r['holiday'] else '公休日看 Tabelog'
+    return (f'<li><div class="xh"><span class="xn">{_alp_lk(url, r["name"])}</span>'
+            f'<span class="xbadge on">Tabelog {r["score"]:.2f}</span>'
+            + (f'<span class="xbadge">{html.escape(_fd_award(r["award"]))}</span>' if r['award'] else '')
+            + f'</div><div class="xw">{html.escape(genre)}・{html.escape(where)}・{r["reviews"]:,} 則評論</div>'
+            f'<div class="xt">{html.escape("・".join(money))}・{html.escape(hol)}</div></li>')
+
+def _fd_trip(hid, sub):
+    q = {'hotelId': hid, 'cityId': 228, 'adult': 2, 'crn': 1, 'curr': 'TWD', 'locale': 'zh-TW'}
+    q.update({k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+              if k in ('Allianceid', 'SID', 'trip_sub3')})
+    q['trip_sub1'] = sub
+    return 'https://tw.trip.com/hotels/detail/?' + urllib.parse.urlencode(q)
+
+def _fd_hotels(F, slug):
+    track = f'ad_tokyo_{slug}-food_hotel'
+    _aff = '&'.join(f'{k}={v}' for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                    if k in ('Allianceid', 'SID', 'trip_sub3'))
+    lst = F['hotel_list'] + '&' + _aff + '&trip_sub1=' + track
+    cells = ''.join(
+        f'<a class="adp" href="{html.escape(_fd_trip(h[2], track + "_" + h[2]))}" target="_blank" rel="nofollow noopener sponsored">'
+        f'<b>{html.escape(h[0])}</b><s>{html.escape(h[1])}・距{html.escape(F["station"])}站 {html.escape(h[3])}</s>'
+        f'<u><i>★ {h[4]}</i><span>{h[5]:,} 則評論</span></u></a>' for h in F['hotels'])
+    one = ' one' if len(F['hotels']) == 1 else ''
+    return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
+            f'<div class="adbd"><div class="adt">{html.escape(F["station"])}站附近的住宿</div>'
+            f'<div class="ads">站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的。評分是 {F["checked"]} 的值。</div>'
+            f'<div class="adpl{one}">{cells}</div>'
+            f'<a class="adgo" href="{html.escape(lst)}" target="_blank" rel="nofollow noopener sponsored">'
+            f'<span class="agi">🏨</span><span class="agt">看 Trip.com 上{html.escape(F["station"])}站周邊全部的住宿'
+            f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a></div>'
+            f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {F["checked"]}，'
+            '這一頁自己整理的資料在上面，廣告與那些資料沒有關係。</p></aside>')
+
+for _fd_slug, _fd_file in (('oshiage', 'oshiage-food.json'), ('kinshicho', 'kinshicho-food.json')):
+    if not os.path.exists(_fd_file):
+        continue
+    F = json.load(open(_fd_file, encoding='utf-8'))
+    _st = F['station']
+    _path = f'tokyo/{_fd_slug}-food/'
+    _main, _sw = F['main'], F['sweets']
+    _all = _main + _sw
+    _aw = [r for r in _all if r['award']]
+    _top = max(_main, key=lambda r: r['score'])
+    _cheap = [r for r in _main if r['lunch'] and r['lunch'].startswith(('～', '1k'))]
+    _ramen = [r for r in _main if any(g in ('ラーメン', 'つけ麺', '油そば・まぜそば') for g in r['genre'])]
+    _sora = [r for r in _all if 'ソラマチ' in r['name']]
+    _n = len(_all)
+    _tldr = [f'<li><b>Tabelog 百名店 {len(_aw)} 家</b>：' + '、'.join(html.escape(r['name']) for r in _aw) + '。</li>',
+             f'<li><b>最高分</b>：{html.escape(_top["name"])}（{_top["score"]:.2f}，'
+             + '・'.join(_FD_GENRE.get(g, g) for g in _top['genre']) + '）。</li>',
+             f'<li><b>預算一千多日圓吃得到的</b>：正餐 {len(_main)} 家裡有 {len(_cheap)} 家的午餐預算在 ¥1,999 以內，'
+             f'其中 {len([r for r in _cheap if r in _ramen])} 家是拉麵、沾麵或拌麵。</li>']
+    if _sora:
+        _tldr.append(f'<li><b>晴空塔城 Solamachi 裡就有 {len(_sora)} 家</b>：店名有「ソラマチ」的那幾家，不用出站外找。</li>')
+    _faq = [
+        (f'{_st}站附近有 Tabelog 百名店嗎？',
+         f'有 {len(_aw)} 家（{F["checked"]} 查）：' + '、'.join(f'{r["name"]}（{_fd_award(r["award"])}）' for r in _aw) + '。'),
+        (f'{_st}站附近 Tabelog 分數最高的是哪一家？',
+         f'{_top["name"]}，{_top["score"]:.2f} 分，' + '・'.join(_FD_GENRE.get(g, g) for g in _top['genre'])
+         + f'，離{_st}站 {_top["dist"]} 公尺（{F["checked"]} 查，分數會變）。'),
+        (f'{_st}站附近有便宜的拉麵嗎？',
+         f'這頁的正餐裡有 {len(_ramen)} 家拉麵、沾麵或拌麵，Tabelog 寫的預算多半是 ¥1,000～1,999 或 ¥999 以內，'
+         + '例如' + '、'.join(r['name'] for r in sorted(_ramen, key=lambda r: -r['score'])[:3]) + '。'),
+    ]
+    if _sora:
+        _faq.append(('晴空塔（Solamachi）裡有什麼好吃的？',
+                     f'這頁收的 {len(_sora)} 家在東京晴空塔城 Solamachi 裡：' + '、'.join(r['name'] for r in _sora) + '。'))
+    _other = 'kinshicho' if _fd_slug == 'oshiage' else 'oshiage'
+    _oname = '錦糸町' if _fd_slug == 'oshiage' else '押上'
+    _total = f'全部 {F["total"]} 家裡' if F.get('total') else ''
+    write(_path + 'index.html',
+      head(f'{_st}站美食 {_n} 家：Tabelog 高分與百名店{"（晴空塔周邊）" if _fd_slug == "oshiage" else ""}，拉麵、燒鳥、甜點與附近住宿',
+           f'{_st}站（{F["lines"]}）步行範圍內 Tabelog 分數高的餐廳 {len(_main)} 家與甜點咖啡 {len(_sw)} 家，'
+           f'含百名店 {len(_aw)} 家；每家寫距離、預算、公休與 Tabelog 連結，{F["checked"]} 查。',
+           _path, _alp_ld(_faq))
+      + topnav() + crumbs([('首頁', '/'), ('東京', '/tokyo/'), (f'{_st}站美食', None)])
+      + f'<h1>{_st}站美食：Tabelog 高分與百名店 {_n} 家</h1>'
+      + f'<p class="lede">{_st}站（{html.escape(F["lines"])}）附近的餐廳，照 Tabelog 的{_st}站排名由高分往下挑：'
+        f'正餐 {len(_main)} 家、甜點與咖啡 {len(_sw)} 家，百名店全部收。分數、預算、公休都是 {F["checked"]} Tabelog 上的值。</p>'
+      + '<div class="tldr"><ul>' + ''.join(_tldr) + '</ul></div>'
+      + f'<h2>正餐 {len(_main)} 家</h2><p>依 Tabelog 分數由高到低。距離是 Tabelog 標的直線距離，離別站更近的會另外寫。</p>'
+      + '<ul class="xl">' + ''.join(_fd_li(r, _st) for r in _main) + '</ul>'
+      + _fd_hotels(F, _fd_slug)
+      + f'<h2>甜點、麵包、咖啡 {len(_sw)} 家</h2>'
+      + '<ul class="xl">' + ''.join(_fd_li(r, _st) for r in _sw) + '</ul>'
+      + '<h2>怎麼挑的</h2><ul class="pick">'
+        f'<li>從 Tabelog「{_st}駅」的店家排名{_total}依分數排序，正餐與甜點咖啡分開取前段（{_alp_lk(F["rank"], "Tabelog 排名")}）。</li>'
+        '<li>有 Tabelog 百名店標記的全部收，標記上的年份是 Tabelog 寫的入選年度。</li>'
+        '<li>預算是 Tabelog 列表上的區間；沒寫的就寫「沒寫」，不代表沒有供應。</li>'
+        '<li>公休是 Tabelog 列表上寫的，列表沒寫的請點進店家頁看，不代表全年無休。</li>'
+        '<li>分數每天都會變，營業時間與要不要預約請以店家頁為準。</li></ul>'
+      + f'<p>同一區常一起看的：<a href="{U(f"/tokyo/{_other}-food/")}">{_oname}站美食</a>、'
+        f'<a href="{U("/tokyo/observation-decks/")}">東京觀景台（含晴空塔）</a>、'
+        f'<a href="{U("/tokyo/worth-flying-for/")}">東京值得為它再飛一次的店</a>。</p>'
+      + faq_visible(_faq)
+      + f'<p class="disc">店家資料以 Tabelog 與各店公告為準，查證於 {F["checked"]}。</p>'
+      + foot())
+    pages.append((f'/{_path}', 0.6))
+    print(f'   {_st}站美食頁：', len(_main), len(_sw), '百名店', len(_aw), '住宿', len(F['hotels']))
+    if (_alp_today - _alp_d(F['checked'])).days > 35:
+        print(f'   ⚠ {_st}站美食的 Tabelog 資料已經 {(_alp_today - _alp_d(F["checked"])).days} 天沒回查（{F["checked"]}），更新 {_fd_file}')
+
 # ---------- 東京迪士尼尊享卡（DPA） ----------
 # 資料在 dpa.json，只收東京迪士尼官網與官方 FAQ。價格逐項列，有 to 的項目過期自動不顯示，
 # from 在未來的標「X 起」。頂部的價格範圍從目前顯示的項目算，不寫死。
@@ -37375,6 +37533,8 @@ SEARCH_SYN = [
     ['撲克', '扑克', '德州撲克', '德州扑克', '德撲', '德扑', 'ポーカー', 'テキサスホールデム', 'ホールデム', 'poker', 'texas holdem', "texas hold'em", 'holdem', '撲克店', '撲克室', 'アミューズメントカジノ', 'アミューズメントポーカー', '日本賭場', '日本カジノ', 'nekokaji', 'ネコカジ', '貓耳女僕', '猫耳女仆', '女僕荷官', '女僕發牌員', '荷官', 'ディーラー', 'アキバギルド', 'カジノクエスト', 'ggpl', 'goodgame poker'],
     ['夾娃娃', '夹娃娃', '娃娃機', '娃娃机', '夾娃娃機', '夹娃娃机', '抓娃娃', '夾公仔', '夹公仔', '保夾', '保夹', 'クレーンゲーム', 'UFOキャッチャー', 'ufoキャッチャー', 'プライズ', '景品', 'ゲームセンター', 'ゲーセン', 'game center', 'gamecenter', '遊戲中心', '游戏中心', '遊樂場', '電玩中心', '电玩中心', '電子遊樂場', '大型電玩', 'arcade', 'GiGO', 'gigo', 'ギーゴ', 'ラウンドワン', 'Round1', 'round1', 'round 1', 'ナムコ', 'namco', 'タイトー', 'taito', 'taito station', 'タイトーステーション', '代幣', 'メダルゲーム', '線上夾娃娃', 'オンクレ'],
     ['立山黑部', '立山黒部', '立山黑部阿爾卑斯路線', '立山黒部アルペンルート', 'アルペンルート', 'alpine route', 'tateyama', 'tateyama kurobe', '黑部立山', '黑部水壩', '黒部ダム', '黑部峽谷', '雪之大谷', '雪の大谷', '雪牆', '雪墙', '雪壁', '室堂', '扇沢', '扇澤', '立山駅', '立山站', '立山黑部開山'],
+    ['押上美食', '押上 美食', '押上站美食', '押上駅', '押上 餐廳', '押上 拉麵', '晴空塔美食', '晴空塔 美食', '晴空塔附近美食', '晴空塔 餐廳', '天空樹美食', '晴空塔城', 'solamachi', 'ソラマチ', 'oshiage', 'skytree 美食', '押上 tabelog', '押上 百名店'],
+    ['錦糸町美食', '錦糸町 美食', '錦糸町站美食', '錦系町美食', '錦糸町 餐廳', '錦糸町 拉麵', '錦糸町駅', '錦糸町 tabelog', '錦糸町 百名店', 'kinshicho', '锦糸町'],
     ['熊本補助', '熊本 補助', '熊本補貼', '熊本住宿補助', '熊本旅遊補助', '熊本應援割', '熊本应援割', '熊本応援割', '熊本復興割', '熊本复兴割', '熊本復興應援割', 'ふっこう応援割', '熊本ふっこう応援割', '九州ふっこう応援割', '九州復興割', '九州應援割', '復興割', '應援割', '应援割', '応援割', '住宿補助', '旅遊補助', '旅行支援', 'ouenwari', 'kumamoto ouenwari'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
     ['屋形船', 'やかたぶね', 'yakatabune', '屋型船', '東京灣遊船', '東京灣晚餐', '隅田川遊船', '隅田川屋形船', '晚餐遊船', '東京遊船晚餐'],
