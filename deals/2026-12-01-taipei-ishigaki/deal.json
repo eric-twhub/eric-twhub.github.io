@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-taipei-ishigaki",
- "generated": "2026-12-01 00:30",
+ "generated": "2026-12-01 02:58",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3850,
+  "price": 3610,
   "dep": "2026-12-15",
   "ret": "2026-12-19",
   "dept": "06:35",

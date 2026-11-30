@@ -452,14 +452,14 @@
   {
    "slug": "deals-2026-12-01-taipei-ishigaki",
    "url": "/deals/2026-12-01-taipei-ishigaki/",
-   "h1": "台北飛石垣島 NT$3,850 來回含稅｜台灣虎航 12/15 出發",
-   "title": "台北飛石垣島 NT$3,850 來回含稅｜台灣虎航 12/15 出發"
+   "h1": "台北飛石垣島 NT$3,610 來回含稅｜台灣虎航 12/15 出發",
+   "title": "台北飛石垣島 NT$3,610 來回含稅｜台灣虎航 12/15 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-miyazaki",
    "url": "/deals/2026-12-01-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,127 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,127 來回含稅｜台灣虎航 12/14 出發"
+   "h1": "台北飛宮崎 NT$4,927 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$4,927 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-01-taichung-nagoya",
@@ -468,22 +468,22 @@
    "title": "台中飛名古屋 NT$5,494 來回含稅｜台灣虎航 12/07 出發"
   },
   {
+   "slug": "deals-2026-12-01-taipei-fukuoka",
+   "url": "/deals/2026-12-01-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,736 來回含稅｜台灣虎航 12/03 出發",
+   "title": "台北飛福岡 NT$5,736 來回含稅｜台灣虎航 12/03 出發"
+  },
+  {
    "slug": "deals-2026-12-01-kaohsiung-fukuoka",
    "url": "/deals/2026-12-01-kaohsiung-fukuoka/",
    "h1": "高雄飛福岡 NT$5,852 來回含稅｜台灣虎航 12/30 出發",
    "title": "高雄飛福岡 NT$5,852 來回含稅｜台灣虎航 12/30 出發"
   },
   {
-   "slug": "deals-2026-12-01-taipei-fukuoka",
-   "url": "/deals/2026-12-01-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$6,194 來回含稅｜台灣虎航 12/29 出發",
-   "title": "台北飛福岡 NT$6,194 來回含稅｜台灣虎航 12/29 出發"
-  },
-  {
    "slug": "deals-2026-12-01-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-01-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,452",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,452"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,427",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,427"
   },
   {
    "slug": "apple-japan-price",
@@ -627,7 +627,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 9 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 8 組"
   },
   {
    "slug": "japan-card-register",
@@ -1588,6 +1588,54 @@
    "url": "/tokyo/akihabara-food/",
    "h1": "秋葉原站美食：Tabelog 高分與百名店 49 家",
    "title": "秋葉原站美食 49 家：Tabelog 高分與百名店，拉麵、咖喱、炸豬排、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-umeda-food",
+   "url": "/osaka/umeda-food/",
+   "h1": "梅田・大阪站美食：Tabelog 高分與百名店 86 家",
+   "title": "梅田・大阪站美食 86 家：Tabelog 高分與百名店，中餐、烏龍麵、咖喱、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-namba-food",
+   "url": "/osaka/namba-food/",
+   "h1": "難波站美食：Tabelog 高分與百名店 59 家",
+   "title": "難波站美食 59 家：Tabelog 高分與百名店（道頓堀、千日前），日本料理、燒肉、立飲、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-shinsaibashi-food",
+   "url": "/osaka/shinsaibashi-food/",
+   "h1": "心齋橋站美食：Tabelog 高分與百名店 73 家",
+   "title": "心齋橋站美食 73 家：Tabelog 高分與百名店，咖喱、燒肉、日本料理、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-tennoji-food",
+   "url": "/osaka/tennoji-food/",
+   "h1": "天王寺站美食：Tabelog 高分與百名店 41 家",
+   "title": "天王寺站美食 41 家：Tabelog 高分與百名店（阿倍野），拉麵、居酒屋、義大利料理、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-shin-osaka-food",
+   "url": "/osaka/shin-osaka-food/",
+   "h1": "新大阪站美食：Tabelog 高分與百名店 38 家",
+   "title": "新大阪站美食 38 家：Tabelog 高分與百名店，拉麵、烏龍麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-tsuruhashi-food",
+   "url": "/osaka/tsuruhashi-food/",
+   "h1": "鶴橋站美食：Tabelog 高分與百名店 36 家",
+   "title": "鶴橋站美食 36 家：Tabelog 高分與百名店，燒肉、拉麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-shinsekai-food",
+   "url": "/osaka/shinsekai-food/",
+   "h1": "新世界・動物園前站美食：Tabelog 高分與百名店 37 家",
+   "title": "新世界・動物園前站美食 37 家：Tabelog 高分與百名店（通天閣周邊），拉麵、炸串、壽司、甜點與附近住宿"
+  },
+  {
+   "slug": "osaka-nipponbashi-food",
+   "url": "/osaka/nipponbashi-food/",
+   "h1": "日本橋站（大阪）美食：Tabelog 高分與百名店 58 家",
+   "title": "日本橋站（大阪）美食 58 家：Tabelog 高分與百名店（黑門市場周邊），立飲、日本料理、壽司、甜點與附近住宿"
   },
   {
    "slug": "japan-disney-dpa",
