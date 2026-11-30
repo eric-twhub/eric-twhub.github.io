@@ -434,8 +434,8 @@
   {
    "slug": "deals-2026-11-30-taichung-okinawa",
    "url": "/deals/2026-11-30-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$2,934 來回含稅｜台灣虎航 12/21 出發",
-   "title": "台中飛沖繩 NT$2,934 來回含稅｜台灣虎航 12/21 出發"
+   "h1": "台中飛沖繩 NT$2,534 來回含稅｜台灣虎航 12/21 出發",
+   "title": "台中飛沖繩 NT$2,534 來回含稅｜台灣虎航 12/21 出發"
   },
   {
    "slug": "deals-2026-11-30-taipei-okinawa",
@@ -452,26 +452,26 @@
   {
    "slug": "deals-2026-11-30-taipei-ishigaki",
    "url": "/deals/2026-11-30-taipei-ishigaki/",
-   "h1": "台北飛石垣島 NT$3,850 來回含稅｜台灣虎航 12/15 出發",
-   "title": "台北飛石垣島 NT$3,850 來回含稅｜台灣虎航 12/15 出發"
+   "h1": "台北飛石垣島 NT$3,610 來回含稅｜台灣虎航 12/15 出發",
+   "title": "台北飛石垣島 NT$3,610 來回含稅｜台灣虎航 12/15 出發"
   },
   {
    "slug": "deals-2026-11-30-taipei-miyazaki",
    "url": "/deals/2026-11-30-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$4,709 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$4,709 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
-   "slug": "deals-2026-11-30-taipei-fukuoka",
-   "url": "/deals/2026-11-30-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,336 來回含稅｜台灣虎航 12/29 出發",
-   "title": "台北飛福岡 NT$5,336 來回含稅｜台灣虎航 12/29 出發"
+   "h1": "台北飛宮崎 NT$4,927 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$4,927 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-11-30-taichung-nagoya",
    "url": "/deals/2026-11-30-taichung-nagoya/",
    "h1": "台中飛名古屋 NT$5,494 來回含稅｜台灣虎航 12/07 出發",
    "title": "台中飛名古屋 NT$5,494 來回含稅｜台灣虎航 12/07 出發"
+  },
+  {
+   "slug": "deals-2026-11-30-taipei-fukuoka",
+   "url": "/deals/2026-11-30-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,794 來回含稅｜台灣虎航 12/29 出發",
+   "title": "台北飛福岡 NT$5,794 來回含稅｜台灣虎航 12/29 出發"
   },
   {
    "slug": "deals-2026-11-30-kaohsiung-fukuoka",
@@ -482,8 +482,8 @@
   {
    "slug": "deals-2026-11-30-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-11-30-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,122",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,122"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,664",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,664"
   },
   {
    "slug": "apple-japan-price",
@@ -1530,6 +1530,18 @@
    "title": "熊本補助 2027：熊本ふっこう応援割第 2 彈 1/4～2/22 住宿最多折 60%，台灣人能用嗎、在哪訂（官方整理）"
   },
   {
+   "slug": "tokyo-oshiage-food",
+   "url": "/tokyo/oshiage-food/",
+   "h1": "押上站美食：Tabelog 高分與百名店 32 家",
+   "title": "押上站美食 32 家：Tabelog 高分與百名店（晴空塔周邊），拉麵、燒鳥、甜點與附近住宿"
+  },
+  {
+   "slug": "tokyo-kinshicho-food",
+   "url": "/tokyo/kinshicho-food/",
+   "h1": "錦糸町站美食：Tabelog 高分與百名店 33 家",
+   "title": "錦糸町站美食 33 家：Tabelog 高分與百名店，拉麵、燒鳥、甜點與附近住宿"
+  },
+  {
    "slug": "japan-disney-dpa",
    "url": "/japan-disney-dpa/",
    "h1": "東京迪士尼尊享卡（DPA）：多少錢、怎麼買、能不能退",
@@ -1551,7 +1563,7 @@
    "slug": "japan-takayama-shirakawago-bus",
    "url": "/japan-takayama-shirakawago-bus/",
    "h1": "高山到白川鄉巴士怎麼訂：哪幾班要預約、一日來回怎麼排",
-   "title": "高山到白川鄉巴士怎麼訂：哪幾班要預約、單程 2,800 円、一日來回怎麼排"
+   "title": "高山到白川鄉巴士怎麼訂：哪幾班要預約、單程 2,900 円、一日來回怎麼排"
   },
   {
    "slug": "hakodate-christmas-fantasy",
