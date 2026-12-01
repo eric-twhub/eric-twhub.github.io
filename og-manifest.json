@@ -444,22 +444,22 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
+   "slug": "deals-2026-12-01-taichung-okinawa",
+   "url": "/deals/2026-12-01-taichung-okinawa/",
+   "h1": "台中飛沖繩 NT$2,933 來回含稅｜台灣虎航 12/21 出發",
+   "title": "台中飛沖繩 NT$2,933 來回含稅｜台灣虎航 12/21 出發"
+  },
+  {
    "slug": "deals-2026-12-01-taipei-okinawa",
    "url": "/deals/2026-12-01-taipei-okinawa/",
    "h1": "台北飛沖繩 NT$2,990 來回含稅｜台灣虎航 12/28 出發",
    "title": "台北飛沖繩 NT$2,990 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-01-taichung-okinawa",
-   "url": "/deals/2026-12-01-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台中飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
    "slug": "deals-2026-12-01-kaohsiung-okinawa",
    "url": "/deals/2026-12-01-kaohsiung-okinawa/",
-   "h1": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發",
-   "title": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發"
+   "h1": "高雄飛沖繩 NT$2,990 來回含稅｜台灣虎航 01/05 出發",
+   "title": "高雄飛沖繩 NT$2,990 來回含稅｜台灣虎航 01/05 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-ishigaki",
@@ -468,22 +468,28 @@
    "title": "台北飛石垣島 NT$3,408 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-01-taipei-fukuoka",
-   "url": "/deals/2026-12-01-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,275 來回含稅｜台灣虎航 12/03 出發",
-   "title": "台北飛福岡 NT$5,275 來回含稅｜台灣虎航 12/03 出發"
-  },
-  {
-   "slug": "deals-2026-12-01-taipei-miyazaki",
-   "url": "/deals/2026-12-01-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,451 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,451 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
    "slug": "deals-2026-12-01-taichung-nagoya",
    "url": "/deals/2026-12-01-taichung-nagoya/",
    "h1": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發",
    "title": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發"
+  },
+  {
+   "slug": "deals-2026-12-01-taipei-fukuoka",
+   "url": "/deals/2026-12-01-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,675 來回含稅｜台灣虎航 12/03 出發",
+   "title": "台北飛福岡 NT$5,675 來回含稅｜台灣虎航 12/03 出發"
+  },
+  {
+   "slug": "deals-2026-12-01-taipei-miyazaki",
+   "url": "/deals/2026-12-01-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發"
+  },
+  {
+   "slug": "deals-2026-12-01-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-01-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/30 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-okayama",
@@ -506,8 +512,8 @@
   {
    "slug": "deals-2026-12-01-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-01-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,736",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,736"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,336",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,336"
   },
   {
    "slug": "apple-japan-price",
