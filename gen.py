@@ -2127,7 +2127,7 @@ _AD_MAP = [
     ('tokyo/ginkgo', 'activity2'),
     ('tokyo/63angel', 'activity2'), ('tokyo/superspark', 'activity2'),
     ('okinawa/churasun6', 'activity2'), ('tokyo/worth-flying-for', 'activity2'),
-    ('sapporo/jolijo', 'activity2'), ('osaka/splash', 'activity2'), ('osaka/burlesque', 'activity2'), ('nagoya/burlesque', 'activity2'), ('tokyo/rockza', 'activity2'), ('tokyo/samurai-restaurant', 'activity2'),
+    ('sapporo/jolijo', 'activity2'), ('osaka/splash', 'activity2'), ('osaka/burlesque', 'activity2'), ('nagoya/burlesque', 'activity2'), ('tokyo/rockza', 'activity2'), ('osaka/toyo-show', 'activity2'), ('tokyo/samurai-restaurant', 'activity2'),
     ('tokyo/street-fashion', 'activity2'), ('tokyo/hostel', 'transfer'),
     ('tokyo/budget-hotel', 'transfer'),
     ('japan-worth-buying', 'esim'),
@@ -3160,7 +3160,7 @@ _AD_ROTATE = ['esim', 'activity2', 'transfer', 'car', 'transport']
 # 所以這幾頁連腳本都不載（代價：Travelpayouts 的 Content analytics 看不到這幾頁）。
 # eSIM 版位是 Klook，輪到它時改配下一個。新增同類頁面要加進來。
 _NO_KLOOK = ('tokyo/63angel', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
-             'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza',
+             'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza', 'osaka/toyo-show',
              'tokyo/samurai-restaurant',
              'osaka/nightlife', 'kyoto/nightlife', 'nagoya/nightlife', 'fukuoka/nightlife',
              'sapporo/nightlife', 'okinawa/nightlife',
@@ -3375,7 +3375,7 @@ _STK_PREFIX = sorted({
     '/japan-takayama-shirakawago-bus/': 'st/skgbus',
     '/japan-tokyo-tower/': 'xmas/tower', '/japan-skytree/': 'xmas/skytree', '/japan-chiikawa-park/': 'xmas/gift',
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
-    '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
+    '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
     '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
@@ -3523,6 +3523,32 @@ def _spots(path, content):
             content = content[:at] + cards + content[at:]
     return content
 
+def _trip_tag(path, content):
+    """每個 Trip.com 連結的 trip_sub1 前面加上「這是哪一頁」。
+
+    2026-12-01：11/21 第一筆訂房分不出來源，因為機票連結全站共用同一個連結 ID，
+    trip_sub1 只填了目的地（tyo）或情境（twhol_tokyo）。trip_sub1 是 Trip.com
+    連結產生器唯一讓我們自訂的欄位，所以改成「頁面.原本的值」，例如
+    tokyo-63angel.tyo；原本沒有就只放頁面。報表要從後台 Booking Report 匯出 Excel 看。"""
+    key = re.sub(r'(^|/)index\.html$', '', path)
+    key = re.sub(r'\.html$', '', key).strip('/').replace('/', '-') or 'home'
+
+    def fix(m):
+        u = m.group(2)
+        h = re.match(r'https?://([^/?#"]+)', u)
+        if not h or not (h.group(1) == 'trip.com' or h.group(1).endswith('.trip.com')) or '?' not in u:
+            return m.group(0)
+        mm = re.search(r'(?:[?&]|&amp;)trip_sub1=([^&"#]*)', u)
+        if mm:
+            old = mm.group(1)
+            if old == key or old.startswith(key + '.'):
+                return m.group(0)
+            u = u[:mm.start(1)] + (key + '.' + old if old else key)[:100] + u[mm.end(1):]
+        else:
+            u += ('&amp;' if '&amp;' in u else '&') + 'trip_sub1=' + key
+        return m.group(1) + u + m.group(3)
+    return re.sub(r'(href=")([^"]+)(")', fix, content)
+
 def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
@@ -3541,6 +3567,7 @@ def write(path,content):
         content = _trim_note(content)
         if not _en:
             content = _ja_gloss(content)
+        content = _trip_tag(path, content)
         if _no_klook(path):
             content = content.replace(DRIVE, '', 1)
         # 內容雜湊不含頁尾的「最後更新」時間（建好 sitemap 後才回填成這頁
@@ -4038,6 +4065,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
             body += (f'<p class="lede">晚上想看表演？'
                      f'<a href="{U("/osaka/splash/")}">櫻川 Splash 的入場費、哪天有開與規定</a>'
                      f'（官網原文整理：入場 ¥12,000 不限時間、沒有固定公休、未滿 20 歲不能進）。</p>')
+        if slug == 'osaka' and os.path.exists('toyo-show.json'):
+            body += (f'<p class="lede">想去天滿的東洋ショー劇場？'
+                     f'<a href="{U("/osaka/toyo-show/")}">票價、一天四場時間、拍照規則與去過的人怎麼說</a>'
+                     f'（官網原文整理：¥5,000 看一整天、不能預約，2024 年曾被警方取締）。</p>')
         if slug == 'osaka' and os.path.exists('kaiyukan.json'):
             body += (f'<p class="lede">要去海遊館？'
                      f'<a href="{U("/osaka/kaiyukan/")}">門票可以現場買嗎、每日票價、Klook／KKday 差在哪</a>'
@@ -15781,7 +15812,7 @@ if os.path.exists('angel63.json'):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
         for q, a in ag_faq]}, ensure_ascii=False)
 
-    ag_title = '63 ANGEL 訂位攻略：座位方案、加購與取消規定'
+    ag_title = '63 ANGEL（原 Burlesque Tokyo）訂位攻略：座位方案、加購與取消規定'
     ag_desc = ('六本木 ROKUSAN ANGEL（原バーレスク東京）的座位方案從 3,000 到 18,750 円，'
                '全部引官網原文並換算台幣。官方揭示寫明票價之外沒有服務費與消費稅。'
                '取消規定官網兩頁寫得不一樣，本頁把兩個版本並列。未滿 20 歲不得入場。')
@@ -15790,7 +15821,7 @@ if os.path.exists('angel63.json'):
       head(ag_title, ag_desc, 'tokyo/63angel/',
            '<script type="application/ld+json">' + ag_ld + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('東京', '/tokyo/'), ('63 ANGEL', None)])
-      + '<h1>63 ANGEL 訂位前要知道的幾件事</h1>'
+      + '<h1>63 ANGEL（原 Burlesque Tokyo）訂位前要知道的幾件事</h1>'
       + f'<p class="lede">{html.escape(AG["_說明"])}'
         f'台幣以中間匯率 {_ag_rate} 換算，每日自動更新。</p>'
       + '<div class="today">'
@@ -17234,6 +17265,121 @@ if os.path.exists('rockza.json'):
         '價格、場次與規定由劇場隨時調整，請以官網為準。本頁為公開資訊整理，與劇場無合作關係。</p>'
       + foot())
     pages.append(('/tokyo/rockza/', 0.6))
+
+# ---------- 東洋ショー劇場（大阪天滿） ----------
+# 讀者搜「大阪脫衣舞」「東洋劇場」。官網 https://www.toyo-show.com/，地址是北區池田町（天滿），不是十三。
+# 不接受預約、KKday／Klook 沒有商品、Trip.com 只有景點介紹頁，所以頁面放大阪可先訂的表演。
+# 檔期每 10 天換一批，toyo-show.json 的 seasons 要在最後一檔結束前補下一檔。
+# 2024/11 大阪府警取締（ABEMA 2024/11/27、11/28 報導），2026/1/8 再開；報導沒寫觀眾被逮捕、
+# 也沒寫停業處分期間，維基寫的那些沒有證實，不要加。只寫表演形式與規定，不列表演者姓名、不放照片。
+if os.path.exists('toyo-show.json'):
+    TS = json.load(open('toyo-show.json', encoding='utf-8'))
+    _ts_show, _ts_voice, _ts_sim = venue_extras(TS, 'osaka/toyo-show')
+
+    def _ts_y(y):
+        return f'¥{y:,}'
+
+    def _ts_md(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}'
+    _ts_ss = [x for x in TS['seasons'] if x['to'] >= TODAY]
+    _ts_last = TS['seasons'][-1]['to']
+    _ts_season = ''.join(
+        f'<li><b>{_ts_md(x["from"])}～{_ts_md(x["to"])}：{html.escape(x["name"])}。</b>'
+        + (f'每場 {x["leads"]} 位舞者。' if x['leads'] == x['scenes'] else
+           f'目前公布 {x["leads"]} 位舞者（每場排 {x["scenes"]} 位）。') + '</li>'
+        for x in _ts_ss) or '<li>官網目前公布的檔期都已經結束，下一檔請看官網出演予定。</li>'
+    _ts_prices = ''.join(f'<tr><td class="nm"><b>{html.escape(n)}</b></td><td class="nm">{_ts_y(p)}</td>'
+                         f'<td class="nm">約 NT${round(p * JPY):,}</td></tr>' for n, p in TS['prices'])
+    _ts_shows = ''.join(f'<tr><td class="nm"><b>{n}</b></td><td class="nm">{a}</td><td class="nm">{b}</td></tr>'
+                        for n, a, b in TS['shows'])
+    _ts_rules = ''.join(f'<li>{html.escape(r)}。</li>' for r in TS['rules'])
+    _ts_un = ''.join(f'<li><b>{html.escape(u["what"])}</b>：{html.escape(u["why"])}</li>' for u in TS['unverified'])
+    _ts_raid = TS['raid']
+    _ts_raid_src = '　·　'.join(f'<a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">{html.escape(n)}（{d}）</a>'
+                               for n, u, d in _ts_raid['src'])
+    _ts_full, _ts_late = TS['prices'][0][1], TS['prices'][1][1]
+    _ts_faq = [
+        ('東洋ショー劇場多少錢？',
+         f'官網價格：入場 {_ts_y(_ts_full)}，買一次可以看一整天；20:45 以後深夜入場 {_ts_y(_ts_late)}。'
+         '拍照一張 ¥500、飲料一杯 ¥500 另計。'),
+        ('可以先訂票嗎？',
+         '官網沒有網路訂位，當天到劇場買票。KKday、Klook 都沒有這家的商品，Trip.com 只有介紹頁、沒有賣票。'),
+        ('東洋ショー劇場在十三嗎？',
+         '不是。官網地址是大阪市北區池田町 11-1，JR 天滿站或地鐵天神橋筋六丁目站附近，業務スーパー樓上 3 樓。'),
+        ('幾點開演？',
+         f'{TS["open"]} 開門，一天四場：' + '、'.join(f'{a} 開演' for n, a, b in TS['shows'])
+         + '。每場之間會清場換座位，要重新排隊進場。'),
+        ('可以拍照嗎？',
+         '場內不能用手機。官網寫每場在第 3 位、第 5 位舞者跳完後各有一次拍照時間，用劇場的相機，一張 ¥500，拍完到櫃台領照片。'),
+        ('這家劇場被警察取締過嗎？',
+         _ts_raid['faq']),
+        ('幾歲可以進？',
+         '官網寫未滿 18 歲不能入場。'),
+    ]
+    _ts_ld = json.dumps({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        'mainEntity': [{'@type': 'Question', 'name': q,
+                        'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _ts_faq]}, ensure_ascii=False)
+    _ts_title = '大阪東洋ショー劇場（東洋秀劇場）票價、一天四場時間、拍照規則與去過的人怎麼說'
+    _ts_desc = (f'大阪天滿的東洋ショー劇場入場 {_ts_y(_ts_full)} 看一整天、20:45 後 {_ts_y(_ts_late)}，不能預約；'
+                '一天四場、每場 5 位舞者，拍照一張 ¥500。地址不在十三，2024 年曾被警方取締、2026 年 1 月重新營業。')
+
+    write('osaka/toyo-show/index.html',
+      head(_ts_title, _ts_desc, 'osaka/toyo-show/',
+           '<script type="application/ld+json">' + _ts_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('大阪', '/osaka/'), ('東洋ショー劇場', None)])
+      + '<h1>大阪東洋ショー劇場（東洋秀劇場），去之前要知道的幾件事</h1>'
+      + '<p class="lede">東洋ショー劇場是大阪天滿的脫衣舞劇場，官網寫是西日本最大規模，有旋轉舞台。'
+        '一天四場，每場 5 位舞者輪流上台。這頁整理官網的票價、場次、拍照規則和入場規定，加上去過的人寫的心得。'
+        f'台幣以中間匯率 {JPY} 換算，每日自動更新。</p>'
+      + '<div class="today">'
+        f'<div class="tday">官網價格，查證於 {TS["checked"]}　·　未滿 18 歲不能入場</div>'
+        f'<div class="tans">入場 <b>{_ts_y(_ts_full)}</b> 看一整天，20:45 以後 {_ts_y(_ts_late)}</div>'
+        '<div class="tsub">官網沒有網路訂位，平台也沒有商品。地址在天滿（北區池田町），不在十三。</div></div>'
+
+      + _ts_show
+      + '<h2>票價</h2>'
+      + '<div class="tw narrow"><table><tr><th>票種</th><th>官網價</th><th>台幣</th></tr>' + _ts_prices + '</table></div>'
+      + f'<p class="disc">{html.escape(TS["price_note"])}。</p>'
+      + '<h2>一天四場</h2>'
+      + '<div class="tw narrow"><table><tr><th>場次</th><th>開演</th><th>結束</th></tr>' + _ts_shows + '</table></div>'
+      + f'<p class="disc">{TS["open"]} 開門，{html.escape(TS["length"])}。官網沒寫公休日。</p>'
+      + f'<h3>檔期</h3><div class="tldr"><ul>{_ts_season}</ul></div>'
+      + f'<p class="disc">官網目前公布到 {_ts_md(_ts_last)}，每一檔 10 天、換一批舞者。</p>'
+      + '<h2>入場規定</h2><div class="tldr"><ul>' + _ts_rules + '</ul></div>'
+      + '<h2>2024 年被警方取締</h2>'
+      + f'<div class="tldr"><ul>{"".join(f"<li>{html.escape(t)}</li>" for t in _ts_raid["items"])}</ul></div>'
+      + f'<p class="disc">來源：{_ts_raid_src}</p>'
+      + f'<p class="lede">官網：<a href="{TS["site"]}" rel="nofollow noopener" target="_blank">toyo-show.com</a>'
+        f'　·　<a href="{TS["price_page"]}" rel="nofollow noopener" target="_blank">入場料金</a>'
+        f'　·　<a href="{TS["hours_page"]}" rel="nofollow noopener" target="_blank">公演時間</a>'
+        f'　·　<a href="{TS["zh"]}" rel="nofollow noopener" target="_blank">官網中文頁</a></p>'
+
+      + _ts_voice + _ts_sim
+      + '<h2>地址</h2><div class="tldr"><ul>'
+        f'<li><b>地址。</b>{html.escape(TS["addr"])}　'
+        f'<a href="https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(TS["map_q"], safe="")}" '
+        f'target="_blank" rel="nofollow noopener">📍 在 Google 地圖開啟</a></li>'
+        f'<li><b>怎麼去。</b>{html.escape(TS["station"])}。</li>'
+        f'<li><b>電話。</b>{TS["tel"]}</li>'
+        '</ul></div>'
+      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _ts_un + '</ul></div>'
+      + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
+                                     + '</summary><div>' + html.escape(a) + '</div></details>' for q, a in _ts_faq)
+      + fare_cta('osaka', '飛大阪的機票多少')
+      + '<h2>順便看看</h2><div class="cities">'
+      + (f'<a class="ct" href="{U("/osaka/splash/")}"><b>🎭 大阪櫻川 Splash</b><s>不限時間的秀酒吧</s></a>'
+         if os.path.exists('splash.json') else '')
+      + (f'<a class="ct" href="{U("/osaka/burlesque/")}"><b>💃 北新地 Burlesque 大阪</b><s>可以先訂的女孩舞蹈秀</s></a>'
+         if os.path.exists('burlesque-osaka.json') else '')
+      + (f'<a class="ct" href="{U("/tokyo/rockza/")}"><b>🎭 淺草ロック座</b><s>東京的脫衣舞劇場</s></a>'
+         if os.path.exists('rockza.json') else '')
+      + f'<a class="ct" href="{U("/osaka/")}"><b>🏯 大阪機票</b><s>各出發地的票價</s></a></div>'
+      + f'<p class="disc">內容引自東洋ショー劇場官網與新聞報導，查證於 {TS["checked"]}。'
+        '價格、場次與規定由劇場隨時調整，請以官網為準。本頁為公開資訊整理，與劇場無合作關係。</p>'
+      + foot())
+    pages.append(('/osaka/toyo-show/', 0.6))
 
 # ---------- 新宿歌舞伎町 SAMURAI RESTAURANT ----------
 # 讀者搜「武士餐廳」「samurai restaurant 時間」。官網 samurai-restaurant.tokyo；逐日價格來自官網訂位系統
@@ -37926,6 +38072,7 @@ SEARCH_SYN = [
     ['六本木', 'roppongi'],
     ['63angel', '63 angel', 'rokusan angel', 'ロクサンエンジェル', '63天使', 'burlesque tokyo', 'burlesque東京', 'バーレスク東京'],
     ['burlesque osaka', 'burlesque大阪', 'バーレスク大阪', 'バーレスクosaka'],
+    ['東洋ショー劇場', '東洋ショー', '東洋秀劇場', '東洋劇場', '天滿東洋', '天満東洋', '天満東洋ショー劇場', 'toyo show', 'toyoshow', 'toyo show theater', 'toyo show theatre', '大阪脫衣舞', '大阪 脫衣舞', '大阪脱衣舞', '大阪 ストリップ', '大阪ストリップ'],
     ['ロック座', '浅草ロック座', '淺草ロック座', 'rockza', 'rock za', 'rock-za', 'rockza浅草', '淺草搖滾座', '浅草搖滾座', '搖滾座', '浅草rockza', '淺草rockza'],
     ['脫衣舞', '脫衣秀', 'ストリップ', 'strip show', 'stripshow', '脱衣舞'],
     ['nagoya de show', 'nagoyadeshow', 'ナゴヤデショー', 'ナゴヤ・デ・ショー', 'バーレスクts', 'burlesque ts', 'burlesquets', 'バーレスクTS'],
