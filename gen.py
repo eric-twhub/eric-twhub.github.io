@@ -1595,7 +1595,7 @@ border:1px solid var(--line)}
 .cgc{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
 .cgc .cgi{display:block;background:var(--soft);aspect-ratio:3/4;overflow:hidden}
 .cgc .cgi img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
-.cgc .cgx{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:auto;min-height:160px;
+.cgc .cgx{display:flex;align-items:center;justify-content:center;text-align:center;
  padding:18px;color:var(--ink);text-decoration:none;line-height:1.7;font-size:.95rem}
 .cgc .cgx b{color:var(--acc)}
 .cgc .cgb{padding:10px 13px 12px;display:flex;flex-direction:column;gap:3px;flex:1}

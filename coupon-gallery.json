@@ -33,7 +33,7 @@
      "img": ["japan-coupon/all/img/satudora.jpg", "japan-coupon/all/img/satudora-2.jpg"]},
     {"name": "SUGI 藥局", "g": "drug", "rate": "4%／6%／8%",
      "tiers": "含稅滿 ¥10,000 打 96 折、滿 ¥30,000 打 94 折、滿 ¥50,000 打 92 折。",
-     "note": "食品全部不打折，處方藥、百貨店化妝品也不適用；只能在免稅結帳時用。",
+     "note": "券面大字的 14%／16%／18% 是把免稅的 10% 一起算進去，券本身是 4%／6%／8%。食品全部不打折，處方藥、百貨店化妝品也不適用；只能在免稅結帳時用。",
      "end": "2027-02-28", "src": "https://matcha-jp.com/tw/coupon/133", "src_name": "MATCHA",
      "img": ["japan-coupon/all/img/sugi.jpg"]},
     {"name": "杏林堂", "g": "drug", "rate": "4%／6%／8%",
