@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-taipei-okayama",
- "generated": "2026-12-01 12:26",
+ "generated": "2026-12-01 12:55",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -25,7 +25,7 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "這條航線平常最低落在 NT$6,649–NT$8,133，這張是近期 16 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$6,249–NT$8,133，這張是近期 16 筆紀錄中第 1 低"
  ],
  "med": 12674,
  "n_rt": 16,
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6649,
+   "price": 6249,
    "dep": "2026-12-27",
    "ret": "2026-12-31",
    "dept": "11:10",

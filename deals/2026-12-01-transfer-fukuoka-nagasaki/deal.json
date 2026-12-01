@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-transfer-fukuoka-nagasaki",
- "generated": "2026-12-01 12:26",
+ "generated": "2026-12-01 12:55",
  "kind": "transfer",
  "city": "nagasaki",
  "via": "fukuoka",
@@ -12,7 +12,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5733,
+  "price": 5275,
   "dep": "2026-12-03",
   "ret": "2026-12-07",
   "dept": "06:45",
@@ -35,6 +35,6 @@
  "route": "博多 → 長崎",
  "mode": "特急接力海鷗＋西九州新幹線",
  "tm": "約 1 小時 20 分",
- "total": 8235,
- "save": 3278
+ "total": 7777,
+ "save": 3736
 }
