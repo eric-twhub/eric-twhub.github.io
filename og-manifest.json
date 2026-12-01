@@ -456,10 +456,10 @@
    "title": "台北飛石垣島 NT$3,408 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-01-taipei-miyazaki",
-   "url": "/deals/2026-12-01-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,124 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,124 來回含稅｜台灣虎航 12/14 出發"
+   "slug": "deals-2026-12-01-taichung-nagoya",
+   "url": "/deals/2026-12-01-taichung-nagoya/",
+   "h1": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發",
+   "title": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-fukuoka",
@@ -468,16 +468,16 @@
    "title": "台北飛福岡 NT$5,733 來回含稅｜台灣虎航 12/03 出發"
   },
   {
-   "slug": "deals-2026-12-01-taichung-nagoya",
-   "url": "/deals/2026-12-01-taichung-nagoya/",
-   "h1": "台中飛名古屋 NT$5,791 來回含稅｜台灣虎航 12/07 出發",
-   "title": "台中飛名古屋 NT$5,791 來回含稅｜台灣虎航 12/07 出發"
+   "slug": "deals-2026-12-01-taipei-miyazaki",
+   "url": "/deals/2026-12-01-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-okayama",
    "url": "/deals/2026-12-01-taipei-okayama/",
-   "h1": "台北飛岡山 NT$6,633 來回含稅｜台灣虎航 12/17 出發",
-   "title": "台北飛岡山 NT$6,633 來回含稅｜台灣虎航 12/17 出發"
+   "h1": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發",
+   "title": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發"
   },
   {
    "slug": "deals-2026-12-01-transfer-tokyo-sendai",
@@ -1648,6 +1648,54 @@
    "url": "/osaka/nipponbashi-food/",
    "h1": "日本橋站（大阪）美食：Tabelog 高分與百名店 58 家",
    "title": "日本橋站（大阪）美食 58 家：Tabelog 高分與百名店（黑門市場周邊），立飲、日本料理、壽司、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kyoto-station-food",
+   "url": "/kyoto/kyoto-station-food/",
+   "h1": "京都站美食：Tabelog 高分與百名店 40 家",
+   "title": "京都站美食 40 家：Tabelog 高分與百名店，日本料理、拉麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kawaramachi-food",
+   "url": "/kyoto/kawaramachi-food/",
+   "h1": "京都河原町站美食：Tabelog 高分與百名店 74 家",
+   "title": "京都河原町站美食 74 家：Tabelog 高分與百名店（四條河原町、錦市場一帶），日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-gion-shijo-food",
+   "url": "/kyoto/gion-shijo-food/",
+   "h1": "祇園四條站美食：Tabelog 高分與百名店 73 家",
+   "title": "祇園四條站美食 73 家：Tabelog 高分與百名店（祇園、先斗町一帶），日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-shijo-food",
+   "url": "/kyoto/shijo-food/",
+   "h1": "四條・烏丸站美食：Tabelog 高分與百名店 70 家",
+   "title": "四條・烏丸站美食 70 家：Tabelog 高分與百名店，日本料理、拉麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-sanjo-food",
+   "url": "/kyoto/sanjo-food/",
+   "h1": "三條站（京都）美食：Tabelog 高分與百名店 75 家",
+   "title": "三條站（京都）美食 75 家：Tabelog 高分與百名店，日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kiyomizu-gojo-food",
+   "url": "/kyoto/kiyomizu-gojo-food/",
+   "h1": "清水五條站美食：Tabelog 高分與百名店 48 家",
+   "title": "清水五條站美食 48 家：Tabelog 高分與百名店（往清水寺方向），日本料理、居酒屋、酒吧、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-nijo-food",
+   "url": "/kyoto/nijo-food/",
+   "h1": "二條站美食：Tabelog 高分與百名店 40 家",
+   "title": "二條站美食 40 家：Tabelog 高分與百名店（二條城一帶），拉麵、義大利料理、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-fushimi-inari-food",
+   "url": "/kyoto/fushimi-inari-food/",
+   "h1": "伏見稻荷・稻荷站美食：Tabelog 高分與百名店 40 家",
+   "title": "伏見稻荷・稻荷站美食 40 家：Tabelog 高分與百名店（伏見稻荷大社），拉麵、中餐、麵類、甜點與附近住宿"
   },
   {
    "slug": "japan-disney-dpa",
