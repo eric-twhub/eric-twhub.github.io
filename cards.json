@@ -365,13 +365,13 @@
    "other_perks": [
     {
      "what": "JCB冬日遊：日本實體消費 3.5%（只限 CUBE JCB 卡）",
-     "rate": "日本實體消費 3.5%；四大機場指定免稅店 4%；UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND 與 Tabelog、TableCheck、OMAKASE 5%",
-     "where": "官方原文「限使用實體CUBE JCB信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay消費，且須為面對面交易，儲值不列入計算)」，商店國別要是日本或幣別是日圓。排除百貨專櫃、期間限定快閃店、禮品卡、第三方支付與線上購物。官方清單裡列了 Apple 錢包的 Suica、PASMO、ICOCA，但同一頁又寫儲值不列入計算，交通卡儲值算不算官方沒有講清楚。",
+     "rate": "日本實體消費 3.5%；四大機場指定免稅店 4%；UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND 與 Tabelog、TableCheck、OMAKASE 5%；Apple 錢包的 Suica、PASMO、ICOCA 儲值與 GO Taxi App 3.5%；Klook 日本指定商品 5%（要直接輸入 CUBE JCB 卡號，全站其他商品 3%）。愛電王、大丸福岡天神店、MITSUI OUTLET PARK、台場 DiverCity 先在 CUBE App 領券另有加碼（最高 10.2%、8%、5.2%、5.2%），領券後的消費才算",
+     "where": "官方原文「限使用實體CUBE JCB信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay消費，且須為面對面交易，儲值不列入計算)」，商店國別要是日本或幣別是日圓。排除百貨專櫃、期間限定快閃店、禮品卡、第三方支付與線上購物。交通卡儲值另列在「遊日必備」通路，官方原文「Apple錢包指定交通卡儲值僅限Apple Pay綁定CUBE JCB信用卡之交易」，回饋 3.5%。",
      "how": "CUBE 每天只能用一個方案。持 Visa 或 Mastercard 的 CUBE 卡切到這個方案，官方寫「僅適用原一般消費0.3%回饋」。已經切到「固定回饋」的人到 12/31 前都切不過來。",
      "reg": "不用登錄，在 CUBE App 切到「JCB冬日遊」",
      "period": "2026/12/1 – 2026/12/31",
      "why_out": "只有卡別是 JCB 的 CUBE 卡才拿得到，多數 CUBE 卡友是 Visa 或 Mastercard，所以上面的數字用的是人人可切的「趣旅行」。手上剛好是 CUBE JCB、12 月在日本的人，切這個比趣旅行 Level 3 的 3.3% 還高。",
-     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list"
+     "src": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/jcbjprewards/index.html"
     },
     {
      "what": "慶生月方案：東京迪士尼、USJ 園內消費 10%",
