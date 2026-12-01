@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-taichung-nagoya",
- "generated": "2026-12-01 12:06",
+ "generated": "2026-12-01 12:26",
  "kind": "fare",
  "origin": "taichung",
  "city": "nagoya",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5791,
+  "price": 5491,
   "dep": "2026-12-07",
   "ret": "2026-12-09",
   "dept": "16:45",
