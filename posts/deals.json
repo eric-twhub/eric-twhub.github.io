@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,974（29 天有紀錄），這張低 63%"
+   "12 月出發的票，每天最便宜的平均要 NT$7,991（29 天有紀錄），這張低 63%"
   ],
   "med": 8925,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 39
   },
   "mbase": {
-   "avg": 7974,
+   "avg": 7991,
    "days": 29,
    "month": 12
   },
@@ -48,7 +48,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,882（9 天有紀錄），這張低 39%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,834（9 天有紀錄），這張低 38%"
   ],
   "med": 10683,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -56,11 +56,11 @@
   "cslug": "okinawa",
   "usual": {
    "lo": 2990,
-   "hi": 6315,
+   "hi": 6285,
    "days": 13
   },
   "mbase": {
-   "avg": 4882,
+   "avg": 4834,
    "days": 9,
    "month": 12
   },
@@ -69,22 +69,22 @@
  },
  {
   "slug": "2026-12-01-kaohsiung-okinawa",
-  "title": "高雄飛沖繩 NT$2,990 來回含稅｜台灣虎航 01/05 出發",
+  "title": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發",
   "o": "高雄",
   "c": "沖繩",
   "_oiata": "KHH",
   "_diata": "OKA",
-  "price": 2990,
+  "price": 3390,
   "air": "台灣虎航",
-  "dep": "2027-01-05",
-  "ret": "2027-01-15",
+  "dep": "2026-12-29",
+  "ret": "2027-01-08",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000"
   ],
   "med": 3890,
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-29&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": null,
@@ -158,7 +158,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 6394,
+  "med": 6660,
   "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2026-12-29&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
@@ -182,33 +182,33 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,741（7 天有紀錄），這張低 27%"
+   "12 月出發的票，每天最便宜的平均要 NT$7,224（6 天有紀錄），這張低 21%"
   ],
-  "med": 13846,
+  "med": 12873,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-03&inbound=FUK-TPE&returnDate=2026-12-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 6133,
-   "hi": 8899,
-   "days": 9
+   "lo": 6504,
+   "hi": 7886,
+   "days": 8
   },
   "mbase": {
-   "avg": 7741,
-   "days": 7,
+   "avg": 7224,
+   "days": 6,
    "month": 12
   },
   "rank": 1,
-  "n": 24
+  "n": 22
  },
  {
   "slug": "2026-12-01-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,751 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,749 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5751,
+  "price": 5749,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -217,7 +217,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11667,
+  "med": 11666,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -225,6 +225,31 @@
   "mbase": null,
   "rank": 1,
   "n": 2
+ },
+ {
+  "slug": "2026-12-01-taipei-kanazawa",
+  "title": "台北飛金澤・小松 NT$5,957 來回含稅｜台灣虎航 12/27 出發",
+  "o": "台北",
+  "c": "金澤・小松",
+  "_oiata": "TPE",
+  "_diata": "KMQ",
+  "price": 5957,
+  "air": "台灣虎航",
+  "dep": "2026-12-27",
+  "ret": "2027-01-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 14702,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-27&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "金澤",
+  "cslug": "kanazawa",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 4
  },
  {
   "slug": "2026-12-01-taipei-okayama",
