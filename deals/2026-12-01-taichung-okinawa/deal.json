@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-taichung-okinawa",
- "generated": "2026-12-01 02:58",
+ "generated": "2026-12-01 10:14",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 2934,
+  "price": 2933,
   "dep": "2026-12-21",
   "ret": "2026-12-24",
   "dept": "07:10",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$8,004（29 天有紀錄），這張低 63%"
+  "12 月出發的票，每天最便宜的平均要 NT$8,130（31 天有紀錄），這張低 64%"
  ],
- "med": 8957,
- "n_rt": 84,
+ "med": 8894,
+ "n_rt": 110,
  "others": [
   {
    "o": "RMQ",
@@ -37,9 +37,9 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4350,
-   "dep": "2026-12-14",
-   "ret": "2026-12-17",
+   "price": 3390,
+   "dep": "2027-01-04",
+   "ret": "2027-01-05",
    "dept": "07:10",
    "rett": "21:05",
    "rt": true,
@@ -47,7 +47,7 @@
    "dur": 180,
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-05&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
@@ -56,9 +56,9 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4850,
-   "dep": "2026-12-07",
-   "ret": "2026-12-10",
+   "price": 3848,
+   "dep": "2027-01-08",
+   "ret": "2027-01-21",
    "dept": "07:10",
    "rett": "21:05",
    "rt": true,
@@ -66,7 +66,7 @@
    "dur": 180,
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-07&inbound=OKA-RMQ&returnDate=2026-12-10&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-08&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
@@ -75,9 +75,9 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 5350,
-   "dep": "2026-12-28",
-   "ret": "2026-12-31",
+   "price": 3848,
+   "dep": "2027-01-11",
+   "ret": "2027-01-14",
    "dept": "07:10",
    "rett": "21:05",
    "rt": true,
@@ -85,7 +85,7 @@
    "dur": 180,
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-28&inbound=OKA-RMQ&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-11&inbound=OKA-RMQ&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]
