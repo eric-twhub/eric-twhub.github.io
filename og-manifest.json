@@ -458,14 +458,20 @@
   {
    "slug": "deals-2026-12-01-kaohsiung-okinawa",
    "url": "/deals/2026-12-01-kaohsiung-okinawa/",
-   "h1": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發",
-   "title": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發"
+   "h1": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/17 出發",
+   "title": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/17 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-ishigaki",
    "url": "/deals/2026-12-01-taipei-ishigaki/",
    "h1": "台北飛石垣島 NT$3,408 來回含稅｜台灣虎航 01/12 出發",
    "title": "台北飛石垣島 NT$3,408 來回含稅｜台灣虎航 01/12 出發"
+  },
+  {
+   "slug": "deals-2026-12-01-taipei-miyazaki",
+   "url": "/deals/2026-12-01-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,400 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,400 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-01-taichung-nagoya",
@@ -476,20 +482,8 @@
   {
    "slug": "deals-2026-12-01-kaohsiung-fukuoka",
    "url": "/deals/2026-12-01-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,549 來回含稅｜台灣虎航 12/29 出發",
-   "title": "高雄飛福岡 NT$5,549 來回含稅｜台灣虎航 12/29 出發"
-  },
-  {
-   "slug": "deals-2026-12-01-taipei-fukuoka",
-   "url": "/deals/2026-12-01-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,675 來回含稅｜台灣虎航 12/03 出發",
-   "title": "台北飛福岡 NT$5,675 來回含稅｜台灣虎航 12/03 出發"
-  },
-  {
-   "slug": "deals-2026-12-01-taipei-miyazaki",
-   "url": "/deals/2026-12-01-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,749 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,749 來回含稅｜台灣虎航 12/14 出發"
+   "h1": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/29 出發",
+   "title": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/29 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-kanazawa",
@@ -500,8 +494,8 @@
   {
    "slug": "deals-2026-12-01-taipei-okayama",
    "url": "/deals/2026-12-01-taipei-okayama/",
-   "h1": "台北飛岡山 NT$6,591 來回含稅｜台灣虎航 12/08 出發",
-   "title": "台北飛岡山 NT$6,591 來回含稅｜台灣虎航 12/08 出發"
+   "h1": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發",
+   "title": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發"
   },
   {
    "slug": "deals-2026-12-01-transfer-tokyo-sendai",
@@ -518,8 +512,8 @@
   {
    "slug": "deals-2026-12-01-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-01-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,462",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,462"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,162",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,162"
   },
   {
    "slug": "apple-japan-price",
@@ -1570,6 +1564,12 @@
    "url": "/japan-poker/",
    "h1": "日本德州撲克店：不賭錢怎麼玩、費用與規定",
    "title": "日本德州撲克店怎麼玩：東京 7 家不賭錢的撲克店、費用、新手教學與法規（秋葉原女僕荷官）"
+  },
+  {
+   "slug": "japan-coupon-all",
+   "url": "/japan-coupon/all/",
+   "h1": "日本優惠券懶人包：29 家券圖一次存",
+   "title": "日本優惠券懶人包（2026 年 12 月）：藥妝、電器、百貨、機場免稅店 29 家券圖一次存"
   },
   {
    "slug": "japan-jr-pass",
