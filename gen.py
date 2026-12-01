@@ -3298,7 +3298,7 @@ _STK_PREFIX = sorted({
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -3853,7 +3853,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<a href="{U("/tokyo/worth-flying-for/")}">東京值得為它再飛一次的 45 家店</a>'
                      f'（Threads 上七千多則回覆挑出來的，每家都查過官方地址與公休，'
                      f'其中一家已經歇業）。</p>')
-        if slug in ('tokyo', 'osaka') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
+        if slug in ('tokyo', 'osaka', 'kyoto') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
             _fdp = {s: F for s, F in json.load(open('station-food.json', encoding='utf-8'))['stations'].items() if F.get('city', 'tokyo') == slug}
             body += (f'<p class="lede">住哪一站就吃哪一站：'
                      + '、'.join(f'<a href="{U(f"/{slug}/{s}-food/")}">{F.get("name", F["station"] + "站")}美食</a>' for s, F in _fdp.items())
@@ -35670,11 +35670,12 @@ _FD_HY = {'curry': '咖哩', 'french': '法式', 'sushi': '壽司', 'wagashi': '
           'toriryori': '雞料理', 'okonomiyaki': '大阪燒', 'gyoza': '餃子'}
 _FD_AW = {'gold': '金獎', 'silver': '銀獎', 'bronze': '銅獎'}
 _FD_TAG = (('提供多語言菜單', '多語言菜單'), ('有多語言服務人員', '多語言店員'), ('可信用卡付款', '可刷卡'))
-_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）'}
+_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）', 'kawaramachi': '（四條河原町、錦市場一帶）', 'gion-shijo': '（祇園、先斗町一帶）', 'kiyomizu-gojo': '（往清水寺方向）', 'nijo': '（二條城一帶）', 'fushimi-inari': '（伏見稻荷大社）'}
 _FD_RAMEN = ('拉麵', '沾麵', '油麵/拌麵', '乾擔擔麵')
 # 每個城市：中文名、Trip.com cityId、頁尾「也可以看」的連結
 _FD_CITY = {'tokyo': ('東京', 228, (('/tokyo/observation-decks/', '東京觀景台'), ('/tokyo/worth-flying-for/', '東京值得為它再飛一次的店'))),
-            'osaka': ('大阪', 219, (('/osaka/observation-decks/', '大阪觀景台'), ('/osaka/amazing-pass/', '大阪周遊卡怎麼用')))}
+            'osaka': ('大阪', 219, (('/osaka/observation-decks/', '大阪觀景台'), ('/osaka/amazing-pass/', '大阪周遊卡怎麼用'))),
+            'kyoto': ('京都', 734, (('/kyoto/observation-decks/', '京都觀景台'), ('/kyoto/nightlife/', '京都晚上去哪')))}
 
 def _fd_yen(s):
     """Tabelog 台灣版的預算區間「1,000-1,999」「-999」「100,000-」寫成日圓。"""
@@ -35728,10 +35729,12 @@ def _fd_hotels(F, slug, checked, city):
         f'<b>{html.escape(h[0])}</b><s>{html.escape(h[1] + "・" if h[1] else "")}距{html.escape(st)}站 {html.escape(h[3])}</s>'
         f'<u><i>★ {h[4]}</i><span>{h[5]:,} 則評論</span></u></a>' for h in F['hotels'])
     one = ' one' if len(F['hotels']) == 1 else ''
+    _ads = (f'站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的全部列出。評分是 {checked} 的值。' if F['hotels'] else
+            f'{checked} 查的時候，站前 500 公尺內沒有 Trip.com 評分 8.8 以上、評論超過 100 則的住宿，可以點下面看周邊全部的。')
     return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
             f'<div class="adbd"><div class="adt">{html.escape(st)}站附近的住宿</div>'
-            f'<div class="ads">站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的全部列出。評分是 {checked} 的值。</div>'
-            f'<div class="adpl{one}">{cells}</div>'
+            f'<div class="ads">{_ads}</div>'
+            + (f'<div class="adpl{one}">{cells}</div>' if cells else '') +
             f'<a class="adgo" href="{html.escape(lst)}" target="_blank" rel="nofollow noopener sponsored">'
             f'<span class="agi">🏨</span><span class="agt">到 Trip.com 看{html.escape(st)}站周邊全部的住宿'
             f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a></div>'
@@ -35803,7 +35806,7 @@ for _fd_slug, F in FD['stations'].items():
            f'{_nm}（{F["lines"]}）附近 Tabelog 分數高的餐廳 {len(_main)} 家與甜點咖啡 {len(_sw)} 家，'
            f'含百名店 {len(_hy)} 家；每家寫中文店名、最近車站、預算、公休、多語言菜單與 Tabelog 連結，{_ck} 查。',
            _path, _alp_ld(_faq))
-      + topnav() + crumbs([('首頁', '/'), (_cz, f'/{_city}/'), (f'{_nm}美食', None)])
+      + topnav() + crumbs([('首頁', '/'), (('關西', '/kansai/') if _city == 'kyoto' else (_cz, f'/{_city}/')), (f'{_nm}美食', None)])
       + f'<h1>{_nm}美食：Tabelog 高分與百名店 {_n} 家</h1>'
       + f'<p class="lede">{html.escape(_nm)}（{html.escape(F["lines"])}）附近的餐廳，照 Tabelog 的{_st}站排名由高分往下挑：'
         f'正餐 {len(_main)} 家、甜點與咖啡 {len(_sw)} 家，百名店全部收。店名用 Tabelog 台灣版的中文名，'
@@ -37579,6 +37582,14 @@ SEARCH_SYN = [
     ['鶴橋美食', '鶴橋 美食', '鹤桥美食', '鶴橋站美食', '鶴橋燒肉', '鶴橋 燒肉', '鶴橋 烤肉', '鶴橋 餐廳', '鶴橋 tabelog', '鶴橋 韓國街', 'tsuruhashi food', 'tsuruhashi 美食'],
     ['新世界美食', '新世界 美食', '通天閣美食', '通天閣 美食', '動物園前美食', '動物園前站美食', '新今宮美食', '新世界 串炸', '串炸', '炸串', '串カツ', '新世界 tabelog', 'shinsekai food', 'shinsekai 美食'],
     ['大阪日本橋美食', '日本橋站 大阪', '黑門市場美食', '黑門市場 美食', '黒門市場美食', '黑门市场美食', '大阪日本橋 餐廳', 'nipponbashi food', 'kuromon 美食'],
+    ['京都站美食', '京都站 美食', '京都車站美食', '京都車站 美食', '京都駅 グルメ', '京都站 餐廳', '京都站 拉麵', '京都站 tabelog', '京都站 百名店', '京都塔美食', '八條口美食', 'kyoto station food', 'kyoto station 美食'],
+    ['河原町美食', '河原町 美食', '京都河原町美食', '四條河原町美食', '四条河原町 グルメ', '河原町 餐廳', '河原町 拉麵', '河原町 tabelog', '河原町 百名店', '錦市場美食', '錦市場 美食', 'kawaramachi food', 'kawaramachi 美食'],
+    ['祇園美食', '祇園 美食', '祇園四條美食', '祇園四条 グルメ', '祇园美食', '祇園 餐廳', '祇園 tabelog', '祇園 百名店', '花見小路美食', 'gion food', 'gion 美食'],
+    ['烏丸美食', '烏丸 美食', '四條烏丸美食', '四条烏丸 グルメ', '京都四條美食', '京都 四條站', '烏丸 餐廳', '烏丸 tabelog', 'karasuma food', 'shijo karasuma 美食'],
+    ['京都三條美食', '三條京阪美食', '京都 三條站', '三条京阪 グルメ', '三條大橋美食', '京都三條 餐廳', 'sanjo kyoto food'],
+    ['清水五條美食', '清水五條 美食', '清水五条 グルメ', '清水寺美食', '清水寺 美食', '清水寺附近 餐廳', '五條 美食', 'kiyomizu gojo food', 'kiyomizu 美食'],
+    ['二條美食', '二條 美食', '二条駅 グルメ', '二條城美食', '二條城 美食', '二條城附近 餐廳', 'nijo food', 'nijo 美食'],
+    ['伏見稻荷美食', '伏見稻荷 美食', '伏見稲荷 グルメ', '伏见稻荷美食', '稻荷站美食', '伏見稻荷 餐廳', '伏見稻荷附近 吃什麼', 'fushimi inari food', 'fushimi inari 美食'],
     ['熊本補助', '熊本 補助', '熊本補貼', '熊本住宿補助', '熊本旅遊補助', '熊本應援割', '熊本应援割', '熊本応援割', '熊本復興割', '熊本复兴割', '熊本復興應援割', 'ふっこう応援割', '熊本ふっこう応援割', '九州ふっこう応援割', '九州復興割', '九州應援割', '復興割', '應援割', '应援割', '応援割', '住宿補助', '旅遊補助', '旅行支援', 'ouenwari', 'kumamoto ouenwari'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
     ['屋形船', 'やかたぶね', 'yakatabune', '屋型船', '東京灣遊船', '東京灣晚餐', '隅田川遊船', '隅田川屋形船', '晚餐遊船', '東京遊船晚餐'],
