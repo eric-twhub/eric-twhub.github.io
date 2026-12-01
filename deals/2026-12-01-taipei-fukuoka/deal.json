@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-01-taipei-fukuoka",
- "generated": "2026-12-01 02:58",
+ "generated": "2026-12-01 11:43",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5736,
+  "price": 5733,
   "dep": "2026-12-03",
   "ret": "2026-12-07",
   "dept": "06:45",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$7,994（8 天有紀錄），這張低 28%"
+  "12 月出發的票，每天最便宜的平均要 NT$7,923（8 天有紀錄），這張低 28%"
  ],
- "med": 14201,
- "n_rt": 22,
+ "med": 13846,
+ "n_rt": 26,
  "others": [
   {
    "o": "TPE",
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6398,
+   "price": 6394,
    "dep": "2026-12-28",
    "ret": "2027-01-01",
    "dept": "06:45",
@@ -56,7 +56,7 @@
    "air": "AK",
    "airname": "馬來西亞亞航",
    "cls": "lcc",
-   "price": 6710,
+   "price": 6504,
    "dep": "2026-12-28",
    "ret": "2027-01-07",
    "dept": "12:00",
@@ -66,25 +66,26 @@
    "dur": 310,
    "dur_to": 140,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16800&search_date=30112026&expected_price_uuid=01a22cca-f556-8040-a1dd-e07738e0e15e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6710&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16305&search_date=30112026&expected_price_uuid=01a22ddd-47f3-8040-61fa-5f5601e8cfb0&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6504&marker=775639"
   },
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "AK",
-   "airname": "馬來西亞亞航",
+   "air": "IT",
+   "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6743,
-   "dep": "2026-12-28",
-   "ret": "2027-01-09",
-   "dept": "12:00",
-   "rett": "16:20",
+   "price": 6633,
+   "dep": "2027-01-02",
+   "ret": "2027-01-06",
+   "dept": "06:45",
+   "rett": "10:55",
    "rt": true,
    "tr": 0,
-   "dur": 310,
-   "dur_to": 140,
-   "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE2812FUK09011?t=AK17984592001798471200000140TPEFUK17995116001799518200000170FUKTPE_d0b05fc72c7e95d03a85db910446ee34_16893&search_date=30112026&expected_price_uuid=01a22d61-b41f-8040-a17a-5d2d13bb8ad9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SfY4HMXHUAJSX5Kx5u9-yw&expected_price_source=share&expected_price_currency=twd&expected_price=6743&marker=775639"
+   "dur": 300,
+   "dur_to": 135,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-02&inbound=FUK-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }
