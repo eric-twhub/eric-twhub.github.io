@@ -48,7 +48,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,720（9 天有紀錄），這張低 37%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,894（9 天有紀錄），這張低 39%"
   ],
   "med": 10683,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -60,7 +60,7 @@
    "days": 13
   },
   "mbase": {
-   "avg": 4720,
+   "avg": 4894,
    "days": 9,
    "month": 12
   },
@@ -143,13 +143,47 @@
   "n": 2
  },
  {
+  "slug": "2026-12-01-taipei-fukuoka",
+  "title": "台北飛福岡 NT$5,733 來回含稅｜台灣虎航 12/03 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 5733,
+  "air": "台灣虎航",
+  "dep": "2026-12-03",
+  "ret": "2026-12-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000",
+   "12 月出發的票，每天最便宜的平均要 NT$7,836（8 天有紀錄），這張低 27%"
+  ],
+  "med": 13846,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-03&inbound=FUK-TPE&returnDate=2026-12-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 6133,
+   "hi": 8899,
+   "days": 10
+  },
+  "mbase": {
+   "avg": 7836,
+   "days": 8,
+   "month": 12
+  },
+  "rank": 1,
+  "n": 26
+ },
+ {
   "slug": "2026-12-01-taichung-nagoya",
-  "title": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發",
+  "title": "台中飛名古屋 NT$5,791 來回含稅｜台灣虎航 12/07 出發",
   "o": "台中",
   "c": "名古屋",
   "_oiata": "RMQ",
   "_diata": "NGO",
-  "price": 5491,
+  "price": 5791,
   "air": "台灣虎航",
   "dep": "2026-12-07",
   "ret": "2026-12-09",
@@ -166,40 +200,6 @@
   "mbase": null,
   "rank": 1,
   "n": 4
- },
- {
-  "slug": "2026-12-01-taipei-fukuoka",
-  "title": "台北飛福岡 NT$5,733 來回含稅｜台灣虎航 12/03 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 5733,
-  "air": "台灣虎航",
-  "dep": "2026-12-03",
-  "ret": "2026-12-07",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,923（8 天有紀錄），這張低 28%"
-  ],
-  "med": 13846,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-03&inbound=FUK-TPE&returnDate=2026-12-07&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 6133,
-   "hi": 9245,
-   "days": 10
-  },
-  "mbase": {
-   "avg": 7923,
-   "days": 8,
-   "month": 12
-  },
-  "rank": 1,
-  "n": 26
  },
  {
   "slug": "2026-12-01-taipei-okayama",
