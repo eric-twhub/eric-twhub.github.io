@@ -1,39 +1,5 @@
 [
  {
-  "slug": "2026-12-01-taichung-okinawa",
-  "title": "台中飛沖繩 NT$2,933 來回含稅｜台灣虎航 12/21 出發",
-  "o": "台中",
-  "c": "沖繩",
-  "_oiata": "RMQ",
-  "_diata": "OKA",
-  "price": 2933,
-  "air": "台灣虎航",
-  "dep": "2026-12-21",
-  "ret": "2026-12-24",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,996（30 天有紀錄），這張低 63%"
-  ],
-  "med": 8919,
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
-  "hotelcity": "那霸",
-  "cslug": "okinawa",
-  "usual": {
-   "lo": 4348,
-   "hi": 9294,
-   "days": 41
-  },
-  "mbase": {
-   "avg": 7996,
-   "days": 30,
-   "month": 12
-  },
-  "rank": 1,
-  "n": 113
- },
- {
   "slug": "2026-12-01-taipei-okinawa",
   "title": "台北飛沖繩 NT$2,990 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
@@ -48,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,720（9 天有紀錄），這張低 37%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,838（9 天有紀錄），這張低 38%"
   ],
   "med": 10683,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -60,12 +26,46 @@
    "days": 13
   },
   "mbase": {
-   "avg": 4720,
+   "avg": 4838,
    "days": 9,
    "month": 12
   },
   "rank": 1,
   "n": 34
+ },
+ {
+  "slug": "2026-12-01-taichung-okinawa",
+  "title": "台中飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/14 出發",
+  "o": "台中",
+  "c": "沖繩",
+  "_oiata": "RMQ",
+  "_diata": "OKA",
+  "price": 3390,
+  "air": "台灣虎航",
+  "dep": "2026-12-14",
+  "ret": "2026-12-17",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000",
+   "12 月出發的票，每天最便宜的平均要 NT$8,029（30 天有紀錄），這張低 58%"
+  ],
+  "med": 8914,
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
+  "hotelcity": "那霸",
+  "cslug": "okinawa",
+  "usual": {
+   "lo": 3848,
+   "hi": 9294,
+   "days": 41
+  },
+  "mbase": {
+   "avg": 8029,
+   "days": 30,
+   "month": 12
+  },
+  "rank": 1,
+  "n": 113
  },
  {
   "slug": "2026-12-01-kaohsiung-okinawa",
@@ -118,31 +118,6 @@
   "n": 6
  },
  {
-  "slug": "2026-12-01-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,251 來回含稅｜台灣虎航 12/14 出發",
-  "o": "台北",
-  "c": "宮崎",
-  "_oiata": "TPE",
-  "_diata": "KMI",
-  "price": 5251,
-  "air": "台灣虎航",
-  "dep": "2026-12-14",
-  "ret": "2026-12-21",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000"
-  ],
-  "med": 11417,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
-  "hotelcity": "宮崎",
-  "cslug": "miyazaki",
-  "usual": null,
-  "mbase": null,
-  "rank": 1,
-  "n": 2
- },
- {
   "slug": "2026-12-01-taipei-fukuoka",
   "title": "台北飛福岡 NT$5,275 來回含稅｜台灣虎航 12/03 出發",
   "o": "台北",
@@ -157,9 +132,9 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$7,721（8 天有紀錄），這張低 32%"
+   "12 月出發的票，每天最便宜的平均要 NT$7,922（8 天有紀錄），這張低 33%"
   ],
-  "med": 13846,
+  "med": 14596,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-03&inbound=FUK-TPE&returnDate=2026-12-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
@@ -169,12 +144,37 @@
    "days": 10
   },
   "mbase": {
-   "avg": 7721,
+   "avg": 7922,
    "days": 8,
    "month": 12
   },
   "rank": 1,
   "n": 26
+ },
+ {
+  "slug": "2026-12-01-taipei-miyazaki",
+  "title": "台北飛宮崎 NT$5,451 來回含稅｜台灣虎航 12/14 出發",
+  "o": "台北",
+  "c": "宮崎",
+  "_oiata": "TPE",
+  "_diata": "KMI",
+  "price": 5451,
+  "air": "台灣虎航",
+  "dep": "2026-12-14",
+  "ret": "2026-12-21",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 11517,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
+  "hotelcity": "宮崎",
+  "cslug": "miyazaki",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 2
  },
  {
   "slug": "2026-12-01-taichung-nagoya",
@@ -192,7 +192,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 8184,
+  "med": 8016,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-NGO&departureDate=2026-12-07&inbound=NGO-RMQ&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "名古屋",
   "cslug": "nagoya",
@@ -203,26 +203,26 @@
  },
  {
   "slug": "2026-12-01-taipei-okayama",
-  "title": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發",
+  "title": "台北飛岡山 NT$6,591 來回含稅｜台灣虎航 12/08 出發",
   "o": "台北",
   "c": "岡山",
   "_oiata": "TPE",
   "_diata": "OKJ",
-  "price": 6133,
+  "price": 6591,
   "air": "台灣虎航",
-  "dep": "2026-12-17",
-  "ret": "2027-01-06",
+  "dep": "2026-12-08",
+  "ret": "2026-12-12",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$6,249–NT$8,133，這張是近期 16 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$6,633–NT$8,133，這張是近期 16 筆紀錄中第 1 低"
   ],
-  "med": 12674,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-17&inbound=OKJ-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+  "med": 12672,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-08&inbound=OKJ-TPE&returnDate=2026-12-12&type=return&adult=1&language=zh-TW",
   "hotelcity": "岡山",
   "cslug": "okayama",
   "usual": {
-   "lo": 6249,
+   "lo": 6633,
    "hi": 8133,
    "days": 8
   },
