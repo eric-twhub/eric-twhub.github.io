@@ -155,22 +155,38 @@
    {
     "id": 565010,
     "name": "EBIKEN 監製道頓堀夜間舞台秀",
-    "area": "大阪道頓堀"
+    "area": "大阪道頓堀",
+    "en": {
+     "name": "EBIKEN stage show, evenings only",
+     "area": "Dotonbori, Osaka"
+    }
    },
    {
     "id": 589488,
     "name": "筋肉愛 Muscle Entertainment Bar",
-    "area": "大阪"
+    "area": "大阪",
+    "en": {
+     "name": "Muscle Entertainment Bar",
+     "area": "Shinsaibashi, Osaka"
+    }
    },
    {
     "id": 618899,
     "name": "大阪肌肉女酒吧 80 分鐘",
-    "area": "大阪"
+    "area": "大阪",
+    "en": {
+     "name": "Muscle girl bar, 80 minutes",
+     "area": "Osaka"
+    }
    },
    {
     "id": 528866,
     "name": "大阪在地夜生活 2 小時雙店探訪",
-    "area": "大阪"
+    "area": "大阪",
+    "en": {
+     "name": "Osaka nightlife: 2-hour, two-bar local tour",
+     "area": "Osaka"
+    }
    }
   ]
  },
@@ -373,6 +389,10 @@
     "why": "The building homepage has only published up to December so far."
    }
   ],
-  "_of": "15aa5ef5"
+  "_of": "15aa5ef5",
+  "similar": {
+   "title": "Other shows in Osaka you can book ahead",
+   "sub": "Splash can't be booked on any platform. If you'd rather book in advance, these are similar shows and bars in Osaka."
+  }
  }
 }

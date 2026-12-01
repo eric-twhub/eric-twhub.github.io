@@ -627,7 +627,7 @@ def ticket_cards(items, slug):
         + '</s></a>'
         for it in items)
 
-def adbox_tickets(items, slug, title, sub, note=''):
+def adbox_tickets(items, slug, title, sub, note='', en=False):
     """把指定的票券包成廣告版位的樣子。
 
     這些連結本來就有分潤，只是先前長得像內文卡片。讀者分不出哪些是
@@ -651,17 +651,32 @@ def adbox_tickets(items, slug, title, sub, note=''):
                      f'<u><i>{html.escape(b)}</i></u>')
                   + '</a>')
     one = ' one' if len(items) == 1 else ''
-    return ('<aside class="adbox">'
-            '<div class="adhd"><i>廣告</i>'
-            f'<span>以下為合作平台的推廣連結，點了會離開本站前往 '
-            f'{html.escape("、".join(brands))}。</span></div>'
-            f'<div class="adbd"><div class="adt">{html.escape(title)}</div>'
+    hd = (f'<div class="adhd"><i>Ad</i><span>Partner links: these take you to {html.escape(", ".join(brands))}, '
+          'and this site may earn a commission if you book.</span></div>' if en else
+          '<div class="adhd"><i>廣告</i>'
+          f'<span>以下為合作平台的推廣連結，點了會離開本站前往 '
+          f'{html.escape("、".join(brands))}。</span></div>')
+    return ('<aside class="adbox">' + hd
+            + f'<div class="adbd"><div class="adt">{html.escape(title)}</div>'
             f'<div class="ads">{html.escape(sub)}</div>'
             f'<div class="adpl{one}">{cells}</div></div>'
             + (f'<p class="adfp">{html.escape(note)}</p>' if note else '')
             + '</aside>')
 
 _KK1 = None
+
+
+def _kk_en(items, where, todo):
+    """把 json 裡的 KKday 商品轉成英文版位用的格式。沒有 en 名稱的商品不放，列進待更新。"""
+    out = []
+    for it in items or []:
+        e = it.get('en') or {}
+        if not e.get('name'):
+            todo.append(f'{where} KKday 商品 {it["id"]} 沒有英文名稱')
+            continue
+        out.append({'provider': 'kkday', 'id': it['id'], 'url': f'https://www.kkday.com/en/product/{it["id"]}',
+                    'name': e['name'], 'area': e.get('area', ''), 'note': ''})
+    return out
 
 
 def venue_extras(V, slug, who=None):
@@ -2573,9 +2588,13 @@ def en_topnav(zh_url):
             f'<details class="burger"><summary>☰ Menu</summary><div class="dd">{links}</div></details>'
             '</nav><!--/nh-->')
 
-def en_foot():
+def en_foot(aff=False):
+    # aff：頁面有 KKday 版位（adbox_tickets(en=True)）時要揭露分潤
+    a = ('Prices on this page are in Japanese yen, as listed by each official source. Boxes marked Ad link to KKday; '
+         "if you book through them, this site may earn a commission at no extra cost to you." if aff else
+         'Prices are in Japanese yen, as listed by each official source. This page has no affiliate links and no ads.')
     return f'''<p class="note">
-Prices are in Japanese yen, as listed by each official source. This page has no affiliate links and no ads.<br>
+{a}<br>
 Last updated <!--lm-->{NOWS}<!--/lm-->
 </p></div>{SF_JS}{NAV_JS}{TBL_JS}{LB_JS}</body></html>'''
 
@@ -16721,6 +16740,14 @@ if os.path.exists('splash.json'):
                               'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
                                              for q, a in _spe_faq]}, ensure_ascii=False)
         _spe_fee = ''.join(f'<tr><td class="nm"><b>{_e(a)}</b></td><td>{_e(b)}</td></tr>' for a, b in SE['fee_items'])
+        _spe_todo = []
+        _spe_kk = _kk_en((SP.get('similar') or {}).get('items'), 'Splash', _spe_todo)
+        _spe_sim = SE.get('similar') or {}
+        _spe_ad = (adbox_tickets(_spe_kk, 'en_osaka/splash', _spe_sim['title'], _spe_sim['sub'],
+                                 'Prices and availability as shown on KKday; this page doesn\'t list prices.', en=True)
+                   if _spe_kk and _spe_sim.get('title') else '')
+        for _t in _spe_todo:
+            print(f'   ⚠ 英文版待更新：{_t}，英文頁先不放這一項')
         write('en/osaka/splash/index.html',
           en_head(SE['title'], SE['desc'], '/osaka/splash/', '<script type="application/ld+json">' + _spe_ld + '</script>')
           + en_topnav('/osaka/splash/')
@@ -16752,6 +16779,7 @@ if os.path.exists('splash.json'):
           + '<h2>House rules</h2>'
           + '<div class="tldr"><ul>' + ''.join(f'<li>{_e(r)}.</li>' for r in SE['rules']) + '</ul></div>'
           + _spe_voice
+          + _spe_ad
           + '<h2>Address and getting there</h2><div class="tldr"><ul>'
             f'<li><b>Address.</b> {_e(SE["addr"])}. In Japanese, to show a taxi driver: <span lang="ja">{_e(SP["addr"])}</span>. '
             'Other floors of the building are different businesses; Splash is in the basement. '
@@ -16771,7 +16799,7 @@ if os.path.exists('splash.json'):
           + f'<p class="disc">Based on the Splash official site and the building\'s opening calendar, checked {SP["checked"]}. '
             'Prices, opening days and rules can change at any time, so check the official site before you go. '
             'This page is an independent summary of public information and has no connection with the venue.</p>'
-          + en_foot())
+          + en_foot(bool(_spe_ad)))
         pages.append(('/en/osaka/splash/', 0.6))
 
 # ---------- 大阪北新地 Burlesque 大阪（バーレスク大阪） ----------
@@ -34478,7 +34506,8 @@ if os.path.exists('nightlife.json'):
         pages.append((f'/{_k}/nightlife/', 0.6))
 
         # ---- 英文版：同一組 _nd（觀景台）、_shows（已經用 _nl_ok 篩過）、_season ----
-        # 不放：KKday 夜間行程（中文、台幣）。尺度較大的秀場只連有英文版的頁面，其他標明是中文頁。
+        # KKday 夜間行程換英文商品頁（kkday.com/en/，聯盟網方案地區是 International、2026-12-01 查）。
+        # 尺度較大的秀場只連有英文版的頁面，其他標明是中文頁。
         CE = C.get('en')
         if CE:
             _w = f'{_k} 夜生活'
@@ -34529,6 +34558,10 @@ if os.path.exists('nightlife.json'):
             _safeE = [(s_, _nl_en(s_, _w + ' 安全')) for s_ in C['safety']]
             _tranE = [(t, _nl_en(t, _w + ' 末班車')) for t in C['transit']]
             _shows_html = _nl_items_en(_shows, _w)
+            _kkE = _kk_en(C.get('kkday'), _w, _nl_en_todo)
+            _adE = (adbox_tickets(_kkE, f'en_night_{_k}', f'Night tours you can book ahead in {CE["name"]}',
+                                  'Book online before you go', "Prices and availability as shown on KKday; this page doesn't list prices.", en=True)
+                    if _kkE else '')
             write(f'en/{_path}index.html',
               en_head(CE['title'], CE['desc'], f'/{_path}', '<script type="application/ld+json">' + _ldE + '</script>')
               + en_topnav(f'/{_path}')
@@ -34546,6 +34579,7 @@ if os.path.exists('nightlife.json'):
               + f'<p class="lede">{html.escape(CE["food_lede"])}</p>' + _nl_items_en(C['food'], _w)
               + ('<h2>Shows and evening events</h2>' + f'<p class="lede">{html.escape(CE["shows_lede"])}</p>' + _shows_html if _shows_html else '')
               + _ndE_html
+              + _adE
               + ('<h2>Racier show bars</h2>'
                  '<p class="lede">The shows at these places are more risqué, and no one under 20 is admitted. '
                  'Each page covers the prices and opening days listed on the official site.</p>'
@@ -34565,7 +34599,7 @@ if os.path.exists('nightlife.json'):
               + f'<p class="disc">Areas, food streets and shows are based on local tourism bureaus, city governments and official venue sites, checked on {NL["checked"]}. '
                 'Opening hours are mostly set by each shop, so check the official site again before you go. '
                 'Seasonal events drop off this page automatically once they end.</p>'
-              + en_foot())
+              + en_foot(bool(_adE)))
             pages.append((f'/en/{_k}/nightlife/', 0.6))
     print(f'   夜生活頁：{len(_nl_all)} 個城市（英文版 {sum(1 for c in _nl_all if c.get("en"))} 個）')
     for _t in dict.fromkeys(_nl_en_todo):

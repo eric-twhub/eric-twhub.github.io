@@ -215,22 +215,38 @@
     {
      "id": "173350",
      "name": "道頓堀河川遊船船票",
-     "area": "道頓堀"
+     "area": "道頓堀",
+     "en": {
+      "name": "Tonbori River Cruise ticket",
+      "area": "Dotonbori"
+     }
     },
     {
      "id": "285067",
      "name": "道頓堀固力果招牌遊船 20 分鐘",
-     "area": "道頓堀"
+     "area": "道頓堀",
+     "en": {
+      "name": "Glico sign river cruise, 20 minutes",
+      "area": "Dotonbori"
+     }
     },
     {
      "id": "565010",
      "name": "道頓堀夜晚限定 EBIKEN 監製舞台秀",
-     "area": "道頓堀"
+     "area": "道頓堀",
+     "en": {
+      "name": "EBIKEN stage show, evenings only",
+      "area": "Dotonbori"
+     }
     },
     {
      "id": "617167",
      "name": "難波夜遊酒吧之旅",
-     "area": "難波"
+     "area": "難波",
+     "en": {
+      "name": "Namba bar-hopping night tour",
+      "area": "Namba"
+     }
     }
    ],
    "safety": [
@@ -646,22 +662,38 @@
     {
      "id": "11877",
      "name": "京都夜遊：舞妓表演與東山夜景",
-     "area": "祇園・東山"
+     "area": "祇園・東山",
+     "en": {
+      "name": "Kyoto night tour: maiko performance and Higashiyama night view",
+      "area": "Gion / Higashiyama"
+     }
     },
     {
      "id": "550049",
      "name": "祇園夜間漫步 3 小時（當地導遊）",
-     "area": "祇園"
+     "area": "祇園",
+     "en": {
+      "name": "Gion night walk with a local guide, 3 hours",
+      "area": "Gion"
+     }
     },
     {
      "id": "616297",
      "name": "京都酒吧夜遊",
-     "area": "京都市區"
+     "area": "京都市區",
+     "en": {
+      "name": "Kyoto bar-hopping night tour",
+      "area": "Central Kyoto"
+     }
     },
     {
      "id": "929734",
      "name": "梅酒手作體驗與居酒屋之旅",
-     "area": "京都市區"
+     "area": "京都市區",
+     "en": {
+      "name": "Umeshu-making class and izakaya tour",
+      "area": "Central Kyoto"
+     }
     }
    ],
    "safety": [
@@ -974,12 +1006,20 @@
     {
      "id": "579515",
      "name": "榮 KAWAII 娛樂體驗（偶像秀與舞台攝影）",
-     "area": "榮"
+     "area": "榮",
+     "en": {
+      "name": "KAWAII entertainment in Sakae: idol show and stage photos",
+      "area": "Sakae"
+     }
     },
     {
      "id": "136843",
      "name": "清洲城夜間方案與武士盔甲體驗",
-     "area": "名古屋出發"
+     "area": "名古屋出發",
+     "en": {
+      "name": "Kiyosu Castle evening plan with samurai armor experience",
+      "area": "From Nagoya"
+     }
     }
    ],
    "safety": [
@@ -1274,12 +1314,20 @@
     {
      "id": "183220",
      "name": "福岡屋台街美食之旅",
-     "area": "博多"
+     "area": "博多",
+     "en": {
+      "name": "Fukuoka yatai food stall tour",
+      "area": "Hakata"
+     }
     },
     {
      "id": "771545",
      "name": "福岡露天觀光巴士（含夜景路線）",
-     "area": "天神"
+     "area": "天神",
+     "en": {
+      "name": "Fukuoka open-top sightseeing bus, including the night view route",
+      "area": "Tenjin"
+     }
     }
    ],
    "safety": [
@@ -1544,7 +1592,11 @@
     {
      "id": "616166",
      "name": "札幌酒吧美食之旅",
-     "area": "札幌"
+     "area": "札幌",
+     "en": {
+      "name": "Sapporo bar-hopping food tour",
+      "area": "Sapporo"
+     }
     }
    ],
    "safety": [
@@ -1868,17 +1920,29 @@
     {
      "id": "618763",
      "name": "那霸酒吧之旅",
-     "area": "那霸"
+     "area": "那霸",
+     "en": {
+      "name": "Naha bar-hopping tour",
+      "area": "Naha"
+     }
     },
     {
      "id": "576742",
      "name": "屋形船日落與夜景包船",
-     "area": "中頭郡"
+     "area": "中頭郡",
+     "en": {
+      "name": "Private yakatabune cruise at sunset and after dark",
+      "area": "Nakagami District"
+     }
     },
     {
      "id": "550612",
      "name": "北谷包船星空夜遊（美國村夜景）",
-     "area": "北谷"
+     "area": "北谷",
+     "en": {
+      "name": "Private starry-night cruise off Chatan (American Village night view)",
+      "area": "Chatan"
+     }
     }
    ],
    "safety": [
