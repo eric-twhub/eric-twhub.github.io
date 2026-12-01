@@ -361,7 +361,15 @@
      "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html"
     ]
    },
-   "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級",
+   "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級。持 CUBE JCB 卡的人 12/31 前切「JCB冬日遊」是 3.5%（限 Apple Pay 綁 JCB 那張儲值）",
+   "_from": [
+    {
+     "date": "2027-01-01",
+     "set": {
+      "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級"
+     }
+    }
+   ],
    "other_perks": [
     {
      "what": "JCB冬日遊：日本實體消費 3.5%（只限 CUBE JCB 卡）",
