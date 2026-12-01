@@ -332,8 +332,8 @@
   {
    "slug": "tokyo-63angel",
    "url": "/tokyo/63angel/",
-   "h1": "63 ANGEL 訂位前要知道的幾件事",
-   "title": "63 ANGEL 訂位攻略：座位方案、加購與取消規定"
+   "h1": "63 ANGEL（原 Burlesque Tokyo）訂位前要知道的幾件事",
+   "title": "63 ANGEL（原 Burlesque Tokyo）訂位攻略：座位方案、加購與取消規定"
   },
   {
    "slug": "tokyo-63angel-talents",
@@ -360,6 +360,12 @@
    "title": "大阪 Splash 秀酒吧：入場 ¥12,000 包含什麼、哪天有開、怎麼去"
   },
   {
+   "slug": "en-osaka-splash",
+   "url": "/en/osaka/splash/",
+   "h1": "Splash Show Bar in Sakuragawa, Osaka: What to Know Before You Go",
+   "title": "Splash Osaka Show Bar (Sakuragawa): ¥12,000 Entry, Opening Days, Rules and Access"
+  },
+  {
    "slug": "osaka-burlesque",
    "url": "/osaka/burlesque/",
    "h1": "北新地 Burlesque 大阪，訂位前要知道的幾件事",
@@ -376,6 +382,12 @@
    "url": "/tokyo/rockza/",
    "h1": "淺草ロック座（淺草搖滾座），去之前要知道的幾件事",
    "title": "淺草ロック座（淺草搖滾座）票價、一天四場時間、入場規定與去過的人怎麼說"
+  },
+  {
+   "slug": "osaka-toyo-show",
+   "url": "/osaka/toyo-show/",
+   "h1": "大阪東洋ショー劇場（東洋秀劇場），去之前要知道的幾件事",
+   "title": "大阪東洋ショー劇場（東洋秀劇場）票價、一天四場時間、拍照規則與去過的人怎麼說"
   },
   {
    "slug": "tokyo-samurai-restaurant",
@@ -446,8 +458,8 @@
   {
    "slug": "deals-2026-12-01-kaohsiung-okinawa",
    "url": "/deals/2026-12-01-kaohsiung-okinawa/",
-   "h1": "高雄飛沖繩 NT$2,990 來回含稅｜台灣虎航 01/05 出發",
-   "title": "高雄飛沖繩 NT$2,990 來回含稅｜台灣虎航 01/05 出發"
+   "h1": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發",
+   "title": "高雄飛沖繩 NT$3,390 來回含稅｜台灣虎航 12/29 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-ishigaki",
@@ -456,10 +468,10 @@
    "title": "台北飛石垣島 NT$3,408 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-01-taipei-miyazaki",
-   "url": "/deals/2026-12-01-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$4,924 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$4,924 來回含稅｜台灣虎航 12/14 出發"
+   "slug": "deals-2026-12-01-taipei-fukuoka",
+   "url": "/deals/2026-12-01-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,275 來回含稅｜台灣虎航 12/03 出發",
+   "title": "台北飛福岡 NT$5,275 來回含稅｜台灣虎航 12/03 出發"
   },
   {
    "slug": "deals-2026-12-01-taichung-nagoya",
@@ -468,16 +480,22 @@
    "title": "台中飛名古屋 NT$5,491 來回含稅｜台灣虎航 12/07 出發"
   },
   {
-   "slug": "deals-2026-12-01-taipei-fukuoka",
-   "url": "/deals/2026-12-01-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,733 來回含稅｜台灣虎航 12/03 出發",
-   "title": "台北飛福岡 NT$5,733 來回含稅｜台灣虎航 12/03 出發"
+   "slug": "deals-2026-12-01-taipei-miyazaki",
+   "url": "/deals/2026-12-01-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,800 來回含稅｜台灣虎航 12/14 出發"
+  },
+  {
+   "slug": "deals-2026-12-01-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-01-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$5,849 來回含稅｜台灣虎航 12/30 出發"
   },
   {
    "slug": "deals-2026-12-01-taipei-okayama",
    "url": "/deals/2026-12-01-taipei-okayama/",
-   "h1": "台北飛岡山 NT$6,633 來回含稅｜台灣虎航 12/17 出發",
-   "title": "台北飛岡山 NT$6,633 來回含稅｜台灣虎航 12/17 出發"
+   "h1": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發",
+   "title": "台北飛岡山 NT$6,133 來回含稅｜台灣虎航 12/17 出發"
   },
   {
    "slug": "deals-2026-12-01-transfer-tokyo-sendai",
@@ -494,8 +512,8 @@
   {
    "slug": "deals-2026-12-01-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-01-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,278",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,278"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,736",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,736"
   },
   {
    "slug": "apple-japan-price",
@@ -1428,10 +1446,22 @@
    "title": "大阪夜生活推薦：道頓堀、裏難波、新世界晚上去哪，夜景、表演與末班車"
   },
   {
+   "slug": "en-osaka-nightlife",
+   "url": "/en/osaka/nightlife/",
+   "h1": "Osaka at Night: Where to Go, Eat Late, Catch a Show and See the City Lights",
+   "title": "Osaka Nightlife Guide: Dotonbori, Ura-Namba and Shinsekai After Dark, Shows, Night Views and Last Trains"
+  },
+  {
    "slug": "kyoto-nightlife",
    "url": "/kyoto/nightlife/",
    "h1": "京都有夜生活嗎？晚上去哪一區、看什麼表演",
    "title": "京都夜生活推薦：京都有夜生活嗎？祇園、先斗町、木屋町晚上去哪與夜間參拜"
+  },
+  {
+   "slug": "en-kyoto-nightlife",
+   "url": "/en/kyoto/nightlife/",
+   "h1": "Does Kyoto Have Nightlife? Where to Go and What to See After Dark",
+   "title": "Kyoto Nightlife Guide: Is There Nightlife in Kyoto? Gion, Pontocho, Kiyamachi and Evening Temple Visits"
   },
   {
    "slug": "nagoya-nightlife",
@@ -1440,10 +1470,22 @@
    "title": "名古屋夜生活推薦：名古屋有夜生活嗎？榮、名站、金山晚上去哪與夜景"
   },
   {
+   "slug": "en-nagoya-nightlife",
+   "url": "/en/nagoya/nightlife/",
+   "h1": "Does Nagoya Have Nightlife? Where to Go and Where to Drink",
+   "title": "Nagoya Nightlife Guide: Is There Nightlife in Nagoya? Sakae, Meieki, Kanayama and Night Views"
+  },
+  {
    "slug": "fukuoka-nightlife",
    "url": "/fukuoka/nightlife/",
    "h1": "福岡晚上去哪：中洲、天神、屋台與夜間遊船",
    "title": "福岡夜生活推薦：中洲、天神、長濱屋台晚上去哪，屋台規則、遊船與夜景巴士"
+  },
+  {
+   "slug": "en-fukuoka-nightlife",
+   "url": "/en/fukuoka/nightlife/",
+   "h1": "Fukuoka at Night: Nakasu, Tenjin, Yatai Food Stalls and River Cruises",
+   "title": "Fukuoka Nightlife Guide: Nakasu, Tenjin and Nagahama Yatai Stalls, Yatai Rules, River Cruise and Night Bus"
   },
   {
    "slug": "sapporo-nightlife",
@@ -1452,10 +1494,22 @@
    "title": "札幌夜生活推薦：薄野、狸小路晚上去哪，拉麵橫丁、夜景與白色燈樹節"
   },
   {
+   "slug": "en-sapporo-nightlife",
+   "url": "/en/sapporo/nightlife/",
+   "h1": "Sapporo at Night: Susukino, Tanukikoji, Ramen Alley and Night Views",
+   "title": "Sapporo Nightlife Guide: Susukino and Tanukikoji After Dark, Ramen Yokocho, Night Views and the White Illumination"
+  },
+  {
    "slug": "okinawa-nightlife",
    "url": "/okinawa/nightlife/",
    "h1": "沖繩晚上去哪：國際通、榮町市場、民謠酒場與琉球舞踊",
    "title": "沖繩夜生活推薦：那霸國際通、榮町市場、美國村晚上去哪，民謠酒場與琉球舞踊"
+  },
+  {
+   "slug": "en-okinawa-nightlife",
+   "url": "/en/okinawa/nightlife/",
+   "h1": "Okinawa at Night: Kokusai-dori, Sakaemachi Market, Folk Music Bars and Ryukyuan Dance",
+   "title": "Okinawa Nightlife Guide: Naha's Kokusai-dori, Sakaemachi Market, American Village, Folk Music Bars and Ryukyuan Dance"
   },
   {
    "slug": "japan-kabuki",
@@ -1648,6 +1702,66 @@
    "url": "/osaka/nipponbashi-food/",
    "h1": "日本橋站（大阪）美食：Tabelog 高分與百名店 58 家",
    "title": "日本橋站（大阪）美食 58 家：Tabelog 高分與百名店（黑門市場周邊），立飲、日本料理、壽司、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kyoto-station-food",
+   "url": "/kyoto/kyoto-station-food/",
+   "h1": "京都站美食：Tabelog 高分與百名店 40 家",
+   "title": "京都站美食 40 家：Tabelog 高分與百名店，日本料理、拉麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kawaramachi-food",
+   "url": "/kyoto/kawaramachi-food/",
+   "h1": "京都河原町站美食：Tabelog 高分與百名店 74 家",
+   "title": "京都河原町站美食 74 家：Tabelog 高分與百名店（四條河原町、錦市場一帶），日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-gion-shijo-food",
+   "url": "/kyoto/gion-shijo-food/",
+   "h1": "祇園四條站美食：Tabelog 高分與百名店 73 家",
+   "title": "祇園四條站美食 73 家：Tabelog 高分與百名店（祇園、先斗町一帶），日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-shijo-food",
+   "url": "/kyoto/shijo-food/",
+   "h1": "四條・烏丸站美食：Tabelog 高分與百名店 70 家",
+   "title": "四條・烏丸站美食 70 家：Tabelog 高分與百名店，日本料理、拉麵、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-sanjo-food",
+   "url": "/kyoto/sanjo-food/",
+   "h1": "三條站（京都）美食：Tabelog 高分與百名店 75 家",
+   "title": "三條站（京都）美食 75 家：Tabelog 高分與百名店，日本料理、酒吧、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-kiyomizu-gojo-food",
+   "url": "/kyoto/kiyomizu-gojo-food/",
+   "h1": "清水五條站美食：Tabelog 高分與百名店 48 家",
+   "title": "清水五條站美食 48 家：Tabelog 高分與百名店（往清水寺方向），日本料理、居酒屋、酒吧、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-nijo-food",
+   "url": "/kyoto/nijo-food/",
+   "h1": "二條站美食：Tabelog 高分與百名店 40 家",
+   "title": "二條站美食 40 家：Tabelog 高分與百名店（二條城一帶），拉麵、義大利料理、居酒屋、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-fushimi-inari-food",
+   "url": "/kyoto/fushimi-inari-food/",
+   "h1": "伏見稻荷・稻荷站美食：Tabelog 高分與百名店 40 家",
+   "title": "伏見稻荷・稻荷站美食 40 家：Tabelog 高分與百名店（伏見稻荷大社），拉麵、中餐、麵類、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-demachiyanagi-food",
+   "url": "/kyoto/demachiyanagi-food/",
+   "h1": "出町柳站美食：Tabelog 高分與百名店 40 家",
+   "title": "出町柳站美食 40 家：Tabelog 高分與百名店（下鴨神社一帶），日本料理、中餐、義大利料理、甜點與附近住宿"
+  },
+  {
+   "slug": "kyoto-arashiyama-food",
+   "url": "/kyoto/arashiyama-food/",
+   "h1": "嵐山站美食：Tabelog 高分與百名店 40 家",
+   "title": "嵐山站美食 40 家：Tabelog 高分與百名店（渡月橋一帶），日本料理、豆腐料理、鰻魚、甜點與附近住宿"
   },
   {
    "slug": "japan-disney-dpa",

@@ -297,6 +297,23 @@ def _agoda_cid(city):
         return None
     return (p.get('city_ids') or {}).get(city)
 
+def agoda_url(city):
+    cid = _agoda_cid(city)
+    return P['hotel2']['template'].replace('{cid}', str(cid)) if cid else ''
+
+def agoda_alt(city, name=''):
+    """Trip.com 住宿按鈕下面的 Agoda 比價連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」）。
+
+    同一個城市給兩個平台，讀者可以比完價再訂。沒有 Agoda 城市 ID 的城市回空字串。
+    樣式寫在 style 上，不動全站 CSS（改全站 CSS 會讓三百多頁的 lastmod 一起變）。"""
+    u = agoda_url(city)
+    if not u:
+        return ''
+    nm = name or city
+    return (f'<a class="cta2" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}" '
+            'style="display:block;margin:-4px 0 16px;text-align:right;font-size:.86rem;font-weight:700">'
+            f'也到 Agoda 比一下{html.escape(nm)}的住宿 →</a>')
+
 def plink(kind,city='',**kw):
     p=P[kind]; t=p.get('template','')
     # Klook 的 template 是外層轉址，目標網址要整條編碼塞進 k_site，
@@ -2142,7 +2159,7 @@ _AD_MAP = [
     ('tokyo/ginkgo', 'activity2'),
     ('tokyo/63angel', 'activity2'), ('tokyo/superspark', 'activity2'),
     ('okinawa/churasun6', 'activity2'), ('tokyo/worth-flying-for', 'activity2'),
-    ('sapporo/jolijo', 'activity2'), ('osaka/splash', 'activity2'), ('osaka/burlesque', 'activity2'), ('nagoya/burlesque', 'activity2'), ('tokyo/rockza', 'activity2'), ('tokyo/samurai-restaurant', 'activity2'),
+    ('sapporo/jolijo', 'activity2'), ('osaka/splash', 'activity2'), ('osaka/burlesque', 'activity2'), ('nagoya/burlesque', 'activity2'), ('tokyo/rockza', 'activity2'), ('osaka/toyo-show', 'activity2'), ('tokyo/samurai-restaurant', 'activity2'),
     ('tokyo/street-fashion', 'activity2'), ('tokyo/hostel', 'transfer'),
     ('tokyo/budget-hotel', 'transfer'),
     ('japan-worth-buying', 'esim'),
@@ -2863,7 +2880,8 @@ def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
             f'rel="{_rel(_h)}">'
             f'<span class="ci">{p["icon"]}</span>'
             f'<span class="ct"><b>{html.escape(headline)}</b><s>{html.escape(sub)}</s></span>'
-            f'<span class="ca">→</span></a>')
+            f'<span class="ca">→</span></a>'
+            + (agoda_alt(hotel_city, city_name) if kind == 'hotel' and 'trip.com' in _h else ''))
 
 def partner_links(city_name, hotel_city, slug=None):
     """保留給尚未改為情境式配置的頁面（航線頁、deal 貼文），至多兩個連結。"""
@@ -3200,7 +3218,7 @@ _AD_ROTATE = ['esim', 'activity2', 'transfer', 'car', 'transport']
 # 所以這幾頁連腳本都不載（代價：Travelpayouts 的 Content analytics 看不到這幾頁）。
 # eSIM 版位是 Klook，輪到它時改配下一個。新增同類頁面要加進來。
 _NO_KLOOK = ('tokyo/63angel', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
-             'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza',
+             'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza', 'osaka/toyo-show',
              'tokyo/samurai-restaurant',
              'osaka/nightlife', 'kyoto/nightlife', 'nagoya/nightlife', 'fukuoka/nightlife',
              'sapporo/nightlife', 'okinawa/nightlife',
@@ -3416,9 +3434,9 @@ _STK_PREFIX = sorted({
     '/japan-takayama-shirakawago-bus/': 'st/skgbus',
     '/japan-tokyo-tower/': 'xmas/tower', '/japan-skytree/': 'xmas/skytree', '/japan-chiikawa-park/': 'xmas/gift',
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
-    '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
+    '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -3564,6 +3582,88 @@ def _spots(path, content):
             content = content[:at] + cards + content[at:]
     return content
 
+def _trip_tag(path, content):
+    """每個 Trip.com 連結的 trip_sub1 前面加上「這是哪一頁」。
+
+    2026-12-01：11/21 第一筆訂房分不出來源，因為機票連結全站共用同一個連結 ID，
+    trip_sub1 只填了目的地（tyo）或情境（twhol_tokyo）。trip_sub1 是 Trip.com
+    連結產生器唯一讓我們自訂的欄位，所以改成「頁面.原本的值」，例如
+    tokyo-63angel.tyo；原本沒有就只放頁面。報表要從後台 Booking Report 匯出 Excel 看。"""
+    key = re.sub(r'(^|/)index\.html$', '', path)
+    key = re.sub(r'\.html$', '', key).strip('/').replace('/', '-') or 'home'
+
+    def fix(m):
+        u = m.group(2)
+        h = re.match(r'https?://([^/?#"]+)', u)
+        if not h or not (h.group(1) == 'trip.com' or h.group(1).endswith('.trip.com')) or '?' not in u:
+            return m.group(0)
+        mm = re.search(r'(?:[?&]|&amp;)trip_sub1=([^&"#]*)', u)
+        if mm:
+            old = mm.group(1)
+            if old == key or old.startswith(key + '.'):
+                return m.group(0)
+            u = u[:mm.start(1)] + (key + '.' + old if old else key)[:100] + u[mm.end(1):]
+        else:
+            u += ('&amp;' if '&amp;' in u else '&') + 'trip_sub1=' + key
+        return m.group(1) + u + m.group(3)
+    return re.sub(r'(href=")([^"]+)(")', fix, content)
+
+# 景點頁的「住附近」Agoda 連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」，選了城市頁、
+# 車站美食頁、訂房比價頁、景點頁四處）。key 是頁面路徑，值是（頁面上顯示的地名, partners.json
+# hotel2.city_ids 的鍵）。地名要是 Agoda 真的有的城市，連過去是整個城市的住宿列表，不是景點周邊。
+# 秀場、夜生活頁不放（成人內容的聯盟政策見 _NO_KLOOK），英文頁不放（Agoda 連結是給台灣讀者的中文站）。
+_AGODA_SPOT = {
+    '/japan-disney-dpa/': ('迪士尼所在的浦安', '浦安'),
+    '/japan-hakone-freepass/': ('箱根', '箱根'),
+    '/japan-fuji-q/': ('富士河口湖', '富士河口湖'),
+    '/japan-shirakawago-lightup/': ('白川鄉', '白川鄉'),
+    '/japan-takayama-shirakawago-bus/': ('高山', '高山'),
+    '/japan-asahiyama-zoo/': ('旭川', '旭川'),
+    '/nagasaki/huis-ten-bosch/': ('豪斯登堡所在的佐世保', '佐世保'),
+    '/okinawa/churaumi/': ('沖繩本島', '那霸'),
+    '/ishigaki/ferry/': ('石垣島', '石垣島'),
+    '/hakodate/ropeway/': ('函館', '函館'),
+    '/hakodate/christmas-fantasy/': ('函館', '函館'),
+    '/japan-tateyama-kurobe/': ('富山', '富山'),
+    '/osaka/kaiyukan/': ('大阪', '大阪'),
+    '/osaka/amazing-pass/': ('大阪', '大阪'),
+    '/osaka/abeno-harukas/': ('大阪', '大阪'),
+    '/japan-shibuya-sky/': ('東京', '東京'),
+    '/japan-skytree/': ('東京', '東京'),
+    '/japan-tokyo-tower/': ('東京', '東京'),
+    '/japan-harry-potter-tokyo/': ('東京', '東京'),
+    '/japan-pokepark-kanto/': ('東京', '東京'),
+    '/japan-ghibli-museum/': ('東京', '東京'),
+    '/tokyo/teamlab/': ('東京', '東京'),
+    '/japan-ghibli-park/': ('吉卜力公園所在的名古屋', '名古屋'),
+    '/japan-nintendo-museum/': ('京都', '京都'),
+    '/kyoto/autumn-leaves/': ('京都', '京都'),
+    '/tokyo/autumn-leaves/': ('東京', '東京'),
+}
+
+def _agoda_spot(path, content):
+    """景點頁沒有住宿連結的，在常見問題（沒有就在「順便看看」）前面放一個 Agoda 住宿按鈕。"""
+    key = '/' + re.sub(r'(^|/)index\.html$', '', path).strip('/') + '/'
+    sp = _AGODA_SPOT.get(key)
+    if not sp or 'partnersearch.aspx' in content:
+        return content
+    u = agoda_url(sp[1])
+    if not u:
+        print(f'   ⚠ {key} 的 Agoda 城市「{sp[1]}」在 partners.json 查不到 ID')
+        return content
+    blk = (f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}">'
+           '<span class="ci">🏨</span>'
+           f'<span class="ct"><b>住{html.escape(sp[0])}</b><s>到 Agoda 看{html.escape(sp[0])}的住宿，連過去是整個城市的列表</s></span>'
+           '<span class="ca">→</span></a>'
+           '<p class="disc">這是 Agoda 的合作連結，透過它訂房本站可能獲得分潤，不影響你的價格。</p>')
+    # 這時 _toc 已經幫 h2 加了 id，所以用 regex 找，不能找字面上的 <h2>常見問題
+    for mk in (r'<h2[^>]*>常見問題', r'<h2[^>]*>順便看看'):
+        m = re.search(mk, content)
+        if m:
+            return content[:m.start()] + blk + content[m.start():]
+    print(f'   ⚠ {key} 找不到放 Agoda 住宿按鈕的位置（沒有「常見問題」或「順便看看」）')
+    return content
+
 def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
@@ -3579,9 +3679,11 @@ def write(path,content):
         if not _en:
             _search_capture(path, content)
             content = _ad_inject(path, content)
+            content = _agoda_spot(path, content)
         content = _trim_note(content)
         if not _en:
             content = _ja_gloss(content)
+        content = _trip_tag(path, content)
         if _no_klook(path):
             content = content.replace(DRIVE, '', 1)
         # 有英文版的中文頁、和英文頁本身：補 hreflang 與 h1 上方的中英切換鈕（已經自己加了的不重複）
@@ -3991,7 +4093,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<a href="{U("/tokyo/worth-flying-for/")}">東京值得為它再飛一次的 45 家店</a>'
                      f'（Threads 上七千多則回覆挑出來的，每家都查過官方地址與公休，'
                      f'其中一家已經歇業）。</p>')
-        if slug in ('tokyo', 'osaka') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
+        if slug in ('tokyo', 'osaka', 'kyoto') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
             _fdp = {s: F for s, F in json.load(open('station-food.json', encoding='utf-8'))['stations'].items() if F.get('city', 'tokyo') == slug}
             body += (f'<p class="lede">住哪一站就吃哪一站：'
                      + '、'.join(f'<a href="{U(f"/{slug}/{s}-food/")}">{F.get("name", F["station"] + "站")}美食</a>' for s, F in _fdp.items())
@@ -4088,6 +4190,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
             body += (f'<p class="lede">晚上想看表演？'
                      f'<a href="{U("/osaka/splash/")}">櫻川 Splash 的入場費、哪天有開與規定</a>'
                      f'（官網原文整理：入場 ¥12,000 不限時間、沒有固定公休、未滿 20 歲不能進）。</p>')
+        if slug == 'osaka' and os.path.exists('toyo-show.json'):
+            body += (f'<p class="lede">想去天滿的東洋ショー劇場？'
+                     f'<a href="{U("/osaka/toyo-show/")}">票價、一天四場時間、拍照規則與去過的人怎麼說</a>'
+                     f'（官網原文整理：¥5,000 看一整天、不能預約，2024 年曾被警方取締）。</p>')
         if slug == 'osaka' and os.path.exists('kaiyukan.json'):
             body += (f'<p class="lede">要去海遊館？'
                      f'<a href="{U("/osaka/kaiyukan/")}">門票可以現場買嗎、每日票價、Klook／KKday 差在哪</a>'
@@ -15831,7 +15937,7 @@ if os.path.exists('angel63.json'):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
         for q, a in ag_faq]}, ensure_ascii=False)
 
-    ag_title = '63 ANGEL 訂位攻略：座位方案、加購與取消規定'
+    ag_title = '63 ANGEL（原 Burlesque Tokyo）訂位攻略：座位方案、加購與取消規定'
     ag_desc = ('六本木 ROKUSAN ANGEL（原バーレスク東京）的座位方案從 3,000 到 18,750 円，'
                '全部引官網原文並換算台幣。官方揭示寫明票價之外沒有服務費與消費稅。'
                '取消規定官網兩頁寫得不一樣，本頁把兩個版本並列。未滿 20 歲不得入場。')
@@ -15840,7 +15946,7 @@ if os.path.exists('angel63.json'):
       head(ag_title, ag_desc, 'tokyo/63angel/',
            '<script type="application/ld+json">' + ag_ld + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('東京', '/tokyo/'), ('63 ANGEL', None)])
-      + '<h1>63 ANGEL 訂位前要知道的幾件事</h1>'
+      + '<h1>63 ANGEL（原 Burlesque Tokyo）訂位前要知道的幾件事</h1>'
       + f'<p class="lede">{html.escape(AG["_說明"])}'
         f'台幣以中間匯率 {_ag_rate} 換算，每日自動更新。</p>'
       + '<div class="today">'
@@ -17293,6 +17399,121 @@ if os.path.exists('rockza.json'):
         '價格、場次與規定由劇場隨時調整，請以官網為準。本頁為公開資訊整理，與劇場無合作關係。</p>'
       + foot())
     pages.append(('/tokyo/rockza/', 0.6))
+
+# ---------- 東洋ショー劇場（大阪天滿） ----------
+# 讀者搜「大阪脫衣舞」「東洋劇場」。官網 https://www.toyo-show.com/，地址是北區池田町（天滿），不是十三。
+# 不接受預約、KKday／Klook 沒有商品、Trip.com 只有景點介紹頁，所以頁面放大阪可先訂的表演。
+# 檔期每 10 天換一批，toyo-show.json 的 seasons 要在最後一檔結束前補下一檔。
+# 2024/11 大阪府警取締（ABEMA 2024/11/27、11/28 報導），2026/1/8 再開；報導沒寫觀眾被逮捕、
+# 也沒寫停業處分期間，維基寫的那些沒有證實，不要加。只寫表演形式與規定，不列表演者姓名、不放照片。
+if os.path.exists('toyo-show.json'):
+    TS = json.load(open('toyo-show.json', encoding='utf-8'))
+    _ts_show, _ts_voice, _ts_sim = venue_extras(TS, 'osaka/toyo-show')
+
+    def _ts_y(y):
+        return f'¥{y:,}'
+
+    def _ts_md(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}'
+    _ts_ss = [x for x in TS['seasons'] if x['to'] >= TODAY]
+    _ts_last = TS['seasons'][-1]['to']
+    _ts_season = ''.join(
+        f'<li><b>{_ts_md(x["from"])}～{_ts_md(x["to"])}：{html.escape(x["name"])}。</b>'
+        + (f'每場 {x["leads"]} 位舞者。' if x['leads'] == x['scenes'] else
+           f'目前公布 {x["leads"]} 位舞者（每場排 {x["scenes"]} 位）。') + '</li>'
+        for x in _ts_ss) or '<li>官網目前公布的檔期都已經結束，下一檔請看官網出演予定。</li>'
+    _ts_prices = ''.join(f'<tr><td class="nm"><b>{html.escape(n)}</b></td><td class="nm">{_ts_y(p)}</td>'
+                         f'<td class="nm">約 NT${round(p * JPY):,}</td></tr>' for n, p in TS['prices'])
+    _ts_shows = ''.join(f'<tr><td class="nm"><b>{n}</b></td><td class="nm">{a}</td><td class="nm">{b}</td></tr>'
+                        for n, a, b in TS['shows'])
+    _ts_rules = ''.join(f'<li>{html.escape(r)}。</li>' for r in TS['rules'])
+    _ts_un = ''.join(f'<li><b>{html.escape(u["what"])}</b>：{html.escape(u["why"])}</li>' for u in TS['unverified'])
+    _ts_raid = TS['raid']
+    _ts_raid_src = '　·　'.join(f'<a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">{html.escape(n)}（{d}）</a>'
+                               for n, u, d in _ts_raid['src'])
+    _ts_full, _ts_late = TS['prices'][0][1], TS['prices'][1][1]
+    _ts_faq = [
+        ('東洋ショー劇場多少錢？',
+         f'官網價格：入場 {_ts_y(_ts_full)}，買一次可以看一整天；20:45 以後深夜入場 {_ts_y(_ts_late)}。'
+         '拍照一張 ¥500、飲料一杯 ¥500 另計。'),
+        ('可以先訂票嗎？',
+         '官網沒有網路訂位，當天到劇場買票。KKday、Klook 都沒有這家的商品，Trip.com 只有介紹頁、沒有賣票。'),
+        ('東洋ショー劇場在十三嗎？',
+         '不是。官網地址是大阪市北區池田町 11-1，JR 天滿站或地鐵天神橋筋六丁目站附近，業務スーパー樓上 3 樓。'),
+        ('幾點開演？',
+         f'{TS["open"]} 開門，一天四場：' + '、'.join(f'{a} 開演' for n, a, b in TS['shows'])
+         + '。每場之間會清場換座位，要重新排隊進場。'),
+        ('可以拍照嗎？',
+         '場內不能用手機。官網寫每場在第 3 位、第 5 位舞者跳完後各有一次拍照時間，用劇場的相機，一張 ¥500，拍完到櫃台領照片。'),
+        ('這家劇場被警察取締過嗎？',
+         _ts_raid['faq']),
+        ('幾歲可以進？',
+         '官網寫未滿 18 歲不能入場。'),
+    ]
+    _ts_ld = json.dumps({
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        'mainEntity': [{'@type': 'Question', 'name': q,
+                        'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _ts_faq]}, ensure_ascii=False)
+    _ts_title = '大阪東洋ショー劇場（東洋秀劇場）票價、一天四場時間、拍照規則與去過的人怎麼說'
+    _ts_desc = (f'大阪天滿的東洋ショー劇場入場 {_ts_y(_ts_full)} 看一整天、20:45 後 {_ts_y(_ts_late)}，不能預約；'
+                '一天四場、每場 5 位舞者，拍照一張 ¥500。地址不在十三，2024 年曾被警方取締、2026 年 1 月重新營業。')
+
+    write('osaka/toyo-show/index.html',
+      head(_ts_title, _ts_desc, 'osaka/toyo-show/',
+           '<script type="application/ld+json">' + _ts_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('大阪', '/osaka/'), ('東洋ショー劇場', None)])
+      + '<h1>大阪東洋ショー劇場（東洋秀劇場），去之前要知道的幾件事</h1>'
+      + '<p class="lede">東洋ショー劇場是大阪天滿的脫衣舞劇場，官網寫是西日本最大規模，有旋轉舞台。'
+        '一天四場，每場 5 位舞者輪流上台。這頁整理官網的票價、場次、拍照規則和入場規定，加上去過的人寫的心得。'
+        f'台幣以中間匯率 {JPY} 換算，每日自動更新。</p>'
+      + '<div class="today">'
+        f'<div class="tday">官網價格，查證於 {TS["checked"]}　·　未滿 18 歲不能入場</div>'
+        f'<div class="tans">入場 <b>{_ts_y(_ts_full)}</b> 看一整天，20:45 以後 {_ts_y(_ts_late)}</div>'
+        '<div class="tsub">官網沒有網路訂位，平台也沒有商品。地址在天滿（北區池田町），不在十三。</div></div>'
+
+      + _ts_show
+      + '<h2>票價</h2>'
+      + '<div class="tw narrow"><table><tr><th>票種</th><th>官網價</th><th>台幣</th></tr>' + _ts_prices + '</table></div>'
+      + f'<p class="disc">{html.escape(TS["price_note"])}。</p>'
+      + '<h2>一天四場</h2>'
+      + '<div class="tw narrow"><table><tr><th>場次</th><th>開演</th><th>結束</th></tr>' + _ts_shows + '</table></div>'
+      + f'<p class="disc">{TS["open"]} 開門，{html.escape(TS["length"])}。官網沒寫公休日。</p>'
+      + f'<h3>檔期</h3><div class="tldr"><ul>{_ts_season}</ul></div>'
+      + f'<p class="disc">官網目前公布到 {_ts_md(_ts_last)}，每一檔 10 天、換一批舞者。</p>'
+      + '<h2>入場規定</h2><div class="tldr"><ul>' + _ts_rules + '</ul></div>'
+      + '<h2>2024 年被警方取締</h2>'
+      + f'<div class="tldr"><ul>{"".join(f"<li>{html.escape(t)}</li>" for t in _ts_raid["items"])}</ul></div>'
+      + f'<p class="disc">來源：{_ts_raid_src}</p>'
+      + f'<p class="lede">官網：<a href="{TS["site"]}" rel="nofollow noopener" target="_blank">toyo-show.com</a>'
+        f'　·　<a href="{TS["price_page"]}" rel="nofollow noopener" target="_blank">入場料金</a>'
+        f'　·　<a href="{TS["hours_page"]}" rel="nofollow noopener" target="_blank">公演時間</a>'
+        f'　·　<a href="{TS["zh"]}" rel="nofollow noopener" target="_blank">官網中文頁</a></p>'
+
+      + _ts_voice + _ts_sim
+      + '<h2>地址</h2><div class="tldr"><ul>'
+        f'<li><b>地址。</b>{html.escape(TS["addr"])}　'
+        f'<a href="https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(TS["map_q"], safe="")}" '
+        f'target="_blank" rel="nofollow noopener">📍 在 Google 地圖開啟</a></li>'
+        f'<li><b>怎麼去。</b>{html.escape(TS["station"])}。</li>'
+        f'<li><b>電話。</b>{TS["tel"]}</li>'
+        '</ul></div>'
+      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _ts_un + '</ul></div>'
+      + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
+                                     + '</summary><div>' + html.escape(a) + '</div></details>' for q, a in _ts_faq)
+      + fare_cta('osaka', '飛大阪的機票多少')
+      + '<h2>順便看看</h2><div class="cities">'
+      + (f'<a class="ct" href="{U("/osaka/splash/")}"><b>🎭 大阪櫻川 Splash</b><s>不限時間的秀酒吧</s></a>'
+         if os.path.exists('splash.json') else '')
+      + (f'<a class="ct" href="{U("/osaka/burlesque/")}"><b>💃 北新地 Burlesque 大阪</b><s>可以先訂的女孩舞蹈秀</s></a>'
+         if os.path.exists('burlesque-osaka.json') else '')
+      + (f'<a class="ct" href="{U("/tokyo/rockza/")}"><b>🎭 淺草ロック座</b><s>東京的脫衣舞劇場</s></a>'
+         if os.path.exists('rockza.json') else '')
+      + f'<a class="ct" href="{U("/osaka/")}"><b>🏯 大阪機票</b><s>各出發地的票價</s></a></div>'
+      + f'<p class="disc">內容引自東洋ショー劇場官網與新聞報導，查證於 {TS["checked"]}。'
+        '價格、場次與規定由劇場隨時調整，請以官網為準。本頁為公開資訊整理，與劇場無合作關係。</p>'
+      + foot())
+    pages.append(('/osaka/toyo-show/', 0.6))
 
 # ---------- 新宿歌舞伎町 SAMURAI RESTAURANT ----------
 # 讀者搜「武士餐廳」「samurai restaurant 時間」。官網 samurai-restaurant.tokyo；逐日價格來自官網訂位系統
@@ -36109,11 +36330,12 @@ _FD_HY = {'curry': '咖哩', 'french': '法式', 'sushi': '壽司', 'wagashi': '
           'toriryori': '雞料理', 'okonomiyaki': '大阪燒', 'gyoza': '餃子'}
 _FD_AW = {'gold': '金獎', 'silver': '銀獎', 'bronze': '銅獎'}
 _FD_TAG = (('提供多語言菜單', '多語言菜單'), ('有多語言服務人員', '多語言店員'), ('可信用卡付款', '可刷卡'))
-_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）'}
+_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）', 'kawaramachi': '（四條河原町、錦市場一帶）', 'gion-shijo': '（祇園、先斗町一帶）', 'kiyomizu-gojo': '（往清水寺方向）', 'nijo': '（二條城一帶）', 'fushimi-inari': '（伏見稻荷大社）', 'demachiyanagi': '（下鴨神社一帶）', 'arashiyama': '（渡月橋一帶）'}
 _FD_RAMEN = ('拉麵', '沾麵', '油麵/拌麵', '乾擔擔麵')
 # 每個城市：中文名、Trip.com cityId、頁尾「也可以看」的連結
 _FD_CITY = {'tokyo': ('東京', 228, (('/tokyo/observation-decks/', '東京觀景台'), ('/tokyo/worth-flying-for/', '東京值得為它再飛一次的店'))),
-            'osaka': ('大阪', 219, (('/osaka/observation-decks/', '大阪觀景台'), ('/osaka/amazing-pass/', '大阪周遊卡怎麼用')))}
+            'osaka': ('大阪', 219, (('/osaka/observation-decks/', '大阪觀景台'), ('/osaka/amazing-pass/', '大阪周遊卡怎麼用'))),
+            'kyoto': ('京都', 734, (('/kyoto/observation-decks/', '京都觀景台'), ('/kyoto/nightlife/', '京都晚上去哪')))}
 
 def _fd_yen(s):
     """Tabelog 台灣版的預算區間「1,000-1,999」「-999」「100,000-」寫成日圓。"""
@@ -36167,13 +36389,20 @@ def _fd_hotels(F, slug, checked, city):
         f'<b>{html.escape(h[0])}</b><s>{html.escape(h[1] + "・" if h[1] else "")}距{html.escape(st)}站 {html.escape(h[3])}</s>'
         f'<u><i>★ {h[4]}</i><span>{h[5]:,} 則評論</span></u></a>' for h in F['hotels'])
     one = ' one' if len(F['hotels']) == 1 else ''
-    return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
+    _ads = (f'站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的全部列出。評分是 {checked} 的值。' if F['hotels'] else
+            f'{checked} 查的時候，站前 500 公尺內沒有 Trip.com 評分 8.8 以上、評論超過 100 則的住宿，可以點下面看周邊全部的。')
+    return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com 或 Agoda。</span></div>'
             f'<div class="adbd"><div class="adt">{html.escape(st)}站附近的住宿</div>'
-            f'<div class="ads">站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的全部列出。評分是 {checked} 的值。</div>'
-            f'<div class="adpl{one}">{cells}</div>'
+            f'<div class="ads">{_ads}</div>'
+            + (f'<div class="adpl{one}">{cells}</div>' if cells else '') +
             f'<a class="adgo" href="{html.escape(lst)}" target="_blank" rel="nofollow noopener sponsored">'
             f'<span class="agi">🏨</span><span class="agt">到 Trip.com 看{html.escape(st)}站周邊全部的住宿'
-            f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a></div>'
+            f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a>'
+            + (f'<a class="adgo" href="{html.escape(agoda_url(_FD_CITY[city][0]))}" target="_blank" rel="nofollow noopener sponsored">'
+               f'<span class="agi">🏨</span><span class="agt">也到 Agoda 比一下{html.escape(_FD_CITY[city][0])}的住宿'
+               f'<s>Agoda 沒辦法只看單一車站周邊，連過去是整個城市</s></span><span class="aga">→</span></a>'
+               if agoda_url(_FD_CITY[city][0]) else '')
+            + '</div>'
             f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {checked}，'
             '這一頁自己整理的資料在上面，廣告與那些資料沒有關係。</p></aside>')
 
@@ -36242,7 +36471,7 @@ for _fd_slug, F in FD['stations'].items():
            f'{_nm}（{F["lines"]}）附近 Tabelog 分數高的餐廳 {len(_main)} 家與甜點咖啡 {len(_sw)} 家，'
            f'含百名店 {len(_hy)} 家；每家寫中文店名、最近車站、預算、公休、多語言菜單與 Tabelog 連結，{_ck} 查。',
            _path, _alp_ld(_faq))
-      + topnav() + crumbs([('首頁', '/'), (_cz, f'/{_city}/'), (f'{_nm}美食', None)])
+      + topnav() + crumbs([('首頁', '/'), (('關西', '/kansai/') if _city == 'kyoto' else (_cz, f'/{_city}/')), (f'{_nm}美食', None)])
       + f'<h1>{_nm}美食：Tabelog 高分與百名店 {_n} 家</h1>'
       + f'<p class="lede">{html.escape(_nm)}（{html.escape(F["lines"])}）附近的餐廳，照 Tabelog 的{_st}站排名由高分往下挑：'
         f'正餐 {len(_main)} 家、甜點與咖啡 {len(_sw)} 家，百名店全部收。店名用 Tabelog 台灣版的中文名，'
@@ -38020,6 +38249,7 @@ SEARCH_SYN = [
     ['六本木', 'roppongi'],
     ['63angel', '63 angel', 'rokusan angel', 'ロクサンエンジェル', '63天使', 'burlesque tokyo', 'burlesque東京', 'バーレスク東京'],
     ['burlesque osaka', 'burlesque大阪', 'バーレスク大阪', 'バーレスクosaka'],
+    ['東洋ショー劇場', '東洋ショー', '東洋秀劇場', '東洋劇場', '天滿東洋', '天満東洋', '天満東洋ショー劇場', 'toyo show', 'toyoshow', 'toyo show theater', 'toyo show theatre', '大阪脫衣舞', '大阪 脫衣舞', '大阪脱衣舞', '大阪 ストリップ', '大阪ストリップ'],
     ['ロック座', '浅草ロック座', '淺草ロック座', 'rockza', 'rock za', 'rock-za', 'rockza浅草', '淺草搖滾座', '浅草搖滾座', '搖滾座', '浅草rockza', '淺草rockza'],
     ['脫衣舞', '脫衣秀', 'ストリップ', 'strip show', 'stripshow', '脱衣舞'],
     ['nagoya de show', 'nagoyadeshow', 'ナゴヤデショー', 'ナゴヤ・デ・ショー', 'バーレスクts', 'burlesque ts', 'burlesquets', 'バーレスクTS'],
@@ -38050,6 +38280,16 @@ SEARCH_SYN = [
     ['鶴橋美食', '鶴橋 美食', '鹤桥美食', '鶴橋站美食', '鶴橋燒肉', '鶴橋 燒肉', '鶴橋 烤肉', '鶴橋 餐廳', '鶴橋 tabelog', '鶴橋 韓國街', 'tsuruhashi food', 'tsuruhashi 美食'],
     ['新世界美食', '新世界 美食', '通天閣美食', '通天閣 美食', '動物園前美食', '動物園前站美食', '新今宮美食', '新世界 串炸', '串炸', '炸串', '串カツ', '新世界 tabelog', 'shinsekai food', 'shinsekai 美食'],
     ['大阪日本橋美食', '日本橋站 大阪', '黑門市場美食', '黑門市場 美食', '黒門市場美食', '黑门市场美食', '大阪日本橋 餐廳', 'nipponbashi food', 'kuromon 美食'],
+    ['京都站美食', '京都站 美食', '京都車站美食', '京都車站 美食', '京都駅 グルメ', '京都站 餐廳', '京都站 拉麵', '京都站 tabelog', '京都站 百名店', '京都塔美食', '八條口美食', 'kyoto station food', 'kyoto station 美食'],
+    ['河原町美食', '河原町 美食', '京都河原町美食', '四條河原町美食', '四条河原町 グルメ', '河原町 餐廳', '河原町 拉麵', '河原町 tabelog', '河原町 百名店', '錦市場美食', '錦市場 美食', 'kawaramachi food', 'kawaramachi 美食'],
+    ['祇園美食', '祇園 美食', '祇園四條美食', '祇園四条 グルメ', '祇园美食', '祇園 餐廳', '祇園 tabelog', '祇園 百名店', '花見小路美食', 'gion food', 'gion 美食'],
+    ['烏丸美食', '烏丸 美食', '四條烏丸美食', '四条烏丸 グルメ', '京都四條美食', '京都 四條站', '烏丸 餐廳', '烏丸 tabelog', 'karasuma food', 'shijo karasuma 美食'],
+    ['京都三條美食', '三條京阪美食', '京都 三條站', '三条京阪 グルメ', '三條大橋美食', '京都三條 餐廳', 'sanjo kyoto food'],
+    ['清水五條美食', '清水五條 美食', '清水五条 グルメ', '清水寺美食', '清水寺 美食', '清水寺附近 餐廳', '五條 美食', 'kiyomizu gojo food', 'kiyomizu 美食'],
+    ['二條美食', '二條 美食', '二条駅 グルメ', '二條城美食', '二條城 美食', '二條城附近 餐廳', 'nijo food', 'nijo 美食'],
+    ['伏見稻荷美食', '伏見稻荷 美食', '伏見稲荷 グルメ', '伏见稻荷美食', '稻荷站美食', '伏見稻荷 餐廳', '伏見稻荷附近 吃什麼', 'fushimi inari food', 'fushimi inari 美食'],
+    ['出町柳美食', '出町柳 美食', '出町柳 グルメ', '下鴨神社美食', '下鴨神社 美食', '出町柳 餐廳', 'demachiyanagi food'],
+    ['嵐山美食', '嵐山 美食', '岚山美食', '嵐山 グルメ', '嵐山 餐廳', '嵐山 午餐', '嵐山 tabelog', '渡月橋美食', '嵯峨野美食', 'arashiyama food', 'arashiyama 美食'],
     ['熊本補助', '熊本 補助', '熊本補貼', '熊本住宿補助', '熊本旅遊補助', '熊本應援割', '熊本应援割', '熊本応援割', '熊本復興割', '熊本复兴割', '熊本復興應援割', 'ふっこう応援割', '熊本ふっこう応援割', '九州ふっこう応援割', '九州復興割', '九州應援割', '復興割', '應援割', '应援割', '応援割', '住宿補助', '旅遊補助', '旅行支援', 'ouenwari', 'kumamoto ouenwari'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
     ['屋形船', 'やかたぶね', 'yakatabune', '屋型船', '東京灣遊船', '東京灣晚餐', '隅田川遊船', '隅田川屋形船', '晚餐遊船', '東京遊船晚餐'],
