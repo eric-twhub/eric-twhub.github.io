@@ -3569,7 +3569,7 @@ def _spots(path, content):
                    + f'<div class="gal">{figs}</div>')
             m = _h2_at(content, b['before'])
             content = content[:m.start()] + sec + content[m.start():]
-        if 'remind' in b:
+        if 'remind' in b and any(live(it, 3) for it in b['remind']):  # 全部過期就整塊跳過（對應的 h2 可能已經不存在）
             cards = ''.join(f'<div class="rem">{img(it[0], 120, 120)}<div><b>{html.escape(it[1])}</b>'
                             f'<p>{html.escape(it[2])}</p></div></div>' for it in b['remind'] if live(it, 3))
             m = _h2_at(content, b['end_of'])
