@@ -21,7 +21,7 @@
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 3848,
+   "lo": 3890,
    "hi": 9294,
    "days": 42
   },
@@ -119,12 +119,12 @@
  },
  {
   "slug": "2026-12-01-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$4,924 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,124 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 4924,
+  "price": 5124,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -133,7 +133,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11253,
+  "med": 11353,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -189,7 +189,7 @@
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 6394,
+   "lo": 6133,
    "hi": 9245,
    "days": 10
   },
