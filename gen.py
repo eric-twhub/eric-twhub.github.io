@@ -297,6 +297,23 @@ def _agoda_cid(city):
         return None
     return (p.get('city_ids') or {}).get(city)
 
+def agoda_url(city):
+    cid = _agoda_cid(city)
+    return P['hotel2']['template'].replace('{cid}', str(cid)) if cid else ''
+
+def agoda_alt(city, name=''):
+    """Trip.com 住宿按鈕下面的 Agoda 比價連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」）。
+
+    同一個城市給兩個平台，讀者可以比完價再訂。沒有 Agoda 城市 ID 的城市回空字串。
+    樣式寫在 style 上，不動全站 CSS（改全站 CSS 會讓三百多頁的 lastmod 一起變）。"""
+    u = agoda_url(city)
+    if not u:
+        return ''
+    nm = name or city
+    return (f'<a class="cta2" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}" '
+            'style="display:block;margin:-4px 0 16px;text-align:right;font-size:.86rem;font-weight:700">'
+            f'也到 Agoda 比一下{html.escape(nm)}的住宿 →</a>')
+
 def plink(kind,city='',**kw):
     p=P[kind]; t=p.get('template','')
     # Klook 的 template 是外層轉址，目標網址要整條編碼塞進 k_site，
@@ -2827,7 +2844,8 @@ def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
             f'rel="{_rel(_h)}">'
             f'<span class="ci">{p["icon"]}</span>'
             f'<span class="ct"><b>{html.escape(headline)}</b><s>{html.escape(sub)}</s></span>'
-            f'<span class="ca">→</span></a>')
+            f'<span class="ca">→</span></a>'
+            + (agoda_alt(hotel_city, city_name) if kind == 'hotel' and 'trip.com' in _h else ''))
 
 def partner_links(city_name, hotel_city, slug=None):
     """保留給尚未改為情境式配置的頁面（航線頁、deal 貼文），至多兩個連結。"""
@@ -3553,6 +3571,62 @@ def _trip_tag(path, content):
         return m.group(1) + u + m.group(3)
     return re.sub(r'(href=")([^"]+)(")', fix, content)
 
+# 景點頁的「住附近」Agoda 連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」，選了城市頁、
+# 車站美食頁、訂房比價頁、景點頁四處）。key 是頁面路徑，值是（頁面上顯示的地名, partners.json
+# hotel2.city_ids 的鍵）。地名要是 Agoda 真的有的城市，連過去是整個城市的住宿列表，不是景點周邊。
+# 秀場、夜生活頁不放（成人內容的聯盟政策見 _NO_KLOOK），英文頁不放（Agoda 連結是給台灣讀者的中文站）。
+_AGODA_SPOT = {
+    '/japan-disney-dpa/': ('迪士尼所在的浦安', '浦安'),
+    '/japan-hakone-freepass/': ('箱根', '箱根'),
+    '/japan-fuji-q/': ('富士河口湖', '富士河口湖'),
+    '/japan-shirakawago-lightup/': ('白川鄉', '白川鄉'),
+    '/japan-takayama-shirakawago-bus/': ('高山', '高山'),
+    '/japan-asahiyama-zoo/': ('旭川', '旭川'),
+    '/nagasaki/huis-ten-bosch/': ('豪斯登堡所在的佐世保', '佐世保'),
+    '/okinawa/churaumi/': ('沖繩本島', '那霸'),
+    '/ishigaki/ferry/': ('石垣島', '石垣島'),
+    '/hakodate/ropeway/': ('函館', '函館'),
+    '/hakodate/christmas-fantasy/': ('函館', '函館'),
+    '/japan-tateyama-kurobe/': ('富山', '富山'),
+    '/osaka/kaiyukan/': ('大阪', '大阪'),
+    '/osaka/amazing-pass/': ('大阪', '大阪'),
+    '/osaka/abeno-harukas/': ('大阪', '大阪'),
+    '/japan-shibuya-sky/': ('東京', '東京'),
+    '/japan-skytree/': ('東京', '東京'),
+    '/japan-tokyo-tower/': ('東京', '東京'),
+    '/japan-harry-potter-tokyo/': ('東京', '東京'),
+    '/japan-pokepark-kanto/': ('東京', '東京'),
+    '/japan-ghibli-museum/': ('東京', '東京'),
+    '/tokyo/teamlab/': ('東京', '東京'),
+    '/japan-ghibli-park/': ('吉卜力公園所在的名古屋', '名古屋'),
+    '/japan-nintendo-museum/': ('京都', '京都'),
+    '/kyoto/autumn-leaves/': ('京都', '京都'),
+    '/tokyo/autumn-leaves/': ('東京', '東京'),
+}
+
+def _agoda_spot(path, content):
+    """景點頁沒有住宿連結的，在常見問題（沒有就在「順便看看」）前面放一個 Agoda 住宿按鈕。"""
+    key = '/' + re.sub(r'(^|/)index\.html$', '', path).strip('/') + '/'
+    sp = _AGODA_SPOT.get(key)
+    if not sp or 'partnersearch.aspx' in content:
+        return content
+    u = agoda_url(sp[1])
+    if not u:
+        print(f'   ⚠ {key} 的 Agoda 城市「{sp[1]}」在 partners.json 查不到 ID')
+        return content
+    blk = (f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}">'
+           '<span class="ci">🏨</span>'
+           f'<span class="ct"><b>住{html.escape(sp[0])}</b><s>到 Agoda 看{html.escape(sp[0])}的住宿，連過去是整個城市的列表</s></span>'
+           '<span class="ca">→</span></a>'
+           '<p class="disc">這是 Agoda 的合作連結，透過它訂房本站可能獲得分潤，不影響你的價格。</p>')
+    # 這時 _toc 已經幫 h2 加了 id，所以用 regex 找，不能找字面上的 <h2>常見問題
+    for mk in (r'<h2[^>]*>常見問題', r'<h2[^>]*>順便看看'):
+        m = re.search(mk, content)
+        if m:
+            return content[:m.start()] + blk + content[m.start():]
+    print(f'   ⚠ {key} 找不到放 Agoda 住宿按鈕的位置（沒有「常見問題」或「順便看看」）')
+    return content
+
 def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
@@ -3568,6 +3642,7 @@ def write(path,content):
         if not _en:
             _search_capture(path, content)
             content = _ad_inject(path, content)
+            content = _agoda_spot(path, content)
         content = _trim_note(content)
         if not _en:
             content = _ja_gloss(content)
@@ -36255,13 +36330,18 @@ def _fd_hotels(F, slug, checked, city):
     one = ' one' if len(F['hotels']) == 1 else ''
     _ads = (f'站前 500 公尺內、Trip.com 評分 8.8 以上、評論超過 100 則的全部列出。評分是 {checked} 的值。' if F['hotels'] else
             f'{checked} 查的時候，站前 500 公尺內沒有 Trip.com 評分 8.8 以上、評論超過 100 則的住宿，可以點下面看周邊全部的。')
-    return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
+    return (f'<aside class="adbox mid" data-ad="auto"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com 或 Agoda。</span></div>'
             f'<div class="adbd"><div class="adt">{html.escape(st)}站附近的住宿</div>'
             f'<div class="ads">{_ads}</div>'
             + (f'<div class="adpl{one}">{cells}</div>' if cells else '') +
             f'<a class="adgo" href="{html.escape(lst)}" target="_blank" rel="nofollow noopener sponsored">'
             f'<span class="agi">🏨</span><span class="agt">到 Trip.com 看{html.escape(st)}站周邊全部的住宿'
-            f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a></div>'
+            f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a>'
+            + (f'<a class="adgo" href="{html.escape(agoda_url(_FD_CITY[city][0]))}" target="_blank" rel="nofollow noopener sponsored">'
+               f'<span class="agi">🏨</span><span class="agt">也到 Agoda 比一下{html.escape(_FD_CITY[city][0])}的住宿'
+               f'<s>Agoda 沒辦法只看單一車站周邊，連過去是整個城市</s></span><span class="aga">→</span></a>'
+               if agoda_url(_FD_CITY[city][0]) else '')
+            + '</div>'
             f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {checked}，'
             '這一頁自己整理的資料在上面，廣告與那些資料沒有關係。</p></aside>')
 
