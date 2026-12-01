@@ -2546,6 +2546,21 @@ if os.path.exists('splash.json') and json.load(open('splash.json', encoding='utf
     EN_PAGES['/osaka/splash/'] = '/en/osaka/splash/'
     _EN_NAV.append(('/en/osaka/splash/', '🎭 Splash show bar, Osaka'))
 
+# 其他英文頁：en_pages/*.py 一個主題一個檔，在站內搜尋之前用 exec 跑（共用 gen.py 的全域變數）。
+# 檔頭用註解登記：# page: /中文網址/ | 總覽頁上的英文短名 | 分類
+# 中文頁要在寫檔前就知道有沒有英文版（hreflang 與切換鈕在 write() 補），所以這裡先只讀檔頭。
+EN_MODS = []
+EN_HUB = []   # (分類, 英文網址, 短名)
+for _f in sorted(glob.glob('en_pages/*.py')):
+    _hdr = [l[len('# page:'):].strip() for l in open(_f, encoding='utf-8') if l.startswith('# page:')]
+    if not _hdr:
+        continue
+    EN_MODS.append(_f)
+    for _h in _hdr:
+        _zu, _lab, _grp = [x.strip() for x in _h.split('|')]
+        EN_PAGES[_zu] = '/en' + _zu
+        EN_HUB.append((_grp, '/en' + _zu, _lab))
+
 def en_alt(zh_url):
     """中英兩版互加的 hreflang；x-default 指中文版"""
     en_url = EN_PAGES.get(zh_url)
@@ -2583,9 +2598,11 @@ def en_head(title, desc, zh_url, extra=''):
 def en_topnav(zh_url):
     links = ''.join(f'<a href="{U(u)}"{" class=cur" if u == EN_PAGES.get(zh_url) else ""}>{html.escape(t)}</a>'
                     for u, t in _EN_NAV)
+    hub = '<a href="/en/">📚 All guides in English</a>' if EN_HUB else ''
     return ('<!--nh--><nav class="top">'
             f'<details name="topnav"><summary>🌙 Japan after dark</summary><div class="dd">{links}</div></details>'
-            f'<details class="burger"><summary>☰ Menu</summary><div class="dd">{links}</div></details>'
+            + (f'<a href="/en/">📚 All English guides</a>' if EN_HUB else '')
+            + f'<details class="burger"><summary>☰ Menu</summary><div class="dd">{hub}{links}</div></details>'
             '</nav><!--/nh-->')
 
 def en_foot(aff=False):
@@ -3193,7 +3210,8 @@ _KLOOK_KINDS = ('esim',)
 def _no_klook(path):
     u = path[:-len('index.html')].strip('/') if path.endswith('index.html') else path.strip('/')
     # 英文版（en/…）跟著它的中文頁：中文頁在名單裡，英文頁就也在
-    return u in _NO_KLOOK or (u.startswith('en/') and u[3:] in _NO_KLOOK)
+    # 英文頁一律不載 Drive：它會在瀏覽器改寫 KKday／Klook 連結，英文頁的版位只用聯盟網的 KKday 英文商品頁
+    return u in _NO_KLOOK or u == 'en' or u.startswith('en/')
 
 def _ad_other(used):
     for k in _AD_ROTATE:
@@ -3566,6 +3584,15 @@ def write(path,content):
             content = _ja_gloss(content)
         if _no_klook(path):
             content = content.replace(DRIVE, '', 1)
+        # 有英文版的中文頁、和英文頁本身：補 hreflang 與 h1 上方的中英切換鈕（已經自己加了的不重複）
+        _zu = '/' + path[:-len('index.html')] if path.endswith('index.html') else None
+        if _zu and _en:
+            _zu = _zu[3:]
+        if _zu in EN_PAGES:
+            if 'hreflang="en"' not in content.split('</head>', 1)[0]:
+                content = content.replace('</head>', en_alt(_zu) + '</head>', 1)
+            if 'class="langtg"' not in content:
+                content = re.sub(r'(<h1[\s>])', lambda m: lang_toggle(_zu, 'en' if _en else 'zh') + m.group(1), content, count=1)
         # 內容雜湊不含頁尾的「最後更新」時間（建好 sitemap 後才回填成這頁
         # 真正變動的時間）與 <!--nh--> 包住的順帶機票按鈕，否則每次重建
         # 每一頁都會被判定有變，lastmod 永遠是今天。
@@ -37899,6 +37926,32 @@ if os.path.exists('snowfes.json'):
       + f'<p class="disc">活動內容以札幌雪祭官網為準，整理可能有疏漏。查證於 {SNF["checked"]}。</p>'
       + foot())
     pages.append(('/sapporo/snow-festival/', 0.7))
+
+# ---------- 英文頁（en_pages/*.py）與英文總覽 ----------
+_en_todo = []          # 模組裡發現中文版改過、英文還沒跟上的，最後一起印
+for _f in EN_MODS:
+    exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'))
+if EN_HUB:
+    _hub_all = [('Japan after dark', u, t) for u, t in _EN_NAV] + EN_HUB
+    _hub_grp = list(dict.fromkeys(g for g, _, _ in _hub_all))
+    _hub_ok = [(g, u, t) for g, u, t in _hub_all if os.path.exists(u.lstrip('/') + 'index.html')]
+    write('en/index.html',
+      head('Japan Travel Guides in English: Shows, Tickets, Trains and Seasonal Events',
+           'Plain-English guides to things in Japan whose official info is mostly in Japanese: how to get tickets, '
+           'opening days, house rules and seasonal dates, checked against official sources.', 'en/')
+      .replace('<html lang="zh-Hant">', '<html lang="en">', 1)
+      + en_topnav('/en/')
+      + '<h1>Japan travel guides in English</h1>'
+      + '<p class="lede">Each guide pulls together what the official Japanese sources say: prices in yen, opening days, '
+        'how booking works and the rules. Dates that change are recalculated every day.</p>'
+      + ''.join(f'<h2>{html.escape(g)}</h2><div class="cities">'
+                + ''.join(f'<a class="ct" href="{U(u)}"><b>{html.escape(t)}</b></a>' for g2, u, t in _hub_ok if g2 == g)
+                + '</div>' for g in _hub_grp if any(g2 == g for g2, _, _ in _hub_ok))
+      + en_foot())
+    pages.append(('/en/', 0.6))
+    print(f'   英文頁：{len(_hub_ok)} 頁（模組 {len(EN_MODS)} 個）')
+for _t in dict.fromkeys(_en_todo):
+    print(f'   ⚠ 英文版待更新：{_t}')
 
 # ---------- 站內搜尋 ----------
 # 純前端：兩個 JSON 檔加一段 script，不需要任何外部服務，也不記錄誰搜了什麼。
