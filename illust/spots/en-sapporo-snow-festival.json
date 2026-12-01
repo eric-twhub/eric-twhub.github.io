@@ -1,0 +1,58 @@
+{
+ "page": "/en/sapporo/snow-festival/",
+ "dir": "sapporo-snow-festival",
+ "_說明": "英文版札幌雪祭頁的插圖牆，圖與中文版共用（illust/sp/sapporo-snow-festival/），說明文字是 sapporo-snow-festival.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "The three sites",
+   "h2": "What's at each site",
+   "intro": "Odori is for the big snow sculptures, Susukino for ice sculptures, and Tsudome for playing in the snow. The 2027 themes come out in mid-December on the official site; these pictures show what's there every year.",
+   "gallery": [
+    [
+     "odori",
+     "The Odori site runs along Odori Park from West 1 to West 11-chome, about 1.1 km, with large, medium and small sculptures and ones made by local residents lined up along the park"
+    ],
+    [
+     "night",
+     "Odori Park is open all day with no ticket, and the sculptures are lit until 22:00"
+    ],
+    [
+     "susukino",
+     "The Susukino site is on Sapporo Ekimae-dori, themed around playing with and touching ice; the ice sculptures are lit under the neon until 23:00 (22:00 on the last day)"
+    ],
+    [
+     "fish",
+     "Susukino has ice sculptures with fish frozen inside the blocks; in 2026 the site showed 60 ice sculptures in all"
+    ],
+    [
+     "carving",
+     "In 2026 the Susukino site had a live ice carving demonstration area and showed competition pieces by ice carvers from around Japan"
+    ],
+    [
+     "slider",
+     "The favorites at Tsudome are the big tube slide, where you ride down on an inflatable ring, and snow rafting; there's food and a rest area indoors"
+    ]
+   ]
+  },
+  {
+   "end_of": "The three sites",
+   "remind": [
+    [
+     "r-hatgloves",
+     "Wear a hat and gloves for the rides at Tsudome",
+     "In 2026 every ride at Tsudome required a hat and gloves. The site has no parking, not even a spot to drop people off."
+    ]
+   ]
+  },
+  {
+   "end_of": "Before you go",
+   "remind": [
+    [
+     "r-crosswalk",
+     "Crosswalks and the edges of heated pavement are where people slip",
+     "The official guide to walking on snow warns that crosswalks are slippery, and that there can be a step where heated pavement ends. Where anti-slip sand has been spread, walk on the sand."
+    ]
+   ]
+  }
+ ]
+}

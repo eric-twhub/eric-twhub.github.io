@@ -1,0 +1,54 @@
+{
+ "page": "/en/japan-skytree/",
+ "dir": "japan-skytree",
+ "_說明": "英文版晴空塔頁的插圖牆，圖與中文版共用（illust/sp/japan-skytree/），說明文字是 japan-skytree.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Ticket types",
+   "h2": "What's up there",
+   "intro": "The elevator first takes you to the Tembo Deck on floor 350, with two more floors below it at 345 and 340. If you bought the Tembo Galleria, change elevators on floor 350 to go up to 445 to 450 m.",
+   "gallery": [
+    [
+     "deck",
+     "The 350 m Tembo Deck is glass all the way round; the official site says on a clear day you can see across the whole Kanto Plain"
+    ],
+    [
+     "galleria",
+     "The Tembo Galleria is a sloping glass tube that winds around the tower from 445 m to 450 m; the highest point is 451.2 m"
+    ],
+    [
+     "post",
+     "Floor 345 has a Skytree postbox; letters posted here get a commemorative postmark before they're sent"
+    ],
+    [
+     "glassfloor",
+     "Floor 340 has a glass floor about 2 by 3 m; stand on it to see the steel frame and the streets far below"
+    ],
+    [
+     "cafe",
+     "The café bar on floor 350 is standing only and the café on floor 340 has seats; both are by the windows"
+    ]
+   ]
+  },
+  {
+   "end_of": "Good to know on the day",
+   "remind": [
+    [
+     "r-down",
+     "The elevator down is on floor 340",
+     "The elevator up stops at floor 350, but the one going back down is on the lowest floor, 340, so you walk down past floor 345 to reach it. The glass floor is on 340 too, so you'll pass it on the way."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-4f",
+     "The entrance is on the 4th floor, not the 1st",
+     "The stations connect to Skytree, but the observation deck entrance is on the 4th floor: from the Oshiage Station gates, take the escalators up to the 4th floor, then walk outside to the main entrance. The counter on the 1st floor is for groups only."
+    ]
+   ]
+  }
+ ]
+}

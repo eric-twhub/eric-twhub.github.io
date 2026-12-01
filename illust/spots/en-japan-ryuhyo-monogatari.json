@@ -1,0 +1,54 @@
+{
+ "page": "/en/japan-ryuhyo-monogatari/",
+ "dir": "japan-ryuhyo-monogatari",
+ "_說明": "英文版流冰物語號頁的插圖牆，圖與中文版共用（illust/sp/japan-ryuhyo-monogatari/），說明文字是 japan-ryuhyo-monogatari.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Timetable",
+   "h2": "What you pass along the Sea of Okhotsk",
+   "intro": "Abashiri to Shiretoko-Shari takes under an hour one way. On the way the train slows down for a stretch to look at the sea, and it stops long enough at two stations for you to get off.",
+   "gallery": [
+    [
+     "train",
+     "Two cars: the green Sanmei (car 2) at the Shiretoko-Shari end and the purple Shisui (car 1) at the Abashiri end; no smoking anywhere on board"
+    ],
+    [
+     "slow",
+     "Between Kitahama and Hama-Koshimizu, near the bridge over the Tofutsu River, the train slows so everyone can look out; it doesn't slow down if the timetable changes at short notice"
+    ],
+    [
+     "kitahama",
+     "Trains 1 and 3 toward Shiretoko-Shari stop at Kitahama for about 11 minutes, and you can stand on the platform looking out over the Sea of Okhotsk"
+    ],
+    [
+     "roadside",
+     "Trains 2 and 4 toward Abashiri stop at Hama-Koshimizu for about 25 minutes; the roadside station is right next door, so you can get off and shop"
+    ],
+    [
+     "icebreaker",
+     "In drift ice season the Aurora icebreaker sightseeing ship also sails from Abashiri port, leaving from the Ryuhyo Kaido Abashiri roadside station; the large ship takes about 1 hour"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to buy tickets",
+   "remind": [
+    [
+     "r-tickets",
+     "A seat booking isn't a ticket",
+     "A ticketless reserved seat booked online is only the seat; the fare ticket is separate. The stations on the way don't take IC cards either, so board with a paper ticket."
+    ]
+   ]
+  },
+  {
+   "end_of": "On board and along the way",
+   "remind": [
+    [
+     "r-clock",
+     "Check the departure time before you get off",
+     "The 11-minute stop at Kitahama and the 25-minute stop at Hama-Koshimizu are scheduled, but they may be dropped if the timetable changes at short notice, so check when the train leaves before you step off."
+    ]
+   ]
+  }
+ ]
+}

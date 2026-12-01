@@ -1,0 +1,64 @@
+{
+ "page": "/en/japan-pokemon-cafe/",
+ "dir": "japan-pokemon-cafe",
+ "_說明": "英文版寶可夢咖啡廳頁的插圖牆，圖與中文版共用（illust/sp/japan-pokemon-cafe/），說明文字是 japan-pokemon-cafe.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Tokyo and Osaka cafes compared",
+   "h2": "What the cafes are like",
+   "intro": "Both cafes are on the upper floors of department stores. The menu has mains, desserts and drinks, each with a Pokémon theme; the pictures show ordinary dishes.",
+   "gallery": [
+    [
+     "stores",
+     "Tokyo is on the 5th floor of the Nihonbashi Takashimaya S.C. East Building; Osaka is on the 9th floor of Daimaru Shinsaibashi's main building, linked underground to exit 4 of Shinsaibashi subway station"
+    ],
+    [
+     "meal",
+     "Mains include curry, hamburg steak and omurice; everyone aged 6 and over orders at least one food or drink item"
+    ],
+    [
+     "sweets",
+     "Desserts include sundaes and pancakes, and you can also just order drinks such as latte art, cocoa or juice"
+    ],
+    [
+     "cup",
+     "Some drinks come with a mug, glass or stainless-steel cup you can take home, but the cups can't be bought on their own"
+    ],
+    [
+     "takeout",
+     "No booking? On the 2nd floor of Sunshine City Alpa in Ikebukuro there's a takeaway sweets shop run by the Pokémon Cafe, with no booking and tables in the shop"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to book",
+   "remind": [
+    [
+     "r-mailcode",
+     "Lost the code email? No need to start over",
+     "If you delete the email with your verification code by mistake, press the button to resend the code. If you typed your email wrong, go back one step to the details page and fix it."
+    ]
+   ]
+  },
+  {
+   "end_of": "Booking rules",
+   "remind": [
+    [
+     "r-together",
+     "Split into two bookings but want to sit together?",
+     "When a group of 7 or more splits into two bookings, use the same booking name, time and seat type for both, then contact the cafe in advance. They'll try to seat you close together, but it isn't guaranteed."
+    ]
+   ]
+  },
+  {
+   "end_of": "Menu prices",
+   "remind": [
+    [
+     "r-cup",
+     "Drinks with a cup can't be changed, not even hot or iced",
+     "Once you order a drink that comes with goods, you can't switch it to another item, change it between hot and iced, or swap the cup design. After last order, you can't add anything."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "page": "/en/japan-harry-potter-tokyo/",
+ "dir": "japan-harry-potter-tokyo",
+ "_說明": "英文版哈利波特影城頁的插圖牆，圖與中文版共用（illust/sp/japan-harry-potter-tokyo/），說明文字是 japan-harry-potter-tokyo.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's inside",
+   "intro": "The studio tour shows the films' sets and costumes. There's no time limit inside, but you can't go back in once you leave. Here are a few things the official site mentions.",
+   "gallery": [
+    [
+     "station",
+     "The studio tour is right by Toshimaen Station on the Seibu lines and the Toei Oedo Line, about 2 minutes on foot"
+    ],
+    [
+     "sets",
+     "The sets were built for Tokyo by the same team that made the original film sets, and some costumes were actually worn during filming"
+    ],
+    [
+     "video",
+     "There are several filming experiences inside: scan the QR code at each one, and you can download your own video afterwards"
+    ],
+    [
+     "guide",
+     "You can add a digital guide, available in Japanese, English, Chinese, Korean and Traditional Chinese"
+    ],
+    [
+     "locker",
+     "There are paid lockers and change machines indoors and outdoors; large suitcases are best left in the outdoor lockers"
+    ],
+    [
+     "bus",
+     "Since March 2026, the airport limousine bus from Haneda towards Hikarigaoka and Nerima stops at the studio, right by the entrance"
+    ]
+   ]
+  },
+  {
+   "end_of": "Good to know on the day",
+   "remind": [
+    [
+     "r-group",
+     "Take group photos outside",
+     "You can take photos and video almost everywhere inside (except the opening pre-show and the green-screen areas), but not group photos. The official site suggests taking them in the park area in front of the entrance after your visit."
+    ],
+    [
+     "r-video30",
+     "Filming-experience videos are kept for 30 days",
+     "Videos from the filming experiences are stored for 30 days, after which you can't download them. The official site suggests registering your QR code on the official member page first, so scanning on the day goes smoothly."
+    ]
+   ]
+  }
+ ]
+}

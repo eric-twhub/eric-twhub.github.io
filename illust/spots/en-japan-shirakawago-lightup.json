@@ -1,0 +1,60 @@
+{
+ "page": "/en/japan-shirakawago-lightup/",
+ "dir": "japan-shirakawago-lightup",
+ "_說明": "英文版白川鄉點燈頁的插圖牆，圖與中文版共用（illust/sp/japan-shirakawago-lightup/），說明文字是 japan-shirakawago-lightup.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Five ways to attend",
+   "h2": "What's in Ogimachi village",
+   "intro": "The light-up takes place in Ogimachi, Shirakawa village: a World Heritage village of gassho-zukuri houses, and a place where people live.",
+   "gallery": [
+    [
+     "gassho",
+     "Gassho-zukuri houses have steep roofs of timber beams shaped like hands pressed together in prayer (gassho), built for Shirakawa-go's deep, heavy snow"
+    ],
+    [
+     "lightup",
+     "On the four light-up nights the whole village is lit, and the Ogimachi Castle Site Observation Deck looks over all of it; but only people with an observation deck ticket can go up"
+    ],
+    [
+     "wada",
+     "Wada House is a gassho-zukuri house open to visitors, and the path to the observation deck goes up the lane behind it, about 15 to 20 minutes on foot"
+    ],
+    [
+     "onsen",
+     "About a minute's walk from the Shirakawa-go bus terminal is Shirakawa-go no Yu, where you can just take a bath; the official site says many people warm up there after walking around"
+    ]
+   ]
+  },
+  {
+   "end_of": "Five ways to attend",
+   "remind": [
+    [
+     "r-neck",
+     "Keep your entry ticket around your neck",
+     "The entry ticket comes in a holder you wear around your neck, at the gate and the whole time you're in the village. The color changes every day, and it's only valid on its day."
+    ]
+   ]
+  },
+  {
+   "end_of": "The observation deck",
+   "remind": [
+    [
+     "r-turns",
+     "A deck ticket doesn't let you pick your time",
+     "People go up to the deck in three groups, at times set by staff that you can't choose. In heavy snow, nobody may be allowed up, for safety."
+    ]
+   ]
+  },
+  {
+   "end_of": "Visiting in the daytime on light-up days",
+   "remind": [
+    [
+     "r-trail",
+     "Set off early for the deck in the daytime",
+     "On light-up days no cars can drive up to the observation deck all day, and the shuttle bus doesn't run in the 12:00 hour. Walking up from behind Wada House takes about 15 to 20 minutes, and you can't start up after 15:45."
+    ]
+   ]
+  }
+ ]
+}

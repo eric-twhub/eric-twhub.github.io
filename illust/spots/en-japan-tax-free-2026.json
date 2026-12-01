@@ -1,0 +1,33 @@
+{
+ "page": "/en/japan-tax-free-2026/",
+ "dir": "japan-tax-free-2026",
+ "_說明": "英文版免稅新制頁的插圖牆，圖與中文版共用（illust/sp/japan-tax-free-2026/），說明文字是 japan-tax-free-2026.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "end_of": "Old and new systems compared",
+   "remind": [
+    ["r-stamp", "Using the automated gates? Ask for a stamp on arrival", "Without an entry stamp in your passport, the store can't check your date of entry and can't sell to you tax-free. If you enter Japan through the automated gates, ask an officer for a stamp right there at immigration; you can't get one later."],
+    ["r-qr", "No screenshots of the tax-free code", "At the checkout, open Visit Japan Web and show the tax-free code live; a screenshot doesn't count. If a poor connection stops it opening, just hand the staff your passport."]
+   ]
+  },
+  {
+   "before": "On the day you leave",
+   "h2": "Refund day, step by step",
+   "intro": "Under the new system, leaving Japan sits between paying and getting your money back. Here are the five steps in order; the details are in the text below.",
+   "gallery": [
+    ["pay", "At the checkout, show your passport (or the Visit Japan Web tax-free code) and pay the full price including tax; the store sends off the purchase record"],
+    ["bag", "At the airport, don't check your bags yet: take all your tax-free goods to the international departures hall, where the kiosks and the customs inspection area come before the check-in counters"],
+    ["kiosk", "Scan your passport at a tax-free kiosk; at Narita, Haneda and five other airports you can also join the customs Wi-Fi and press Confirm on your phone"],
+    ["light", "Green means done and you can check your bags; red means taking the goods to the customs inspection area to show an officer, and it only counts once they've seen them"],
+    ["refund", "After customs confirmation, the store or its refund operator pays you back, by transfer, to your card or in cash, depending on the store you bought from"]
+   ]
+  },
+  {
+   "end_of": "On the day you leave",
+   "remind": [
+    ["r-turn", "English-only screens: turn your phone sideways", "The online confirmation screens are only in English. The National Tax Agency says that if the display is cut off, turn your phone sideways, and if that doesn't help, scan your passport at a kiosk instead."],
+    ["r-cert", "Expensive items: keep the certificate on you", "The Japan Tourism Agency says that for single items of ¥1,000,000 or more before tax, customs may ask to see an appraisal or warranty certificate at confirmation. Keep it in your carry-on, not your checked bag."]
+   ]
+  }
+ ]
+}

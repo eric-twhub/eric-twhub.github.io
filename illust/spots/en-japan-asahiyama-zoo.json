@@ -1,0 +1,33 @@
+{
+ "page": "/en/japan-asahiyama-zoo/",
+ "dir": "japan-asahiyama-zoo",
+ "_說明": "英文版旭山動物園頁的插圖牆，圖與中文版共用（illust/sp/japan-asahiyama-zoo/），說明文字是 japan-asahiyama-zoo.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Tickets",
+   "h2": "What else to see besides the penguin walk",
+   "intro": "Most of the zoo's animal houses are built so you see the animals from underwater, from directly below or at their eye level, and the ones open in winter are just as good to visit.",
+   "gallery": [
+    ["walk", "The walkers are king penguins. They walk between the two red lines on the ground; spectators watch from outside the lines and can't step onto the path"],
+    ["tunnel", "The penguin house has an underwater tunnel with a 360-degree view: the penguins swim over your head and look as if they're flying"],
+    ["marineway", "The seal house's Marine Way is a cylindrical tank that the seals swim straight up and down through; the house also has fish from Hokkaido"],
+    ["dive", "The polar bear house has two enclosures. One is a big pool where you can watch the bears splash in and swim underwater"],
+    ["sealseye", "The other enclosure has no cage and a capsule-shaped viewing window, Seal's Eye, where you look up at the polar bears from a seal's height"],
+    ["snowleopard", "The big cat house has lions, Amur tigers, snow leopards and Amur leopards; one cage runs overhead, so you can watch the leopards from directly below"]
+   ]
+  },
+  {
+   "end_of": "The penguin walk",
+   "remind": [
+    ["r-flash", "Check that your flash is off", "The zoo specifically asks you to check whether your phone or camera is set to auto-flash. Tripods aren't allowed in the penguin, seal and polar bear houses, or in the penguin walk crowds."]
+   ]
+  },
+  {
+   "end_of": "Winter tips",
+   "remind": [
+    ["r-sled", "Leave the snow toys outside", "The zoo's list of banned items includes sleds and snowball makers, as well as kick scooters, balloons and tricycles."],
+    ["r-shuttle", "There's a free shuttle inside the zoo", "A free minibus runs between the East Gate and the spider monkey and capybara house about every 10 minutes, all year; it stops in bad weather."]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "page": "/en/japan-nintendo-museum/",
+ "dir": "japan-nintendo-museum",
+ "_說明": "英文版任天堂博物館頁的插圖牆，圖與中文版共用（illust/sp/japan-nintendo-museum/），說明文字是 japan-nintendo-museum.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's in the museum",
+   "intro": "The official site describes it as a place to learn about and experience the history of Nintendo's entertainment through the products it has made over the years. The museum has two floors.",
+   "gallery": [
+    [
+     "factory",
+     "The museum is Nintendo's Uji Ogura plant, built in 1969, where it once made toys, playing cards and hanafuda; it opened as a museum in 2024"
+    ],
+    [
+     "display",
+     "Many of the products Nintendo has made, from hanafuda to today, are on show, so you can match them against your own memories of playing"
+    ],
+    [
+     "coins",
+     "Each person's entry pass holds 10 museum tokens. Pick the hands-on exhibits you want, even the same one twice; you can't buy more, and they're valid that day only"
+    ],
+    [
+     "hanafuda",
+     "In the hanafuda workshop you make your own cards, learn the rules and play. Book on the day after you enter; it costs extra and can't be cancelled once booked"
+    ],
+    [
+     "burger",
+     "At the museum cafe you build your own burger from a choice of toppings, and there are special drinks too; the cafe and shop are only for ticket holders"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to buy",
+   "remind": [
+    [
+     "r-distribute",
+     "Your companions don't need a Nintendo Account",
+     "You can share tickets with your group, but they'd need a Nintendo Account. If you don't share them, that's fine: the buyer shows everyone's QR tickets on the day and you all go in together."
+    ]
+   ]
+  },
+  {
+   "end_of": "On the day",
+   "remind": [
+    [
+     "r-gate",
+     "After scanning your QR ticket, take the slip",
+     "When you scan your QR ticket at the security gate, it prints a voucher you exchange for your entry pass; the official site specially reminds you to take it. Your 10 tokens are stored on the entry pass."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-taxi",
+     "Not even a taxi from the station",
+     "The official site asks visitors to use public transport and specifically says taxis don't count. Taxis, cars, motorbikes and bicycles are all turned away; it's about 5 minutes on foot from the east exit of Kintetsu Ogura Station."
+    ]
+   ]
+  }
+ ]
+}

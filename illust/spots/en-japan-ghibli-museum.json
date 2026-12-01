@@ -1,0 +1,54 @@
+{
+ "page": "/en/japan-ghibli-museum/",
+ "dir": "japan-ghibli-museum",
+ "_說明": "英文版吉卜力美術館頁的插圖牆，圖與中文版共用（illust/sp/japan-ghibli-museum/），說明文字是 japan-ghibli-museum.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's inside",
+   "intro": "The museum is beside Inokashira Park in Mitaka, and you can explore it from the basement all the way up to the rooftop. These are a few of the places the official site introduces.",
+   "gallery": [
+    [
+     "building",
+     "The museum stands by the big trees of Inokashira Park, a building full of colour, with handmade stained glass in its windows and lamps"
+    ],
+    [
+     "hall",
+     "The central hall is open from bottom to top, with a spiral staircase, a bridge and a glass dome, and a big fan turning slowly overhead"
+    ],
+    [
+     "theater",
+     "The small basement cinema has only about 80 seats and shows original short films you can only see here; blue sky and flowers are painted on its walls and ceiling"
+    ],
+    [
+     "well",
+     "In the courtyard between the museum and the cafe there is a hand pump: pump hard and cold well water comes out"
+    ],
+    [
+     "cafe",
+     "The cafe's terrace is marked by a big straw hat; it serves cutlets, hot dogs, desserts and drinks, all made in its own kitchen"
+    ]
+   ]
+  },
+  {
+   "end_of": "On the day",
+   "remind": [
+    [
+     "r-nophoto",
+     "No photos, and the museum says why",
+     "The official site says the museum is an entrance to a story, and asks visitors not to point cameras at the exhibits but to see them with their own eyes, feel them, and take the memories home."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-bus",
+     "The community bus only runs while the museum is open",
+     "The bus from Mitaka Station to the museum runs only during opening hours, about every 15 minutes, and not at all on closing days. If it doesn't come, walk: it's about 15 minutes."
+    ]
+   ]
+  }
+ ]
+}

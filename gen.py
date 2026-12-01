@@ -37930,7 +37930,13 @@ if os.path.exists('snowfes.json'):
 # ---------- 英文頁（en_pages/*.py）與英文總覽 ----------
 _en_todo = []          # 模組裡發現中文版改過、英文還沒跟上的，最後一起印
 for _f in EN_MODS:
-    exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'))
+    # 英文模組讀的是中文區段留下的全域變數，gen.py 後段改名或重用變數就可能壞掉。
+    # 壞一個英文頁不能拖垮整站每天的建置：印出來、跳過，那幾頁這次不進 sitemap。
+    try:
+        exec(compile(open(_f, encoding='utf-8').read(), _f, 'exec'))
+    except Exception:
+        import traceback
+        print(f'   ⚠ 英文頁模組 {_f} 建置失敗，這次跳過：\n' + traceback.format_exc(limit=3))
 if EN_HUB:
     _hub_all = [('Japan after dark', u, t) for u, t in _EN_NAV] + EN_HUB
     _hub_grp = list(dict.fromkeys(g for g, _, _ in _hub_all))
@@ -38383,7 +38389,8 @@ write('sitemap-pages.xml', _SM_XML)
 _noad = []
 for _u, _pr in pages:
     _f = _page_file(_u)
-    if not _f.endswith('.html') or _u.startswith('/deals/') \
+    # 英文頁刻意不走 _AD_MAP（版位都是給台灣讀者的商品），只有模組自己放的 KKday 英文版位
+    if not _f.endswith('.html') or _u.startswith('/deals/') or _u.startswith('/en/') \
             or _u in _NO_AD_OK:
         continue
     try:

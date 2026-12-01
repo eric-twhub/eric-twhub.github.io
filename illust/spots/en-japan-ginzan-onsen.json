@@ -1,0 +1,54 @@
+{
+ "page": "/en/japan-ginzan-onsen/",
+ "dir": "japan-ginzan-onsen",
+ "_說明": "英文版銀山溫泉頁的插圖牆，圖與中文版共用（illust/sp/japan-ginzan-onsen/），說明文字是 japan-ginzan-onsen.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Who needs to book",
+   "h2": "What's in the onsen town",
+   "intro": "Ginzan Onsen is a small hot spring town along both banks of the Ginzan River. These are some of the spots on the official site's walking page.",
+   "gallery": [
+    [
+     "street",
+     "Walk down the slope and inns line both banks of the Ginzan River; the official site says it feels like stepping back in time"
+    ],
+    [
+     "bridge",
+     "The bridge at the entrance to the onsen town is Shirogane Bridge, with a covered spot to sit and rest at the onsen-town end"
+    ],
+    [
+     "ashiyu",
+     "The Waraku footbath is by the Ginzan River at the entrance to the onsen town; anyone can use it, and it uses water straight from the spring"
+    ],
+    [
+     "baths",
+     "The town has public baths: Oyu (Kajikayu) in the middle of the street, and the modern-looking Shirogane-yu next to Shirogane Bridge"
+    ],
+    [
+     "falls",
+     "Shirogane Falls in the onsen town drops 22 m, and in front of it stands a Jizo statue that people pray to for health and long life"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to book",
+   "remind": [
+    [
+     "r-return",
+     "Your return run is printed on the ticket",
+     "Every ticket shows the return run you get priority on (90 minutes after your outbound departure). To leave earlier you have to queue for a seat, and if you miss that run you lose priority."
+    ]
+   ]
+  },
+  {
+   "end_of": "Official safety warnings",
+   "remind": [
+    [
+     "r-diamond",
+     "The diamonds mark the middle of the street",
+     "The diamond-shaped tiles or metal plates down the middle of the street mark the center line: walk on the river side. The official site adds that the river side only gets less snow falling from the roofs; it isn't completely safe."
+    ]
+   ]
+  }
+ ]
+}

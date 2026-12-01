@@ -1,0 +1,63 @@
+{
+ "page": "/en/japan-chiikawa-park/",
+ "dir": "japan-chiikawa-park",
+ "_說明": "英文版吉伊卡哇樂園頁的插圖牆，圖與中文版共用（illust/sp/japan-chiikawa-park/），說明文字是 japan-chiikawa-park.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's inside",
+   "intro": "The park is in Sunshine City's Annex building: the basement floor has the exhibits and activities, and the 1st floor is the shop, with photo spots all along the way.",
+   "gallery": [
+    [
+     "entrance",
+     "The park is in the Annex of Sunshine City, Ikebukuro, and the entrance is on the basement floor"
+    ],
+    [
+     "theater3",
+     "First comes a welcome theater, where a film on three joined screens takes you into the world of the story"
+    ],
+    [
+     "mirror",
+     "A brightly coloured mirror corridor, where the mirrors reflect each other and seem to go on forever"
+    ],
+    [
+     "3d",
+     "The Forest Observatory is a 3D theater where you see all kinds of creatures"
+    ],
+    [
+     "game",
+     "The game area has two games, rolling a ball into a hole and catching with a net; get one in and you win a prize, and there's a small prize if you don't"
+    ],
+    [
+     "shop",
+     "The 1st floor is the shop: plush charms, stationery and home goods, clothes, popcorn and snacks, and items printed with your name on the spot"
+    ]
+   ]
+  },
+  {
+   "end_of": "Where to buy",
+   "remind": [
+    [
+     "r-phone",
+     "No smartphone, no entry",
+     "The official site says you need a smartphone on the day, both to show your ticket and to use the activities inside, and without one you can't enter. With Asoview tickets you show the QR code on the website or app."
+    ]
+   ]
+  },
+  {
+   "end_of": "On the day",
+   "remind": [
+    [
+     "r-oneway",
+     "Once you go up to the shop, you can't go back",
+     "From the 1st-floor shop you can't return to the exhibits and activities on the basement floor, so finish your photos and the theaters downstairs before going up."
+    ],
+    [
+     "r-tripod",
+     "No tripods, no extended selfie sticks",
+     "Bags are checked at the entrance. Monopods and tripods aren't allowed, and selfie sticks and similar gear can't be extended. Some areas don't allow flash or video lights."
+    ]
+   ]
+  }
+ ]
+}

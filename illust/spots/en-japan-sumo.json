@@ -1,0 +1,64 @@
+{
+ "page": "/en/japan-sumo/",
+ "dir": "japan-sumo",
+ "_說明": "英文版大相撲頁的插圖牆，圖與中文版共用（illust/sp/japan-sumo/），說明文字是 japan-sumo.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Ticket prices in Tokyo",
+   "h2": "The ring and the seats",
+   "intro": "One ticket covers the whole day, but where you sit makes a big difference: box seats on the floor, individual chair seats, or ringside seats right next to the ring.",
+   "gallery": [
+    [
+     "dohyo",
+     "Six tournaments a year, 15 days each; in Tokyo the January, May and September tournaments are all at Ryogoku Kokugikan"
+    ],
+    [
+     "masu",
+     "Box seats (masu-seki) are squares on the floor; the 4-person box price is for the whole box, not per person"
+    ],
+    [
+     "chair",
+     "Chair seats are one per person; the English site sells S, A, B and C, and the cheapest, D, is only on the Japanese site"
+    ],
+    [
+     "tamari",
+     "Ringside seats are right by the ring, for ages 16 and over, with no photos, phones or eating; the English site doesn't sell them"
+    ],
+    [
+     "day",
+     "Doors open at 8:45 and one ticket lasts all day; the top-division wrestlers only start around 14:00 and finish around 18:00"
+    ]
+   ]
+  },
+  {
+   "end_of": "Buying on the official English site",
+   "remind": [
+    [
+     "r-print",
+     "You can't print tickets before you leave home",
+     "Tickets bought on the English site can only be printed at 7-Eleven stores in Japan, and you only see your seat number when you print. If you lose the printed ticket, you can't get in."
+    ]
+   ]
+  },
+  {
+   "end_of": "Ticket prices in Tokyo",
+   "remind": [
+    [
+     "r-age",
+     "Children: everyone aged 4 and over needs a ticket",
+     "Everyone aged 4 and over needs a ticket, and apart from chair seat D on the Japanese site there are no children's prices. Ringside seats are for ages 16 and over."
+    ]
+   ]
+  },
+  {
+   "end_of": "On the day",
+   "remind": [
+    [
+     "r-reentry",
+     "Leave Ryogoku Kokugikan and you can come back only once",
+     "Ryogoku Kokugikan allows only one re-entry, and you must be back before 17:00; for the November tournament in Fukuoka the rule is different, and you can go in and out multiple times."
+    ]
+   ]
+  }
+ ]
+}

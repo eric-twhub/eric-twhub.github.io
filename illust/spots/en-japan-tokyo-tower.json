@@ -1,0 +1,49 @@
+{
+ "page": "/en/japan-tokyo-tower/",
+ "dir": "japan-tokyo-tower",
+ "_說明": "英文版東京鐵塔頁的插圖牆，圖與中文版共用（illust/sp/japan-tokyo-tower/），說明文字是 japan-tokyo-tower.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's up there",
+   "intro": "There are two observation decks: the Main Deck at 150 m (on two floors) and the Top Deck at 250 m. The elevators leave from the 1st floor of Foot Town at the base of the tower, and the outdoor stairs start from its roof.",
+   "gallery": [
+    [
+     "maindeck",
+     "The 150 m Main Deck has two floors with a café and a souvenir shop, so you can sit down and rest with a view"
+    ],
+    [
+     "skywalk",
+     "The 1st floor of the Main Deck has a glass floor where you look straight down 150 m to the ground"
+    ],
+    [
+     "topdeck",
+     "The 250 m Top Deck is decorated with geometric mirrors and LED lights, and the mirrors reflect the city outside"
+    ],
+    [
+     "stairs",
+     "About 600 outdoor steps climb from the Foot Town roof to 150 m; the official site says it takes about 12 to 13 minutes, and climbers get a certificate that isn't sold"
+    ],
+    [
+     "lightup",
+     "At night the Landmark Light is orange in its winter version and white in summer; some nights it changes to special lighting such as the Diamond Veil"
+    ]
+   ]
+  },
+  {
+   "end_of": "Good to know on the day",
+   "remind": [
+    [
+     "r-transfer",
+     "Change elevators halfway to the Top Deck",
+     "No elevator goes straight to 250 m: first go up to the 150 m Main Deck, then change at the Top Deck Gate on its 2nd floor. The elevator back down is on the 1st floor of the Main Deck."
+    ],
+    [
+     "r-stairs",
+     "Once you're on the stairs, you can't switch to the elevator",
+     "There's nowhere to switch to an elevator partway along the outdoor stairs, and going up and coming down use different routes. Both close in rain, bad weather or when a heatstroke alert is issued; you can only take the elevator down once you reach the Main Deck."
+    ]
+   ]
+  }
+ ]
+}

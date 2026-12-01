@@ -1,0 +1,58 @@
+{
+ "page": "/en/japan-zao-juhyo/",
+ "dir": "japan-zao-juhyo",
+ "_說明": "英文版藏王樹冰頁的插圖牆，圖與中文版共用（illust/sp/japan-zao-juhyo/），說明文字是 japan-zao-juhyo.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Yamagata side: the Zao Ropeway",
+   "h2": "How the snow monsters form",
+   "intro": "Snow monsters are firs on the mountain wrapped in layer after layer of ice and snow, built up by the winter monsoon winds and clouds.",
+   "gallery": [
+    [
+     "ebi",
+     "Droplets in the clouds that are below freezing but still liquid freeze the moment they hit the fir branches, and rows of ice like shrimp tails grow on the windward side"
+    ],
+    [
+     "season",
+     "The trees start getting coated in November and December, grow through January and are biggest in February; in March they thin as it warms, and one rain can bring a whole area down"
+    ],
+    [
+     "ropeway",
+     "Juhyo Kogen Station, halfway up at 1,331 m, is a ski area; for the snow monsters, ride on to the area around Jizo Sancho Station at 1,661 m"
+    ],
+    [
+     "jizo",
+     "Near Jizo Sancho Station stands the Zao Jizo statue, which the official site lists among the sights at the summit station"
+    ],
+    [
+     "night",
+     "On light-up nights the snow monsters are lit in color; the night snowcat runs from Juhyo Kogen Station to above Tower 4 of the Sancho Line and back, without reaching the summit station"
+    ],
+    [
+     "sumikawa",
+     "On the Miyagi side you ride a snowcat into the field of snow monsters: about 45 minutes each way, with about 10 minutes to walk around before it heads back"
+    ]
+   ]
+  },
+  {
+   "end_of": "Yamagata side: the Zao Ropeway",
+   "remind": [
+    [
+     "r-blizzard",
+     "Expect a blizzard, not blue sky",
+     "The official site says Zao rarely sees clear days in January and February: winds of 10 to 15 meters per second and an average of -10 to -15°C. That's the weather the snow monsters grow in."
+    ]
+   ]
+  },
+  {
+   "end_of": "Yamagata side at night: light-up and night snowcat",
+   "remind": [
+    [
+     "r-qr",
+     "The QR code on the poster won't scan",
+     "The official site itself says the QR code on the night snowcat poster is too blurry to read. Book with the button at the bottom of the page instead, labeled ツアーチケットお申し込み (tour ticket application)."
+    ]
+   ]
+  }
+ ]
+}

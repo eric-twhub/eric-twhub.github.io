@@ -1,0 +1,54 @@
+{
+ "page": "/en/tokyo/teamlab/",
+ "dir": "tokyo-teamlab",
+ "_說明": "英文版 teamLab 頁的插圖牆，圖與中文版共用（illust/sp/tokyo-teamlab/），說明文字是 tokyo-teamlab.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's inside the two museums",
+   "intro": "The first four pictures are teamLab Planets in Toyosu, and the last is teamLab Borderless in Azabudai. The works on show change; see the official pages for what's on.",
+   "gallery": [
+    [
+     "koi",
+     "At Planets you walk barefoot into water where koi on the surface turn into scattering flowers when they touch people, and the flowers change with the season"
+    ],
+    [
+     "orchids",
+     "The Floating Flower Garden is hung with real orchids; wherever you walk, the flowers rise up and leave a space around you"
+    ],
+    [
+     "spheres",
+     "A room full of glowing spheres: push or tap one and it changes colour and makes a sound, which passes on to the spheres around it"
+    ],
+    [
+     "moss",
+     "The outdoor moss garden has egg-shaped objects that reflect their surroundings by day and glow by themselves after sunset; knock one over and it slowly rights itself"
+    ],
+    [
+     "butterflies",
+     "At Borderless the works move out of their rooms and mix with other works, like swarms of butterflies made of light; there's deliberately no map"
+    ]
+   ]
+  },
+  {
+   "end_of": "Planets in Toyosu has far more rules",
+   "remind": [
+    [
+     "r-barefoot",
+     "Socks off too",
+     "At Planets you take off your shoes and your socks before going in and walk barefoot; taking off just your shoes isn't enough. You wade through water and even adults may get wet to the knee, and free shorts are lent inside."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-underground",
+     "Borderless is on B1: don't go up to the street",
+     "Exit 5 of Kamiyacho Station is connected underground, and the official page specifically says not to go up to street level but to follow the underground passage. The entrance is on B1 of Azabudai Hills Garden Plaza B."
+    ]
+   ]
+  }
+ ]
+}

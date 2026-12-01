@@ -1,0 +1,58 @@
+{
+ "page": "/en/japan-shibuya-sky/",
+ "dir": "japan-shibuya-sky",
+ "_說明": "英文版 SHIBUYA SKY 頁的插圖牆，圖與中文版共用（illust/sp/japan-shibuya-sky/），說明文字是 japan-shibuya-sky.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's up there",
+   "intro": "The observation deck has three parts: SKY GATE, the way up from the 14th to the 45th floor; SKY GALLERY, the indoor corridor on the 46th floor; and SKY STAGE, the open-air rooftop.",
+   "gallery": [
+    [
+     "elevator",
+     "The lift from the 14th to the 45th floor plays images on its ceiling with surround sound all the way up"
+    ],
+    [
+     "gallery",
+     "The 46th floor is SKY GALLERY, an indoor observation corridor that stays open when the rooftop is closed for weather"
+    ],
+    [
+     "edge",
+     "SKY EDGE on the rooftop is the popular photo corner, looking down on the Shibuya Crossing and out across all of Tokyo"
+    ],
+    [
+     "compass",
+     "At the highest point of the rooftop there's a big compass on the ground; stand in the middle and look out in every direction"
+    ],
+    [
+     "hammock",
+     "The rooftop has a rest area with net hammocks, where you can lie back and watch the sky"
+    ],
+    [
+     "lights",
+     "From 7 pm every evening, on the hour and half hour, beams of light shoot into the sky from the rooftop, changing with the season"
+    ]
+   ]
+  },
+  {
+   "end_of": "Rooftop rules",
+   "remind": [
+    [
+     "r-locker",
+     "Even hats and headphones go in the locker",
+     "Before the rooftop you leave things in the dedicated lockers on the 46th floor: bags, tripods and selfie sticks, and also hats and headphones. Your phone and a camera worn on you are fine."
+    ]
+   ]
+  },
+  {
+   "end_of": "Opening hours and entrance",
+   "remind": [
+    [
+     "r-14f",
+     "Your slot is for reaching the 14th floor",
+     "Your 20-minute slot is the time to get to the 14th-floor entrance, not the rooftop. From the 14th floor a lift takes you up to the 45th, which leads on to the 46th floor and the rooftop."
+    ]
+   ]
+  }
+ ]
+}

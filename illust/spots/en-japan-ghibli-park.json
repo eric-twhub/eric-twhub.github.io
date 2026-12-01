@@ -1,0 +1,58 @@
+{
+ "page": "/en/japan-ghibli-park/",
+ "dir": "japan-ghibli-park",
+ "_說明": "英文版吉卜力公園頁的插圖牆，圖與中文版共用（illust/sp/japan-ghibli-park/），說明文字是 japan-ghibli-park.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "The two tickets sold to overseas visitors",
+   "h2": "What's in the park",
+   "intro": "Ghibli Park sits inside the Expo 2005 Aichi Commemorative Park and has five areas: Ghibli's Grand Warehouse, Hill of Youth, Dondoko Forest, Mononoke Village and the Valley of Witches.",
+   "gallery": [
+    [
+     "warehouse",
+     "In Ghibli's Grand Warehouse, a central staircase of colourful mosaic tiles runs between the first and second floors under a skylight; there are also exhibitions, shops and a cafe"
+    ],
+    [
+     "cinema",
+     "The warehouse's cinema has about 170 seats and also screens, in rotation, the original short films made for the Ghibli Museum"
+    ],
+    [
+     "hill",
+     "A Himalayan cedar stands in the middle of the roundabout on Hill of Youth; the Earth House sells postcards and stamps, and you can post them in the roundabout's postbox"
+    ],
+    [
+     "slopecar",
+     "In Dondoko Forest a slope car modelled on Nagoya's old city trams runs up to the top of the hill; people with strollers or wheelchairs board first"
+    ],
+    [
+     "gohei",
+     "Under the thatched roof of the ironworks in Mononoke Village you can grill gohei mochi over charcoal yourself; ages 10 and up, about 20 minutes"
+    ],
+    [
+     "witches",
+     "The Valley of Witches is a European-style street; its half-timbered bakery sells baguettes, round loaves and breads that are easy to eat as you walk"
+    ]
+   ]
+  },
+  {
+   "end_of": "The two tickets sold to overseas visitors",
+   "remind": [
+    [
+     "r-standard",
+     "Standard pass: get a voucher for the three houses first",
+     "Same-day tickets for the Okino House, Howl's Castle and the Witch's House start with a voucher handed out by the ticket wagon in the Valley of Witches (from 10:00 on weekdays, 9:00 on weekends and holidays). You buy at the time on the voucher; earlier arrivals get earlier times, and when they're gone, they're gone."
+    ]
+   ]
+  },
+  {
+   "end_of": "Rules to know before you buy",
+   "remind": [
+    [
+     "r-wristband",
+     "Premium pass: swap for your wristband by noon",
+     "With the Premium pass, your QR code is scanned at the first area you visit and swapped for a wristband, which must be done by 12:00. Everyone enters the first area and Ghibli's Grand Warehouse with the buyer; with wristbands on, you can visit the other areas separately."
+    ]
+   ]
+  }
+ ]
+}
