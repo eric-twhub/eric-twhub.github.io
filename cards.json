@@ -246,91 +246,34 @@
    "name": "國泰世華 CUBE 卡",
    "slug": "cathay-cube",
    "plan": "趣旅行",
-   "period": "秋日遊 2026/10/1 – 2026/11/30；其餘方案依國泰世華公告",
-   "src": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html",
-   "src_name": "國泰世華・CUBE 秋日遊活動頁",
-   "good": "2026/10/1 到 11/30 之間要去日本的人，不管有沒有國泰帳戶：切到「秋日遊」就是 3.5%，在 UNIQLO、Loft、寶可夢中心這類指定店是 5%。",
-   "bad": "11/30 之後才出發的人。秋日遊結束後回到「趣旅行」，只持卡沒有國泰帳戶的話只有 2%。",
+   "period": "趣旅行 2026/1/1 – 2026/12/31（秋日遊 11/30 已結束）",
+   "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
+   "src_name": "國泰世華・CUBE 卡權益方案",
+   "good": "有國泰帳戶、會用 CUBE App 繳卡費或設自動扣繳的人：切「趣旅行」海外實體消費 3% 以上，Apple 錢包裡的 Suica、PASMO、ICOCA 儲值也算。",
+   "bad": "只辦卡、沒有國泰帳戶的人。權益等級只有 2%，低於台新 Richart 的 3.3%。",
    "steps": [
-    "在 CUBE App 於消費當日切換至「秋日遊」（2026/10/1 到 11/30）",
-    "要儲值 Suica、PASMO、ICOCA 的話：先在 CUBE App 領「Apple錢包日本指定交通卡加碼1.5%」券，再用 Apple 錢包裡的交通卡綁 CUBE 儲值，合計 5%（上限 200 點）",
+    "在 CUBE App 於消費當日切換至「趣旅行」，秋日遊結束後系統會自動切到「集精選」，不切回來就不是趣旅行",
+    "確認自己的權益等級：Level 1 只持卡 2%、Level 2 用 App 繳卡費或自扣 3%、Level 3 財富管理貴賓 3.3%",
+    "Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 儲值，是趣旅行的指定消費",
     "先訂後付或到店付款者，要在實際扣款當日維持切換狀態",
-    "秋日遊的日本回饋不看權益等級，但期間結束後回到趣旅行就要看等級",
-    "秋日遊期間結束後會自動換掉：官方寫 2026/12/1 00:00 到 02:00 自動切換為「集精選」。12 月才出發的人不要以為還是 3.5%。"
+    "持 CUBE JCB 卡的人 12 月另有「JCB冬日遊」可切（日本實體消費 3.5%），只有拿 JCB 那張實體卡或它的 Apple Pay 面對面刷才算，Visa、Mastercard 切了只剩 0.3%。詳見下面「其他權益」"
    ],
    "exclude": [
-    "切換方案會影響一整天。官方原文「方案設定自當日零時起之消費即依當次變更後之方案計算回饋」，而且「CUBE信用卡權益方案每正卡人每日限變更一次」。所以為了一筆訂房切到「趣旅行」，那一整天的日本實體消費也會跟著用趣旅行算，當天切不回來。",
-    "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天",
-    "指定日本人氣愛店與 IP 專賣店那一段的限制（這條只管那一段，不是管整個秋日遊）：官方原文「上述商店限定地點為日本之實體門市，不包含百貨及商場門市、店中櫃、非常態之期間限定快閃店、禮品卡購買或儲值、第三方支付平台及及線上購物消費及線上預訂商品現場取貨等經本行公告排除之項目」。",
-    "航空公司回饋限臨櫃、官網或航空公司 App 購票，不含旅行社、線上旅遊平台、機上免稅品、貴賓室、哩程相關費用",
-    "Booking.com 不在秋日遊的指定名單裡，它在「趣旅行」的指定旅遊訂房平台名單裡。官方沒有明文排除 Booking，只是沒有把它列進秋日遊。依官方自己的舉例，不在指定名單的消費算一般消費，回饋 0.3%（官方舉的例子是好樂迪 KTV）。",
-    "訂房平台若選到店付款會踩到認列問題。官方原文「訂房平台若選擇到店付款，可能會以「飯店、住宿」認列進行信用卡扣款交易，消費會不適用「秋日遊」權益」。"
+    "切換方案會影響一整天，而且每正卡人每日限變更一次",
+    "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天"
    ],
-   "base": 3.5,
-   "base_note": "2026/10/1 到 11/30 切換「秋日遊」，日本實體消費 3.5%，不分權益等級，Level 1 只持卡的人也是 3.5%。四大機場指定免稅店（成田、關西、新千歲、福岡）4%；日本人氣愛店與 IP 專賣店（UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND）與餐廳預約平台（Tabelog、TableCheck、OMAKASE）5%。國泰世華財富管理貴賓另有專屬任務，累積消費滿額再加碼最高 2%。這段期間以外回到「趣旅行」，依權益等級為 2%（Level 1）／3%（Level 2）／3.3%（Level 3）。",
-   "tiers": [
-    {
-     "label": "指定人氣愛店加碼",
-     "rate": 1.5,
-     "cap": 0,
-     "scope": "shop",
-     "cond": "秋日遊期間（2026/10/1 – 11/30）於指定日本人氣愛店、IP 專賣店與餐廳預約平台消費，合計 5%；名單含 UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND、Tabelog、TableCheck、OMAKASE",
-     "store_scope": [
-      "uniqlo",
-      "loft",
-      "abc-mart",
-      "3coins",
-      "pokemon-center",
-      "sanrio",
-      "kiddy-land",
-      "alpen"
-     ]
-    },
-    {
-     "label": "Apple 錢包交通卡領券加碼",
-     "rate": 1.5,
-     "cap": 200,
-     "cap_unit": "每正卡戶（正附卡合併）",
-     "cap_pt": true,
-     "scope": "transit",
-     "cond": "秋日遊期間先在 CUBE App 領「Apple錢包日本指定交通卡加碼1.5%」券，領券當天起用 Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 卡儲值才算。官方算式「最高5%回饋＝切換秋日遊權益方案享3.5%＋領券加碼1.5%」。上限 200 點，約儲值 NT$13,334 就到頂",
-     "payout": "儲值的入帳日要在 2026/12/15（含）前才算",
-     "end": "2026-11-30"
-    }
-   ],
-   "reg": "不需登錄，但需於 CUBE App 在消費當日切換至「秋日遊」",
+   "base": 3.3,
+   "base_note": "切「趣旅行」，海外實體消費與 Apple 錢包指定交通卡（Suica、PASMO、ICOCA）儲值，依權益等級 2%（Level 1）／3%（Level 2）／3.3%（Level 3），無上限",
+   "tiers": [],
+   "reg": "不需登錄，但需於 CUBE App 在消費當日切換至「趣旅行」",
    "reg_race": false,
-   "total": 5.0,
+   "total": 3.3,
    "reg_short": "免登錄，但消費當日要切 App",
    "reg_level": "setup",
    "levels": {
     "label": "權益等級",
-    "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。但這套分級只適用玩數位、樂饗購、趣旅行、集精選四個方案。2026/10/1 到 11/30 的「秋日遊」不在分級表內，日本實體消費一律 3.5%，貴賓另有任務加碼。另有「固定回饋」方案：切換當日起至 2026/12/31 止，海外實體消費一律 2.5%，也不看等級。",
+    "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。這套分級適用玩數位、樂饗購、趣旅行、集精選四個方案。另有「固定回饋」方案：切換當日起至 2026/12/31 止，海外實體消費一律 2.5%，也不看等級。2026/12/1 到 12/31 另有「JCB冬日遊」，只限 CUBE JCB 卡，見下方其他權益。",
     "options": [
-     {
-      "key": "autumn",
-      "name": "秋日遊（不分等級，2026/10/1 – 11/30）",
-      "base": 3.5,
-      "tiers": [
-       {
-        "label": "指定人氣愛店加碼",
-        "rate": 1.5,
-        "cap": 0,
-        "scope": "shop",
-        "cond": "秋日遊期間（2026/10/1 – 11/30）於指定日本人氣愛店、IP 專賣店與餐廳預約平台消費，合計 5%；名單含 UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND、Tabelog、TableCheck、OMAKASE"
-       },
-       {
-        "label": "Apple 錢包交通卡領券加碼",
-        "rate": 1.5,
-        "cap": 200,
-        "cap_unit": "每正卡戶（正附卡合併）",
-        "cap_pt": true,
-        "scope": "transit",
-        "cond": "秋日遊期間先在 CUBE App 領「Apple錢包日本指定交通卡加碼1.5%」券，領券當天起用 Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 卡儲值才算。官方算式「最高5%回饋＝切換秋日遊權益方案享3.5%＋領券加碼1.5%」。上限 200 點，約儲值 NT$13,334 就到頂",
-        "payout": "儲值的入帳日要在 2026/12/15（含）前才算"
-       }
-      ]
-     },
      {
       "key": "l3",
       "name": "Level 3（財富管理貴賓）",
@@ -369,8 +312,8 @@
     ],
     "順帶查到": "「固定回饋」是我們原本沒有的方案，海外實體 2.5% 不分等級，已補進 levels。"
    },
-   "src3": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#japanrewards",
-   "src3_name": "國泰世華・CUBE 卡權益方案（秋日遊條款）",
+   "src3": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
+   "src3_name": "國泰世華・CUBE 卡權益方案（各方案條款）",
    "_2026-10-14_複查": {
     "查了什麼": "使用者回報 CUBE 卡有旅日優惠。",
     "結論": "「秋日遊」確實存在，適用期間 2026/10/1 到 11/30。日本實體消費 3.5%、四大機場指定免稅店 4%、指定人氣愛店與餐廳預約平台 5%，財富管理貴賓另有任務加碼最高 2%。",
@@ -408,9 +351,9 @@
     "why": "停車頁兩處註記 CUBE 卡不適用，使用須知再寫一次。可改用小樹點折抵：桃園大園 130 點換一天、連統 145 點、大鵬與大程 155 點，限正卡。",
     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
    },
-   "checked": "2026-11-24",
-   "areas": "日本",
-   "areas_note": "秋日遊 2026/10/1–11/30 限日本實體消費；指定人氣愛店與 IP 專賣店也限日本",
+   "checked": "2026-12-01",
+   "areas": "不限國家",
+   "areas_note": "趣旅行看的是海外實體消費，不限日本；Apple 錢包裡的 Suica、PASMO、ICOCA 儲值是指定消費",
    "_2026-11-17_複查": {
     "查了什麼": "使用者實測 10/8 用 Apple Pay 幫 Suica 儲值 NT$2,022，拿到 101 點（約 5%），帳單類別是「海外線上」。",
     "結論": "秋日遊活動頁「遊日必備」列出 Apple錢包指定交通卡（Suica、PASMO、ICOCA）最高 5%＝權益 3.5%＋領券 1.5%。FAQ 也寫 Apple 錢包內的指定日本交通卡綁 CUBE 儲值適用秋日遊回饋範圍。領券加碼每正卡戶上限 200 點，領券日當天起的消費才算，入帳日須在 2026/12/15 前。",
@@ -418,70 +361,18 @@
      "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html"
     ]
    },
-   "reg_short_transit": "免登錄，但要切秋日遊並在 App 領交通卡券",
-   "_from": [
-    {
-     "date": "2026-12-01",
-     "set": {
-      "period": "趣旅行 2026/1/1 – 2026/12/31（秋日遊 11/30 已結束）",
-      "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
-      "src_name": "國泰世華・CUBE 卡權益方案",
-      "good": "有國泰帳戶、會用 CUBE App 繳卡費或設自動扣繳的人：切「趣旅行」海外實體消費 3% 以上，Apple 錢包裡的 Suica、PASMO、ICOCA 儲值也算。",
-      "bad": "只辦卡、沒有國泰帳戶的人。權益等級只有 2%，低於台新 Richart 的 3.3%。",
-      "steps": [
-       "在 CUBE App 於消費當日切換至「趣旅行」，秋日遊結束後系統會自動切到「集精選」，不切回來就不是趣旅行",
-       "確認自己的權益等級：Level 1 只持卡 2%、Level 2 用 App 繳卡費或自扣 3%、Level 3 財富管理貴賓 3.3%",
-       "Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 儲值，是趣旅行的指定消費",
-       "先訂後付或到店付款者，要在實際扣款當日維持切換狀態"
-      ],
-      "exclude": [
-       "切換方案會影響一整天，而且每正卡人每日限變更一次",
-       "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天"
-      ],
-      "base": 3.3,
-      "base_note": "切「趣旅行」，海外實體消費與 Apple 錢包指定交通卡（Suica、PASMO、ICOCA）儲值，依權益等級 2%（Level 1）／3%（Level 2）／3.3%（Level 3），無上限",
-      "reg": "不需登錄，但需於 CUBE App 在消費當日切換至「趣旅行」",
-      "reg_short": "免登錄，但消費當日要切 App",
-      "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級",
-      "transit_in_base": true,
-      "total": 3.3,
-      "tiers": [],
-      "levels": {
-       "label": "權益等級",
-       "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。這套分級適用玩數位、樂饗購、趣旅行、集精選四個方案。另有「固定回饋」方案：切換當日起至 2026/12/31 止，海外實體消費一律 2.5%，也不看等級。",
-       "options": [
-        {
-         "key": "l3",
-         "name": "Level 3（財富管理貴賓）",
-         "base": 3.3,
-         "tiers": []
-        },
-        {
-         "key": "l2",
-         "name": "Level 2（有臺幣帳戶並登入 App）",
-         "base": 3.0,
-         "tiers": []
-        },
-        {
-         "key": "l1",
-         "name": "Level 1（只持卡）",
-         "base": 2.0,
-         "tiers": []
-        },
-        {
-         "key": "fixed",
-         "name": "固定回饋方案（不分等級，限 2026/12/31 前）",
-         "base": 2.5,
-         "tiers": []
-        }
-       ]
-      },
-      "areas": "不限國家",
-      "areas_note": "趣旅行看的是海外實體消費，不限日本；Apple 錢包裡的 Suica、PASMO、ICOCA 儲值是指定消費"
-     }
-    }
-   ],
+   "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級",
    "other_perks": [
+    {
+     "what": "JCB冬日遊：日本實體消費 3.5%（只限 CUBE JCB 卡）",
+     "rate": "日本實體消費 3.5%；四大機場指定免稅店 4%；UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND 與 Tabelog、TableCheck、OMAKASE 5%",
+     "where": "官方原文「限使用實體CUBE JCB信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay消費，且須為面對面交易，儲值不列入計算)」，商店國別要是日本或幣別是日圓。排除百貨專櫃、期間限定快閃店、禮品卡、第三方支付與線上購物。官方清單裡列了 Apple 錢包的 Suica、PASMO、ICOCA，但同一頁又寫儲值不列入計算，交通卡儲值算不算官方沒有講清楚。",
+     "how": "CUBE 每天只能用一個方案。持 Visa 或 Mastercard 的 CUBE 卡切到這個方案，官方寫「僅適用原一般消費0.3%回饋」。已經切到「固定回饋」的人到 12/31 前都切不過來。",
+     "reg": "不用登錄，在 CUBE App 切到「JCB冬日遊」",
+     "period": "2026/12/1 – 2026/12/31",
+     "why_out": "只有卡別是 JCB 的 CUBE 卡才拿得到，多數 CUBE 卡友是 Visa 或 Mastercard，所以上面的數字用的是人人可切的「趣旅行」。手上剛好是 CUBE JCB、12 月在日本的人，切這個比趣旅行 Level 3 的 3.3% 還高。",
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list"
+    },
     {
      "what": "慶生月方案：東京迪士尼、USJ 園內消費 10%",
      "rate": "限正卡人生日當月",
@@ -502,7 +393,17 @@
      "why_out": "要先符合親子開戶資格，多數讀者切不到，所以不列入上面的數字。而且 5% 只比趣旅行多一點，門票在官網買才算。",
      "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#kids"
     }
-   ]
+   ],
+   "transit_in_base": true,
+   "_2026-12-01_複查": {
+    "查了什麼": "秋日遊 11/30 結束，排程 cube-autumn-ends-1201 用 Chrome 開 CUBE 卡頁與權益方案頁核對 12 月狀態。",
+    "結論": "權益分級頁 Level 1／2／3 的趣旅行仍是 2%／3%／3.3%；趣旅行指定海外消費含「海外實體消費(含國外餐飲、飯店到店付款等)」與 Apple錢包指定交通卡（SUICA、PASMO、ICOCA），適用期間 2026/1/1~2026/12/31。固定回饋仍在，適用期間 2026/8/3~2026/12/31，一般消費 1.2%、海外實體 2.5%，期間內可變更一次，切了到 12/31 不得再切其他方案。權益方案頁的秋日遊區塊還在但寫適用期間 2026/10/1~2026/11/30。新出現「JCB冬日遊」2026/12/1~2026/12/31，只限 CUBE JCB 卡，內容與秋日遊相同（日本實體 3.5%、機場免稅 4%、愛店 5%），Visa／Mastercard 切了只有 0.3%，放進 other_perks 不算進主數字。",
+    "改了什麼": "原本 _from 2026-12-01 的內容寫進主欄位並刪掉 _from；levels 拿掉 autumn；card-labels.json 拿掉三張秋日遊標籤。",
+    "來源": [
+     "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube",
+     "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list"
+    ]
+   }
   },
   {
    "name": "聯邦吉鶴卡",

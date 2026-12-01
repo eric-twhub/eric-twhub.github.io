@@ -273,114 +273,12 @@
       "warnEx": "藥妝、電器量販、超市不在三大通路，只有 0.88%"
     },
     {
-      "endPrefix": "到 秋日遊 ",
-      "until": "2026-11-30",
-      "slug": "cathay-cube",
-      "key": "autumn",
-      "variant": "l3",
-      "who": "秋日遊・Level 3",
-      "topNote": "指定愛店",
-      "baseNote": "秋日遊期間的日本實體消費",
-      "tiers": [
-        {
-          "label": "指定人氣愛店加碼",
-          "name": "指定人氣愛店",
-          "t": "{{sum}}% 指定人氣愛店",
-          "d": "UNIQLO・Loft・ABC-MART・3COINS・寶可夢中心・SANRIO・KIDDY LAND・Alpen"
-        }
-      ],
-      "rows": [
-        [
-          "4% 機場免稅店",
-          "成田・關西・新千歲・福岡"
-        ],
-        {
-          "label": "Apple 錢包交通卡領券加碼",
-          "t": "{{transit}}% Apple 錢包交通卡儲值",
-          "d": "App 先領 {{rate}}% 券才算・儲值 {{hit}}就滿"
-        }
-      ],
-      "act": "免登錄，但消費當日要在 App 切到「秋日遊」，一天只能切一次",
-      "warn": "愛店限路面店",
-      "pay": "愛店限實體門市",
-      "payEx": "第三方支付平台不算",
-      "warnEx": "百貨店中櫃不算"
-    },
-    {
-      "endPrefix": "到 秋日遊 ",
-      "until": "2026-11-30",
-      "slug": "cathay-cube",
-      "key": "autumn",
-      "variant": "l2",
-      "who": "秋日遊・Level 2",
-      "topNote": "指定愛店",
-      "baseNote": "秋日遊期間的日本實體消費",
-      "tiers": [
-        {
-          "label": "指定人氣愛店加碼",
-          "name": "指定人氣愛店",
-          "t": "{{sum}}% 指定人氣愛店",
-          "d": "UNIQLO・Loft・ABC-MART・3COINS・寶可夢中心・SANRIO・KIDDY LAND・Alpen"
-        }
-      ],
-      "rows": [
-        [
-          "4% 機場免稅店",
-          "成田・關西・新千歲・福岡"
-        ],
-        {
-          "label": "Apple 錢包交通卡領券加碼",
-          "t": "{{transit}}% Apple 錢包交通卡儲值",
-          "d": "App 先領 {{rate}}% 券才算・儲值 {{hit}}就滿"
-        }
-      ],
-      "act": "免登錄，但消費當日要在 App 切到「秋日遊」，一天只能切一次",
-      "warn": "愛店限路面店",
-      "pay": "愛店限實體門市",
-      "payEx": "第三方支付平台不算",
-      "warnEx": "百貨店中櫃不算"
-    },
-    {
-      "endPrefix": "到 秋日遊 ",
-      "until": "2026-11-30",
-      "slug": "cathay-cube",
-      "key": "autumn",
-      "variant": "l1",
-      "who": "秋日遊・Level 1",
-      "topNote": "指定愛店",
-      "baseNote": "秋日遊期間的日本實體消費",
-      "tiers": [
-        {
-          "label": "指定人氣愛店加碼",
-          "name": "指定人氣愛店",
-          "t": "{{sum}}% 指定人氣愛店",
-          "d": "UNIQLO・Loft・ABC-MART・3COINS・寶可夢中心・SANRIO・KIDDY LAND・Alpen"
-        }
-      ],
-      "rows": [
-        [
-          "4% 機場免稅店",
-          "成田・關西・新千歲・福岡"
-        ],
-        {
-          "label": "Apple 錢包交通卡領券加碼",
-          "t": "{{transit}}% Apple 錢包交通卡儲值",
-          "d": "App 先領 {{rate}}% 券才算・儲值 {{hit}}就滿"
-        }
-      ],
-      "act": "免登錄，但消費當日要在 App 切到「秋日遊」，一天只能切一次",
-      "warn": "愛店限路面店",
-      "pay": "愛店限實體門市",
-      "payEx": "第三方支付平台不算",
-      "warnEx": "百貨店中櫃不算"
-    },
-    {
       "slug": "cathay-cube",
       "key": "l3",
       "variant": "trip-l3",
       "end": "趣旅行期限依國泰世華公告",
       "who": "趣旅行・Level 3",
-      "topNote": "12/1 起貼這張",
+      "topNote": "看權益等級",
       "baseNote": "日本實體消費，這個方案看權益等級",
       "tiers": [],
       "act": "免登錄，但消費當日要在 App 切到「趣旅行」，一天只能切一次",
@@ -394,7 +292,7 @@
       "variant": "trip-l2",
       "end": "趣旅行期限依國泰世華公告",
       "who": "趣旅行・Level 2",
-      "topNote": "12/1 起貼這張",
+      "topNote": "看權益等級",
       "baseNote": "日本實體消費，這個方案看權益等級",
       "tiers": [],
       "act": "免登錄，但消費當日要在 App 切到「趣旅行」，一天只能切一次",
@@ -408,7 +306,7 @@
       "variant": "trip-l1",
       "end": "趣旅行期限依國泰世華公告",
       "who": "趣旅行・Level 1",
-      "topNote": "12/1 起貼這張",
+      "topNote": "看權益等級",
       "baseNote": "日本實體消費，這個方案看權益等級",
       "tiers": [],
       "act": "免登錄，但消費當日要在 App 切到「趣旅行」，一天只能切一次",
