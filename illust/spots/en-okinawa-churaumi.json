@@ -1,0 +1,63 @@
+{
+ "page": "/en/okinawa/churaumi/",
+ "dir": "churaumi",
+ "_說明": "英文版美麗海水族館頁的插圖牆，圖與中文版共用，說明文字是 okinawa-churaumi.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's at Churaumi",
+   "intro": "The aquarium is inside Ocean Expo Park, on 4 floors, with the Dolphin Theater, Sea Turtle Pool and Manatee Pool outside.",
+   "gallery": [
+    [
+     "monument",
+     "The whale shark statue at the entrance; the official site suggests taking photos in front of it or the name sign behind it"
+    ],
+    [
+     "coral",
+     "The Coral Sea tank on the 3rd floor has no roof and gets Okinawa's sun directly, with about 80 species and 420 colonies of reef-building coral"
+    ],
+    [
+     "kuroshio",
+     "The star of the 2nd floor is the Kuroshio Sea tank, holding 7,500 cubic metres, home to the whale sharks and manta rays"
+    ],
+    [
+     "deepsea",
+     "The 'planetarium of the sea' in the deep-sea area on the 1st floor shows sea creatures that glow and fluoresce"
+    ],
+    [
+     "dolphin",
+     "The Dolphin Theater outside has dolphin shows, free and without an aquarium ticket"
+    ],
+    [
+     "turtle",
+     "The Sea Turtle Pool outside has 5 species of sea turtle, and from the underground viewing room you can watch them swim from the side"
+    ]
+   ]
+  },
+  {
+   "end_of": "Feeding times and the view from above the tank",
+   "remind": [
+    [
+     "r-elevator",
+     "You look down from the 4th floor, but go up from the 1st",
+     "Kuroshio Exploration looks down from above the tank on the 4th floor, but the way in is a dedicated lift in the whale shark and manta ray area on the 1st floor. It only opens in the morning and early evening, so at midday you'll miss it."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-entrance",
+     "The entrance is on the 3rd floor, so you go down first",
+     "After the whale shark statue at the entrance you reach the Umanchu Gate; take the escalator down, and the aquarium entrance is on your right on the 3rd floor."
+    ],
+    [
+     "r-bus",
+     "It's still a 10-minute walk from the bus",
+     "The Kinen Koen-mae bus stop isn't at the aquarium door; it's about a 10-minute walk to the entrance, so allow for it with children or a stroller."
+    ]
+   ]
+  }
+ ]
+}

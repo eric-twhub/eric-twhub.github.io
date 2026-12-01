@@ -1,0 +1,60 @@
+{
+ "page": "/en/japan-fuji-q/",
+ "dir": "japan-fuji-q",
+ "_說明": "英文版富士急樂園頁的插圖牆，圖與中文版共用（illust/sp/japan-fuji-q/），說明文字是 japan-fuji-q.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "One-day pass prices: different every day",
+   "h2": "What's at Fuji-Q Highland",
+   "intro": "Entry is free; you pay to go on the rides. The big roller coasters are the main draw, and several spots in the park look out on Mt Fuji.",
+   "gallery": [
+    [
+     "fujiyama",
+     "FUJIYAMA, a big roller coaster that opened in 1996, has no loops; the official site says it holds 4 world records"
+    ],
+    [
+     "takabisha",
+     "Takabisha's steepest drop is 121 degrees, steeper than vertical; the official site says it is registered as a world record"
+    ],
+    [
+     "eejanaika",
+     "On Eejanaika the seats keep spinning; the official site says it has the most rotations in the world"
+    ],
+    [
+     "skydeck",
+     "The FUJIYAMA Sky Deck is 55 m up, and the official site calls the view of Mt Fuji from there superb"
+    ],
+    [
+     "senritsu",
+     "The Senritsu Labyrinth is a hospital-themed haunted house, about 50 minutes and 900 m long, not included in the one-day pass"
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting in and ride closures",
+   "remind": [
+    [
+     "r-gate",
+     "With small children, they use the red curtain",
+     "Infant tickets can't use face recognition, so they always go through the QR ticket machines and the red curtain. If the adults use the blue curtain, the child still goes through the red one."
+    ],
+    [
+     "r-wheel",
+     "No Ferris wheel until the end of January",
+     "The official site says the Ferris wheel is closed for renovation from Nov 9, 2026 to Jan 31, 2027. For Mt Fuji from the Ferris wheel, wait until February.",
+     "2027-01-31"
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there from Tokyo",
+   "remind": [
+    [
+     "r-bus",
+     "The highway bus doesn't stop at the park gate",
+     "Buses from Shinjuku stop at the bus terminal in the car park of the Highland Resort hotel next door; from there you walk to the park entrance."
+    ]
+   ]
+  }
+ ]
+}

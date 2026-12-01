@@ -1,0 +1,1573 @@
+{
+ "_說明": "名古屋觀景台英文版（/en/nagoya/observation-decks/，含近郊 _ngx）。產生器在 en_pages/observation-decks-regions.py，欄位說明見該檔與 DECK_TRANSLATE。",
+ "_of": "1b8438f0",
+ "zh_json": "nagoya-decks.json",
+ "region": "名古屋",
+ "places": {
+  "名古屋": "Nagoya",
+  "犬山": "Inuyama",
+  "岐阜": "Gifu",
+  "一宮": "Ichinomiya",
+  "清須": "Kiyosu",
+  "小牧": "Komaki",
+  "岡崎": "Okazaki",
+  "刈谷": "Kariya",
+  "四日市": "Yokkaichi",
+  "菰野": "Komono",
+  "鳥羽": "Toba",
+  "志摩": "Shima",
+  "常滑": "Tokoname",
+  "豐橋": "Toyohashi",
+  "伊勢": "Ise"
+ },
+ "cells": {
+  "0:00～19:00，整夜營業可以看初日出（參宮巴士年末年始有開）": "0:00–19:00, open through the night for the first sunrise (the Sangu bus runs over New Year)",
+  "10:00～16:00（臨時開館）": "10:00–16:00 (special opening)",
+  "10:00～21:00（夜間開館）": "10:00–21:00 (evening opening)",
+  "11:00～18:00（除夕）": "11:00–18:00 (New Year's Eve)",
+  "11:00～23:00（燈飾 17:00 起，12/1 起 16:30 起）": "11:00–23:00 (illuminations from 17:00, or from 16:30 starting Dec 1)",
+  "5:00～18:00（元旦曙光運轉）": "5:00–18:00 (New Year's Day early service for the first sunrise)",
+  "5:30～8:30 看日出（5:00 開門、8:00 最後入場）；白天有沒有營業官網沒寫": "5:30–8:30 for the sunrise (doors open 5:00, last entry 8:00); daytime opening not stated",
+  "6:00～19:00（參宮巴士年末年始有開）": "6:00–19:00 (the Sangu bus runs over New Year)",
+  "6:00～19:00（參宮巴士有開）": "6:00–19:00 (the Sangu bus runs)",
+  "6:00～19:00（平日沒有參宮巴士，要搭計程車）": "6:00–19:00 (no Sangu bus on weekdays; take a taxi)",
+  "7:00～19:00（參宮巴士年末年始有開）": "7:00–19:00 (the Sangu bus runs over New Year)",
+  "7:00～19:00（參宮巴士有開）": "7:00–19:00 (the Sangu bus runs)",
+  "7:00～19:00（平日沒有參宮巴士，要搭計程車）": "7:00–19:00 (no Sangu bus on weekdays; take a taxi)",
+  "7:00～24:00，跨夜營業到元旦（參宮巴士年末年始有開）": "7:00–24:00, open through the night into New Year's Day (the Sangu bus runs over New Year)",
+  "8:30～17:20（上山末班 17:00）": "8:30–17:20 (last ride up 17:00)",
+  "9:00～12:00、13:00～16:00（12:00～13:00 午休不受理）": "9:00–12:00, 13:00–16:00 (no entry during the 12:00–13:00 lunch break)",
+  "9:00～16:30（上山末班 16:00）": "9:00–16:30 (last ride up 16:00)",
+  "9:00～16:30（上山末班 16:00；年末年始以官網為準）": "9:00–16:30 (last ride up 16:00; New Year: check the official site)",
+  "9:00～17:00（天守 4 樓只能看半邊）": "9:00–17:00 (only half the view from the keep's 4th floor)",
+  "9:00～19:30（聖誕夜間運轉，上山末班 19:00）": "9:00–19:30 (Christmas evening service, last ride up 19:00)",
+  "9:00～20:30（夜間營業，展望台到 20:15）": "9:00–20:30 (evening opening, observation deck until 20:15)",
+  "9:00～21:00（夜間營業，最後入場 20:30）": "9:00–21:00 (evening opening, last entry 20:30)",
+  "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫）": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated)",
+  "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫）（平日沒有かもめ巴士停這站）": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated) (no Kamome bus stops here on weekdays)",
+  "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫）（平日沒有かもめ巴士停這站）（海女のテラス週三公休，旺季照開）": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated) (no Kamome bus stops here on weekdays) (Ama no Terrace is closed on Wednesdays, but open in peak season)",
+  "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫）（平日沒有かもめ巴士停這站；年末年始以官網為準）": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated) (no Kamome bus stops here on weekdays; New Year: check the official site)",
+  "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫；年末年始以官網為準）": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated; New Year: check the official site)",
+  "9:30～17:00（當天免費開放）": "9:30–17:00 (free admission this day)",
+  "官網沒寫開放時間": "Hours not stated",
+  "官網沒寫開放時間（15 樓接駁電梯 1 樓搭乘 10:00～24:00）": "Hours not stated (the shuttle elevator to the 15th floor runs from the 1st floor 10:00–24:00)",
+  "官網沒寫開放時間（年末年始以官網為準）": "Hours not stated (New Year: check the official site)",
+  "官網沒寫開放時間；天空咖啡露台的休息處與廁所 9:00～16:30，夜間沒有照明，天黑前離開": "Hours not stated; Sky Café Terrace rest area and toilets 9:00–16:30; no lighting at night, so leave before dark",
+  "官網沒寫開放時間；天空咖啡露台的休息處與廁所 9:00～16:30，夜間沒有照明，天黑前離開（年末年始以官網為準）": "Hours not stated; Sky Café Terrace rest area and toilets 9:00–16:30; no lighting at night, so leave before dark (New Year: check the official site)",
+  "年末年始休（官網沒寫哪幾天）": "Closed over New Year (the official site doesn't say which days)",
+  "海豚島休園（遊覽船照開，但不靠海豚島）": "Dolphin Island closed (the cruise boats still run but don't stop there)",
+  "燈塔修繕暫停參觀（預定到 2027 年 3 月上旬，重開日還沒公布）": "Closed to visitors for repairs (planned until early March 2027; reopening date not announced)",
+  "白天 10:00～16:00、晚上 17:00～21:00（晚上大人 1,800 円）": "Day 10:00–16:00, evening 17:00–21:00 (evening adults ¥1,800)",
+  "白天 10:00～16:00、晚上 17:00～21:00（晚上大人 1,800 円）（週六到 21:40）": "Day 10:00–16:00, evening 17:00–21:00 (evening adults ¥1,800) (Saturdays until 21:40)",
+  "白天 10:00～16:00、晚上 17:00～21:00（晚上大人 1,800 円；年末年始以官網為準）": "Day 10:00–16:00, evening 17:00–21:00 (evening adults ¥1,800; New Year: check the official site)",
+  "白天 10:00～16:30、晚上 17:30～21:00（晚上大人 1,800 円）": "Day 10:00–16:30, evening 17:30–21:00 (evening adults ¥1,800)",
+  "白天 10:00～16:30、晚上 17:30～21:00（晚上大人 1,800 円）（週六到 21:40）": "Day 10:00–16:30, evening 17:30–21:00 (evening adults ¥1,800) (Saturdays until 21:40)",
+  "白天 10:00～17:00、晚上 18:00～21:00（晚上大人 1,800 円）": "Day 10:00–17:00, evening 18:00–21:00 (evening adults ¥1,800)",
+  "白天 10:00～17:00、晚上 18:00～21:00（晚上大人 1,800 円）（週六到 21:40）": "Day 10:00–17:00, evening 18:00–21:00 (evening adults ¥1,800) (Saturdays until 21:40)",
+  "聖誕燈飾 12/25 結束後的開放時間官網沒寫": "Hours after the Christmas illuminations end on Dec 25 not stated",
+  "要消費（17:00 起座位費 1,000 円）": "Order required (seat charge ¥1,000 from 17:00)",
+  "要消費（價格官網沒寫）": "Order required (price not stated)",
+  "要消費（酒吧座位費 1,000 円）": "Order required (bar seat charge ¥1,000)",
+  "遊覽船從鳥羽 Marine Terminal 9:00 或 9:30 起開船，最後一班 15:30 或 16:00（分 A／B／C 三種班表）；最後一班船不能上島": "Cruise boats leave Toba Marine Terminal from 9:00 or 9:30, last boat 15:30 or 16:00 (three timetables: A, B and C); you can't land on the island from the last boat",
+  "遊覽船從鳥羽 Marine Terminal 9:00 或 9:30 起開船，最後一班 15:30 或 16:00（分 A／B／C 三種班表）；最後一班船不能上島（年末年始以官網為準）": "Cruise boats leave Toba Marine Terminal from 9:00 or 9:30, last boat 15:30 or 16:00 (three timetables: A, B and C); you can't land on the island from the last boat (New Year: check the official site)",
+  "酒吧 17:30～23:30": "Bar 17:30–23:30",
+  "酒吧 17:30～23:30（年末年始以官網為準）": "Bar 17:30–23:30 (New Year: check the official site)",
+  "纜車檢修停駛": "Ropeway suspended for maintenance"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {
+  "574511": [
+   "Midland Square Sky Promenade ticket",
+   "Nagoya"
+  ],
+  "554375": [
+   "Higashiyama Sky Tower ticket (tower only, or combined with the zoo and botanical gardens)",
+   "Nagoya"
+  ],
+  "23262": [
+   "Gozaisho Ropeway round-trip ticket",
+   "Mie"
+  ]
+ },
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. Station buildings, shopping-mall rooftops and city hall viewing floors often give only their opening hours, without saying either that they charge or that they're free; the table marks those \"Not stated\".",
+ "unverified": {
+  "名古屋城天守閣：官網寫「天守閣等の中には入れません」，木造復元中不能登閣，城跡照常開園": "Nagoya Castle keep: the official site says you can't go inside the keep and the other buildings; you can't climb it while it's being rebuilt in wood, but the castle grounds are open as usual",
+  "名古屋港 Sea Train Land 大觀覽車（高 85 公尺）：營運公司官網 seatrainland.com 連不上；名古屋觀光局只寫入園免費、各設施收費，沒寫觀覽車票價": "Big Ferris wheel at Nagoya Port Sea Train Land (85 m tall): the operator's site, seatrainland.com, wouldn't load; Nagoya's tourism bureau only says park entry is free and each ride costs extra, without giving the Ferris wheel's fare",
+  "JR Gate Tower 15 樓星巴克戶外座位：是店家座位，不是展望設施": "Starbucks outdoor seating on the 15th floor of JR Gate Tower: these are the café's seats, not a viewing facility",
+  "名古屋市役所、愛知縣廳、名古屋 Lucent Tower：沒找到官方把它們當一般人可以上去看景的地方介紹": "Nagoya City Hall, the Aichi Prefectural Office and Nagoya Lucent Tower: I couldn't find any official page presenting them as places where the public can go up for a view",
+  "Midland Square 冬季營業時間：名古屋觀光局寫 1 月初旬～2 月底 13:00～21:00，但設施官網目前只寫一般時間與夏季時間，以設施官網為準沒採用": "Midland Square winter hours: Nagoya's tourism bureau gives 13:00–21:00 from early January to the end of February, but the venue's official site currently gives only its regular and summer hours, so this page follows the official site and doesn't use the winter hours",
+  "岐阜城天守閣：改修工程全館休館到 2027 年 10 月底（預定 2027 年 11 月重新開放），這段期間只能上金華山展望台，所以沒有單獨列": "Gifu Castle keep: fully closed for renovation until the end of October 2027 (planned to reopen in November 2027); until then you can only go up to the Mt. Kinka observation deck, so the keep isn't listed separately",
+  "一宮市役所本庁舎 14 樓展望ロビー：市府官網只找到展望ロビー牆面「市民ギャラリー」的使用時間規定（開廳日 8:30～17:15），沒找到一般民眾的開放時間，先不放": "Ichinomiya City Hall main building, 14th-floor observation lobby: the city's site only has the rules for using the lobby's wall as a \"citizens' gallery\" (8:30–17:15 on days City Hall is open), with no opening hours for the general public, so it's left out for now",
+  "春日井、瀨戶、豐田、蒲郡：沒找到市府或觀光協會把一般人可上去看景的展望處寫清楚的頁面（春日井市役所只查到展望餐廳），先不放": "Kasugai, Seto, Toyota and Gamagori: I couldn't find a city or tourism association page that clearly describes a viewpoint the public can go up to (for Kasugai City Hall I only found a restaurant with a view), so they're left out for now",
+  "犬山城：2027/1/26 文化財防火デー（去年當天免費開放、9:45～10:35 消防演習天守不能進）今年還沒公告": "Inuyama Castle: nothing has been announced yet for Cultural Property Fire Prevention Day on Jan 26, 2027 (last year admission was free that day, and the keep was closed 9:45–10:35 for a fire drill)",
+  "御在所纜車：2027/1/1 有沒有初日出特別運轉、年末年始時間官網還沒公告；官網寫 12/1～3/31 冬季時間，樹冰要看天氣": "Gozaisho Ropeway: the official site hasn't announced yet whether there's a special first-sunrise service on Jan 1, 2027, or the New Year hours; it gives winter hours for Dec 1 to Mar 31, and whether you see rime ice depends on the weather",
+  "ツインアーチ138：11/21～22、12/26～27、1/2～3 晚上的展望階活動寫到 21:00，但開館時間表的夜間期間只寫 11/23～12/25": "Twin Arch 138: evening events on the observation floor on Nov 21 and 22, Dec 26 and 27 and Jan 2 and 3 are listed until 21:00, but the opening-hours calendar only gives evening opening for Nov 23 to Dec 25",
+  "豐橋市役所展望大廳：市府兩頁寫法不一致（「休日も利用できる」vs 物語館「休館日 なし（市役所閉庁日を除く）」），年末年始休但沒寫確切日期": "Toyohashi City Hall observation lobby: two of the city's pages disagree (one says it can be used on holidays too; the Monogatari-kan page says \"closed: none (except days City Hall is closed)\"); it's closed over New Year, but the exact dates aren't given",
+  "名花之里 Island 富士（桑名）：大人 800 円，11 月的時間官網有寫，12 月以後還沒公布；在名花之里園內，沒有單獨列，看名花之里那篇": "Island Fuji at Nabana no Sato (Kuwana): adults ¥800; the official site gives November's hours but hasn't announced them from December on. It's inside Nabana no Sato, so it isn't listed separately; see our Nabana no Sato guide",
+  "中日大樓 7 樓屋頂廣場（榮）：看得到榮的街景，但開放時間與收費官網沒寫": "Chunichi Building 7th-floor rooftop plaza (Sakae): you can see the streets of Sakae, but the official site gives neither opening hours nor prices",
+  "康萊德名古屋 40 樓 House of Mon：17:00～24:00、週一休，非住客不能預約、照到店順序入座；低消與交通官網沒寫，先不放": "House of Mon, 40th floor of Conrad Nagoya: 17:00–24:00, closed Mondays; non-guests can't book and are seated in order of arrival; the official site gives no minimum charge or directions, so it's left out for now",
+  "JR Central Towers 12、13 樓餐廳街、Midland Square 41、42 樓餐廳：是一般餐廳樓層，Towers 那頁只找到 2022 年的資訊，沒收": "The restaurant floors on the 12th and 13th floors of JR Central Towers and the restaurants on the 41st and 42nd floors of Midland Square: these are ordinary restaurant floors, and for the Towers I only found information from 2022, so they aren't included",
+  "長島 Spa Land 摩天輪：搭乘 1,000 円另加入園 1,800 円，營業時間這次沒查，先不放": "Nagashima Spa Land Ferris wheel: ¥1,000 a ride plus ¥1,800 park admission; I didn't check its hours this time, so it's left out for now",
+  "藏王山展望台（田原）：9:00～22:00，價格官網沒寫，先不放": "Mt. Zao observation deck (Tahara): 9:00–22:00; the official site gives no price, so it's left out for now",
+  "志摩西班牙村：主題樂園，不當觀景台收": "Shima Spain Village: a theme park, so it isn't counted as an observation deck",
+  "伊勢市區：近鐵的伊勢志摩觀景點頁，伊勢區只列朝熊山與二見浦；伊勢市區沒找到官方介紹一般人能上去看景的展望處": "Central Ise: for the Ise area, Kintetsu's page of Ise-Shima viewpoints lists only Mt. Asama and Futamiura; I couldn't find an official page about a viewpoint in central Ise that the public can go up to",
+  "二見浦 夫婦岩：海邊的岩石與神社，不是觀景台": "Meoto Iwa (the Wedded Rocks) at Futamiura: rocks by the sea and a shrine, not an observation deck",
+  "朝熊岳金剛證寺 奧之院富士見台：近鐵觀光頁提到，寺方官網這次沒查，先不放（朝熊山頂那筆已寫到金剛證寺）": "Fujimidai at the inner sanctuary of Kongoshoji Temple on Mt. Asama: mentioned on Kintetsu's sightseeing page, but I didn't check the temple's official site this time, so it's left out for now (the Mt. Asama summit entry already mentions Kongoshoji)",
+  "登茂山展望台、磯笛岬展望台、金比羅山、南海展望公園、菅崎、相差鯨崎：近鐵伊勢志摩觀景點頁只列觀光單位電話，沒寫大眾運輸，先不放": "The Tomoyama and Isobue-misaki viewpoints, Mt. Konpira, Nankai Tenbo Park, Sugasaki and Osatsu Kujirazaki: Kintetsu's page of Ise-Shima viewpoints only lists tourist office phone numbers and gives no public transport, so they're left out for now",
+  "神島：要搭定期船上島，島上的燈塔與監的哨跡這次沒查": "Kamishima: you reach the island by scheduled boat; I didn't check the island's lighthouse or the old lookout post ruins this time",
+  "鳥羽水族館周邊：除了鳥羽城跡、日和山、海豚島，沒找到官方介紹一般人可以上去看景的高處": "Around Toba Aquarium: apart from the Toba Castle ruins, Hiyoriyama and Dolphin Island, I couldn't find an official page about a high spot the public can go up to",
+  "伊勢志摩 Skyline 沿途的展望點：汽車專用道，只能開車停靠，沒收；山頂那處收在朝熊山頂": "Viewpoints along the Ise-Shima Skyline: it's a road for cars only, so you can only stop there by car, and they aren't included; the one at the top is listed as the Mt. Asama summit"
+ },
+ "decks": {
+  "miraitower": {
+   "_of": "e4f90fb5",
+   "name": "Chubu Electric Power MIRAI TOWER (中部電力 MIRAI TOWER, formerly Nagoya TV Tower)",
+   "short": "MIRAI TOWER",
+   "area": "Sakae",
+   "near": "Straight up from exit 4B by the south ticket gate of Hisaya-odori Station (subway)",
+   "desc": "Built in 1954 as Japan's first tower to gather several broadcast antennas in one place, it's now a national Important Cultural Property. The indoor Sky Deck, 90 m above the ground, looks out over central Nagoya, and its night view is a Japan Night View Heritage site. Up the stairs from there is the Sky Balcony at 100 m: outdoors, with no windows, so you feel the wind. From Nov 16 to Feb 28 there's a starry-sky projection show on the observation deck in the evening, and evening tickets cost more than daytime ones. On weekends and holidays, 10:00–16:00, you can climb the outdoor staircase from the ground up to the observation deck (you need an observation deck ticket).",
+   "floor": "Sky Deck (indoors, 90 m above the ground) and Sky Balcony (outdoors, 100 m above the ground)",
+   "hours": "10:00–21:00",
+   "last": "20 minutes before closing",
+   "closed": "No regular closing days; the whole tower is closed Jan 25 to Jan 27, 2027 for maintenance. From Nov 1 to Feb 28 it opens in two sessions, day and evening, and you can't enter between them",
+   "price_detail": "Daytime: adults (high school and older) ¥1,300, junior high and elementary school students ¥800, preschoolers free. From Nov 16 to Feb 28 the evening is the light show \"NAKED Tenku no STAR ILLUMINATION 2026\": adults ¥1,800, junior high and elementary school students ¥800, preschoolers free, with no discounts of any kind in the evening. Holders of a disability certificate and one companion pay half (adults ¥650)",
+   "book": "No booking needed; buy at the 1st-floor ticket counter. The official site links to advance tickets (webket) but doesn't say they're cheaper; evening light-show tickets are only said to be sold at the 1st-floor counter",
+   "station": "Straight up from exit 4B by the south ticket gate of Hisaya-odori Station (Sakura-dori and Meijo subway lines); 3 min from exit 3 or 4 of Sakae Station (Higashiyama and Meijo lines); 3 min from exits 3 and 4 of Sakaemachi Station (Meitetsu Seto Line); the Me~guru sightseeing bus stop Chubu Denryoku MIRAI TOWER is right there",
+   "notes": {
+    "2027-01-04": "MIRAI TOWER: phase 1 of the repainting work runs Jan 4 to Mar 31 (planned), and the work areas will be wrapped in protective sheeting"
+   },
+   "nearby": {
+    "Oasis 21": [
+     "Oasis 21",
+     "3 min walk (the rooftop Water Spaceship is closed for renovation until Apr 30, 2027)"
+    ],
+    "Hisaya-odori Park 水邊廣場": [
+     "Hisaya-odori Park Mizube Hiroba",
+     "Right at the foot of the tower"
+    ],
+    "Sunshine Sakae 摩天輪 Sky-Boat": [
+     "Sky-Boat Ferris wheel at Sunshine Sakae",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "中部電力 MIRAI TOWER（舊名古屋電視塔）",
+    "short": "MIRAI TOWER",
+    "area": "榮",
+    "near": "地下鐵久屋大通站南剪票口 4B 出口上來就到",
+    "desc": "1954 年建的日本第一座集約電波塔，現在是國家重要文化財。地上 90 公尺的室內展望台 Sky Deck 可以一覽名古屋市區，夜景是日本夜景遺產；樓梯再往上是地上 100 公尺、沒有窗戶的戶外 Sky Balcony，直接吹得到風。11/16～2/28 晚上展望台有星空投影秀，晚上的票價比白天貴。週六日與假日 10:00～16:00 可以走戶外樓梯從地面爬上展望台（要買展望票）。",
+    "floor": "Sky Deck（室內，地上 90 公尺）、Sky Balcony（戶外，地上 100 公尺）",
+    "hours": "10:00～21:00",
+    "last": "閉館前 20 分",
+    "closed": "沒有定休日；2027/1/25～1/27 塔體維護全館休館。11/1～2/28 白天和晚上分兩段營業，中間那段不能入場",
+    "price_detail": "白天：大人（高中以上）1,300 円、國中小學生 800 円，未上小學免費。11/16～2/28 晚上是燈光秀「NAKED 天空のSTAR ILLUMINATION 2026」票價：大人 1,800 円、國中小學生 800 円、未上小學免費，晚上沒有任何折扣。持身障手帳本人與 1 名陪同者半價（大人 650 円）",
+    "book": "不用預約，1 樓售票櫃台買；官網有前售票（webket）連結，沒寫比較便宜；晚上燈光秀票只寫在 1 樓售票櫃台賣",
+    "station": "地下鐵櫻通線、名城線久屋大通站南剪票口 4B 出口上來就到；東山線、名城線榮站 3 號或 4 號出口上來走 3 分；名鐵瀨戶線榮町站 3、4 號出口走 3 分；觀光巴士 Me~guru「中部電力 MIRAI TOWER」站下車就到",
+    "notes": {
+     "2027-01-04": "塔身塗裝工程第一期 1/4～3/31（預定），施工處會包上防護布"
+    },
+    "nearby": [
+     "Oasis 21",
+     "Hisaya-odori Park 水邊廣場",
+     "Sunshine Sakae 摩天輪 Sky-Boat"
+    ]
+   }
+  },
+  "midland": {
+   "_of": "017cb671",
+   "name": "Midland Square Sky Promenade (ミッドランドスクエア スカイプロムナード)",
+   "short": "Midland Square",
+   "area": "Nagoya Station",
+   "near": "About 1 min walk from the Higashiyama Line south ticket gate at Nagoya Station (subway)",
+   "desc": "An open-air observation deck on the 44th to 46th floors of Midland Square's office tower. The official site says it's 220 m above the ground, the highest view in Nagoya, and you can walk all the way round in the breeze looking out over the city; its night view is a Japan Night View Heritage site. From Nov 13 to Dec 25 there's a 5 m illuminated tree, \"TREE OF WISHES\", on the deck.",
+   "floor": "Open-air deck on the 44th to 46th floors of the office tower (entrance on the 42nd floor, 220 m above the ground)",
+   "hours": "11:00–22:00",
+   "last": "21:30",
+   "closed": "The official site gives no closing days; entry may be limited, or the deck closed, in bad weather or a disaster",
+   "price_detail": "Weekdays / weekends and holidays: adults (18 and over) ¥1,000 / ¥1,200; 65 and over ¥500 / ¥600; junior high and high school students ¥500 / ¥600; elementary school students ¥300, free on weekends and holidays. A one-day ticket with re-entry costs the regular price plus ¥300 (sold on site only). Holders of a disability certificate and one companion pay half. Cards, transport IC cards, e-money and barcode payments accepted",
+   "book": "No booking needed. Since Dec 1, 2025, Asoview online tickets are for a set date and valid that day only; you can change the date until 10:00 on the day. The official site doesn't say online tickets are cheaper",
+   "station": "About 1 min from the Higashiyama Line south ticket gate at Nagoya Station (subway); 5 entrances from the Sun Road underground mall lead straight into the building. About 3 min from Meitetsu and Kintetsu Nagoya stations, about 5 min from the Sakura-dori exit of JR Nagoya Station. Take the shuttle elevator from the 1st floor of the office tower to the 42nd-floor entrance (from B1 it goes to the 41st floor; take the escalator up to 42)",
+   "nearby": {
+    "JR Central Towers": [
+     "JR Central Towers",
+     ""
+    ],
+    "KITTE 名古屋": [
+     "KITTE Nagoya",
+     ""
+    ],
+    "則武之森": [
+     "Noritake no Mori",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "Midland Square Sky Promenade（ミッドランドスクエア スカイプロムナード）",
+    "short": "Midland Square",
+    "area": "名古屋站",
+    "near": "地下鐵名古屋站東山線南剪票口走約 1 分",
+    "desc": "Midland Square 辦公棟 44～46 樓的戶外展望台，官網寫地上 220 公尺、名古屋最高的眺望，可以一邊吹風一邊繞一圈看名古屋街景，夜景是日本夜景遺產。11/13～12/25 展望台上有 5 公尺高的燈飾樹「TREE OF WISHES」。",
+    "floor": "辦公棟 44～46 樓戶外展望台（入口在 42 樓，地上 220 公尺）",
+    "hours": "11:00～22:00",
+    "last": "21:30",
+    "closed": "官網沒寫定休日；天候不好或災害時可能限制入場或關閉",
+    "price_detail": "平日／週六日與假日：大人（18 歲以上）1,000／1,200 円；65 歲以上 500／600 円；國高中生 500／600 円；小學生 300 円，週六日與假日免費。可重複進出的一日券是一般票＋300 円（只在現場賣）。持身障手帳本人與 1 名陪同者半價。可刷卡、交通 IC 卡、電子錢包、條碼支付",
+    "book": "不用預約；Asoview 網路票 2025/12/1 起要指定日期、只限當天，當天 10:00 前可改日；官網沒寫網路票比較便宜",
+    "station": "地下鐵東山線名古屋站南剪票口走約 1 分（名站地下街 Sun Road 有 5 個出入口直通大樓）；名鐵、近鐵名古屋站走約 3 分；JR 名古屋站櫻通口走約 5 分。從辦公棟 1 樓搭接駁電梯到 42 樓入口（從地下 1 樓搭會到 41 樓，再搭手扶梯上 42 樓）",
+    "nearby": [
+     "JR Central Towers",
+     "KITTE 名古屋",
+     "則武之森"
+    ]
+   }
+  },
+  "higashiyama": {
+   "_of": "b218d30d",
+   "name": "Higashiyama Sky Tower (東山スカイタワー)",
+   "short": "Higashiyama Sky Tower",
+   "area": "Higashiyama",
+   "near": "About 15 min walk from exit 6 of Hoshigaoka Station (subway)",
+   "desc": "Built in 1989 for the 100th anniversary of Nagoya becoming a city, the tower is 134 m tall, and because it stands on an 80 m hill the observation room is about 180 m above sea level. On a clear day the 360-degree panorama room on the 5th floor, 100 m above the ground, looks out to Mt. Ontake, the Suzuka Mountains and the Alps. There are no tall buildings around it, and its night view is both a Japan Night View Heritage site and one of Japan's 100 best night views. On the 4th floor is the \"Compass of Love\", a lovers' sanctuary spot.",
+   "floor": "4th-floor observation room and 5th-floor 360-degree panorama room (100 m above the ground, about 180 m above sea level)",
+   "hours": "9:00–21:30",
+   "last": "21:00",
+   "closed": "Mondays (if Monday is a holiday, closed the next weekday instead); closed Dec 29 to Jan 1 for New Year",
+   "price_detail": "Adults (high school and older) ¥300, junior high and younger free; Nagoya residents 65 and over ¥100. Combined ticket for the zoo and botanical gardens plus the tower: adults ¥880 (Nagoya residents 65 and over ¥240)",
+   "book": "No booking needed. The official site's ticket link goes to Asoview, but it doesn't say online tickets are cheaper. After the zoo and botanical gardens close, tickets are sold on the tower's 1st floor",
+   "station": "From exit 6 of Hoshigaoka Station (Higashiyama Line subway), turn left (toward Hoshigaoka Terrace) and walk about 15 minutes; or from exit 3 of Higashiyama-koen Station walk south about 15 minutes (along an unpaved hiking trail, which the official site advises against in the evening and at night). Inside Higashiyama Zoo and Botanical Gardens it's about 10 minutes from the North Gate and about 15 from the Main Gate",
+   "nearby": {
+    "東山動植物園": [
+     "Higashiyama Zoo and Botanical Gardens",
+     "The tower is inside: about 10 min walk from the North Gate, about 15 from the Main Gate"
+    ],
+    "星が丘 Terrace": [
+     "Hoshigaoka Terrace",
+     "13 min walk to the tower"
+    ],
+    "平和公園": [
+     "Heiwa Park",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "東山 Sky Tower（東山スカイタワー）",
+    "short": "東山 Sky Tower",
+    "area": "東山",
+    "near": "地下鐵星ヶ丘站 6 號出口走約 15 分",
+    "desc": "1989 年為名古屋市制 100 週年建的塔，全長 134 公尺，因為蓋在 80 公尺高的山丘上，展望室標高約 180 公尺。地上 100 公尺的 5 樓 360° 全景展望室晴天看得到御嶽山、鈴鹿山脈與阿爾卑斯連峰；周圍沒有高樓，夜景是日本夜景遺產與夜景 100 選。4 樓有戀人聖地的「戀之羅盤」。",
+    "floor": "4 樓展望室、5 樓 360° 全景展望室（地上 100 公尺，標高約 180 公尺）",
+    "hours": "9:00～21:30",
+    "last": "21:00",
+    "closed": "每週一休（遇假日改隔天平日休）；年末年始 12/29～1/1 休館",
+    "price_detail": "大人（高中以上）300 円，國中以下免費；名古屋市內 65 歲以上 100 円。動植物園＋塔共通券大人 880 円（市內 65 歲以上 240 円）",
+    "book": "不用預約；官網「チケットを購入」連到 Asoview，沒寫網路票比較便宜。動植物園關園後在塔 1 樓賣票",
+    "station": "地下鐵東山線星ヶ丘站 6 號出口左轉（往星が丘テラス方向）走約 15 分；或東山公園站 3 號出口往南走約 15 分（經過未鋪裝的健行步道，官網不建議傍晚到晚上走）。在東山動植物園裡從北園門走約 10 分、正門走約 15 分",
+    "nearby": [
+     "東山動植物園",
+     "星が丘 Terrace",
+     "平和公園"
+    ]
+   }
+  },
+  "skyboat": {
+   "_of": "59644959",
+   "name": "Sunshine Sakae Ferris wheel Sky-Boat (サンシャインサカエ 観覧車 Sky-Boat)",
+   "short": "Sky-Boat Ferris wheel",
+   "area": "Sakae",
+   "near": "Exit 8 of Sakae Station (subway) leads straight into the building",
+   "desc": "A Ferris wheel on the outside wall of a building in Sakae: 40 m across and 52 m at the top, with 28 four-seat gondolas, heated and air-conditioned; one turn takes about 15 minutes. Nagoya's tourism bureau says the gondolas are see-through. The official site doesn't say which sights you can see.",
+   "floor": "Board on the 3rd floor; 52 m at the top",
+   "hours": "12:00–22:00",
+   "last": "21:45 (last ride)",
+   "closed": "Irregular closing days",
+   "price_detail": "¥600 per person, 3 and under free; children 5 and under must ride with someone 16 or older. With a disability certificate or Mirairo ID, ¥300 per person (also for one companion)",
+   "book": "The official site doesn't say you need to book",
+   "station": "Exit 8 of Sakae Station (Higashiyama and Meijo subway lines) leads straight into Sunshine Sakae; boarding is on the 3rd floor. 3 min on foot from the Me~guru sightseeing bus stop Hirokoji Sakae (広小路栄)",
+   "nearby": {
+    "Oasis 21": [
+     "Oasis 21",
+     ""
+    ],
+    "中部電力 MIRAI TOWER": [
+     "Chubu Electric Power MIRAI TOWER",
+     ""
+    ],
+    "Nadya Park": [
+     "Nadya Park",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "Sunshine Sakae 摩天輪 Sky-Boat（サンシャインサカエ 観覧車 Sky-Boat）",
+    "short": "Sky-Boat 摩天輪",
+    "area": "榮",
+    "near": "地下鐵榮站 8 號出口直通大樓",
+    "desc": "榮的大樓外牆上的摩天輪，直徑 40 公尺、最高點 52 公尺，28 台四人座車廂、轉一圈約 15 分，有冷暖氣；名古屋觀光局寫車廂是透明的。官網沒寫看得到哪些景點。",
+    "floor": "3 樓搭乘，最高點 52 公尺",
+    "hours": "12:00～22:00",
+    "last": "21:45（最後搭乘）",
+    "closed": "不定休",
+    "price_detail": "每人 600 円，3 歲以下免費；5 歲以下要有 16 歲以上大人陪同。出示身障手帳或 Mirairo ID 每人 300 円（陪同者 1 名也適用）",
+    "book": "官網沒寫要預約",
+    "station": "地下鐵東山線、名城線榮站 8 號出口直通 Sunshine Sakae，搭乘處在 3 樓；觀光巴士 Me~guru「広小路栄」站下車走 3 分",
+    "nearby": [
+     "Oasis 21",
+     "中部電力 MIRAI TOWER",
+     "Nadya Park"
+    ]
+   }
+  },
+  "portbuilding": {
+   "_of": "2942f8d8",
+   "name": "Nagoya Port Building observation room (名古屋港ポートビル 展望室)",
+   "short": "Nagoya Port Building",
+   "area": "Nagoya Port",
+   "near": "5 min walk from exit 3 of Nagoyako Station (Meiko subway line)",
+   "desc": "A 63 m white building shaped like a sailing ship at Garden Pier, with its 7th-floor observation room 53 m above the ground. To the south you look over Nagoya Port, to the north the high-rises around Nagoya Station, and on clear days you may see the Suzuka Mountains and Mt. Ontake. The 3rd and 4th floors are the Nagoya Maritime Museum. Evening opening is only in summer.",
+   "floor": "7th-floor observation room (53 m above the ground)",
+   "hours": "9:30–17:00",
+   "last": "16:30",
+   "closed": "Temporarily closed Aug 1 to Nov 30, 2026. Closed Mondays (the next day if Monday is a holiday), but open on Mondays during Golden Week, July to September, New Year and the spring holidays; also closed Jan 19 to Jan 22, 2027. Open as usual 9:30–17:00 from Dec 29 to Jan 3",
+   "price_detail": "Adults and high school students ¥300, junior high and elementary school students ¥200, children 4 and over (preschool) free; re-entry allowed on the same day. Combined ticket for the observation room, the Maritime Museum and the Antarctic research ship Fuji: adults ¥710, junior high and elementary ¥400; four-venue ticket adding the aquarium: adults ¥2,440. Ticket machines are on the 1st floor of the Port Building",
+   "book": "No booking needed",
+   "station": "5 min from exit 3 of Nagoyako Station, the end of the Meiko subway line (to Garden Pier). From Sakae, take the Meijo Line toward Kanayama and change to the Meiko Line, or change to the Meiko Line at Kanayama Station",
+   "nearby": {
+    "名古屋海洋博物館": [
+     "Nagoya Maritime Museum",
+     "3rd and 4th floors of the same building"
+    ],
+    "南極觀測船富士號": [
+     "Antarctic research ship Fuji",
+     "Also at Garden Pier"
+    ],
+    "名古屋港水族館": [
+     "Port of Nagoya Aquarium",
+     "Also at Garden Pier"
+    ]
+   },
+   "_zh": {
+    "name": "名古屋港 Port Building 展望室（名古屋港ポートビル 展望室）",
+    "short": "港灣大樓展望室",
+    "area": "名古屋港",
+    "near": "地下鐵名港線名古屋港站 3 號出口走 5 分",
+    "desc": "花園碼頭的白色帆船造型大樓，高 63 公尺，7 樓展望室在地上 53 公尺。往南看名古屋港，往北看名古屋站的高樓群，晴天可能看得到鈴鹿山脈與御嶽山。3、4 樓是名古屋海洋博物館。夜間營業只在夏天。",
+    "floor": "7 樓展望室（地上 53 公尺）",
+    "hours": "9:30～17:00",
+    "last": "16:30",
+    "closed": "2026/8/1～11/30 臨時休館；每週一休（遇假日改隔天）、黃金週、7～9 月、年末年始、春假不休；2027/1/19～1/22 也休館。12/29～1/3 照常 9:30～17:00",
+    "price_detail": "大人、高中生 300 円，國中小學生 200 円，4 歲以上幼兒免費，當天可重複入館；展望室、海洋博物館、南極觀測船富士號三館共通券大人 710 円、國中小學生 400 円；加水族館的四館共通券大人 2,440 円。售票機在港灣大樓 1 樓",
+    "book": "不用預約",
+    "station": "地下鐵名港線終點名古屋港站 3 號出口走 5 分（到花園碼頭）；榮站搭名城線往金山方向轉名港線，或在金山站轉名港線",
+    "nearby": [
+     "名古屋海洋博物館",
+     "南極觀測船富士號",
+     "名古屋港水族館"
+    ]
+   }
+  },
+  "inuyama": {
+   "_of": "018325c8",
+   "name": "Inuyama Castle keep, a National Treasure (国宝犬山城)",
+   "short": "Inuyama Castle",
+   "area": "",
+   "near": "About 20 min walk from the west exit of Meitetsu Inuyama Station",
+   "desc": "The oldest surviving castle keep in Japan. The official site says that from the balcony around the top floor (mawari-en) you can see the Kiso River, Mt. Ontake and Gifu Castle, and as far as the high-rises of Nagoya. Inside the keep the stairs are narrow and steep all the way from the 2nd basement level to the 4th floor; you take your shoes off, and large bags aren't allowed in.",
+   "floor": "Balcony around the 4th floor of the keep (mawari-en)",
+   "hours": "9:00–17:00",
+   "last": "16:30 (entry may be limited when it's crowded)",
+   "closed": "Closed Dec 29 to Dec 31. From Jan 4 to Feb 28, 2027 the railings on the keep's 4th floor are being repaired: from the 4th floor you can only see the east half or the west half and can't walk all the way round the balcony (same price; the work schedule may change)",
+   "price_detail": "General ¥1,000, junior high and elementary school students ¥200, small children free. Combination tickets are sold only at the window, cash only: Inuyama castle town pass ¥1,200 (Inuyama Castle, the Inuyama City Museum of History and Culture and Donden-kan; valid 3 months), Inuyama Castle plus the Urakuen Japanese garden ¥2,000 (valid 2 days), Inuyama Castle plus Meiji-mura ¥3,300 for university students and older / ¥850 for junior high and elementary, Inuyama Castle plus Little World ¥3,000 / ¥1,200 for junior high and elementary. A ticket for Inuyama Castle alone can be paid by card, transport IC card or QR code. The Inuyama Castle plus Japan Monkey Centre ticket was discontinued on Oct 18, 2026",
+   "book": "No booking needed; the official site says that on weekends and holidays, in cherry blossom and autumn leaf season and over long weekends, the wait to climb the keep can be an hour or more",
+   "station": "From Meitetsu Nagoya Station take a Meitetsu Inuyama Line express or semi-express (bound for Shin-Unuma), about 25 minutes to Inuyama Station, then walk about 20 minutes from the west exit (straight along Honmachi-dori); or walk about 19 minutes from Meitetsu Inuyama-yuen Station",
+   "nearby": {
+    "犬山城下町": [
+     "Inuyama castle town",
+     "5 min walk from Inuyama Castle"
+    ],
+    "針綱神社": [
+     "Haritsuna Shrine",
+     "4 min walk to Inuyama Castle"
+    ],
+    "犬山城遊覽船": [
+     "Inuyama Castle sightseeing boats",
+     "5 min walk from the castle to the pier; scheduled boats only run from mid-March to mid-November and the Momotaro autumn-leaves boat only until late November, so there are no scheduled boats in winter"
+    ]
+   },
+   "_zh": {
+    "name": "國寶犬山城 天守（国宝犬山城）",
+    "short": "犬山城",
+    "area": "犬山",
+    "near": "名鐵犬山站西口走約 20 分",
+    "desc": "現存最古老的天守，官網寫天守最上層的回廊（廻縁）可以看到木曽川、御嶽山、岐阜城，遠到名古屋的高樓群。天守裡從地下 2 樓到 4 樓都是又窄又陡的樓梯，要脫鞋、大件行李不能帶進去。",
+    "floor": "天守 4 樓回廊（廻縁）",
+    "hours": "9:00～17:00",
+    "last": "16:30（人多時會限制入場）",
+    "closed": "12/29～12/31 休；2027/1/4～2/28 天守 4 樓高欄修理，4 樓只能看東半邊或西半邊、不能繞回廊一圈（票價不變，工期可能調整）",
+    "price_detail": "一般 1,000 円、國中小學生 200 円、幼兒免費。套票只在窗口用現金買：犬山城下町周遊券 1,200 円（犬山城＋犬山市文化史料館＋どんでん館，3 個月內有效）、犬山城＋日本庭園有楽苑 2,000 円（2 天內有效）、犬山城＋明治村 大學生以上 3,300 円／國中小 850 円、犬山城＋Little World 3,000 円／國中小 1,200 円。單買犬山城可以刷卡、交通 IC 卡、QR 碼付款。犬山城＋日本Monkey Centre 套票 2026/10/18 停售",
+    "book": "不用預約；官網寫週末假日與賞櫻、紅葉、連假時，排到登天守可能要 1 小時以上",
+    "station": "名鐵名古屋站搭名鐵犬山線急行或準急（往新鵜沼），約 25 分到犬山站，西口出來走約 20 分（沿本町通直走）；也可以從名鐵犬山遊園站走約 19 分",
+    "nearby": [
+     "犬山城下町",
+     "針綱神社",
+     "犬山城遊覽船"
+    ]
+   }
+  },
+  "kinkazan": {
+   "_of": "0213659e",
+   "name": "Gifu Kinkazan Ropeway and Mt. Kinka observation deck (ぎふ金華山ロープウェー)",
+   "short": "Kinkazan Ropeway",
+   "area": "Gifu Park",
+   "near": "About 15 min by bus from JR / Meitetsu Gifu Station, then about 3 min on foot",
+   "desc": "From Gifu Park you take the ropeway up Mt. Kinka; the Mt. Kinka observation deck is about 3 minutes' walk from the summit station. The official site says its 270-degree view takes in central Gifu and the Nagara River, Kiso and Mt. Ontake to the east, and Yoro and the Suzuka Mountains to the west. Gifu Castle's keep on the summit is fully closed for renovation until the end of October 2027 (planned to reopen in November 2027) and is wrapped in construction sheeting, so you can't see it; Gifu Castle's early opening on Jan 1, 2027 isn't being held.",
+   "floor": "Mt. Kinka summit observation deck (270 degrees, says the official site)",
+   "hours": "9:00–18:00",
+   "last": "30 minutes before closing (last ride up)",
+   "closed": "The ropeway is suspended for maintenance Dec 1 to Dec 28, 2026 and Jan 7 to Feb 16, 2027, and every facility on the summit closes with it; open as usual Dec 29 to Jan 6 (running from 5:00 on New Year's Day)",
+   "price_detail": "Ropeway adults (12 and over, excluding elementary school students) ¥1,300 return, ¥800 one way; children (4 to under 12) ¥650 return, ¥400 one way; each ticket holder can bring one child under 4 free. The squirrel village on the summit is extra: adults (junior high and older) ¥400, children ¥300. Gifu Castle's keep is closed, so there are no keep tickets",
+   "book": "No booking needed",
+   "station": "From stops 12 and 13 at the bus terminal by the JR Gifu Station central north exit, or stop 4 across from Meitetsu Gifu Station, take a bus about 15 minutes (¥250) to Gifu Koen / Gifu-jo (岐阜公園・岐阜城), then walk about 3 minutes to the ropeway's foot station; the observation deck is about 3 minutes' walk from the summit station. Cars can't drive up to the summit",
+   "nearby": {
+    "岐阜公園": [
+     "Gifu Park",
+     "The ropeway's foot station is inside the park (the park is free)"
+    ],
+    "岐阜市歷史博物館": [
+     "Gifu City Museum of History",
+     "Also in Gifu Park; the official site doesn't say how many minutes on foot"
+    ],
+    "岐阜金華山松鼠村": [
+     "Gifu Kinkazan Squirrel Village",
+     "In front of the ropeway's summit station (closed while the ropeway is suspended)"
+    ]
+   },
+   "_zh": {
+    "name": "岐阜金華山纜車・金華山展望台（ぎふ金華山ロープウェー）",
+    "short": "金華山纜車",
+    "area": "岐阜公園",
+    "near": "JR／名鐵岐阜站搭巴士約 15 分，下車走約 3 分",
+    "desc": "從岐阜公園搭纜車上金華山，山頂站走約 3 分到金華山展望台，官網寫 270 度可以看岐阜市區、長良川，東邊木曽與御嶽，西邊養老與鈴鹿山脈。山頂的岐阜城天守閣改修工程全館休館到 2027 年 10 月底（預定 2027 年 11 月重新開放），天守外面包著施工帆布看不到；2027/1/1 岐阜城早朝開館不辦。",
+    "floor": "金華山山頂展望台（官網寫 270 度）",
+    "hours": "9:00～18:00",
+    "last": "營業結束前 30 分（上山末班）",
+    "closed": "2026/12/1～12/28、2027/1/7～2/16 纜車檢修停駛，山頂全部設施跟著休；12/29～1/6 照常營業（元旦 5:00 起運轉）",
+    "price_detail": "纜車大人（12 歲以上，小學生除外）來回 1,300 円、單程 800 円；小孩（4 歲以上未滿 12 歲）來回 650 円、單程 400 円；未滿 4 歲每位持票者可帶 1 人免費。山頂松鼠村另收大人（國中以上）400 円、小孩 300 円。岐阜城天守閣休館中，沒有天守票",
+    "book": "不用預約",
+    "station": "JR 岐阜站中央北口巴士總站 12、13 號乘車處，或名鐵岐阜站對面 4 號乘車處搭巴士約 15 分（250 円），「岐阜公園・岐阜城」下車走約 3 分到纜車山麓站；山頂站走約 3 分到展望台。車子開不上山頂",
+    "nearby": [
+     "岐阜公園",
+     "岐阜市歷史博物館",
+     "岐阜金華山松鼠村"
+    ]
+   }
+  },
+  "twinarch": {
+   "_of": "60315921",
+   "name": "Twin Arch 138 (ツインアーチ138, 138タワーパーク)",
+   "short": "Twin Arch 138",
+   "area": "138 Tower Park",
+   "near": "About 30 min by bus from Meitetsu / JR Ichinomiya Station",
+   "desc": "A 138 m observation tower made of two arches. The official site says the observation floor, 100 m above the ground, looks out over the Nobi Plain and the Kiso River. The park has illuminations from Nov 21 to Dec 30 and on Jan 2 and 3 (17:00–21:00; looking at the lights is free, going up the tower needs a ticket).",
+   "floor": "Observation floor (100 m above the ground)",
+   "hours": "9:30–17:00",
+   "last": "30 minutes before closing",
+   "closed": "Closed every Monday in January, February and June, and on the 2nd Monday in March to May, July and September to November (if it's a holiday, closed the next weekday instead); the official site doesn't list Monday closures for December; closed Dec 31 and Jan 1",
+   "price_detail": "Adults (high school and older) ¥500, junior high and elementary ¥200, preschoolers free; annual pass adults ¥2,000, children ¥800; park entry free",
+   "book": "No booking needed",
+   "station": "From stop 4 at the bus terminal of Meitetsu Ichinomiya / JR Owari-Ichinomiya Station, take the Meitetsu bus bound for Ichinomiya Sogo Taiikukan (一宮総合体育館行) about 30 minutes and get off at 138 Tower Park (138タワーパーク). You can also take the JR Tokaido Line to Kisogawa Station and a taxi from there (the official site doesn't say how long it takes)",
+   "notes": {
+    "2026-11-21": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening",
+    "2026-11-22": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening",
+    "2026-12-26": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening",
+    "2026-12-27": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening",
+    "2027-01-02": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening",
+    "2027-01-03": "Twin Arch 138: evening events on the observation floor are listed until 21:00, but the opening hours don't say it stays open later this day, so call before going in the evening"
+   },
+   "nearby": {
+    "138タワーパーク 燈飾": [
+     "138 Tower Park illuminations",
+     "In the park around the tower, daily 17:00–21:00 from Nov 21 to Dec 30 and on Jan 2 and 3 (free to look)"
+    ]
+   },
+   "_zh": {
+    "name": "ツインアーチ138（138タワーパーク）",
+    "short": "ツインアーチ138",
+    "area": "138タワーパーク",
+    "near": "名鐵／JR 一宮站搭巴士約 30 分",
+    "desc": "高 138 公尺、兩道拱形的展望塔，官網寫地上 100 公尺的展望階可以一覽濃尾平野和木曽川。11/21～12/30、1/2～1/3 公園有燈飾（17:00～21:00，看燈免費、上塔要買票）。",
+    "floor": "展望階（地上 100 公尺）",
+    "hours": "9:30～17:00",
+    "last": "閉館前 30 分",
+    "closed": "1、2、6 月每週一休，3～5、7、9～11 月第 2 個週一休（遇假日改隔天平日休）；12 月官網沒列週一公休；12/31、1/1 休",
+    "price_detail": "大人（高中以上）500 円、國中小 200 円、學齡前免費；年票大人 2,000 円、小孩 800 円；公園入園免費",
+    "book": "不用預約",
+    "station": "名鐵一宮站、JR 尾張一宮站巴士總站 4 號乘車處搭名鐵巴士「一宮総合体育館行」約 30 分，「138タワーパーク」下車。也可以搭 JR 東海道線到木曽川站轉計程車（官網沒寫車程）",
+    "notes": {
+     "2026-11-21": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認",
+     "2026-11-22": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認",
+     "2026-12-26": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認",
+     "2026-12-27": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認",
+     "2027-01-02": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認",
+     "2027-01-03": "ツインアーチ138 晚上的展望階活動寫到 21:00，但開館時間沒寫這天延長，晚上去先打電話確認"
+    },
+    "nearby": [
+     "138タワーパーク 燈飾"
+    ]
+   }
+  },
+  "kiyosu": {
+   "_of": "642ca8be",
+   "name": "Kiyosu Castle keep (清洲城)",
+   "short": "Kiyosu Castle",
+   "area": "",
+   "near": "About 15 min walk from JR Kiyosu Station or Meitetsu Shin-Kiyosu Station",
+   "desc": "The castle Oda Nobunaga set out from for the Battle of Okehazama; the keep was rebuilt in 1989. Below the keep is the Kiyosu Castle garden, designed around the theme of kowakamai dance. During \"Kiyosu Illumi\", Nov 14 to Dec 25, the official site says you can also see the illuminations from the keep, and it stays open until 21:00.",
+   "floor": "Top floor of the keep",
+   "hours": "9:00–16:30",
+   "last": "Not normally stated on the official site; last entry 20:30 during the evening opening from Nov 14 to Dec 25",
+   "closed": "Mondays (if Monday is a holiday it opens and closes the next weekday instead); closed Dec 29 to Dec 31",
+   "price_detail": "Adults ¥400, children ¥200 (one page of Aichi's official tourism site says elementary and junior high students, another says under 12), preschoolers free; groups of 30 or more: adults ¥300, children ¥150; the Kiyosu Castle garden is free",
+   "book": "No booking needed",
+   "station": "From JR Nagoya Station take the Tokaido Main Line to Kiyosu Station, then about 15 min on foot; from Meitetsu Nagoya Station take the Nagoya Main Line to Shin-Kiyosu Station, then about 15 min on foot; about 20 min on foot from Hoshinomiya Station on the Johoku Line",
+   "notes": {
+    "2026-11-27": "Kiyosu Castle: free admission for Aichi Prefecture Citizens' Day"
+   },
+   "nearby": {
+    "清洲古城跡公園": [
+     "Kiyosu Kojoseki Park",
+     "Across the Gojo River from Kiyosu Castle"
+    ],
+    "清洲公園": [
+     "Kiyosu Park",
+     "Just over the elevated tracks from Kiyosu Kojoseki Park; statues of Nobunaga and Nohime"
+    ]
+   },
+   "_zh": {
+    "name": "清洲城 天主閣",
+    "short": "清洲城",
+    "area": "清須",
+    "near": "JR 清洲站或名鐵新清洲站走約 15 分",
+    "desc": "織田信長出兵桶狹間的出發地，1989 年重建的天主閣。從天主閣往下看是以「幸若舞」為主題設計的清洲城庭園；11/14～12/25「きよすイルミ」期間，官網寫從天主閣也看得到燈飾，夜間營業到 21:00。",
+    "floor": "天主閣最上層",
+    "hours": "9:00～16:30",
+    "last": "平常官網沒寫；11/14～12/25 夜間營業最後入場 20:30",
+    "closed": "每週一休（遇假日照開、改隔天平日休）；12/29～12/31 休",
+    "price_detail": "大人 400 円、小孩 200 円（愛知縣觀光官網一頁寫小・中學生，另一頁寫未滿 12 歲）、學齡前免費；團體 30 人以上大人 300 円、小孩 150 円；清洲城庭園免費",
+    "book": "不用預約",
+    "station": "JR 名古屋站搭東海道本線到清洲站走約 15 分；名鐵名古屋站搭名古屋本線到新清洲站走約 15 分；城北線星の宮站走約 20 分",
+    "notes": {
+     "2026-11-27": "清洲城愛知縣民之日免費入場"
+    },
+    "nearby": [
+     "清洲古城跡公園",
+     "清洲公園"
+    ]
+   }
+  },
+  "komakiyama": {
+   "_of": "1c441975",
+   "name": "Komakiyama History Museum, Komakiyama Castle (小牧山城 小牧山歴史館)",
+   "short": "Komakiyama History Museum",
+   "area": "Mt. Komaki",
+   "near": "About 20 min walk west from Meitetsu Komaki Station",
+   "desc": "Mt. Komaki, 85.9 m high, was the site of the first castle Oda Nobunaga built himself. The Komakiyama History Museum on the summit is built to look like a castle keep (3 tiers, 4 floors). Its 4th-floor observation room, about 100 m above sea level, has an outer balcony you can walk out on, and the official site says nothing blocks the view in any direction: you can see the Suzuka mountains, Mt. Ontake and the Nobi Plain.",
+   "floor": "4th-floor observation room of the museum (outer balcony, about 100 m above sea level)",
+   "hours": "9:00–16:30",
+   "last": "16:15 (paid area)",
+   "closed": "3rd Thursday of each month (if a holiday, the next weekday); closed Dec 29 to Jan 3",
+   "price_detail": "Adults ¥200 (groups of 30 or more ¥100), 18 and under free; the same ticket also gets you into Rekishiru Komaki (Komakiyama Castle Historic Site Information Center) at the foot of the hill; d-barai, PayPay, Rakuten Pay and au PAY accepted",
+   "book": "No booking needed",
+   "station": "From Nagoya take the subway to Heian-dori Station and change to the Kamiiida Line, which runs through onto the Meitetsu Komaki Line, to Komaki Station; then walk 1.9 km west, about 20 minutes. Or take the Meitetsu bus bound for Iwakura Station (via Komaki Shiyakusho-mae) from the east exit of Komaki Station, or the Tokadai Line highway bus from Meitetsu Bus Center or Sakae (Oasis 21), and get off at Komaki Shiyakusho-mae (小牧市役所前). The museum is on the summit; the official site doesn't say how long the walk up from the foot takes",
+   "nearby": {
+    "れきしるこまき（小牧山城史跡情報館）": [
+     "Rekishiru Komaki (Komakiyama Castle Historic Site Information Center)",
+     "At the southern foot of Mt. Komaki; same ticket as the museum on the summit"
+    ],
+    "小牧市創垂館": [
+     "Komaki City Sosuikan",
+     "On the walking route around Mt. Komaki (the official site doesn't say how many minutes on foot)"
+    ]
+   },
+   "_zh": {
+    "name": "小牧山城（小牧山歴史館）",
+    "short": "小牧山歴史館",
+    "area": "小牧山",
+    "near": "名鐵小牧站往西走約 20 分",
+    "desc": "標高 85.9 公尺的小牧山，是織田信長第一座自己築的城。山頂的小牧山歴史館是 3 層 4 樓的仿天守建築，4 樓展望室標高約 100 公尺、可以走到外回廊，官網寫四面沒有遮擋，看得到鈴鹿、御岳等山和濃尾平野。",
+    "floor": "小牧山歴史館 4 樓展望室（外回廊，標高約 100 公尺）",
+    "hours": "9:00～16:30",
+    "last": "16:15（收費區）",
+    "closed": "每月第 3 個週四休（遇假日改隔天平日）；12/29～1/3 休",
+    "price_detail": "大人 200 円（團體 30 人以上 100 円），18 歲以下免費；同一張票也能進山腳的れきしるこまき（小牧山城史跡情報館）；可用 d払い、PayPay、楽天Pay、auPay",
+    "book": "不用預約",
+    "station": "名古屋搭地下鐵到平安通站，轉上飯田線直通名鐵小牧線到小牧站，往西 1.9 公里走約 20 分；或從小牧站東口搭名鐵巴士「岩倉駅行（小牧市役所前経由）」、從名鐵巴士中心或榮（Oasis 21）搭高速巴士桃花台線，在「小牧市役所前」下車。歷史館在山頂，官網沒寫從山腳走上去要幾分",
+    "nearby": [
+     "れきしるこまき（小牧山城史跡情報館）",
+     "小牧市創垂館"
+    ]
+   }
+  },
+  "okazaki": {
+   "_of": "233a0beb",
+   "name": "Okazaki Castle keep (岡崎城)",
+   "short": "Okazaki Castle",
+   "area": "Okazaki Park",
+   "near": "15 min walk from Meitetsu Higashi-Okazaki Station",
+   "desc": "The castle where Tokugawa Ieyasu was born; the keep (3 tiers, 5 floors) was rebuilt in 1959. The official site says the 5th-floor observation room has a 360-degree view: the Yahagi and Sugo rivers to the south and west, the Mikawa mountains to the north and central Okazaki to the east. There's no elevator, only stairs (79 steps), and a visit takes about 40 minutes.",
+   "floor": "5th-floor observation room of the keep",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Closed Dec 29 to Dec 31 (the official site only says year-end and doesn't say whether there are special hours on New Year's Day)",
+   "price_detail": "Adults (junior high and older) ¥300, children (5 and over) ¥150; groups of 20 or more ¥240 / ¥120; combined ticket for Okazaki Castle and the Mikawa Bushi no Yakata Ieyasu-kan museum: adults ¥650, children ¥320 (the Ieyasu-kan is closed Jan 12 to Mar 19, 2027 for air-conditioning work)",
+   "book": "No booking needed",
+   "station": "15 min on foot from Meitetsu Higashi-Okazaki Station; or from Higashi-Okazaki Station take a Meitetsu bus (toward Daijuji and other places) to Kosei-cho (康生町), then 5 min on foot; 15 min on foot from Naka-Okazaki Station on the Aichi Loop Line",
+   "nearby": {
+    "三河武士のやかた家康館": [
+     "Mikawa Bushi no Yakata Ieyasu-kan",
+     "Also in Okazaki Castle Park; closed Jan 12 to Mar 19, 2027 for air-conditioning work"
+    ],
+    "龍城神社": [
+     "Tatsuki Shrine",
+     "Also in Okazaki Castle Park (the official site doesn't say how many minutes on foot)"
+    ]
+   },
+   "_zh": {
+    "name": "岡崎城 天守（岡崎城公園）",
+    "short": "岡崎城",
+    "area": "岡崎公園",
+    "near": "名鐵東岡崎站走 15 分",
+    "desc": "德川家康出生的城，1959 年重建的 3 層 5 樓天守。官網寫 5 樓展望室 360 度：南邊和西邊是矢作川、菅生川，北邊三河的山，東邊岡崎市中心。沒有電梯，只有樓梯（79 階），參觀約 40 分。",
+    "floor": "天守 5 樓展望室",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "12/29～12/31 休（官網只寫年末，元旦有沒有特別時間沒寫）",
+    "price_detail": "大人（國中以上）300 円、小孩（5 歲以上）150 円；團體 20 人以上 240 円／120 円；岡崎城＋三河武士のやかた家康館兩館共通券大人 650 円、小孩 320 円（家康館 2027/1/12～3/19 空調工程休館）",
+    "book": "不用預約",
+    "station": "名鐵東岡崎站走 15 分；或從東岡崎站搭名鐵巴士（往大樹寺等方向）到「康生町」下車走 5 分；愛知環狀鐵道中岡崎站走 15 分",
+    "nearby": [
+     "三河武士のやかた家康館",
+     "龍城神社"
+    ]
+   }
+  },
+  "kariya": {
+   "_of": "a4b09eed",
+   "name": "Kariya Highway Oasis Ferris wheel (刈谷ハイウェイオアシス 観覧車)",
+   "short": "Kariya Ferris wheel",
+   "area": "Kariya Highway Oasis",
+   "near": "From Kariya Station, take the Karimaru community bus",
+   "desc": "A Ferris wheel at Kariya Highway Oasis, next to the Kariya parking area on the Isewangan Expressway. It's 60 m high, one turn takes about 12 minutes, and at night it lights up in 7 colours. Aichi's official tourism site says 4 of the gondolas are fully see-through, with transparent seats, floor and walls.",
+   "floor": "Ferris wheel (60 m high)",
+   "hours": "10:00–22:00",
+   "last": "21:45",
+   "closed": "The official site says the complex is open every day of the year and gives no separate closing days for the Ferris wheel; no special New Year hours are given",
+   "price_detail": "Regular ticket ¥600, 2 and under free; entry to Kariya Highway Oasis is free",
+   "book": "No booking needed",
+   "station": "From JR Nagoya Station go to Kariya Station and take the Kariya city community bus Karimaru (Higashizakai Line); or from Meitetsu Nagoya Station go to Kariya or Fujimatsu Station and take the Karimaru (Nishizakai Line); get off at Kariya Highway Oasis (刈谷ハイウェイオアシス). The official site doesn't say how long the bus takes or how often it runs",
+   "nearby": {
+    "岩ケ池公園": [
+     "Iwagaike Park",
+     "Also in Kariya Highway Oasis; closed on the 15th of each month (if that's a weekend or holiday, the next weekday)"
+    ],
+    "天然溫泉かきつばた": [
+     "Kakitsubata natural hot spring",
+     "Also in Kariya Highway Oasis; weekdays ¥1,050, weekends and holidays ¥1,150; closed on the 15th of each month"
+    ]
+   },
+   "_zh": {
+    "name": "刈谷ハイウェイオアシス 觀覽車",
+    "short": "刈谷觀覽車",
+    "area": "刈谷ハイウェイオアシス",
+    "near": "刈谷站轉社區巴士「かりまる」",
+    "desc": "伊勢灣岸自動車道刈谷 PA 旁「刈谷ハイウェイオアシス」裡的觀覽車，高 60 公尺、一圈約 12 分，晚上點 7 色燈。愛知縣觀光官網寫有 4 台椅子、地板、牆都透明的透明車廂。",
+    "floor": "觀覽車（高 60 公尺）",
+    "hours": "10:00～22:00",
+    "last": "21:45",
+    "closed": "官網寫整個設施年中無休，觀覽車沒另外寫公休；年末年始沒寫特別時間",
+    "price_detail": "一般券 600 円、2 歲以下免費；刈谷ハイウェイオアシス入場免費",
+    "book": "不用預約",
+    "station": "JR 名古屋站到刈谷站，轉刈谷市社區巴士「かりまる（東境線）」；或名鐵名古屋站到刈谷站或富士松站，轉「かりまる（西境線）」，在「刈谷ハイウェイオアシス」下車。官網沒寫巴士坐幾分、多久一班",
+    "nearby": [
+     "岩ケ池公園",
+     "天然溫泉かきつばた"
+    ]
+   }
+  },
+  "umiterasu": {
+   "_of": "e070ac8e",
+   "name": "Umiterasu 14, Yokkaichi Port Building (四日市港ポートビル うみてらす14)",
+   "short": "Umiterasu 14",
+   "area": "Yokkaichi Port",
+   "near": "15 min walk from JR Tomidahama Station",
+   "desc": "An observation and exhibition room on the 14th floor of the Yokkaichi Port Building. The official site says that by day you can see from the Suzuka Mountains to Chubu Centrair International Airport and toward Nagoya, and at night the lights of the Yokkaichi industrial area (named a Japan Night View Heritage site in 2015). There are free telescopes on all four sides. It's open until 21:00 on weekends and holidays, and you can use a tripod (lower than the handrail).",
+   "floor": "14th floor of the Yokkaichi Port Building",
+   "hours": "10:00–17:00",
+   "last": "30 minutes before closing",
+   "closed": "Wednesdays (open on Wednesdays in October and November and on holidays); closed Dec 29 to Jan 3",
+   "price_detail": "General (high school and older) ¥310, junior high and younger free; groups of 20 or more ¥240",
+   "book": "No booking needed (groups must apply in advance)",
+   "station": "15 min on foot from Tomidahama Station on the JR Kansai Main Line (the official site doesn't say how to get there from Nagoya)",
+   "nearby": {
+    "霞港公園": [
+     "Kasumi Port Park",
+     "The lawn right in front of the Port Building"
+    ],
+    "シドニー港公園": [
+     "Sydney Port Park",
+     "Linked to Kasumi Port Park by a footbridge"
+    ]
+   },
+   "_zh": {
+    "name": "四日市港ポートビル 展望展示室「うみてらす14」",
+    "short": "うみてらす14",
+    "area": "四日市港",
+    "near": "JR 富田浜站走 15 分",
+    "desc": "四日市港ポートビル 14 樓的展望展示室，官網寫白天看得到鈴鹿山脈到中部國際機場、名古屋方向，晚上是四日市工業區夜景（2015 年認定日本夜景遺產），四面都有免費望遠鏡。週六日、假日開到 21:00，可以用三腳架（要低於扶手）。",
+    "floor": "四日市港ポートビル 14 樓",
+    "hours": "10:00～17:00",
+    "last": "閉館前 30 分",
+    "closed": "每週三休（10、11 月與假日照開）；12/29～1/3 休",
+    "price_detail": "一般（高中以上）310 円、國中以下免費；團體 20 人以上 240 円",
+    "book": "不用預約（團體參觀要先申請）",
+    "station": "JR 關西本線富田浜站下車走 15 分（官網沒寫從名古屋怎麼去）",
+    "nearby": [
+     "霞港公園",
+     "シドニー港公園"
+    ]
+   }
+  },
+  "gozaisho": {
+   "_of": "0d73066e",
+   "name": "Gozaisho Ropeway and summit park (御在所ロープウエイ)",
+   "short": "Gozaisho Ropeway",
+   "area": "Yunoyama Onsen",
+   "near": "About 10 min by bus from Kintetsu Yunoyama-Onsen Station",
+   "desc": "A ropeway ride of about 15 minutes takes you up to the summit park on Mt. Gozaisho (1,212 m). The park has 5 viewpoints: Choyodai Hiroba looks over Ise Bay and the Chita Peninsula, the free COCORU viewing terrace can see the Atsumi Peninsula on a clear day, and the flower-shaped FURURU viewing terrace looks out to Lake Biwa, the Suzuka Mountains and central Nagoya. Rime ice (juhyo) forms from about late December to early March, depending on the weather. It's 5 to 6 degrees colder at the top than in the city.",
+   "floor": "Summit park viewpoints (about 1,180 to 1,212 m above sea level)",
+   "hours": "9:00–17:20 (last ride up 17:00)",
+   "last": "April to November: last ride up 17:00, last ride down 17:20; December to March: last ride up 16:00, last ride down 16:30",
+   "closed": "In principle open all year; fully closed Dec 14 to Dec 22, 2026 for equipment inspection; may stop at short notice in strong wind or lightning",
+   "price_detail": "Ropeway adults (junior high and older) ¥2,600 return, ¥1,500 one way; children (4 to elementary school age) ¥1,300 return, ¥750 one way; under 4 free. The sightseeing chairlift at the top is extra: ropeway station to summit station ¥700 return, ¥400 one way, ¥1,000 for a 1-day ticket; COCORU swing ¥500 (3 minutes, cash only)",
+   "book": "No booking needed; you can buy tickets in advance on the official site and the Mie Kotsu app (exchange them at a staffed window). On weekends and holidays from Oct 31 to Nov 29 it's busy, and the official site says you may wait a long time",
+   "station": "From Kintetsu Nagoya Station take a limited express about 30 minutes to Kintetsu Yokkaichi Station, change to a local train about 30 minutes to Yunoyama-Onsen Station, then take a Mie Kotsu bus about 10 minutes to Yunoyama Onsen / Gozaisho Ropeway-mae (湯の山温泉・御在所ロープウエイ前); the ropeway is right there",
+   "nearby": {
+    "朝陽台廣場・展望露台 FURURU": [
+     "Choyodai Hiroba and the FURURU viewing terrace",
+     "About 1 min walk from the ropeway's summit park station"
+    ],
+    "富士見岩展望台": [
+     "Fujimiiwa viewpoint",
+     "About 3 min walk further east from Miharashidai (Miharashidai is about 1 min east of Choyodai Hiroba)"
+    ],
+    "望湖台": [
+     "Bokodai",
+     "About 2 min west of the Mt. Gozaisho summit (take the sightseeing chairlift or walk to the summit)"
+    ]
+   },
+   "_zh": {
+    "name": "御在所纜車・山上公園（御在所ロープウエイ）",
+    "short": "御在所纜車",
+    "area": "湯の山溫泉",
+    "near": "近鐵湯の山溫泉站搭巴士約 10 分",
+    "desc": "搭纜車約 15 分上到御在所岳（標高 1,212 公尺）山上公園，園內有 5 處展望台：朝陽台廣場看伊勢灣、知多半島，免費的展望露台 COCORU 天氣好看得到渥美半島，花形展望露台 FURURU 看得到琵琶湖、鈴鹿山脈和名古屋市區。樹冰大約 12 月下旬到 3 月上旬，要看天氣條件。山上比市區冷 5～6 度。",
+    "floor": "山上公園展望台（標高約 1,180～1,212 公尺）",
+    "hours": "9:00～17:20（上山末班 17:00）",
+    "last": "4～11 月上山末班 17:00、下山末班 17:20；12～3 月上山末班 16:00、下山末班 16:30",
+    "closed": "原則上全年無休；2026/12/14～12/22 設備點檢全休；強風、打雷時會臨時停駛",
+    "price_detail": "纜車大人（國中以上）來回 2,600 円、單程 1,500 円；小孩（4 歲～小學生）來回 1,300 円、單程 750 円；未滿 4 歲免費。山上觀光吊椅另計：纜車站～頂上站來回 700 円、單程 400 円、1 日券 1,000 円；COCORU 盪鞦韆 500 円（3 分，只收現金）",
+    "book": "不用預約；官網和三重交通 App 可以先買票（到有人窗口換票）；10/31～11/29 週六日、假日人多，官網寫可能要等很久",
+    "station": "近鐵名古屋站搭特急約 30 分到近鐵四日市站，轉普通車約 30 分到湯の山溫泉站，再搭三重交通巴士約 10 分到「湯の山温泉・御在所ロープウエイ前」下車即到",
+    "nearby": [
+     "朝陽台廣場・展望露台 FURURU",
+     "富士見岩展望台",
+     "望湖台"
+    ]
+   }
+  },
+  "iseiruka": {
+   "_of": "8e5c5496",
+   "name": "Dolphin Island observation deck (鳥羽湾めぐりとイルカ島)",
+   "short": "Dolphin Island",
+   "area": "Toba Bay",
+   "near": "About 5 to 10 min walk from Kintetsu / JR Toba Station to the boat pier",
+   "desc": "A small island in Toba Bay that you reach by sightseeing boat. The observation deck on the hilltop has a 360-degree view of Toba Bay: the Mitsujima islets and the inhabited outlying islands, with the Chita and Atsumi peninsulas in Aichi and Ise Bay in the distance, and below you the wakes of the sightseeing boats. There are also dolphin, sea lion and otter shows on the island.",
+   "floor": "Observation plaza on the island's hilltop (height not stated)",
+   "hours": "Cruise boats leave Toba Marine Terminal from 9:00 or 9:30, last boat 15:30 or 16:00 (three timetables: A, B and C); you can't land on the island from the last boat",
+   "last": "You can't land on the island from the last boat, so take the second-to-last boat or earlier",
+   "closed": "Dolphin Island closed Dec 14 to Dec 28, 2026; boats may be cancelled or rescheduled in bad weather",
+   "price_detail": "Toba Bay cruise and Dolphin Island: adults (junior high and older) ¥2,400, children (4 to elementary school age) ¥1,300, one child under 4 free per adult; Dolphin Island entry free. Observation lift ¥400 one way, ¥700 return (same price for adults and children; ages 4 and up only)",
+   "book": "No booking needed",
+   "station": "Walk about 5 to 10 minutes from Toba Station to Toba Marine Terminal or the Shinjujima / Suizokukan-mae (真珠島・水族館前) pier, take the Toba Bay cruise and get off at Dolphin Island; on the island take the observation lift, or walk the path (about 7 to 8 minutes of steps) up to the hilltop observation plaza",
+   "_zh": {
+    "name": "海豚島 展望台（鳥羽湾めぐりとイルカ島）",
+    "short": "海豚島展望台",
+    "area": "鳥羽灣",
+    "near": "近鐵／JR 鳥羽站走約 5～10 分到乘船處",
+    "desc": "鳥羽灣裡的小島，搭遊覽船上島。山頂的展望台 360 度看鳥羽灣，看得到三ツ島與有人住的離島，遠處是愛知縣的知多半島、渥美半島和伊勢灣，往下看得到遊覽船劃出的航跡。島上還有海豚、海獅、水獺的活動。",
+    "floor": "島上山頂的展望廣場（官網沒寫標高）",
+    "hours": "遊覽船從鳥羽 Marine Terminal 9:00 或 9:30 起開船，最後一班 15:30 或 16:00（分 A／B／C 三種班表）；最後一班船不能上島",
+    "last": "最後一班船不能上島，要搭倒數第二班以前的船",
+    "closed": "2026/12/14～12/28 海豚島休園；天候不佳時停航或改時間",
+    "price_detail": "鳥羽灣巡航與海豚島：大人（國中以上）2,400 円、小孩（4 歲～小學生）1,300 円，未滿 4 歲每位大人可帶 1 位免費；海豚島入園免費。展望 lift 單程 400 円、來回 700 円（大人小孩同價，4 歲以上才能搭）",
+    "book": "不用預約",
+    "station": "鳥羽站走約 5～10 分到鳥羽 Marine Terminal 或「真珠島・水族館前」乘船處，搭鳥羽灣巡航遊覽船在海豚島下船；島上搭展望 lift，或走步道（階梯約 7～8 分）到山頂展望廣場"
+   }
+  },
+  "iseanori": {
+   "_of": "af512741",
+   "name": "Anorisaki Lighthouse (安乗埼灯台)",
+   "short": "Anorisaki Lighthouse",
+   "area": "Anori",
+   "near": "About 20 min by bus from Kintetsu Ugata Station, then about 15 min on foot",
+   "desc": "First lit in 1873; the current tower is a reinforced-concrete one rebuilt further back from the edge in 1949, and it's the only square one among the lighthouses you can climb. The area around it is a large grassy park, and from the top you can see Matoya Bay. Shima City's lighthouse museum is nearby.",
+   "floor": "Lighthouse 15 m tall (light 35 m above mean sea level)",
+   "hours": "9:00–12:00, 13:00–16:00 (no entry during the 12:00–13:00 lunch break)",
+   "last": "15 minutes before closing, both morning and afternoon",
+   "closed": "The official site gives no regular closing days; open on weekend hours Dec 29 to Jan 3",
+   "price_detail": "Visitor donation ¥300 for junior high and older; free for elementary school age and younger, and for holders of a disability certificate plus one companion",
+   "book": "No booking needed",
+   "station": "From in front of Ugata Station (Kintetsu Shima Line) take the Mie Kotsu bus Anori Line about 20 minutes to Anorisaki Todai-guchi (安乗埼灯台口), then walk about 15 minutes",
+   "_zh": {
+    "name": "安乘埼燈塔（安乗埼灯台）",
+    "short": "安乘埼燈塔",
+    "area": "安乘",
+    "near": "近鐵鵜方站搭巴士約 20 分，再走約 15 分",
+    "desc": "1873 年點燈的燈塔，現在的塔是 1949 年後退重建的鋼筋混凝土塔，是能爬上去的燈塔裡唯一的四角形。周圍整理成大片草地公園，從燈塔上看得到的矢灣。附近有志摩市立的燈塔資料館。",
+    "floor": "燈塔高 15 公尺（燈火離平均海面 35 公尺）",
+    "hours": "9:00～12:00、13:00～16:00（12:00～13:00 午休不受理）",
+    "last": "上午、下午都是結束前 15 分",
+    "closed": "官網沒寫固定休日；12/29～1/3 照週末時間開",
+    "price_detail": "參觀寄付金國中以上 300 円；小學生以下、持身障手冊者與同行 1 人免費",
+    "book": "不用預約",
+    "station": "近鐵志摩線鵜方站前搭三重交通巴士安乗線約 20 分到「安乗埼灯台口」，走約 15 分"
+   }
+  },
+  "isedaio": {
+   "_of": "34c9bff8",
+   "name": "Daiozaki Lighthouse (大王埼灯台)",
+   "short": "Daiozaki Lighthouse",
+   "area": "Daiozaki",
+   "near": "About 20 min by bus from Kintetsu Ugata Station, then about 10 min on foot",
+   "desc": "A white round lighthouse first lit in 1927, on a wave-cut terrace at the southeast tip of the Shima Peninsula, where the Enshu Sea and the Kumano Sea meet. From the clifftop the Pacific stretches as far as you can see, and offshore stands Daio Rock, 8.4 m high. Closed to visitors for repairs from Dec 1, 2026.",
+   "floor": "Lighthouse 22.5 m tall (light 45.53 m above mean sea level)",
+   "hours": "9:00–12:00, 13:00–16:00 (no entry during the 12:00–13:00 lunch break)",
+   "last": "15 minutes before closing, both morning and afternoon",
+   "closed": "Closed to visitors for repairs from Dec 1, 2026 to early March 2027 (planned)",
+   "price_detail": "Visitor donation ¥300 for junior high and older; free for elementary school age and younger, and for holders of a disability certificate plus one companion",
+   "book": "No booking needed",
+   "station": "From in front of Ugata Station (Kintetsu Shima Line) take the Mie Kotsu bus Goza Line about 20 minutes to Daiozaki Todai (大王崎灯台), then walk about 10 minutes",
+   "_zh": {
+    "name": "大王埼燈塔（大王埼灯台）",
+    "short": "大王埼燈塔",
+    "area": "大王崎",
+    "near": "近鐵鵜方站搭巴士約 20 分，再走約 10 分",
+    "desc": "志摩半島東南角、分開遠州灘與熊野灘的海蝕台地上，1927 年點燈的白色圓形燈塔。站在斷崖上可以一望無際的太平洋，附近海面有高 8.4 公尺的大王岩。2026/12/1 起修繕暫停參觀。",
+    "floor": "燈塔高 22.5 公尺（燈火離平均海面 45.53 公尺）",
+    "hours": "9:00～12:00、13:00～16:00（12:00～13:00 午休不受理）",
+    "last": "上午、下午都是結束前 15 分",
+    "closed": "2026/12/1～2027/3 上旬（預定）修繕暫停參觀",
+    "price_detail": "參觀寄付金國中以上 300 円；小學生以下、持身障手冊者與同行 1 人免費",
+    "book": "不用預約",
+    "station": "近鐵志摩線鵜方站前搭三重交通巴士御座線約 20 分到「大王崎灯台」，走約 10 分"
+   }
+  },
+  "jrskystreet": {
+   "_of": "7c411dc5",
+   "name": "JR Central Towers Sky Street (JRセントラルタワーズ スカイストリート)",
+   "short": "JR Sky Street",
+   "area": "Nagoya Station",
+   "near": "Directly connected to JR Nagoya Station; take the Towers Shuttle elevator to the 15th floor",
+   "desc": "A corridor with a whole wall of glass, looking out over central Nagoya and the railway; on clear days you can see mountains of the Tokai region such as Mt. Ontake and Mt. Norikura in the distance, and at night the high-rises of Nagoya light up. Nagoya's tourism bureau says you get a close-up view of the towers around the station, such as the Dai Nagoya Building.",
+   "floor": "15th floor (Nagoya's tourism bureau says the 15th floor of the Gate Tower is about 70 m above the ground)",
+   "hours": "Hours not stated (the shuttle elevator to the 15th floor runs from the 1st floor 10:00–24:00)",
+   "closed": "Not stated",
+   "station": "From the central concourse of JR Nagoya Station, head toward the Sakura-dori exit and take the Towers Shuttle (タワーズシャトル) elevator on your right (it stops at floors 1, 2, 12 and 15) to the 15th floor; on the Gate Tower side, take the Gate Tower Shuttle (ゲートタワーシャトル) to the 15th floor. Sky Street links the two buildings on the 15th floor",
+   "cond": "A corridor on the 15th floor of the station building. The official FAQ says there's no observation deck, but you can enjoy the view from Sky Street on the 15th floor. The official site doesn't say whether it charges",
+   "nearby": {
+    "Midland Square Sky Promenade": [
+     "Midland Square Sky Promenade",
+     ""
+    ],
+    "KITTE 名古屋": [
+     "KITTE Nagoya",
+     ""
+    ],
+    "則武之森": [
+     "Noritake no Mori",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "JR Central Towers Sky Street（JRセントラルタワーズ スカイストリート）",
+    "short": "JR Sky Street",
+    "area": "名古屋站",
+    "near": "JR 名古屋站直通，搭 Towers Shuttle 電梯到 15 樓",
+    "desc": "一整面玻璃牆的走廊，看得到名古屋市區與鐵道，天氣好時遠方看得到御嶽山、乘鞍岳等東海一帶的山；晚上是名古屋高樓群的夜景。名古屋觀光局寫這裡可以近看大名古屋大樓等名站高樓。",
+    "floor": "15 樓（名古屋觀光局寫 Gate Tower 15 樓約地上 70 公尺）",
+    "hours": "官網沒寫開放時間（15 樓接駁電梯 1 樓搭乘 10:00～24:00）",
+    "closed": "官網沒寫",
+    "station": "JR 名古屋站中央大廳往櫻通口方向右手邊搭「タワーズシャトル」電梯（停 1、2、12、15 樓）到 15 樓；Gate Tower 這側搭「ゲートタワーシャトル」到 15 樓。兩棟 15 樓有 Sky Street 相連",
+    "cond": "車站大樓 15 樓的走廊，官網常見問題寫這裡沒有展望台，但可以在 15 樓 Sky Street 看景；官網沒寫收費",
+    "nearby": [
+     "Midland Square Sky Promenade",
+     "KITTE 名古屋",
+     "則武之森"
+    ]
+   }
+  },
+  "dnbskygarden": {
+   "_of": "d6b4e57b",
+   "name": "Dai Nagoya Building 5F Sky Garden (大名古屋ビルヂング スカイガーデン)",
+   "short": "Dai Nagoya Sky Garden",
+   "area": "Nagoya Station",
+   "near": "1 min walk from Nagoya Station (subway)",
+   "desc": "From Nov 11 to Dec 25, 2026 the 10th-anniversary Christmas illuminations, \"White Forest Fantasy\", turn the garden into a silvery forest with more than 100,000 lights, a 4 m Christmas tree and a carriage of light you can sit in; the official site says the lights blend with the night view around Nagoya Station.",
+   "floor": "Open-air garden on the 5th floor",
+   "hours": "11:00–23:00 (illuminations from 17:00, or from 16:30 starting Dec 1)",
+   "closed": "May close in bad weather",
+   "station": "1 min on foot from Nagoya Station on the Higashiyama and Sakura-dori subway lines (a passage from the Higashiyama Line concourse leads straight in); 3 min from JR, Meitetsu and Kintetsu Nagoya stations; 5 min from the Shinkansen",
+   "cond": "A rooftop garden on the 5th floor of a shopping building; the official site says entry is free during the Christmas illuminations. No smoking, no alcohol, keep off the planted areas, no tripods; may close in bad weather",
+   "nearby": {
+    "JR Central Towers": [
+     "JR Central Towers",
+     ""
+    ],
+    "KITTE 名古屋": [
+     "KITTE Nagoya",
+     ""
+    ],
+    "四間道街景": [
+     "Shikemichi old streetscape",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "大名古屋大樓 5F Sky Garden（大名古屋ビルヂング スカイガーデン）",
+    "short": "大名古屋 Sky Garden",
+    "area": "名古屋站",
+    "near": "地下鐵名古屋站走 1 分",
+    "desc": "2026/11/11～12/25 是開業 10 週年聖誕燈飾「White Forest Fantasy」，10 萬顆以上燈泡把庭園布置成白銀森林，有 4 公尺的聖誕樹與可以坐的光之馬車；官網寫燈飾和名站夜景交織。",
+    "floor": "5 樓戶外庭園",
+    "hours": "11:00～23:00（燈飾 17:00 起，12/1 起 16:30 起）",
+    "closed": "天候不好時可能關閉",
+    "station": "地下鐵東山線、櫻通線名古屋站走 1 分（東山線大廳有連絡通道直通）；JR、名鐵、近鐵名古屋站走 3 分；新幹線走 5 分",
+    "cond": "商場 5 樓的空中庭園；聖誕燈飾期間官網寫入場免費。禁菸、禁止飲酒、不能進綠地、不能用三腳架；天候不好時可能關閉",
+    "nearby": [
+     "JR Central Towers",
+     "KITTE 名古屋",
+     "四間道街景"
+    ]
+   }
+  },
+  "oasis21": {
+   "_of": "07df82d6",
+   "name": "Oasis 21 Water Spaceship (オアシス21 水の宇宙船)",
+   "short": "Oasis 21 Water Spaceship",
+   "area": "Sakae",
+   "near": "Right outside the east ticket gate of Sakae Station (subway)",
+   "desc": "A thin layer of water flows over the big glass roof, and a walkway of about 200 m runs around its edge, so you can stroll 14 m above the ground; it's lit up at night with lighting that changes with the seasons. The lighting continues every day during the renovation.",
+   "floor": "Roof (about 14 m above the ground, about 22 m above the underground plaza)",
+   "hours": "10:00–21:00",
+   "closed": "Closed for construction work Nov 4, 2026 to Apr 30, 2027 (planned)",
+   "station": "Right outside the east ticket gate of Sakae Station (Higashiyama and Meijo subway lines, directly connected); right outside the ticket gate of Sakaemachi Station (Meitetsu Seto Line)",
+   "cond": "The roof of a multi-level park; Nagoya's tourism bureau says it's free. The roof is closed for renovation Nov 4, 2026 to Apr 30, 2027 (planned)",
+   "nearby": {
+    "中部電力 MIRAI TOWER": [
+     "Chubu Electric Power MIRAI TOWER",
+     "3 min walk"
+    ],
+    "愛知藝術文化中心": [
+     "Aichi Arts Center",
+     "Right next to Oasis 21, through the underground passage or over the 2nd-floor bridge"
+    ],
+    "Sunshine Sakae 摩天輪 Sky-Boat": [
+     "Sky-Boat Ferris wheel at Sunshine Sakae",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "Oasis 21「水之宇宙船」（オアシス21 水の宇宙船）",
+    "short": "Oasis 21 水之宇宙船",
+    "area": "榮",
+    "near": "地下鐵榮站東剪票口出來就到",
+    "desc": "玻璃大屋頂上流著薄薄一層水，外圈有一圈約 200 公尺的步道，可以在地上 14 公尺高處散步；晚上有四季點燈。整修期間點燈每天照常。",
+    "floor": "屋頂（地上約 14 公尺、離地下廣場約 22 公尺）",
+    "hours": "10:00～21:00",
+    "closed": "2026/11/4～2027/4/30 施工關閉（預定）",
+    "station": "地下鐵東山線、名城線榮站東剪票口出來就到（車站直通）；名鐵瀨戶線榮町站剪票口出來就到",
+    "cond": "立體公園的屋頂；名古屋觀光局寫免費。2026/11/4～2027/4/30 整修工程，屋頂關閉（預定）",
+    "nearby": [
+     "中部電力 MIRAI TOWER",
+     "愛知藝術文化中心",
+     "Sunshine Sakae 摩天輪 Sky-Boat"
+    ]
+   }
+  },
+  "centrair": {
+   "_of": "b9cbb128",
+   "name": "Chubu Centrair International Airport Sky Deck (セントレア スカイデッキ)",
+   "short": "Centrair Sky Deck",
+   "area": "Chubu Centrair International Airport",
+   "near": "Meitetsu Central Japan International Airport Station connects directly to the Access Plaza (the official site doesn't say how many minutes to the deck)",
+   "desc": "A boardwalk about 300 m long on the roof of Terminal 1's central pier. Its tip is 300 m from the runway and only about 50 m from the taxiway, so you can watch planes take off and land up close. On clear days you can see Mie Prefecture across the water and ships in Nagoya Port; the sun sets over Ise Bay in the evening, and at night the runway lights come on. Telescopes cost ¥100 for 100 seconds.",
+   "floor": "Roof of Terminal 1's central pier (outdoors)",
+   "hours": "7:00–21:30",
+   "closed": "The official site gives no closing days; closes at short notice in bad weather",
+   "station": "Meitetsu Central Japan International Airport Station connects directly to the Access Plaza. From Nagoya Station the Meitetsu μSKY takes 28 minutes at the fastest (a separate special-car ticket is required), and there are also limited express and semi-express trains",
+   "cond": "The outdoor observation deck of Terminal 1; the official site doesn't say whether it charges. Part or all of it closes in lightning or strong wind, or when the surface freezes; tripods are allowed for ordinary photography (not when it's crowded), but stepladders aren't",
+   "nearby": {
+    "Flight of Dreams": [
+     "Flight of Dreams",
+     "Also at the airport; 5 min walk from the airport station, free entry"
+    ]
+   },
+   "_zh": {
+    "name": "中部國際機場 Sky Deck（セントレア スカイデッキ）",
+    "short": "中部機場 Sky Deck",
+    "area": "中部國際機場",
+    "near": "名鐵中部國際空港站直通 Access Plaza（走到觀景台幾分官網沒寫）",
+    "desc": "第 1 航廈中央突堤屋頂、長約 300 公尺的木棧道，前端到跑道 300 公尺、到滑行道只有約 50 公尺，可以近看飛機起降；天氣好看得到對岸三重縣與名古屋港的船，傍晚夕陽落在伊勢灣，晚上是跑道燈光。望遠鏡 100 円 100 秒。",
+    "floor": "第 1 航廈中央突堤屋頂（戶外）",
+    "hours": "7:00～21:30",
+    "closed": "官網沒寫休日；天候不佳時臨時關閉",
+    "station": "名鐵中部國際空港站直通 Access Plaza；名古屋站搭名鐵 μSKY 最快 28 分（要另買特別車廂券），也有特急、準急",
+    "cond": "第 1 航廈的戶外觀景台；官網沒寫收費。打雷、強風、地面結冰時會部分或全部關閉；一般拍攝可用三腳架（擁擠時不行），腳架梯不行",
+    "nearby": [
+     "Flight of Dreams"
+    ]
+   }
+  },
+  "gifu43": {
+   "_of": "24a38eac",
+   "name": "Gifu City Tower 43, 43rd-floor observation room (岐阜シティ・タワー43)",
+   "short": "Gifu City Tower 43",
+   "area": "Gifu Station",
+   "near": "3 min walk west from JR Gifu Station",
+   "desc": "A 43-storey, 163 m building. The Sky Lounge on the 43rd floor is 152 m above the ground, and the official site says this free observation room looks out over the Nobi Plain, the Nagara River and Mt. Kinka, with Gifu Castle and Mt. Ontake to the west; the night view is called the \"Diamond View\".",
+   "floor": "43rd-floor Sky Lounge (152 m above the ground)",
+   "hours": "10:00–22:00",
+   "last": "21:45",
+   "closed": "Whole building closed Jan 1",
+   "station": "3 min on foot from JR Gifu Station, 8 min from Meitetsu Gifu Station; the Gifu City Tower 43 (岐阜シティ・タワー43) bus stop is right there. Take the dedicated elevator to the 43rd-floor Sky Lounge (board on B1, 1F or 2F; about 45 seconds)",
+   "cond": "Free and open to anyone; no sitting on the floor or standing on the window ledges, no tripods, no eating or drinking, no pets",
+   "notes": {
+    "2027-01-01": "Gifu City Tower 43: the whole building is closed on New Year's Day except for people who won a place in the first-sunrise lottery (applications close Dec 1; winners are told in mid-December)"
+   },
+   "_zh": {
+    "name": "岐阜シティ・タワー43 43 樓展望室",
+    "short": "岐阜City Tower 43",
+    "area": "岐阜站",
+    "near": "JR 岐阜站往西走 3 分",
+    "desc": "地上 43 樓、高 163 公尺的大樓，43 樓スカイラウンジ在地上 152 公尺，官網寫免費展望室可以看濃尾平野、長良川和金華山，西側看得到岐阜城和御嶽山，夜景叫「ダイアモンドビュー」。",
+    "floor": "43 樓スカイラウンジ（地上 152 公尺）",
+    "hours": "10:00～22:00",
+    "last": "21:45",
+    "closed": "1/1 全館休館",
+    "station": "JR 岐阜站走 3 分、名鐵岐阜站走 8 分；「岐阜シティ・タワー43」巴士站下車即到。要搭 43 樓スカイラウンジ專用電梯（B1、1 樓、2 樓上車，約 45 秒）",
+    "cond": "免費，誰都可以上去；不能坐地上、站上窗台，不能用三腳架、不能飲食，寵物不能進",
+    "notes": {
+     "2027-01-01": "元旦全館休館，只開放給抽中「初日の出」特別入場的人（12/1 截止報名，12 月中旬通知）"
+    }
+   }
+  },
+  "toyohashi": {
+   "_of": "a2eb5ed5",
+   "name": "Toyohashi City Hall East Building, 13th-floor observation lobby (豊橋市役所 東館 展望ロビー)",
+   "short": "Toyohashi City Hall",
+   "area": "Toyohashi Park",
+   "near": "3 min walk from the Shiyakusho-mae tram stop",
+   "desc": "Toyohashi Park is right next to City Hall. The observation lobby on the 13th floor of the East Building looks out in all four directions, and on the same floor there's Toyohashi Monogatari-kan (free), about the history of Toyohashi and its trams, and a restaurant.",
+   "floor": "13th floor of the City Hall East Building",
+   "hours": "8:00–22:00",
+   "closed": "Closed over New Year; use may be restricted during events such as the Toyohashi Gion Festival (July)",
+   "station": "About 20 min on foot from JR Toyohashi Station; or take the Toyotetsu city tram to Shiyakusho-mae (市役所前) and walk 3 minutes",
+   "cond": "Free. The city's page says it can be used on holidays too, but the page for Toyohashi Monogatari-kan on the same floor says \"closed: none (except days City Hall is closed)\", so call before going at the weekend (0532-51-2430)",
+   "nearby": {
+    "豐橋公園": [
+     "Toyohashi Park",
+     "Next to City Hall"
+    ]
+   },
+   "_zh": {
+    "name": "豐橋市役所 東館 13 樓展望大廳",
+    "short": "豐橋市役所展望大廳",
+    "area": "豐橋公園",
+    "near": "路面電車「市役所前」站走 3 分",
+    "desc": "市役所旁邊就是豐橋公園，東館 13 樓的展望大廳可以看四個方向，同層有介紹豐橋與路面電車歷史的「とよはし物語館」（免費）和餐廳。",
+    "floor": "市役所東館 13 樓",
+    "hours": "8:00～22:00",
+    "closed": "年末年始休；遇豐橋祇園祭（7 月）等活動會限制使用",
+    "station": "JR 豐橋站走約 20 分；或搭豐橋鐵道市內電車（路面電車）到「市役所前」下車走 3 分",
+    "cond": "免費；市府頁面寫「休日也能用」，同層的とよはし物語館頁面卻寫「休館日：なし（市役所閉庁日を除く）」，週末去之前先打電話確認（0532-51-2430）",
+    "nearby": [
+     "豐橋公園"
+    ]
+   }
+  },
+  "heiwaaqua": {
+   "_of": "bafb5bc8",
+   "name": "Heiwa Park Aqua Tower (平和公園アクアタワー)",
+   "short": "Heiwa Park Aqua Tower",
+   "area": "Chikusa Ward",
+   "near": "Right at the Hikarigaoka (光ヶ丘) city bus stop",
+   "desc": "A facility of Nagoya's Waterworks and Sewerage Bureau. To the east you see Mt. Sanage and Mt. Dando, to the south Higashiyama Sky Tower, and to the west the high-rises around Nagoya Station and the Suzuka Mountains.",
+   "hours": "10:00–16:00 (weekends and holidays only)",
+   "closed": "Closed on weekdays (open weekends and holidays only); closed Dec 29 to Jan 3. Special opening on Fri, Nov 27",
+   "station": "Right at the Hikarigaoka (光ヶ丘) city bus stop",
+   "cond": "Free; weekends and holidays only",
+   "_zh": {
+    "name": "平和公園 Aqua Tower（平和公園アクアタワー）",
+    "short": "平和公園 Aqua Tower",
+    "area": "千種區",
+    "near": "市營巴士「光ヶ丘」下車就到",
+    "desc": "名古屋市上下水道局的設施，東邊看得到猿投山、段戸山，南邊是東山 Sky Tower，西邊是名古屋站的高樓群與鈴鹿山脈。",
+    "hours": "10:00～16:00（只開週六日與假日）",
+    "closed": "平日休（只開週六日與假日）；12/29～1/3 休。11/27（五）臨時開館",
+    "station": "市營巴士「光ヶ丘」下車就到",
+    "cond": "免費，只開週六日與假日"
+   }
+  },
+  "aac": {
+   "_of": "2d61a395",
+   "name": "Aichi Arts Center, 11th-floor observation corridor (愛知芸術文化センター)",
+   "short": "Aichi Arts Center 11F",
+   "area": "Sakae",
+   "near": "3 min walk from Sakae Station (subway)",
+   "desc": "The observation corridor on the 11th floor of the Aichi Arts Center (an art museum and theatres), right in the middle of Sakae. The center's official page only gives the opening hours and closing days and doesn't describe the view.",
+   "hours": "9:00–22:00",
+   "closed": "Closed the 1st and 3rd Monday of each month (if a holiday, the next weekday); closed Dec 28 to Jan 3. Dec 7, Dec 21, Jan 4, Jan 18, Feb 1 and Feb 15 are worked out from these rules",
+   "station": "3 min on foot from Sakae Station (subway)",
+   "cond": "The official site doesn't say whether it charges",
+   "_zh": {
+    "name": "愛知藝術文化中心 11 樓展望迴廊",
+    "short": "愛知藝文中心 11 樓",
+    "area": "榮",
+    "near": "地下鐵榮站走 3 分",
+    "desc": "愛知藝術文化中心（美術館、劇場）11 樓的展望迴廊，在榮的正中間；設施官網這頁只寫開放時間與休館日，沒有描述景色。",
+    "hours": "9:00～22:00",
+    "closed": "每月第 1、3 個週一休（遇假日改隔天平日）；12/28～1/3 休。12/7、12/21、1/4、1/18、2/1、2/15 是照規則推算",
+    "station": "地下鐵榮站走 3 分",
+    "cond": "收費官網沒寫"
+   }
+  },
+  "iseasama": {
+   "_of": "3c66593c",
+   "name": "Mt. Asama summit observation deck (伊勢志摩スカイライン 朝熊山頂)",
+   "short": "Mt. Asama summit",
+   "area": "Mt. Asama",
+   "near": "About 26 min by Sangu bus from Kintetsu Isuzugawa Station (weekends, holidays and New Year only)",
+   "desc": "The 555 m summit of Mt. Asama, halfway along the Ise-Shima Skyline between Ise and Toba. The summit plaza has a 360-degree panorama, and at the viewing footbath you can soak your feet while looking over Ise Bay. Follow the walking path to the far end of Sanjo Koen and the hill named for its view of all of Ise Bay, where you can see the Ise Plain, Chubu Centrair airport, the Chita and Atsumi peninsulas and the islands of Toba Bay. Next to it is Kongoshoji Temple, which guards the unlucky northeast direction of Ise Grand Shrine; the temple grounds are free.",
+   "floor": "Mt. Asama summit (555 m above sea level)",
+   "hours": "7:00–19:00",
+   "last": "Last entry to the Skyline is 45 minutes before closing",
+   "closed": "The official site gives no closing days; open through the night Dec 31 to Jan 1, and from 6:00 Jan 2 to Jan 11",
+   "station": "From in front of Kintetsu Isuzugawa Station take the Mie Kotsu Sangu bus on the Skyline route, via Uratacho (the entrance to Okage Yokocho), to the last stop, Sanjo Koen (山上広苑), about 26 minutes, ¥900 one way. It only runs on weekends, holidays, Aug 13 to 15 and Dec 30 to Jan 4, 5 buses a day, leaving Isuzugawa Station at 8:25, 10:10, 12:45, 14:35 and 16:25; the last bus down leaves Sanjo Koen at 17:15. On weekdays take a taxi from Isuzugawa Station or Toba Station, about 20 minutes. The Skyline is a road for cars only and you can't walk up it; on foot, use the Asamadake-michi or Ujidake-michi hiking trails",
+   "cond": "The official site doesn't say the summit charges extra. Driving the Skyline costs ¥1,270 for a regular car and ¥900 for a motorcycle; the Sangu bus is ¥900 one way; the viewing footbath is ¥100 for adults (10:00–17:00)",
+   "_zh": {
+    "name": "朝熊山頂展望台（伊勢志摩スカイライン 朝熊山頂）",
+    "short": "朝熊山頂",
+    "area": "朝熊山",
+    "near": "近鐵五十鈴川站搭參宮巴士約 26 分（只有週六日、假日與年末年始）",
+    "desc": "標高 555 公尺的朝熊山頂，在伊勢與鳥羽之間的伊勢志摩 Skyline 中段。山頂廣場是 360 度全景，展望足湯可以邊泡腳邊看伊勢灣；沿散步道走到山上廣苑前端的「伊勢湾が全部見える丘」，看得到伊勢平野、中部機場、知多半島、渥美半島到鳥羽灣的島。旁邊是守護伊勢神宮鬼門的金剛證寺，境內免費。",
+    "floor": "朝熊山頂（標高 555 公尺）",
+    "hours": "7:00～19:00",
+    "last": "Skyline 最後入場是營業結束前 45 分",
+    "closed": "官網沒寫休日；12/31～1/1 整夜營業，1/2～1/11 6:00 開",
+    "station": "近鐵五十鈴川站前搭三重交通「參宮巴士」Skyline 路線，經浦田町（托福橫丁入口）到終點「山上広苑」約 26 分，單程 900 円；只在週六日、假日、8/13～15、12/30～1/4 行駛，一天 5 班，五十鈴川站前 8:25、10:10、12:45、14:35、16:25 發，山上廣苑最後一班 17:15 下山。平日要從五十鈴川站或鳥羽站搭計程車約 20 分。Skyline 是汽車專用道，不能走路上去，要走登山道朝熊岳道或宇治岳道",
+    "cond": "官網沒寫山頂要另外收費；開車走 Skyline 通行費普通車 1,270 円、機車 900 円，參宮巴士單程 900 円；展望足湯大人 100 円（10:00～17:00）"
+   }
+  },
+  "isetobatenbo": {
+   "_of": "40ecf01f",
+   "name": "Toba Observatory (鳥羽展望台 海女のテラス)",
+   "short": "Toba Observatory",
+   "area": "Pearl Road, Kuzaki",
+   "near": "About 50 min by Kamome bus from Toba Bus Center (Saturdays and holidays only)",
+   "desc": "A viewpoint 162 m above sea level on the Pearl Road. Its grounds have several observation decks, and looking out over the Pacific you can see the fishing grounds of the ama (women divers) of Kuzaki and feel the curve of the Earth. At the end of 2022 it was rebuilt as a café and souvenir shop, Ama no Terrace, which opens early on New Year's Day for the first sunrise.",
+   "floor": "162 m above sea level",
+   "hours": "9:30–16:30 (hours of the Ama no Terrace café, longer on busy days; hours for the viewpoint grounds not stated)",
+   "closed": "Ama no Terrace is closed on Wednesdays (open in peak season, possibly closing the next day instead); closed at short notice in bad weather",
+   "station": "From Toba Bus Center take the Toba city Kamome bus toward Ishigami-san and get off at Toba Tenbodai (鳥羽展望台), about 50 minutes. Only the Saturday and holiday buses stop here: outbound at 10:27 and 13:55, back from the observatory at 12:13 and 15:35. On weekdays take a taxi from JR / Kintetsu Toba Station, about 25 minutes",
+   "cond": "The official site doesn't say whether the viewpoint charges; free parking for 250 cars; the Ama no Terrace café is extra",
+   "_zh": {
+    "name": "鳥羽展望台（鳥羽展望台 海女のテラス）",
+    "short": "鳥羽展望台",
+    "area": "珍珠路・國崎",
+    "near": "鳥羽巴士中心搭かもめ巴士約 50 分（只有週六與假日）",
+    "desc": "珍珠路上海拔 162 公尺的高台，園區裡有好幾座展望台，往太平洋看得到國崎的海女漁場，感受得到地球的弧度。2022 年底改裝成咖啡兼伴手禮店「海女のテラス」，元旦有早朝營業看初日出。",
+    "floor": "海拔 162 公尺",
+    "hours": "9:30～16:30（海女のテラス的營業時間，忙碌日延長；展望台園區本身的開放時間官網沒寫）",
+    "closed": "海女のテラス週三公休（旺季照開，可能改休隔天）；天候不佳臨時休",
+    "station": "鳥羽バスセンター搭鳥羽市かもめ巴士往石神さん方向，在「鳥羽展望台」下車約 50 分；只有週六與假日的班次停這站，去程 10:27、13:55 發，回程從展望台 12:13、15:35 發。平日要從 JR／近鐵鳥羽站搭計程車約 25 分",
+    "cond": "官網沒寫展望台要不要錢；停車場 250 台免費；海女のテラス咖啡另外消費"
+   }
+  },
+  "iseyokoyama": {
+   "_of": "714b6e54",
+   "name": "Yokoyama Observatory (横山展望台)",
+   "short": "Yokoyama Observatory",
+   "area": "Ago Bay, Ugata",
+   "near": "About 35 to 45 min walk from Kintetsu Shima-Yokoyama Station; about 10 min by taxi from Ugata Station",
+   "desc": "It looks south over Ago Bay: the ria coastline, the islands large and small in the bay and the pearl-farming rafts are all in view. Several decks are linked by paths: the Yokoyama Sky Café Terrace at 140 m (wheelchair accessible), Soyokaze Terrace at 168 m, the Ago Bay Observatory at 177 m and, highest, Miharashi Observatory at 180 m. The sun sets on the mountain side, so you can't see the sunset from the decks.",
+   "floor": "Sky Café Terrace 140 m above sea level; the highest, Miharashi Observatory, 180 m",
+   "hours": "Hours not stated; Sky Café Terrace rest area and toilets 9:00–16:30; no lighting at night, so leave before dark",
+   "closed": "The official site gives no closing days",
+   "station": "On foot from Shima-Yokoyama Station (Kintetsu Shima Line): about 35 minutes by the cherry blossom path, about 40 by the Kinki Nature Trail (the FAQ says about 45), with stretches of busy road without a footpath. From the next station, Ugata (limited expresses stop here), a taxi takes about 10 minutes and costs about ¥1,500, or you can rent an electric bike at Ugata Station, about 15 minutes (booking required)",
+   "cond": "The official site doesn't say it charges; takeaway coffee at Mirador Shima 9:00–16:30; bicycles and motorbikes can't go up",
+   "_zh": {
+    "name": "橫山展望台（横山展望台）",
+    "short": "橫山展望台",
+    "area": "英虞灣・鵜方",
+    "near": "近鐵志摩橫山站走約 35～45 分；鵜方站搭計程車約 10 分",
+    "desc": "往南俯瞰英虞灣，谷灣式海岸和灣裡大大小小的島、珍珠養殖筏一覽無遺。幾座展望台用步道相連：海拔 140 公尺的橫山天空咖啡露台（輪椅可以到）、168 公尺的そよ風テラス、177 公尺的あご湾展望台，最高是 180 公尺的みはらし展望台。夕陽在山的方向，展望台看不到夕陽。",
+    "floor": "天空咖啡露台海拔 140 公尺，最高的みはらし展望台 180 公尺",
+    "hours": "官網沒寫開放時間；天空咖啡露台的休息處與廁所 9:00～16:30，夜間沒有照明，天黑前離開",
+    "closed": "官網沒寫休日",
+    "station": "近鐵志摩線志摩橫山站走路：櫻花步道約 35 分、近畿自然步道約 40 分（常見問題寫約 45 分），路上有車多又沒有人行道的路段；隔壁的鵜方站（特急停靠）搭計程車約 10 分、約 1,500 円，也可以在鵜方站租電動自行車約 15 分（要預約）",
+    "cond": "官網沒寫要收費；外帶咖啡 ミラドール志摩 9:00～16:30；自行車、機車不能騎上去"
+   }
+  },
+  "iseshiroyama": {
+   "_of": "72bb8eea",
+   "name": "Toba Castle ruins, Shiroyama Park (鳥羽城跡 城山公園)",
+   "short": "Toba Castle ruins",
+   "area": "Toba Station",
+   "near": "About 10 min walk from the mountain-side exit of Toba Station",
+   "desc": "The site of Toba Castle, a sea castle Kuki Yoshitaka built in 1594, now a hilltop park looking over the whole of Toba Bay. Stone walls still stand around the main enclosure (honmaru); in spring it's a well-known cherry blossom spot, with lanterns lit at night during the season.",
+   "floor": "Hilltop park on the site of the main enclosure (height not stated)",
+   "hours": "Hours not stated",
+   "closed": "The official site gives no closing days",
+   "station": "About 10 min on foot from the mountain-side exit of JR / Kintetsu Toba Station; about 3 min from Toba City Hall",
+   "cond": "Free; the park has no parking",
+   "_zh": {
+    "name": "鳥羽城跡 城山公園",
+    "short": "鳥羽城跡",
+    "area": "鳥羽站",
+    "near": "鳥羽站山側出口走約 10 分",
+    "desc": "九鬼嘉隆 1594 年蓋的海城鳥羽城遺址，整理成高台公園，看得到整個鳥羽灣。本丸周邊還留著石垣；春天是賞櫻名所，櫻花季晚上點燈籠可以看夜櫻。",
+    "floor": "本丸跡的高台公園（官網沒寫標高）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫休日",
+    "station": "JR／近鐵鳥羽站從山側出口走約 10 分；鳥羽市役所走約 3 分",
+    "cond": "免費；公園沒有停車場"
+   }
+  },
+  "isehiyori": {
+   "_of": "7c58c892",
+   "name": "Hiyoriyama observation deck (日和山 展望台)",
+   "short": "Hiyoriyama",
+   "area": "Toba Station",
+   "near": "About 15 min walk from Toba Station",
+   "desc": "An observation deck you reach along a wooded path, with a view of Toba Bay. In the middle is a rare eight-sided direction stone, used in the Edo period to forecast the weather at sea, and there's a monument to Japan's first wireless telephone call (between Kamishima, Toshi and Hiyoriyama).",
+   "floor": "Height not stated",
+   "hours": "Hours not stated",
+   "closed": "The official site gives no closing days",
+   "station": "About 15 min on foot from JR / Kintetsu Toba Station",
+   "cond": "The official site doesn't say whether it charges",
+   "_zh": {
+    "name": "日和山 展望台",
+    "short": "日和山",
+    "area": "鳥羽站",
+    "near": "鳥羽站走約 15 分",
+    "desc": "走過樹林步道上去的展望台，看得到鳥羽灣。中央有全國少見的八角柱方位石，是江戶時代用來預測海上天氣的；還有紀念日本第一次無線電話通話（神島、答志、日和山）的碑。",
+    "floor": "官網沒寫標高",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫休日",
+    "station": "JR／近鐵鳥羽站走約 15 分",
+    "cond": "官網沒寫要不要錢"
+   }
+  },
+  "princetenku": {
+   "_of": "a74ad27d",
+   "name": "Tenku, 31st floor of the Nagoya Prince Hotel Sky Tower (名古屋プリンスホテル スカイタワー 天空)",
+   "short": "Prince Sky Tower 31F",
+   "area": "Sasashima",
+   "near": "2 min walk from Sasashima-raibu Station (Aonami Line)",
+   "desc": "On the top floor of a hotel in the Sasashima area south of Nagoya Station: you dine with the view from the 31st floor, 140 m above the ground.",
+   "floor": "31st floor (140 m above the ground)",
+   "hours": "Bar 17:30–23:30; see the official site for lunch and dinner hours",
+   "closed": "The official site gives no closing days",
+   "station": "2 min on foot from Sasashima-raibu Station (Aonami Line); 17 min from Nagoya Station",
+   "cond": "You don't have to stay at the hotel. During bar hours there's a ¥1,000 seat charge plus a 13% service charge; lunch from ¥5,200, dinner from ¥6,000",
+   "_zh": {
+    "name": "名古屋王子大飯店 Sky Tower 31 樓 天空",
+    "short": "王子 Sky Tower 31 樓",
+    "area": "笹島",
+    "near": "あおなみ線ささしまライブ站走 2 分",
+    "desc": "名古屋站南邊ささしま一帶的飯店最上層，地上 31 樓、140 公尺的景色陪你用餐。",
+    "floor": "31 樓（地上 140 公尺）",
+    "hours": "酒吧 17:30～23:30；午餐、晚餐時間見官網",
+    "closed": "官網沒寫休日",
+    "station": "あおなみ線ささしまライブ站走 2 分；名古屋站走 17 分",
+    "cond": "不用住宿。酒吧時段座位費 1,000 円＋服務費 13%；午餐 5,200 円起、晚餐 6,000 円起"
+   }
+  },
+  "zenith": {
+   "_of": "8e77f761",
+   "name": "Zenith, 52nd floor of the Nagoya Marriott (ジーニス)",
+   "short": "Marriott 52F Zenith",
+   "area": "Nagoya Station",
+   "near": "Directly connected to JR Nagoya Station",
+   "desc": "A lounge on the 52nd floor of the Marriott right above Nagoya Station, 210 m above the ground, where you can drop in and sit from day into night.",
+   "floor": "52nd floor (210 m above the ground)",
+   "hours": "Weekdays 13:30–23:00; weekends and holidays 11:00–23:00 (evening hours from 17:00)",
+   "closed": "No regular closing days",
+   "station": "Directly connected to JR Nagoya Station",
+   "cond": "You don't have to stay at the hotel. Seat charge ¥1,000 from 17:00 to 19:00 and ¥1,500 after 19:00 (¥1,800 on Fridays, Saturdays and the day before a holiday); 20 and over only after 17:00",
+   "_zh": {
+    "name": "名古屋萬豪酒店 52 樓 Zenith（ジーニス）",
+    "short": "萬豪 52 樓 Zenith",
+    "area": "名古屋站",
+    "near": "JR 名古屋站直通",
+    "desc": "名古屋站正上方萬豪酒店 52 樓的酒廊，地上 210 公尺，從白天到晚上都能輕鬆坐坐。",
+    "floor": "52 樓（地上 210 公尺）",
+    "hours": "平日 13:30～23:00；週六日與假日 11:00～23:00（晚上時段 17:00 起）",
+    "closed": "沒有定休日",
+    "station": "JR 名古屋站直通",
+    "cond": "不用住宿。17:00～19:00 座位費 1,000 円，19:00 以後 1,500 円（週五六與假日前一天 1,800 円）；17:00 以後限 20 歲以上"
+   }
+  },
+  "gatehouse": {
+   "_of": "2f7d3fc7",
+   "name": "THE GATEHOUSE, 15th floor of the Nagoya JR Gate Tower Hotel",
+   "short": "JR Gate Tower 15F",
+   "area": "Nagoya Station",
+   "near": "JR Nagoya Station",
+   "desc": "A restaurant on the 15th floor of the JR Gate Tower Hotel at Nagoya Station, described as a new spot where you can look out over Nagoya and watch the rooftop garden change with the seasons.",
+   "floor": "15th floor",
+   "hours": "6:30–23:30 (Mondays and Tuesdays 6:30–17:00)",
+   "closed": "No regular closing days",
+   "station": "Inside the JR Gate Tower at JR Nagoya Station; the official site doesn't say how many minutes on foot",
+   "cond": "You don't have to stay at the hotel; order something at the restaurant. This page doesn't give prices",
+   "_zh": {
+    "name": "名古屋 JR Gate Tower 飯店 15 樓 THE GATEHOUSE",
+    "short": "JR Gate Tower 15 樓",
+    "area": "名古屋站",
+    "near": "JR 名古屋站",
+    "desc": "名古屋站 JR Gate Tower 飯店 15 樓的餐廳，介紹是能一覽名古屋、看屋頂庭園隨季節變化的新地點。",
+    "floor": "15 樓",
+    "hours": "6:30～23:30（週一、週二 6:30～17:00）",
+    "closed": "沒有定休日",
+    "station": "在 JR 名古屋站的 JR Gate Tower 裡，官網沒寫走幾分",
+    "cond": "不用住宿，在餐廳點東西；這頁沒寫價格"
+   }
+  }
+ },
+ "pages": {
+  "/nagoya/observation-decks/": {
+   "_of": "81be88f3",
+   "title": "Nagoya Observation Decks: Hours and Prices for {n} Decks and Viewpoints (Pick a Date)",
+   "desc": "Observation decks and viewpoints in and around Nagoya: opening hours, adult prices, nearest stations and closing days for MIRAI TOWER, Midland Square Sky Promenade, Higashiyama Sky Tower, Inuyama Castle, the Gozaisho Ropeway and more. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Nagoya observation decks: opening hours and prices for all {n}",
+   "toc": true,
+   "intro": [
+    "This page covers {n} places in and around Nagoya where you can go up for a view. In central Nagoya (plus Chubu Centrair International Airport), MIRAI TOWER (the former Nagoya TV Tower), the open-air deck at Midland Square, Higashiyama Sky Tower, the Sky-Boat Ferris wheel in Sakae and the Nagoya Port Building need a ticket; the 15th floor of the JR Nagoya Station building, the Dai Nagoya Building Sky Garden, Oasis 21, Heiwa Park Aqua Tower (weekends and holidays only), the 11th floor of the Aichi Arts Center and the Centrair Sky Deck don't; and at the restaurants and bars on the 52nd floor of the Marriott, the 15th floor of JR Gate Tower and the 31st floor of the Prince Sky Tower around Nagoya Station, you order something to go up. Further out, within a day trip by train: Inuyama Castle, Mt. Kinka and City Tower 43 in Gifu, Twin Arch 138 in Ichinomiya, Kiyosu Castle, Mt. Komaki, Okazaki Castle, the Ferris wheel in Kariya, Umiterasu 14 at Yokkaichi Port, the Gozaisho Ropeway and Toyohashi City Hall, plus, in Ise-Shima, the Mt. Asama summit, Toba Observatory, Yokoyama Observatory, Dolphin Island and two lighthouses, Anorisaki and Daiozaki. Nagoya Castle's keep can't be entered at the moment, and Gifu Castle's keep is closed for renovation until the end of October 2027, so neither is listed.",
+    {
+     "lead": "The short version: <mark>several places are being renovated or serviced</mark> this winter: ",
+     "dated": [
+      [
+       "2026-11-30",
+       "the Nagoya Port Building observation room is temporarily closed until Nov 30 and reopens on Dec 1"
+      ],
+      [
+       "2026-12-22",
+       "the Gozaisho Ropeway is fully closed Dec 14 to Dec 22 for equipment inspection"
+      ],
+      [
+       "2026-12-28",
+       "Dolphin Island in Toba is closed Dec 14 to Dec 28 (the cruise boats still run but don't stop there)"
+      ],
+      [
+       "2027-03-10",
+       "Daiozaki Lighthouse is closed to visitors for repairs from Dec 1, planned until early March 2027"
+      ],
+      [
+       "2027-01-27",
+       "MIRAI TOWER is fully closed Jan 25 to Jan 27, 2027 for maintenance"
+      ],
+      [
+       "2027-02-16",
+       "the Kinkazan Ropeway is suspended for maintenance Dec 1 to Dec 28 and Jan 7 to Feb 16, and the summit observation deck closes with it (open as usual Dec 29 to Jan 6)"
+      ],
+      [
+       "2027-04-30",
+       "the Water Spaceship on the roof of Oasis 21 is closed for renovation until Apr 30, 2027 (the underground plaza and the lighting carry on as usual)"
+      ]
+     ],
+     "join": "; ",
+     "tail": ".",
+     "alt": "The short version: <mark>several places are being renovated or serviced</mark> this winter, so check the table before you go."
+    },
+    {
+     "text": "From Nov 1 to Feb 28 MIRAI TOWER opens in two sessions, day and evening; you can't enter between them, and evening tickets cost more.",
+     "until": "2027-02-28"
+    }
+   ],
+   "picks": [
+    {
+     "text": "<b>At night</b>: the open-air deck at Midland Square is open until 22:00 (last entry 21:30), the Sky-Boat Ferris wheel until 22:00 (last ride 21:45) and Higashiyama Sky Tower until 21:30. In winter MIRAI TOWER's evening session runs from around 17:00 to 21:00 (Saturdays until 21:40), and evening tickets are ¥1,800 for adults.",
+     "until": "2027-02-28",
+     "alt": "<b>At night</b>: the open-air deck at Midland Square is open until 22:00 (last entry 21:30), the Sky-Boat Ferris wheel until 22:00 (last ride 21:45) and Higashiyama Sky Tower until 21:30."
+    },
+    {
+     "text": "<b>Free</b>: the 43rd floor of Gifu City Tower 43 (10:00–22:00) and the 13th floor of Toyohashi City Hall (8:00–22:00) are free, according to their official sites, and the Dai Nagoya Building's 5th-floor Sky Garden says entry is free during its Christmas illuminations (until Dec 25). The official sites for Sky Street on the 15th floor of the JR Nagoya Station building and the Centrair Sky Deck say neither that they charge nor that they're free.",
+     "until": "2026-12-25",
+     "alt": "<b>Free</b>: the 43rd floor of Gifu City Tower 43 (10:00–22:00) and the 13th floor of Toyohashi City Hall (8:00–22:00) are free, according to their official sites. The official sites for Sky Street on the 15th floor of the JR Nagoya Station building and the Centrair Sky Deck say neither that they charge nor that they're free."
+    },
+    "<b>Views around Nagoya Station</b>: Midland Square is open-air, ¥1,200 for adults on weekends and holidays and ¥1,000 on weekdays; the glass corridor on the 15th floor of the JR Nagoya Station building needs no ticket.",
+    {
+     "text": "<b>Views from a castle</b>: from the balcony around the top floor of Inuyama Castle's keep you look over the Kiso River (closed Dec 29 to 31; from Jan 4 to Feb 28, 2027 the 4th-floor railings are being repaired and you can only see half the view); Kiyosu Castle is open in the evening until 21:00 up to Dec 25.",
+     "until": "2026-12-25",
+     "alt": "<b>Views from a castle</b>: from the balcony around the top floor of Inuyama Castle's keep you look over the Kiso River (closed Dec 29 to 31; from Jan 4 to Feb 28, 2027 the 4th-floor railings are being repaired and you can only see half the view)."
+    },
+    "<b>Mondays</b>: Higashiyama Sky Tower, the Port Building and Kiyosu Castle are closed on Mondays (the next day instead if Monday is a holiday).",
+    {
+     "lead": "<b>Winter closures</b>: ",
+     "dated": [
+      [
+       "2026-11-30",
+       "the Nagoya Port Building observation room is temporarily closed until Nov 30 and reopens on Dec 1"
+      ],
+      [
+       "2026-12-22",
+       "the Gozaisho Ropeway is fully closed Dec 14 to Dec 22 for equipment inspection"
+      ],
+      [
+       "2026-12-28",
+       "Dolphin Island in Toba is closed Dec 14 to Dec 28 (the cruise boats still run but don't stop there)"
+      ],
+      [
+       "2027-03-10",
+       "Daiozaki Lighthouse is closed to visitors for repairs from Dec 1, planned until early March 2027"
+      ],
+      [
+       "2027-01-27",
+       "MIRAI TOWER is fully closed Jan 25 to Jan 27, 2027 for maintenance"
+      ],
+      [
+       "2027-02-16",
+       "the Kinkazan Ropeway is suspended for maintenance Dec 1 to Dec 28 and Jan 7 to Feb 16, and the summit observation deck closes with it (open as usual Dec 29 to Jan 6)"
+      ],
+      [
+       "2027-04-30",
+       "the Water Spaceship on the roof of Oasis 21 is closed for renovation until Apr 30, 2027 (the underground plaza and the lighting carry on as usual)"
+      ]
+     ],
+     "join": "; ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Which observation deck in Nagoya stays open latest?",
+     "The open-air deck at Midland Square and the Sky-Boat Ferris wheel are open until 22:00 (last entry 21:30, last ride 21:45); Gifu City Tower 43, which is free, is also open until 22:00. Higashiyama Sky Tower is open until 21:30 and MIRAI TOWER until 21:00 (Saturdays 21:40)."
+    ],
+    {
+     "q": "Are there free observation decks in Nagoya?",
+     "a": "In central Nagoya, the ones whose official sites clearly say they're free are the Dai Nagoya Building's 5th-floor Sky Garden (during the Christmas illuminations, until Dec 25) and Heiwa Park Aqua Tower (weekends and holidays only, 10:00–16:00); the Oasis 21 Water Spaceship is closed for renovation until Apr 30, 2027. The official sites for Sky Street on the 15th floor of the JR Nagoya Station building and the Centrair Sky Deck say neither that they charge nor that they're free. Further out, Gifu City Tower 43 and the 13th floor of Toyohashi City Hall are free, according to their official sites.",
+     "until": "2026-12-25",
+     "alt": "In central Nagoya, the one whose official site clearly says it's free is Heiwa Park Aqua Tower (weekends and holidays only, 10:00–16:00); the Oasis 21 Water Spaceship is closed for renovation until Apr 30, 2027. The official sites for Sky Street on the 15th floor of the JR Nagoya Station building and the Centrair Sky Deck say neither that they charge nor that they're free. Further out, Gifu City Tower 43 and the 13th floor of Toyohashi City Hall are free, according to their official sites."
+    },
+    [
+     "What are MIRAI TOWER's winter hours?",
+     "Nov 1 to Jan 11: day 10:00–16:00, evening 17:00–21:00; Jan 12 to Jan 31: day until 16:30, evening from 17:30; Feb 1 to Feb 28: day until 17:00, evening from 18:00; on Saturdays the evening session runs until 21:40. Daytime tickets are ¥1,300 for adults; the evening has a light show and costs ¥1,800 for adults, and you can't enter between the two sessions. The whole tower is closed Jan 25 to Jan 27, 2027."
+    ],
+    [
+     "Can you go up Nagoya Castle's keep?",
+     "No. Nagoya Castle's official site says you can't go inside the keep and the other buildings; the castle grounds themselves are open as usual."
+    ],
+    [
+     "Are Gifu Castle and the Kinkazan Ropeway open in winter?",
+     "Gifu Castle's keep is closed for renovation until the end of October 2027. The Kinkazan Ropeway is suspended for maintenance Dec 1 to Dec 28 and Jan 7 to Feb 16, 2027, and the summit observation deck closes with it; it's open as usual Dec 29 to Jan 6, running from 5:00 on New Year's Day."
+    ],
+    [
+     "Do I need to book Midland Square's observation deck?",
+     "No, just buy on site: adults ¥1,200 on weekends and holidays and ¥1,000 on weekdays, and elementary school students are free at weekends. Asoview's online tickets are for a set date and valid that day only, and the official site doesn't say they're cheaper."
+    ]
+   ],
+   "related": [
+    [
+     "/nagoya/nabana-no-sato/",
+     "🌸 Nabana no Sato tickets",
+     "Illuminations, Christmas date tickets, getting there"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Tokyo, Nagoya, Kansai, Kyushu, Hokkaido"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "For night views"
+    ],
+    [
+     "/kansai/observation-decks/",
+     "🌆 Kansai observation decks",
+     "Osaka, Kyoto, Kobe, Nara"
+    ]
+   ],
+   "_zh": {
+    "lede": "名古屋市區（加上中部國際機場）能上去看景的 14 個地方：MIRAI TOWER（舊名古屋電視塔）、Midland Square 的戶外展望台、東山 Sky Tower、榮的 Sky-Boat 摩天輪、名古屋港 Port Building 要買票，JR 名古屋站大樓 15 樓、大名古屋大樓空中庭園、Oasis 21、平和公園 Aqua Tower（只開週末假日）、愛知藝術文化中心 11 樓、中部機場 Sky Deck 不用門票；名古屋站一帶萬豪 52 樓、JR Gate Tower 15 樓、王子 Sky Tower 31 樓的餐廳酒吧要在店裡消費。再加上電車一日遊到得了的近郊 19 處：犬山城、岐阜的金華山與 City Tower 43、一宮的ツインアーチ138、清洲城、小牧山、岡崎城、刈谷的觀覽車、四日市港的うみてらす14、御在所纜車、豐橋市役所，以及伊勢志摩的朝熊山頂、鳥羽展望台、橫山展望台、海豚島與安乘埼、大王埼兩座燈塔。名古屋城天守閣目前不能進去，岐阜城天守閣改修休館到 2027 年 10 月底，所以沒列。",
+    "lede2": "<p class=\"ap\">先講結論：今年冬天<mark>好幾處在整修或檢修</mark>，御在所纜車 12/14～12/22 設備點檢全休；鳥羽海豚島 12/14～12/28 休園，遊覽船照開但不靠海豚島；大王埼燈塔 12/1 起修繕暫停參觀，預定到 2027 年 3 月上旬；MIRAI TOWER 2027/1/25～1/27 維護全館休館；金華山纜車 12/1～12/28、1/7～2/16 檢修停駛，山頂展望台跟著休，12/29～1/6 照常；Oasis 21 屋頂的水之宇宙船整修關閉到 2027/4/30，地下廣場與點燈照常。MIRAI TOWER 11/1～2/28 白天和晚上分兩段營業，中間那段不能入場，晚上的票比較貴。</p>",
+    "picks": [
+     "<b>晚上去</b>：Midland Square 戶外展望台開到 22:00（最後入場 21:30）、Sky-Boat 摩天輪到 22:00（最後搭乘 21:45），東山 Sky Tower 到 21:30；MIRAI TOWER 冬天晚上 17:00 前後到 21:00（週六到 21:40），晚上大人 1,800 円。",
+     "<b>不想花錢</b>：岐阜 City Tower 43 的 43 樓（10:00～22:00）、豐橋市役所 13 樓（8:00～22:00）官網寫免費；大名古屋大樓 5 樓空中庭園聖誕燈飾期間（到 12/25）寫入場免費。JR 名古屋站大樓 15 樓 Sky Street、中部機場 Sky Deck 官網沒寫收費也沒寫免費。",
+     "<b>看名古屋站一帶</b>：Midland Square 是戶外的，週六日與假日大人 1,200 円、平日 1,000 円；JR 名古屋站大樓 15 樓的玻璃走廊不用買票。",
+     "<b>上城看景</b>：犬山城天守最上層的回廊看木曽川（12/29～31 休；2027/1/4～2/28 4 樓修欄杆，只能看半邊）；清洲城 12/25 前夜間營業到 21:00。",
+     "<b>週一要注意</b>：東山 Sky Tower、Port Building、清洲城週一休（遇假日改隔天）。",
+     "<b>冬天要注意</b>：御在所纜車 12/14～12/22 設備點檢全休；鳥羽海豚島 12/14～12/28 休園，遊覽船照開但不靠海豚島；大王埼燈塔 12/1 起修繕暫停參觀，預定到 2027 年 3 月上旬；MIRAI TOWER 2027/1/25～1/27 維護全館休館；金華山纜車 12/1～12/28、1/7～2/16 檢修停駛，山頂展望台跟著休，12/29～1/6 照常；Oasis 21 屋頂的水之宇宙船整修關閉到 2027/4/30，地下廣場與點燈照常。"
+    ],
+    "faq": [
+     [
+      "名古屋哪個觀景台開最晚？",
+      "Midland Square 戶外展望台和 Sky-Boat 摩天輪開到 22:00（最後入場 21:30、最後搭乘 21:45）；免費的岐阜 City Tower 43 也到 22:00。東山 Sky Tower 到 21:30，MIRAI TOWER 到 21:00（週六 21:40）。"
+     ],
+     [
+      "名古屋有免費的觀景台嗎？",
+      "名古屋市區官網寫明免費的是大名古屋大樓 5 樓空中庭園（聖誕燈飾期間到 12/25）和平和公園 Aqua Tower（只開週六日與假日 10:00～16:00）；Oasis 21 水之宇宙船整修關閉到 2027/4/30。JR 名古屋站大樓 15 樓 Sky Street、中部機場 Sky Deck 官網沒寫收費也沒寫免費。近郊的岐阜 City Tower 43、豐橋市役所 13 樓官網寫免費。"
+     ],
+     [
+      "MIRAI TOWER 冬天幾點開？",
+      "11/1～1/11 白天 10:00～16:00、晚上 17:00～21:00；1/12～1/31 白天到 16:30、晚上 17:30 起；2/1～2/28 白天到 17:00、晚上 18:00 起；週六晚上開到 21:40。白天大人 1,300 円，晚上有燈光秀，大人 1,800 円，中間那段不能入場。2027/1/25～1/27 全館休館。"
+     ],
+     [
+      "名古屋城天守閣可以上去嗎？",
+      "不行。名古屋城官網寫天守閣等內部不能進入，城跡本身照常開園。"
+     ],
+     [
+      "岐阜城和金華山纜車冬天有開嗎？",
+      "岐阜城天守閣改修休館到 2027 年 10 月底。金華山纜車 12/1～12/28、2027/1/7～2/16 檢修停駛，山頂展望台跟著休；12/29～1/6 照常，元旦 5:00 起運轉。"
+     ],
+     [
+      "Midland Square 展望台要預約嗎？",
+      "不用，現場買就可以；週六日與假日大人 1,200 円、平日 1,000 円，小學生週末免費。Asoview 的網路票要指定日期、只限當天，官網沒寫比較便宜。"
+     ]
+    ],
+    "related": [
+     [
+      "/nagoya/nabana-no-sato/",
+      "🌸 名花之里門票",
+      "燈海、聖誕節日期指定券、怎麼去"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "東京、名古屋、關西、九州、北海道"
+     ],
+     [
+      "/japan-night-observation-decks/",
+      "🌃 晚上開到 21 點以後的觀景台",
+      "看夜景用"
+     ],
+     [
+      "/kansai/observation-decks/",
+      "🌆 關西觀景台懶人包",
+      "大阪、京都、神戶、奈良"
+     ]
+    ]
+   }
+  }
+ }
+}

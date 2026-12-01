@@ -1,0 +1,54 @@
+{
+ "page": "/en/nagoya/nabana-no-sato/",
+ "dir": "nagoya-nabana-no-sato",
+ "_說明": "英文版名花之里頁的插圖牆，圖與中文版共用（illust/sp/nagoya-nabana-no-sato/），說明文字是 nagoya-nabana-no-sato.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "The illuminations and gardens",
+   "intro": "One ticket covers the illuminations, the greenhouse garden and the seasonal flower light-ups. Here are the highlights the official site describes.",
+   "gallery": [
+    [
+     "tunnel",
+     "The Tunnel of Light is 200 metres of warm lights, and the official site says it has been chosen as one of the world's great sights"
+    ],
+    [
+     "water",
+     "The signature display is the illumination on the lake, which the official site calls one of the largest in Japan"
+    ],
+    [
+     "twintree",
+     "The twin trees standing side by side are the park's symbol, lit up to the sound of a chapel bell"
+    ],
+    [
+     "begonia",
+     "The Begonia Garden is a 9,000-square-metre greenhouse, free with your ticket, with a light and sound show after dark"
+    ],
+    [
+     "koyo",
+     "The autumn leaves are lit up from about late November to late December; from late February come Kawazu cherry blossoms and weeping plums, and from late March, tulips"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to buy tickets",
+   "remind": [
+    [
+     "r-queue",
+     "No ticket? You may queue 30 minutes",
+     "The official site warns that getting a ticket at the window may take 30 minutes or more. Buying at FamilyMart or 7-Eleven on the day still counts as a convenience-store ticket: print it and show it at the village entry gate."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there from Nagoya",
+   "remind": [
+    [
+     "r-kuwana",
+     "Don't wait for a bus at Kuwana Station",
+     "During the illumination season the route bus from Kuwana Station to Nabana no Sato doesn't run at all, so take Kintetsu to Kintetsu-Nagashima Station. Regular express trains don't stop there; semi-express and local trains do."
+    ]
+   ]
+  }
+ ]
+}

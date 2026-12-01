@@ -1,0 +1,946 @@
+{
+ "_of": "e0236176",
+ "zh_json": "sendai-decks.json",
+ "region": "仙台",
+ "places": {
+  "仙台": "Sendai",
+  "山形": "Yamagata",
+  "松島": "Matsushima",
+  "名取": "Natori",
+  "七濱": "Shichigahama",
+  "鹽竈": "Shiogama",
+  "石卷": "Ishinomaki"
+ },
+ "cells": {
+  "14:00～23:00（最後點餐 22:00）": "14:00–23:00 (last order 22:00)",
+  "14:00～23:00（最後點餐 22:00；年末年始以官網為準）": "14:00–23:00 (last order 22:00; New Year: check the official site)",
+  "8:30～15:00（16:00 關門）": "8:30–15:00 (gates close at 16:00)",
+  "8:30～17:00；晚上樹冰點燈 17:00～21:00（晚上最後上行 19:45，晚上大人 4,600 円）": "8:30–17:00; evening rime-ice light-up 17:00–21:00 (last ride up in the evening 19:45; evening adult fare ¥4,600)",
+  "9:15～16:45，會隨季節與天候調整（11/19 是到 16:15）": "9:15–16:45, varies with the season and weather (Nov 19: until 16:15)",
+  "入園自由；石垣與伊達政宗騎馬像點燈：日落～23:00": "Open access; stone walls and Date Masamune statue lit from sunset to 23:00",
+  "官網沒寫公園開放時間": "Park hours not stated",
+  "無休（祈禱受理 9:00～17:00）": "Open every day (prayer requests 9:00–17:00)",
+  "要消費（咖啡 1,300 円）": "Order required (coffee ¥1,300)",
+  "隨時開放": "Always open"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For viewpoints in buildings, shrines and parks, official sites often give only the opening hours and say neither that they charge nor that they're free; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "仙台市役所新本廳舍 15 樓展望大廳：市府說會開放給一般人，新廳舍預定 2028 年度才啟用，這段期間上不去": "Sendai City Hall's new main building, 15th-floor observation lobby: the city says it will be open to the public, but the new building isn't planned to open until fiscal 2028, so you can't go up until then",
+  "松島四大觀 壯觀 大高森：松島觀光協會只寫 JR 野蒜站開車 15 分到登山口、再走 20 分，東松島市網站也沒寫大眾運輸，只能開車所以不收": "Otakamori (大高森), one of Matsushima's four great views: the Matsushima Tourism Association only says it's 15 minutes by car from JR Nobiru Station to the trailhead and then a 20-minute walk, and Higashimatsushima City's site gives no public transport either; it's car-only, so it isn't listed",
+  "雙觀山（松島）：官方只寫松島海岸站開車 5 分，沒寫走路，不收（列在扇谷的附近）": "Mt. Sokanzan (双観山, Matsushima): the official information only says it's 5 minutes by car from Matsushima-Kaigan Station and says nothing about walking, so it isn't listed (it appears under Ogitani's nearby list)",
+  "仙台站周邊其他大樓、西公園：沒找到官方介紹一般人可以上去看景的展望處（Trust Tower 改收 26 樓威斯汀飯店酒廊）": "Other buildings around Sendai Station, and Nishi Park: no official information found on a viewpoint open to the public (for Trust Tower, the Westin's 26th-floor lounge is listed instead)",
+  "泉ヶ岳：仙台觀光國際協會的頁面是滑雪場，冬天以滑雪為主，沒有找到一般遊客的展望設施介紹": "Izumigatake (泉ヶ岳): the Sendai tourism association's page is about the ski resort; in winter it's mainly for skiing, and no information was found on viewing facilities for ordinary visitors",
+  "福島 花見山：官網內容是花季散步路線與觀光巴士停車，沒有展望設施的介紹，冬天也不是開放重點，先不放": "Hanamiyama (花見山, Fukushima): the official site covers flower-season walking routes and tour bus parking, with nothing on viewing facilities, and winter isn't its season, so it's left out for now",
+  "仙台市野草園：12/1～3/19 休園（列在大年寺山公園的附近）": "Sendai City Wild Flower Garden (仙台市野草園): closed Dec 1 to Mar 19 (listed under Mt. Dainenji Park's nearby list)",
+  "名取市：除了仙台機場展望台，沒找到官方介紹的展望處（閖上一帶沒查到一般人可以上去看景的設施）": "Natori: apart from the Sendai Airport observation deck, no officially described viewpoint was found (nothing open to the public for views was found around Yuriage)",
+  "AER 大樓官網（sendai-aer.com）11/19 查時顯示系統維護中，AER 展望露台的時間與休日用仙台觀光國際協會的頁面": "The AER building's official site (sendai-aer.com) showed system maintenance when checked on Nov 19, so the AER observation terrace's hours and closing days come from the Sendai tourism association's page",
+  "三井 Outlet Park 仙台港 摩天輪：大人 600 円、10:00～19:30，官網沒寫看得到什麼，先不放": "Ferris wheel at Mitsui Outlet Park Sendai Port: adults ¥600, 10:00 to 19:30, but the official site doesn't say what you can see, so it's left out for now",
+  "Smile Glico Park 摩天輪：免費，11/24 起冬季休園": "Smile Glico Park Ferris wheel: free, closed for winter from Nov 24",
+  "女川站 3 樓展望甲板：開放時間與收費官網沒寫": "Onagawa Station 3rd-floor observation deck: the official site gives neither hours nor prices",
+  "JAL City 仙台 14 樓：樓層不高，沒收": "Hotel JAL City Sendai 14th floor: not high enough, so not included",
+  "Marine Gate 鹽竈屋頂展望台：營運方官網沒寫展望台與開放時間，只有國土交通省東北地方整備局的資料提到": "Marine Gate Shiogama rooftop observation deck: the operator's official site doesn't mention the deck or its hours; only a document from the national government's Tohoku Regional Development Bureau mentions it",
+  "北上川・運河交流館 水押（石卷）：市府資料只寫館內可以自由使用，沒有展望的描述": "Kitakamigawa Unga Koryukan Mizuoshi (北上川・運河交流館 水押, Ishinomaki): the city's information only says the inside is free to use, with nothing about a view",
+  "御番所公園展望棟（石卷牡鹿半島）：大眾運輸很難到，官網沒找到開放時間": "Gobansho Park observation building (御番所公園, Oshika Peninsula, Ishinomaki): hard to reach by public transport, and no official hours were found",
+  "閖上日和山（名取）：縣府與觀光頁寫的是震災慰靈碑與紀念公園，沒有展望的描述；名取市除了仙台機場沒找到其他展望點": "Yuriage Hiyoriyama (閖上日和山, Natori): the prefecture's and tourism pages describe it as an earthquake memorial and memorial park, with nothing about a view; apart from Sendai Airport, no other viewpoint was found in Natori",
+  "松島大觀莊展望餐廳「潮騒」：官網兩頁寫的樓層不一樣（7 樓／1 樓），也沒寫非住客能不能進，先不放": "Matsushima Taikanso's viewing restaurant Shiosai (潮騒): two pages of the official site give different floors (7th and 1st), and neither says whether non-guests can go in, so it's left out for now",
+  "松島一の坊：官網沒寫非住客能用的餐廳或 lounge": "Matsushima Ichinobo: the official site doesn't mention a restaurant or lounge open to non-guests",
+  "松島 Hotel 壮観：只有第三方資料，官網沒寫對外營業的餐廳": "Matsushima Hotel Sokan: only third-party information; the official site doesn't mention a restaurant open to the public"
+ },
+ "decks": {
+  "daikannon": {
+   "_of": "1deb6c4d",
+   "name": "Sendai Daikannon (仙台大観音)",
+   "short": "Sendai Daikannon",
+   "area": "Izumi Ward",
+   "near": "About 1 min walk from the Sendai Daikannon-mae (仙台大観音前) city bus stop",
+   "desc": "A 100 m white-robed Kannon statue built for the 100th anniversary of Sendai becoming a city; it faces Sendai Station. The inside has 12 levels and you go up by lift. On the top level, the Shinden hall has two viewing windows at the front and two at the back, looking over central Sendai and the Pacific. Levels 3 to 11 hold 108 Buddhist statues. In September 2025 the statue, lit up at night, was chosen as a Japan Night View Heritage site.",
+   "floor": "Viewing windows in the Shinden hall on the top (12th) level inside the statue; the statue is 100 m tall",
+   "hours": "10:00–15:30",
+   "last": "15:00 on weekdays, 15:30 on weekends and holidays",
+   "closed": "Open every day; New Year hours not stated",
+   "price_detail": "Entry to the inside of the statue: junior high school age and older ¥500 (price from Jan 1, 2026). Elementary school children and younger must be with a parent; the official site doesn't say whether they pay",
+   "book": "No booking needed",
+   "station": "From JR Sendai Station take Sendai city bus 815 or 825 (for Nishinakayama) or X910 (for Sanezawa Eigyosho-mae), get off at Sendai Daikannon-mae (仙台大観音前) and walk about 1 min. You can also take a bus for Izumi Village 4-chome (泉ビレジ4丁目) from stop 19 at the Sendai Station west exit bus terminal (sources differ; check the city bus timetable before you go). About 20 to 30 min by taxi from Sendai Station, or about 15 min by taxi from Yaotome Station on the Namboku subway line",
+   "nearby": {
+    "緣結油掛大黑天": [
+     "Abura-kake Daikokuten (油掛大黒天)",
+     "right behind the Kannon statue"
+    ],
+    "大觀密寺本堂": [
+     "Daikanmitsuji main hall (大観密寺 本堂)",
+     "in the same temple grounds"
+    ]
+   },
+   "_zh": {
+    "name": "仙台大觀音（仙台大観音）",
+    "short": "仙台大觀音",
+    "area": "泉區",
+    "near": "市營巴士「仙台大観音前」下車走約 1 分",
+    "desc": "高 100 公尺的白衣觀音像，是為了仙台市制 100 週年蓋的，觀音面向仙台站。胎內分成 12 層，搭電梯上去，最上層的心殿前後各有 2 個展望窗，看得到仙台市區和太平洋。3～11 層供奉 108 尊佛像。晚上被燈光照亮的觀音像 2025 年 9 月獲選日本夜景遺產。",
+    "floor": "胎內最上層（第 12 層）心殿的展望窗，像高 100 公尺",
+    "hours": "10:00～15:30",
+    "last": "平日 15:00、週六日與假日 15:30",
+    "closed": "無休；年末年始官網沒寫",
+    "price_detail": "胎內參拜 國中以上 500 円（2026/1/1 起的價格）。小學生和未上學的孩子要有家長陪同，官網沒寫要不要收費",
+    "book": "不用預約",
+    "station": "JR 仙台站搭仙台市營巴士 815 或 825 系統（往西中山）、X910 系統（往實澤營業所前），在「仙台大観音前」下車走約 1 分；也可以在仙台站西口巴士總站 19 號站牌搭往「泉ビレジ4丁目」的車（兩種說法都有，出發前看市營巴士時刻）。從仙台站搭計程車約 20～30 分，從地下鐵南北線八乙女站搭計程車約 15 分",
+    "nearby": [
+     "緣結油掛大黑天",
+     "大觀密寺本堂"
+    ]
+   }
+  },
+  "benyland": {
+   "_of": "c7ef697d",
+   "name": "Yagiyama Benyland Ferris wheel (八木山ベニーランド 観覧車)",
+   "short": "Benyland Ferris wheel + entry",
+   "area": "Yagiyama",
+   "near": "About 5 min walk from exit East 1 of Yagiyama Zoological Park subway station",
+   "desc": "An amusement park on Yagiyama that opened in 1968, next to Yagiyama Zoological Park. The Ferris wheel has classic-style deluxe gondolas; on clear days you can see the Pacific and the Zao mountains. The park doesn't open in the evening.",
+   "floor": "The official site doesn't give the Ferris wheel's height",
+   "hours": "9:15–16:45, varies with the season and weather (Nov 19: until 16:15)",
+   "last": "Entry tickets are sold until 30 min before closing",
+   "closed": "Many closed days from November to February: in November, December and early January it's mostly open on weekends only; closed Dec 21 to Jan 1; open Jan 2 to 3 and Jan 9 to 11; closed for winter Jan 12 to Mar 5",
+   "price_detail": "You need an entry ticket first: adults (junior high and older) ¥1,200, children (age 3 to elementary school) ¥600, 65 and over ¥600, 2 and under free. The Ferris wheel is ¥400 per person, paid with a ride ticket from the machines inside the park or a one-day pass (adults ¥4,200, children ¥3,600, entry included); children under 3 must ride with an adult. Cards, e-money and QR-code payments are accepted at the entrance, but it's cash only inside the park",
+   "book": "No booking needed",
+   "station": "From Sendai Station take the Tozai subway line about 12 min to Yagiyama Zoological Park Station, then walk about 5 min from exit East 1",
+   "nearby": {
+    "八木山動物公園 Fujisaki 之森": [
+     "Yagiyama Zoological Park Fujisaki no Mori (八木山動物公園フジサキの杜)",
+     "right next to the amusement park"
+    ]
+   },
+   "_zh": {
+    "name": "八木山 Beny Land 摩天輪（八木山ベニーランド 観覧車）",
+    "short": "Beny Land 摩天輪＋入園",
+    "area": "八木山",
+    "near": "地下鐵八木山動物公園站東 1 出口走約 5 分",
+    "desc": "1968 年開園的遊樂園，在八木山上，隔壁是八木山動物公園。摩天輪是古典風的豪華車廂，晴天白天看得到太平洋，也看得到藏王連峰。遊樂園沒有夜間營業。",
+    "floor": "官網沒寫摩天輪高度",
+    "hours": "9:15～16:45，會隨季節與天候調整（11/19 是到 16:15）",
+    "last": "入園券賣到閉園前 30 分",
+    "closed": "11 月到 2 月有很多休園日：11～12 月與 1 月上旬多半只開週末，12/21～1/1 休園，1/2～1/3、1/9～1/11 有開，1/12～3/5 冬季休園",
+    "price_detail": "要先買入園券：大人（國中以上）1,200 円、小孩（3 歲到小學生）600 円、65 歲以上 600 円，2 歲以下免費。摩天輪每人 400 円，用園內售票機買的乘車券或一日券（大人 4,200 円、小孩 3,600 円，含入園）搭乘；3 歲以下要大人陪同。入口可以刷卡、電子錢包、條碼支付，園內只收現金",
+    "book": "不用預約",
+    "station": "仙台站搭地下鐵東西線約 12 分到八木山動物公園站，東 1 出口走約 5 分",
+    "nearby": [
+     "八木山動物公園 Fujisaki 之森"
+    ]
+   }
+  },
+  "yamadera": {
+   "_of": "66a98b79",
+   "name": "Godaido hall at Yamadera (Risshakuji, 宝珠山 立石寺 五大堂)",
+   "short": "Yamadera Godaido",
+   "area": "Yamadera",
+   "near": "About 5 to 10 min walk from JR Yamadera Station (Senzan Line) to the foot of the steps",
+   "desc": "A Tendai temple founded in 860 by the priest Ennin (Jikaku Daishi). There are 1,015 stone steps from the main gate to the Okunoin inner hall, about 1.5 to 2 hours there and back. The Godaido is a stage-like hall built out over a cliff, looking over the mountains and farmland around Yamadera; it's the best viewpoint on the mountain. The steps get snow in winter.",
+   "floor": "The Godaido (a stage-style hall on a cliff); the official site doesn't give its altitude",
+   "hours": "8:00–16:00",
+   "last": "The official site doesn't give a last entry time; from December to March, visiting ends at 15:00 and the gates close at 16:00, earlier in bad winter weather",
+   "closed": "No closing days stated; from around December to March it closes early in bad weather",
+   "price_detail": "Entry: adults (junior high and older) ¥500, children (4 and over) ¥200, cash only. Groups of 30 or more: adults ¥400, junior and senior high school students ¥300, children ¥100",
+   "book": "No booking needed",
+   "station": "From JR Sendai Station take the Senzan Line to Yamadera Station, then walk about 10 min to the foot of the stone steps (some sources say about 5 min). From there it's about 1 hour up the steps to the Okunoin; the Godaido is on the way",
+   "nearby": {
+    "山寺芭蕉記念館": [
+     "Yamadera Basho Memorial Museum (山寺芭蕉記念館)",
+     "on a hill facing Yamadera; the lookout behind the museum views Risshakuji"
+    ],
+    "山寺觀光案內所": [
+     "Yamadera Tourist Information Center (山寺観光案内所)",
+     "in the temple town, about 5 min walk from Yamadera Station"
+    ]
+   },
+   "_zh": {
+    "name": "山寺 立石寺 五大堂（宝珠山 立石寺 五大堂）",
+    "short": "山寺五大堂",
+    "area": "山寺",
+    "near": "JR 仙山線山寺站走約 5～10 分到登山口",
+    "desc": "860 年慈覺大師圓仁創建的天台宗寺院，從山門到奧之院有 1,015 段石階，往返約 1 個半到 2 小時。五大堂是蓋在斷崖上、往外突出的舞台式佛堂，可以一覽山寺一帶的山和田園，是山裡最好的展望點。冬天石階會積雪。",
+    "floor": "五大堂（斷崖上的舞台造佛堂），官網沒寫標高",
+    "hours": "8:00～16:00",
+    "last": "官網沒寫最後入山時間；12～3 月參拜時間到 15:00、16:00 關門，冬天會因天候提早關門",
+    "closed": "官網沒寫休日；12～3 月左右會因天候提早關門",
+    "price_detail": "入山料：大人（國中以上）500 円、小孩（4 歲以上）200 円，只收現金。30 人以上團體：大人 400 円、國高中生 300 円、小孩 100 円",
+    "book": "不用預約",
+    "station": "JR 仙台站搭仙山線到山寺站，走約 10 分到參道石階入口（也有資料寫約 5 分）。從登山口爬石階到奧之院單程約 1 小時，五大堂在途中",
+    "nearby": [
+     "山寺芭蕉記念館",
+     "山寺觀光案內所"
+    ]
+   }
+  },
+  "zao": {
+   "_of": "b5b2ef53",
+   "name": "Zao Ropeway, Jizo Sancho Station (蔵王ロープウェイ 地蔵山頂駅)",
+   "short": "Zao rime ice",
+   "area": "Zao Onsen",
+   "near": "About 15 min walk from Zao Onsen bus terminal to the foot station",
+   "desc": "You ride the Sanroku line and change to the Sancho line to reach Jizo Sancho Station, 1,661 m above sea level. The rime ice (juhyo, trees coated in ice and snow) is around the summit station and is usually at its best from late December to late February. On set evenings between Dec 26 and Feb 23 the rime ice is lit up; it's about minus 10 degrees at the top.",
+   "floor": "Jizo Sancho Station, 1,661 m above sea level (Juhyo Kogen Station, 1,331 m)",
+   "hours": "8:30–17:00",
+   "last": "With a round-trip ticket to Jizo Sancho Station, the last ride up from the foot station is at 16:00",
+   "closed": "No closing days stated; services stop in bad weather",
+   "price_detail": "Foot station to Jizo Sancho Station return: adults ¥4,400, children (elementary school) ¥2,200; one way, adults ¥2,200. Return to Juhyo Kogen Station only: adults ¥2,200. This season's light-up poster gives the Jizo Sancho return as ¥4,600 for adults and ¥2,300 for children, which differs from the fare page, and the official site has no notice of a price rise. During the evening light-up: adults ¥4,600, children (6 to 11) ¥2,300. Refunds cost ¥100 per ticket",
+   "book": "No booking needed. The official site sells online priority tickets (through Asoview) that only give you a priority lane going up on the Sanroku line; they weren't on sale yet when checked on Nov 12",
+   "station": "Get from Sendai to Yamagata Station (JR Senzan Line or highway bus). From stop 1 at the east exit of Yamagata Station take the Yamako bus to Zao Onsen, about 36 to 40 min, to the last stop, Zao Onsen bus terminal, then walk about 15 min to Zao Sanroku Station. The Sanroku line takes about 7 min to Juhyo Kogen Station; change to the Sancho line, about 10 min to Jizo Sancho Station. For the seasonal direct bus from Sendai Station to Zao Onsen, the official site currently only has last season's information (Dec 20, 2025 to Mar 15, 2026)",
+   "nearby": {
+    "藏王溫泉": [
+     "Zao Onsen (蔵王温泉)",
+     "about 15 min walk from Zao Onsen bus terminal to the ropeway's foot station"
+    ]
+   },
+   "_zh": {
+    "name": "藏王纜車 地藏山頂站（蔵王ロープウェイ 地蔵山頂駅）",
+    "short": "藏王樹冰",
+    "area": "藏王溫泉",
+    "near": "藏王溫泉巴士總站走約 15 分到山麓站",
+    "desc": "山麓線轉山頂線到標高 1,661 公尺的地藏山頂站，樹冰在山頂站一帶，例年 12 月下旬到 2 月下旬是好看的時候。12/26～2/23 指定日期晚上有樹冰點燈，山頂約零下 10 度。",
+    "floor": "地藏山頂站標高 1,661 公尺（樹冰高原站 1,331 公尺）",
+    "hours": "8:30～17:00",
+    "last": "地藏山頂站往返票，山麓站最後上行 16:00",
+    "closed": "官網沒寫休日；天候不好會停駛",
+    "price_detail": "山麓站到地藏山頂站往返：大人 4,400 円、小孩（小學生）2,200 円；單程大人 2,200 円。只到樹冰高原站往返大人 2,200 円。今年點燈海報寫的地藏山頂往返是大人 4,600 円、小孩 2,300 円，和票價頁不一樣，官網沒有漲價公告。晚上點燈時段大人 4,600 円、小孩（6～11 歲）2,300 円。退票每張收 100 円手續費",
+    "book": "不用預約；官網有網路優先票（Asoview），只在山麓線上行走優先通道，11/12 查時還沒開賣",
+    "station": "仙台到山形站（JR 仙山線或高速巴士），從山形站東口 1 號乘車處搭山交巴士往藏王溫泉約 36～40 分，到終點藏王溫泉巴士總站，再走約 15 分到藏王山麓站。山麓線約 7 分到樹冰高原站，換山頂線約 10 分到地藏山頂站。仙台站直達藏王溫泉的季節巴士，官網目前只有上一季（2025/12/20～2026/3/15）的資料",
+    "nearby": [
+     "藏王溫泉"
+    ]
+   }
+  },
+  "rikyu": {
+   "_of": "74aadad9",
+   "name": "Matsushima Rikyu rooftop observatory (天空の屋上展望台)",
+   "short": "Matsushima Rikyu rooftop",
+   "area": "Matsushima-Kaigan",
+   "near": "1 min walk from JR Matsushima-Kaigan Station",
+   "desc": "A shopping complex in front of Matsushima-Kaigan Station. Its 3rd-floor rooftop is the open space closest to Matsushima Bay, looking over the bay's 260-plus islands.",
+   "floor": "3rd-floor rooftop",
+   "hours": "10:00–18:00",
+   "closed": "No closing days stated",
+   "price_detail": "Junior high school age and older ¥400; there's also a ¥200 ticket (see the official site for who it's for)",
+   "book": "The official site doesn't say you need to book",
+   "station": "1 min walk from JR Matsushima-Kaigan Station",
+   "_zh": {
+    "name": "松島離宮 天空之屋頂展望台（天空の屋上展望台）",
+    "short": "松島離宮屋頂展望台",
+    "area": "松島海岸",
+    "near": "JR 松島海岸站前走 1 分",
+    "desc": "松島海岸站前的商業設施，屋頂 3 樓是離松島灣最近的開放空間，可以眺望灣裡 260 多座島。",
+    "floor": "屋頂 3 樓",
+    "hours": "10:00～18:00",
+    "closed": "官網沒寫休日",
+    "price_detail": "國中以上 400 円；另有 200 円的票，對象見官網",
+    "book": "官網沒寫要預約",
+    "station": "JR 松島海岸站前走 1 分"
+   }
+  },
+  "aer": {
+   "_of": "65492aa8",
+   "name": "AER observation terrace (AER展望テラス)",
+   "short": "AER 31st floor",
+   "area": "Sendai Station",
+   "near": "2 min walk from exit 2-8 on the 2nd floor of JR Sendai Station",
+   "desc": "A 31-storey, 145.5 m complex in front of the west exit of Sendai Station, with a viewing space on each of the east and west sides of the top floor. The west side looks over central Sendai with Zao and the Ou Mountains behind; the east side looks over the Sendai Plain and the Pacific. At night you get Sendai's night view.",
+   "floor": "31st floor (the building is 145.5 m tall)",
+   "hours": "10:00–20:00",
+   "closed": "Closed Jan 1",
+   "station": "About 2 min walk from exit 2-8 on the 2nd floor of JR Sendai Station (connected directly from the pedestrian deck in front of the station); about 3 min walk from exit North 7 of the subway's Sendai Station (Tozai and Namboku lines). Take the lift to the 31st floor",
+   "cond": "Both observation terraces, east and west, are free",
+   "nearby": {
+    "仙台朝市": [
+     "Sendai Asaichi market (仙台朝市)",
+     "about 14 min walk from AER"
+    ],
+    "三瀧山不動院": [
+     "Mitakisan Fudoin temple (三瀧山不動院)",
+     "about 15 min walk from AER through the shopping arcade"
+    ]
+   },
+   "_zh": {
+    "name": "AER 展望露台（AER展望テラス）",
+    "short": "AER 31 樓",
+    "area": "仙台站",
+    "near": "JR 仙台站 2 樓 2-8 出口走 2 分",
+    "desc": "仙台站西口前 31 層、高 145.5 公尺的複合大樓，最上層東西兩側各有一處展望空間。西側看得到以藏王等奧羽山脈為背景的仙台市區，東側是仙台平野和太平洋，晚上可以看仙台夜景。",
+    "floor": "31 樓（大樓高 145.5 公尺）",
+    "hours": "10:00～20:00",
+    "closed": "1/1 休",
+    "station": "JR 仙台站 2 樓出口 2-8 走約 2 分（從站前人行天橋直通）；地下鐵東西線、南北線仙台站北 7 出口走約 3 分。搭電梯到 31 樓",
+    "cond": "東西兩處展望露台都免費",
+    "nearby": [
+     "仙台朝市",
+     "三瀧山不動院"
+    ]
+   }
+  },
+  "ss30": {
+   "_of": "cedc0f33",
+   "name": "SS30 30th-floor observation floor (SS30 展望フロア)",
+   "short": "SS30",
+   "area": "Sendai Station",
+   "near": "8 min walk from JR Sendai Station",
+   "desc": "A 31-storey building completed in 1989, the first in Tohoku over 100 m tall. The south side of the 30th floor is a free observation floor, 128 m above the ground, with a night view over the city.",
+   "floor": "30th floor (128 m above the ground; the building is 143 m tall)",
+   "hours": "7:00–21:00",
+   "closed": "Closed Jan 1",
+   "station": "About 8 min walk from JR Sendai Station, about 5 min from the subway's Sendai Station. The Sky Shuttle express lift takes about 1 min up to the observation floor",
+   "cond": "The south side of the 30th floor is open to the public as a free observation floor (the 30th-floor Shimin Plaza)",
+   "_zh": {
+    "name": "SS30 30 樓展望台（SS30 展望フロア）",
+    "short": "SS30",
+    "area": "仙台站",
+    "near": "JR 仙台站走 8 分",
+    "desc": "1989 年完工、地上 31 層的大樓，是東北第一棟超過 100 公尺的高樓。30 樓南側是免費展望台，地上 128 公尺，晚上可以看市區夜景。",
+    "floor": "30 樓（地上 128 公尺，大樓高 143 公尺）",
+    "hours": "7:00～21:00",
+    "closed": "1/1 休",
+    "station": "JR 仙台站走約 8 分、地下鐵仙台站走約 5 分。搭直達高樓層的專用電梯「Sky Shuttle」約 1 分到展望樓層",
+    "cond": "30 樓南側開放給一般人當免費展望台（30 樓「市民プラザ」）"
+   }
+  },
+  "kencho": {
+   "_of": "cbc430bf",
+   "name": "Miyagi Prefectural Office 18th-floor observation hall (宮城県庁 展望ホール)",
+   "short": "Miyagi Prefectural Office",
+   "area": "Kotodai",
+   "near": "About 3 min walk from exit North 2 of Kotodai-Koen subway station",
+   "desc": "The 18th floor of the prefectural government's administration building, with a view over central Sendai. The same floor has an exhibition room on prefectural affairs and the recovery from the Great East Japan Earthquake (weekdays 9:30–16:00), and a restaurant anyone can use.",
+   "floor": "18th floor of the administration building",
+   "hours": "Weekdays 8:30–17:15",
+   "closed": "Closed weekends, holidays and Dec 29 to Jan 3",
+   "station": "From Sendai Station take the Namboku subway line about 4 min to Kotodai-Koen Station, then walk about 3 min from exit North 2; or take a bus about 5 min to Kencho Shiyakusho-mae (県庁市役所前) and walk about 3 min; or walk about 20 min from the west exit of Sendai Station. Go up to the 18th floor of the administration building",
+   "cond": "The observation hall and the prefectural information exhibition room are free to visit. The observation hall's own hours aren't published, so the table uses the office's opening hours, 8:30–17:15 (one source says until 17:45)",
+   "nearby": {
+    "勾當台公園": [
+     "Kotodai Park (勾当台公園)",
+     "right next to the prefectural office"
+    ]
+   },
+   "_zh": {
+    "name": "宮城縣廳 18 樓展望大廳（宮城県庁 展望ホール）",
+    "short": "宮城縣廳",
+    "area": "勾當台",
+    "near": "地下鐵勾當台公園站北 2 出口走約 3 分",
+    "desc": "縣廳行政廳舍 18 樓，可以一覽仙台市區。同一層有介紹縣政與東日本大震災復興的展示室（平日 9:30～16:00），還有一般人也能用的餐廳。",
+    "floor": "行政廳舍 18 樓",
+    "hours": "平日 8:30～17:15",
+    "closed": "週六日、假日與 12/29～1/3 不開",
+    "station": "仙台站搭地下鐵南北線約 4 分到勾當台公園站，北 2 出口走約 3 分；或搭巴士約 5 分在「県庁市役所前」下車走約 3 分；從仙台站西口走約 20 分。到行政廳舍 18 樓",
+    "cond": "展望大廳和縣政廣報展示室可以自由參觀、免費。展望大廳自己的時間沒有公布，表上用縣廳開廳時間 8:30～17:15（也有資料寫到 17:45）",
+    "nearby": [
+     "勾當台公園"
+    ]
+   }
+  },
+  "sendaijo": {
+   "_of": "886b7c56",
+   "name": "Sendai Castle ruins (青葉城址)",
+   "short": "Sendai Castle ruins",
+   "area": "Aobayama",
+   "near": "Right at the Sendai-jo Ato (仙台城跡) stop of the Loople sightseeing bus",
+   "desc": "The site of Date Masamune's castle, about 130 m above sea level. From in front of the statue of Masamune on horseback you look down over central Sendai, and from around the main enclosure (honmaru) you can see the city and the Pacific. The stone walls and the statue are lit from sunset to 23:00, so it's a place to see the night view of Sendai, a city of a million people.",
+   "floor": "The main enclosure (honmaru) site, about 130 m above sea level",
+   "hours": "Open access; stone walls and Date Masamune statue lit from sunset to 23:00",
+   "closed": "None",
+   "station": "From stop 16 at the Sendai Station west exit bus terminal take the Loople Sendai (るーぷる仙台) sightseeing loop bus to Sendai-jo Ato (仙台城跡); it's right there (there are steps from the stop up to the main enclosure). Or take the Tozai subway line to Aobayama Station and change to a city bus for Yagiyama Zoological Park, getting off at Sendai-jo Ato Minami (仙台城跡南). You can also walk up the castle path from Kokusai Center subway station, about 20 min",
+   "cond": "The castle grounds are open access with no ticket; the Aoba Castle Exhibition Hall inside charges separately (adults ¥770)",
+   "nearby": {
+    "仙台城 脇櫓": [
+     "Sendai Castle Wakiyagura turret (仙台城 脇櫓)",
+     "about 15 min walk from the Masamune statue"
+    ],
+    "青葉山公園 仙臺綠彩館": [
+     "Aobayama Park, Sendai Ryokusaikan (青葉山公園 仙臺緑彩館)",
+     "about 20 min walk along the castle path"
+    ],
+    "青葉城資料展示館": [
+     "Aoba Castle Exhibition Hall (青葉城資料展示館)",
+     "inside the castle grounds (November to March 9:00–16:00)"
+    ]
+   },
+   "_zh": {
+    "name": "仙台城跡（青葉城址）",
+    "short": "仙台城跡",
+    "area": "青葉山",
+    "near": "觀光巴士 Loople「仙台城跡」下車就到",
+    "desc": "伊達政宗的居城遺址，標高約 130 公尺。站在政宗騎馬像前可以俯瞰仙台市區，本丸跡一帶看得到市區和太平洋。日落到 23:00 石垣與騎馬像點燈，是看百萬都市仙台夜景的地方。",
+    "floor": "標高約 130 公尺的本丸跡",
+    "hours": "入園自由；石垣與伊達政宗騎馬像點燈：日落～23:00",
+    "closed": "無",
+    "station": "仙台站西口巴士總站 16 號站牌搭觀光循環巴士「るーぷる仙台」，在「仙台城跡」下車就到（巴士站到本丸跡有階梯）；或地下鐵東西線青葉山站轉市營巴士往八木山動物公園，在「仙台城跡南」下車。也可以從地下鐵國際センター站走登城路約 20 分上去",
+    "cond": "城跡範圍入園自由、不用買票；城內的青葉城資料展示館另外收費（大人 770 円）",
+    "nearby": [
+     "仙台城 脇櫓",
+     "青葉山公園 仙臺綠彩館",
+     "青葉城資料展示館"
+    ]
+   }
+  },
+  "atago": {
+   "_of": "8b9660cd",
+   "name": "Atago Shrine viewing platform (愛宕神社)",
+   "short": "Atago Shrine",
+   "area": "Mukaiyama",
+   "near": "About 8 min walk from Atagobashi subway station",
+   "desc": "The shrine has a small viewing platform where you can sit on a bench and look at the night view of Sendai's high-rises; the grounds are lit at night.",
+   "floor": "Not stated",
+   "hours": "Open every day (prayer requests 9:00–17:00)",
+   "closed": "Open every day",
+   "station": "From Sendai Station take the Namboku subway line to Atagobashi Station and walk about 8 min. The car park closes after 18:00",
+   "cond": "A small viewing platform in the shrine grounds; free",
+   "_zh": {
+    "name": "愛宕神社 展望平台",
+    "short": "愛宕神社",
+    "area": "向山",
+    "near": "地下鐵愛宕橋站走約 8 分",
+    "desc": "神社裡有一座小展望平台，可以坐在長椅上看仙台高樓群的夜景，境內晚上有燈。",
+    "floor": "官網沒寫",
+    "hours": "無休（祈禱受理 9:00～17:00）",
+    "closed": "無休",
+    "station": "仙台站搭地下鐵南北線到愛宕橋站，走約 8 分。18:00 以後停車場關閉",
+    "cond": "神社境內的小展望平台，免費"
+   }
+  },
+  "dainenji": {
+   "_of": "5393f6af",
+   "name": "Mt. Dainenji Park (大年寺山公園)",
+   "short": "Mt. Dainenji",
+   "area": "Mogasaki",
+   "near": "About 20 min walk from Atagobashi subway station",
+   "desc": "A park of about 45 hectares around Mt. Dainenji (120 m). From the summit plaza you see central Sendai to the north, and the Sendai Plain and the Pacific to the east.",
+   "floor": "Summit plaza (Mt. Dainenji, 120 m above sea level)",
+   "hours": "Park hours not stated",
+   "closed": "Not stated",
+   "station": "From Sendai Station take the Namboku subway line to Atagobashi Station and walk about 20 min; or from stop 6 at the Sendai Station west exit bus terminal take a city bus for Yasoen (野草園), about 15 min, to Yasoen-mae (野草園前), then walk about 1 min (the Wild Flower Garden is closed Dec 1 to Mar 19, and the official site doesn't say whether the bus runs then)",
+   "cond": "Free; the Date family mausoleum in the park (Mujintobyo, 無尽灯廟) only opens on weekends and holidays from Mar 20 to Nov 30, 9:30–15:30",
+   "nearby": {
+    "仙台市野草園": [
+     "Sendai City Wild Flower Garden (仙台市野草園)",
+     "inside Mt. Dainenji Park (closed Dec 1 to Mar 19)"
+    ]
+   },
+   "_zh": {
+    "name": "大年寺山公園",
+    "short": "大年寺山",
+    "area": "茂ヶ崎",
+    "near": "地下鐵愛宕橋站走約 20 分",
+    "desc": "標高 120 公尺的大年寺山一帶、約 45 公頃的公園，山頂廣場往北看得到仙台市區，往東看得到仙台平野和太平洋。",
+    "floor": "山頂廣場（大年寺山標高 120 公尺）",
+    "hours": "官網沒寫公園開放時間",
+    "closed": "官網沒寫",
+    "station": "仙台站搭地下鐵南北線到愛宕橋站，走約 20 分；或仙台站西口巴士總站 6 號站牌搭往「野草園」的市營巴士約 15 分，在「野草園前」下車走約 1 分（野草園 12/1～3/19 休園，這段期間巴士有沒有開官網沒寫）",
+    "cond": "免費；園內伊達家墓所無盡燈廟只在 3/20～11/30 的週六日與假日 9:30～15:30 開放",
+    "nearby": [
+     "仙台市野草園"
+    ]
+   }
+  },
+  "arahama": {
+   "_of": "ab15537f",
+   "name": "Rooftop of the former Arahama Elementary School, a disaster ruin (震災遺構仙台市立荒浜小学校)",
+   "short": "Arahama Elementary School",
+   "area": "Arahama",
+   "near": "From Arai subway station, about 15 min by city bus to the last stop",
+   "desc": "A school whose building was flooded up to the 2nd floor by the 2011 tsunami, kept as a disaster ruin. From the roof you can see the whole Arahama area and, using the sea and the Teizan Canal as landmarks, compare the scenery before and after the disaster. The 4th floor has exhibits on that day's evacuation and rescue. It's very windy by the sea.",
+   "floor": "Rooftop of the 4-storey school building",
+   "hours": "9:30–16:00",
+   "closed": "Mondays and the 4th Thursday of each month (open if it's a holiday); Dec 29 to Jan 4",
+   "station": "From Sendai Station take the Tozai subway line about 13 min to Arai Station, then a city bus (for 震災遺構仙台市立荒浜小学校前) about 15 min to the last stop",
+   "cond": "Free entry",
+   "nearby": {
+    "震災遺構 荒濱地區住宅基礎": [
+     "Arahama house foundations, a disaster ruin (震災遺構 荒浜地区住宅基礎)",
+     "about 5 min walk from the school"
+    ]
+   },
+   "_zh": {
+    "name": "震災遺構 仙台市立荒濱小學校 屋頂（震災遺構仙台市立荒浜小学校）",
+    "short": "荒濱小學校",
+    "area": "荒濱",
+    "near": "地下鐵荒井站轉市營巴士約 15 分，終點下車",
+    "desc": "2011 年海嘯淹到 2 樓的小學校舍，保留作為震災遺構。屋頂可以看整個荒濱地區，對照海和貞山運河的位置，比較震災前後的風景；4 樓有當天避難與救援經過的展示。海邊風很大。",
+    "floor": "校舍屋頂（4 層樓校舍）",
+    "hours": "9:30～16:00",
+    "closed": "每週一與每月第 4 個週四休（遇假日照開）；12/29～1/4 休",
+    "station": "仙台站搭地下鐵東西線約 13 分到荒井站，轉市營巴士（往「震災遺構仙台市立荒浜小学校前」）約 15 分到終點",
+    "cond": "入館免費",
+    "nearby": [
+     "震災遺構 荒濱地區住宅基礎"
+    ]
+   }
+  },
+  "sendaiport": {
+   "_of": "abe68ada",
+   "name": "NX Sendai Port Park observatory (NX仙台港パーク／仙台港中央公園)",
+   "short": "Sendai Port Park",
+   "area": "Sendai Port",
+   "near": "About 20 min walk from the south exit of JR Nakanosakae Station (Senseki Line)",
+   "desc": "A park looking over the whole of Sendai Port. It has an observatory, and the slope of the hill it stands on is grass, so you can sit and rest while looking at the sea.",
+   "floor": "Not stated",
+   "hours": "7:00–18:00",
+   "closed": "Open every day; until 17:00 from Dec 29 to Jan 3",
+   "station": "From Sendai Station take the JR Senseki Line to Nakanosakae Station, then walk about 20 min from the south exit",
+   "cond": "The park is free (the baseball ground and tennis courts charge)",
+   "_zh": {
+    "name": "NX 仙台港公園 展望台（NX仙台港パーク／仙台港中央公園）",
+    "short": "仙台港公園",
+    "area": "仙台港",
+    "near": "JR 仙石線中野榮站南口走約 20 分",
+    "desc": "可以看整個仙台港的公園，園內有展望台，展望台所在的山丘斜坡是草地，可以一邊看海一邊休息。",
+    "floor": "官網沒寫",
+    "hours": "7:00～18:00",
+    "closed": "無休；12/29～1/3 開到 17:00",
+    "station": "仙台站搭 JR 仙石線到中野榮站，南口走約 20 分",
+    "cond": "公園不收費（棒球場與網球場另外收費）"
+   }
+  },
+  "sdjairport": {
+   "_of": "9d01e526",
+   "name": "Sendai Airport observation deck Smile Terrace (仙台空港 展望デッキ スマイルテラス)",
+   "short": "Sendai Airport",
+   "area": "Natori",
+   "near": "About 2 min walk over the bridge from Sendai Airport Station",
+   "desc": "An outdoor deck on the terminal roof, close to the runway and apron, where you watch planes take off and land with the wind in your face and the sound of the engines. There are three 20x telescopes. There are no toilets on the roof.",
+   "floor": "Terminal roof (RF)",
+   "hours": "6:45–20:00",
+   "closed": "Open every day; may close in bad weather",
+   "station": "From JR Sendai Station take the Sendai Airport Access Line about 20 min to Sendai Airport Station, then walk about 2 min over the connecting bridge to the terminal; the deck is on the roof (RF)",
+   "cond": "Free entry; the 20x telescopes cost ¥100 a go",
+   "_zh": {
+    "name": "仙台機場 展望台 Smile Terrace（仙台空港 展望デッキ スマイルテラス）",
+    "short": "仙台機場",
+    "area": "名取",
+    "near": "仙台機場站走連絡橋約 2 分",
+    "desc": "航廈屋頂的戶外展望台，可以近看跑道和停機坪、飛機起降，吹得到風、聽得到引擎聲。有 3 台 20 倍望遠鏡。屋頂沒有廁所。",
+    "floor": "航廈屋頂（RF）",
+    "hours": "6:45～20:00",
+    "closed": "無休；天候不好時可能關閉",
+    "station": "JR 仙台站搭仙台空港 Access 線約 20 分到仙台空港站，走連絡橋約 2 分到航廈，展望台在屋頂（RF）",
+    "cond": "入場免費；20 倍望遠鏡每次 100 円"
+   }
+  },
+  "shintomiyama": {
+   "_of": "8f7e6688",
+   "name": "Shintomiyama observatory (新富山展望台)",
+   "short": "Shintomiyama",
+   "area": "Matsushima-Kaigan",
+   "near": "7 min walk from JR Matsushima Station, 15 min from Matsushima-Kaigan Station",
+   "desc": "An observatory north of Zuiganji temple, looking straight out over the whole of Matsushima Bay, with Fukuurajima island right in front and the town of Matsushima in view. The view changes the higher you climb.",
+   "floor": "Summit observatory",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Sendai Station take the JR Senseki Line about 42 min to Matsushima-Kaigan Station and walk about 15 min; or take the JR Tohoku Main Line to Matsushima Station and walk about 7 min",
+   "cond": "A summit observatory; the official site gives neither hours nor prices",
+   "nearby": {
+    "瑞巌寺": [
+     "Zuiganji temple (瑞巌寺)",
+     "the observatory is just north of Zuiganji"
+    ]
+   },
+   "_zh": {
+    "name": "新富山 展望台",
+    "short": "新富山",
+    "area": "松島海岸",
+    "near": "JR 松島站走 7 分、松島海岸站走 15 分",
+    "desc": "瑞巌寺北側的展望台，可以從正面看整個松島灣，福浦島就在正前方，也看得到松島市街。越往上走景色越不一樣。",
+    "floor": "山頂展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "仙台站搭 JR 仙石線約 42 分到松島海岸站走約 15 分；或搭 JR 東北本線到松島站走約 7 分",
+    "cond": "山頂的展望台，官網沒寫開放時間與收費",
+    "nearby": [
+     "瑞巌寺"
+    ]
+   }
+  },
+  "ogitani": {
+   "_of": "ff82ccd8",
+   "name": "Ogitani, one of Matsushima's four great views (松島四大観 幽観 扇谷)",
+   "short": "Ogitani",
+   "area": "Matsushima-Kaigan",
+   "near": "25 min walk from JR Matsushima-Kaigan Station to the trailhead, then 3 min up steps",
+   "desc": "High ground behind Mt. Sokanzan. From the top, the inlets of Matsushima Bay spread out like a fan, which gives it its name (ogi means fan), and you see the whole of Matsushima. The remains of a feudal lord's teahouse are at the top, and the autumn leaves are beautiful.",
+   "floor": "Summit",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Sendai Station take the JR Senseki Line about 42 min to Matsushima-Kaigan Station, walk about 25 min to the trailhead, then climb steps for about 3 min to the top; by car it's about 5 min to the trailhead",
+   "cond": "A summit viewpoint; the official site gives neither hours nor prices",
+   "nearby": {
+    "雙觀山": [
+     "Mt. Sokanzan (双観山)",
+     "Ogitani is right behind Sokanzan"
+    ]
+   },
+   "_zh": {
+    "name": "松島四大觀 幽觀 扇谷",
+    "short": "扇谷",
+    "area": "松島海岸",
+    "near": "JR 松島海岸站走 25 分到登山口，再爬階梯 3 分",
+    "desc": "雙觀山後面的高地，從山頂看松島灣的入江像扇子一樣展開，所以叫扇谷，看得到松島全景。山頂有藩主茶亭遺跡，秋天楓葉很漂亮。",
+    "floor": "山頂",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "仙台站搭 JR 仙石線約 42 分到松島海岸站，走約 25 分到登山口，再爬階梯約 3 分到山頂；開車到登山口約 5 分",
+    "cond": "山頂展望處，官網沒寫開放時間與收費",
+    "nearby": [
+     "雙觀山"
+    ]
+   }
+  },
+  "saigyo": {
+   "_of": "1b8d5472",
+   "name": "Saigyo Modoshi no Matsu Park (西行戻しの松公園)",
+   "short": "Saigyo Modoshi no Matsu",
+   "area": "Matsushima-Kaigan",
+   "near": "About 21 min walk from JR Matsushima-Kaigan Station",
+   "desc": "Legend says this is where the poet-monk Saigyo lost a battle of wits with a boy and gave up going on to Matsushima. The park's observatory looks over Matsushima Bay and is one of the best places to see the whole bay; sunrise is especially beautiful. About 260 cherry trees bloom here in spring.",
+   "floor": "Park observatory",
+   "hours": "Always open",
+   "closed": "Open every day",
+   "station": "From Sendai Station take the JR Senseki Line about 42 min to Matsushima-Kaigan Station, then walk about 21 min or take a taxi, about 5 min. The Matsushima Panorama Line town road, for drivers, is closed in winter",
+   "cond": "Free, always open, every day",
+   "_zh": {
+    "name": "西行戻之松公園（西行戻しの松公園）",
+    "short": "西行戻之松",
+    "area": "松島海岸",
+    "near": "JR 松島海岸站走約 21 分",
+    "desc": "相傳西行法師在這裡和童子問答輸了、放棄去松島的地方。公園展望台可以一覽松島灣，這裡是看松島灣全景最好的地方之一，日出特別漂亮；春天有約 260 棵櫻花。",
+    "floor": "公園展望台",
+    "hours": "隨時開放",
+    "closed": "無休",
+    "station": "仙台站搭 JR 仙石線約 42 分到松島海岸站，走約 21 分或搭計程車約 5 分。開車走的町道松島 Panorama 線冬天封閉",
+    "cond": "免費、隨時開放、無休"
+   }
+  },
+  "tomiyama": {
+   "_of": "92e9f740",
+   "name": "Tomiyama, one of Matsushima's four great views (松島四大観 麗観 富山)",
+   "short": "Tomiyama",
+   "area": "Tetaru",
+   "near": "About 45 min walk from JR Rikuzen-Tomiyama Station (Senseki Line)",
+   "desc": "The summit is surrounded by tall cedars, pines and firs. Daigyoji temple at the top holds the Tomiyama Kannon, one of the three Kannon of Oshu, and from the temple garden you can look out quietly over Matsushima to the east, south and west. Emperor Meiji came up here in 1876.",
+   "floor": "Garden of Daigyoji temple at the summit",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Sendai Station take the JR Senseki Line to Rikuzen-Tomiyama Station and walk about 45 min. By car, the summit car park holds about 5 cars, and it's 16 min up steps from there to the top; the road to the Tomiyama Kannon is narrow and large buses can't get through",
+   "cond": "The garden of Daigyoji temple at the summit; the official site gives neither hours nor prices",
+   "nearby": {
+    "大仰寺 富山觀音": [
+     "Tomiyama Kannon at Daigyoji temple (大仰寺 富山観音)",
+     "at the summit"
+    ]
+   },
+   "_zh": {
+    "name": "松島四大觀 麗觀 富山",
+    "short": "富山",
+    "area": "手樽",
+    "near": "JR 仙石線陸前富山站走約 45 分",
+    "desc": "山頂被杉、松、樅的大樹包圍，山頂的大仰寺有奧州三觀音之一的富山觀音，從寺的庭園可以靜靜眺望松島，東、南、西三面都看得到。明治 9 年明治天皇也上來過。",
+    "floor": "山頂大仰寺庭園",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "仙台站搭 JR 仙石線到陸前富山站，走約 45 分。開車的話山頂停車場約 5 台，從停車場走階梯 16 分到山頂；往富山觀音的路窄，大型巴士進不去",
+    "cond": "山頂大仰寺的庭園，官網沒寫開放時間與收費",
+    "nearby": [
+     "大仰寺 富山觀音"
+    ]
+   }
+  },
+  "tamonzan": {
+   "_of": "4c6e7a76",
+   "name": "Tamonzan, one of Matsushima's four great views (多聞山展望広場公園・毘沙門堂)",
+   "short": "Tamonzan",
+   "area": "Shichigahama",
+   "near": "About 15 min walk from the Shimizu Iriguchi (清水入口) town bus stop",
+   "desc": "From a cliff at Daigasaki, the northern tip of Shichigahama, you see Pacific waves with the islands of Matsushima Bay (Mahanashijima, Jizoshima) behind them, and ships big and small going in and out of Shiogama port. From the park car park, follow the signs to the Bishamondo hall; the view is from behind the hall.",
+   "floor": "Behind the Bishamondo hall",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Sendai Station take the JR Senseki Line about 28 min to Hon-Shiogama Station; from the Hon-Shiogama Eki bus stop take the Shichigahama town bus Gururinko (ぐるりんこ) about 43 min to Shimizu Iriguchi (清水入口), then walk about 15 min. You can also walk about 10 min from JR Geba Station to the Geba (下馬) bus stop and board there. About 20 min by taxi from JR Tagajo Station",
+   "cond": "Viewpoint in the park, behind the Bishamondo hall; the official site gives neither hours nor prices",
+   "nearby": {
+    "毘沙門堂": [
+     "Bishamondo hall (毘沙門堂)",
+     "follow the signs from the park car park; the view is from behind the hall"
+    ]
+   },
+   "_zh": {
+    "name": "松島四大觀 偉觀 多聞山（多聞山展望広場公園・毘沙門堂）",
+    "short": "多聞山",
+    "area": "七濱",
+    "near": "町民巴士「清水入口」下車走約 15 分",
+    "desc": "七濱町北端代ヶ崎的斷崖上，看得到太平洋的浪，背景是松島灣的島嶼（馬放島、地藏島），也看得到進出鹽釜港的大小船隻。從公園停車場照指標走到毘沙門堂，從堂的後面看景。",
+    "floor": "毘沙門堂後方",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "仙台站搭 JR 仙石線約 28 分到本鹽釜站，在本塩釜駅巴士站搭七濱町民巴士「ぐるりんこ」約 43 分到「清水入口」，走約 15 分；也可以從 JR 下馬站走約 10 分到「下馬」巴士站上車。從 JR 多賀城站搭計程車約 20 分",
+    "cond": "公園與毘沙門堂後方的展望處，官網沒寫開放時間與收費",
+    "nearby": [
+     "毘沙門堂"
+    ]
+   }
+  },
+  "shiogama": {
+   "_of": "be4b2bbb",
+   "name": "Shiogama Shrine grounds (志波彦神社・鹽竈神社)",
+   "short": "Shiogama Shrine",
+   "area": "Hon-Shiogama",
+   "near": "About 15 min walk from JR Hon-Shiogama Station (Senseki Line)",
+   "desc": "Built on Ichimoriyama, a small hill by Shiogama Bay. From the grounds you can see the Oshika Peninsula and Kinkasan in the distance and the islands of Matsushima nearer in.",
+   "floor": "Shrine grounds on Ichimoriyama",
+   "hours": "5:00–17:00",
+   "closed": "None; hours for Jan 1 to 3 are announced separately",
+   "station": "From Sendai Station take the JR Senseki Line about 28 min to Hon-Shiogama Station and walk about 15 min (about 3 min by taxi); or take the JR Tohoku Main Line to Shiogama Station and walk about 25 min",
+   "cond": "Shrine grounds; the hours are when Shiogama Shrine's gates open and close, and the grounds outside the gates can be visited while they're shut. The Shiogama Shrine Museum in the grounds charges separately",
+   "nearby": {
+    "鹽竈神社博物館": [
+     "Shiogama Shrine Museum (鹽竈神社博物館)",
+     "in the shrine grounds (9:00–16:00, closed Thursdays)"
+    ],
+    "志波彦神社": [
+     "Shiwahiko Shrine (志波彦神社)",
+     "also on Ichimoriyama, with Shiogama Shrine"
+    ]
+   },
+   "_zh": {
+    "name": "鹽竈神社 境內（志波彦神社・鹽竈神社）",
+    "short": "鹽竈神社",
+    "area": "本鹽釜",
+    "near": "JR 仙石線本鹽釜站走約 15 分",
+    "desc": "蓋在鹽釜灣邊的小山丘「一森山」上，境內遠可以看到牡鹿半島、金華山，近可以看到松島的島嶼。",
+    "floor": "一森山上的境內",
+    "hours": "5:00～17:00",
+    "closed": "無；1/1～1/3 的時間另行公告",
+    "station": "仙台站搭 JR 仙石線約 28 分到本鹽釜站，走約 15 分（計程車約 3 分）；或搭 JR 東北本線到鹽釜站走約 25 分",
+    "cond": "神社境內，時間是鹽竈神社的開門、關門時間；關門時門外的境內也可以參拜。境內的鹽竈神社博物館另外收費",
+    "nearby": [
+     "鹽竈神社博物館",
+     "志波彦神社"
+    ]
+   }
+  },
+  "hiyoriyama": {
+   "_of": "2c24288e",
+   "name": "Hiyoriyama Park, Ishinomaki (日和山公園)",
+   "short": "Hiyoriyama",
+   "area": "Hiyorigaoka",
+   "near": "About 25 min walk from JR Ishinomaki Station",
+   "desc": "A hill by the mouth of the old Kitakami River, looking over Ishinomaki with the Pacific beyond the river mouth; on clear days you can see the Oshika Peninsula and, in the distance, Matsushima. The park looks down on the Kadonowaki and Minamihama districts, and next to the viewpoint there are photos from before the 2011 earthquake to compare with. Matsuo Basho came here too.",
+   "floor": "Top of Hiyoriyama (a small hill)",
+   "hours": "Always open",
+   "closed": "Open every day",
+   "station": "From Sendai Station take the JR Senseki Line or the Senseki-Tohoku Line to Ishinomaki Station and walk about 25 min",
+   "cond": "Free, always open, every day",
+   "nearby": {
+    "鹿島御兒神社": [
+     "Kashima Miko Shrine (鹿島御児神社)",
+     "right at the park entrance"
+    ]
+   },
+   "_zh": {
+    "name": "日和山公園（石卷）",
+    "short": "日和山",
+    "area": "日和が丘",
+    "near": "JR 石卷站走約 25 分",
+    "desc": "舊北上川河口的丘陵，可以一覽石卷市區，河口外是太平洋，天氣好時看得到牡鹿半島和遠方的松島。公園俯瞰門脇、南濱地區，展望點旁有震災前的照片可以對照，松尾芭蕉也來過。",
+    "floor": "日和山山頂（小山丘）",
+    "hours": "隨時開放",
+    "closed": "無休",
+    "station": "仙台站搭 JR 仙石線或仙石東北 Line 到石卷站，走約 25 分",
+    "cond": "免費、隨時開放、無休",
+    "nearby": [
+     "鹿島御兒神社"
+    ]
+   }
+  },
+  "kajo": {
+   "_of": "729b44fc",
+   "name": "Kajo Central 24th-floor observation lobby (霞城セントラル)",
+   "short": "Kajo Central 24th floor",
+   "area": "Yamagata Station west exit",
+   "near": "About 5 min walk from JR Yamagata Station",
+   "desc": "The top floor of the high-rise next to the west exit of Yamagata Station, looking over Yamagata city and farmland ringed by the Zao and Asahi mountain ranges.",
+   "floor": "24th floor (top floor)",
+   "hours": "7:00–23:00",
+   "closed": "No closing days stated",
+   "station": "Connected to the west exit of JR Yamagata Station by a 2nd-floor walkway, about 5 min on foot",
+   "cond": "Free; there's a Chinese restaurant on the same floor (closed Mondays)",
+   "_zh": {
+    "name": "霞城 Central 24 樓展望大廳（霞城セントラル）",
+    "short": "霞城 Central 24 樓",
+    "area": "山形站西口",
+    "near": "JR 山形站走約 5 分",
+    "desc": "山形站西口旁的高樓最上層，可以看山形市區，以及被藏王連峰、朝日連峰連綿的山圍住的田園風景。",
+    "floor": "24 樓（最上層）",
+    "hours": "7:00～23:00",
+    "closed": "官網沒寫休日",
+    "station": "JR 山形站西口經 2 樓連絡通道直通，走約 5 分",
+    "cond": "免費；同層有中華餐廳紅花樓（週一休）"
+   }
+  },
+  "westin": {
+   "_of": "32567998",
+   "name": "The Westin Sendai 26th-floor Horizon lounge (ザ・ウェスティン仙台 ホライゾン)",
+   "short": "Westin Sendai 26th floor",
+   "area": "Ichibancho",
+   "near": "About 6 min walk from the subway's Sendai Station",
+   "desc": "The Westin's 26th-floor lounge in Sendai Trust Tower, where you can have a drink and watch the city change through the day; Symphony, the restaurant on the same floor, sits about 100 m above the ground, looking over Sendai's night view.",
+   "floor": "26th floor (about 100 m above the ground, in Sendai Trust Tower)",
+   "hours": "14:00–23:00 (last order 22:00)",
+   "closed": "No regular closing day",
+   "station": "About 6 min walk from exit South 2 of the subway's Sendai Station; about 9 min from the west exit of JR Sendai Station",
+   "cond": "You don't need to be staying at the hotel. Coffee ¥1,300 (tax and service included); the same floor also has the restaurant Symphony, and there's a Japanese restaurant, Ichibuan (一舞庵), on the 37th floor",
+   "_zh": {
+    "name": "威斯汀飯店仙台 26 樓 Horizon（ザ・ウェスティン仙台 ホライゾン）",
+    "short": "威斯汀仙台 26 樓",
+    "area": "一番町",
+    "near": "地下鐵仙台站走約 6 分",
+    "desc": "仙台 Trust Tower 裡威斯汀飯店的 26 樓酒廊，可以邊喝飲料邊看隨時間變化的仙台街景；同層餐廳 Symphony 是一覽仙台夜景、地上約 100 公尺的位置。",
+    "floor": "26 樓（地上約 100 公尺，仙台 Trust Tower 內）",
+    "hours": "14:00～23:00（最後點餐 22:00）",
+    "closed": "沒有定休日",
+    "station": "地下鐵仙台站南 2 出口走約 6 分；JR 仙台站西口走約 9 分",
+    "cond": "不用住宿。咖啡 1,300 円（含稅與服務費）；同層另有餐廳 Symphony，37 樓有日本料理一舞庵"
+   }
+  }
+ },
+ "pages": {
+  "/sendai/observation-decks/": {
+   "_of": "37d28a25",
+   "title": "Sendai Observation Decks: Hours, Prices and Closing Days for {n} Decks, plus Matsushima, Yamadera and Zao (Pick a Date)",
+   "desc": "Observation decks and viewpoints in and around Sendai: opening hours, adult prices, nearest stations and closing days for AER, SS30, the Sendai Castle ruins, Sendai Daikannon, Matsushima, Yamadera and the Zao Ropeway. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Sendai observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "Places in central Sendai (plus Sendai Airport) where you can go up for a view: Sendai Daikannon and the Yagiyama Benyland Ferris wheel need a ticket; the 31st floor of AER, the 30th floor of SS30, the 18th floor of the Miyagi Prefectural Office, the Sendai Castle ruins, Atago Shrine, Mt. Dainenji, the roof of the former Arahama Elementary School, Sendai Port Park and the Sendai Airport observation deck don't; and at the Westin's 26th-floor lounge you order something to go up. Then there are the places you can reach on a day trip by train: Shintomiyama, Ogitani, Saigyo Modoshi no Matsu, Tomiyama and the Matsushima Rikyu rooftop in Matsushima; Tamonzan in Shichigahama, Shiogama Shrine and Hiyoriyama in Ishinomaki; and in Yamagata, the Godaido at Yamadera, the Zao Ropeway (rime ice) and the 24th floor of Kajo Central next to Yamagata Station. That makes {n} in all. The observation lobby in Sendai City Hall's new building isn't planned to open until fiscal 2028, so it isn't listed."
+   ],
+   "picks": [
+    "<b>Free</b>: the 31st floor of AER (10:00–20:00) and the 30th floor of SS30 (7:00–21:00), both next to Sendai Station, are free; both close on Jan 1. The 18th floor of the Miyagi Prefectural Office only opens on weekdays.",
+    "<b>At night</b>: SS30 is open until 21:00 and AER until 20:00; the Sendai Castle ruins are open access, and the stone walls and the statue of Date Masamune on horseback are lit until 23:00.",
+    "<b>Matsushima views</b>: Shintomiyama is closest to JR Matsushima Station (about 7 min on foot), with Fukuurajima island right in front. Ogitani, Tomiyama and Tamonzan are the three of Matsushima's four great views you can reach by public transport (Otakamori is car-only); all of them need a walk uphill or a bus change.",
+    {
+     "text": "<b>Rime ice</b>: the Zao Ropeway costs ¥4,400 return for adults (the light-up poster says ¥4,600); the rime ice is lit up 17:00–21:00 on {count:zao:樹冰點燈} evenings from {first:zao:樹冰點燈}.",
+     "alt": "<b>Rime ice</b>: the Zao Ropeway costs ¥4,400 return for adults (the light-up poster says ¥4,600); the official site hasn't announced the light-up dates yet."
+    },
+    {
+     "dated": [
+      [
+       "2027-03-05",
+       "Yagiyama Benyland is mostly closed on weekdays from Nov 24 (open on weekends), closed Dec 21 to Jan 1, and closed for winter Jan 12 to Mar 5"
+      ],
+      [
+       "2027-03-31",
+       "At Yamadera, from December to March visiting ends at 15:00 and the gates close at 16:00, earlier in bad winter weather"
+      ]
+     ],
+     "lead": "<b>Winter notes</b>: ",
+     "join": ". ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Are there free observation decks in Sendai?",
+     "The official sites or tourism associations say these are free: {names_free}. The Sendai Castle ruins are open access with no ticket. For Shintomiyama, Ogitani, Tomiyama and Tamonzan in Matsushima, the official sites say neither that they charge nor that they're free."
+    ],
+    [
+     "Which observation deck in Sendai stays open latest?",
+     "The 30th floor of SS30 until 21:00 and the 31st floor of AER until 20:00, both free; the Sendai Airport observation deck is also open until 20:00. The Sendai Castle ruins are open access and lit until 23:00."
+    ],
+    [
+     "Is Yagiyama Benyland open in winter?",
+     "From Nov 24 it's mostly closed on weekdays and open on weekends; it's closed Dec 21 to Jan 1, open Jan 2 to 3 and Jan 9 to 11, and closed for winter Jan 12 to Mar 5. You need an entry ticket first (adults ¥1,200), and the Ferris wheel is another ¥400."
+    ],
+    {
+     "q": "When is the Zao rime ice lit up?",
+     "a": "On set evenings between Dec 26 and Feb 23, {count:zao:樹冰點燈} evenings in all, 17:00–21:00 (last ride up in the evening 19:45). From Sendai, first go to Yamagata Station, then take a bus about 40 min to Zao Onsen.",
+     "alt": "The official site hasn't announced the dates yet. From Sendai, first go to Yamagata Station, then take a bus about 40 min to Zao Onsen."
+    },
+    [
+     "What time does Yamadera close in winter?",
+     "From December to March, visiting hours are 8:30–15:00 and the gates close at 16:00, earlier in bad winter weather; entry is ¥500, cash only. From the trailhead it's about 1 hour up the stone steps to the Okunoin; the Godaido is on the way."
+    ]
+   ],
+   "related": [
+    [
+     "/japan-zao-juhyo/",
+     "❄️ Getting to the Zao rime ice",
+     "Ropeway fares, snow cat tours, buses from Sendai"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Tokyo, Sendai, Nagoya, Kansai, Kyushu, Hokkaido"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "For night views"
+    ],
+    [
+     "/kanto/observation-decks/",
+     "🗼 Greater Tokyo observation decks",
+     "Yokohama, Chiba, Enoshima"
+    ]
+   ],
+   "_zh": {
+    "lede": "仙台市區（加上仙台機場）能上去看景的 12 個地方：仙台大觀音、八木山 Beny Land 摩天輪要買票，AER 31 樓、SS30 30 樓、宮城縣廳 18 樓、仙台城跡、愛宕神社、大年寺山、荒濱小學校屋頂、仙台港公園、仙台機場展望台不用門票，威斯汀飯店 26 樓酒廊要在店裡消費。再加上電車一日遊到得了的近郊 11 處：松島的新富山、扇谷、西行戻之松、富山與松島離宮屋頂，七濱的多聞山、鹽竈神社、石卷日和山，山形的山寺五大堂、藏王纜車（樹冰）與山形站旁的霞城 Central 24 樓。仙台市役所新廳舍的展望大廳預定 2028 年度才啟用，所以沒列。",
+    "picks": [
+     "<b>不想花錢</b>：仙台站旁的 AER 31 樓（10:00～20:00）、SS30 30 樓（7:00～21:00）都免費，1/1 休；宮城縣廳 18 樓只開平日。",
+     "<b>晚上去</b>：SS30 開到 21:00、AER 到 20:00；仙台城跡入園自由，石垣與伊達政宗騎馬像點燈到 23:00。",
+     "<b>看松島</b>：新富山離 JR 松島站最近（走約 7 分），福浦島就在正前方；扇谷、富山、多聞山是松島四大觀裡大眾運輸到得了的三處（大高森只能開車），都要走一段山路或轉巴士。",
+     "<b>看樹冰</b>：藏王纜車往返大人 4,400 円（點燈海報寫 4,600 円），12/26（六）起的 31 個晚上有樹冰點燈 17:00～21:00。",
+     "<b>冬天要注意</b>：八木山 Beny Land 11/24 起平日多半休園（週末有開），12/21～1/1 休、1/12～3/5 冬季休園；山寺 12～3 月參拜到 15:00、16:00 關門，冬天會因天候提早。"
+    ],
+    "faq": [
+     [
+      "仙台有免費的觀景台嗎？",
+      "官網或觀光協會寫明免費的有：AER 31 樓、SS30、宮城縣廳、愛宕神社、大年寺山、荒濱小學校、仙台港公園、仙台機場、西行戻之松、日和山、霞城 Central 24 樓。仙台城跡入園自由、不用買票；松島的新富山、扇谷、富山、多聞山官網沒寫收費也沒寫免費。"
+     ],
+     [
+      "仙台哪個觀景台開最晚？",
+      "SS30 30 樓到 21:00、AER 31 樓到 20:00，兩處都免費；仙台機場展望台也到 20:00。仙台城跡入園自由，點燈到 23:00。"
+     ],
+     [
+      "八木山 Beny Land 冬天有開嗎？",
+      "11/24 起平日多半休園、週末有開；12/21～1/1 休，1/2～1/3、1/9～1/11 有開，1/12～3/5 冬季休園。摩天輪要先買入園券（大人 1,200 円），摩天輪另外 400 円。"
+     ],
+     [
+      "藏王樹冰點燈是哪幾天？",
+      "12/26～2/23 之間的指定日，共 31 個晚上，17:00～21:00（晚上最後上行 19:45）。從仙台要先到山形站，再搭巴士約 40 分到藏王溫泉。"
+     ],
+     [
+      "山寺冬天幾點關？",
+      "12～3 月參拜時間 8:30～15:00、16:00 關門，冬天會因天候提早；入山 500 円只收現金。從登山口爬石階到奧之院單程約 1 小時，五大堂在途中。"
+     ]
+    ],
+    "related": [
+     [
+      "/japan-zao-juhyo/",
+      "❄️ 藏王樹冰怎麼去",
+      "纜車票價、雪怪車、仙台出發的巴士"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "東京、仙台、名古屋、關西、九州、北海道"
+     ],
+     [
+      "/japan-night-observation-decks/",
+      "🌃 晚上開到 21 點以後的觀景台",
+      "看夜景用"
+     ],
+     [
+      "/kanto/observation-decks/",
+      "🗼 首都圈觀景台",
+      "橫濱、千葉、江之島"
+     ]
+    ]
+   }
+  }
+ }
+}

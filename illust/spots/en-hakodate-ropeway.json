@@ -1,0 +1,68 @@
+{
+ "page": "/en/hakodate/ropeway/",
+ "dir": "hakodate-ropeway",
+ "_說明": "英文版函館山纜車頁的插圖牆，圖與中文版共用，說明文字是 hakodate-ropeway.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Getting up the mountain in winter",
+   "h2": "What you'll see on Mt. Hakodate",
+   "intro": "Walk from Jujigai to the ropeway's base station and ride up to the summit, where the night-view spots and the restaurant are.",
+   "gallery": [
+    [
+     "gondola",
+     "Each car holds 125 people and takes about 3 minutes to reach the 334 m summit"
+    ],
+    [
+     "yakei",
+     "The official site says the night view appears about 30 minutes after sunset, which is also when the summit is most crowded"
+    ],
+    [
+     "isaribi",
+     "Isaribi Park is to the left as you leave the ropeway; the official site recommends it as a less crowded spot for the night view"
+    ],
+    [
+     "genova",
+     "Restaurant Genova is on the 2nd floor at the top; window seats can only be reserved with a set course"
+    ],
+    [
+     "road",
+     "The mountain road is closed from Nov 9 to Apr 12 the next year; no vehicles can go up, so the ropeway is the only way"
+    ],
+    [
+     "jujigai",
+     "Take the tram to Jujigai, then walk up the Nanbuzaka slope for 7 to 8 minutes to the ropeway station"
+    ]
+   ]
+  },
+  {
+   "end_of": "Hours and fares",
+   "remind": [
+    [
+     "r-advance",
+     "Advance tickets aren't faster",
+     "The official online advance tickets aren't discounted, don't give priority boarding and have no separate queue."
+    ]
+   ]
+  },
+  {
+   "end_of": "When to go up for the night view",
+   "remind": [
+    [
+     "r-queue",
+     "When busy, the queue down can take over an hour",
+     "When it's busy you queue 30 minutes or more to go up and an hour or more to come down; the official advice is to go up an hour after the night view appears."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting up the mountain in winter",
+   "remind": [
+    [
+     "r-bus",
+     "The last winter shuttle bus down leaves at 19:35",
+     "In winter the last ropeway shuttle bus back leaves at 19:35, much earlier than the last car down; if you stay later, walk to Jujigai and take the tram."
+    ]
+   ]
+  }
+ ]
+}

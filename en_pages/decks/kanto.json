@@ -1,0 +1,1155 @@
+{
+ "_說明": "首都圈（kanto-decks.json）的英文：/kanto/observation-decks/ 區域頁與 /yokohama/observation-decks/。東京 28 筆在 tokyo.json（只進總表）。",
+ "_of": "b6f4e621",
+ "zh_json": "kanto-decks.json",
+ "region": "首都圈",
+ "places": {
+  "橫濱": "Yokohama",
+  "藤澤": "Fujisawa",
+  "千葉": "Chiba",
+  "富津": "Futtsu",
+  "長瀞": "Nagatoro",
+  "伊勢原": "Isehara",
+  "銚子": "Choshi",
+  "橫須賀": "Yokosuka",
+  "小田原": "Odawara",
+  "川崎": "Kawasaki",
+  "平塚": "Hiratsuka",
+  "市川": "Ichikawa",
+  "成田": "Narita",
+  "浦和": "Urawa",
+  "東京": "Tokyo",
+  "神奈川": "Kanagawa"
+ },
+ "cells": {
+  "10:00～17:00（最終入館 16:30）": "10:00–17:00 (last entry 16:30)",
+  "10:00～22:00（煙火日，展望票只在 1 樓售票機現場賣）": "10:00–22:00 (fireworks day: observation tickets sold only at the 1st-floor ticket machines on site)",
+  "10:00～24:00（lounge、酒吧、餐廳時段不同）": "10:00–24:00 (lounge, bar and restaurant hours differ)",
+  "10:00～24:00（lounge、酒吧、餐廳時段不同；年末年始以官網為準）": "10:00–24:00 (lounge, bar and restaurant hours differ; New Year: check the official site)",
+  "24 小時（園內的法國山夜間關閉）": "24 hours (the park's French Hill area closes at night)",
+  "5:00～9:00 初日出特別營業（要先買特別票，最終入館 8:30）；官網寫之後照常開放、要付入館費，沒寫開到幾點": "5:00–9:00 first-sunrise opening (special ticket needed in advance, last entry 8:30); the official site says it then opens as usual with the regular admission fee, but doesn't say until when",
+  "6:00～8:00 初日出特別營業（只賣網路票，7:00 截止入場，8:00 先關門），10:00～22:00 照常營業": "6:00–8:00 first-sunrise opening (online tickets only, last entry 7:00, closes at 8:00), then usual hours 10:00–22:00",
+  "8:30～12:00、13:00～16:00（12:00～13:00 午休）": "8:30–12:00 and 13:00–16:00 (closed for lunch 12:00–13:00)",
+  "8:30～20:00（紅葉點燈）": "8:30–20:00 (autumn-leaves light-up)",
+  "9:00～12:00、13:00～16:00（12:00～13:00 午休）": "9:00–12:00 and 13:00–16:00 (closed for lunch 12:00–13:00)",
+  "9:00～19:00（紅葉點燈）": "9:00–19:00 (autumn-leaves light-up)",
+  "9:00～21:00（最終入場 20:30；17:00 以後進苑要另付夜間入苑費）": "9:00–21:00 (last entry 20:30; entering the garden after 17:00 costs an extra evening fee)",
+  "9:00～21:00（最終入館 20:30）": "9:00–21:00 (last entry 20:30)",
+  "9:00～22:00（展望甲板到 21:00）": "9:00–22:00 (observation deck until 21:00)",
+  "9:30～21:30（休息所展望台）；電視塔展望台 10:00～21:00": "9:30–21:30 (rest house observatory); TV tower observatory 10:00–21:00",
+  "官網兩頁寫法不一致": "Two official pages disagree",
+  "官網寫元旦 5:30 起營業（詳情要事先確認）": "The official site says it opens from 5:30 on New Year's Day (check the details beforehand)",
+  "定期檢查停駛": "Suspended for regular inspection",
+  "定期檢查停駛（山上食堂、賣店、廁所也關）": "Suspended for regular inspection (the summit restaurant, shop and toilets also close)",
+  "要消費（16:00 起座位費 800 円）": "Order required (¥800 seat charge from 16:00)",
+  "要消費（17:00 起桌費 550 円）": "Order required (¥550 table charge from 17:00)",
+  "要消費（低消官網沒寫）": "Order required (minimum spend not stated)",
+  "週一休": "Closed Mondays"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These are the rooftop of a cruise terminal, high floors of city halls, observation rooms at port facilities, and observatories in parks and on hilltops. Where the official site clearly says it's free, the price column says Free; where it doesn't say, it says \"Not stated\".",
+ "unverified": {
+  "橫濱地標塔 69 樓 Sky Garden：官網公告大樓大規模修繕，暫停營業，預定 2028 年以後才重新開放（日期未定）；70 樓餐廳 Sirius 預定 2028 年度重開": "Yokohama Landmark Tower 69th-floor Sky Garden: the official site says it is closed during major renovation of the building and plans to reopen in 2028 or later (date not set); the 70th-floor restaurant Sirius plans to reopen in fiscal 2028",
+  "YOKOHAMA AIR CABIN：查證時官網連不上，沒有其他官方頁寫營業時間與票價": "YOKOHAMA AIR CABIN: the official site couldn't be reached when checked, and no other official page gives hours or prices",
+  "JR 橫濱塔 12 樓うみそらデッキ：橫濱站 City 官網有介紹，但開放時間與收費沒寫": "JR Yokohama Tower 12th-floor Umisora Deck: described on the Yokohama Station City site, but with no opening hours or prices",
+  "神奈川縣廳本廳舍屋頂：只在每年 5 月的廳舍公開日開放（2026 年是 5/30、5/31）": "Kanagawa Prefectural Government main building rooftop: open only on the building's open days each May (May 30 and 31 in 2026)",
+  "野毛山公園展望台：橫濱市與綠協會官網都沒寫展望台的開放時間": "Nogeyama Park observatory: neither the City of Yokohama site nor the park association's site gives the observatory's opening hours",
+  "千葉縣廳本廳舍 19 樓展望回廊：官網只寫平日團體見學（要預約）會帶去，沒寫個人能不能自己上去": "Chiba Prefectural Government main building, 19th-floor observation corridor: the official site only says weekday group tours (booking required) visit it, not whether individuals can go up on their own",
+  "埼玉縣廳：縣廳見學頁沒寫有展望設施": "Saitama Prefectural Government: the building tour page doesn't mention any viewing facility",
+  "さいたま新都心合同廳舍：找不到官方頁寫有沒有開放": "Saitama Shintoshin government buildings: no official page found saying whether there's public access",
+  "幕張一帶：沒找到營運方或千葉市官網寫有開放給一般人的展望設施": "Makuhari area: no operator or City of Chiba page found that mentions a viewing facility open to the public",
+  "千葉市役所本廳舍：屋頂庭園只列在團體視察行程，官網沒把它當展望設施": "Chiba City Hall main building: the rooftop garden is listed only as part of group inspection tours; the official site doesn't present it as a viewing facility",
+  "橫濱市役所：3 樓市民休息區看得到港未來，但官網寫高樓層沒有展望空間": "Yokohama City Hall: you can see Minato Mirai from the 3rd-floor public lounge, but the official site says there's no viewing space on the upper floors",
+  "海螢火蟲（海ほたる）5 樓展望甲板：24 小時開放，看得到富士山與晴空塔，但大眾運輸怎麼到這次沒查，先不放": "Umihotaru 5th-floor observation deck: open 24 hours, with views of Mt. Fuji and Skytree, but how to get there by public transport wasn't checked this time, so it isn't listed for now",
+  "古代蓮之里 行田塔（50 公尺）：大人 400 円、9:00～16:30，週一休；車站與巴士這次沒查，先不放": "Kodaihasu no Sato, Gyoda tower (50 m): adults ¥400, 9:00 to 16:30, closed Mondays; stations and buses weren't checked this time, so it isn't listed for now",
+  "東京灣觀音（富津）：500 円、8:00～16:00 受理、週四休，2027/3/31 結束參拜；交通這次沒查，先不放": "Tokyo Bay Kannon (Futtsu): ¥500, admission 8:00 to 16:00, closed Thursdays, visits end on Mar 31, 2027; access wasn't checked this time, so it isn't listed for now",
+  "美之山公園（秩父）：常時開放、免費，但沒有巴士": "Minoyama Park (Chichibu): always open and free, but there's no bus",
+  "富津公園展望塔：開放時間官網沒寫；野島埼燈塔：11/4 起暫停參觀；八景島 Sea Paradise 的塔停駛中": "Futtsu Park observation tower: no opening hours on the official site; Nojimazaki Lighthouse: closed to visitors since Nov 4; the tower ride at Hakkeijima Sea Paradise is out of service",
+  "橫濱洲際 31 樓、橫濱 Sky Building 28～29 樓：是要正式用餐的餐廳，沒收": "InterContinental Yokohama 31st floor and Yokohama Sky Building 28th and 29th floors: these are sit-down restaurants, so they aren't included",
+  "橫濱卡哈拉飯店 14 樓 THE KAHALA Lounge：官網沒寫看得到什麼景色，樓層也不高，先不放": "THE KAHALA Lounge, 14th floor of The Kahala Hotel & Resort Yokohama: the official site doesn't say what you can see, and the floor isn't high, so it isn't listed for now",
+  "Palace Hotel 大宮：官網的餐廳頁沒寫樓層也沒寫景色": "Palace Hotel Omiya: the restaurant pages don't give the floor or the view",
+  "川越、大宮：沒找到官方介紹的展望台或高樓層展望餐廳": "Kawagoe and Omiya: no officially described observation deck or high-floor restaurant with a view found"
+ },
+ "decks": {
+  "marinetower": {
+   "_of": "7ae1c99b",
+   "name": "Yokohama Marine Tower (横浜マリンタワー)",
+   "short": "Yokohama Marine Tower",
+   "area": "Yamashita Park",
+   "near": "About 1 min walk from Motomachi-Chukagai Station exit 4 (Minatomirai Line)",
+   "desc": "The official site says the observation floors, on the 29th and 30th floors, give a 360-degree panorama of Yokohama. There are no toilets on the observation floors, so use the ones on the 1st floor first.",
+   "floor": "Observation floors on the 29th and 30th floors (the first-sunrise event page says about 90 m above the ground)",
+   "hours": "10:00–22:00",
+   "last": "21:30",
+   "closed": "The official FAQ says there are maintenance closing days, announced on the official site, and that it also closes in strong winds and other bad weather. Announced so far: closed Mon, Dec 7, 2026. On Oct 10 the official site announced that only 1 of the 2 elevators to the observation floors is running, so entry may be limited on weekends. On Sat, Nov 21 (the Detective Conan fireworks), tickets were sold only at the 1st-floor ticket machines on site, with no guarantee of seeing the fireworks. The official site says New Year hours will be announced later",
+   "price_detail": "There are day and night tickets. Day tickets (10:00–18:00, last entry 17:30): high school age and up ¥1,000 on weekdays and ¥1,200 on weekends and holidays, elementary and junior high school students ¥500 / ¥600. Night tickets (18:00–22:00, last entry 21:30): ¥1,200 on weekdays and ¥1,400 on weekends and holidays, elementary and junior high school students ¥700 / ¥800. From June to August, day tickets run until 18:55 and night tickets start at 19:00. Each ticket is ¥100 cheaper on the official site (non-refundable). A 1-day re-entry ticket is ¥1,500 (¥1,400 on the official site). Free for preschool children. The official site says prices may differ on certain days such as Golden Week and Obon, and during special openings such as fireworks nights",
+   "book": "The official FAQ says individuals don't need to book; just turn up on the day. Advance tickets on the official site are discounted",
+   "station": "Motomachi-Chukagai Station exit 4 on the Minatomirai Line; the official FAQ says about 1 min on foot. From Yokohama Station, the Minatomirai Line toward Motomachi-Chukagai goes straight there. City buses 8, 26 and 58 also run from Yokohama Station, about 20 min according to the official site (it doesn't say which stop to get off at). From Sakuragicho Station, the Akaikutsu (あかいくつ) sightseeing bus goes there; the official site says to get off at Chukagai",
+   "nearby": {
+    "山下公園": [
+     "Yamashita Park",
+     ""
+    ],
+    "冰川丸": [
+     "Hikawa Maru",
+     ""
+    ],
+    "橫濱中華街": [
+     "Yokohama Chinatown",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "橫濱海洋塔（横浜マリンタワー）",
+    "short": "橫濱海洋塔",
+    "area": "山下公園",
+    "near": "みなとみらい線元町・中華街站 4 號出口走約 1 分",
+    "desc": "官網寫可以 360 度看橫濱的全景展望樓層，在 29～30 樓。展望樓層沒有廁所，要在 1 樓先上。",
+    "floor": "29～30 樓展望樓層（初日出活動頁寫地上約 90 公尺）",
+    "hours": "10:00～22:00",
+    "last": "21:30",
+    "closed": "官網 FAQ 寫有保養休館日，要看官網公告，強風等天候也會暫停。已公布 2026/12/7（一）休館。官網 10/10 公告展望樓層電梯 2 台只開 1 台，週末可能限制入場。11/21（六）名偵探柯南煙火當天只在 1 樓售票機現場賣票，不保證看得到煙火。年末年始營業時間官網寫之後公告",
+    "price_detail": "票分白天與夜間。白天票（10:00～18:00，最終入場 17:30）高中以上平日 1,000 円、週六日與假日 1,200 円，國中小 500／600 円；夜間票（18:00～22:00，最終入場 21:30）平日 1,200 円、週六日與假日 1,400 円，國中小 700／800 円；6～8 月白天票到 18:55、夜間票 19:00 起。官網買票各便宜 100 円（買了不能退）。1 日自由進出券 1,500 円（官網 1,400 円）。未上小學免費。官網寫 GW、盂蘭盆等特定日與花火大會等企劃營業時票價可能不同",
+    "book": "官網 FAQ 寫個人不用預約，當天直接去就能入場；官網預購有折扣",
+    "station": "みなとみらい線元町・中華街站 4 號出口，官網 FAQ 寫走約 1 分；從橫濱站搭みなとみらい線往元町・中華街方向可直達。橫濱站也有市營巴士 8、26、58 系統，官網寫約 20 分（官網沒寫在哪一站下車）；櫻木町站有觀光周遊巴士「あかいくつ」，官網寫在中華街下車",
+    "nearby": [
+     "山下公園",
+     "冰川丸",
+     "橫濱中華街"
+    ]
+   }
+  },
+  "cosmoclock": {
+   "_of": "dd7f3817",
+   "name": "Cosmo Clock 21 Ferris wheel (コスモクロック21)",
+   "short": "Cosmo Clock 21",
+   "area": "Minato Mirai",
+   "near": "About 2 min walk from Minatomirai Station (Minatomirai Line)",
+   "desc": "A 112.5 m Ferris wheel with a giant clock; one turn takes about 15 minutes. The official site says you get a 360-degree panorama by day and the night view after dark. 4 of its 60 gondolas are see-through, and each gondola seats 8.",
+   "floor": "112.5 m tall",
+   "hours": "11:00–20:00",
+   "last": "15 min before closing (earlier when there's a long wait)",
+   "closed": "Follows the operating calendar: in November and December it is closed every Thursday (but open Thursday Dec 24 and Dec 31). Weekdays 11:00–20:00; November weekends and holidays 11:00–22:00, December weekends 11:00–21:00; every day Dec 24 to Dec 31 11:00–22:00; Nov 17 until 19:00. It stops in bad weather. Hours from January 2027 aren't on the official site yet",
+   "price_detail": "¥1,000 for adults and children alike (children means age 3 and up; preschool children must ride with someone 16 or older, who also pays); the see-through gondolas cost the same. Entry to the amusement park is free; you pay with park tickets sold in ¥100 units, cash only. The combined ticket with YOKOHAMA AIR CABIN isn't sold in the park: buy it at the Air Cabin ticket office or online (KKday, Rakuten)",
+   "book": "The official site doesn't mention booking; expect a queue when it's busy",
+   "station": "About 2 min walk from Minatomirai Station (Minatomirai Line); about 10 min from Sakuragicho Station (JR and subway); about 3 min from the World Porters (ワールドポーターズ) city bus stop, or about 5 min from the Bankokubashi World Porters-mae (万国橋・ワールドポーターズ前) stop of the Akaikutsu bus",
+   "_zh": {
+    "name": "Cosmo Clock 21 大摩天輪（コスモクロック21）",
+    "short": "Cosmo Clock 21",
+    "area": "港未來",
+    "near": "みなとみらい線みなとみらい站走約 2 分",
+    "desc": "全高 112.5 公尺、附時鐘的大摩天輪，轉一圈約 15 分，官網寫白天看 360 度全景、晚上看夜景。60 台車廂裡有 4 台透明車廂；每台坐 8 人。",
+    "floor": "全高 112.5 公尺",
+    "hours": "11:00～20:00",
+    "last": "營業結束前 15 分（人多時會依等候時間提早截止）",
+    "closed": "依營業日曆：11、12 月每週四休園（12/24、12/31 週四照開）；平日 11:00～20:00，11 月週六日與假日 11:00～22:00、12 月週六日 11:00～21:00，12/24～12/31 每天 11:00～22:00，11/17 到 19:00。天候差會停。2027 年 1 月以後官網還沒公布",
+    "price_detail": "大人小孩同價 1,000 円（小孩指 3 歲以上；未上小學要有 16 歲以上同行者，同行者也要付費）；透明車廂同價。遊樂園入園免費，用 100 円為單位的園區票券付費，票券只收現金。和 YOKOHAMA AIR CABIN 的套票不在遊樂園內賣，要到 Air Cabin 售票處或網路（KKday、樂天）買",
+    "book": "官網沒寫要預約；人多時要排隊",
+    "station": "みなとみらい線みなとみらい站走約 2 分；JR、市營地下鐵櫻木町站走約 10 分；市營巴士「ワールドポーターズ」下車走約 3 分、あかいくつ「万国橋・ワールドポーターズ前」下車走約 5 分"
+   }
+  },
+  "seacandle": {
+   "_of": "e8c391a3",
+   "name": "Enoshima Sea Candle (江の島シーキャンドル)",
+   "short": "Enoshima Sea Candle",
+   "area": "Enoshima",
+   "near": "20 min walk from Katase-Enoshima Station (Odakyu); paid escalators available part of the way",
+   "desc": "An observation lighthouse run by Enoden. The official site says that from the glass observation room, 101.5 m above sea level, and the open-air deck above it you can see Mt. Fuji, the Izu Peninsula, Hakone and the Tanzawa mountains. From Dec 1 to Feb 28 the Shonan no Hoseki illuminations are on.",
+   "floor": "Observation room 101.5 m above sea level",
+   "hours": "9:00–20:00",
+   "last": "19:30",
+   "closed": "The official site gives no regular closing days. For the Shonan no Hoseki period (Dec 1 to Feb 28), the official event page says: open until 20:00 on weekdays and Dec 31 to Jan 3, and until 21:00 (last entry 20:30) on weekends, holidays and Dec 19 to Dec 30; entering the garden after 17:00 costs an evening admission fee",
+   "price_detail": "Adults (junior high school age and up) ¥800, elementary school students ¥400. The tower stands inside the Enoshima Samuel Cocking Garden (江の島サムエル・コッキング苑), which is free all day when there's no event; during evening events (Shonan no Hoseki, Dec 1 to Feb 28) entering the garden after 17:00 costs an extra ¥500 for adults and ¥250 for elementary school students. A combined Sea Candle, garden and Escar ticket is ¥1,100 for adults; all 3 sections of the Escar escalators are ¥500 for adults. Cash, credit cards, transit IC cards and PayPay accepted",
+   "book": "The official FAQ says it generally doesn't take bookings (groups can phone ahead); combined tickets can be bought in advance on Asoview and EMot",
+   "station": "20 min walk from Katase-Enoshima Station (Odakyu Enoshima Line), 25 min from Enoshima Station (Enoden) and 26 min from Shonan-Enoshima Station (Shonan Monorail). Cross the Enoshima Benten Bridge and walk straight up the Benzaiten Nakamise shopping street; to the left of the vermilion torii of Enoshima Shrine, take the Enoshima Escar (paid escalators, 3 sections) up, and the entrance to the Samuel Cocking Garden is on the right; the tower is inside. By bus, from Fujisawa Station south exit or Ofuna Station east exit to the Enoshima (江ノ島) stop, then an 8 min walk",
+   "nearby": {
+    "江島神社": [
+     "Enoshima Shrine",
+     "On the way from the station; the Escar starts to the left of the vermilion torii"
+    ],
+    "江の島弁財天仲見世通": [
+     "Enoshima Benzaiten Nakamise street",
+     "On the way from the station"
+    ],
+    "江の島岩屋": [
+     "Enoshima Iwaya caves",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "江之島 Sea Candle（江の島シーキャンドル）",
+    "short": "江之島 Sea Candle",
+    "area": "江之島",
+    "near": "小田急片瀬江ノ島站走 20 分（中途可搭付費手扶梯）",
+    "desc": "江ノ電經營的展望燈塔，官網寫海拔 101.5 公尺的玻璃展望室與上面的戶外展望台，可以看到富士山、伊豆半島、箱根與丹澤山系。12/1～2/28 是「湘南の宝石」燈飾期間。",
+    "floor": "展望室海拔 101.5 公尺",
+    "hours": "9:00～20:00",
+    "last": "19:30",
+    "closed": "官網沒寫固定休館日。湘南の宝石期間（12/1～2/28）官網活動頁寫：平日與 12/31～1/3 開到 20:00，週六日、假日與 12/19～12/30 開到 21:00（最終入場 20:30），17:00 以後進苑要付夜間入苑費",
+    "price_detail": "大人（國中以上）800 円、小學生 400 円。塔在江の島サムエル・コッキング苑裡，苑沒有活動的日子全天免費；有夜間活動時（12/1～2/28 湘南の宝石）17:00 以後入苑要另付大人 500 円、小學生 250 円。Sea Candle＋苑＋エスカー套票大人 1,100 円；エスカー全 3 段大人 500 円。可付現金、信用卡、交通 IC 卡、PayPay",
+    "book": "官網 FAQ 寫基本上不接受預約（團體可先打電話）；套票可在アソビュー、EMot 先買",
+    "station": "小田急江ノ島線片瀬江ノ島站走 20 分、江ノ電江ノ島站走 25 分、湘南單軌電車湘南江の島站走 26 分。過江の島弁天橋、沿江の島弁財天仲見世通直走，在江島神社朱色鳥居左邊搭江の島エスカー（全 3 段，付費）上去，右邊就是江の島サムエル・コッキング苑入口，塔在苑內。巴士從藤澤站南口或大船站東口到「江ノ島」站，再走 8 分",
+    "nearby": [
+     "江島神社",
+     "江の島弁財天仲見世通",
+     "江の島岩屋"
+    ]
+   }
+  },
+  "chibaporttower": {
+   "_of": "fba7c4df",
+   "name": "Chiba Port Tower (千葉ポートタワー)",
+   "short": "Chiba Port Tower",
+   "area": "Chiba Port",
+   "near": "About 12 min walk from Chiba-Minato Station (JR Keiyo Line, Chiba Urban Monorail)",
+   "desc": "An observation tower at Chiba Port, opened in 1986. The official site says the 4th-floor observation deck is 113 m above the ground, and on clear days you can see Mt. Fuji across Tokyo Bay and Tokyo Skytree. Christmas illuminations run from Nov 21 to Dec 25 (lit 17:00–21:00).",
+   "floor": "4th-floor observation deck (113 m above the ground)",
+   "hours": "9:00–19:00",
+   "last": "30 min before closing",
+   "closed": "June to September 9:00–21:00 every day; October to May 9:00–19:00 on weekdays and 9:00–20:00 on weekends and holidays. Closed for the year end Dec 28 to Dec 31, 2026, and for regular maintenance on Feb 24, 2027; it may also close at short notice in strong winds. Open until 21:00 on Dec 24 and Dec 25. On Jan 1 there is a first-sunrise opening 5:00–9:00 (buy a ticket on Livepocket first: on sale from 9:00 on Dec 1, limited to 200, none sold on the day); the official site says it then opens as usual with the regular admission fee. Jan 2 to Jan 4: 10:00–17:00",
+   "price_detail": "Adults ¥420, junior high and elementary school students ¥200, preschool children free; annual pass ¥2,000 for adults. On Sundays and holidays a combined ticket for the tower and the Chiba Port sightseeing boat (from K's Harbor) is sold, ¥1,600 for adults. Cash and credit cards accepted (the official site says IC cards and QR-code payments are being added)",
+   "book": "The official site doesn't mention booking (for the New Year's Day sunrise opening you need a special ticket in advance)",
+   "station": "About 12 min walk from Chiba-Minato Station (JR Keiyo Line and Chiba Urban Monorail). A bus to Chiba Port Tower leaves from stop 26 at JR Chiba Station west exit, but the official site says there is only one, a little after 9:00 in the morning on weekends and holidays",
+   "nearby": {
+    "千葉港公園": [
+     "Chiba Port Park",
+     "The tower stands inside the park"
+    ],
+    "千葉港觀光船": [
+     "Chiba Port sightseeing boat",
+     "Leaves from K's Harbor"
+    ]
+   },
+   "_zh": {
+    "name": "千葉港塔（千葉ポートタワー）",
+    "short": "千葉港塔",
+    "area": "千葉港",
+    "near": "JR 京葉線、千葉都市單軌電車千葉みなと站走約 12 分",
+    "desc": "1986 年開幕的千葉港展望塔，官網寫 4 樓展望樓層在地上 113 公尺，晴天可以看到東京灣對岸的富士山與東京晴空塔。11/21～12/25 有聖誕燈飾（17:00～21:00 點燈）。",
+    "floor": "4 樓展望樓層（地上 113 公尺）",
+    "hours": "9:00～19:00",
+    "last": "閉館前 30 分",
+    "closed": "6～9 月每天 9:00～21:00；10～5 月平日 9:00～19:00、週六日與假日 9:00～20:00。2026/12/28～12/31 年末休館、2027/2/24 定期休館；強風等會臨時休館。12/24、12/25 開到 21:00；1/1 5:00～9:00 是初日出特別營業（先在 Livepocket 買票，12/1 9:00 開賣、限 200 人、當天不賣），官網寫結束後照常開放但要付入館費；1/2～1/4 10:00～17:00",
+    "price_detail": "大人 420 円、國中小 200 円、未上小學免費；年票大人 2,000 円；週日與假日賣塔＋千葉港觀光船（ケーズハーバー發）共通券大人 1,600 円。可付現金、信用卡（IC 卡、QR 碼支付官網寫陸續導入）",
+    "book": "官網沒寫要預約（元旦初日出要先買特別票）",
+    "station": "JR 京葉線、千葉都市單軌電車千葉みなと站走約 12 分。JR 千葉站西口 26 號乘車處有往千葉ポートタワー的巴士，但官網寫只在週六日與假日早上 9 點多開 1 班",
+    "nearby": [
+     "千葉港公園",
+     "千葉港觀光船"
+    ]
+   }
+  },
+  "nokogiri": {
+   "_of": "65394851",
+   "name": "Mt. Nokogiri Ropeway (鋸山ロープウェー)",
+   "short": "Mt. Nokogiri Ropeway",
+   "area": "Kanaya",
+   "near": "About 8 min walk from Hama-Kanaya Station (JR Uchibo Line)",
+   "desc": "From the base station to the summit station takes about 4 minutes, normally every 15 minutes (every 5 to 10 minutes when busy). The official site says Mt. Nokogiri is one of the Kanto Fujimi Hyakkei (100 views of Mt. Fuji in Kanto): on a fine day you can see Mt. Fuji, and also Tokyo Skytree across the bay and ships passing through the Uraga Channel.",
+   "hours": "9:00–16:00",
+   "last": "In winter (Nov 16 to Feb 15) the last car up from the base station leaves at 15:45 and the last car down from the summit at 16:00; in other seasons the last car from the summit is at 17:00",
+   "closed": "The official site gives no regular closing days; it stops in bad weather. Winter hours 9:00–16:00 from Nov 16, 2026 to Feb 15, 2027, otherwise 9:00–17:00. Suspended for regular inspection Jan 12 to Feb 5, 2027 (the summit restaurant, shop and toilets also close), planned to restart Feb 6. Opens from 5:30 on New Year's Day",
+   "price_detail": "Adults (junior high school age and up) ¥1,200 return, ¥650 one way; elementary school students ¥600 return, ¥320 one way. Admission to Nihonji temple on the mountain is extra",
+   "book": "The official site doesn't say individuals need to book (there's a separate booking page for groups)",
+   "station": "From Hama-Kanaya Station (JR Uchibo Line), walk about 8 min along National Route 127 toward Tateyama (the official site says about 80 min by local train from Chiba Station to Hama-Kanaya). Or take the Tokyo Bay Ferry from Kurihama Port to Kanaya Port (about 40 min), then walk about 12 min",
+   "nearby": {
+    "日本寺": [
+     "Nihonji temple",
+     "On the south side of Mt. Nokogiri; about 1 hr 30 min to walk around the grounds (admission extra)"
+    ],
+    "石切場遺跡": [
+     "Old stone quarry",
+     "About 30 min walk one way from the summit station"
+    ],
+    "戀人聖地紀念碑": [
+     "Lovers' Sanctuary monument",
+     "In the Tokyo Bay Ferry car park"
+    ]
+   },
+   "_zh": {
+    "name": "鋸山纜車（鋸山ロープウェー）",
+    "short": "鋸山纜車",
+    "area": "金谷",
+    "near": "JR 內房線浜金谷站走約 8 分",
+    "desc": "山麓站到山頂站單程約 4 分，通常每 15 分一班（人多時 5～10 分一班）。官網寫鋸山入選「關東富士見百景」，天氣好可以看到富士山，也看得到對岸的東京晴空塔與浦賀水道往來的船。",
+    "hours": "9:00～16:00",
+    "last": "冬季（11/16～2/15）山麓站上行末班 15:45、山頂站下行末班 16:00；其他季節山頂站末班 17:00",
+    "closed": "官網沒寫固定休日；荒天會停駛。2026/11/16～2027/2/15 是冬季時間 9:00～16:00，其他時期 9:00～17:00。2027/1/12～2/5 定期檢查停駛（山上食堂、賣店、廁所也關），預定 2/6 恢復；元旦 5:30 起營業",
+    "price_detail": "大人（國中以上）來回 1,200 円、單程 650 円；小學生來回 600 円、單程 320 円。山上日本寺的拝観料另計",
+    "book": "官網沒寫個人要預約（團體另有預約頁）",
+    "station": "JR 內房線浜金谷站下車，沿國道 127 號往館山方向走約 8 分（官網寫千葉站到浜金谷站普通車約 80 分）；也可從久里濱港搭東京灣渡輪到金谷港（約 40 分），再走約 12 分",
+    "nearby": [
+     "日本寺",
+     "石切場遺跡",
+     "戀人聖地紀念碑"
+    ]
+   }
+  },
+  "hodosan": {
+   "_of": "5fb07d1e",
+   "name": "Mt. Hodo Ropeway (宝登山ロープウェイ)",
+   "short": "Mt. Hodo Ropeway",
+   "area": "",
+   "near": "20 min walk from Nagatoro Station (Chichibu Railway)",
+   "desc": "Mt. Hodo is 497 m high; the ropeway from the base station to the summit station is 832 m long and takes about 5 minutes. In the wintersweet and autumn-leaves seasons it runs on the weekend timetable, with extra cars when busy. The official site says from the summit you can see Chichibu city, Mt. Buko and Mt. Ryokami.",
+   "floor": "Mt. Hodo (497 m above sea level)",
+   "hours": "9:40–17:00",
+   "last": "First car 9:40, last car 17:00 per the timetable (the official site doesn't separate up and down)",
+   "closed": "The official site gives no regular closing days. Suspended for regular inspection Dec 7 to Dec 26, 2026 (the small-animal park on the summit is closed Dec 7 to Dec 31)",
+   "price_detail": "Adults (junior high school age and up) ¥1,200 return, ¥700 one way; children (age 3 and up) ¥600 return, ¥350 one way. Individuals buy tickets at the base station ticket office",
+   "book": "The official site says individuals buy tickets at the base station ticket office",
+   "station": "20 min walk from Nagatoro Station (Chichibu Railway). A free shuttle bus runs from Nagatoro Station to the Hodosan base car park, but only on days announced on the official site",
+   "nearby": {
+    "寶登山臘梅園": [
+     "Mt. Hodo wintersweet garden",
+     ""
+    ],
+    "寶登山梅百花園": [
+     "Mt. Hodo plum garden",
+     "In front of the summit station"
+    ]
+   },
+   "_zh": {
+    "name": "寶登山纜車（宝登山ロープウェイ）",
+    "short": "寶登山纜車",
+    "area": "長瀞",
+    "near": "秩父鐵道長瀞站走 20 分",
+    "desc": "寶登山標高 497 公尺，纜車從山麓站到山頂站全長 832 公尺、約 5 分；臘梅期、紅葉期等照週六日時刻開，人多時會加開。官網寫山頂可以看到秩父市區、武甲山、両神山。",
+    "floor": "寶登山（標高 497 公尺）",
+    "hours": "9:40～17:00",
+    "last": "時刻表首班 9:40、末班 17:00（官網沒分上下行）",
+    "closed": "官網沒寫固定休日。2026/12/7～12/26 定期檢查停駛（山上的寶登山小動物公園 12/7～12/31 休園）",
+    "price_detail": "大人（國中以上）來回 1,200 円、單程 700 円；小孩（3 歲以上）來回 600 円、單程 350 円。個人在山麓站售票處買",
+    "book": "官網寫個人在山麓站售票處買票",
+    "station": "秩父鐵道長瀞站下車走 20 分；長瀞站到寶登山麓停車場有免費接駁巴士，但只在官網公告的日子開",
+    "nearby": [
+     "寶登山臘梅園",
+     "寶登山梅百花園"
+    ]
+   }
+  },
+  "oyamacable": {
+   "_of": "d1871f5d",
+   "name": "Oyama Cable Car (大山ケーブルカー)",
+   "short": "Oyama Cable Car",
+   "area": "Oyama",
+   "near": "About 30 min by bus from Isehara Station, then about 15 min on foot",
+   "desc": "About 6 minutes from Oyama Cable Station to Afuri Jinja Station, stopping at Oyamadera Station on the way. From Nov 20 to Nov 29 there was an autumn-leaves light-up at Oyamadera temple and the lower shrine of Oyama Afuri Shrine, with evening runs. The official site says it runs longer hours at New Year, in Golden Week and in the autumn-leaves season.",
+   "hours": "9:00–16:30",
+   "last": "Last car 16:30 on weekdays, 17:00 on weekends and holidays (from both Oyama Cable and Afuri Jinja stations)",
+   "closed": "The official site says no suspensions are planned; it stops in heavy rain, strong winds, thunder and other unusual weather. During the autumn-leaves light-up: weekdays (Nov 20, Nov 24 to 27) 9:00–19:00, weekends and holidays (Nov 21 to 23, 28 and 29) 8:30–20:00; last tickets 18:45 on weekdays, 19:45 on weekends and holidays",
+   "price_detail": "Oyama Cable Station to Afuri Jinja Station: adults (junior high school age and up) ¥640 one way, ¥1,270 return; elementary school students ¥320 / ¥640. To Oyamadera Station halfway: adults ¥360 one way, ¥700 return. The ticket window takes cash, credit cards, transit IC cards and PayPay (you can't tap an IC card at the gates)",
+   "book": "The official site doesn't mention booking; in the autumn-leaves season you may wait over an hour",
+   "station": "From stop 4 at the north exit of Isehara Station (Odakyu Line), take Kanagawa Chuo Kotsu bus I-10 to Oyama Cable (大山ケーブル) or I-11 Oyama Cable (direct) to the last stop (about 30 min), then walk about 15 min up the Koma-sando approach to the cable car station (steps all the way)",
+   "nearby": {
+    "大山寺": [
+     "Oyamadera temple",
+     "At Oyamadera Station, the cable car's middle stop; about 2 min from Oyama Cable or Afuri Jinja station"
+    ],
+    "大山阿夫利神社下社": [
+     "Oyama Afuri Shrine, lower shrine",
+     ""
+    ],
+    "こま參道": [
+     "Koma-sando approach",
+     "The approach from the last bus stop to the cable car station, about 15 min on foot"
+    ]
+   },
+   "_zh": {
+    "name": "大山纜車（大山ケーブルカー）",
+    "short": "大山纜車",
+    "area": "大山",
+    "near": "伊勢原站搭巴士約 30 分，再走約 15 分",
+    "desc": "大山ケーブル站到阿夫利神社站約 6 分，中途有大山寺站。11/20～11/29 有大山寺與阿夫利神社下社的紅葉點燈和夜景運轉。官網寫正月、GW、紅葉季會延長營業。",
+    "hours": "9:00～16:30",
+    "last": "平日末班 16:30、週六日假日末班 17:00（大山ケーブル站與阿夫利神社站發車）",
+    "closed": "官網寫沒有預定停駛日，大雨、強風、打雷等異常天候會停。紅葉點燈期間平日（11/20、24～27）9:00～19:00、週六日假日（11/21～23、28、29）8:30～20:00；最後售票平日 18:45、週六日假日 19:45",
+    "price_detail": "大山ケーブル站～阿夫利神社站：大人（國中以上）單程 640 円、來回 1,270 円，小學生 320／640 円；到中間的大山寺站單程大人 360 円、來回 700 円。窗口可付現金、信用卡、交通 IC 卡、PayPay（交通 IC 卡不能直接刷閘門）",
+    "book": "官網沒寫要預約；紅葉季可能要等 1 小時以上",
+    "station": "小田急線伊勢原站北口 4 號乘車處搭神奈川中央交通巴士伊 10 系統「大山ケーブル」或伊 11 系統「大山ケーブル（直行）」到終點（約 30 分），再沿こま參道走約 15 分到纜車站（一路有階梯）",
+    "nearby": [
+     "大山寺",
+     "大山阿夫利神社下社",
+     "こま參道"
+    ]
+   }
+  },
+  "choshiporttower": {
+   "_of": "9b83bb6f",
+   "name": "Choshi Port Tower (銚子ポートタワー)",
+   "short": "Choshi Port Tower",
+   "area": "Choshi fishing port",
+   "near": "About 15 min by bus from JR Choshi Station, then about 2 min on foot",
+   "desc": "A 57.7 m twin tower next to Wosse 21, the fisheries port center. The official site says the 4th-floor observation room gives a 360-degree view of the Pacific, Choshi fishing port and the mouth of the Tone River; on a fine day you can see Mt. Tsukuba, and Mt. Fuji when the winter air is clear. On weekends and holidays from April to September, and in August, it is open until 18:30.",
+   "floor": "4th-floor observation room (tower 57.7 m tall)",
+   "hours": "9:00–17:30",
+   "last": "30 min before closing",
+   "closed": "Closed every Thursday (open if Thursday is a holiday, possibly closing another day instead); may close in bad weather. New Year hours aren't on the official site",
+   "price_detail": "Adults ¥420, junior high and elementary school students ¥200, 65 and over ¥360. Combined ticket with the Chikyu no Maruku Mieru Oka observatory: adults ¥700, junior high and elementary school students ¥350",
+   "book": "The official site doesn't mention booking",
+   "station": "From stop 4 in front of JR Choshi Station, take a bus bound for Kawaguchi / Port Center (川口・ポートセンター) and get off at Port Center (ポートセンター) (about 15 min), then walk about 2 min",
+   "nearby": {
+    "ウオッセ21": [
+     "Wosse 21",
+     "Next door"
+    ]
+   },
+   "_zh": {
+    "name": "銚子港塔（銚子ポートタワー）",
+    "short": "銚子港塔",
+    "area": "銚子漁港",
+    "near": "JR 銚子站搭巴士約 15 分，再走約 2 分",
+    "desc": "和水產ポートセンター的「ウオッセ21」相鄰、高 57.7 公尺的雙塔。官網寫 4 樓展望室可以 360 度看太平洋、銚子漁港與利根川河口，天氣好看得到筑波山，冬天空氣清澈時看得到富士山。4～9 月的週六日假日與 8 月開到 18:30。",
+    "floor": "4 樓展望室（塔高 57.7 公尺）",
+    "hours": "9:00～17:30",
+    "last": "閉館前 30 分",
+    "closed": "每週四休館（週四遇假日照開，可能改到別天補休）；天候差可能休館。年末年始官網沒寫",
+    "price_detail": "大人 420 円、國中小 200 円、65 歲以上 360 円；和地球の丸く見える丘展望館兩館套票大人 700 円、國中小 350 円",
+    "book": "官網沒寫要預約",
+    "station": "JR 銚子站前 4 號乘車處搭往「川口・ポートセンター」的巴士，在「ポートセンター」下車（約 15 分），走約 2 分",
+    "nearby": [
+     "ウオッセ21"
+    ]
+   }
+  },
+  "chikyunooka": {
+   "_of": "7d3ede31",
+   "name": "Chikyu no Maruku Mieru Oka observatory (地球の丸く見える丘展望館)",
+   "short": "Chikyu no Maruku Mieru Oka",
+   "area": "Inubo",
+   "near": "About 15 min walk from Inubo Station (Choshi Electric Railway)",
+   "desc": "The name means \"the hill where the earth looks round\". The official site says the rooftop viewing space gives a 360-degree view of the sea, where you can really feel that the earth is round, and you can also see the Byobugaura cliffs; the 2nd floor has Choshi Geopark displays such as amber and fossils.",
+   "floor": "Rooftop viewing space",
+   "hours": "9:00–17:30",
+   "last": "30 min before closing (the official site says it stays open until sunset on fine days)",
+   "closed": "Open every day of the year (may close in bad weather); closed Wed, Nov 25, 2026 for repairs",
+   "price_detail": "Adults ¥420, junior high and elementary school students ¥200, 65 and over ¥360. Combined ticket with Choshi Port Tower: adults ¥700, junior high and elementary school students ¥350",
+   "book": "The official site doesn't mention booking",
+   "station": "From JR Choshi Station, change to the Choshi Electric Railway to Inubo Station, then walk about 15 min; or from stop 6 in front of JR Choshi Station take a bus bound for Inubo / Tokawa (犬吠・外川) to Inubo (犬吠) (about 15 min), then walk about 20 min",
+   "nearby": {
+    "滿願寺": [
+     "Manganji temple",
+     ""
+    ],
+    "渡海神社": [
+     "Tokai Shrine",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "地球の丸く見える丘展望館",
+    "short": "地球の丸く見える丘",
+    "area": "犬吠",
+    "near": "銚子電鐵犬吠站走約 15 分",
+    "desc": "官網寫屋頂展望空間可以 360 度看海，能實際感受地球是圓的，還能看到屏風ケ浦；2 樓有琥珀、化石等銚子地質公園的展示。",
+    "floor": "屋頂展望空間",
+    "hours": "9:00～17:30",
+    "last": "閉館前 30 分（官網寫晴天開到日落）",
+    "closed": "年中無休（天候差可能休館）；2026/11/25（三）館內修繕臨時休館",
+    "price_detail": "大人 420 円、國中小 200 円、65 歲以上 360 円；和銚子港塔兩館套票大人 700 円、國中小 350 円",
+    "book": "官網沒寫要預約",
+    "station": "JR 銚子站轉銚子電鐵到犬吠站，走約 15 分；或 JR 銚子站前 6 號乘車處搭往「犬吠・外川」的巴士到「犬吠」（約 15 分），走約 20 分",
+    "nearby": [
+     "滿願寺",
+     "渡海神社"
+    ]
+   }
+  },
+  "inubosaki": {
+   "_of": "aae58eea",
+   "name": "Inubosaki Lighthouse (犬吠埼灯台)",
+   "short": "Inubosaki Lighthouse",
+   "area": "Inubosaki",
+   "near": "About 10 min walk from Inubo Station (Choshi Electric Railway)",
+   "desc": "A brick lighthouse first lit in 1874, one of the lighthouses the Tomyokai lighthouse association opens for climbing; it was designated a national Important Cultural Property in 2020. The Choshi City Tourism Association says you climb 99 steps of a spiral staircase to look out over the sea, and the Inubosaki Lighthouse museum next to it is free. Open until 17:30 in Golden Week and from Aug 10 to Aug 19.",
+   "floor": "31 m tall (ground to top)",
+   "hours": "8:30–16:00",
+   "last": "30 min before closing",
+   "closed": "The Tomyokai official site gives no closing days; the Choshi City Tourism Association says it is open every day, but closes in stormy weather or when needed for work",
+   "price_detail": "Visiting donation ¥300 for junior high school age and up; free for elementary school age and younger, and for holders of a disability certificate plus 1 companion",
+   "book": "The official site doesn't mention booking",
+   "station": "From JR Choshi Station, change to the Choshi Electric Railway to Inubo Station (about 16 min), then walk about 10 min. From the Tokyo Yaesu bus terminal, Keisei Bus and Chiba Kotsu buses go to Inubosaki (犬吠埼) (about 2 hr 30 min), then walk about 5 min",
+   "nearby": {
+    "犬吠埼燈塔資料展示館": [
+     "Inubosaki Lighthouse museum",
+     "Next to the lighthouse (free)"
+    ],
+    "君ヶ浜しおさい公園": [
+     "Kimigahama Shiosai Park",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "犬吠埼燈塔",
+    "short": "犬吠埼燈塔",
+    "area": "犬吠埼",
+    "near": "銚子電鐵犬吠站走約 10 分",
+    "desc": "1874 年點燈的磚造燈塔，是燈光會開放登塔的燈塔之一，2020 年列為國家重要文化財。銚子市觀光協會寫爬 99 階螺旋梯可以上去看海，旁邊的犬吠埼燈塔資料展示館免費入場。GW 與 8/10～8/19 開到 17:30。",
+    "floor": "高 31 公尺（地上到頂部）",
+    "hours": "8:30～16:00",
+    "last": "參觀結束前 30 分",
+    "closed": "燈光會官網沒寫休日；銚子市觀光協會寫無休，但荒天或業務需要會休館",
+    "price_detail": "參觀寄付金國中以上 300 円；小學以下、身心障礙手冊持有人與 1 名同行者免費",
+    "book": "官網沒寫要預約",
+    "station": "JR 銚子站轉銚子電鐵到犬吠站（約 16 分），走約 10 分；東京八重洲巴士總站有京成巴士、千葉交通巴士到「犬吠埼」（約 2 小時 30 分），走約 5 分",
+    "nearby": [
+     "犬吠埼燈塔資料展示館",
+     "君ヶ浜しおさい公園"
+    ]
+   }
+  },
+  "kannonzaki": {
+   "_of": "993b8124",
+   "name": "Kannonzaki Lighthouse (観音埼灯台)",
+   "short": "Kannonzaki Lighthouse",
+   "area": "Kannonzaki",
+   "near": "About 20 min by bus from Keikyu Uraga Station, then about 10 min on foot",
+   "desc": "The official site says it was Japan's first Western-style lighthouse (first lit in 1869); the current one is the third, rebuilt in 1925. You can watch ships passing through the Uraga Channel. From March to September the afternoon session runs until 16:30 on weekdays and 17:00 on weekends and similar days.",
+   "floor": "19 m tall (ground to top)",
+   "hours": "9:00–12:00 and 13:00–16:00 (closed for lunch 12:00–13:00)",
+   "last": "Entry ends 20 min before the end of both the morning and the afternoon session",
+   "closed": "The Tomyokai official site gives no closing days; Yokosuka city tourism information says it closes irregularly (stormy weather, works and so on). Since Mar 1, 2026 it closes for lunch 12:00–13:00 every day. On the official site, \"weekends and similar days\" means weekends, holidays, Golden Week, Aug 10 to 19 and Dec 29 to Jan 3. On Sun, Nov 22, there were traffic restrictions around Kannonzaki 8:00–11:00 for a marathon",
+   "price_detail": "Visiting donation ¥300 for junior high school age and up; free for elementary school age and younger, and for holders of a disability certificate plus 1 companion",
+   "book": "The official site doesn't mention booking",
+   "station": "From Keikyu Uraga Station, take the Keikyu bus Uraga line to Kannonzaki (観音崎) (about 20 min), then walk about 10 min; or from JR Yokosuka Station, the Keikyu bus city line to Kannonzaki (about 40 min), then walk about 10 min",
+   "_zh": {
+    "name": "觀音埼燈塔",
+    "short": "觀音埼燈塔",
+    "area": "觀音崎",
+    "near": "京急浦賀站搭巴士約 20 分，再走約 10 分",
+    "desc": "官網寫是日本第一座西洋式燈塔（1869 年點燈），現在的是 1925 年重建的第三代；可以看浦賀水道往來的船。3～9 月下午平日到 16:30、週六日等到 17:00。",
+    "floor": "高 19 公尺（地上到頂部）",
+    "hours": "9:00～12:00、13:00～16:00（12:00～13:00 午休）",
+    "last": "上午、下午都在結束前 20 分截止入場",
+    "closed": "燈光會官網沒寫休日；橫須賀市觀光情報寫不定休（荒天、工事等）。2026/3/1 起每天 12:00～13:00 午休不開放。官網的「土日等」包含週六日、假日、GW、8/10～19、12/29～1/3。11/22（日）8:00～11:00 觀音崎周邊有馬拉松交通管制",
+    "price_detail": "參觀寄付金國中以上 300 円；小學以下、身心障礙手冊持有人與 1 名同行者免費",
+    "book": "官網沒寫要預約",
+    "station": "京急浦賀站搭京急巴士浦賀線到「観音崎」（約 20 分），走約 10 分；JR 橫須賀站搭京急巴士市內線到「観音崎」（約 40 分），走約 10 分"
+   }
+  },
+  "odawarajo": {
+   "_of": "a2405455",
+   "name": "Odawara Castle keep (小田原城天守閣)",
+   "short": "Odawara Castle",
+   "area": "Castle park",
+   "near": "10 min walk from Odawara Station",
+   "desc": "The top floor of the keep is about 60 m above sea level, with a view over Sagami Bay; on a fine day you can see the Boso Peninsula.",
+   "floor": "Top floor of the keep (about 60 m above sea level)",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Closed Dec 31 and the 2nd Wednesday of December (this year Dec 9); two official pages disagree about whether it opens on Jan 1",
+   "price_detail": "Adults ¥1,000",
+   "book": "The official site doesn't mention booking",
+   "station": "10 min walk from Odawara Station",
+   "_zh": {
+    "name": "小田原城天守閣",
+    "short": "小田原城天守閣",
+    "area": "城址公園",
+    "near": "小田原站走 10 分",
+    "desc": "天守閣最上層標高約 60 公尺，可以一覽相模灣，晴天看得到房總半島。",
+    "floor": "天守閣最上層（標高約 60 公尺）",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "12/31 與 12 月第 2 個週三休（今年是 12/9）；1/1 開不開，兩頁官網寫法不一致",
+    "price_detail": "大人 1,000 円",
+    "book": "官網沒寫要預約",
+    "station": "小田原站走 10 分"
+   }
+  },
+  "osanbashi": {
+   "_of": "0339b84d",
+   "name": "Osanbashi Pier rooftop plaza (くじらのせなか)",
+   "short": "Osanbashi rooftop",
+   "area": "Yamashita Park",
+   "near": "7 min walk from Nihon-Odori Station (Minatomirai Line)",
+   "desc": "The rooftop plaza of the Osanbashi international cruise terminal. The official site says its highest point is 15 m above the ground; it juts out into the sea, with a 360-degree view of the Minato Mirai high-rises, the big Ferris wheel, Yokohama Bay Bridge and Marine Tower, and in seasons with clear air you can see Mt. Fuji and Tokyo Skytree. There are illuminations in autumn and winter.",
+   "floor": "Rooftop (highest point 15 m above the ground)",
+   "hours": "24 hours",
+   "closed": "The official site says the rooftop plaza is open 24 hours; the 2nd-floor hall is open 9:00–21:30",
+   "station": "7 min walk from Nihon-Odori Station exit 3 or 4 (Minatomirai Line); 15 min from Kannai Station exit 1 (subway) or JR Kannai Station south exit; 3 min from the Osanbashi Iriguchi (大さん橋入口) stop of city bus 26; the Akaikutsu sightseeing bus stops right there at Osanbashi Kyakusen Terminal (大さん橋客船ターミナル)",
+   "cond": "Free (the official FAQ says there's no admission fee and the rooftop plaza is free too)",
+   "nearby": {
+    "山下公園通": [
+     "Yamashita Koen-dori avenue",
+     "About 600 m, about 7 min walk"
+    ],
+    "紅磚倉庫": [
+     "Yokohama Red Brick Warehouse",
+     "About 800 m, about 10 min walk"
+    ],
+    "橫濱中華街": [
+     "Yokohama Chinatown",
+     "About 1.0 km, about 12 min walk"
+    ],
+    "元町購物街": [
+     "Motomachi Shopping Street",
+     "About 1.6 km, about 16 min walk"
+    ]
+   },
+   "_zh": {
+    "name": "大棧橋屋頂廣場（くじらのせなか）",
+    "short": "大棧橋屋頂",
+    "area": "山下公園",
+    "near": "みなとみらい線日本大通り站走 7 分",
+    "desc": "大棧橋國際客船碼頭的屋頂廣場，官網寫最高處離地 15 公尺，伸進海裡可以 360 度看港未來的高樓群、大摩天輪、橫濱海灣大橋與海洋塔；空氣清澈的季節看得到富士山與東京晴空塔。秋冬有燈飾。",
+    "floor": "屋頂（最高處離地 15 公尺）",
+    "hours": "24 小時",
+    "closed": "官網寫屋頂廣場 24 小時開放；2 樓大廳 9:00～21:30",
+    "station": "みなとみらい線日本大通り站 3 或 4 號出口走 7 分；市營地下鐵關內站 1 號出口、JR 關內站南口走 15 分；市營巴士 26 系統「大さん橋入口」下車走 3 分；觀光周遊巴士「あかいくつ」在「大さん橋客船ターミナル」下車就到",
+    "cond": "免費（官網 FAQ 寫入場料はございません，屋上広場も無料）",
+    "nearby": [
+     "山下公園通",
+     "紅磚倉庫",
+     "橫濱中華街",
+     "元町購物街"
+    ]
+   }
+  },
+  "kawasakicityhall": {
+   "_of": "938bc03e",
+   "name": "Kawasaki City Hall, 25th-floor observation lobby and Sky Deck (川崎市役所本庁舎)",
+   "short": "Kawasaki City Hall 25F",
+   "area": "Kawasaki Station",
+   "near": "About 400 m from Keikyu Kawasaki Station central exit (walking time not stated)",
+   "desc": "On the 25th floor of the 25-story tower there is an indoor observation lobby and an outdoor Sky Deck; the official site says you can look over the city toward Tokyo and Yokohama. On the observation floor you may only drink water and the like (no alcohol); tripods are allowed.",
+   "floor": "25th floor",
+   "hours": "9:00–21:00",
+   "closed": "Closed for the New Year Dec 29 to Jan 3; the outdoor Sky Deck closes without notice in bad weather (the indoor lobby stays open); use may be restricted during events nearby",
+   "station": "About 600 m from JR Kawasaki Station and about 400 m from Keikyu Kawasaki Station central exit (the official site only gives distances, not walking times)",
+   "cond": "Free (the official site says there's no charge to visit); also open on weekends and holidays",
+   "nearby": {
+    "市役所廣場": [
+     "City Hall plaza",
+     ""
+    ],
+    "舊本廳舍歷史展示": [
+     "Old City Hall history exhibit",
+     "1st floor of the restored wing of the same main building"
+    ]
+   },
+   "_zh": {
+    "name": "川崎市役所本廳舍 25 樓展望大廳・Sky Deck",
+    "short": "川崎市役所 25F",
+    "area": "川崎站",
+    "near": "京急川崎站中央口約 400 公尺（官網沒寫走幾分）",
+    "desc": "25 層高樓棟的 25 樓有室內的展望大廳與戶外的 Sky Deck，官網寫可以一覽市內與東京、橫濱方向。展望樓層只能補充水分（不能喝酒），可以用三腳架。",
+    "floor": "25 樓",
+    "hours": "9:00～21:00",
+    "closed": "年末年始 12/29～1/3；戶外的 Sky Deck 天候差會不預告關閉（室內展望大廳照開）；周邊活動時可能限制使用",
+    "station": "JR 川崎站約 600 公尺、京急川崎站中央口約 400 公尺（官網只寫距離，沒寫走幾分）",
+    "cond": "免費（官網寫見学料金無料）；週六日假日也開",
+    "nearby": [
+     "市役所廣場",
+     "舊本廳舍歷史展示"
+    ]
+   }
+  },
+  "marien": {
+   "_of": "f86ff391",
+   "name": "Kawasaki Marien observation room (川崎マリエン)",
+   "short": "Kawasaki Marien",
+   "area": "Higashi-Ogishima",
+   "near": "About 30 min by bus from JR Kawasaki Station east exit",
+   "desc": "An observation room on the 10th floor of the tower building, 51 m above the ground, with a 360-degree view of Kawasaki Port, big ships on Tokyo Bay and the night view; the official site says it is recognised as a Japan Night View Heritage site. There's also a 5 m wide model of the Kawasaki Port area made from aerial photos.",
+   "floor": "10th floor of the tower building (51 m above the ground)",
+   "hours": "9:00–21:00",
+   "last": "20:30",
+   "closed": "Closed for the New Year Dec 29 to Jan 3, plus occasional other Marien closing days. On Jan 1, 2027, 6:00–7:30, there is a first-sunrise viewing, only for 100 people drawn in advance from return-postcard applications (deadline Dec 11)",
+   "station": "From stop 11 or 12 at JR Kawasaki Station east exit, take city bus Kawa 05 (Higashi-Ogishima loop), about 30 min, and get off at Kawasaki Marien-mae (川崎マリエン前) (the official site doesn't give the walking time)",
+   "cond": "Free (the official site says admission is free)",
+   "nearby": {
+    "東扇島東公園": [
+     "Higashi-Ogishima East Park",
+     ""
+    ],
+    "東扇島中公園": [
+     "Higashi-Ogishima Central Park",
+     ""
+    ],
+    "東扇島西公園": [
+     "Higashi-Ogishima West Park",
+     ""
+    ]
+   },
+   "_zh": {
+    "name": "川崎 Marien 展望室（川崎マリエン）",
+    "short": "川崎 Marien",
+    "area": "東扇島",
+    "near": "JR 川崎站東口搭巴士約 30 分",
+    "desc": "タワー棟 10 樓、地上 51 公尺的展望室，可以 360 度看川崎港、東京灣往來的大型船與夜景，官網寫被認定為日本夜景遺產；還有直徑 5 公尺、用空拍照片做的川崎港周邊模型。",
+    "floor": "タワー棟 10 樓（地上 51 公尺）",
+    "hours": "9:00～21:00",
+    "last": "20:30",
+    "closed": "年末年始 12/29～1/3，另有 Marien 臨時休館日；2027/1/1 早上 6:00～7:30 有初日出觀賞會，只限用往返明信片事先抽中的 100 人（12/11 截止）",
+    "station": "JR 川崎站東口 11、12 號乘車處搭市營巴士「川05系統東扇島循環」約 30 分，在「川崎マリエン前」下車（官網沒寫走幾分）",
+    "cond": "免費（官網寫入場料無料）",
+    "nearby": [
+     "東扇島東公園",
+     "東扇島中公園",
+     "東扇島西公園"
+    ]
+   }
+  },
+  "minatonomieruoka": {
+   "_of": "08b44130",
+   "name": "Minato no Mieru Oka Park observatory (港の見える丘公園)",
+   "short": "Minato no Mieru Oka Park",
+   "area": "Yamate",
+   "near": "5 min walk from Motomachi-Chukagai Station exit 6 (Minatomirai Line)",
+   "desc": "A park on the Yamate bluff. The official site says the observatory looks down on the harbor and Yokohama Bay Bridge; there is a ramp up to it.",
+   "hours": "24 hours (the park's French Hill area closes at night)",
+   "closed": "The park is open 24 hours; French Hill (フランス山) inside the park is open 6:00–19:00 from April to September, 7:00–18:00 in October and November, 7:00–17:00 in December and January, and 7:00–18:00 in February and March",
+   "station": "5 min walk from Motomachi-Chukagai Station exit 6 (Minatomirai Line); 20 min from JR Ishikawacho Station; or from JR Sakuragicho Station take city bus 11 toward Hodogaya Station and get off at Minato no Mieru Oka Koen-mae (港の見える丘公園前), right by the park (about 10 min)",
+   "cond": "The official site doesn't say whether it charges (the park is open 24 hours)",
+   "nearby": {
+    "橫濱市英國館": [
+     "British House Yokohama",
+     "In the park"
+    ],
+    "山手 111 番館": [
+     "Yamate 111 Bankan",
+     "In the park"
+    ],
+    "大佛次郎紀念館": [
+     "Osaragi Jiro Memorial Museum",
+     "In the park"
+    ],
+    "神奈川近代文學館": [
+     "Kanagawa Museum of Modern Literature",
+     "In the park"
+    ]
+   },
+   "_zh": {
+    "name": "港見丘公園展望台（港の見える丘公園）",
+    "short": "港見丘公園",
+    "area": "山手",
+    "near": "みなとみらい線元町・中華街站 6 號出口走 5 分",
+    "desc": "山手高台上的公園，官網寫從展望台可以看到眼下的港口與橫濱海灣大橋；展望台可以走坡道上去。",
+    "hours": "24 小時（園內的法國山夜間關閉）",
+    "closed": "公園 24 小時開放；園內的法國山 4～9 月 6:00～19:00、10～11 月 7:00～18:00、12～1 月 7:00～17:00、2～3 月 7:00～18:00",
+    "station": "みなとみらい線元町・中華街站 6 號出口走 5 分；JR 石川町站走 20 分；JR 櫻木町站搭往保土ケ谷站的市營巴士 11 系統，「港の見える丘公園前」下車就到（約 10 分）",
+    "cond": "官網沒寫收不收費（公園 24 小時開放）",
+    "nearby": [
+     "橫濱市英國館",
+     "山手 111 番館",
+     "大佛次郎紀念館",
+     "神奈川近代文學館"
+    ]
+   }
+  },
+  "shonandaira": {
+   "_of": "853f8c46",
+   "name": "Shonandaira observatories (湘南平)",
+   "short": "Shonandaira",
+   "area": "",
+   "near": "About 23 min by bus from JR Hiratsuka Station north exit; the observatory is by the stop",
+   "desc": "The hilltop, about 180 m above sea level, has two observatories: the TV tower observatory and the Komayama Park rest house observatory. The official site says you can see Sagami Bay, Mt. Fuji, the Hakone mountains, Tanzawa and Mt. Oyama, and on fine days Enoshima, the Miura, Boso and Izu peninsulas and Oshima island. It is one of Japan's 100 best night views.",
+   "floor": "About 180 m above sea level",
+   "hours": "9:30–21:30 (rest house observatory); TV tower observatory 10:00–21:00",
+   "closed": "The official site gives no closing days; outside the rest house hours (9:30–21:30) the observatory area is closed. The TV tower observatory is managed by tvk (TV Kanagawa); its hours are the ones announced when it reopened in 2024",
+   "station": "From JR Hiratsuka Station north exit, platform 3, take bus Hira 35 to Shonandaira (湘南平) (about 23 min); the official site says the observatory is a short walk from the stop. Buses are few: the official timetable of Apr 24, 2024 lists departures from Hiratsuka Station north exit at 9:00, 11:13 and 13:13, and at 16:07 on weekdays / 16:02 on weekends and holidays; the last bus back is 16:35 on weekdays and 16:45 on weekends and holidays",
+   "cond": "The official site doesn't say whether it charges (it only says the 2 telescopes at the observatory are free)",
+   "nearby": {
+    "鎖頭紀念碑「ainowa」": [
+     "The ainowa padlock monument",
+     "On the rest house observatory"
+    ]
+   },
+   "_zh": {
+    "name": "湘南平展望台（高麗山公園）",
+    "short": "湘南平",
+    "area": "湘南平",
+    "near": "JR 平塚站北口搭巴士約 23 分，下車就到",
+    "desc": "標高約 180 公尺的泡垂山山頂，有電視塔展望台與高麗山公園休息所展望台兩座，官網寫看得到相模灣、富士山、箱根連山、丹澤與大山，晴天還看得到江之島、三浦半島、房總半島、伊豆半島與大島；入選夜景 100 選。",
+    "floor": "標高約 180 公尺",
+    "hours": "9:30～21:30（休息所展望台）；電視塔展望台 10:00～21:00",
+    "closed": "官網沒寫休日；休息所 9:30～21:30 以外，展望台區域不能進。電視塔展望台由 tvk（テレビ神奈川）管理，開放時間是 2024 年重新開放時的公告",
+    "station": "JR 平塚站北口 3 號線搭平 35 系統到「湘南平」（約 23 分），官網寫下車走一下就到展望台。班次很少：官網 2024/4/24 時刻表從平塚站北口發 9:00、11:13、13:13，以及平日 16:07／週六日假日 16:02；回程末班平日 16:35、週六日假日 16:45",
+    "cond": "官網沒寫收不收費（只寫展望台的 2 台望遠鏡免費）",
+    "nearby": [
+     "鎖頭紀念碑「ainowa」"
+    ]
+   }
+  },
+  "symboltower": {
+   "_of": "f4291b74",
+   "name": "Yokohama Port Symbol Tower observation room (横浜港シンボルタワー)",
+   "short": "Yokohama Port Symbol Tower",
+   "area": "Honmoku Pier",
+   "near": "About 25 min by bus from Sakuragicho Station",
+   "desc": "The observation room is 36.5 m above the ground (42.4 m above sea level), with a view over Yokohama Port; on fine days you can see the Miura and Boso peninsulas, the Tokyo Bay Aqua-Line and even Mt. Fuji.",
+   "floor": "Observation room (36.5 m above the ground)",
+   "hours": "Nov 1 to Feb 28 9:30–16:00; Mar 1 to Jul 20 and Sep 1 to Oct 31 9:30–17:30; Jul 21 to Aug 31 9:30–20:00",
+   "closed": "Closed Dec 30 to Jan 3; closed Feb 9, 2027 for equipment inspection",
+   "station": "City bus 26 to the last stop, Yokohama-ko Symbol Tower (横浜港シンボルタワー): about 40 min from Yokohama Station, about 25 min from Sakuragicho Station",
+   "cond": "Free",
+   "_zh": {
+    "name": "橫濱港 Symbol Tower 展望室（横浜港シンボルタワー）",
+    "short": "橫濱港 Symbol Tower",
+    "area": "本牧埠頭",
+    "near": "櫻木町站前搭巴士約 25 分",
+    "desc": "展望室在地上 36.5 公尺（海拔 42.4 公尺），可以一覽橫濱港；晴天看得到三浦半島、房總半島、東京灣跨海公路，甚至富士山。",
+    "floor": "展望室（地上 36.5 公尺）",
+    "hours": "11/1～2/28 9:30～16:00；3/1～7/20 與 9/1～10/31 9:30～17:30；7/21～8/31 9:30～20:00",
+    "closed": "12/30～1/3 休；2027/2/9 設備點檢休",
+    "station": "市營巴士 26 系統坐到終點「横浜港シンボルタワー」：橫濱站前約 40 分、櫻木町站前約 25 分",
+    "cond": "免費"
+   }
+  },
+  "ichikawa": {
+   "_of": "1c0a84c7",
+   "name": "I-link Town Ichikawa observation facility (アイ・リンクタウン展望施設)",
+   "short": "I-link Town Ichikawa 45F",
+   "area": "Ichikawa Station south exit",
+   "near": "About 3 min walk from JR Ichikawa Station south exit",
+   "desc": "On fine days you can stand on the deck in the breeze coming across the Edogawa River and take in the view, and at night there is a night view. Walk round the observation corridor for a 360-degree view.",
+   "floor": "45th floor",
+   "hours": "9:00–22:00 (observation deck until 21:00)",
+   "closed": "Closed the 1st Monday of each month (the next weekday if that Monday is a holiday) and Dec 29 to Jan 3. The Jan 4 and Feb 1 closures are worked out from that rule",
+   "station": "About 3 min walk from JR Ichikawa Station south exit",
+   "cond": "Free",
+   "_zh": {
+    "name": "市川 I-link Town 展望設施（アイ・リンクタウン展望施設）",
+    "short": "市川 I-link Town 45 樓",
+    "area": "市川站南口",
+    "near": "JR 市川站南口走約 3 分",
+    "desc": "晴天時可以在甲板上吹著渡過江戶川的風看景，晚上有夜景；展望迴廊繞一圈可以 360 度眺望。",
+    "floor": "45 樓",
+    "hours": "9:00～22:00（展望甲板到 21:00）",
+    "closed": "每月第 1 個週一休（遇假日改隔天平日）；12/29～1/3 休。1/4、2/1 是照規則推算",
+    "station": "JR 市川站南口走約 3 分",
+    "cond": "免費"
+   }
+  },
+  "masugata": {
+   "_of": "bb22ea13",
+   "name": "Mt. Masugata observatory, Ikuta Ryokuchi park (枡形山展望台)",
+   "short": "Mt. Masugata observatory",
+   "area": "Ikuta Ryokuchi park",
+   "near": "About 13 min walk from Mukogaoka-Yuen Station south exit (Odakyu) to the park",
+   "desc": "The observatory gives a 360-degree view of central Tokyo and the Tama River.",
+   "hours": "9:00–17:00",
+   "closed": "The official site gives no closing days",
+   "station": "About 13 min walk from Mukogaoka-Yuen Station south exit (Odakyu) to Ikuta Ryokuchi park; the observatory is on Mt. Masugata inside the park",
+   "cond": "The official site doesn't say whether it charges",
+   "_zh": {
+    "name": "生田綠地 枡形山展望台",
+    "short": "枡形山展望台",
+    "area": "生田綠地",
+    "near": "小田急向ヶ丘遊園站南口走約 13 分到綠地",
+    "desc": "展望台可以 360 度眺望東京都心與多摩川。",
+    "hours": "9:00～17:00",
+    "closed": "官網沒寫休日",
+    "station": "小田急向ヶ丘遊園站南口走約 13 分到生田綠地，展望台在綠地裡的枡形山上",
+    "cond": "收費官網沒寫"
+   }
+  },
+  "narita": {
+   "_of": "3ca4074f",
+   "name": "Narita Airport observation decks (Terminal 1 5th floor, Terminal 2 4th floor)",
+   "short": "Narita Airport decks",
+   "area": "Narita Airport",
+   "near": "Narita Airport Station and Airport Terminal 2 Station",
+   "desc": "Observation decks on the 5th floor of Terminal 1 and the 4th floor of Terminal 2, for watching planes take off and land.",
+   "hours": "Apr 1 to Sep 30 6:30–21:00; Oct 1 to Mar 31 7:00–21:00",
+   "closed": "The official site gives no closing days",
+   "station": "Terminal 1 is at Narita Airport Station (Keisei and JR); Terminal 2 is at Airport Terminal 2 Station",
+   "cond": "Open access; the official site doesn't say whether it charges",
+   "_zh": {
+    "name": "成田機場展望台（第 1 航廈 5 樓、第 2 航廈 4 樓）",
+    "short": "成田機場展望台",
+    "area": "成田機場",
+    "near": "成田空港站、空港第 2 ビル站",
+    "desc": "第 1 航廈 5 樓與第 2 航廈 4 樓的展望甲板，可以看飛機起降。",
+    "hours": "4/1～9/30 6:30～21:00；10/1～3/31 7:00～21:00",
+    "closed": "官網沒寫休日",
+    "station": "第 1 航廈在京成、JR 成田空港站；第 2 航廈在空港第 2 ビル站",
+    "cond": "可以自由參觀，收費官網沒寫"
+   }
+  },
+  "shinyokohama": {
+   "_of": "011afa18",
+   "name": "Shin-Yokohama Prince Hotel, 42nd-floor bar Top of Yokohama",
+   "short": "Shin-Yokohama Prince 42F",
+   "area": "Shin-Yokohama",
+   "near": "About 2 min walk from Shin-Yokohama Station",
+   "desc": "The bar on the 42nd floor, the top floor of the hotel next to Shin-Yokohama Station, 150 m above the ground. The official site doesn't give separate Sunday hours, so the table uses the weekday hours; check before you go.",
+   "floor": "42nd floor (150 m above the ground)",
+   "hours": "Mon to Thu 16:00–23:00; Fri 16:00–24:00; Sat 14:00–24:00; holidays 14:00–22:00",
+   "closed": "The official site gives no closing days",
+   "station": "About 2 min walk from Shin-Yokohama Station (JR, subway, Sotetsu and Tokyu)",
+   "cond": "You don't need to stay at the hotel. From 16:00 there's a ¥800 seat charge plus a 13% service charge; dinner from ¥7,500; on Saturdays and holidays, afternoon tea from ¥6,700 from 14:00 to 16:00",
+   "_zh": {
+    "name": "新橫濱王子大飯店 42 樓 Top of Yokohama 酒吧",
+    "short": "新橫濱王子 42 樓",
+    "area": "新橫濱",
+    "near": "新橫濱站走約 2 分",
+    "desc": "新橫濱站旁飯店最上層 42 樓的酒吧，地上 150 公尺。週日的時間官網沒有分開寫，表上照平日算，去之前先確認。",
+    "floor": "42 樓（地上 150 公尺）",
+    "hours": "週一～四 16:00～23:00；週五 16:00～24:00；週六 14:00～24:00；假日 14:00～22:00",
+    "closed": "官網沒寫休日",
+    "station": "JR、地下鐵、相鐵與東急新橫濱站走約 2 分",
+    "cond": "不用住宿。16:00 起座位費 800 円＋服務費 13%；晚餐 7,500 円起，週六與假日 14:00～16:00 有下午茶 6,700 円起"
+   }
+  },
+  "westinyokohama": {
+   "_of": "22caf9d1",
+   "name": "The Westin Yokohama, 23rd-floor Lobby Lounge and Code Bar",
+   "short": "Westin Yokohama 23F",
+   "area": "Minato Mirai",
+   "near": "About 300 m from Takashimacho Station",
+   "desc": "The 23rd floor, the top floor of The Westin Yokohama in Minato Mirai: from the Lobby Lounge you can see Mt. Fuji on clear days, Code Bar has a 180-degree view of the Yokohama cityscape and night view, and Iron Bay is a wood-fire grill restaurant with a night view.",
+   "floor": "23rd floor (top floor)",
+   "hours": "Lobby Lounge 10:00–22:00; Code Bar 15:00–24:00; Iron Bay restaurant 12:00–15:00 and 17:30–22:00",
+   "closed": "The official site gives no closing days",
+   "station": "About 300 m from Takashimacho Station (Yokohama Municipal Subway) and about 500 m from Minatomirai Station (Minatomirai Line) (distances from the hotel's booking page; no walking times given)",
+   "cond": "All three have a smart casual dress code; the official site doesn't give a minimum spend, seat charge or age limit. Examples from the booking page: weekday afternoon tea ¥8,200, Iron Bay business lunch ¥4,000",
+   "_zh": {
+    "name": "橫濱威斯汀 23 樓 Lobby Lounge、Code Bar",
+    "short": "橫濱威斯汀 23 樓",
+    "area": "港未來",
+    "near": "高島町站約 300 公尺",
+    "desc": "港未來威斯汀最上層 23 樓：Lobby Lounge 天氣好的日子看得到富士山，Code Bar 可以 180 度看橫濱街景與夜景，Iron Bay 是看夜景的薪火料理餐廳。",
+    "floor": "23 樓（最上層）",
+    "hours": "Lobby Lounge 10:00～22:00；Code Bar 15:00～24:00；Iron Bay 餐廳 12:00～15:00、17:30～22:00",
+    "closed": "官網沒寫休日",
+    "station": "橫濱市營地下鐵高島町站約 300 公尺、港未來線港未來站約 500 公尺（飯店訂位頁寫的距離，沒寫走幾分）",
+    "cond": "三家都是 smart casual 服裝規定；官網沒寫低消、座位費和年齡限制；訂位頁的例子：平日下午茶 8,200 円、Iron Bay 商務午餐 4,000 円"
+   }
+  },
+  "royalpines": {
+   "_of": "74718c06",
+   "name": "Urawa Royal Pines Hotel, 19th-floor top lounge",
+   "short": "Royal Pines Urawa 19F",
+   "area": "",
+   "near": "7 min walk from Urawa Station west exit",
+   "desc": "A top-floor lounge with 6 m ceilings on the 19th floor of a hotel near Urawa Station, where you can have a drink with the night view in the evening; the restaurant RPR on the same floor also has views out of the windows.",
+   "floor": "19th floor",
+   "hours": "Tea time 12:00–17:00; bar time 17:00–22:00",
+   "closed": "Closed Mondays (open on holidays)",
+   "station": "7 min walk from JR Urawa Station west exit",
+   "cond": "From 17:00 there's a ¥550 table charge plus a 10% service charge. The restaurant RPR on the same floor: lunch from ¥3,300 (closed Mondays); the Chinese restaurant Saiko on the 18th floor: lunch from ¥2,200 (closed Thursdays). The official site gives no age limit",
+   "_zh": {
+    "name": "浦和皇家松樹飯店 19 樓頂樓 Lounge",
+    "short": "浦和皇家松樹 19 樓",
+    "area": "浦和",
+    "near": "浦和站西口走 7 分",
+    "desc": "浦和站附近飯店 19 樓、挑高 6 公尺的頂樓 lounge，晚上可以邊喝邊看夜景；同層餐廳 RPR 也看得到窗外景色。",
+    "floor": "19 樓",
+    "hours": "Tea time 12:00～17:00；Bar time 17:00～22:00",
+    "closed": "週一休（假日照常營業）",
+    "station": "JR 浦和站西口走 7 分",
+    "cond": "17:00 以後桌費 550 円，另加服務費 10%；同層餐廳 RPR 午餐 3,300 円起（週一休），18 樓中餐廳彩湖午餐 2,200 円起（週四休）；官網沒寫年齡限制"
+   }
+  }
+ },
+ "pages": {
+  "/kanto/observation-decks/": {
+   "title": "Greater Tokyo Observation Decks: Hours and Prices for {n} Decks in Tokyo, Yokohama, Enoshima, Chiba and Choshi (Pick a Date)",
+   "desc": "{n} observation decks in Greater Tokyo: {n_region:東京} in Tokyo, plus Yokohama Marine Tower, Cosmo Clock 21, the Osanbashi Pier rooftop, Enoshima Sea Candle, Kawasaki City Hall 25th floor, Chiba Port Tower, the Mt. Nokogiri Ropeway, Choshi Port Tower, Inubosaki Lighthouse, the Mt. Hodo Ropeway and more: opening hours, adult prices and nearest stations. Pick any date in the next 90 days to see that day's hours and suspensions.",
+   "h1": "Greater Tokyo observation decks: opening hours and prices for all {n}",
+   "suns": [
+    "東京",
+    "橫濱"
+   ],
+   "jma": [
+    [
+     "130000",
+     "東京"
+    ],
+    [
+     "140000",
+     "神奈川"
+    ]
+   ],
+   "toc": true,
+   "unverified": true,
+   "sources": true,
+   "free_intro": true,
+   "table_only_regions": [
+    "東京"
+   ],
+   "headings": {
+    "paid": "Observation decks with a ticket (outside Tokyo)",
+    "free": "Viewpoints with no ticket (outside Tokyo)",
+    "cafe": "Order something to go up (outside Tokyo)"
+   },
+   "intro": [
+    {
+     "text": "Tokyo plus Kanagawa, Chiba and Saitama: every place where you can go up for a view, in one table. That's {n_region:東京} in Tokyo, {n_paid} outside Tokyo that need a ticket, {n_free} with no ticket (or where the official site doesn't say it charges) and {n_cafe} where you have to order something to go up. Opening hours, adult prices, whether to book and how far each one is from a station all come from the official sites and city government websites.",
+     "alt": "Tokyo plus Kanagawa, Chiba and Saitama: every place where you can go up for a view, in one table. That's {n_region:東京} in Tokyo, {n_paid} outside Tokyo that need a ticket and {n_free} with no ticket (or where the official site doesn't say it charges). Opening hours, adult prices, whether to book and how far each one is from a station all come from the official sites and city government websites."
+    },
+    {
+     "text": "Each Tokyo deck is described in detail in our {link:/tokyo/observation-decks/|Tokyo observation decks guide}; click a name in the table to go there. If you're only visiting Yokohama, the shorter {link:/yokohama/observation-decks/|Yokohama observation decks} page is enough.",
+     "alt": "Each Tokyo deck is described in detail in our {link:/tokyo/observation-decks/|Tokyo observation decks guide}; click a name in the table to go there."
+    },
+    {
+     "lead": "The short version: ",
+     "dated": [
+      [
+       "2026-12-26",
+       "the Mt. Hodo Ropeway is suspended for regular inspection from Dec 7 to Dec 26"
+      ],
+      [
+       "2027-02-05",
+       "the Mt. Nokogiri Ropeway is suspended for regular inspection from Jan 12 to Feb 5, 2027"
+      ],
+      [
+       "2026-12-07",
+       "Yokohama Marine Tower is closed for maintenance on Dec 7"
+      ]
+     ],
+     "join": "; ",
+     "tail": ". The Sky Garden on the 69th floor of Yokohama Landmark Tower is closed while the building is renovated; the official site says it plans to reopen in 2028 or later.",
+     "alt": "The Sky Garden on the 69th floor of Yokohama Landmark Tower is closed while the building is renovated; the official site says it plans to reopen in 2028 or later."
+    }
+   ],
+   "picks": [
+    "<b>Yokohama at night</b>: Yokohama Marine Tower is open until 22:00; the Osanbashi Pier rooftop plaza is open 24 hours and, according to the official site, free; the Kawasaki Marien observation room is free and open until 21:00, and its official site says it is recognised as a Japan Night View Heritage site.",
+    "<b>To see Mt. Fuji</b>: the official sites of Enoshima Sea Candle, Chiba Port Tower, Mt. Nokogiri, Shonandaira and the Osanbashi rooftop say you can see Mt. Fuji from there; from Choshi Port Tower, only when the winter air is clear.",
+    {
+     "text": "<b>Free</b>: outside Tokyo, the ones whose official sites clearly say they're free are {names_free}; for Tokyo, see {link:/japan-free-observation-decks/|our free observation decks guide}.",
+     "alt": "<b>Free</b>: outside Tokyo, the ones whose official sites clearly say they're free are {names_free}."
+    },
+    "<b>Enoshima in the evening</b>: during the illuminations from Dec 1 to Feb 28, entering the garden where Sea Candle stands after 17:00 costs an extra evening fee of ¥500 for adults.",
+    "<b>Lighthouses</b>: you can climb Inubosaki Lighthouse and Kannonzaki Lighthouse; the visiting donation is ¥300 for junior high school age and up. Kannonzaki closes for lunch from 12:00 to 13:00."
+   ],
+   "body_before": [
+    "<h2 id=\"tokyo\">Inside Tokyo</h2>",
+    {
+     "text": "Hours, access and how to buy tickets for the {n_region:東京} decks in Tokyo ({names_region:東京:8} and more) are all in our {link:/tokyo/observation-decks/|Tokyo observation decks guide}; click a name in the table to jump straight to it.",
+     "alt": "The table above also lists the {n_region:東京} decks in Tokyo ({names_region:東京:8} and more)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are there free observation decks around Tokyo?",
+     "a": "Outside Tokyo, the ones whose official sites clearly say they're free are {names_free}. In Tokyo itself there are free ones too, such as the Tokyo Metropolitan Government Building and the Asakusa Culture Tourist Information Center."
+    },
+    [
+     "Can you still go up to the Sky Garden at Yokohama Landmark Tower?",
+     "The official site says the building is undergoing major renovation and the Sky Garden is closed; it plans to reopen in 2028 or later, with no date set."
+    ],
+    [
+     "Which ropeways stop running in winter?",
+     "The Mt. Hodo Ropeway is suspended for regular inspection from Dec 7 to Dec 26, 2026, and the Mt. Nokogiri Ropeway from Jan 12 to Feb 5, 2027; at other times they also stop in bad weather."
+    ],
+    [
+     "Does Enoshima Sea Candle cost extra in the evening?",
+     "During the illuminations from Dec 1 to Feb 28, entering the Enoshima Samuel Cocking Garden after 17:00 costs an extra evening fee (¥500 for adults), on top of ¥800 for adults for Sea Candle itself. It's open until 21:00 on weekends, holidays and Dec 19 to Dec 30."
+    ]
+   ],
+   "related": [
+    [
+     "/tokyo/observation-decks/",
+     "🌃 Tokyo observation decks",
+     "Skytree, Tokyo Tower, SHIBUYA SKY"
+    ],
+    [
+     "/yokohama/observation-decks/",
+     "⚓ Yokohama observation decks",
+     "Marine Tower, the big Ferris wheel, Osanbashi Pier"
+    ],
+    [
+     "/japan-hakone-freepass/",
+     "♨️ Hakone Free Pass",
+     "Ropeway, pirate ship and mountain railway"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "For night views"
+    ]
+   ],
+   "_of": "94f1c3d2"
+  },
+  "/yokohama/observation-decks/": {
+   "title": "Yokohama Observation Decks: Hours, Prices and Closing Days for {n} Decks (Pick a Date)",
+   "desc": "Observation decks in Yokohama: hours, prices and closing days for Yokohama Marine Tower, the Cosmo Clock 21 Ferris wheel, the free Osanbashi Pier rooftop, Yokohama Port Symbol Tower and Minato no Mieru Oka Park, plus two hotel bars and lounges with a view. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Yokohama observation decks: opening hours and prices for all {n}",
+   "region_label": "Greater Tokyo",
+   "toc": true,
+   "intro": [
+    "{n} places in Yokohama where you can go up for a view. Yokohama Marine Tower and the Cosmo Clock 21 Ferris wheel need a ticket. The Osanbashi Pier rooftop plaza is free and open 24 hours, according to the official site; Yokohama Port Symbol Tower at Honmoku Pier is free (you go by bus); the official site for Minato no Mieru Oka Park doesn't say whether it charges. At the 42nd-floor bar of the Shin-Yokohama Prince Hotel and the 23rd-floor lounge and bar of The Westin Yokohama in Minato Mirai, you have to order something. The Sky Garden on the 69th floor of Yokohama Landmark Tower is closed while the building is renovated; the official site says it plans to reopen in 2028 or later."
+   ],
+   "picks": [
+    "<b>At night</b>: Yokohama Marine Tower is open until 22:00 (last entry 21:30), with night tickets from 18:00; the Osanbashi rooftop is open 24 hours and free.",
+    "<b>Free</b>: the official site says the Osanbashi Pier rooftop plaza is free; from there you see the Minato Mirai high-rises, the big Ferris wheel and Yokohama Bay Bridge.",
+    "<b>Watch out on Thursdays</b>: Cosmo Clock 21 is closed every Thursday in November and December (but open Dec 24 and Dec 31); on weekends it stays open later than on weekdays.",
+    "<b>Marine Tower prices</b>: day tickets are ¥1,000 on weekdays and ¥1,200 on weekends and holidays, and night tickets cost ¥200 more; buying on the official site saves ¥100."
+   ],
+   "faq": [
+    [
+     "Are there free observation decks in Yokohama?",
+     "The official site says the Osanbashi Pier rooftop plaza is free and open 24 hours. The Yokohama Port Symbol Tower observation room is also free (9:30–16:00 in winter, about 25 minutes by bus from Sakuragicho Station). The official site for the Minato no Mieru Oka Park observatory doesn't say whether it charges; the park is open 24 hours."
+    ],
+    [
+     "Can you still go up to the Sky Garden at Yokohama Landmark Tower?",
+     "The official site says the building is undergoing major renovation and the Sky Garden is closed; it plans to reopen in 2028 or later, with no date set."
+    ],
+    [
+     "What time does Yokohama Marine Tower close?",
+     "It's open 10:00–22:00, last entry 21:30; from 18:00 you need a night ticket (¥1,200 on weekdays, ¥1,400 on weekends and holidays)."
+    ],
+    [
+     "How much is the Cosmo Clock 21 Ferris wheel?",
+     "¥1,000 for adults and children alike; one turn takes about 15 minutes. The park tickets you pay with are cash only."
+    ]
+   ],
+   "related": [
+    [
+     "/tokyo/observation-decks/",
+     "🌃 Tokyo observation decks",
+     "Skytree, Tokyo Tower, SHIBUYA SKY"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "For night views"
+    ]
+   ],
+   "_of": "a16ff75a",
+   "_zh": {
+    "lede": "橫濱能上去看景的 7 個地方：橫濱海洋塔、Cosmo Clock 21 大摩天輪要買票，大棧橋屋頂廣場官網寫免費、24 小時開放，本牧埠頭的橫濱港 Symbol Tower 免費（搭巴士去），港見丘公園官網沒寫收不收；新橫濱王子大飯店 42 樓的酒吧、港未來威斯汀 23 樓的 lounge 與酒吧要在店裡消費。橫濱地標塔 69 樓的 Sky Garden 大樓修繕暫停營業，官網寫預定 2028 年以後才重開。",
+    "picks": [
+     "<b>晚上去</b>：橫濱海洋塔開到 22:00（最後入場 21:30），18:00 以後是夜間票；大棧橋屋頂 24 小時開放、免費。",
+     "<b>不想花錢</b>：大棧橋屋頂廣場官網寫免費，看得到港未來的高樓群、大摩天輪和海灣大橋。",
+     "<b>週四要注意</b>：Cosmo Clock 21 11、12 月每週四休園（12/24、12/31 照開）；週末開得比平日晚。",
+     "<b>海洋塔票價</b>：白天票平日 1,000 円、週六日與假日 1,200 円，夜間票再多 200 円；官網買便宜 100 円。"
+    ],
+    "faq": [
+     [
+      "橫濱有免費的觀景台嗎？",
+      "大棧橋屋頂廣場官網寫免費、24 小時開放；橫濱港 Symbol Tower 展望室也免費（冬天 9:30～16:00，櫻木町站前搭巴士約 25 分）；港見丘公園展望台官網沒寫收不收費，公園 24 小時開放。"
+     ],
+     [
+      "橫濱地標塔 Sky Garden 還能上去嗎？",
+      "官網公告大樓大規模修繕，暫停營業，預定 2028 年以後才重新開放，日期未定。"
+     ],
+     [
+      "橫濱海洋塔晚上幾點關？",
+      "10:00～22:00，最後入場 21:30；18:00 以後是夜間票（平日 1,200 円、週六日與假日 1,400 円）。"
+     ],
+     [
+      "Cosmo Clock 21 摩天輪要多少錢？",
+      "大人小孩同價 1,000 円，轉一圈約 15 分；園區票券只收現金。"
+     ]
+    ],
+    "related": [
+     [
+      "/tokyo/observation-decks/",
+      "🌃 東京觀景台懶人包",
+      "晴空塔、東京鐵塔、SHIBUYA SKY"
+     ],
+     [
+      "/japan-night-observation-decks/",
+      "🌃 晚上開到 21 點以後的觀景台",
+      "看夜景用"
+     ]
+    ]
+   }
+  }
+ }
+}

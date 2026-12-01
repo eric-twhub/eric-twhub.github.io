@@ -1,0 +1,414 @@
+{
+ "_of": "bfc7550e",
+ "zh_json": "sanin-decks.json",
+ "region": "山陰",
+ "places": {
+  "境港": "Sakaiminato",
+  "鳥取": "Tottori",
+  "松江": "Matsue",
+  "出雲": "Izumo",
+  "米子": "Yonago"
+ },
+ "cells": {
+  "6:00～22:00（航廈開館時間，送迎甲板單獨的時間官網沒寫）": "6:00–22:00 (terminal opening hours; the official site doesn't give separate hours for the deck)",
+  "官網沒寫開放時間": "Opening hours not stated",
+  "官網沒寫開放時間（三之丸番所 8:30～17:00）": "Opening hours not stated (Sannomaru guardhouse 8:30–17:00)",
+  "屋頂送迎甲板補修工程，限制進入（11 月初到 12 月底）": "Rooftop deck under repair, access restricted (early November to the end of December)",
+  "換展休館（第 18 期 4/23 開幕）": "Closed between exhibitions (the 18th exhibition opens Apr 23)",
+  "要消費（咖啡 450 円）": "Order needed (coffee ¥450)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For castle ruins, parks and airport decks, official sites often say only how to get there, with no word on prices or opening hours; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "島根縣立美術館：宍道湖畔看夕陽的名所（3～9 月開到日落後 30 分），但是在湖邊平地的美術館，不是高處的展望設施，沒放進總表": "Shimane Art Museum: a well-known spot for sunsets over Lake Shinji (open until 30 min after sunset from March to September), but it's a museum on flat ground by the lake, not a raised viewpoint, so it isn't in the table",
+  "飯店一畑（松江）：只查到旅行社頁面介紹最上層是展望溫泉大浴場，是溫泉不是觀景設施": "Hotel Ichibata (Matsue): we only found a travel agency page saying the top floor is a hot-spring bath with a view; it's a bath, not a viewing facility",
+  "松江市役所新廳舍：2026 年全館啟用，沒查到市府介紹一般人可以上去看景的展望樓層": "The new Matsue City Hall building: fully open from 2026, but we found no city page saying the public can go up to an observation floor",
+  "鳥取砂丘コナン空港 屋頂送迎甲板：免費、航廈 6:00～21:30，但官網沒寫看得到什麼，交通頁讀不到，台灣也沒有直飛，先不放": "The rooftop deck at Tottori Sand Dunes Conan Airport: free, and the terminal is open 6:00–21:30, but the official site doesn't say what you can see and its access page couldn't be read, so it's left out for now",
+  "鳥取砂丘會館：是休息站餐廳和土產店，鳥取市觀光協會頁沒寫展望設施": "Tottori Sakyu Kaikan: a rest stop with a restaurant and souvenir shop; the Tottori City Tourism Association page doesn't mention a viewing area",
+  "米子市區、皆生溫泉的飯店高樓餐廳或酒吧：沒找到官網寫看得到景色、一般人可以用的店": "Hotel restaurants and bars on high floors in central Yonago and Kaike Onsen: we found none whose official site says it has a view and is open to anyone",
+  "久松山山頂（鳥取城跡山上之丸）：併在鳥取城跡那一列": "The summit of Mt. Kyusho (Tottori Castle's Sanjo-no-maru): included in the Tottori Castle ruins entry",
+  "鳥取砂丘觀光吊椅：是往返砂丘入口的吊椅（大人往返 500 円），併在砂丘センター那一列": "Tottori Sand Dunes sightseeing lift: a chairlift to and from the dunes entrance (adults ¥500 return), included in the Sakyu Center entry"
+ },
+ "decks": {
+  "yumeminato": {
+   "_of": "24f3e331",
+   "name": "Yume Minato Tower observation room (夢みなとタワー)",
+   "short": "Yume Minato Tower",
+   "area": "Takenouchi Danchi, Sakaiminato",
+   "near": "About 24 min walk from Takamatsucho Station on the JR Sakai Line",
+   "desc": "Sakaiminato's landmark tower. The observation room is 43 m above the ground, with a 360-degree view of the Sea of Japan. To the east are the Sea of Japan and Mt. Daisen, the highest peak in the Chugoku region; to the west, the Nakaumi lagoon, the Matsue skyline across the water and the Eshima Ohashi Bridge, and sunsets over the Nakaumi are on Japan's list of 100 best sunsets. To the south you can see planes at Yonago Kitaro Airport and the Yumigahama Peninsula; to the north, Sakaiminato, the ridges of the Shimane Peninsula and the ferries to the Oki Islands. There are seasonal decorations for Christmas and New Year. On snowy or very cold days the glass may fog up.",
+   "floor": "Observation room (43 m above the ground)",
+   "hours": "9:00–17:00",
+   "last": "30 min before closing",
+   "closed": "Closed the 2nd Wednesday of each month (the next day if that's a holiday); the official site doesn't mention New Year",
+   "price_detail": "High school age and over ¥300, elementary and junior high school students ¥150, preschoolers free; groups of 10 or more ¥250 for high school age and over",
+   "book": "No booking needed",
+   "station": "From JR Yonago Station take the JR Sakai Line to Takamatsucho Station, then walk about 1.9 km (about 24 min). Yonago Station to Sakaiminato Station is about 40 min, then about 15 min by taxi. Sakaiminato also has a shared bus you book ahead, Minatoru (みなとーる) (¥100 per ride, no service Dec 31 to Jan 3)",
+   "_zh": {
+    "name": "夢みなとタワー 展望室（夢みなとタワー）",
+    "short": "夢みなとタワー",
+    "area": "境港竹內團地",
+    "near": "JR 境線高松町站走約 24 分",
+    "desc": "境港的地標塔，展望室在地上 43 公尺，360 度看日本海。東側是日本海和中國地方最高峰大山，西側是中海與對岸松江的街景、江島大橋，中海上的夕陽入選夕陽百選；南側看得到米子鬼太郎機場的飛機起降和弓ヶ濱半島，北側是境港市區、島根半島的山稜與往隱岐的渡輪。聖誕節與年末年始會換季節裝飾。下雪或很冷的日子玻璃可能起霧。",
+    "floor": "展望室（地上 43 公尺）",
+    "hours": "9:00～17:00",
+    "last": "閉館前 30 分停止受理",
+    "closed": "每月第 2 個週三休（遇假日改隔天）；年末年始官網沒寫",
+    "price_detail": "高中生以上 300 円、國中小學生 150 円、幼兒免費；10 人以上團體高中生以上 250 円",
+    "book": "不用預約",
+    "station": "JR 米子站搭 JR 境線，在高松町站下車走約 1.9 公里（約 24 分）；米子站到境港站約 40 分，境港站搭計程車約 15 分。境港市另有預約制的共乘巴士「みなとーる」（每趟 100 円，12/31～1/3 停駛）"
+   }
+  },
+  "sandmuseum": {
+   "_of": "a1377ff2",
+   "name": "Sand Museum observation plaza, Tottori Sand Dunes (鳥取砂丘 砂の美術館)",
+   "short": "Sand Museum",
+   "area": "Tottori Sand Dunes",
+   "near": "1 min walk from the Suna no Bijutsukan-mae (砂の美術館前) bus stop",
+   "desc": "The world's first museum of sculptures made of sand, with a new exhibition by sculptors from abroad each year. The 17th exhibition, \"World Trip in Sand: Spain\", runs until Jan 3, 2027. The observation plaza outside the building looks over the Tottori Sand Dunes next door and the Sea of Japan, and the 3rd-floor gallery lets you look down on the sculptures. The exhibition hall is cold in winter, so dress warmly.",
+   "floor": "Outdoor observation plaza (inside the paid area; you pass it first if you come in by the side entrance)",
+   "hours": "9:00–18:00",
+   "last": "17:30",
+   "closed": "Open over New Year while an exhibition is on; closed Jan 4 to Apr 22, 2027. The side entrance on the Sakyu Center side is open 10:00–15:00 on weekdays and 9:00–16:00 on weekends and holidays",
+   "price_detail": "General ¥800, elementary to high school students ¥400, preschoolers free; groups of 20 or more ¥600 / ¥300. A pass for the 17th exhibition (unlimited visits while it runs) is ¥1,400 general",
+   "book": "No booking needed",
+   "station": "From the JR Tottori Station bus terminal take the Tottori Sakyu line bus, about 21 min, to Suna no Bijutsukan-mae (砂の美術館前), then walk 1 min; or take the Iwami-Iwai line to Sakyu Higashiguchi (砂丘東口) and walk 5 min. On weekends and holidays there's also the Loop Kirinjishi (ループ麒麟獅子) sightseeing bus, about 20 min. It's a 1 min walk from the Sakyu Center viewpoint to the side entrance",
+   "_zh": {
+    "name": "鳥取砂丘 砂の美術館 展望廣場（鳥取砂丘 砂の美術館）",
+    "short": "砂の美術館",
+    "area": "鳥取砂丘",
+    "near": "巴士「砂の美術館前」下車走 1 分",
+    "desc": "世界第一座用砂當素材的雕刻美術館，每年請海外雕刻家來做新展。第 17 期「砂で世界旅行・スペイン」展到 2027/1/3。館外的展望廣場一次看得到旁邊的鳥取砂丘和日本海，3 樓迴廊可以從上往下看砂像。冬天展示室很冷，要穿暖。",
+    "floor": "戶外展望廣場（在付費區內，從副入口進來會先經過）",
+    "hours": "9:00～18:00",
+    "last": "17:30",
+    "closed": "會期中年末年始也照開；2027/1/4～4/22 休館。靠砂丘センター那側的副入口：平日 10:00～15:00、週六日與假日 9:00～16:00",
+    "price_detail": "一般 800 円、國小到高中生 400 円，未上小學免費；20 人以上團體 600 円／300 円。第 17 期通行證（會期內不限次數）一般 1,400 円",
+    "book": "不用預約",
+    "station": "JR 鳥取站巴士總站搭路線巴士鳥取砂丘線約 21 分，在「砂の美術館前」下車走 1 分；或搭岩美岩井線在「砂丘東口」下車走 5 分。週六日與假日另有觀光周遊巴士「ループ麒麟獅子」約 20 分。從砂丘センター 見晴之丘走 1 分到副入口"
+   }
+  },
+  "matsuejo": {
+   "_of": "6b4d2414",
+   "name": "Matsue Castle keep (国宝 松江城)",
+   "short": "Matsue Castle",
+   "area": "Tonomachi",
+   "near": "Lake Line bus to Kokuho Matsuejo (Otemae) (国宝松江城（大手前）)",
+   "desc": "One of Japan's 12 surviving original castle keeps, designated a National Treasure in 2015. The top, 5th floor of the keep is the Tengu-no-ma (天狗の間), with a 360-degree view of Matsue. You take off your shoes to go into the keep and carry them in a bag.",
+   "floor": "5th floor of the keep (Tengu-no-ma at the top)",
+   "hours": "8:30–17:00",
+   "last": "16:30 from October to March, 17:30 from April to September",
+   "closed": "Open every day; hours may change during events. The Honmaru grounds are open 8:00–17:30 from October to March and 8:00–18:30 from April to September",
+   "price_detail": "Keep: adults ¥1,200 (price from Jul 1, 2026), elementary and junior high school students free; groups of 30 or more ¥960. Entry to the Honmaru grounds is free. A combined ticket for Matsue Castle, the Lafcadio Hearn Memorial Museum and the Samurai Residence, sold online, is ¥1,760",
+   "book": "No booking needed; you can skip the ticket window with a web ticket from the official site",
+   "station": "From JR Matsue Station take the Matsue city bus Gurutto Matsue Lake Line (ぐるっと松江レイクライン) to Kokuho Matsuejo (Otemae) (国宝松江城（大手前）) (the official site doesn't say how long the walk is from there). The airport bus from Izumo Enmusubi Airport to JR Matsue Station takes about 35 min, and from Yonago Kitaro Airport about 45 min",
+   "_zh": {
+    "name": "松江城天守（国宝 松江城）",
+    "short": "松江城天守",
+    "area": "殿町",
+    "near": "Lake Line 巴士「国宝松江城（大手前）」下車",
+    "desc": "全國 12 座現存天守之一，2015 年指定國寶。天守最上層 5 樓叫「天狗の間」，360 度看得到松江市區。進天守要脫鞋，鞋子裝袋帶著走。",
+    "floor": "天守 5 樓（最上層天狗の間）",
+    "hours": "8:30～17:00",
+    "last": "10～3 月 16:30、4～9 月 17:30",
+    "closed": "全年無休；有活動時時間可能變動。本丸 10～3 月 8:00～17:30、4～9 月 8:00～18:30 開門",
+    "price_detail": "天守 大人 1,200 円（2026/7/1 起的價格），小學生與國中生免費；30 人以上團體 960 円。本丸入場免費。另有網路販售的松江城＋小泉八雲紀念館＋武家屋敷三館共通券 1,760 円",
+    "book": "不用預約；官網有 Web 票可以不排售票口",
+    "station": "JR 松江站搭松江市營巴士「ぐるっと松江レイクライン」，在「国宝松江城（大手前）」下車（下車後走幾分官網沒寫）。出雲緣結機場搭機場巴士到 JR 松江站約 35 分，米子鬼太郎機場約 45 分"
+   }
+  },
+  "hinomisaki": {
+   "_of": "ffada7a7",
+   "name": "Izumo Hinomisaki Lighthouse (出雲日御碕灯台)",
+   "short": "Izumo Hinomisaki Lighthouse",
+   "area": "Hinomisaki, Taisha",
+   "near": "About 5 min walk from the Hinomisaki Todai (日御碕灯台) Ichibata bus stop",
+   "desc": "Japan's tallest stone lighthouse, 43.7 m from its base to the top. It was first lit in 1903, is one of the world's 100 most important lighthouses, and was designated an Important Cultural Property in 2022. The cape is a line of cliffs and black rocks pounded by the Sea of Japan, and you can climb the lighthouse for the sea view. There's a small lighthouse exhibition room next to it.",
+   "floor": "Upper part of the lighthouse (44 m tall; the light is 63 m above mean sea level)",
+   "hours": "9:00–12:00, 13:00–16:30",
+   "last": "20 min before the end of each morning and afternoon session",
+   "closed": "The official site doesn't give closing days; you may not be able to climb in bad weather. From Mar 1, 2026 it closes for lunch 12:00–13:00; from March to September it stays open until 17:00 in the afternoon on weekends, holidays, Golden Week and Aug 10 to 19",
+   "price_detail": "Entry donation ¥300 for junior high school age and over; free for elementary school age and under, and for holders of a disability certificate plus one companion",
+   "book": "No booking needed",
+   "station": "From JR Izumoshi Station take the Ichibata bus Hinomisaki line, about 1 hour, to Hinomisaki Todai (日御碕灯台), then walk about 5 min; or get off at Hinomisaki (日御碕) (about 55 min) and walk about 15 min",
+   "_zh": {
+    "name": "出雲日御碕燈台（出雲日御碕灯台）",
+    "short": "出雲日御碕燈台",
+    "area": "大社町日御碕",
+    "near": "一畑巴士「日御碕灯台」下車走約 5 分",
+    "desc": "日本最高的石造燈塔，基礎到塔頂 43.7 公尺，1903 年點燈，入選世界燈塔 100 選，2022 年指定國家重要文化財。岬角是日本海浪拍打的斷崖與黑色礁岩海岸，可以登塔看海景。旁邊有燈塔資料展示室。",
+    "floor": "燈塔上層（燈塔高 44 公尺，燈火在平均海面上 63 公尺）",
+    "hours": "9:00～12:00、13:00～16:30",
+    "last": "上午、下午都是結束前 20 分",
+    "closed": "官網沒寫休日；天氣不好時可能不能登塔。2026/3/1 起 12:00～13:00 午休；3～9 月的週六日、假日、黃金週、8/10～19 下午開到 17:00",
+    "price_detail": "參觀寄付金 國中生以上 300 円；小學生以下、持身心障礙手冊者與同行 1 人免費",
+    "book": "不用預約",
+    "station": "JR 出雲市站搭一畑巴士日御碕線約 1 小時，在「日御碕灯台」下車走約 5 分；或在「日御碕」下車（約 55 分）走約 15 分"
+   }
+  },
+  "yonagojo": {
+   "_of": "87b0fa39",
+   "name": "Yonago Castle ruins, keep foundation (米子城跡)",
+   "short": "Yonago Castle ruins",
+   "area": "Minatoyama Park",
+   "near": "About 3 min walk from the Yonagojo-mae (米子城前) Dandan bus stop to the trail entrance",
+   "desc": "A castle built on Mt. Minato, about 90 m above sea level, whose summit once had a five-tier keep and a four-tier secondary keep. The buildings were all taken down in the Meiji era, but the stone walls are well preserved, and it became a National Historic Site in 2006. From the keep foundation you see Mt. Daisen and the Nakaumi lagoon. Around Feb 20 and Oct 22 each year the sun rises right over the summit of Daisen, called Diamond Daisen (ダイヤモンド大山), and in May and from July to August you can see the Orange Road (オレンジロード), the path of the setting sun reflected on the Nakaumi. The way up is a footpath, and it's very dark at night.",
+   "floor": "Keep foundation on the summit of Mt. Minato (about 90 m above sea level)",
+   "hours": "Opening hours not stated (Sannomaru guardhouse 8:30–17:00)",
+   "closed": "Not stated",
+   "station": "From JR Yonago Station take the Dandan bus (history route) to Yonagojo-mae (米子城前), then walk about 3 min to the Masugata trail entrance; or walk from JR Yonago Station to Masugata in about 15 min. From the Masugata trail entrance it's about 15 min on foot to the keep foundation on the summit",
+   "cond": "The official site doesn't mention an entry fee for the castle ruins; the area around them is Minatoyama Park",
+   "_zh": {
+    "name": "米子城跡 天守台（米子城跡）",
+    "short": "米子城跡",
+    "area": "湊山公園",
+    "near": "だんだん巴士「米子城前」下車走約 3 分到登城口",
+    "desc": "蓋在標高約 90 公尺湊山上的城，山頂原本有五重天守與四重副天守。建築在明治時代全拆了，石垣保存得很好，2006 年指定國史跡。天守台看得到大山和中海；每年 2/20 前後與 10/22 前後有太陽從大山山頂升起的「ダイヤモンド大山」，5 月與 7～8 月看得到映在中海上的夕陽之路「オレンジロード」。上山是步道，晚上很暗。",
+    "floor": "湊山山頂天守台（標高約 90 公尺）",
+    "hours": "官網沒寫開放時間（三之丸番所 8:30～17:00）",
+    "closed": "官網沒寫",
+    "station": "JR 米子站搭だんだん巴士（歷史路線），在「米子城前」下車走約 3 分到枡形登城口；從 JR 米子站走到枡形約 15 分。枡形登城口走到湊山山頂的天守台約 15 分",
+    "cond": "城跡門票官網沒寫；城跡周邊是湊山公園"
+   }
+  },
+  "yonagoairport": {
+   "_of": "589e5f9e",
+   "name": "Yonago Kitaro Airport observation deck (米子鬼太郎空港 送迎デッキ)",
+   "short": "Yonago Kitaro Airport",
+   "area": "Yonago Kitaro Airport, Sakaiminato",
+   "near": "Yonago Kuko Station on the JR Sakai Line (the official site doesn't say how long the walk is)",
+   "desc": "The terminal's observation deck, where you can watch planes take off and land. The terminal is full of Kitaro photo spots.",
+   "floor": "Terminal roof (marked 3F observation deck on the floor map)",
+   "hours": "6:00–22:00 (terminal opening hours; the official site doesn't give separate hours for the deck)",
+   "closed": "Access restricted for repairs from early November to the end of December 2026",
+   "station": "From JR Yonago Station take the JR Sakai Line to Yonago Kuko Station (¥240); the official site doesn't say how long the walk is from there. The airport bus from JR Matsue Station takes about 45 min",
+   "cond": "The official site doesn't say whether it charges or is free",
+   "_zh": {
+    "name": "米子鬼太郎機場 送迎甲板（米子鬼太郎空港 送迎デッキ）",
+    "short": "米子鬼太郎機場",
+    "area": "米子鬼太郎機場・境港市",
+    "near": "JR 境線米子空港站（走幾分官網沒寫）",
+    "desc": "航廈的送迎甲板，可以看飛機起飛和降落，台灣虎航的米子航線也在這裡起降。航廈裡到處有鬼太郎的拍照點。",
+    "floor": "航廈屋頂（樓層圖標 3F 送迎甲板）",
+    "hours": "6:00～22:00（航廈開館時間，送迎甲板單獨的時間官網沒寫）",
+    "closed": "2026 年 11 月初到 12 月底補修工程，限制進入",
+    "station": "JR 米子站搭 JR 境線到米子空港站（240 円），走幾分官網沒寫；JR 松江站搭機場巴士約 45 分",
+    "cond": "官網沒寫收費，也沒寫免費"
+   }
+  },
+  "sakyucenter": {
+   "_of": "9945b7f3",
+   "name": "Sakyu Center Miharashi-no-Oka viewing terrace (砂丘センター 見晴らしの丘)",
+   "short": "Sakyu Center",
+   "area": "Tottori Sand Dunes",
+   "near": "Right at the Sakyu Center Tenbodai (砂丘センター展望台) bus stop",
+   "desc": "A visitor center beside the Tottori Sand Dunes, with a viewing terrace on the restaurant roof that takes in the dunes and the Sea of Japan in one go, so you get a sense of how big the dunes are. It's also the starting point of the sightseeing chairlift, about 5 min to the dunes entrance. The side entrance of the Sand Museum is a 1 min walk away.",
+   "floor": "Restaurant roof",
+   "hours": "9:00–17:00",
+   "closed": "Open every day",
+   "station": "From the JR Tottori Station bus terminal take the Tottori Sakyu line bus (route number 39) or the Loop Kirinjishi (ループ麒麟獅子) sightseeing bus (route number 09, weekends and holidays only), about 20 min, to Sakyu Center Tenbodai (砂丘センター展望台)",
+   "cond": "The official site doesn't say whether the rooftop terrace charges; the sightseeing chairlift costs extra (adults ¥500 return, ¥300 one way, 9:30–16:00)",
+   "_zh": {
+    "name": "砂丘センター 見晴之丘 眺望露台（砂丘センター 見晴らしの丘）",
+    "short": "砂丘センター",
+    "area": "鳥取砂丘",
+    "near": "巴士「砂丘センター展望台」下車即到",
+    "desc": "鳥取砂丘旁的觀光中心，餐廳屋頂是眺望露台（展望台），鳥取砂丘和日本海一次看完，看得出砂丘有多大。這裡也是觀光吊椅的起點，搭約 5 分到砂丘入口。走 1 分到砂の美術館副入口。",
+    "floor": "餐廳屋頂",
+    "hours": "9:00～17:00",
+    "closed": "無休",
+    "station": "JR 鳥取站巴士總站搭路線巴士鳥取砂丘線（行先番號 39）或觀光周遊巴士「ループ麒麟獅子」（行先番號 09，只在週六日與假日行駛）約 20 分，在「砂丘センター展望台」下車即到",
+    "cond": "官網沒寫屋頂眺望露台要不要收費；觀光吊椅另計（大人往返 500 円、單程 300 円，9:30～16:00）"
+   }
+  },
+  "tottorijo": {
+   "_of": "2aa180cc",
+   "name": "Tottori Castle ruins and Kyusho Park (鳥取城跡・久松公園)",
+   "short": "Tottori Castle ruins",
+   "area": "Higashimachi",
+   "near": "Kururi (くる梨) loop bus to Jinpukaku / Kenritsu Hakubutsukan (仁風閣・県立博物館)",
+   "desc": "A castle built in the Warring States period, where Toyotomi Hideyoshi starved out the defenders in a famous siege. Most of the buildings are gone, leaving the stone walls and the keep foundation; the Otemon gate and its bridge have been rebuilt. From Kyusho Park at the foot of the hill it's about 10 min on foot to the Ninomaru, a viewpoint over Tottori city, and about 40 min to the Sanjo-no-maru on the summit of Mt. Kyusho. It's a well-known cherry blossom spot in spring and has autumn leaves in autumn. Jinpukaku, next to the park, is closed for a long restoration.",
+   "floor": "Ninomaru (about 10 min walk from Kyusho Park); Sanjo-no-maru (summit of Mt. Kyusho, about 40 min walk)",
+   "hours": "Opening hours not stated",
+   "closed": "Not stated",
+   "station": "From JR Tottori Station take the ¥100 Kururi (くる梨) loop bus, green line, about 8 min, to Jinpukaku / Kenritsu Hakubutsukan (仁風閣・県立博物館) or Shiritsu Budokan (市立武道館); it's right there. On weekends and holidays the Loop Kirinjishi (ループ麒麟獅子) sightseeing bus also goes to Tottori Joseki (鳥取城跡) in about 9 min, then walk about 5 min",
+   "cond": "The official site doesn't say whether it charges or is free",
+   "_zh": {
+    "name": "鳥取城跡・久松公園（鳥取城跡・久松公園）",
+    "short": "鳥取城跡",
+    "area": "東町",
+    "near": "循環巴士くる梨「仁風閣・県立博物館」下車",
+    "desc": "戰國時代築城，是豐臣秀吉斷糧攻城的舞台。建築大多拆除，留下石垣和天守台，大手門與橋已經復原。從山腳的久松公園走約 10 分到二之丸，是看得到鳥取市區的展望點；走約 40 分到久松山山頂的山上之丸。春天是賞櫻名所，秋天看紅葉。公園旁的仁風閣修復工程中長期休館。",
+    "floor": "二之丸（久松公園走約 10 分）；山上之丸（久松山山頂，走約 40 分）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "JR 鳥取站搭 100 円循環巴士「くる梨」綠線約 8 分，在「仁風閣・県立博物館」或「市立武道館」下車即到；週六日與假日也可以搭觀光周遊巴士「ループ麒麟獅子」約 9 分到「鳥取城跡」，走約 5 分",
+    "cond": "官網沒寫收費，也沒寫免費"
+   }
+  },
+  "izumoairport": {
+   "_of": "c23065de",
+   "name": "Izumo Enmusubi Airport observation deck (出雲縁結び空港 送迎デッキ)",
+   "short": "Izumo Enmusubi Airport",
+   "area": "Hikawa",
+   "near": "Airport bus: about 30 min from JR Izumoshi Station, about 35 min from JR Matsue Station",
+   "desc": "The observation deck on the 3rd floor of the terminal, where you can watch planes take off and land and see the parked aircraft up close, along with Lake Shinji, Matsue, Mt. Daisen and Mt. Sanbe.",
+   "floor": "3rd floor of the terminal",
+   "hours": "6:30–20:30",
+   "closed": "Open every day; may close in bad weather",
+   "station": "Airport bus from JR Izumoshi Station about 30 min, from JR Matsue Station about 35 min, from Izumo Taisha about 40 min",
+   "cond": "Free",
+   "_zh": {
+    "name": "出雲緣結機場 送迎甲板（出雲縁結び空港 送迎デッキ）",
+    "short": "出雲緣結機場",
+    "area": "斐川",
+    "near": "機場巴士：JR 出雲市站約 30 分、JR 松江站約 35 分",
+    "desc": "航廈 3 樓的送迎甲板，可以近看飛機起降和停機坪上的飛機，也看得到宍道湖、松江市區、大山和三瓶山。",
+    "floor": "航廈 3 樓",
+    "hours": "6:30～20:30",
+    "closed": "年中無休；天氣不好時可能不開放",
+    "station": "JR 出雲市站搭機場巴士約 30 分；JR 松江站搭機場巴士約 35 分；出雲大社搭機場巴士約 40 分",
+    "cond": "入場免費"
+   }
+  },
+  "towerscafe": {
+   "_of": "5b441efc",
+   "name": "TOWER's CAFE, 4th floor of Yume Minato Tower (喫茶 TOWER's CAFE)",
+   "short": "Yume Minato Tower 4th-floor cafe",
+   "area": "Takenouchi Danchi, Sakaiminato",
+   "near": "About 24 min walk from Takamatsucho Station on the JR Sakai Line",
+   "desc": "A cafe on the 4th floor of Yume Minato Tower, bright and open, with views of the Chugoku mountain ridges running down from Mt. Daisen and white sailing boats on the sea.",
+   "floor": "4th floor",
+   "hours": "10:00–16:00 (last order 15:30)",
+   "closed": "Closed Wednesdays (the next day if that's a holiday)",
+   "station": "From JR Yonago Station take the JR Sakai Line to Takamatsucho Station, then walk about 1.9 km (about 24 min); or about 15 min by taxi from Sakaiminato Station",
+   "cond": "You don't need an observation room ticket to go in; coffee or tea ¥450, curry rice from ¥600, cake set ¥860",
+   "_zh": {
+    "name": "夢みなとタワー 4 樓 TOWER's CAFE（喫茶 TOWER's CAFE）",
+    "short": "夢みなとタワー 4 樓咖啡",
+    "area": "境港竹內團地",
+    "near": "JR 境線高松町站走約 24 分",
+    "desc": "夢みなとタワー 4 樓的咖啡店，店內明亮開闊，看得到從大山連下去的中國山地稜線和海上的白色帆船。",
+    "floor": "4 樓",
+    "hours": "10:00～16:00（最後點餐 15:30）",
+    "closed": "每週三休（遇假日改隔天）",
+    "station": "JR 米子站搭 JR 境線，在高松町站下車走約 1.9 公里（約 24 分）；境港站搭計程車約 15 分",
+    "cond": "不用買展望室門票就能進；咖啡、紅茶 450 円，咖哩飯 600 円起，蛋糕套餐 860 円"
+   }
+  }
+ },
+ "pages": {
+  "/sanin/observation-decks/": {
+   "_of": "f2b0cc6d",
+   "title": "San'in Observation Decks: Hours and Prices for {n} Viewpoints in Tottori, Yonago, Matsue and Izumo (Pick a Date)",
+   "desc": "Observation decks in Tottori, Yonago, Sakaiminato, Matsue and Izumo: opening hours, adult prices and closing days for the Sand Museum, Sakyu Center, Yume Minato Tower, Matsue Castle, Hinomisaki Lighthouse and the airport decks. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "San'in observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "{n} places in Tottori, Yonago, Sakaiminato, Matsue and Izumo where you can go up for a view. In Tottori: the Sand Museum, Sakyu Center and the Tottori Castle ruins. In Yonago and Sakaiminato: Yume Minato Tower and its 4th-floor cafe, the Yonago Castle ruins and Yonago Kitaro Airport. In Matsue: the Matsue Castle keep. In Izumo: Hinomisaki Lighthouse and Izumo Enmusubi Airport. For castle ruins and the viewpoints by the dunes, official sites often give only the location, with no hours or prices; the table says so where that's the case."
+   ],
+   "picks": [
+    "<b>Tottori Sand Dunes</b>: the observation plaza outside the Sand Museum takes in the dunes and the Sea of Japan in one view, ¥800 for adults; the viewing terrace on the Sakyu Center roof also looks over the whole dunes.",
+    "<b>Starting from Yonago Airport</b>: Yume Minato Tower in Sakaiminato is 43 m up, ¥300 for adults, with views of Mt. Daisen and the Nakaumi lagoon; the 4th-floor cafe doesn't need an observation room ticket.",
+    "<b>Castles</b>: Matsue Castle has an original keep, and its top floor, the Tengu-no-ma, has a 360-degree view of Matsue, ¥1,200 for adults; the keep foundation at the Yonago Castle ruins looks out to Mt. Daisen and the Nakaumi.",
+    "<b>Izumo</b>: Izumo Hinomisaki Lighthouse is Japan's tallest stone lighthouse, and you can climb it for ¥300 (adults); it's closed to climbers 12:00–13:00.",
+    {
+     "dated": [
+      [
+       "2026-12-31",
+       "the rooftop deck at Yonago Kitaro Airport is under repair, with access restricted from early November to the end of December"
+      ],
+      [
+       "2027-04-22",
+       "the Sand Museum closes between exhibitions from Jan 4 to Apr 22, 2027, and the 18th exhibition opens Apr 23"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": "; ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Where's the best view of the Tottori Sand Dunes?",
+     "The observation plaza outside the Sand Museum (adults ¥800, 9:00–18:00) and the viewing terrace on the Sakyu Center roof (9:00–17:00) both look over the whole dunes and the Sea of Japan. Sakyu Center is also where the sightseeing chairlift starts, about 5 min to the dunes entrance."
+    ],
+    [
+     "When is Yume Minato Tower closed?",
+     "It's closed the 2nd Wednesday of each month; pick a date in the table to check. From October to March it's open 9:00–17:00, and from April to September until 18:00. Adults ¥300."
+    ],
+    [
+     "What time does the Matsue Castle keep close?",
+     "8:30–17:00 from October to March, until 18:00 from April to September. Adults ¥1,200. You take off your shoes to go into the keep and carry them in a bag."
+    ],
+    [
+     "Can you go up Izumo Hinomisaki Lighthouse?",
+     "Yes, you can climb it for ¥300 (adults), 9:00–12:00 and 13:00–16:30. At 43.7 m from base to top, it's Japan's tallest stone lighthouse."
+    ]
+   ],
+   "related": [
+    [
+     "/yonago/conan-museum/",
+     "🔍 Detective Conan museum",
+     "How to get there from Yonago"
+    ],
+    [
+     "/hiroshima/observation-decks/",
+     "🗼 Hiroshima observation decks",
+     "Miyajima, Onomichi, Fukuyama"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Viewpoints whose official sites say they're free"
+    ]
+   ],
+   "_zh": {
+    "lede": "鳥取、米子、境港、松江、出雲能上去看景的地方，共 10 處：鳥取 3 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 4 處（夢みなとタワー、米子城跡、米子鬼太郎機場）、松江 1 處（松江城天守）、出雲 2 處（出雲日御碕燈台、出雲緣結機場）。城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收，表上照實寫。",
+    "picks": [
+     "<b>看鳥取砂丘</b>：砂の美術館館外的展望廣場一次看得到砂丘和日本海，大人 800 円；砂丘センター屋頂的眺望露台也看得到整片砂丘。",
+     "<b>從米子機場出發</b>：境港夢みなとタワー地上 43 公尺，大人 300 円，看得到大山與中海；4 樓咖啡不用買展望室門票。",
+     "<b>看城</b>：松江城是現存天守，最上層「天狗の間」360 度看松江市區，大人 1,200 円；米子城跡天守台看得到大山和中海。",
+     "<b>出雲</b>：出雲日御碕燈台是日本最高的石造燈塔，可以登塔，大人 300 円，中午 12:00～13:00 不能上。",
+     "<b>這陣子要注意</b>：米子鬼太郎機場屋頂送迎甲板補修，11 月初到 12 月底限制進入；砂の美術館 2027/1/4～4/22 換展休館，第 18 期 4/23 開幕。"
+    ],
+    "faq": [
+     [
+      "鳥取砂丘從哪裡看最清楚？",
+      "砂の美術館館外的展望廣場（大人 800 円，9:00～18:00）和砂丘センター屋頂的眺望露台（9:00～17:00）都看得到整片砂丘和日本海。砂丘センター也是觀光吊椅的起點，搭約 5 分到砂丘入口。"
+     ],
+     [
+      "夢みなとタワー哪天休？",
+      "每月第 2 個週三休館，表上可以選日期看；10～3 月 9:00～17:00，4～9 月到 18:00，大人 300 円。"
+     ],
+     [
+      "松江城天守幾點關？",
+      "10～3 月 8:30～17:00，4～9 月到 18:00，大人 1,200 円。進天守要脫鞋，鞋子裝袋帶著走。"
+     ],
+     [
+      "出雲日御碕燈台可以上去嗎？",
+      "可以登塔，大人 300 円，9:00～12:00、13:00～16:30。燈塔從基礎到塔頂 43.7 公尺，是日本最高的石造燈塔。"
+     ]
+    ],
+    "related": [
+     [
+      "/yonago/conan-museum/",
+      "🔍 柯南博物館",
+      "米子出發怎麼去"
+     ],
+     [
+      "/hiroshima/observation-decks/",
+      "🗼 廣島觀景台",
+      "宮島、尾道、福山"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   }
+  }
+ }
+}

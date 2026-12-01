@@ -1,0 +1,38 @@
+{
+ "page": "/en/japan-hakone-freepass/",
+ "dir": "japan-hakone-freepass",
+ "_說明": "英文版箱根周遊券頁的插圖牆，圖與中文版共用（illust/sp/japan-hakone-freepass/），說明文字是 japan-hakone-freepass.json 的英文版；before／end_of 對的是英文頁的 h2。中文版第四張提醒卡講 Klook／KKday 比較表，英文頁比較表只有官方與 KKday，所以對的是「Official EMot or KKday」",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What one pass gets you",
+   "intro": "The pass covers 8 kinds of transport. You can ride the mountain train, the cable car, the ropeway and the sightseeing cruise as often as you like, and Hakone's best-known sights are along the way.",
+   "gallery": [
+    ["train", "The Hakone Tozan Train climbs 8.9 km from Hakone-Yumoto to Gora in about 40 minutes, up gradients of 80‰, with 3 switchbacks on the way"],
+    ["cablecar", "The Tozan Cable Car from Gora to Sounzan: 1.2 km in about 10 minutes, climbing 209 m"],
+    ["ropeway", "The Ropeway runs about 4 km from Sounzan to Togendai in about 30 minutes; between Owakudani and Togendai you can see Mt Fuji and Lake Ashi"],
+    ["owakudani", "Owakudani was formed by an eruption of Mt Hakone more than 3,000 years ago, and the slopes still steam and smell of sulfur"],
+    ["ship", "The pirate-ship sightseeing cruise on Lake Ashi takes about 30 minutes from Motohakone-ko to Togendai-ko; the pass covers standard class"],
+    ["torii", "Hakone Shrine near Motohakone-ko: its torii gate, a symbol of peace, stands in the waters of Lake Ashi"]
+   ]
+  },
+  {
+   "end_of": "What the pass covers",
+   "remind": [
+    ["r-bus", "Two bus companies use the same roads", "Hakone Tozan Bus is covered, Izuhakone Bus isn't; they are different companies, so check which one it is before you board."]
+   ]
+  },
+  {
+   "end_of": "The Ropeway in winter",
+   "remind": [
+    ["r-ropeway", "During the closure weeks, leave extra time to get back", "Replacement buses run on the closed section and the pass covers them, but Odakyu warns they get crowded and the roads can be congested. If you need to catch a Romancecar, allow more time."]
+   ]
+  },
+  {
+   "end_of": "Official EMot or KKday",
+   "remind": [
+    ["r-counter", "Exchange a KKday voucher before 4 pm", "You can only exchange it at the service centers at Shinjuku (West Exit) or Odawara, and the Shinjuku West Exit counter closes at 16:00. A pass exchanged at Odawara can only start from Odawara, so plan ahead if you set off in the afternoon."]
+   ]
+  }
+ ]
+}

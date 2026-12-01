@@ -1,0 +1,48 @@
+{
+ "page": "/en/japan-fujiko-museum/",
+ "dir": "japan-fujiko-museum",
+ "_說明": "英文版藤子・F・不二雄博物館頁的插圖牆，圖與中文版共用（illust/sp/japan-fujiko-museum/），說明文字是 japan-fujiko-museum.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's inside",
+   "intro": "The museum centres on Fujiko F. Fujio's original manga artwork, with a theater, a manga corner and a rooftop square. Here are a few places the official site describes.",
+   "gallery": [
+    [
+     "gallery",
+     "Exhibition Room I on the 1st floor shows mainly original manga pages, plus color artwork drawn for book covers"
+    ],
+    [
+     "desk",
+     "The artist's room on the 1st floor has the desk Fujiko F. Fujio used, under a huge bookcase packed with reference material"
+    ],
+    [
+     "theater",
+     "The F Theater has a 200-inch screen showing original short animations you can only see at the museum"
+    ],
+    [
+     "manga",
+     "In the manga corner on the 2nd floor you can read Fujiko F. Fujio's works freely"
+    ],
+    [
+     "gacha",
+     "The 2nd floor has an area of small hands-on activities, including the popular capsule toy machines with goods you can only get here"
+    ],
+    [
+     "rooftop",
+     "The rooftop is a grassy square with several photo spots, looking out over the greenery around the museum"
+    ]
+   ]
+  },
+  {
+   "end_of": "Inside the museum",
+   "remind": [
+    [
+     "r-theater",
+     "One F Theater showing per person",
+     "You get an F Theater ticket when you enter, good for one showing. The first showing is at 10:20, then every 20 minutes, and the films change from time to time."
+    ]
+   ]
+  }
+ ]
+}
