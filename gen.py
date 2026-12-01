@@ -2540,13 +2540,23 @@ def en_alt(zh_url):
             f'<link rel="alternate" hreflang="en" href="{SITE}{U(en_url)}">'
             f'<link rel="alternate" hreflang="x-default" href="{SITE}{U(zh_url)}">')
 
-def en_switch(zh_url):
-    """中文頁上的小連結，指向英文版"""
+def lang_toggle(zh_url, cur):
+    """中英切換鈕。兩版放在 h1 上面同一個位置，點了跳到另一個語言的網址。
+    不做同一網址用 JS 切換：Googlebot 不會按按鈕、也不帶語言偏好，只看得到預設語言，
+    英文版就不會被收錄（Google 多語言網站指南建議每個語言一個網址）。"""
     en_url = EN_PAGES.get(zh_url)
     if not en_url:
         return ''
-    return (f'<p class="disc" style="margin:.2rem 0 .4rem">🌐 <a href="{U(en_url)}" hreflang="en" lang="en">'
-            'Read this page in English</a></p>')
+    base = 'display:inline-block;padding:4px 14px;font-size:.85rem;font-weight:700;text-decoration:none;line-height:1.5;'
+    def seg(lab, url, code, hl, me):
+        if me:
+            return f'<span aria-current="page" lang="{code}" style="{base}background:var(--acc);color:#fff">{lab}</span>'
+        return f'<a href="{U(url)}" hreflang="{hl}" lang="{code}" style="{base}color:var(--ink)">{lab}</a>'
+    return ('<div class="langtg" style="display:flex;justify-content:flex-end;margin:.5rem 0 -.3rem">'
+            '<span role="group" aria-label="中文 / English" style="display:inline-flex;border:1.5px solid var(--acc);'
+            'border-radius:999px;overflow:hidden;background:var(--card)">'
+            + seg('中文', zh_url, 'zh-Hant', 'zh-TW', cur == 'zh') + seg('English', en_url, 'en', 'en', cur == 'en')
+            + '</span></div>')
 
 def en_head(title, desc, zh_url, extra=''):
     en_url = EN_PAGES[zh_url]
@@ -2560,19 +2570,13 @@ def en_topnav(zh_url):
                     for u, t in _EN_NAV)
     return ('<!--nh--><nav class="top">'
             f'<details name="topnav"><summary>🌙 Japan after dark</summary><div class="dd">{links}</div></details>'
-            f'<a href="{U(zh_url)}" hreflang="zh-TW" lang="zh-Hant">中文</a>'
             f'<details class="burger"><summary>☰ Menu</summary><div class="dd">{links}</div></details>'
             '</nav><!--/nh-->')
-
-def en_back(zh_url):
-    return (f'<p class="disc" style="margin:.2rem 0 .4rem">🌐 <a href="{U(zh_url)}" hreflang="zh-TW" lang="zh-Hant">'
-            '中文版</a> (this site is written mainly in Traditional Chinese, for travelers from Taiwan)</p>')
 
 def en_foot():
     return f'''<p class="note">
 Prices are in Japanese yen, as listed by each official source. This page has no affiliate links and no ads.<br>
-Follow us: {SOCIAL_LINKS.replace("　·　", " · ")}<br>
-Last updated <!--lm-->{NOWS}<!--/lm--> · <a href="{U("/about/")}" lang="zh-Hant">About this site (in Chinese)</a>
+Last updated <!--lm-->{NOWS}<!--/lm-->
 </p></div>{SF_JS}{NAV_JS}{TBL_JS}{LB_JS}</body></html>'''
 
 def _reg_window(c):
@@ -16559,8 +16563,8 @@ if os.path.exists('splash.json'):
       head(_sp_title, _sp_desc, 'osaka/splash/',
            '<script type="application/ld+json">' + _sp_ld + '</script>' + en_alt('/osaka/splash/'))
       + topnav() + crumbs([('首頁', '/'), ('大阪', '/osaka/'), ('Splash', None)])
+      + lang_toggle('/osaka/splash/', 'zh')
       + '<h1>大阪櫻川 Splash 秀酒吧，進門前要知道的幾件事</h1>'
-      + en_switch('/osaka/splash/')
       + f'<p class="lede">Splash（{html.escape(SP["name_ja"])}）在大阪浪速區櫻川一棟大樓的地下 1 樓，'
         f'官網形容是只有這裡看得到的舞台秀，入場之後不限時間。'
         f'官網整頁都是圖片，這頁把上面寫的價格、營業日與規定整理成文字。'
@@ -16720,8 +16724,8 @@ if os.path.exists('splash.json'):
         write('en/osaka/splash/index.html',
           en_head(SE['title'], SE['desc'], '/osaka/splash/', '<script type="application/ld+json">' + _spe_ld + '</script>')
           + en_topnav('/osaka/splash/')
+          + lang_toggle('/osaka/splash/', 'en')
           + f'<h1>{_e(SE["h1"])}</h1>'
-          + en_back('/osaka/splash/')
           + f'<p class="lede">{_e(SE["lede"])}</p>'
           + '<div class="today">'
             f'<div class="tday">From the official site and the building calendar, checked {SP["checked"]}</div>'
@@ -34439,8 +34443,8 @@ if os.path.exists('nightlife.json'):
         write(f'{_path}index.html',
           head(C['title'], C['desc'], _path, '<script type="application/ld+json">' + _ld + '</script>' + en_alt(f'/{_path}'))
           + topnav() + crumbs([('首頁', '/')] + ([(_nm, f'/{_k}/')] if os.path.exists(f'{_k}/index.html') else []) + [(f'{_nm}夜生活', None)])
+          + lang_toggle(f'/{_path}', 'zh')
           + f'<h1>{html.escape(C["h1"])}</h1>'
-          + en_switch(f'/{_path}')
           + f'<p class="lede">{html.escape(C["lede"])}</p>'
           + ('<div class="today"><div class="tday">晚上出門前先看</div>'
              f'<div class="tans">{"；".join(_ans)}</div>'
@@ -34528,8 +34532,8 @@ if os.path.exists('nightlife.json'):
             write(f'en/{_path}index.html',
               en_head(CE['title'], CE['desc'], f'/{_path}', '<script type="application/ld+json">' + _ldE + '</script>')
               + en_topnav(f'/{_path}')
+              + lang_toggle(f'/{_path}', 'en')
               + f'<h1>{html.escape(CE["h1"])}</h1>'
-              + en_back(f'/{_path}')
               + f'<p class="lede">{html.escape(CE["lede"])}</p>'
               + ('<div class="today"><div class="tday">Before you head out</div>'
                  f'<div class="tans">{"; ".join(_ansE)}</div>'

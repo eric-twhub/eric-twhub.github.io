@@ -341,7 +341,7 @@
    ]
   },
   "voices": {
-   "none": "We looked for Chinese-language reviews with a link on PTT and Dcard (Taiwanese forums) and on Threads, and haven't found one yet. We'll add a summary here if we do."
+   "none": "So far we have searched Chinese-language forums and Threads for first-hand reviews with a link, and haven't found one. We'll add a summary here if we do."
   },
   "unverified": [
    {
@@ -365,7 +365,7 @@
     "why": "There's no online booking, only a phone number, and the site doesn't say whether walk-ins get in. Neither KKday nor Klook lists the venue."
    },
    {
-    "what": "Whether staff speak English or Chinese",
+    "what": "Whether staff speak English",
     "why": "The official site doesn't say."
    },
    {
