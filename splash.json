@@ -238,5 +238,141 @@
    "what": "1 月以後哪幾天有開",
    "why": "大樓首頁目前只公布到 12 月。"
   }
- ]
+ ],
+ "en": {
+  "title": "Splash Osaka Show Bar (Sakuragawa): ¥12,000 Entry, Opening Days, Rules and Access",
+  "desc": "Splash (i Splash) is a show bar in the basement of the Apollo 1 Building in Sakuragawa, Osaka. ¥12,000 per person with no time limit and one alcoholic drink included. There's no fixed closing day, so this page turns the official opening calendar into a month view. Wednesday deals, payment, no photos, 20+ only.",
+  "h1": "Splash Show Bar in Sakuragawa, Osaka: What to Know Before You Go",
+  "lede": "Splash (i スプラッシュ) is in the basement of a building in Sakuragawa, Naniwa-ku, Osaka. The official site describes it as a stage show you can only see here, with no time limit once you're in. That site is made up entirely of images, so this page sets out its prices, opening days and rules in plain text.",
+  "fee_items": [
+   [
+    "Entry fee",
+    "¥12,000 per person"
+   ],
+   [
+    "Time limit",
+    "None"
+   ],
+   [
+    "Extension fees",
+    "None"
+   ],
+   [
+    "Alcoholic drinks",
+    "1 included with entry"
+   ],
+   [
+    "Juice",
+    "Unlimited, with no time limit"
+   ],
+   [
+    "Payment",
+    "Credit cards (VISA, Mastercard, JCB, AMEX, Diners) and PayPay"
+   ]
+  ],
+  "spend_note": "Among the 'welcome' notes on the official site is one saying that guests who accidentally spend too much are welcome too, followed by: if you have so much fun that you overspend, that's on you.",
+  "wed": [
+   "Dance tickets (ダンスチケット): 11 for the usual price of 10",
+   "Stalls selling cheap drinks and snacks",
+   "Half price on bottles of every kind",
+   "A capsule-toy machine (Apollo Gacha) stocked with lots of prizes",
+   "Scratch cards, with prizes that include getting your entry fee back"
+  ],
+  "rules": [
+   "No one under 20 admitted",
+   "No photos and no video; the official site says no exceptions, whatever the reason",
+   "The whole venue is non-smoking, apart from the designated smoking area",
+   "Solo guests, women and groups are all welcome",
+   "Birthdays, surprises and anniversaries can be arranged with the staff in advance, and the venue can be booked out"
+  ],
+  "access": [
+   [
+    "Sakuragawa Station (Osaka Metro)",
+    "1 min walk"
+   ],
+   [
+    "JR Namba Station (OCAT)",
+    "5 min walk"
+   ]
+  ],
+  "addr": "Apollo 1 Building B1F, 2-5-19 Sakuragawa, Naniwa-ku, Osaka",
+  "days_src": "From the November and December opening calendars on the building's homepage (updated Oct 12, 2026), where each day lists the bars that are open. ",
+  "after_note": "The December calendar marks the box after the 31st as 'whole building closed'. ",
+  "events": [
+   {
+    "n": "Apollo no Hi SUPER (building-wide year-end event)",
+    "what": [
+     "¥5,000 off if you arrive before 19:00",
+     "¥3,000 off if you arrive between 19:01 and 20:00",
+     "All-you-can-drink beer until those times"
+    ],
+    "note": "The poster says some bars may not offer it on some days, so ask each bar; it also doesn't say what the discount comes off."
+   }
+  ],
+  "show": {
+   "items": [
+    [
+     "How the venue describes itself",
+     "The official site opens with 'Walk down the stairs and there's a playground for grown-ups', and plays up its 'dazzling shows and heartfelt hospitality'"
+    ],
+    [
+     "The show in the official photos",
+     "Several women dance together as a group on stage, in front of a sequin curtain and beer neon signs. Costumes vary: feathers, a Hawaiian look with flower tutus and leis, warrior outfits with prop swords and more"
+    ],
+    [
+     "What the audience can do",
+     "The official site invites everyone to join in the fun. The bar sells dance tickets (ダンスチケット), with 11 for the price of 10 on Wednesdays, but the site doesn't say how much one costs or what they're for"
+    ],
+    [
+     "Who it is for",
+     "The official site says solo guests, women and groups are all very welcome. Birthdays, surprises and anniversaries can be arranged with the staff in advance, and private bookings and group dinners are accepted"
+    ],
+    [
+     "No photos",
+     "The official site bans photos and video for any reason, so there's no footage to preview; the photos on the official site are all you have to go on"
+    ]
+   ],
+   "note": "The official site doesn't say how many shows there are a night, when each one starts or how long it lasts. Ask at the venue or call.",
+   "src": [
+    [
+     "Splash official site",
+     "https://apollo-1bld.com/isplash-bf/official.html"
+    ]
+   ]
+  },
+  "voices": {
+   "none": "We looked for Chinese-language reviews with a link on PTT and Dcard (Taiwanese forums) and on Threads, and haven't found one yet. We'll add a summary here if we do."
+  },
+  "unverified": [
+   {
+    "what": "Show times and how many shows a night",
+    "why": "The official site only says it opens at 18:00; there is no show schedule."
+   },
+   {
+    "what": "Closing time",
+    "why": "The official site and the building homepage only say OPEN 18:00."
+   },
+   {
+    "what": "How much a dance ticket costs and what it gets you",
+    "why": "The official site only mentions them in the Wednesday promotion, with no price list."
+   },
+   {
+    "what": "Whether tax or a service charge is added",
+    "why": "The official site only says entry is ¥12,000 per person."
+   },
+   {
+    "what": "Whether you need to book",
+    "why": "There's no online booking, only a phone number, and the site doesn't say whether walk-ins get in. Neither KKday nor Klook lists the venue."
+   },
+   {
+    "what": "Whether staff speak English or Chinese",
+    "why": "The official site doesn't say."
+   },
+   {
+    "what": "Which days it is open from January",
+    "why": "The building homepage has only published up to December so far."
+   }
+  ],
+  "_of": "15aa5ef5"
+ }
 }

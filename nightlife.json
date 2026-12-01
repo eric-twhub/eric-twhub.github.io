@@ -19,31 +19,59 @@
      "name": "道頓堀",
      "text": "大阪南區的代表性鬧區，固力果、かに道楽的巨大立體看板一字排開，道頓堀通兩邊都是餐廳，河邊有步道とんぼりリバーウォーク，也有搞笑劇場。",
      "station": "難波站（Osaka Metro 御堂筋線、千日前線、四つ橋線，近鐵、南海）出站就到",
-     "src": "https://osaka-info.jp/spot/dotonbori/"
+     "src": "https://osaka-info.jp/spot/dotonbori/",
+     "en": {
+      "name": "Dotonbori",
+      "text": "Minami's signature nightlife strip. Giant signs like the Glico running man and the Kani Doraku crab line the street, both sides of Dotonbori-dori are packed with restaurants, there's a riverside promenade (Tombori River Walk), and there are comedy theaters too.",
+      "station": "Right outside Namba Station (Osaka Metro Midosuji, Sennichimae and Yotsubashi lines; Kintetsu; Nankai)",
+      "_of": "36566e0b"
+     }
     },
     {
      "name": "裏難波",
      "ja": "裏なんば",
      "text": "難波巷子裡的和、洋、中餐廳超過 100 家，以立飲小店為主。大阪觀光局的說法是，在這裡一間喝完換下一間（ハシゴ酒）是常態。範圍大約北到千日前、南到なんさん通、東到黑門市場、西到高島屋一帶。",
-     "src": "https://osaka-info.jp/spot/gastronomy-urananba/"
+     "src": "https://osaka-info.jp/spot/gastronomy-urananba/",
+     "en": {
+      "name": "Ura-Namba",
+      "text": "The back streets of Namba hold more than 100 Japanese, Western and Chinese restaurants, mostly small standing bars. As the tourism bureau puts it, moving from one bar to the next (hashigo-zake) is the norm here. The area runs roughly from Sennichimae in the north to Nansan-dori in the south, and from Kuromon Market in the east to around Takashimaya in the west.",
+      "_of": "9af76bf5"
+     }
     },
     {
      "name": "心齋橋・美國村",
      "ja": "心斎橋・アメリカ村",
      "text": "心齋橋筋商店街連同大丸、PARCO 約有 180 家服飾與餐飲店，旁邊的美國村是年輕人的流行地。官方介紹沒有特別寫晚上。",
      "station": "心齋橋站（御堂筋線、長堀鶴見綠地線），到商店街走 1 分、到美國村走 3 分",
-     "src": "https://osaka-info.jp/modelcourse/minami/"
+     "src": "https://osaka-info.jp/modelcourse/minami/",
+     "en": {
+      "name": "Shinsaibashi and Amerikamura",
+      "text": "Shinsaibashi-suji shopping street, together with Daimaru and PARCO, has about 180 fashion and food shops, and next door Amerikamura (America Village) is where young Osaka hangs out. The official write-up doesn't say anything specific about nighttime.",
+      "station": "Shinsaibashi Station (Midosuji and Nagahori Tsurumi-ryokuchi lines): 1 min walk to the shopping street, 3 min to Amerikamura",
+      "_of": "41a26f82"
+     }
     },
     {
      "name": "梅田・北新地",
      "text": "大阪北區（キタ）。大阪觀光局寫梅田和北新地高級餐廳與酒吧很多；晚上可以上梅田藍天大廈的空中庭園看夜景。",
-     "src": "https://osaka-info.jp/modelcourse/kita/"
+     "src": "https://osaka-info.jp/modelcourse/kita/",
+     "en": {
+      "name": "Umeda and Kitashinchi",
+      "text": "Osaka's northern hub (Kita). The tourism bureau notes that Umeda and Kitashinchi have plenty of upscale restaurants and bars, and at night you can go up to the Floating Garden Observatory on the Umeda Sky Building for the city lights.",
+      "_of": "a86b6052"
+     }
     },
     {
      "name": "新世界",
      "text": "通天閣所在的老街區，有ジャンジャン橫丁的串炸店與土手燒店、大河豚燈籠看板。",
      "station": "惠美須町站（堺筋線）出站就到；動物園前站走 3 分",
-     "src": "https://osaka-info.jp/spot/shinsekai/"
+     "src": "https://osaka-info.jp/spot/shinsekai/",
+     "en": {
+      "name": "Shinsekai",
+      "text": "An old-school neighborhood around Tsutenkaku tower, with kushikatsu (deep-fried skewers) and doteyaki (stewed beef sinew) joints along Jan Jan Yokocho and a giant pufferfish lantern sign.",
+      "station": "Right outside Ebisucho Station (Sakaisuji Line); 3 min walk from Dobutsuen-mae Station",
+      "_of": "cdae4bb2"
+     }
     }
    ],
    "food_lede": "下面幾個都是很多店集中在一起的地方，營業時間各店不同，大阪觀光局的頁面也寫「依店家而定」。",
@@ -54,14 +82,29 @@
      "text": "兩條長 80 公尺、寬 3 公尺的石板巷，有老字號割烹、酒吧、大阪燒與串炸店。",
      "hours": "各店不同",
      "station": "難波站走 5 分",
-     "src": "https://osaka-info.jp/spot/hozenji-yokocho/"
+     "src": "https://osaka-info.jp/spot/hozenji-yokocho/",
+     "en": {
+      "name": "Hozenji Yokocho",
+      "text": "Two stone-paved alleys, each 80 m long and 3 m wide, lined with long-established kappo restaurants, bars, okonomiyaki and kushikatsu shops.",
+      "hours": "Varies by shop",
+      "station": "5 min walk from Namba Station",
+      "_of": "2859f8cf"
+     }
     },
     {
      "name": "ジャンジャン橫丁",
      "text": "通天閣腳下約 180 公尺的拱廊商店街，正式名稱是南陽通商店街。有串炸（醬汁不能沾兩次）、燒肉、食堂、壽司、烏龍麵和立飲居酒屋。",
      "hours": "各店不同",
      "station": "JR 新今宮站、地鐵動物園前站走 5 分",
-     "src": "https://osaka-info.jp/spot/janjan-yokocho-alley/"
+     "src": "https://osaka-info.jp/spot/janjan-yokocho-alley/",
+     "en": {
+      "name": "Jan Jan Yokocho",
+      "ja": "ジャンジャン横丁",
+      "text": "A covered shopping arcade about 180 m long at the foot of Tsutenkaku; its official name is Nanyo-dori Shotengai. You'll find kushikatsu (no double-dipping in the shared sauce), yakiniku, set-meal diners, sushi, udon and standing izakaya.",
+      "hours": "Varies by shop",
+      "station": "5 min walk from JR Shin-Imamiya Station or Dobutsuen-mae subway station",
+      "_of": "907f386d"
+     }
     },
     {
      "name": "瀧見小路",
@@ -69,7 +112,14 @@
      "text": "梅田藍天大廈地下 1 樓，重現昭和初期街景的美食街，有串炸、大阪燒、洋食和居酒屋。看完空中庭園的夜景可以直接下樓吃。",
      "hours": "各店不同",
      "station": "JR 大阪站走約 9 分",
-     "src": "https://osaka-info.jp/spot/takimi-koji/"
+     "src": "https://osaka-info.jp/spot/takimi-koji/",
+     "en": {
+      "name": "Takimi Koji",
+      "text": "A food alley on the B1 floor of the Umeda Sky Building, recreating a street from the early Showa era, with kushikatsu, okonomiyaki, yoshoku (Japanese-style Western food) and izakaya. Handy for dinner right after the Floating Garden night view.",
+      "hours": "Varies by shop",
+      "station": "About 9 min walk from JR Osaka Station",
+      "_of": "f724b5e1"
+     }
     },
     {
      "name": "Time Out Market 大阪",
@@ -77,7 +127,14 @@
      "text": "把關西名店集中在一個屋簷下的美食市集，就在大阪站うめきた那一側。",
      "hours": "11:00～23:00",
      "station": "JR 大阪站うめきた改札出來就到",
-     "src": "https://osaka-info.jp/spot/time_out_market_osaka/"
+     "src": "https://osaka-info.jp/spot/time_out_market_osaka/",
+     "en": {
+      "name": "Time Out Market Osaka",
+      "text": "A food hall that brings well-known Kansai restaurants together under one roof, on the Umekita side of Osaka Station.",
+      "hours": "11:00–23:00",
+      "station": "Right outside the Umekita gate of JR Osaka Station",
+      "_of": "ed9f2efb"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容，時間與價格是官網或大阪觀光局寫的。",
@@ -88,7 +145,15 @@
      "time": "每天 3 場以上，時間依公演而定",
      "book": "官網 FANY チケット、全家便利商店、劇場窗口；當日券在劇場售票處",
      "src": "https://ngk.yoshimoto.co.jp/ticket/",
-     "src2": "https://osaka-info.jp/spot/namba-grand-kagetsu/"
+     "src2": "https://osaka-info.jp/spot/namba-grand-kagetsu/",
+     "en": {
+      "name": "Namba Grand Kagetsu (NGK)",
+      "ja": "なんばグランド花月",
+      "text": "Yoshimoto Kogyo's comedy theater, staging manzai (double-act stand-up), rakugo (seated comic storytelling) and Yoshimoto Shinkigeki (slapstick comedy plays), with 858 seats. The official site says there are at least three shows a day, special events included, from morning to night, 365 days a year.",
+      "time": "At least 3 shows a day; times vary by program",
+      "book": "The official FANY Ticket site, FamilyMart convenience stores or the theater box office; same-day tickets at the box office",
+      "_of": "0031ef82"
+     }
     },
     {
      "name": "道頓堀遊船",
@@ -97,7 +162,15 @@
      "time": "11:00～21:00，每小時 00 分、30 分出航",
      "price": "大人 2,000 円、學生（國中以上）1,000 円、兒童 500 円",
      "book": "出航前 10 分鐘還能網路預約（先付款），也可以到售票處買當天指定時間的票；不接受電話預約",
-     "src": "https://osaka-info.jp/spot/tombori-river-cruise/"
+     "src": "https://osaka-info.jp/spot/tombori-river-cruise/",
+     "en": {
+      "name": "Tombori River Cruise",
+      "text": "A guided boat ride of about 20 minutes on the Dotonbori River.",
+      "time": "11:00–21:00, departing on the hour and half hour",
+      "price": "Adults ¥2,000, students (junior high and up) ¥1,000, children ¥500",
+      "book": "Book online (prepaid) up to 10 minutes before departure, or buy a ticket for a set time that day at the ticket counter. No phone bookings",
+      "_of": "14c2f1ea"
+     }
     },
     {
      "name": "OSAKA NIGHTSTREAM（中之島夜間遊船）",
@@ -105,19 +178,37 @@
      "time": "EAST COURSE 01：週六日 17:30、19:00",
      "price": "EAST COURSE 01：4,000 円",
      "book": "官網購票，3 個月前開賣",
-     "src": "https://osaka-nightstream.jp/"
+     "src": "https://osaka-nightstream.jp/",
+     "en": {
+      "name": "OSAKA NIGHTSTREAM (Nakanoshima night cruise)",
+      "text": "A scheduled night cruise around Nakanoshima that started on October 3, 2026. EAST COURSE 01 runs from Osaka Castle to Yodoyabashi in about 40 to 50 minutes, with an AR guide and a food experience.",
+      "time": "EAST COURSE 01: Sat and Sun at 17:30 and 19:00",
+      "price": "EAST COURSE 01: ¥4,000",
+      "book": "Tickets on the official site, on sale 3 months ahead",
+      "_of": "ee77d471"
+     }
     }
    ],
    "venues": [
     {
      "path": "/osaka/splash/",
      "name": "櫻川 Splash",
-     "text": "官網價目、營業日曆、去過的人怎麼說"
+     "text": "官網價目、營業日曆、去過的人怎麼說",
+     "en": {
+      "name": "Splash, Sakuragawa",
+      "text": "Entry fee, opening calendar and house rules",
+      "_of": "b042b3f2"
+     }
     },
     {
      "path": "/osaka/burlesque/",
      "name": "北新地 Burlesque 大阪",
-     "text": "「大阪有 63 ANGEL 嗎」的答案"
+     "text": "「大阪有 63 ANGEL 嗎」的答案",
+     "en": {
+      "name": "Burlesque Osaka, Kitashinchi",
+      "text": "Prices and show times from the official site",
+      "_of": "7d9b899b"
+     }
     }
    ],
    "kkday": [
@@ -145,22 +236,38 @@
    "safety": [
     {
      "text": "梅田一帶（キタ）與難波、心齋橋一帶（ミナミ）是大阪市指定的拉客禁止區域。除了店家自己門口，在路上拉客、等客、找人去上班都禁止，不分業種；不聽市府命令的會被罰 5 萬日圓以下過料，還可能被公布姓名",
-     "src": "https://www.city.osaka.lg.jp/shimin/page/0000455432.html"
+     "src": "https://www.city.osaka.lg.jp/shimin/page/0000455432.html",
+     "en": {
+      "text": "Umeda (Kita) and the Namba/Shinsaibashi area (Minami) are designated no-touting zones in Osaka City. Apart from a shop's own doorway, soliciting customers on the street, loitering to wait for them, or recruiting workers is banned for every kind of business. Anyone who ignores a city order faces a non-criminal fine (karyo) of up to ¥50,000 and may have their name made public.",
+      "_of": "238269a0"
+     }
     },
     {
      "text": "大阪府警提醒：被拉客也不要跟去，可能被帶到敲竹槓的店或違法的風俗店。キャバクラ這類坐檯陪酒的店，依法本來就不能在路上拉客。遇到糾紛打 110 或到最近的派出所",
-     "src": "https://www.police.pref.osaka.lg.jp/seikatsu/anzen/8/02/14135.html"
+     "src": "https://www.police.pref.osaka.lg.jp/seikatsu/anzen/8/02/14135.html",
+     "en": {
+      "text": "Osaka Prefectural Police advise against following touts: you could end up in a rip-off bar or an illegal adult business. Hostess clubs (kyabakura), where staff sit and drink with you, aren't allowed to tout on the street under the law in the first place. If you get into a dispute, call 110 or go to the nearest police box (koban).",
+      "_of": "4c2b0bd7"
+     }
     },
     {
      "text": "南警察署的「ぼったくり警報」寫到南區常見的手法：在交友軟體認識的人帶你進店，說好喝到飽 3,000 日圓，結帳卻要價數十萬日圓。進店前先問清楚價錢，刷卡時看清楚金額",
-     "src": "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/8/1/16201.html"
+     "src": "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/8/1/16201.html",
+     "en": {
+      "text": "Minami Police Station's rip-off alert (bottakuri keiho) describes a common trick in Minami: someone you met on a dating app takes you to a bar, promises all-you-can-drink for ¥3,000, and the bill comes to several hundred thousand yen. Ask the price before you go in, and check the amount before you pay by card.",
+      "_of": "5ddfef55"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。",
    "transit": [
     {
      "name": "Osaka Metro 時刻表查詢",
-     "src": "https://kensaku.osakametro.co.jp/timetable/ja/"
+     "src": "https://kensaku.osakametro.co.jp/timetable/ja/",
+     "en": {
+      "name": "Osaka Metro timetable search",
+      "_of": "2e8dc31a"
+     }
     }
    ],
    "faq": [
@@ -180,7 +287,70 @@
      "在大阪被拉客怎麼辦？",
      "不要跟去。梅田與難波、心齋橋一帶是大阪市的拉客禁止區域，除了店家自己門口，在路上拉客就違反條例。遇到糾紛打 110 或到派出所。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Osaka",
+    "card": "Dotonbori, Ura-Namba, Shinsekai",
+    "title": "Osaka Nightlife Guide: Dotonbori, Ura-Namba and Shinsekai After Dark, Shows, Night Views and Last Trains",
+    "desc": "Where to go at night in Osaka: Dotonbori, Ura-Namba, Shinsaibashi, Umeda/Kitashinchi and Shinsekai; Hozenji Yokocho and Jan Jan Yokocho; Yoshimoto's NGK comedy theater and river cruises; observation decks open late; and Osaka's no-touting zones.",
+    "h1": "Osaka at Night: Where to Go, Eat Late, Catch a Show and See the City Lights",
+    "lede": "Osaka's nightlife splits into two hubs: Minami in the south (Dotonbori, Ura-Namba, Shinsaibashi) and Kita in the north (Umeda, Kitashinchi). Add Shinsekai at the foot of Tsutenkaku tower and you have the five main areas. This page pulls together what the Osaka Convention & Tourism Bureau, the City of Osaka and Osaka Prefectural Police publish: what each area is like after dark, where to eat late, which shows are on, and what to do if someone on the street tries to steer you into a bar.",
+    "tip": "Umeda and the Namba/Shinsaibashi area are designated no-touting zones in Osaka City. If someone on the street offers to take you to a bar, don't follow them.",
+    "areas_lede": "Nightlife areas featured by the Osaka Convention & Tourism Bureau. All of them are close to a subway station.",
+    "food_lede": "Each of these is a cluster of many small places. Hours vary from shop to shop, which is also all the tourism bureau's own pages say.",
+    "shows_lede": "None of these are adult entertainment. Times and prices come from the official sites or the Osaka tourism bureau.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable.",
+    "faq": [
+     [
+      "Where is the nightlife in Osaka?",
+      "The Osaka tourism bureau highlights Dotonbori, Ura-Namba and Shinsaibashi in the south (Minami), Umeda and Kitashinchi in the north (Kita), and Shinsekai around Tsutenkaku tower. Ura-Namba is mostly small standing bars, and according to the bureau, hopping from one to the next is the norm."
+     ],
+     [
+      "What shows can I see in Osaka at night?",
+      "Non-adult options include Yoshimoto's Namba Grand Kagetsu (manzai and Shinkigeki comedy, at least three shows a day), the Tombori River Cruise on the Dotonbori River (until 21:00) and the OSAKA NIGHTSTREAM night cruise around Nakanoshima (weekends)."
+     ],
+     [
+      "Are there show bars or nightclubs in Osaka?",
+      "If you mean bars with a stage show, we cover Splash in Sakuragawa and Burlesque Osaka in Kitashinchi, each with prices and opening days on its own page. Kyabakura are hostess clubs where staff sit and drink with you; by law they can't tout on the street, and Osaka police advise against following anyone who tries."
+     ],
+     [
+      "What should I do if a tout approaches me in Osaka?",
+      "Don't follow them. Umeda and Namba/Shinsaibashi are no-touting zones under Osaka city rules, so soliciting on the street, anywhere but a shop's own doorway, already breaks the ordinance. If you end up in a dispute, call 110 or go to a police box (koban)."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Osaka?",
+    "decks": {
+     "nambaparks": [
+      "Namba Parks rooftop garden",
+      "Directly connected to Nankai Namba Station"
+     ],
+     "osakastation": [
+      "Toki no Hiroba plaza, Osaka Station",
+      "Directly connected to JR Osaka Station"
+     ],
+     "umeda": [
+      "Umeda Sky Building, Floating Garden Observatory",
+      "7 min walk from JR Osaka Station"
+     ],
+     "harukas": [
+      "HARUKAS 300 (Abeno Harukas)",
+      "Walkable from Tennoji and Osaka-Abenobashi stations (no walking time given officially)"
+     ],
+     "cosmo": [
+      "Sakishima Cosmo Tower",
+      "3 min walk from Trade Center-mae Station"
+     ],
+     "tsutenkaku": [
+      "Tsutenkaku",
+      "3 min walk from Exit 3 of Ebisucho Station"
+     ],
+     "sakai": [
+      "Sakai City Hall, 21st floor",
+      "About 260 m from Nankai Sakaihigashi Station (no walking time given officially)"
+     ]
+    },
+    "_of": "705710f5"
+   }
   },
   {
    "key": "kyoto",
@@ -201,32 +371,62 @@
      "ja": "祇園（祇園甲部・祇園東）",
      "text": "花街，花見小路與周邊巷子都是茶屋和料理屋，白川一帶是石板路。",
      "station": "京阪祇園四條站；市巴士「祇園」站",
-     "src": "https://ja.kyoto.travel/area/area06.php"
+     "src": "https://ja.kyoto.travel/area/area06.php",
+     "en": {
+      "name": "Gion",
+      "text": "A geisha district (hanamachi): Hanamikoji and the lanes around it are lined with teahouses and traditional restaurants, and the Shirakawa area has stone-paved streets.",
+      "station": "Keihan Gion-Shijo Station; 'Gion' city bus stop",
+      "_of": "8e76ca4a"
+     }
     },
     {
      "name": "先斗町",
      "text": "沿著鴨川的細長巷子，五花街之一，戰後變成餐飲街。京都市的地區計畫書寫，傍晚到晚上 10 點半最熱鬧，街上都是在找店的人。",
      "station": "京阪三條站 6 號出口走 5 分；阪急京都河原町站 1 號出口走 10 分",
-     "src": "https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000281/281612/pontocho_keikakusho.pdf"
+     "src": "https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000281/281612/pontocho_keikakusho.pdf",
+     "en": {
+      "name": "Pontocho",
+      "text": "A long, narrow lane along the Kamo River and one of Kyoto's five geisha districts, which became a dining street after the war. According to the city's district plan, it's busiest from early evening until about 22:30, with the lane full of people looking for somewhere to eat.",
+      "station": "5 min walk from Exit 6 of Keihan Sanjo Station; 10 min from Exit 1 of Hankyu Kyoto-Kawaramachi Station",
+      "_of": "7c6704e7"
+     }
     },
     {
      "name": "木屋町",
      "text": "三條木屋町到四條木屋町一帶，餐廳林立、人很多，也有 Live house 和營業到深夜 3 點的深夜喫茶。",
      "station": "京阪三條站走約 3 分；阪急京都河原町站",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531",
+     "en": {
+      "name": "Kiyamachi",
+      "text": "The stretch from Sanjo-Kiyamachi to Shijo-Kiyamachi is packed with restaurants and crowds, plus live music venues and late-night cafés (shinya kissa) open until 3 a.m.",
+      "station": "About 3 min walk from Keihan Sanjo Station; Hankyu Kyoto-Kawaramachi Station",
+      "_of": "b4fb9fb5"
+     }
     },
     {
      "name": "四條河原町・裏寺町",
      "ja": "四条河原町・裏寺",
      "text": "河原町正中間還留著老式居酒屋，裏寺町通一帶是大眾酒場。",
      "station": "阪急京都河原町站走 1～2 分；京阪祇園四條站走 4 分",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=542"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=542",
+     "en": {
+      "name": "Shijo-Kawaramachi and Uradera",
+      "text": "Old-style izakaya still hold on right in the middle of Kawaramachi, and the Uradera-machi-dori area is full of no-frills neighborhood bars (taishu sakaba).",
+      "station": "1–2 min walk from Hankyu Kyoto-Kawaramachi Station; 4 min from Keihan Gion-Shijo Station",
+      "_of": "a9568faa"
+     }
     },
     {
      "name": "西陣",
      "text": "住宅區裡散布著幾家小型精釀啤酒廠與 taproom，京都市觀光協會的介紹是和祇園、先斗町、河原町不一樣的安靜夜晚。",
      "station": "以市巴士為主",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=571"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=571",
+     "en": {
+      "name": "Nishijin",
+      "text": "A handful of small craft breweries and taprooms are scattered through this residential area. The Kyoto City Tourism Association pitches it as a quiet evening, different from Gion, Pontocho or Kawaramachi.",
+      "station": "Mainly reached by city bus",
+      "_of": "39e55129"
+     }
     }
    ],
    "food_lede": "京都的店多半營業時間各自不同，官方介紹也沒寫統一時間，去之前看店家自己的公告。",
@@ -235,13 +435,23 @@
      "name": "會館酒場",
      "ja": "会館飲み",
      "text": "一棟建築裡擠著好幾家小酒館，在館內換一家再喝，官方介紹說這是京都獨有的酒場型態，木屋町一帶就有。",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531",
+     "en": {
+      "name": "'Kaikan' bar buildings",
+      "text": "A single building packed with several tiny bars, so you can move on to the next one without leaving. The official write-up calls this a style of drinking found only in Kyoto, and there are some around Kiyamachi.",
+      "_of": "e62d1c65"
+     }
     },
     {
      "name": "西陣精釀啤酒",
      "ja": "西陣クラフトビアタウン",
      "text": "西陣一帶的小型精釀啤酒廠，京都市觀光協會的標題寫的是「週末的夜晚」。各店營業時間官方寫看各店的 Instagram。",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=571"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=571",
+     "en": {
+      "name": "Nishijin craft beer",
+      "text": "Small craft breweries around Nishijin. The Kyoto City Tourism Association's headline frames it as a weekend evening out. For each brewery's hours, the official advice is to check its Instagram.",
+      "_of": "00cb8352"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容。秋季的夜間參拜過了期間會自動從這頁拿掉。",
@@ -253,7 +463,16 @@
      "time": "每天 18:00、19:00 兩場；12/1～3/11 冬季只有週二到週五。年末年始 12/26～1/4 休館",
      "price": "23 歲以上 5,500 円、16～22 歲 3,850 円、7～15 歲 3,300 円",
      "book": "官網線上購票",
-     "src": "https://www.ookinizaidan.com/gion_coner/payment/"
+     "src": "https://www.ookinizaidan.com/gion_coner/payment/",
+     "en": {
+      "name": "Gion Corner",
+      "ja": "ギオンコーナー",
+      "text": "About 50 minutes of highlights from Kyoto dance (kyomai), tea ceremony, flower arrangement, koto music, gagaku court dance, kyogen comedy and bunraku puppetry (or noh), and afterwards you can take photos with a maiko. There's no bunraku or noh in winter.",
+      "time": "Daily at 18:00 and 19:00; in winter (Dec 1 to Mar 11) Tuesday to Friday only. Closed Dec 26 to Jan 4",
+      "price": "Age 23 and over ¥5,500, 16–22 ¥3,850, 7–15 ¥3,300",
+      "book": "Online on the official site",
+      "_of": "e696dd7c"
+     }
     },
     {
      "name": "GEAR（ギア）",
@@ -261,18 +480,37 @@
      "time": "一天 1～2 場，有 18:00、19:00 的場次（約 1 小時 30 分）",
      "price": "一般票 3,800～7,800 円（依座位）",
      "book": "官網線上選位",
-     "src": "https://www.gear.ac/ticket/"
+     "src": "https://www.gear.ac/ticket/",
+     "en": {
+      "name": "GEAR",
+      "text": "A stage show with no dialogue, on the 3rd floor of the 1928 Building in Sanjo. It runs almost every day, and you don't need any Japanese to follow it.",
+      "time": "1 or 2 shows a day, including 18:00 and 19:00 (about 1 hr 30 min)",
+      "price": "General ¥3,800–7,800 depending on the seat",
+      "book": "Pick your seat online on the official site",
+      "_of": "15bec4b0"
+     }
     },
     {
      "name": "DRUM TAO THEATER KYOTO",
      "text": "和太鼓表演團體 DRUM TAO 的常設劇場，2026 年 4 月開幕，在京都站八條口走 1 分鐘的地方。演出時間與票價看官網。",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=568"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=568",
+     "en": {
+      "name": "DRUM TAO THEATER KYOTO",
+      "text": "A permanent theater for the taiko drum group DRUM TAO, opened in April 2026, a 1-minute walk from the Hachijo exit of Kyoto Station. Check the official site for show times and prices.",
+      "_of": "579ca16e"
+     }
     },
     {
      "name": "UrBANGUILD",
      "text": "木屋町的藝術空間，有音樂、即興、當代舞蹈、朗讀、戲劇和落語，可以邊吃喝邊看。",
      "time": "看每場活動",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=531",
+     "en": {
+      "name": "UrBANGUILD",
+      "text": "An arts space in Kiyamachi hosting music, improv, contemporary dance, readings, theater and rakugo, where you can eat and drink while you watch.",
+      "time": "Depends on the event",
+      "_of": "99b2c909"
+     }
     },
     {
      "name": "清水寺 夜間特別參拜",
@@ -281,7 +519,14 @@
      "price": "大人 500 円、國中小 200 円",
      "from": "2026-11-21",
      "until": "2026-11-30",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Kiyomizu-dera evening visit",
+      "text": "Autumn illuminations and evening visits.",
+      "time": "17:30–21:00 (last entry)",
+      "price": "Adults ¥500, elementary and junior high ¥200",
+      "_of": "f485bbc1"
+     }
     },
     {
      "name": "平安神宮 WONDER NIGHT JINGU",
@@ -290,7 +535,14 @@
      "price": "外國旅客一律 3,000 円",
      "from": "2026-11-02",
      "until": "2026-11-29",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Heian Shrine WONDER NIGHT JINGU",
+      "text": "An evening event at Heian Shrine.",
+      "time": "17:30–21:30 (last entry 21:00)",
+      "price": "Overseas visitors: ¥3,000 flat",
+      "_of": "0ce61648"
+     }
     },
     {
      "name": "NAKED meets 二条城 2026",
@@ -299,7 +551,14 @@
      "price": "高中以上：週一到週四 2,000 円、週五六日與假日 2,400 円",
      "from": "2026-10-23",
      "until": "2026-12-05",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "NAKED meets Nijo Castle 2026",
+      "text": "An evening light-art event at Nijo Castle. Free for junior high students and younger.",
+      "time": "18:00–22:00 (last entry 21:00)",
+      "price": "High school and up: Mon–Thu ¥2,000; Fri–Sun and holidays ¥2,400",
+      "_of": "be974286"
+     }
     },
     {
      "name": "知恩院 秋季點燈",
@@ -308,7 +567,14 @@
      "price": "大人 800 円、國中小 400 円",
      "from": "2026-11-17",
      "until": "2026-12-06",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Chion-in autumn illumination",
+      "text": "Autumn illuminations.",
+      "time": "17:30–21:30 (entry until 21:00)",
+      "price": "Adults ¥800, elementary and junior high ¥400",
+      "_of": "27fd60eb"
+     }
     },
     {
      "name": "青蓮院 秋季夜間參拜",
@@ -317,7 +583,14 @@
      "price": "大人 1,500 円、國中小高中 1,000 円",
      "from": "2026-11-06",
      "until": "2026-12-06",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Shoren-in autumn evening visit",
+      "text": "Daytime and evening admissions are separate.",
+      "time": "18:00–22:00 (entry until 21:30)",
+      "price": "Adults ¥1,500, elementary to high school ¥1,000",
+      "_of": "6683d0b6"
+     }
     },
     {
      "name": "永觀堂 夜間參拜",
@@ -326,7 +599,14 @@
      "price": "國中以上 1,000 円",
      "from": "2026-11-20",
      "until": "2026-12-06",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Eikando evening visit",
+      "text": "Autumn illuminations and evening visits.",
+      "time": "17:30–20:30 (last entry); gates close at 21:00",
+      "price": "Junior high and up ¥1,000",
+      "_of": "041e8995"
+     }
     },
     {
      "name": "高台寺 秋季夜間參拜",
@@ -335,7 +615,14 @@
      "price": "大人 800 円、國高中 400 円",
      "from": "2026-10-23",
      "until": "2026-12-13",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "Kodai-ji autumn evening visit",
+      "text": "Autumn illuminations; the special exhibition is included at no extra charge.",
+      "time": "Lights on at 17:00, last entry 21:30, closes 22:00",
+      "price": "Adults ¥800, junior high and high school ¥400",
+      "_of": "ea1f285f"
+     }
     },
     {
      "name": "東寺 夜間特別參拜",
@@ -344,7 +631,14 @@
      "price": "大人 1,000 円、國中以下 500 円",
      "from": "2026-10-31",
      "until": "2026-12-13",
-     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454"
+     "src": "https://ja.kyoto.travel/times/night/article/single.php?id=454",
+     "en": {
+      "name": "To-ji special evening visit",
+      "text": "The grounds are lit up, and the Kondo (Main Hall), the Kodo (Lecture Hall) and its three-dimensional mandala of statues are open in the evening.",
+      "time": "18:00–21:30 (entry until 21:00)",
+      "price": "Adults ¥1,000, junior high and under ¥500",
+      "_of": "08e09417"
+     }
     }
    ],
    "venues": [],
@@ -373,18 +667,30 @@
    "safety": [
     {
      "text": "京都市在祇園・河原町一帶、京都車站北側、東洞院錦小路周邊指定了拉客禁止區域，拉客、等客、找人去上班都禁止。不聽市府命令的會被罰 5 萬日圓以下過料並公布姓名與店名，讓人去拉客的店家也會一起被罰。路上被搭訕帶位不要跟去",
-     "src": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000264/264718/01jyourei.pdf"
+     "src": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000264/264718/01jyourei.pdf",
+     "en": {
+      "text": "Kyoto City has designated no-touting zones around Gion/Kawaramachi, the north side of Kyoto Station and the streets around Higashinotoin-Nishikikoji. Soliciting customers, loitering to wait for them and recruiting workers are all banned. Anyone who ignores a city order faces a non-criminal fine of up to ¥50,000 and publication of their name and the shop's name, and businesses that send people out to tout are penalized too. If someone on the street offers to take you somewhere, don't follow them.",
+      "_of": "c4fc57af"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。",
    "transit": [
     {
      "name": "京都市營地下鐵時刻表",
-     "src": "https://www2.city.kyoto.lg.jp/kotsu/tikadia/tikatime.htm"
+     "src": "https://www2.city.kyoto.lg.jp/kotsu/tikadia/tikatime.htm",
+     "en": {
+      "name": "Kyoto Municipal Subway timetables",
+      "_of": "6806ff31"
+     }
     },
     {
      "name": "京都市巴士時刻表",
-     "src": "https://www2.city.kyoto.lg.jp/kotsu/busdia/bustime.htm"
+     "src": "https://www2.city.kyoto.lg.jp/kotsu/busdia/bustime.htm",
+     "en": {
+      "name": "Kyoto City Bus timetables",
+      "_of": "bd1fad65"
+     }
     }
    ],
    "faq": [
@@ -400,7 +706,50 @@
      "京都的店開到幾點？",
      "各店不同，官方介紹沒有統一時間。先斗町官方資料寫傍晚到晚上 10 點半最熱鬧，木屋町有營業到深夜 3 點的深夜喫茶。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Kyoto",
+    "card": "Gion, Pontocho, Kiyamachi",
+    "title": "Kyoto Nightlife Guide: Is There Nightlife in Kyoto? Gion, Pontocho, Kiyamachi and Evening Temple Visits",
+    "desc": "Where to go at night in Kyoto: Gion, Pontocho, Kiyamachi, Shijo-Kawaramachi and Nishijin; Kyoto's 'kaikan' bar buildings and Nishijin craft beer; Gion Corner, GEAR and a taiko theater; autumn evening temple visits (updated automatically); and Kyoto's no-touting zones.",
+    "h1": "Does Kyoto Have Nightlife? Where to Go and What to See After Dark",
+    "lede": "Kyoto is quieter than Osaka at night, but there's still somewhere to go. Gion, Pontocho, Kiyamachi and Shijo-Kawaramachi get lively after dark, and in autumn temples open their grounds in the evening. This page draws on the Kyoto City Tourism Association, the City of Kyoto and venues' official sites.",
+    "tip": "The Gion/Kawaramachi area and the north side of Kyoto Station are no-touting zones in Kyoto City. If someone on the street offers to take you somewhere, don't follow them.",
+    "areas_lede": "Night areas introduced by YOI-YOI, the Kyoto City Tourism Association's after-dark tourism site, and by City of Kyoto materials.",
+    "food_lede": "Most places in Kyoto keep their own hours and the official write-ups don't give standard times, so check each shop's own notices before you go.",
+    "shows_lede": "None of these are adult entertainment. Autumn evening temple visits drop off this page automatically once they end.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable.",
+    "faq": [
+     [
+      "Does Kyoto have nightlife?",
+      "Yes. Gion, Pontocho, Kiyamachi and Shijo-Kawaramachi are lively at night. City materials say Pontocho is busiest from early evening to about 22:30, and Kiyamachi has places open late into the night. For something quieter, Nishijin has a few craft breweries."
+     ],
+     [
+      "What shows can I see in Kyoto at night?",
+      "Gion Corner in Gion has two shows a day at 18:00 and 19:00 (Tuesday to Friday only in winter): about 50 minutes of Kyoto dance, tea ceremony, kyogen and more. GEAR in Sanjo is a stage show with no dialogue, and the taiko group DRUM TAO has a theater near Kyoto Station."
+     ],
+     [
+      "How late are places open in Kyoto?",
+      "It varies by shop, and the official guides don't give a standard time. City materials say Pontocho is busiest until about 22:30, and Kiyamachi has late-night cafés open until 3 a.m."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Kyoto?",
+    "decks": {
+     "higashiyamapark": [
+      "Higashiyama Sancho Park observation deck",
+      "About 2 min walk from the Keihan Bus 'Shogunzuka Seiryuden' stop"
+     ],
+     "kyotostation": [
+      "Kyoto Station Building",
+      "JR Kyoto Station is inside the building"
+     ],
+     "kyototower": [
+      "Kyoto Tower",
+      "2 min walk from the Central Exit of JR Kyoto Station"
+     ]
+    },
+    "_of": "ac2ac5cd"
+   }
   },
   {
    "key": "nagoya",
@@ -421,31 +770,60 @@
      "ja": "栄・錦",
      "text": "名古屋最大的鬧區，很晚還有人，深夜營業的店散在各處。有名古屋美食、居酒屋、夜景酒吧和霓虹街景。",
      "station": "地鐵東山線、名城線榮站",
-     "src": "https://www.nagoya-info.jp/feature/detail/173/"
+     "src": "https://www.nagoya-info.jp/feature/detail/173/",
+     "en": {
+      "name": "Sakae and Nishiki",
+      "text": "Nagoya's biggest entertainment district, busy until late, with late-night places all over. Expect Nagoya specialties, izakaya, night-view bars and neon-lit streets.",
+      "station": "Sakae Station (Higashiyama and Meijo subway lines)",
+      "_of": "bf464b94"
+     }
     },
     {
      "name": "名古屋站周邊",
      "ja": "名駅",
      "text": "站前橫丁、柳橋市場周邊的居酒屋、新幹線口西側的大眾酒場都在這一帶。愛知縣觀光網站寫，這裡喝完再吃拉麵收尾的文化很普遍，熱鬧到很晚。",
      "station": "JR、名鐵、近鐵、地鐵名古屋站",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Around Nagoya Station (Meieki)",
+      "text": "Ekimae Yokocho, the izakaya around Yanagibashi Market and the no-frills bars west of the Shinkansen side are all in this area. Aichi's tourism site notes that finishing a night of drinking with a bowl of ramen is a common habit here, and things stay lively until late.",
+      "station": "Nagoya Station (JR, Meitetsu, Kintetsu, subway)",
+      "_of": "df771671"
+     }
     },
     {
      "name": "金山",
      "text": "金山車站旁有「金山小町」，16 家和風餐飲店集中在一起，是金山的代表性夜間去處。",
      "station": "金山綜合站（名鐵、JR、地鐵）走路就到",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Kanayama",
+      "text": "Right by Kanayama Station is Kanayama Komachi, a cluster of 16 Japanese-style eateries and the area's go-to spot at night.",
+      "station": "Walking distance from Kanayama Station (Meitetsu, JR, subway)",
+      "_of": "9f983508"
+     }
     },
     {
      "name": "円頓寺",
      "text": "名古屋數一數二老的商店街，老街裡有居酒屋、紅酒吧和咖啡店，白天晚上都有人。",
      "station": "地鐵櫻通線國際中心站走約 5 分",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Endoji",
+      "text": "One of Nagoya's oldest shopping streets, with izakaya, wine bars and cafés tucked into the old streets and people around day and night.",
+      "station": "About 5 min walk from Kokusai Center Station (Sakura-dori subway line)",
+      "_of": "62592c20"
+     }
     },
     {
      "name": "大須",
      "text": "大須觀音門前的商店街，邊走邊吃的小吃很多，也有中京地區唯一的常設寄席大須演芸場。官方介紹沒有特別寫晚上。",
-     "src": "https://www.nagoya-info.jp/area/kanayama/"
+     "src": "https://www.nagoya-info.jp/area/kanayama/",
+     "en": {
+      "name": "Osu",
+      "text": "The shopping streets in front of Osu Kannon temple, with lots of street food to eat as you walk, plus Osu Engeijo, the only permanent yose (traditional variety theater) in the Chukyo region. The official write-up doesn't say anything specific about nighttime.",
+      "_of": "00c49d03"
+     }
     }
    ],
    "food_lede": "下面幾個都是很多小店集中在一起的居酒屋街，營業時間各店不同。",
@@ -456,7 +834,14 @@
      "text": "柳橋中央市場南邊一棟老樓裡，有 17 家小酒館，海鮮、燒鳥、立飲、居酒屋都有。",
      "hours": "各店不同",
      "station": "名古屋站走約 5 分",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Ekimae Yokocho",
+      "text": "17 tiny bars inside an old building just south of Yanagibashi Central Market: seafood, yakitori, standing bars and izakaya.",
+      "hours": "Varies by shop",
+      "station": "About 5 min walk from Nagoya Station",
+      "_of": "e38a2556"
+     }
     },
     {
      "name": "柳橋中央市場周邊",
@@ -464,7 +849,14 @@
      "text": "白天是市場，晚上周邊的居酒屋與海鮮料理店會聚滿市場的人和在地熟客。",
      "hours": "各店不同",
      "station": "名古屋站往東走約 5 分；地鐵國際中心站走約 3 分",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Around Yanagibashi Central Market",
+      "text": "A market by day; at night the izakaya and seafood restaurants around it fill up with market workers and local regulars.",
+      "hours": "Varies by shop",
+      "station": "About 5 min walk east of Nagoya Station; about 3 min from Kokusai Center subway station",
+      "_of": "309e817e"
+     }
     },
     {
      "name": "駅西",
@@ -472,21 +864,44 @@
      "text": "名古屋站新幹線口西側的巷子，大眾酒場、燒鳥、燒肉、町中華、居酒屋一家接一家。",
      "hours": "各店不同",
      "station": "名古屋站西口走約 2 分",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Eki-nishi (west of Nagoya Station)",
+      "text": "The back streets west of Nagoya Station's Shinkansen exit, with no-frills bars, yakitori, yakiniku, neighborhood Chinese restaurants (machi-chuka) and izakaya one after another.",
+      "hours": "Varies by shop",
+      "station": "About 2 min walk from the West Exit of Nagoya Station",
+      "_of": "7b37314e"
+     }
     },
     {
      "name": "ほぼ栄駅一番出口のれん街",
      "text": "連接榮和錦、全長約 70 公尺的新式橫丁，8 家店，有濱燒、燒鳥、牛舌和手羽先。",
      "hours": "各店不同",
      "station": "地鐵榮站 1 號出口出來就到",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Hobo Sakae-eki Ichiban Deguchi Noren-gai",
+      "ja": "ほぼ栄駅一番出口のれん街",
+      "text": "A new-style yokocho (food alley) about 70 m long linking Sakae and Nishiki, with 8 shops serving hamayaki (grilled seafood), yakitori, beef tongue and tebasaki (chicken wings).",
+      "hours": "Varies by shop",
+      "station": "Right outside Exit 1 of Sakae subway station",
+      "_of": "9f9c858c"
+     }
     },
     {
      "name": "金山小町",
      "text": "和風小巷造型的美食街，燒鳥、壽司、天婦羅、關東煮、名古屋美食等 16 家。",
      "hours": "各店不同",
      "station": "金山綜合站走路就到",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/451/",
+     "en": {
+      "name": "Kanayama Komachi",
+      "ja": "金山小町",
+      "text": "A food street built to look like an old Japanese lane, with 16 places serving yakitori, sushi, tempura, oden and Nagoya specialties.",
+      "hours": "Varies by shop",
+      "station": "Walking distance from Kanayama Station",
+      "_of": "c1675ec3"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容，時間是愛知縣觀光網站與名古屋觀光情報寫的。",
@@ -495,32 +910,64 @@
      "name": "Sky Boat",
      "text": "榮 Sunshine Sakae 大樓上的摩天輪，離地約 52 公尺，一圈約 15 分鐘看榮的夜景。",
      "time": "12:00～22:00（最後搭乘 21:45）",
-     "src": "https://www.nagoya-info.jp/feature/detail/173/"
+     "src": "https://www.nagoya-info.jp/feature/detail/173/",
+     "en": {
+      "name": "Sky-Boat",
+      "text": "A Ferris wheel on the Sunshine Sakae building in Sakae, about 52 m above the ground. One loop takes about 15 minutes, with views over Sakae at night.",
+      "time": "12:00–22:00 (last ride 21:45)",
+      "_of": "a85761a4"
+     }
     },
     {
      "name": "名古屋ケントス",
      "text": "以 Oldies 為主、有樂團現場演奏的 Live 店。",
      "time": "週一到週四 18:00～24:00、週五六 18:00～翌 1:00、第 3 個週日 17:00～23:00",
-     "src": "https://www.nagoya-info.jp/feature/detail/173/"
+     "src": "https://www.nagoya-info.jp/feature/detail/173/",
+     "en": {
+      "name": "Kentos Nagoya",
+      "ja": "名古屋ケントス",
+      "text": "A live music bar focused on oldies, with a band playing live.",
+      "time": "Mon–Thu 18:00–24:00, Fri–Sat 18:00–1:00, 3rd Sunday 17:00–23:00",
+      "_of": "df3b3ab3"
+     }
     },
     {
      "name": "大須演芸場",
      "text": "中京地區唯一的常設寄席。每月 1～7 日是定席寄席，演落語、講談、漫才和雜技；8 日以後是租借場地的公演。開演時間看官網，不一定在晚上。",
      "price": "定席寄席：當日 3,000 円、預售 2,700 円（依公演）",
-     "src": "https://www.nagoya-info.jp/spot/detail/20/"
+     "src": "https://www.nagoya-info.jp/spot/detail/20/",
+     "en": {
+      "name": "Osu Engeijo",
+      "ja": "大須演芸場",
+      "text": "The only permanent yose (variety theater) in the Chukyo region. From the 1st to the 7th of each month it runs its regular program (teiseki yose) of rakugo, kodan storytelling, manzai and variety acts; from the 8th onward the hall is rented out for other shows. Check the official site for start times, which aren't necessarily in the evening.",
+      "price": "Regular program: ¥3,000 on the day, ¥2,700 in advance (varies by show)",
+      "_of": "955dc2f1"
+     }
     },
     {
      "name": "御園座",
      "text": "演歌舞伎等公演的劇場，可以租語音導覽耳機，官網寫第一次看歌舞伎的人也能看得更投入。",
      "time": "依公演",
-     "src": "https://aichinow.pref.aichi.jp/night/search/detail/455/"
+     "src": "https://aichinow.pref.aichi.jp/night/search/detail/455/",
+     "en": {
+      "name": "Misonoza",
+      "ja": "御園座",
+      "text": "A theater staging kabuki and other productions. You can rent an audio-guide earpiece, which the official site says helps even first-timers get into kabuki.",
+      "time": "Varies by production",
+      "_of": "7b043012"
+     }
     }
    ],
    "venues": [
     {
      "path": "/nagoya/burlesque/",
      "name": "名古屋有 63 ANGEL 嗎",
-     "text": "NAGOYA de SHOW! 與 BARLESQUE NAGOYA"
+     "text": "NAGOYA de SHOW! 與 BARLESQUE NAGOYA",
+     "en": {
+      "name": "Show bars in Nagoya",
+      "text": "NAGOYA de SHOW! and BARLESQUE NAGOYA",
+      "_of": "4d57c6c5"
+     }
     }
    ],
    "kkday": [
@@ -538,18 +985,30 @@
    "safety": [
     {
      "text": "名古屋站一帶、榮一帶（榮三到五丁目、新榮一丁目、錦三丁目）與金山一帶是名古屋市的拉客禁止區域，拉客、等客、找人去上班都禁止。不聽市府命令的會被罰 5 萬日圓過料，店家也會一起被罰",
-     "src": "https://www.city.nagoya.jp/bousai/anzen/1034530/1014468/1014470.html"
+     "src": "https://www.city.nagoya.jp/bousai/anzen/1034530/1014468/1014470.html",
+     "en": {
+      "text": "The area around Nagoya Station, Sakae (Sakae 3 to 5-chome, Shinsakae 1-chome, Nishiki 3-chome) and Kanayama are no-touting zones in Nagoya City. Soliciting customers, loitering to wait for them and recruiting workers are all banned. Anyone who ignores a city order faces a non-criminal fine of ¥50,000, and the business is penalized too.",
+      "_of": "615c7025"
+     }
     },
     {
      "text": "愛知縣警和名古屋市在錦三丁目、榮三丁目一帶宣導防止拉客與敲竹槓，並請飯店張貼 5 種語言的提醒傳單。被拉客不要跟去",
-     "src": "https://www.city.nagoya.jp/houdou/3003942/3003946/3005080.html"
+     "src": "https://www.city.nagoya.jp/houdou/3003942/3003946/3005080.html",
+     "en": {
+      "text": "Aichi Prefectural Police and the City of Nagoya run anti-touting and anti-rip-off campaigns around Nishiki 3-chome and Sakae 3-chome, and ask hotels to put up warning flyers in five languages. If a tout approaches you, don't follow them.",
+      "_of": "b6ba5848"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。",
    "transit": [
     {
      "name": "名古屋市交通局 地下鐵各線時刻表",
-     "src": "https://www.kotsu.city.nagoya.jp/rp/subway/timetable_list.html"
+     "src": "https://www.kotsu.city.nagoya.jp/rp/subway/timetable_list.html",
+     "en": {
+      "name": "Nagoya City Transportation Bureau subway timetables",
+      "_of": "02bf916a"
+     }
     }
    ],
    "faq": [
@@ -565,7 +1024,62 @@
      "在名古屋被拉客怎麼辦？",
      "不要跟去。名古屋站、榮、金山三區是名古屋市的拉客禁止區域，在路上拉客就違反條例。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Nagoya",
+    "card": "Sakae, Meieki, Kanayama",
+    "title": "Nagoya Nightlife Guide: Is There Nightlife in Nagoya? Sakae, Meieki, Kanayama and Night Views",
+    "desc": "Where to go at night in Nagoya: Sakae/Nishiki, around Nagoya Station, Kanayama, Endoji and Osu; izakaya streets like Ekimae Yokocho, Yanagibashi, Eki-nishi and Kanayama Komachi; the Sky-Boat Ferris wheel, live music and Osu Engeijo; observation decks open late; and Nagoya's no-touting zones.",
+    "h1": "Does Nagoya Have Nightlife? Where to Go and Where to Drink",
+    "lede": "Nagoya's nightlife centers on Sakae/Nishiki and the area around Nagoya Station, with more bars in Kanayama, Endoji and Osu. Aichi Prefecture's tourism site lays out the izakaya streets around Nagoya Station clearly, and this page follows the official sources on what each area offers, what you can see at night and where touting is banned.",
+    "tip": "The Nagoya Station, Sakae and Kanayama areas are all no-touting zones in Nagoya City. If someone on the street offers to take you to a bar, don't follow them.",
+    "areas_lede": "Night areas introduced by Nagoya's official tourism guide and Aichi Prefecture's tourism site.",
+    "food_lede": "Each of these is an izakaya street with lots of small places close together. Hours vary by shop.",
+    "shows_lede": "None of these are adult entertainment. Times come from Aichi's tourism site and Nagoya's official tourism guide.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable.",
+    "faq": [
+     [
+      "Does Nagoya have nightlife?",
+      "Yes. Sakae/Nishiki is the biggest entertainment district, with plenty of places open late. Around Nagoya Station there are several izakaya streets (Ekimae Yokocho, Yanagibashi, Eki-nishi), and Kanayama and Endoji have bars too."
+     ],
+     [
+      "What shows can I see in Nagoya at night?",
+      "In Sakae, Kentos Nagoya has live oldies bands; Misonoza stages kabuki and other productions (with audio guides for rent); and Osu Engeijo runs its regular yose program from the 1st to the 7th of each month."
+     ],
+     [
+      "What should I do if a tout approaches me in Nagoya?",
+      "Don't follow them. Nagoya Station, Sakae and Kanayama are no-touting zones under Nagoya city rules, so touting on the street already breaks the ordinance."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Nagoya?",
+    "decks": {
+     "jrskystreet": [
+      "JR Sky Street",
+      "Directly connected to JR Nagoya Station; take the Towers Shuttle elevator to the 15th floor"
+     ],
+     "midland": [
+      "Midland Square",
+      "About 1 min walk from the south ticket gate of the Higashiyama Line at Nagoya subway station"
+     ],
+     "skyboat": [
+      "Sky-Boat Ferris wheel",
+      "Directly connected to Exit 8 of Sakae subway station"
+     ],
+     "aac": [
+      "Aichi Arts Center, 11th floor",
+      "3 min walk from Sakae subway station"
+     ],
+     "higashiyama": [
+      "Higashiyama Sky Tower",
+      "About 15 min walk from Exit 6 of Hoshigaoka subway station"
+     ],
+     "miraitower": [
+      "MIRAI TOWER",
+      "Right outside Exit 4B (South Gate) of Hisaya-odori subway station"
+     ]
+    },
+    "_of": "2e3a2a38"
+   }
   },
   {
    "key": "fukuoka",
@@ -585,30 +1099,57 @@
      "name": "中洲",
      "text": "九州最大的鬧區，那珂川沿岸有屋台和霓虹夜景，也有看得到夜景的餐廳與酒吧。",
      "station": "地鐵中洲川端站",
-     "src": "https://yokanavi.com/areaguide/"
+     "src": "https://yokanavi.com/areaguide/",
+     "en": {
+      "name": "Nakasu",
+      "text": "Kyushu's biggest entertainment district. Along the Naka River there are yatai stalls and neon reflections, plus restaurants and bars with night views.",
+      "station": "Nakasu-Kawabata subway station",
+      "_of": "31e67688"
+     }
     },
     {
      "name": "天神",
      "text": "百貨公司與流行大樓集中的市中心，晚上渡邊通會出現屋台；旁邊的大名、今泉是小店多的區域。",
      "station": "西鐵福岡（天神）站",
-     "src": "https://yokanavi.com/areaguide/"
+     "src": "https://yokanavi.com/areaguide/",
+     "en": {
+      "name": "Tenjin",
+      "text": "The city center, full of department stores and fashion buildings. At night yatai set up along Watanabe-dori, and nearby Daimyo and Imaizumi are packed with small shops.",
+      "station": "Nishitetsu Fukuoka (Tenjin) Station",
+      "_of": "a08adda1"
+     }
     },
     {
      "name": "長濱屋台街",
      "ja": "長浜屋台街",
      "text": "2023 年重新聚集起來的屋台街，也是長濱拉麵的發源地，離 PayPay 巨蛋最近。各屋台的公休與營業狀況，官方建議看各家的 Instagram，或用屋台官方 LINE「FUKUOKA GUIDE」查今天有開的。",
-     "src": "https://yokanavi.com/features/274287"
+     "src": "https://yokanavi.com/features/274287",
+     "en": {
+      "name": "Nagahama yatai street",
+      "text": "A yatai street that came back together in 2023, in the birthplace of Nagahama ramen, and the closest yatai area to PayPay Dome. For each stall's days off and whether it's open, the official advice is to check its Instagram, or use the official yatai LINE account, FUKUOKA GUIDE, to see which ones are open today.",
+      "_of": "9052d9d7"
+     }
     },
     {
      "name": "西中洲",
      "text": "天神和中洲中間的餐飲街，米其林星級餐廳、日式創作料理、壽司店散布其中，近年沿那珂川看得到夜景的餐廳與酒吧變多。天神、中洲兩邊都走得到。",
-     "src": "https://yokanavi.com/features/274217"
+     "src": "https://yokanavi.com/features/274217",
+     "en": {
+      "name": "Nishinakasu",
+      "text": "A dining street between Tenjin and Nakasu, dotted with Michelin-starred restaurants, creative Japanese cuisine and sushi bars. In recent years more restaurants and bars with night views over the Naka River have opened. It's walkable from both Tenjin and Nakasu.",
+      "_of": "33ac8ee4"
+     }
     },
     {
      "name": "博多舊市街",
      "ja": "博多旧市街",
      "text": "寺社與石板巷子晚上會點燈，適合散步。",
-     "src": "https://yokanavi.com/features/274254"
+     "src": "https://yokanavi.com/features/274254",
+     "en": {
+      "name": "Hakata Old Town",
+      "text": "Temples, shrines and stone-paved lanes are lit up at night, which makes it a nice place for an evening stroll.",
+      "_of": "ffb1ceff"
+     }
     }
    ],
    "food_lede": "福岡的屋台是設在道路、公園旁的路邊攤，福岡市有專門的條例管理。",
@@ -616,12 +1157,22 @@
     {
      "name": "屋台",
      "text": "福岡市說全市約 100 家，除了拉麵也有烤雞串、關東煮、創作料理、各國料理和酒吧。屋台官方 LINE「FUKUOKA GUIDE」可以查今天哪幾家有開。營業時間各家不同，市府的條例說明寫屋台下午 5 點以後才開始準備。",
-     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html"
+     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html",
+     "en": {
+      "name": "Yatai (street food stalls)",
+      "text": "The city says there are about 100 across Fukuoka. Besides ramen you'll find yakitori, oden, creative dishes, food from other countries and bars. The official yatai LINE account, FUKUOKA GUIDE, shows which stalls are open today. Hours vary by stall; the city's explanation of its ordinance says yatai don't start setting up until after 5 p.m.",
+      "_of": "5a5ddf9d"
+     }
     },
     {
      "name": "福岡市的屋台規則",
      "text": "價錢要標在客人看得到的地方，依當天進貨價變動的品項要寫當天價格，不能寫「時價」；不能提供生食（生魚片、馬鈴薯沙拉等）；屋台外面的道路和公園不能擺桌椅。市府建議入座前先看價錢有沒有標、有沒有「お通し」（小菜費）和怎麼點餐，結帳有疑問當場問。各屋台遵守規則的評分公開在市府網站。",
-     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html"
+     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html",
+     "en": {
+      "name": "Fukuoka's yatai rules",
+      "text": "Prices must be posted where customers can see them, and items whose price depends on the day's market must show that day's price, not 'market price' (jika). Raw food (sashimi, potato salad and the like) can't be served, and tables and chairs can't be set out on the road or in the park beyond the stall. The city suggests checking before you sit down that prices are posted, whether there's an otoshi (a small starter that comes with a cover charge) and how ordering works, and asking on the spot if anything on the bill is unclear. Each stall's rule-compliance rating is published on the city's website.",
+      "_of": "72f8f06a"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容，時間與價格是官網寫的。",
@@ -633,7 +1184,15 @@
      "time": "晚上 18:00、20:00、21:00 開船，每班 30 分鐘",
      "price": "30 分鐘航線大人 1,500 円、小學生以下 800 円",
      "book": "官網可預約，船資當天付",
-     "src": "https://river-cruise.jp/cruise-guidance/rivercruise/"
+     "src": "https://river-cruise.jp/cruise-guidance/rivercruise/",
+     "en": {
+      "name": "Nakasu Cruise",
+      "text": "A Naka River cruise from Fukuhaku Deai Bridge past Canal City to Hakata Port, taking in Nakasu's neon and the riverside yatai at night. All seats are unreserved; arrive 15 minutes before departure. From December to the end of February, the 19:00 departure also switches to the 30-minute Nakasu route.",
+      "time": "Evening departures at 18:00, 20:00 and 21:00, 30 minutes each",
+      "price": "30-minute route: adults ¥1,500, elementary school and under ¥800",
+      "book": "Reservations on the official site; pay the fare on the day",
+      "_of": "667fca2c"
+     }
     },
     {
      "name": "福岡開頂巴士 夜景路線",
@@ -644,7 +1203,16 @@
      "book": "官網、じゃらん、アソビュー或電話預約，出發前 10 分鐘到乘車處",
      "until": "2026-11-30",
      "src": "https://fukuokaopentopbus.jp/courses/night-view/",
-     "season": "11/30 前的班表"
+     "season": "11/30 前的班表",
+     "en": {
+      "name": "Fukuoka Open Top Bus: night view course",
+      "season": "Schedule until Nov 30",
+      "text": "A double-decker open-top bus on a night-view route past Hakata Station, Kushida Shrine and the Fukuoka Urban Expressway, about 80 minutes.",
+      "time": "Tenjin Expressway Bus Terminal 19:15 and 20:15; Hakata Station stop A 19:30 and 20:30",
+      "price": "Adults ¥2,000, elementary school and under ¥1,000",
+      "book": "Book on the official site, Jalan, Asoview or by phone; be at the stop 10 minutes before departure",
+      "_of": "90407408"
+     }
     },
     {
      "name": "福岡開頂巴士 夜景路線（冬季班表）",
@@ -655,7 +1223,16 @@
      "book": "官網、じゃらん、アソビュー或電話預約，出發前 10 分鐘到乘車處",
      "from": "2026-12-01",
      "season": "冬季班表",
-     "src": "https://fukuokaopentopbus.jp/news/wintertimetable/"
+     "src": "https://fukuokaopentopbus.jp/news/wintertimetable/",
+     "en": {
+      "name": "Fukuoka Open Top Bus: night view course (winter schedule)",
+      "season": "Winter schedule",
+      "text": "A double-decker open-top bus on a night-view route past Hakata Station, Kushida Shrine and the Fukuoka Urban Expressway, about 80 minutes. The winter schedule applies from December.",
+      "time": "Weekdays: Tenjin 18:00, Hakata Station stop A 18:20. Weekends and holidays: Tenjin 18:00 and 18:30, Hakata Station stop A 18:20 and 18:50",
+      "price": "Adults ¥2,000, elementary school and under ¥1,000",
+      "book": "Book on the official site, Jalan, Asoview or by phone; be at the stop 10 minutes before departure",
+      "_of": "b68f49ca"
+     }
     },
     {
      "name": "博多新劇座",
@@ -664,7 +1241,17 @@
      "price": "大人 2,300 円、小學生以下 1,400 円，只看舞踊秀 1,600 円（特別公演除外）",
      "book": "官網連到 e-tix 售票",
      "station": "JR 博多站、地鐵祇園站走 6 分",
-     "src": "https://www.hakata-shingekiza.jp/guidance/"
+     "src": "https://www.hakata-shingekiza.jp/guidance/",
+     "en": {
+      "name": "Hakata Shingekiza",
+      "ja": "博多新劇座",
+      "text": "A popular-theater (taishu engeki) playhouse where a different touring troupe takes the stage each month: a period drama first, then a dance show. Fukuoka City's tourism site says you can watch without a reservation.",
+      "time": "Evening show: doors 17:00, starts 18:00, ends 21:00. Closed on the third Thursday of each month (except December), the last day of each month and over the year-end",
+      "price": "Adults ¥2,300, elementary school and under ¥1,400; dance show only ¥1,600 (special performances excepted)",
+      "book": "Through e-tix, linked from the official site",
+      "station": "6 min walk from JR Hakata Station or Gion subway station",
+      "_of": "3cff1327"
+     }
     },
     {
      "name": "NIPPON ACTION! 日本傳統音樂鑑賞與體驗",
@@ -672,7 +1259,14 @@
      "time": "2026/11/30（太鼓）、2027/1/4 與 2/22（箏、雅樂），18:30 集合、20:00 結束",
      "until": "2027-02-22",
      "src": "https://yokanavi.com/events/274569",
-     "season": "只有三天"
+     "season": "只有三天",
+     "en": {
+      "name": "NIPPON ACTION! Japanese traditional music show and hands-on session",
+      "season": "Three dates only",
+      "text": "Taiko, koto and gagaku (court music) performances with a chance to try the instruments, held at Fukuoka's Ponplaza Hall and aimed mainly at overseas visitors. No reservation needed.",
+      "time": "Nov 30, 2026 (taiko); Jan 4 and Feb 22, 2027 (koto, gagaku). Meet at 18:30, ends at 20:00",
+      "_of": "4c7558a0"
+     }
     }
    ],
    "venues": [],
@@ -691,22 +1285,38 @@
    "safety": [
     {
      "text": "福岡縣警的傳單寫，在路上替酒店（キャバクラ）等風俗營業拉客違反縣條例，傳單上附了 2026 年 6 月北九州小倉北區拉客現行犯被逮捕的案例。被拉客不要跟去",
-     "src": "https://www.police.pref.fukuoka.jp/data/open/cnt/3/23255/1/kyakubiki.pdf"
+     "src": "https://www.police.pref.fukuoka.jp/data/open/cnt/3/23255/1/kyakubiki.pdf",
+     "en": {
+      "text": "A Fukuoka Prefectural Police flyer states that touting on the street for adult-entertainment businesses such as hostess clubs (kyabakura) breaks the prefectural ordinance, citing a June 2026 case in which a tout was arrested in the act in Kokurakita, Kitakyushu. If a tout approaches you, don't follow them.",
+      "_of": "5b35c977"
+     }
     },
     {
      "text": "福岡市的條例也禁止在路上、車站招攬去陪酒或色情類的店，違反可處 50 萬日圓以下罰金。這條市條例管的是陪酒與色情類，一般居酒屋的拉客不在這條規定裡",
-     "src": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000135.html"
+     "src": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000135.html",
+     "en": {
+      "text": "Fukuoka City's ordinance also bans soliciting people on streets or at stations for hostess or sex-related businesses, with fines of up to ¥500,000. This city rule only covers hostess and sex-related businesses; ordinary izakaya touting isn't covered by it.",
+      "_of": "f9df6a61"
+     }
     },
     {
      "text": "吃屋台時，福岡市建議先確認有沒有遵守規則、價錢有沒有標出來，結帳有疑問當場問清楚",
-     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html"
+     "src": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html",
+     "en": {
+      "text": "When eating at a yatai, the city recommends checking that the stall follows the rules and has its prices posted, and asking on the spot if anything on the bill is unclear.",
+      "_of": "c3a5370c"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。福岡市地鐵七隈線 2026/11/21 剛改點。",
    "transit": [
     {
      "name": "福岡市地鐵 各站時刻表",
-     "src": "https://subway.city.fukuoka.lg.jp/schedule/index.php"
+     "src": "https://subway.city.fukuoka.lg.jp/schedule/index.php",
+     "en": {
+      "name": "Fukuoka City Subway station timetables",
+      "_of": "99925219"
+     }
     }
    ],
    "faq": [
@@ -722,7 +1332,54 @@
      "福岡屋台會不會被亂收費？",
      "福岡市規定屋台要把價錢標在客人看得到的地方，不能寫「時價」。市府建議入座前先看價錢有沒有標、有沒有小菜費（お通し），結帳有疑問當場問。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Fukuoka",
+    "card": "Nakasu, Tenjin, yatai stalls",
+    "title": "Fukuoka Nightlife Guide: Nakasu, Tenjin and Nagahama Yatai Stalls, Yatai Rules, River Cruise and Night Bus",
+    "desc": "Where to go at night in Fukuoka: Nakasu, Tenjin, Nagahama yatai street, Nishinakasu and Hakata Old Town; the city's rules for yatai food stalls; the Nakasu river cruise, the open-top night bus and Hakata Shingekiza; observation decks open late; and the touting rules.",
+    "h1": "Fukuoka at Night: Nakasu, Tenjin, Yatai Food Stalls and River Cruises",
+    "lede": "Fukuoka's nights are famous for yatai, open-air food stalls. The city says there are about 100 of them, clustered in Tenjin, Nakasu and Nagahama. Nakasu is Kyushu's biggest entertainment district, while neighboring Nishinakasu and Hakata Old Town are calmer. This page draws on Fukuoka City's tourism site, the City of Fukuoka and venues' official sites.",
+    "tip": "Fukuoka City requires yatai to post their prices where customers can see them, and 'market price' (jika) isn't allowed. Have a look before you sit down.",
+    "areas_lede": "Night areas introduced by Yokanavi, Fukuoka City's official tourism site.",
+    "food_lede": "Fukuoka's yatai are street stalls set up beside roads and parks, and the city regulates them under an ordinance of their own.",
+    "shows_lede": "None of these are adult entertainment. Times and prices come from the official sites.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable. The Fukuoka City Subway Nanakuma Line changed its timetable on November 21, 2026.",
+    "faq": [
+     [
+      "Where should I go at night in Fukuoka?",
+      "Fukuoka City's tourism site highlights Nakasu (Kyushu's biggest entertainment district), Tenjin, the Nagahama yatai street, Nishinakasu and Hakata Old Town. Yatai stalls are concentrated in Tenjin, Nakasu and Nagahama."
+     ],
+     [
+      "What time do Fukuoka's yatai open?",
+      "It depends on the stall; the city doesn't publish standard hours. Its explanation of the yatai ordinance says stalls don't start setting up until after 5 p.m. The official yatai LINE account, FUKUOKA GUIDE, shows which stalls are open today."
+     ],
+     [
+      "Will I get overcharged at a yatai?",
+      "Fukuoka City requires yatai to post prices where customers can see them, and 'market price' isn't allowed. The city suggests checking before you sit down that prices are posted and whether there's an otoshi cover charge, and asking on the spot if anything on the bill is unclear."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Fukuoka?",
+    "decks": {
+     "fukuokatower": [
+      "Fukuoka Tower",
+      "About 25 min by bus from Hakata Station"
+     ],
+     "hakatacity": [
+      "JR Hakata City rooftop",
+      "On the roof of the JR Hakata Station building"
+     ],
+     "fukuokaairport": [
+      "Fukuoka Airport observation deck",
+      "Fukuokakuko subway station (domestic terminal)"
+     ],
+     "nishikoen": [
+      "Nishi Park lookout",
+      "15 min walk from Ohorikoen subway station"
+     ]
+    },
+    "_of": "62f065ea"
+   }
   },
   {
    "key": "sapporo",
@@ -743,18 +1400,36 @@
      "ja": "すすきの",
      "text": "東京以北最大的鬧區，高樓裡有約 3,500 家餐飲店與飯店，範圍大約是南 3 條到南 8 條、西 1 到西 6 丁目。冬天有冰雕展。",
      "station": "地鐵薄野站、豐水薄野站",
-     "src": "https://www.sapporo.travel/night-view-guide/spot/susukino/"
+     "src": "https://www.sapporo.travel/night-view-guide/spot/susukino/",
+     "en": {
+      "name": "Susukino",
+      "text": "The biggest entertainment district north of Tokyo, with about 3,500 restaurants, bars and hotels in its buildings, roughly from South 3rd to South 8th Street and West 1st to West 6th. In winter it hosts an ice sculpture exhibition.",
+      "station": "Susukino or Hosui-Susukino subway station",
+      "_of": "8c735e5e"
+     }
     },
     {
      "name": "狸小路商店街",
      "text": "東西約 900 公尺、約 200 家店的拱廊商店街，下雨下雪也能逛。6 丁目的「狸小路市場」有成吉思汗烤肉、居酒屋與小酌店，7 丁目有年輕店主的小店，2 丁目有北海道最老的啤酒館。",
      "station": "地鐵大通站走札幌地下街就到",
-     "src": "https://www.sapporo.travel/spot/facility/tanukikoji_shopping_arcade/"
+     "src": "https://www.sapporo.travel/spot/facility/tanukikoji_shopping_arcade/",
+     "en": {
+      "name": "Tanukikoji Shopping Arcade",
+      "ja": "狸小路商店街",
+      "text": "A covered arcade about 900 m long from east to west with about 200 shops, so you can browse rain or snow. Tanukikoji Market in block 6 has Genghis Khan (grilled lamb), izakaya and small bars; block 7 has small shops run by young owners; and block 2 has Hokkaido's oldest beer hall.",
+      "station": "From Odori subway station, walk through the Sapporo underground mall",
+      "_of": "80399887"
+     }
     },
     {
      "name": "大通公園",
      "text": "冬天是白色燈樹節的主會場，1、2 丁目有德國聖誕市集。",
-     "src": "https://www.sapporo.travel/white-illumination/event/illumination/"
+     "src": "https://www.sapporo.travel/white-illumination/event/illumination/",
+     "en": {
+      "name": "Odori Park",
+      "text": "In winter it is the main venue of the Sapporo White Illumination, and blocks 1 and 2 host a German Christmas market.",
+      "_of": "e3e4c3c5"
+     }
     }
    ],
    "food_lede": "拉麵橫丁有兩處，名字很像但不是同一個地方：元祖拉麵橫丁特別聲明和新拉麵橫丁無關。",
@@ -764,17 +1439,34 @@
      "ja": "元祖さっぽろラーメン横丁",
      "text": "1951 年開始的拉麵小巷，自稱味噌拉麵的發源地，在南 5 條西 3 丁目。官方特別聲明「新ラーメン横丁」和這裡無關。",
      "hours": "各店不同",
-     "src": "https://www.ganso-yokocho.com/rekishi/"
+     "src": "https://www.ganso-yokocho.com/rekishi/",
+     "en": {
+      "name": "Ganso Sapporo Ramen Yokocho",
+      "text": "A ramen alley that dates back to 1951 and calls itself the birthplace of miso ramen, at South 5 West 3. It states plainly that Shin Ramen Yokocho has nothing to do with it.",
+      "hours": "Varies by shop",
+      "_of": "45ba439a"
+     }
     },
     {
      "name": "薄野的兩條拉麵橫丁",
      "text": "札幌觀光協會的夜間路線寫，薄野有拉麵橫丁和新拉麵橫丁兩處，有營業到早上的店。",
-     "src": "https://www.sapporo.travel/spot/feature/night-life-in-sapporo/"
+     "src": "https://www.sapporo.travel/spot/feature/night-life-in-sapporo/",
+     "en": {
+      "name": "Susukino's two ramen alleys",
+      "text": "The Sapporo Tourism Association's night route says Susukino has two ramen alleys, Ramen Yokocho and Shin Ramen Yokocho, and some shops stay open until morning.",
+      "_of": "82d7ef44"
+     }
     },
     {
      "name": "狸小路市場",
      "text": "狸小路 6 丁目中段的小巷，聚集了成吉思汗烤肉等在地料理、居酒屋和小酌店。",
-     "src": "https://www.sapporo.travel/spot/facility/tanukikoji_shopping_arcade/"
+     "src": "https://www.sapporo.travel/spot/facility/tanukikoji_shopping_arcade/",
+     "en": {
+      "name": "Tanukikoji Market",
+      "ja": "狸小路市場",
+      "text": "A narrow lane halfway along block 6 of Tanukikoji, packed with local food like Genghis Khan grilled lamb, plus izakaya and small bars.",
+      "_of": "89a22509"
+     }
     },
     {
      "name": "慕尼黑聖誕市集",
@@ -783,7 +1475,13 @@
      "hours": "11:00～21:00",
      "from": "2026-11-20",
      "until": "2026-12-25",
-     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/",
+     "en": {
+      "name": "Munich Christmas Market in Sapporo",
+      "text": "A German Christmas market in blocks 1 and 2 of Odori Park, with mulled wine, German food and Christmas goods. Cashless payment works everywhere on site.",
+      "hours": "11:00–21:00",
+      "_of": "2baecd4e"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容，時間與價格是官網寫的。",
@@ -794,7 +1492,14 @@
      "text": "薄野商業大樓 nORBESA 屋頂的摩天輪，離地約 78 公尺，乘車處在 7 樓。週五、週六開到凌晨 1 點。",
      "time": "週日到週四與假日 11:00～23:00；週五、週六與假日前一天 11:00～翌 1:00（結束前 10 分鐘停止受理）",
      "price": "高中以上 1,000 円、國中小 500 円",
-     "src": "https://www.norbesa.jp/noria/"
+     "src": "https://www.norbesa.jp/noria/",
+     "en": {
+      "name": "nORIA, the Ferris wheel on the nORBESA rooftop",
+      "text": "A Ferris wheel on the roof of nORBESA, a shopping building in Susukino, about 78 m above the ground, with boarding on the 7th floor. It runs until 1 a.m. on Fridays and Saturdays.",
+      "time": "Sun–Thu and holidays 11:00–23:00; Fri, Sat and the night before a holiday 11:00–1:00 (boarding ends 10 minutes before closing)",
+      "price": "High school and up ¥1,000, elementary and junior high ¥500",
+      "_of": "cac8ab8a"
+     }
     },
     {
      "name": "札幌白色燈樹節",
@@ -802,7 +1507,12 @@
      "text": "1981 年開始的冬季燈飾，會場有大通、站前通、南一條通、紅磚廳舍一帶與札幌站南口廣場，2026 年新增紅磚廳舍與中島公園。點燈時間看官網。",
      "from": "2026-11-20",
      "until": "2027-03-14",
-     "src": "https://www.sapporo.travel/white-illumination/event/illumination/"
+     "src": "https://www.sapporo.travel/white-illumination/event/illumination/",
+     "en": {
+      "name": "Sapporo White Illumination",
+      "text": "A winter illumination that started in 1981, with displays on Odori, Ekimae-dori and Minami 1-jo-dori, around the Red Brick Office (Akarenga Chosha) and in the south exit plaza of Sapporo Station. New in 2026 are the Red Brick Office and Nakajima Park. Check the official site for lighting hours.",
+      "_of": "d476fa5f"
+     }
     },
     {
      "name": "札幌雪祭 薄野會場",
@@ -810,14 +1520,24 @@
      "text": "薄野會場以冰雕為主，可以看也可以摸，和大通、つどーむ會場同期。",
      "from": "2027-02-04",
      "until": "2027-02-11",
-     "src": "https://www.snowfes.com/"
+     "src": "https://www.snowfes.com/",
+     "en": {
+      "name": "Sapporo Snow Festival: Susukino site",
+      "text": "The Susukino site focuses on ice sculptures, which you can look at and touch. It runs at the same time as the Odori and Tsudome sites.",
+      "_of": "b7f8d0c5"
+     }
     }
    ],
    "venues": [
     {
      "path": "/sapporo/jolijo/",
      "name": "薄野 JOLIJO",
-     "text": "官網價目、延長費與去過的人怎麼說"
+     "text": "官網價目、延長費與去過的人怎麼說",
+     "en": {
+      "name": "JOLIJO, Susukino",
+      "text": "Prices and extension fees from the official site",
+      "_of": "7406e70f"
+     }
     }
    ],
    "kkday": [
@@ -830,26 +1550,46 @@
    "safety": [
     {
      "text": "札幌市的拉客禁止區域是北 8 條、西 7 丁目、南 7 條與創成川通圍起來的範圍，不分業種，拉客、等客、找人去上班都禁止。一般還允許在自己店門口 1 公尺內招呼，但南 3 條以南連這個也禁止。不聽市府命令的會被罰 5 萬日圓以下過料並公布姓名",
-     "src": "https://www.city.sapporo.jp/shimin/chiiki-bohan/kyakuhikikouitouboushijourei/kyakuhikiboushijourei.html"
+     "src": "https://www.city.sapporo.jp/shimin/chiiki-bohan/kyakuhikikouitouboushijourei/kyakuhikiboushijourei.html",
+     "en": {
+      "text": "Sapporo's no-touting zone is the area bounded by North 8th Street, West 7th, South 7th Street and Sosei River Street. It covers every kind of business, and soliciting customers, loitering to wait for them and recruiting workers are all banned. Elsewhere in the zone, greeting passers-by within 1 m of your own shop's door is generally allowed, but south of South 3rd Street even that is banned. Anyone who ignores a city order faces a non-criminal fine of up to ¥50,000 and publication of their name.",
+      "_of": "ce93fe62"
+     }
     },
     {
      "text": "札幌市說薄野一帶的犯罪發生率按面積算是北海道平均的 149 倍，惡質拉客與違法風俗店的受害一直有",
-     "src": "https://www.city.sapporo.jp/shimin/chiiki-bohan/kanrakugai/index.html"
+     "src": "https://www.city.sapporo.jp/shimin/chiiki-bohan/kanrakugai/index.html",
+     "en": {
+      "text": "The City of Sapporo says the crime rate around Susukino, measured by area, is 149 times the Hokkaido average, and people keep getting caught out by aggressive touts and illegal adult businesses.",
+      "_of": "e5bf1392"
+     }
     },
     {
      "text": "薄野觀光協會說這裡治安不差，但有少數店會對觀光客收不合理的費用，建議先問在地人、計程車司機或飯店員工再去",
-     "src": "http://www.susukino-ta.jp/history/index.html"
+     "src": "http://www.susukino-ta.jp/history/index.html",
+     "en": {
+      "text": "The Susukino Tourism Association says the area isn't unsafe, but a small number of places charge tourists unreasonable prices. It suggests asking a local, a taxi driver or hotel staff before you go somewhere.",
+      "_of": "80a01fa6"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。札幌市電 2026/12/1 改點。",
    "transit": [
     {
      "name": "札幌市營地下鐵 時刻表",
-     "src": "https://www.city.sapporo.jp/st/s110/113189.html"
+     "src": "https://www.city.sapporo.jp/st/s110/113189.html",
+     "en": {
+      "name": "Sapporo Municipal Subway timetables",
+      "_of": "50377351"
+     }
     },
     {
      "name": "札幌市電 各站時刻表",
-     "src": "https://www.stsp.or.jp/business/streetcar/time/"
+     "src": "https://www.stsp.or.jp/business/streetcar/time/",
+     "en": {
+      "name": "Sapporo streetcar timetables by stop",
+      "_of": "712af6fb"
+     }
     }
    ],
    "faq": [
@@ -865,7 +1605,62 @@
      "在薄野被拉客怎麼辦？",
      "不要跟去。薄野一帶是札幌市的拉客禁止區域，不分業種，南 3 條以南連店門口拉客都禁止。薄野觀光協會也建議先問在地人或飯店員工再去。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Sapporo",
+    "card": "Susukino, Tanukikoji, Ramen Yokocho",
+    "title": "Sapporo Nightlife Guide: Susukino and Tanukikoji After Dark, Ramen Yokocho, Night Views and the White Illumination",
+    "desc": "Where to go at night in Sapporo: Susukino, Tanukikoji and Odori Park; the two Ramen Yokocho alleys; the nORIA Ferris wheel, the Sapporo White Illumination and the Snow Festival's Susukino site; observation decks open late; and Sapporo's no-touting zone.",
+    "h1": "Sapporo at Night: Susukino, Tanukikoji, Ramen Alley and Night Views",
+    "lede": "Sapporo's nightlife centers on Susukino, which the Sapporo Tourism Association calls the biggest entertainment district north of Tokyo. Walk north and you reach Tanukikoji shopping arcade and Odori Park, with illuminations and a Christmas market in winter. This page draws on the Sapporo Tourism Association, the City of Sapporo and venues' official sites.",
+    "tip": "Susukino is a no-touting zone in Sapporo City, and south of South 3rd Street (Minami 3-jo) even touting at a shop's own door is banned. If someone on the street offers to take you somewhere, don't follow them.",
+    "areas_lede": "Night areas introduced by the Sapporo Tourism Association.",
+    "food_lede": "There are two Ramen Yokocho alleys with similar names, but they're not the same place: the original Ganso Ramen Yokocho states that it has nothing to do with Shin Ramen Yokocho.",
+    "shows_lede": "None of these are adult entertainment. Times and prices come from the official sites.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable. The Sapporo streetcar changed its timetable on December 1, 2026.",
+    "faq": [
+     [
+      "Where should I go at night in Sapporo?",
+      "Sapporo's nightlife is concentrated in Susukino, which the Sapporo Tourism Association calls the biggest entertainment district north of Tokyo, with about 3,500 restaurants, bars and hotels. North of it are Tanukikoji shopping arcade and Odori Park."
+     ],
+     [
+      "How late are Sapporo's ramen alleys open?",
+      "It varies by shop. The Sapporo Tourism Association says some shops in Susukino's Ramen Yokocho and Shin Ramen Yokocho stay open until morning; Ganso Ramen Yokocho says hours depend on the shop."
+     ],
+     [
+      "What should I do if a tout approaches me in Susukino?",
+      "Don't follow them. Susukino is a no-touting zone in Sapporo City covering every kind of business, and south of South 3rd Street even touting at a shop's door is banned. The Susukino Tourism Association also suggests asking locals or hotel staff before you go somewhere."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Sapporo?",
+    "decks": {
+     "asahiyama": [
+      "Asahiyama Memorial Park",
+      "About 15 min by bus from Maruyama-koen Station"
+     ],
+     "noria": [
+      "nORIA Ferris wheel",
+      "About 2 min walk from Exit 2 of Susukino Station"
+     ],
+     "t38": [
+      "JR Tower Observatory T38",
+      "In the JR Sapporo Station building (no walking time given officially)"
+     ],
+     "tvtower": [
+      "Sapporo TV Tower",
+      "Right outside Exit 27 of Odori Station"
+     ],
+     "moiwa": [
+      "Mt. Moiwa",
+      "From the 'Ropeway-iriguchi' streetcar stop, about 2 min on the free shuttle bus"
+     ],
+     "moerenuma": [
+      "Mt. Moere (Moerenuma Park)",
+      "Bus from Kanjo-dori-higashi Station (no travel time given officially)"
+     ]
+    },
+    "_of": "b03cf39a"
+   }
   },
   {
    "key": "okinawa",
@@ -887,33 +1682,62 @@
      "ja": "国際通り",
      "text": "全長約 1.6 公里，伴手禮店、居酒屋、咖啡店和餐廳林立，晚上沖繩料理店與居酒屋開門，在地人和觀光客都在這裡。",
      "station": "單軌牧志站、縣廳前站",
-     "src": "https://www.okinawastory.jp/news/tourism/4328"
+     "src": "https://www.okinawastory.jp/news/tourism/4328",
+     "en": {
+      "name": "Kokusai-dori",
+      "text": "About 1.6 km long and lined with souvenir shops, izakaya, cafés and restaurants. At night the Okinawan restaurants and izakaya open up, drawing both locals and tourists.",
+      "station": "Makishi or Kencho-mae monorail station",
+      "_of": "3131efc0"
+     }
     },
     {
      "name": "榮町市場",
      "ja": "栄町市場",
      "text": "保留昭和氛圍的市場，白天是蔬果、魚、肉店，晚上變成適合一間換一間的居酒屋街，窄巷裡擺滿桌椅。",
      "station": "單軌安里站",
-     "src": "https://www.okinawastory.jp/news/tourism/4347"
+     "src": "https://www.okinawastory.jp/news/tourism/4347",
+     "en": {
+      "name": "Sakaemachi Market",
+      "text": "A market that keeps its Showa-era feel: produce, fish and meat stalls by day, and at night a row of izakaya made for bar-hopping, with tables and chairs filling the narrow lanes.",
+      "station": "Asato monorail station",
+      "_of": "1dcb0370"
+     }
     },
     {
      "name": "久米・松山",
      "text": "那霸市觀光協會把邊吃琉球料理邊看琉球舞踊的料亭「四つ竹」「うらしま」歸在這一區。松山 1、2 丁目也是沖繩縣警指定的拉客重點管制區。",
      "station": "單軌縣廳前站、旭橋站",
-     "src": "https://www.naha-navi.or.jp/spot/24746/"
+     "src": "https://www.naha-navi.or.jp/spot/24746/",
+     "en": {
+      "name": "Kume and Matsuyama",
+      "text": "The Naha City Tourist Association puts the ryotei (traditional restaurants) Yotsudake and Urashima, where you can watch Ryukyuan dance over Ryukyuan food, in this area. Matsuyama 1-chome and 2-chome are also a priority anti-touting area designated by Okinawa Prefectural Police.",
+      "station": "Kencho-mae or Asahibashi monorail station",
+      "_of": "dbd1778f"
+     }
     },
     {
      "name": "北谷美國村",
      "ja": "美浜アメリカンビレッジ",
      "text": "電影院、進口商品、餐廳和咖啡店集中的度假區，整區晚上都有燈飾。",
      "station": "那霸市區搭路線巴士 20、28、29 號到「桑江」走約 3 分",
-     "src": "https://www.okinawastory.jp/news/tourism/4328"
+     "src": "https://www.okinawastory.jp/news/tourism/4328",
+     "en": {
+      "name": "American Village, Chatan",
+      "text": "A resort area full of a cinema, imported goods, restaurants and cafés, with the whole area lit up at night.",
+      "station": "From central Naha, take route bus 20, 28 or 29 to 'Kuwae', then about 3 min on foot",
+      "_of": "8cdb02c4"
+     }
     },
     {
      "name": "胡差（沖繩市）",
      "ja": "コザ",
      "text": "一番街是 1975 年沖繩第一條拱廊商店街，因為靠近美軍基地，晚上有各國料理店和 Live house；走 5 分鐘的 Gate 通週末晚上英語和日語交錯。",
-     "src": "https://www.okinawastory.jp/news/tourism/4347"
+     "src": "https://www.okinawastory.jp/news/tourism/4347",
+     "en": {
+      "name": "Koza (Okinawa City)",
+      "text": "Ichibangai, opened in 1975, was Okinawa's first covered shopping arcade. Being close to a US military base, the area has restaurants serving food from around the world and live music venues at night, and on Gate-dori, a 5-minute walk away, you'll hear English and Japanese mixed together on weekend nights.",
+      "_of": "905d8fa5"
+     }
     }
    ],
    "food_lede": "那霸市區晚上能一次吃好幾家的地方，營業時間各店不同。",
@@ -924,7 +1748,14 @@
      "text": "國際通旁的屋台村，官網寫目前有 21 家店。",
      "hours": "各店不同",
      "station": "單軌牧志站走 4 分",
-     "src": "https://kokusaidoori-yataimura.okinawa/"
+     "src": "https://kokusaidoori-yataimura.okinawa/",
+     "en": {
+      "name": "Kokusai-dori Yatai Village",
+      "text": "A yatai village just off Kokusai-dori; the official site currently lists 21 shops.",
+      "hours": "Varies by shop",
+      "station": "4 min walk from Makishi monorail station",
+      "_of": "44a350f9"
+     }
     },
     {
      "name": "國際通暖簾街",
@@ -932,13 +1763,25 @@
      "text": "2020 年開幕的美食街，約 32 家店分在 6 個區，像後巷小酒館一樣隔間少，很容易和隔壁的人聊起來。",
      "hours": "各店不同",
      "station": "單軌美榮橋站走約 10 分；巴士「てんぶす前」走 1 分",
-     "src": "https://kokusaidori-norengai.com/"
+     "src": "https://kokusaidori-norengai.com/",
+     "en": {
+      "name": "Kokusai-dori Noren Gai",
+      "text": "A food hall that opened in 2020, with about 32 shops split across 6 zones. Like a back-alley bar it has few partitions, so it's easy to fall into conversation with the people next to you.",
+      "hours": "Varies by shop",
+      "station": "About 10 min walk from Miebashi monorail station; 1 min from the 'Tenbusu-mae' bus stop",
+      "_of": "cae244cc"
+     }
     },
     {
      "name": "公設市場周邊的平價小酒館",
      "ja": "せんべろ",
      "text": "2023 年重新開幕的第一牧志公設市場周邊，晚上市場後巷有約 30 家「せんべろ」店（大約 1,000 日圓就能喝到微醺）。",
-     "src": "https://www.okinawastory.jp/news/tourism/4347"
+     "src": "https://www.okinawastory.jp/news/tourism/4347",
+     "en": {
+      "name": "Cheap 'senbero' bars around the public market",
+      "text": "Around the First Makishi Public Market, which reopened in 2023, the lanes behind the market fill up at night with about 30 'senbero' bars (places where about ¥1,000 gets you pleasantly tipsy).",
+      "_of": "4d49a157"
+     }
     }
    ],
    "shows_lede": "下面都不是成人內容，時間與價格是官網或那霸市觀光協會寫的。",
@@ -950,14 +1793,31 @@
      "price": "附舞踊的套餐 6,600～16,500 円（那霸市觀光協會頁）",
      "book": "官網預約",
      "src": "https://yotsutake.co.jp/",
-     "src2": "https://www.naha-navi.or.jp/spot/24746/"
+     "src2": "https://www.naha-navi.or.jp/spot/24746/",
+     "en": {
+      "name": "Yotsudake: Ryukyuan food and Ryukyuan dance",
+      "ja": "四つ竹",
+      "text": "A ryotei founded in 1975 where you watch Ryukyuan dance over Ryukyuan court cuisine, with performances every day.",
+      "time": "Ryukyuan dance: 1F theater seating 18:30–19:00; 2F private rooms 19:00–19:30",
+      "price": "Set menus with dance ¥6,600–16,500 (per the Naha City Tourist Association page)",
+      "book": "Reserve on the official site",
+      "_of": "bb367b20"
+     }
     },
     {
      "name": "うらしま：琉球舞踊與琉球料理",
      "text": "1974 年創業，邊吃琉球料理邊看琉球舞踊，一個人到上百人的團體都可以。",
      "time": "營業 18:00～22:00；琉球舞踊第一場 19:00～19:30、第二場 20:00～20:30",
      "book": "官網預約或電話",
-     "src": "http://www.urashima.jp"
+     "src": "http://www.urashima.jp",
+     "en": {
+      "name": "Urashima: Ryukyuan dance and Ryukyuan food",
+      "ja": "うらしま",
+      "text": "Founded in 1974, serving Ryukyuan food with Ryukyuan dance, for anyone from solo diners to groups of over a hundred.",
+      "time": "Open 18:00–22:00; Ryukyuan dance at 19:00–19:30 and 20:00–20:30",
+      "book": "Reserve on the official site or by phone",
+      "_of": "df203d8c"
+     }
     },
     {
      "name": "ちぬまん 國際通牧志店",
@@ -965,7 +1825,16 @@
      "price": "演出免費看，桌費（含小菜）大人 550 円（那霸市觀光協會頁）",
      "book": "官網預約",
      "station": "單軌美榮橋站走 10 分",
-     "src": "https://www.naha-navi.or.jp/spot/37202/"
+     "src": "https://www.naha-navi.or.jp/spot/37202/",
+     "en": {
+      "name": "Chinuman, Kokusai-dori Makishi",
+      "ja": "ちぬまん",
+      "text": "An Okinawan-food izakaya on Kokusai-dori with live Okinawan folk music (shima-uta on the sanshin) every day, and you can request songs.",
+      "price": "The music is free to watch; table charge (includes a small starter) ¥550 per adult (per the Naha City Tourist Association page)",
+      "book": "Reserve on the official site",
+      "station": "10 min walk from Miebashi monorail station",
+      "_of": "ccc04109"
+     }
     },
     {
      "name": "Moby Dick 號晚餐遊船",
@@ -973,14 +1842,26 @@
      "text": "從那霸港出航的餐廳船，2 樓是自助晚餐配現場演奏。夜景班的時間與價格官網同一頁有兩種寫法，訂之前在官網確認。",
      "book": "事前預約，網路最晚 2 天前，當天請打電話",
      "station": "單軌旭橋站走約 10 分（那霸埠頭船客候船室）",
-     "src": "https://ja.westmarine.co.jp/info_night.php"
+     "src": "https://ja.westmarine.co.jp/info_night.php",
+     "en": {
+      "name": "Moby Dick dinner cruise",
+      "text": "A restaurant boat sailing from Naha Port, with a buffet dinner and live music on the 2nd deck. The official site gives the night-view sailing's times and prices in two different ways on the same page, so confirm on the official site before you book.",
+      "book": "Advance booking required: online up to 2 days before; for the same day, call",
+      "station": "About 10 min walk from Asahibashi monorail station (Naha Pier passenger terminal)",
+      "_of": "b0bdd073"
+     }
     }
    ],
    "venues": [
     {
      "path": "/okinawa/churasun6/",
      "name": "那霸 ちゅらさん6",
-     "text": "官網寫的表演內容與門票"
+     "text": "官網寫的表演內容與門票",
+     "en": {
+      "name": "Churasun 6, Naha",
+      "text": "The show and tickets, as described on the official site",
+      "_of": "b66bfd6c"
+     }
     }
    ],
    "kkday": [
@@ -1003,22 +1884,38 @@
    "safety": [
     {
      "text": "沖繩縣條例禁止在路上替陪酒或色情類的店拉客，而且不分業種，抓手臂、拿走隨身物品、擋路、一直糾纏這種拉客一律禁止。那霸的松山 1、2 丁目、久茂地 2 丁目、前島 2、3 丁目、若狹 2、3 丁目、久米 2 丁目是指定區域，連在路邊等客都禁止",
-     "src": "https://www.police.pref.okinawa.jp/docs/2015031400017/file_contents/R2_164.pdf"
+     "src": "https://www.police.pref.okinawa.jp/docs/2015031400017/file_contents/R2_164.pdf",
+     "en": {
+      "text": "Okinawa's prefectural ordinance bans touting on the street for hostess or sex-related businesses, and for every kind of business it bans pushy touting such as grabbing your arm, taking your belongings, blocking your way or pestering you. In Naha, Matsuyama 1 and 2-chome, Kumoji 2-chome, Maejima 2 and 3-chome, Wakasa 2 and 3-chome and Kume 2-chome are designated areas where even waiting by the road for customers is banned.",
+      "_of": "da71895d"
+     }
     },
     {
      "text": "那霸市把國際通、縣廳前站前、沖映通一帶定為迷惑行為防止重點地區，對觀光客擋路、尾隨、被拒絕後還一直招攬都算，由商店街的人員勸導",
-     "src": "https://www.city.naha.okinawa.jp/kankou/kankou/meiwakukouijyuutenti.html"
+     "src": "https://www.city.naha.okinawa.jp/kankou/kankou/meiwakukouijyuutenti.html",
+     "en": {
+      "text": "Naha City has made Kokusai-dori, the area in front of Kencho-mae Station and Okiei-dori priority areas against nuisance behavior. Blocking tourists' way, following them, or carrying on after being turned down all count, and shopping-street staff step in to warn people.",
+      "_of": "8f06a9ce"
+     }
     },
     {
      "text": "沖繩縣觀光網站提醒：喝了酒就不能開租來的車，移動只能搭計程車或走路，建議住在附近",
-     "src": "https://www.okinawastory.jp/news/tourism/4347"
+     "src": "https://www.okinawastory.jp/news/tourism/4347",
+     "en": {
+      "text": "Okinawa Prefecture's tourism site reminds visitors that once you've had a drink you can't drive your rental car, so get around by taxi or on foot, and it suggests staying nearby.",
+      "_of": "c3af6f79"
+     }
     }
    ],
    "transit_lede": "各線末班車時間不同，平日和週末也不一樣。出門前用官方時刻表查好回飯店那一站的末班車。",
    "transit": [
     {
      "name": "沖繩單軌（ゆいレール）各站時刻表",
-     "src": "https://www.yui-rail.co.jp/routemap/makishi/?t=timetable"
+     "src": "https://www.yui-rail.co.jp/routemap/makishi/?t=timetable",
+     "en": {
+      "name": "Okinawa Monorail (Yui Rail) timetables by station",
+      "_of": "1a419cd4"
+     }
     }
    ],
    "faq": [
@@ -1034,7 +1931,37 @@
      "晚上喝酒後可以開車嗎？",
      "不行。沖繩縣觀光網站提醒喝了酒就不能開租來的車，晚上出門要搭計程車、單軌或走路。"
     ]
-   ]
+   ],
+   "en": {
+    "name": "Okinawa",
+    "card": "Kokusai-dori, Sakaemachi Market, American Village",
+    "title": "Okinawa Nightlife Guide: Naha's Kokusai-dori, Sakaemachi Market, American Village, Folk Music Bars and Ryukyuan Dance",
+    "desc": "Where to go at night in Okinawa: Kokusai-dori, Sakaemachi Market, Kume/Matsuyama, Chatan's American Village and Koza; Kokusai-dori Yatai Village and Noren Gai; Ryukyuan dance dinner shows and Okinawan folk music; and the touting rules in Naha.",
+    "h1": "Okinawa at Night: Kokusai-dori, Sakaemachi Market, Folk Music Bars and Ryukyuan Dance",
+    "lede": "Okinawa's nightlife is mostly in Naha. Around Kokusai-dori the izakaya all open up after dark, and Sakaemachi Market sells produce by day and turns into a row of izakaya at night. Chatan's American Village and Koza in Okinawa City each have a different feel again. This page draws on Okinawa Prefecture's tourism site, the Naha City Tourist Association and venues' official sites.",
+    "tip": "Okinawa Prefecture's tourism site reminds visitors that once you've had a drink you can't drive your rental car. Get around at night by taxi, monorail or on foot.",
+    "areas_lede": "Night areas introduced by Okinawa Monogatari, Okinawa Prefecture's tourism site, and by the Naha City Tourist Association.",
+    "food_lede": "Places in central Naha where you can try several spots in one night. Hours vary by shop.",
+    "shows_lede": "None of these are adult entertainment. Times and prices come from the official sites or the Naha City Tourist Association.",
+    "transit_lede": "Last trains differ by line, and weekday and weekend timetables aren't the same. Before you head out, look up the last train back to your hotel's station on the official timetable.",
+    "faq": [
+     [
+      "Where should I go at night in Okinawa?",
+      "Naha's Kokusai-dori and Sakaemachi Market are the liveliest, and right by Kokusai-dori there's a yatai village and Noren Gai. Chatan's American Village is lit up at night, and Koza in Okinawa City has restaurants serving food from around the world and live music venues."
+     ],
+     [
+      "What shows can I see in Okinawa at night?",
+      "In Naha, Yotsudake and Urashima serve Ryukyuan food with Ryukyuan dance, and Chinuman on Kokusai-dori has live Okinawan folk music on the sanshin every day."
+     ],
+     [
+      "Can I drive after drinking?",
+      "No. Okinawa Prefecture's tourism site reminds visitors that once you've had a drink you can't drive your rental car; at night, get around by taxi, monorail or on foot."
+     ]
+    ],
+    "deck_q": "Where can I see the night view in Okinawa?",
+    "decks": {},
+    "_of": "f22a2fb2"
+   }
   }
  ]
 }

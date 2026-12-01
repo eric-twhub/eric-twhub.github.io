@@ -1,0 +1,50 @@
+{
+ "page": "/en/osaka/splash/",
+ "dir": "osaka-splash",
+ "_說明": "英文版 Splash 頁的插圖牆，圖與中文版共用（illust/sp/osaka-splash/），說明文字是 osaka-splash.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "The show: how the official site describes it",
+   "h2": "What it's like inside",
+   "intro": "The official site describes a stage show you can only see here, with no time limit once you're in.",
+   "gallery": [
+    [
+     "stage",
+     "A stage show in the basement; in the official photos the dancers go through several costume changes"
+    ],
+    [
+     "time",
+     "Entry is ¥12,000 per person, and the official site says there is no time limit and no extension fee"
+    ],
+    [
+     "drink",
+     "One alcoholic drink comes with entry, and juice is unlimited"
+    ],
+    [
+     "cal",
+     "No fixed closing day: the building posts a calendar each month, shown on this page"
+    ]
+   ]
+  },
+  {
+   "end_of": "Which days it's open",
+   "remind": [
+    [
+     "r-cal",
+     "Check the calendar first",
+     "Splash doesn't close on a fixed weekday, and in the same week it may be open some days and shut on others, so match your dates before you plan."
+    ]
+   ]
+  },
+  {
+   "end_of": "House rules",
+   "remind": [
+    [
+     "r-cam",
+     "Put your phone away",
+     "The official site says no photos or video, whatever the reason."
+    ]
+   ]
+  }
+ ]
+}
