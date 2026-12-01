@@ -1590,6 +1590,20 @@ border:1px solid var(--line)}
 .xbadge{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:999px;
  background:var(--soft);color:var(--dim);border:1px solid var(--line);white-space:nowrap;vertical-align:2px}
 .xbadge.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+/* 優惠券懶人包：券圖小卡，手機一欄、平板兩欄、桌機三欄 */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;margin:12px 0 18px}
+.cgc{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
+.cgc .cgi{display:block;background:var(--soft);aspect-ratio:3/4;overflow:hidden}
+.cgc .cgi img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
+.cgc .cgx{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:auto;min-height:160px;
+ padding:18px;color:var(--ink);text-decoration:none;line-height:1.7;font-size:.95rem}
+.cgc .cgx b{color:var(--acc)}
+.cgc .cgb{padding:10px 13px 12px;display:flex;flex-direction:column;gap:3px;flex:1}
+.cgc .cgn{font-weight:700;font-size:1.02rem}
+.cgc .cgr{font-weight:800;font-size:1.2rem;color:var(--hot)}
+.cgc .cgt,.cgc .cgw{font-size:.88rem;line-height:1.55}
+.cgc .cgw{color:var(--dim)}
+.cgc .cgw a{margin-right:8px}
 /* 要比較的幾個會場：並排小卡，放不下就自動上下疊，不會擠成一欄一字 */
 .xv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0 16px}
 .xv>div{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:13px 15px}
@@ -3456,7 +3470,7 @@ _STK_PREFIX = sorted({
     '/japan-credit-card/': 'st/card', '/japan-airline-card/': 'st/card', '/japan-card-': 'st/card', '/iphone-card/': 'st/card',
     '/japan-shop-card/': 'st/card',
     '/japan-fukubukuro/': 'st/fukubukuro',
-    '/japan-coupon/': 'st/coupon', '/japan-cashback/': 'st/coupon', '/japan-bogo/': 'st/coupon', '/japan-store-points/': 'st/coupon', '/japan-bic-points/': 'st/coupon',
+    '/japan-coupon/': 'st/coupon', '/japan-coupon/all/': 'st/coupon', '/japan-cashback/': 'st/coupon', '/japan-bogo/': 'st/coupon', '/japan-store-points/': 'st/coupon', '/japan-bic-points/': 'st/coupon',
     '/japan-tax-free-2026/': 'st/receipt', '/japan-esim': 'st/phone', '/japan-sms-roaming/': 'st/phone', '/japan-povo-esim/': 'st/phone', '/japan-roaming-vs-esim/': 'st/phone',
     '/japan-yen-exchange/': 'st/yen', '/japan-payment/': 'st/yen', '/japan-transit-card/': 'st/iccard',
     '/tokyo/subway-ticket/': 'st/subway',
@@ -28183,6 +28197,8 @@ if os.path.exists('cards.json'):
           + '<h1>日本購物折扣怎麼疊才對？</h1>'
           + '<p class="lede">折價券、免稅、刷卡回饋是三件事，而且不是把百分比相加。'
             '順序錯了，算出來的實付價會差很多。</p>'
+          + (f'<p class="xo">只想要券圖：<a href="{U("/japan-coupon/all/")}">日本優惠券懶人包，各店券圖一次存 →</a></p>'
+             if os.path.exists('coupon-gallery.json') else '')
           + f'<div class="today"><div class="tday">折扣幅度查證於 {CP["checked"]}'
             f'　·　匯率 {_MIDC} 每日更新</div>'
             f'<div class="tans">{html.escape(CP["order"])}</div>'
@@ -35849,6 +35865,109 @@ if os.path.exists('poker.json'):
       + foot())
     pages.append(('/japan-poker/', 0.6))
     print('   撲克頁：', len(_po_shops), '家店、商品', len(_po_pr), '個、取締案例', len(PO['cases']), '則')
+
+# ---------- 日本優惠券懶人包（每家一張券圖） ----------
+# 2026-12-01 使用者要求：把 9/28 Threads 兩則券圖貼文的店家整理成一頁，過期的換新版、券圖存下來。
+# 資料在 coupon-gallery.json，券圖在 japan-coupon/all/img/（原檔另存私人倉庫 cards/threads/coupons-2026-12/）。
+# end 過了就自動從券圖區拿掉、改列到「舊券過期、還沒找到新版」；期限一律照券面或發券頁，沒寫的不猜。
+if os.path.exists('coupon-gallery.json'):
+    CG = json.load(open('coupon-gallery.json', encoding='utf-8'))
+    _cg_slugs = {s['slug'] for s in (globals().get('CP') or {}).get('stores', [])}
+    _cg_on = [x for x in CG['items'] if not x.get('end') or x['end'] >= TODAY]
+    _cg_off = [x for x in CG['items'] if x.get('end') and x['end'] < TODAY]
+    _cg_soon = (NOW.date() + datetime.timedelta(days=14)).isoformat()
+    _cg_lk = lambda u, t: f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(t)}</a>'
+
+    def _cg_date(d):
+        y, m, dd = d.split('-')
+        return f'{y}/{int(m)}/{int(dd)}'
+
+    def _cg_card(x):
+        # 發券者要求到店開網頁出示、或券面寫不得複製的，不放券圖，封面位置改成去發券頁的按鈕
+        im = x['img'][0] if x['img'] else ''
+        return ('<div class="cgc">'
+                + (f'<a class="cgi" href="{U("/" + im)}" target="_blank">'
+                   f'<img src="{U("/" + im)}" alt="{html.escape(x["name"])} 優惠券（{html.escape(x["rate"])}）" loading="lazy"></a>'
+                   if im else
+                   f'<a class="cgi cgx" href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">'
+                   f'<span>這張券不能用截圖<br>到店結帳前<br>開發券頁給店員看<br><b>開發券頁 →</b></span></a>')
+                + '<div class="cgb">'
+                f'<div class="cgn">{html.escape(x["name"])}'
+                + (f'　<span class="xbadge on">快到期</span>' if x.get('end') and x['end'] <= _cg_soon else '')
+                + '</div>'
+                f'<div class="cgr">{html.escape(x["rate"])}</div>'
+                f'<div class="cgt">{html.escape(x["tiers"])}</div>'
+                + (f'<div class="cgt"><b>注意</b>：{html.escape(x["note"])}</div>' if x.get('note') else '')
+                + '<div class="cgw">'
+                + (f'有效期限：{_cg_date(x["end"])}' if x.get('end') else '有效期限：發券頁與券面都沒寫')
+                + '</div>'
+                + '<div class="cgw">'
+                + ''.join(f'<a href="{U("/" + p)}" target="_blank">券圖 {i + 2}</a>' for i, p in enumerate(x['img'][1:]))
+                + _cg_lk(x['src'], '發券頁（' + x['src_name'] + '）')
+                + (f'<a href="{U("/japan-coupon/" + x["slug"] + "/")}">刷哪張卡</a>' if x.get('slug') in _cg_slugs else '')
+                + '</div></div></div>')
+
+    _cg_body = ''
+    for g in CG['groups']:
+        xs = [x for x in _cg_on if x['g'] == g['key']]
+        if xs:
+            _cg_body += f'<h2 id="{g["key"]}">{html.escape(g["t"])}（{len(xs)} 家）</h2>' + '<div class="cgrid">' + ''.join(_cg_card(x) for x in xs) + '</div>'
+    _cg_gone = _cg_off + CG.get('gone', [])
+    _cg_faq = [
+        ('日本優惠券要怎麼用？',
+         '把券的圖存在手機裡，結帳前給店員看，店員掃條碼或 QR Code。多數券要搭配護照、在免稅櫃台使用，'
+         '而且是先扣免稅、再用免稅後的金額打折，不是 10% 加 7% 直接相加。'),
+        ('截圖的優惠券可以用嗎？',
+         '本頁收的券多數是發券頁上給人存圖出示的版本。少數店寫要開官方網頁或 App 出示，各張券的「注意」欄有寫；'
+         '店員不收的話以店家規定為準。'),
+        ('優惠券可以和其他折扣一起用嗎？',
+         '多數券寫不能和其他優惠券併用，一次結帳只能用一張。和免稅能不能一起用，看各張券的說明，大多可以。'),
+        ('優惠券過期了怎麼辦？',
+         f'本頁每張券都標了有效期限，過期的會自動拿掉。舊券過期、還沒找到新版的店列在最後面，查證於 {CG["checked"]}。'),
+    ]
+    _cg_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _cg_faq]},
+                        ensure_ascii=False)
+    _cg_mon = int(TODAY[5:7])
+    write('japan-coupon/all/index.html',
+      head(f'日本優惠券懶人包（{TODAY[:4]} 年 {_cg_mon} 月）：藥妝、電器、百貨、機場免稅店 {len(_cg_on)} 家券圖一次存',
+           f'日本觀光客優惠券整理：松本清、SUNDRUG、鶴羽、大國藥妝、Bic Camera、愛電王、唐吉訶德、百貨公司、成田羽田機場免稅店等 {len(_cg_on)} 家，'
+           '每家附券圖、折扣、門檻、有效期限與官方發券頁，過期自動下架。',
+           'japan-coupon/all/',
+           '<script type="application/ld+json">' + _cg_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本購物折扣', '/japan-coupon/'), ('優惠券懶人包', None)])
+      + f'<h1>日本優惠券懶人包：{len(_cg_on)} 家券圖一次存</h1>'
+      + '<p class="lede">藥妝店、電器行、百貨公司、機場免稅店給觀光客的優惠券，每家放一張券圖，'
+        '附折扣、門檻、有效期限和發券頁。券圖點開是原圖，存到手機結帳前給店員看就好。'
+        f'期限一律照券面或發券頁寫的，查證於 {CG["checked"]}，過期的會自動拿掉。</p>'
+      + '<div class="today"><div class="tday">先看這一條</div><div class="tans">先扣免稅，券再打折</div>'
+        '<div class="tsub">券多半以免稅後的金額計算，¥10,000 的東西免稅後約 ¥9,091，再折 7% 是 ¥8,455，合計省約 15.4%，不是 17%。</div></div>'
+      + '<div class="tldr"><ul>'
+        '<li><b>一次只能用一張</b>：多數券寫不能和其他優惠券併用。</li>'
+        '<li><b>帶護照</b>：多數券限免稅顧客，結帳前出示護照和券。</li>'
+        '<li><b>門檻看清楚含不含稅</b>：每張券寫法不同，卡片上照原文寫。</li>'
+        '</ul></div>'
+      + '<p class="xo">跳到：' + '・'.join(f'<a href="#{g["key"]}">{html.escape(g["t"])}</a>' for g in CG['groups'] if any(x['g'] == g['key'] for x in _cg_on)) + '</p>'
+      + _cg_body
+      + ((('<h2 id="gone">舊券過期、還沒找到新版</h2>'
+           '<p>下面這幾家 9 月時有券，現在那張已經過期，查的時候還沒看到新版。不代表店家不再發券，出發前可以再到發券頁看一次。</p>'
+           '<ul class="xl">' + ''.join(
+               f'<li><div class="xh"><span class="xn">{html.escape(x["name"])}</span></div>'
+               f'<div class="xt">{html.escape(x.get("why") or ("舊券 " + _cg_date(x["end"]) + " 到期"))}</div>'
+               + (f'<div class="xw">{_cg_lk(x["src"], "原本的發券頁")}</div>' if x.get('src') else '') + '</li>'
+               for x in _cg_gone) + '</ul>')) if _cg_gone else '')
+      + '<h2>相關頁面</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-coupon/")}"><b>🏷️ 實付價計算機</b><s>折價券×免稅×刷卡回饋一起算</s></a>'
+      + f'<a class="ct" href="{U("/japan-shop-card/")}"><b>💳 各店刷哪張卡</b><s>每家店回饋最高的前三張</s></a>'
+      + f'<a class="ct" href="{U("/japan-store-points/")}"><b>🪙 不退稅改拿點數</b><s>退稅實拿和點數比一比</s></a>'
+      + f'<a class="ct" href="{U("/japan-tax-free-2026/")}"><b>🧾 免稅新制</b><s>改成出境後才退稅</s></a>'
+      + '</div>'
+      + faq_visible(_cg_faq)
+      + f'<p class="disc">券圖取自各店官網與 LIVE JAPAN、MATCHA、TAXFREESHOPS 等發券頁，版權屬原發行者；'
+        f'折扣、門檻與期限以發券頁和店家當期公告為準，查證於 {CG["checked"]}。本站與文中店家無合作關係。</p>'
+      + foot())
+    pages.append(('/japan-coupon/all/', 0.8))
+    print('   優惠券懶人包：上架', len(_cg_on), '家、過期或沒新版', len(_cg_gone), '家')
 
 # ---------- JR Pass 劃位 ----------
 # 資料在 jrpass.json，只收 japanrailpass.net 與 JR 東海外國人頁原文。
