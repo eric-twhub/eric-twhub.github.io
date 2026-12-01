@@ -1053,10 +1053,10 @@ LB_JS = ('<script>(function(){'
 # 合作條款只准用 Klook 提供的推廣素材、不能自己抓商品頁的圖，所以要有圖只能走這個。
 # 圖、評分、價格都由 Klook 的 iframe 即時帶入，本站不寫死。一個 adid 綁一個商品，
 # 換商品要回後台改；後台顯示「活動無效」的商品做不出來（2026-11-10 吉卜力公園 132673）。
-def faq_visible(items):
+def faq_visible(items, title='常見問題'):
     """把 FAQ 清單算繪成畫面上看得到的問答。結構化資料裡的 FAQ 一定要在頁面上看得到，
     Google 不收只藏在 JSON-LD 的版本；兩邊用同一份清單，題目才不會對不起來。"""
-    return ('<h2>常見問題</h2>'
+    return (f'<h2>{title}</h2>'
             + ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>'
                       + html.escape(a) + '</div></details>' for q, a in items))
 
@@ -2497,6 +2497,84 @@ def foot():
 最後更新 <!--lm-->{NOWS}<!--/lm-->　·　<a href="{U("/about/")}">關於本站</a>　·　<a href="{U("/")}">回首頁</a>
 </p></div>{SF_JS}{NAV_JS}{TBL_JS}{LB_JS}</body></html>'''
 
+# ---------- 英文版（/en/） ----------
+# 2026-12-01 試做：Splash 頁是流量崩塌後唯一還有真實點擊的頁面，想看英語系旅客搜不搜得到。
+# 先做七頁：六城市夜生活（nightlife.json）與大阪 Splash（splash.json）。
+# 英文內容放在各 json 每一項旁邊的 en 欄位，和中文用同一筆資料：季節項目的 from／until／season、
+# Splash 的營業日曆與活動日期，英文頁跟中文頁走同一套判斷，不另外寫一份。
+# en 裡的 _of 是當初翻譯時中文那一項的雜湊（_en_hash）。中文改過、英文沒跟著改，
+# 建置會印「英文版待更新」，夜生活那一項先不出現在英文頁，免得英文頁留著舊價格與舊時間。
+# 讀者不是台灣人：只寫 ¥、不放台幣換算、不放台灣出發的機票、台灣信用卡與 eSIM 版位；
+# write() 對 en/ 開頭的頁面不插廣告、不收進站內搜尋、不加日文的中文註解（_ja_gloss）。
+# 英文頁也比照中文頁在 _NO_KLOOK 裡（_no_klook 會把 en/ 去掉再比對），不載 Drive。
+_EN_MON = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec')
+_EN_MONTH = ('January', 'February', 'March', 'April', 'May', 'June', 'July',
+             'August', 'September', 'October', 'November', 'December')
+
+def _en_md(d):
+    """'2026-12-05' → 'Dec 5'"""
+    return f'{_EN_MON[int(d[5:7]) - 1]} {int(d[8:10])}'
+
+def _en_hash(x):
+    return hashlib.sha1(json.dumps({k: v for k, v in x.items() if k != 'en'}, ensure_ascii=False,
+                                   sort_keys=True).encode('utf-8')).hexdigest()[:8]
+
+# 有英文版的中文網址 → 英文網址。導覽列、互連與 hreflang 都看這張表，json 裡沒有 en 就不算。
+EN_PAGES = {}
+_EN_NAV = []
+if os.path.exists('nightlife.json'):
+    for _c in json.load(open('nightlife.json', encoding='utf-8'))['cities']:
+        if _c.get('en'):
+            EN_PAGES[f'/{_c["key"]}/nightlife/'] = f'/en/{_c["key"]}/nightlife/'
+            _EN_NAV.append((f'/en/{_c["key"]}/nightlife/', f'🌙 {_c["en"]["name"]} nightlife'))
+if os.path.exists('splash.json') and json.load(open('splash.json', encoding='utf-8')).get('en'):
+    EN_PAGES['/osaka/splash/'] = '/en/osaka/splash/'
+    _EN_NAV.append(('/en/osaka/splash/', '🎭 Splash show bar, Osaka'))
+
+def en_alt(zh_url):
+    """中英兩版互加的 hreflang；x-default 指中文版"""
+    en_url = EN_PAGES.get(zh_url)
+    if not en_url:
+        return ''
+    return (f'<link rel="alternate" hreflang="zh-TW" href="{SITE}{U(zh_url)}">'
+            f'<link rel="alternate" hreflang="en" href="{SITE}{U(en_url)}">'
+            f'<link rel="alternate" hreflang="x-default" href="{SITE}{U(zh_url)}">')
+
+def en_switch(zh_url):
+    """中文頁上的小連結，指向英文版"""
+    en_url = EN_PAGES.get(zh_url)
+    if not en_url:
+        return ''
+    return (f'<p class="disc" style="margin:.2rem 0 .4rem">🌐 <a href="{U(en_url)}" hreflang="en" lang="en">'
+            'Read this page in English</a></p>')
+
+def en_head(title, desc, zh_url, extra=''):
+    en_url = EN_PAGES[zh_url]
+    # 全站 CSS 用 content 塞的中文（插圖提醒卡的「注意！」）在英文頁換掉；
+    # 只加在英文頁，不動全站 CSS，免得三百多頁的內容雜湊與 lastmod 一起變
+    return (head(title, desc, en_url.lstrip('/'), en_alt(zh_url) + '<style>.rem b::before{content:"Note"}</style>' + extra)
+            .replace('<html lang="zh-Hant">', '<html lang="en">', 1))
+
+def en_topnav(zh_url):
+    links = ''.join(f'<a href="{U(u)}"{" class=cur" if u == EN_PAGES.get(zh_url) else ""}>{html.escape(t)}</a>'
+                    for u, t in _EN_NAV)
+    return ('<!--nh--><nav class="top">'
+            f'<details name="topnav"><summary>🌙 Japan after dark</summary><div class="dd">{links}</div></details>'
+            f'<a href="{U(zh_url)}" hreflang="zh-TW" lang="zh-Hant">中文</a>'
+            f'<details class="burger"><summary>☰ Menu</summary><div class="dd">{links}</div></details>'
+            '</nav><!--/nh-->')
+
+def en_back(zh_url):
+    return (f'<p class="disc" style="margin:.2rem 0 .4rem">🌐 <a href="{U(zh_url)}" hreflang="zh-TW" lang="zh-Hant">'
+            '中文版</a> (this site is written mainly in Traditional Chinese, for travelers from Taiwan)</p>')
+
+def en_foot():
+    return f'''<p class="note">
+Prices are in Japanese yen, as listed by each official source. This page has no affiliate links and no ads.<br>
+Follow us: {SOCIAL_LINKS.replace("　·　", " · ")}<br>
+Last updated <!--lm-->{NOWS}<!--/lm--> · <a href="{U("/about/")}" lang="zh-Hant">About this site (in Chinese)</a>
+</p></div>{SF_JS}{NAV_JS}{TBL_JS}{LB_JS}</body></html>'''
+
 def _reg_window(c):
     """每月要重搶的登錄活動，現在是不是開放中。
 
@@ -3091,7 +3169,8 @@ _KLOOK_KINDS = ('esim',)
 
 def _no_klook(path):
     u = path[:-len('index.html')].strip('/') if path.endswith('index.html') else path.strip('/')
-    return u in _NO_KLOOK
+    # 英文版（en/…）跟著它的中文頁：中文頁在名單裡，英文頁就也在
+    return u in _NO_KLOOK or (u.startswith('en/') and u[3:] in _NO_KLOOK)
 
 def _ad_other(used):
     for k in _AD_ROTATE:
@@ -3355,6 +3434,8 @@ def _jpeg_size(fn):
 
 def _sticker(path, content):
     url = '/' + path[:-len('index.html')] if path.endswith('index.html') else None
+    if url and url.startswith('/en/'):
+        url = url[3:]   # 英文版用中文頁同一張封面
     if not url or 'class="bnr"' in content:
         return content
     name = _STK_EXACT.get(url)
@@ -3446,13 +3527,20 @@ def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
     if path.endswith('.html'):
+        _en = path.startswith('en/')
         content = _spots(path, content)
         content = _toc(content)
+        if _en:
+            content = content.replace('<div class="toc"><b>這一頁有</b>', '<div class="toc"><b>On this page</b>', 1)
         content = _sticker(path, content)
-        _search_capture(path, content)
-        content = _ad_inject(path, content)
+        # 英文頁：不收進中文的站內搜尋、不插廣告版位（版位都是給台灣讀者的商品）、
+        # 不加日文的中文註解（英文頁的日文名稱在 json 裡自己附英文說明）
+        if not _en:
+            _search_capture(path, content)
+            content = _ad_inject(path, content)
         content = _trim_note(content)
-        content = _ja_gloss(content)
+        if not _en:
+            content = _ja_gloss(content)
         if _no_klook(path):
             content = content.replace(DRIVE, '', 1)
         # 內容雜湊不含頁尾的「最後更新」時間（建好 sitemap 後才回填成這頁
@@ -16373,29 +16461,33 @@ if os.path.exists('splash.json'):
                 _sp_evdays.add(d0.isoformat())
                 d0 += datetime.timedelta(days=1)
 
-    _sp_cal = ''
-    for ym in _sp_months:
-        y, m = int(ym[:4]), int(ym[5:7])
-        first = datetime.date(y, m, 1)
-        nd = (datetime.date(y + (m == 12), m % 12 + 1, 1) - first).days
-        if f'{ym}-{nd:02d}' < TODAY:
-            continue
-        lead = first.weekday()
-        cells = '<div class="cd pad"></div>' * lead
-        for i in range(1, nd + 1):
-            d = f'{ym}-{i:02d}'
-            op = d in _sp_open
-            cls = ['cd', 'mk' if op else 'we']
-            if d < TODAY:
-                cls.append('gone')
-            txt = '<s>有開</s>' if op else '<s>沒開</s>'
-            if op and d in _sp_evdays:
-                txt += '<span class="tag">折扣</span>'
-            cells += f'<div class="{" ".join(cls)}"><i>{i}</i>{txt}</div>'
-        cells += '<div class="cd pad"></div>' * ((7 - (lead + nd) % 7) % 7)
-        _sp_cal += (f'<div class="calm"><b>{y} 年 {m} 月</b><div class="calg">'
-                    + ''.join(f'<div class="wd">{w}</div>' for w in '一二三四五六日')
+    # 中英兩版共用同一個月曆產生器，只換字
+    def _sp_calendar(t_open, t_off, t_tag, t_month, wds):
+        out = ''
+        for ym in _sp_months:
+            y, m = int(ym[:4]), int(ym[5:7])
+            first = datetime.date(y, m, 1)
+            nd = (datetime.date(y + (m == 12), m % 12 + 1, 1) - first).days
+            if f'{ym}-{nd:02d}' < TODAY:
+                continue
+            lead = first.weekday()
+            cells = '<div class="cd pad"></div>' * lead
+            for i in range(1, nd + 1):
+                d = f'{ym}-{i:02d}'
+                op = d in _sp_open
+                cls = ['cd', 'mk' if op else 'we']
+                if d < TODAY:
+                    cls.append('gone')
+                txt = f'<s>{t_open}</s>' if op else f'<s>{t_off}</s>'
+                if op and d in _sp_evdays:
+                    txt += f'<span class="tag">{t_tag}</span>'
+                cells += f'<div class="{" ".join(cls)}"><i>{i}</i>{txt}</div>'
+            cells += '<div class="cd pad"></div>' * ((7 - (lead + nd) % 7) % 7)
+            out += (f'<div class="calm"><b>{t_month(y, m)}</b><div class="calg">'
+                    + ''.join(f'<div class="wd">{w}</div>' for w in wds)
                     + cells + '</div></div>')
+        return out
+    _sp_cal = _sp_calendar('有開', '沒開', '折扣', lambda y, m: f'{y} 年 {m} 月', '一二三四五六日')
     _sp_callg = ('<div class="callg">'
                  '<span><u style="background:#eef6fb;border-color:#b9d8ea"></u>Splash 有開</span>'
                  '<span><u style="background:#efeeea"></u>沒開</span>'
@@ -16465,9 +16557,10 @@ if os.path.exists('splash.json'):
 
     write('osaka/splash/index.html',
       head(_sp_title, _sp_desc, 'osaka/splash/',
-           '<script type="application/ld+json">' + _sp_ld + '</script>')
+           '<script type="application/ld+json">' + _sp_ld + '</script>' + en_alt('/osaka/splash/'))
       + topnav() + crumbs([('首頁', '/'), ('大阪', '/osaka/'), ('Splash', None)])
       + '<h1>大阪櫻川 Splash 秀酒吧，進門前要知道的幾件事</h1>'
+      + en_switch('/osaka/splash/')
       + f'<p class="lede">Splash（{html.escape(SP["name_ja"])}）在大阪浪速區櫻川一棟大樓的地下 1 樓，'
         f'官網形容是只有這裡看得到的舞台秀，入場之後不限時間。'
         f'官網整頁都是圖片，這頁把上面寫的價格、營業日與規定整理成文字。'
@@ -16532,6 +16625,150 @@ if os.path.exists('splash.json'):
         f'價格、營業日與規定由店家隨時調整，請以官網為準。本頁為公開資訊整理，與店家無合作關係。</p>'
       + foot())
     pages.append(('/osaka/splash/', 0.6))
+
+    # ---- 英文版 /en/osaka/splash/ ----
+    # 營業日、折扣日、今天有沒有開都用上面算好的同一組資料（_sp_open、_sp_ev、_sp_offs），只換成英文。
+    # 不放：台幣換算、飛大阪的機票、KKday 相似商品（中文、台幣）、63 ANGEL 與 JOLIJO 的中文頁。
+    SE = SP.get('en')
+    if SE:
+        _spe_src = {k: SP.get(k) for k in ('fee_items', 'wed', 'rules', 'spend_note', 'show', 'unverified',
+                                           'access', 'days_src', 'after_note', 'addr', 'open', 'fee', 'tel')}
+        _spe_src['voices'] = {k: v for k, v in (SP.get('voices') or {}).items() if k != 'checked'}
+        _spe_src['events'] = [[e['n'], e['what'], e['note']] for e in SP.get('events') or []]
+        if SE.get('_of') != hashlib.sha1(json.dumps(_spe_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]:
+            print('   ⚠ 英文版待更新：splash.json 的中文內容改過，en 欄位還是舊的（改完把 en._of 換成新的雜湊）')
+        _e = html.escape
+        _spe_tel = SP['tel']
+        _spe_tel_intl = '+81 ' + _spe_tel[1:] if _spe_tel.startswith('0') else _spe_tel
+        if TODAY <= _sp_last:
+            _spe_today = (f'Today ({_en_md(TODAY)}) it is <b>{"open" if TODAY in _sp_open else "closed"}</b>'
+                          + (f', from {SP["open"]}' if TODAY in _sp_open else ''))
+            _nx = [d for d in sorted(_sp_open) if d > TODAY][:1]
+            if TODAY not in _sp_open and _nx:
+                _spe_today += f'; the next open day is {_en_md(_nx[0])}'
+        else:
+            _spe_today = f'The official calendar only goes up to {_EN_MONTH[_sp_lastm - 1]}; call to check later dates'
+        _spe_cal = _sp_calendar('Open', 'Shut', 'Deal', lambda y, m: f'{_EN_MONTH[m - 1]} {y}',
+                                ('Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'))
+        _spe_callg = ('<div class="callg">'
+                      '<span><u style="background:#eef6fb;border-color:#b9d8ea"></u>Splash open</span>'
+                      '<span><u style="background:#efeeea"></u>Shut</span>'
+                      + ('<span><span class="tag" style="display:inline-block;font-size:.62rem;font-weight:700;'
+                         'color:#fff;background:var(--acc);border-radius:3px;padding:0 3px">Deal</span>'
+                         'building-wide discount day</span>' if _sp_ev else '')
+                      + '</div>')
+        _spe_evmap = {e['n']: x for e, x in zip(SP['events'], SE['events'])}
+        _spe_evh = ''
+        for e in _sp_ev:
+            x = _spe_evmap[e['n']]
+            rs = ', '.join(f'{_en_md(a)} to {_en_md(b)}' for a, b in e['ranges'])
+            both = sorted(d for d in _sp_evdays if d in _sp_open and d >= TODAY)
+            _spe_evh += (f'<h3>{_e(x["n"])}</h3><div class="tldr"><ul>'
+                         f'<li><b>Dates.</b> {rs}. Splash is open on {len(both)} of those days: '
+                         f'{", ".join(_en_md(d) for d in both)}.</li>'
+                         + ''.join(f'<li>{_e(w)}.</li>' for w in x['what'])
+                         + f'<li>{_e(x["note"])}</li></ul></div>')
+        _spe_show = ''
+        if SE.get('show', {}).get('items'):
+            sh = SE['show']
+            _spe_show = ('<h2>The show: how the official site describes it</h2><div class="tldr"><ul>'
+                         + ''.join(f'<li><b>{_e(t)}.</b> {_e(d)}.</li>' for t, d in sh['items'])
+                         + '</ul></div>'
+                         + (f'<p class="disc">{_e(sh["note"])}</p>' if sh.get('note') else '')
+                         + ('<p class="disc">Source: ' + ', '.join(
+                             f'<a href="{_e(u)}" target="_blank" rel="nofollow noopener">{_e(n)}</a>' for n, u in sh['src']) + '</p>'
+                            if sh.get('src') else ''))
+        # 去過的人怎麼說：中文心得改寫成英文摘要，保留原連結並標明原文是中文；沒找到就照實寫
+        _spe_vo = SE.get('voices') or {}
+        _vo = SP.get('voices') or {}
+        _spe_voice = ''
+        if _vo.get('items') and _spe_vo.get('items') and len(_spe_vo['items']) == len(_vo['items']):
+            _spe_voice = ('<h2>What visitors say</h2>'
+                          '<p class="lede">A summary of first-hand reviews posted online, not the venue\'s own claims, and everyone\'s night is different. '
+                          'The original posts are in Chinese; each point links to the post and its date.</p><div class="tldr"><ul>'
+                          + ''.join(f'<li><b>{_e(x["t"])}.</b> {_e(x["s"])}'
+                                    + ''.join(f' <a class="vref" href="{_e(u)}" target="_blank" rel="nofollow noopener" hreflang="zh">'
+                                              f'{_e(n)} {_e(d)} (in Chinese)</a>' for n, u, d in it.get('refs', []))
+                                    + '</li>' for x, it in zip(_spe_vo['items'], _vo['items']))
+                          + f'</ul></div><p class="disc">Summarized on {_vo.get("checked", "")}.</p>')
+        elif _spe_vo.get('none'):
+            _spe_voice = (f'<h2>What visitors say</h2><p>{_e(_spe_vo["none"])}</p>'
+                          f'<p class="disc">Last checked {_vo.get("checked", "")}.</p>')
+        _spe_faq = [
+            ('How much does Splash cost?',
+             f'The official site says entry is ¥{SP["fee"]:,} per person, with no time limit and no extension fees. One alcoholic drink is included '
+             'and juice is unlimited. It doesn\'t say whether tax is included or whether a service charge is added.'),
+            ('What time does Splash open, and which days is it closed?',
+             f'The official site says it opens at {SP["open"]} and gives no closing time or show schedule. There\'s no fixed closing day: '
+             f'the building posts an opening calendar each month, currently up to {_EN_MONTH[_sp_lastm - 1]}, and this page shows it as a calendar.'),
+            ('Can I pay by card?',
+             'Yes. The official site lists VISA, Mastercard, JCB, AMEX and Diners, and PayPay is accepted too.'),
+            ('Can I take photos inside?',
+             'No. The official site says photos and video aren\'t allowed, whatever the reason.'),
+            ('What is the minimum age?',
+             'The official site says no one under 20 is admitted.'),
+            ('Can I book online, or through Klook or KKday?',
+             f'When we checked on {SP["checked"]}, neither Klook nor KKday listed the venue. The official site has no online booking either, '
+             f'only a phone number: {_spe_tel} ({_spe_tel_intl} from outside Japan).'),
+            ('Do the staff speak English?',
+             'The official site doesn\'t say.'),
+        ]
+        _spe_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                              'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
+                                             for q, a in _spe_faq]}, ensure_ascii=False)
+        _spe_fee = ''.join(f'<tr><td class="nm"><b>{_e(a)}</b></td><td>{_e(b)}</td></tr>' for a, b in SE['fee_items'])
+        write('en/osaka/splash/index.html',
+          en_head(SE['title'], SE['desc'], '/osaka/splash/', '<script type="application/ld+json">' + _spe_ld + '</script>')
+          + en_topnav('/osaka/splash/')
+          + f'<h1>{_e(SE["h1"])}</h1>'
+          + en_back('/osaka/splash/')
+          + f'<p class="lede">{_e(SE["lede"])}</p>'
+          + '<div class="today">'
+            f'<div class="tday">From the official site and the building calendar, checked {SP["checked"]}</div>'
+            f'<div class="tans">Entry <b>¥{SP["fee"]:,}</b> per person, no time limit and no extension fees</div>'
+            f'<div class="tsub">{_spe_today}. No one under 20 is admitted, and no photos inside.</div></div>'
+          + _spe_show
+          + '<h2>What the entry fee covers</h2>'
+          + '<div class="tw narrow"><table><tr><th>Item</th><th>Per the official site</th></tr>' + _spe_fee + '</table></div>'
+          + f'<p class="disc">The official site only says ¥{SP["fee"]:,} per person; it doesn\'t say whether tax is included or whether a service charge is added. '
+            f'{_e(SE["spend_note"])}</p>'
+          + "<h2>Which days it's open</h2>"
+          + f'<p class="lede">Splash has no fixed closing day. The building posts an opening calendar on its homepage each month, listing the bars open each day. '
+            f'Splash opens at {SP["open"]}; the official site gives no closing time.'
+            + (f' From {_en_md(TODAY)} to the end of {_EN_MONTH[_sp_lastm - 1]}, it\'s shut on {", ".join(_en_md(d) for d in _sp_offs)}.' if _sp_offs else '')
+            + '</p>'
+          + _spe_callg + '<div class="cal">' + _spe_cal + '</div>'
+          + f'<p class="disc">{_e(SE["days_src"])}{_e(SE["after_note"])}'
+            f'{_EN_MONTH[_sp_lastm % 12]} onward hasn\'t been announced yet.</p>'
+          + '<h2>Wednesday and year-end deals</h2>'
+          + "<h3>Every Wednesday: 'Chika no Hi' (Basement Day)</h3>"
+          + '<div class="tldr"><ul>' + ''.join(f'<li>{_e(w)}.</li>' for w in SE['wed']) + '</ul></div>'
+          + '<p class="disc">The official site doesn\'t say how long this runs or how much a dance ticket costs.</p>'
+          + _spe_evh
+          + '<h2>House rules</h2>'
+          + '<div class="tldr"><ul>' + ''.join(f'<li>{_e(r)}.</li>' for r in SE['rules']) + '</ul></div>'
+          + _spe_voice
+          + '<h2>Address and getting there</h2><div class="tldr"><ul>'
+            f'<li><b>Address.</b> {_e(SE["addr"])}. In Japanese, to show a taxi driver: <span lang="ja">{_e(SP["addr"])}</span>. '
+            'Other floors of the building are different businesses; Splash is in the basement. '
+            f'<a href="https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(SP["map_q"], safe="")}" '
+            'target="_blank" rel="nofollow noopener">📍 Open in Google Maps</a></li>'
+            f'<li><b>Getting there.</b> {"; ".join(f"{_e(b)} from {_e(a)}" for a, b in SE["access"])}.</li>'
+            f'<li><b>Phone.</b> {_spe_tel} ({_spe_tel_intl} from outside Japan)</li>'
+            '</ul></div>'
+          + f'<p class="lede">Official: <a href="{SP["site"]}" rel="nofollow noopener" target="_blank" lang="ja">Splash page</a>'
+            f' · <a href="{SP["bld"]}" rel="nofollow noopener" target="_blank" lang="ja">building homepage (opening calendar)</a> (both in Japanese)</p>'
+          + '<h2>What we couldn\'t confirm</h2><div class="tldr"><ul>'
+          + ''.join(f'<li><b>{_e(u["what"])}:</b> {_e(u["why"])}</li>' for u in SE['unverified']) + '</ul></div>'
+          + faq_visible(_spe_faq, 'FAQ')
+          + ('<h2>More nights out</h2><div class="cities">'
+             + ''.join(f'<a class="ct" href="{U(u)}"><b>{_e(t)}</b></a>' for u, t in _EN_NAV if u != '/en/osaka/splash/')
+             + '</div>')
+          + f'<p class="disc">Based on the Splash official site and the building\'s opening calendar, checked {SP["checked"]}. '
+            'Prices, opening days and rules can change at any time, so check the official site before you go. '
+            'This page is an independent summary of public information and has no connection with the venue.</p>'
+          + en_foot())
+        pages.append(('/en/osaka/splash/', 0.6))
 
 # ---------- 大阪北新地 Burlesque 大阪（バーレスク大阪） ----------
 # 讀者搜「63 angel 大阪」找的就是這家。價格引官網 SYSTEM 頁的 HTML 文字（先去掉註解，裡面藏著舊的開幕價），
@@ -34114,6 +34351,49 @@ if os.path.exists('nightlife.json'):
                     + (f'・{_nl_lk(x["src2"], "官網")}' if x.get('src2') else '') + '</div></li>')
         return f'<ul class="xl">{out}</ul>' if out else ''
 
+    # ---- 英文版用的小工具（/en/<city>/nightlife/）----
+    # 每一項的英文在 x['en']，_of 對不上（中文改過）或缺欄位就先不放，並在建置 log 列出來。
+    _NL_EN_LAB = (('time', 'Time'), ('hours', 'Hours'), ('price', 'Price'), ('book', 'Booking'), ('station', 'Getting there'))
+    _NL_CITY_KEYS = ('name', 'card', 'title', 'desc', 'h1', 'lede', 'tip', 'areas_lede', 'food_lede', 'shows_lede', 'transit_lede', 'faq')
+    _nl_en_todo = []
+    _nl_en_lk = lambda u, t='Source': f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{t}</a>'
+    _nl_en_cl = lambda m: 'open 24 hours' if m > 24 * 60 else f'until {m // 60}:{m % 60:02d}'
+
+    def _nl_en(x, where):
+        e = x.get('en')
+        need = [k for k, _ in _NL_EN_LAB if x.get(k)] + (['season'] if x.get('season') else [])
+        if not e or not e.get('name' if 'name' in x else 'text'):
+            _nl_en_todo.append(f'{where}「{x.get("name") or x.get("text", "")[:12]}」沒有英文')
+            return None
+        if e.get('_of') != _en_hash(x) or any(not e.get(k) for k in need):
+            _nl_en_todo.append(f'{where}「{x.get("name") or x.get("text", "")[:12]}」中文改過')
+            return None
+        return e
+
+    def _nl_items_en(xs, where):
+        out = ''
+        for x in xs:
+            if not _nl_ok(x):
+                continue
+            e = _nl_en(x, where)
+            if not e:
+                continue
+            meta = [f'<b>{lab}</b> {html.escape(e[k])}' for k, lab in _NL_EN_LAB if x.get(k)]
+            badge = ''
+            if x.get('season'):
+                badge = f'<span class="xbadge">{html.escape(e["season"])}</span>'
+            elif x.get('until'):
+                badge = f'<span class="xbadge on">until {_en_md(x["until"])}</span>'
+            ja = e.get('ja') or x.get('ja')
+            out += (f'<li><div class="xh"><span class="xn">{html.escape(e["name"])}'
+                    + (f' <small lang="ja">({html.escape(ja)})</small>' if ja and ja != e['name'] else '')
+                    + f'</span>{badge}</div>'
+                    f'<div class="xt">{html.escape(e["text"])}</div>'
+                    + (f'<div class="xw">{" · ".join(meta)}</div>' if meta else '')
+                    + f'<div class="xw">{_nl_en_lk(x["src"])}'
+                    + (f' · {_nl_en_lk(x["src2"], "Official site")}' if x.get('src2') else '') + '</div></li>')
+        return f'<ul class="xl">{out}</ul>' if out else ''
+
     for C in _nl_all:
         _k, _nm = C['key'], C['name']
         _path = f'{_k}/nightlife/'
@@ -34157,9 +34437,10 @@ if os.path.exists('nightlife.json'):
                          ensure_ascii=False)
         _others = [o for o in _nl_all if o['key'] != _k]
         write(f'{_path}index.html',
-          head(C['title'], C['desc'], _path, '<script type="application/ld+json">' + _ld + '</script>')
+          head(C['title'], C['desc'], _path, '<script type="application/ld+json">' + _ld + '</script>' + en_alt(f'/{_path}'))
           + topnav() + crumbs([('首頁', '/')] + ([(_nm, f'/{_k}/')] if os.path.exists(f'{_k}/index.html') else []) + [(f'{_nm}夜生活', None)])
           + f'<h1>{html.escape(C["h1"])}</h1>'
+          + en_switch(f'/{_path}')
           + f'<p class="lede">{html.escape(C["lede"])}</p>'
           + ('<div class="today"><div class="tday">晚上出門前先看</div>'
              f'<div class="tans">{"；".join(_ans)}</div>'
@@ -34191,7 +34472,100 @@ if os.path.exists('nightlife.json'):
             '各店營業時間多半以店家為準，出發前請再看一次官網。季節限定的活動過了期間會自動從這頁拿掉。</p>'
           + foot())
         pages.append((f'/{_k}/nightlife/', 0.6))
-    print(f'   夜生活頁：{len(_nl_all)} 個城市')
+
+        # ---- 英文版：同一組 _nd（觀景台）、_shows（已經用 _nl_ok 篩過）、_season ----
+        # 不放：KKday 夜間行程（中文、台幣）。尺度較大的秀場只連有英文版的頁面，其他標明是中文頁。
+        CE = C.get('en')
+        if CE:
+            _w = f'{_k} 夜生活'
+            if CE.get('_of') != _en_hash({k: C[k] for k in _NL_CITY_KEYS}):
+                _nl_en_todo.append(f'{_w} 的城市層級文字（標題、導言、FAQ）中文改過')
+            _ndE = []
+            for r in _nd:
+                dn = (CE.get('decks') or {}).get(r['key'])
+                if dn:
+                    _ndE.append((r, dn))
+                else:
+                    _nl_en_todo.append(f'{_w} 觀景台 {r["key"]}（{r["name"]}）沒有英文名')
+            _showsE = [(x, _nl_en(x, _w)) for x in _shows]
+            _seasonE = [(x, e) for x, e in _showsE if e and x.get('until') and not x.get('season')]
+            _ansE = []
+            if _ndE:
+                _ansE.append(f'The observation deck open latest is {html.escape(_ndE[0][1][0])} ({_nl_en_cl(_ob_late(_ndE[0][0]))})')
+            if _seasonE:
+                _ansE.append('Limited time: ' + ', '.join(f'{html.escape(e["name"])} until {_en_md(x["until"])}' for x, e in _seasonE[:3]))
+            _faqE = [tuple(q) for q in CE['faq']]
+            if _ndE:
+                _faqE.append((CE.get('deck_q') or f'Where can I see the night view in {CE["name"]}?',
+                              'Observation decks open past 21:00: ' + ', '.join(f'{dn[0]} ({_nl_en_cl(_ob_late(r))})' for r, dn in _ndE)
+                              + '. Last entry is usually earlier.'))
+            _ldE = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                               'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _faqE]},
+                              ensure_ascii=False)
+            _ndE_html = ''
+            if _ndE:
+                _ndE_html = ('<h2>Night views: observation decks open late</h2>'
+                             f'<p class="lede">Of the observation decks in {CE["name"]}, {len(_ndE)} stay open past 21:00 on most days over the next 90 days. '
+                             'The badge shows closing time; last entry is usually about 30 minutes earlier.</p>'
+                             '<ul class="xl">'
+                             + ''.join(f'<li><div class="xh"><span class="xn">{html.escape(dn[0])}</span>'
+                                       f'<span class="xbadge">{_nl_en_cl(_ob_late(r))}</span></div>'
+                                       f'<div class="xw">{html.escape(dn[1])}</div></li>' for r, dn in _ndE)
+                             + '</ul>')
+            _venE = []
+            for v in _venues:
+                ve = _nl_en(v, _w + ' 秀場')
+                if not ve:
+                    continue
+                if v['path'] in EN_PAGES:
+                    _venE.append(f'<a class="ct" href="{U(EN_PAGES[v["path"]])}"><b>{html.escape(ve["name"])}</b><s>{html.escape(ve["text"])}</s></a>')
+                else:
+                    _venE.append(f'<a class="ct" href="{U(v["path"])}" hreflang="zh-TW"><b>{html.escape(ve["name"])}</b>'
+                                 f'<s>{html.escape(ve["text"])} (page in Chinese)</s></a>')
+            _safeE = [(s_, _nl_en(s_, _w + ' 安全')) for s_ in C['safety']]
+            _tranE = [(t, _nl_en(t, _w + ' 末班車')) for t in C['transit']]
+            _shows_html = _nl_items_en(_shows, _w)
+            write(f'en/{_path}index.html',
+              en_head(CE['title'], CE['desc'], f'/{_path}', '<script type="application/ld+json">' + _ldE + '</script>')
+              + en_topnav(f'/{_path}')
+              + f'<h1>{html.escape(CE["h1"])}</h1>'
+              + en_back(f'/{_path}')
+              + f'<p class="lede">{html.escape(CE["lede"])}</p>'
+              + ('<div class="today"><div class="tday">Before you head out</div>'
+                 f'<div class="tans">{"; ".join(_ansE)}</div>'
+                 f'<div class="tsub">{html.escape(CE["tip"])}</div></div>' if _ansE else
+                 '<div class="today"><div class="tday">Before you head out</div>'
+                 f'<div class="tans">{html.escape(CE["tip"])}</div></div>')
+              + '<h2>Where to go at night</h2>'
+              + f'<p class="lede">{html.escape(CE["areas_lede"])}</p>' + _nl_items_en(C['areas'], _w)
+              + '<h2>Late-night food and drinks: alleys, food stalls and food halls</h2>'
+              + f'<p class="lede">{html.escape(CE["food_lede"])}</p>' + _nl_items_en(C['food'], _w)
+              + ('<h2>Shows and evening events</h2>' + f'<p class="lede">{html.escape(CE["shows_lede"])}</p>' + _shows_html if _shows_html else '')
+              + _ndE_html
+              + ('<h2>Racier show bars</h2>'
+                 '<p class="lede">The shows at these places are more risqué, and no one under 20 is admitted. '
+                 'Each page covers the prices and opening days listed on the official site.</p>'
+                 '<div class="cities">' + ''.join(_venE) + '</div>' if _venE else '')
+              + '<h2>Watch out for street touts</h2>'
+              + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(e["text"])} ({_nl_en_lk(s_["src"], "source")})</li>'
+                                                   for s_, e in _safeE if e) + '</ul></div>'
+              + '<h2>Last trains</h2>'
+              + f'<p class="lede">{html.escape(CE["transit_lede"])}</p>'
+              + '<ul class="xl">' + ''.join(f'<li><div class="xh"><span class="xn">{_nl_en_lk(t["src"], html.escape(e["name"]))}</span></div></li>'
+                                            for t, e in _tranE if e) + '</ul>'
+              + faq_visible(_faqE, 'FAQ')
+              + '<h2>Nightlife in other cities</h2><div class="cities">'
+              + ''.join(f'<a class="ct" href="{U("/en/" + o["key"] + "/nightlife/")}"><b>🌙 {html.escape(o["en"]["name"])}</b>'
+                        f'<s>{html.escape(o["en"]["card"])}</s></a>' for o in _others if o.get('en'))
+              + '</div>'
+              + f'<p class="disc">Areas, food streets and shows are based on local tourism bureaus, city governments and official venue sites, checked on {NL["checked"]}. '
+                'Opening hours are mostly set by each shop, so check the official site again before you go. '
+                'Seasonal events drop off this page automatically once they end.</p>'
+              + en_foot())
+            pages.append((f'/en/{_k}/nightlife/', 0.6))
+    print(f'   夜生活頁：{len(_nl_all)} 個城市（英文版 {sum(1 for c in _nl_all if c.get("en"))} 個）')
+    for _t in dict.fromkeys(_nl_en_todo):
+        print(f'   ⚠ 英文版待更新：{_t}，英文頁先不放這一項')
 
 # ---------- 歌舞伎座怎麼看（一幕見席、門票、字幕） ----------
 # 資料在 kabuki.json，全部引松竹官方（歌舞伎美人、e-tix 一幕見與多語言售票、松竹告知單、イヤホンガイド官網）。
