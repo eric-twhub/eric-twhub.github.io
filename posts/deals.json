@@ -16,7 +16,7 @@
    "廉航低於 NT$6,000",
    "12 月出發的票，每天最便宜的平均要 NT$5,643（8 天有紀錄），這張低 62%"
   ],
-  "med": 12370,
+  "med": 12646,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
@@ -82,19 +82,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,163（27 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,202（27 天有紀錄），這張低 59%"
   ],
   "med": 8942,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4834,
+   "lo": 4334,
    "hi": 9821,
-   "days": 37
+   "days": 38
   },
   "mbase": {
-   "avg": 8163,
+   "avg": 8202,
    "days": 27,
    "month": 12
   },
@@ -117,7 +117,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12717,
+  "med": 12769,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
@@ -127,38 +127,13 @@
   "n": 6
  },
  {
-  "slug": "2026-12-03-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,576 來回含稅｜台灣虎航 12/14 出發",
-  "o": "台北",
-  "c": "宮崎",
-  "_oiata": "TPE",
-  "_diata": "KMI",
-  "price": 5576,
-  "air": "台灣虎航",
-  "dep": "2026-12-14",
-  "ret": "2026-12-21",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000"
-  ],
-  "med": 12202,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
-  "hotelcity": "宮崎",
-  "cslug": "miyazaki",
-  "usual": null,
-  "mbase": null,
-  "rank": 1,
-  "n": 2
- },
- {
   "slug": "2026-12-03-taichung-nagoya",
-  "title": "台中飛名古屋 NT$5,768 來回含稅｜台灣虎航 12/07 出發",
+  "title": "台中飛名古屋 NT$5,313 來回含稅｜台灣虎航 12/07 出發",
   "o": "台中",
   "c": "名古屋",
   "_oiata": "RMQ",
   "_diata": "NGO",
-  "price": 5768,
+  "price": 5313,
   "air": "台灣虎航",
   "dep": "2026-12-07",
   "ret": "2026-12-09",
@@ -177,6 +152,31 @@
   "n": 3
  },
  {
+  "slug": "2026-12-03-taipei-miyazaki",
+  "title": "台北飛宮崎 NT$5,776 來回含稅｜台灣虎航 12/14 出發",
+  "o": "台北",
+  "c": "宮崎",
+  "_oiata": "TPE",
+  "_diata": "KMI",
+  "price": 5776,
+  "air": "台灣虎航",
+  "dep": "2026-12-14",
+  "ret": "2026-12-21",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 12302,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
+  "hotelcity": "宮崎",
+  "cslug": "miyazaki",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 2
+ },
+ {
   "slug": "2026-12-03-taipei-kanazawa",
   "title": "台北飛金澤・小松 NT$5,942 來回含稅｜台灣虎航 12/27 出發",
   "o": "台北",
@@ -192,7 +192,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 14289,
+  "med": 14290,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-27&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "金澤",
   "cslug": "kanazawa",
@@ -298,22 +298,22 @@
  },
  {
   "slug": "2026-12-03-kaohsiung-tokyo",
-  "title": "高雄飛東京 NT$9,769 來回含稅｜捷星日本 12/09 出發",
+  "title": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發",
   "o": "高雄",
   "c": "東京",
   "_oiata": "KHH",
   "_diata": "TYO",
-  "price": 9769,
+  "price": 9770,
   "air": "捷星日本",
   "dep": "2026-12-09",
   "ret": "2026-12-12",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,079（27 天有紀錄），這張低 12%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,080（27 天有紀錄），這張低 12%"
   ],
   "med": 14472,
-  "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9769&marker=775639",
+  "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
@@ -322,11 +322,11 @@
    "days": 38
   },
   "mbase": {
-   "avg": 11079,
+   "avg": 11080,
    "days": 27,
    "month": 12
   },
-  "rank": 3,
+  "rank": 4,
   "n": 224
  },
  {

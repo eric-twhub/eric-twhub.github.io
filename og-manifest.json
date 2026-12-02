@@ -92,8 +92,44 @@
   {
    "slug": "japan-esim-chatgpt",
    "url": "/japan-esim-chatgpt/",
-   "h1": "日本 eSIM 能不能用 ChatGPT？先看 IP 在哪一國",
-   "title": "日本 eSIM 能用 ChatGPT 嗎？看 IP 在哪一國：Trip.com、KKday 商品頁寫法與各家 AI 開放地區對照"
+   "h1": "日本 eSIM 能用 ChatGPT 的有哪些？",
+   "title": "日本 eSIM 能用 ChatGPT 的有哪些？19 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-claude",
+   "url": "/japan-esim-claude/",
+   "h1": "日本 eSIM 能用 Claude 的有哪些？",
+   "title": "日本 eSIM 能用 Claude 的有哪些？18 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-gemini",
+   "url": "/japan-esim-gemini/",
+   "h1": "日本 eSIM 能用 Gemini 的有哪些？",
+   "title": "日本 eSIM 能用 Gemini 的有哪些？24 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-copilot",
+   "url": "/japan-esim-copilot/",
+   "h1": "日本 eSIM 能用 Microsoft Copilot 的有哪些？",
+   "title": "日本 eSIM 能用 Microsoft Copilot 的有哪些？24 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-notebooklm",
+   "url": "/japan-esim-notebooklm/",
+   "h1": "日本 eSIM 能用 NotebookLM 的有哪些？",
+   "title": "日本 eSIM 能用 NotebookLM 的有哪些？18 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-grok",
+   "url": "/japan-esim-grok/",
+   "h1": "日本 eSIM 能用 Grok 的有哪些？",
+   "title": "日本 eSIM 能用 Grok 的有哪些？17 個商品照 IP 出口整理（Trip.com、KKday）"
+  },
+  {
+   "slug": "japan-esim-ai",
+   "url": "/japan-esim-ai/",
+   "h1": "日本 eSIM 能用哪些 AI？先看 IP 在哪一國",
+   "title": "日本 eSIM 能用哪些 AI？ChatGPT、Claude、Gemini、Copilot、NotebookLM、Grok 各一頁"
   },
   {
    "slug": "japan-sms-roaming",
@@ -474,16 +510,16 @@
    "title": "台北飛石垣島 NT$3,396 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-03-taipei-miyazaki",
-   "url": "/deals/2026-12-03-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,576 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,576 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
    "slug": "deals-2026-12-03-taichung-nagoya",
    "url": "/deals/2026-12-03-taichung-nagoya/",
-   "h1": "台中飛名古屋 NT$5,768 來回含稅｜台灣虎航 12/07 出發",
-   "title": "台中飛名古屋 NT$5,768 來回含稅｜台灣虎航 12/07 出發"
+   "h1": "台中飛名古屋 NT$5,313 來回含稅｜台灣虎航 12/07 出發",
+   "title": "台中飛名古屋 NT$5,313 來回含稅｜台灣虎航 12/07 出發"
+  },
+  {
+   "slug": "deals-2026-12-03-taipei-miyazaki",
+   "url": "/deals/2026-12-03-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,776 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,776 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-03-taipei-kanazawa",
@@ -512,8 +548,8 @@
   {
    "slug": "deals-2026-12-03-kaohsiung-tokyo",
    "url": "/deals/2026-12-03-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,769 來回含稅｜捷星日本 12/09 出發",
-   "title": "高雄飛東京 NT$9,769 來回含稅｜捷星日本 12/09 出發"
+   "h1": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發",
+   "title": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發"
   },
   {
    "slug": "deals-2026-12-03-transfer-osaka-hiroshima",
@@ -669,7 +705,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 13 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 14 組"
   },
   {
    "slug": "japan-card-register",
