@@ -1,0 +1,177 @@
+{
+  "_說明": "jigokudani.json 的英文對照（/en/japan-snow-monkey/，en_pages/winter-spots.py 用）。hours 以中文 period、fees 以中文 who、highlights 以 name_ja、access 以中文 from、passes 以中文 name、rules／winter_tips／unverified／upcoming 以中文原文、conflicts 以中文 what 對應；season、closed_days、reservation 是整段。名稱照公苑英文官網（Jigokudani Yaen-Koen、Wild Snow Monkey Park、Weekly monkeys appearance forecast、Live Camera、Yumichi Natural Trail、Kanbayashi Onsen）與長野電鐵 SNOW MONKEY PASS 英文說明；巴士站スノーモンキーパーク 寫 Snow Monkey Park。_of 是翻譯當時 jigokudani.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "b1ffca0b",
+  "season": "Open all year, with no regular closing days. Winter hours (November to March) are 9:00–16:00; summer hours start in April. The park says the monkeys bathe in the hot spring in the cold months, roughly December to March, but not all year round and not all day.",
+  "hours": {
+    "冬季（11 月～3 月）": {
+      "period": "Winter (November to March)",
+      "note": "So that everyone can leave by closing time, the park asks visitors to arrive at least 30 minutes before it closes."
+    },
+    "夏季（4 月～10 月）": {
+      "period": "Summer (April to October)"
+    }
+  },
+  "closed_days": "No closing days (open every day of the year). The park may close without notice, or close early, because of the weather, the monkeys' movements or natural disasters.",
+  "fees": {
+    "大人（18 歲以上），現場購票": {
+      "who": "Adults (18 and over), bought on site",
+      "price_text": "¥1,000 (tax included, from Dec 1, 2026)"
+    },
+    "兒童（小學生～高中生），現場購票": {
+      "who": "Children (primary to high school age), bought on site",
+      "price_text": "¥500 (tax included)"
+    },
+    "大人（18 歲以上），網路票": {
+      "who": "Adults (18 and over), online ticket",
+      "price_text": "¥880 (tax included)",
+      "note": "Online tickets are for a set date and go on sale 3 months before the visit date."
+    },
+    "兒童（小學生～高中生），網路票": {
+      "who": "Children (primary to high school age), online ticket",
+      "price_text": "¥440 (tax included)"
+    },
+    "未滿 6 歲": {
+      "who": "Under 6",
+      "price_text": "Free (must be with a guardian)"
+    },
+    "持身心障礙手冊等": {
+      "who": "Holders of a disability certificate and similar",
+      "price_text": "Adults ¥500, children ¥250 (at the on-site window only; not available online)"
+    },
+    "20 人以上團體": {
+      "who": "Groups of 20 or more",
+      "price_text": "On site: adults ¥840, children ¥420; online: adults ¥740, children ¥380"
+    }
+  },
+  "reservation": "You can get in without booking, but in winter (December to April) people with online tickets go in first; without one you may have to wait, and when it's busy you may not get in. Online tickets are for a set date and go on sale 3 months before the visit date. Without a ticket, first buy one at the Jigokudani Wild Snow Monkey Park Ticket Center in Kanbayashi Onsen.",
+  "highlights": {
+    "温泉に入るサル": {
+      "name": "Snow monkeys in the hot spring",
+      "what": "Wild Japanese macaques come into the park's hot spring to keep warm. The park says they bathe mostly in the cold months, roughly December to March, as one way of getting through the winter; they don't bathe all year round or all day.",
+      "hours": "Depends on the monkeys",
+      "price": "Included in admission"
+    },
+    "サルたち出勤予報": {
+      "name": "Weekly monkeys appearance forecast",
+      "what": "Every week the park publishes a forecast of roughly when the monkeys will arrive and leave, and posts each day's situation on Facebook and X. The monkeys are wild and may not appear all day.",
+      "hours": "Example: for Nov 23 to Nov 30, arrival forecast 9:00–10:00 and departure 14:30–15:30, with 9:30–15:30 suggested for a visit",
+      "price": "Free to check"
+    },
+    "ライブカメラ": {
+      "name": "Live Camera",
+      "what": "The official site has live still pictures and streaming video, so you can check before you set off whether the monkeys are there and how much snow there is.",
+      "price": "Free"
+    },
+    "地獄谷野猿公苑チケットセンター（スノーモンキーチケットセンター）": {
+      "name": "Jigokudani Wild Snow Monkey Park Ticket Center",
+      "what": "Opened on Dec 1, 2026 in Kanbayashi Onsen, near the park's free car park. If you don't have an online ticket, buy one here first (the ticket machines take cash and credit cards). It also has official goods, cash-only coin lockers, and tells you whether the monkeys are in the park right now.",
+      "hours": "Opening hours aren't stated"
+    }
+  },
+  "access": {
+    "東京（新幹線＋長野電鐵＋路線巴士）": {
+      "from": "Tokyo (Shinkansen + Nagano Dentetsu + local bus)",
+      "steps": "From Tokyo Station, take the Hokuriku Shinkansen (Kagayaki, Hakutaka or Asama) to Nagano. Change to the Nagano Dentetsu line for Yudanaka (about 44 minutes by limited express; some local trains need a change at Shinshu-Nakano). At Yudanaka Station take the Nagaden local bus to the Snow Monkey Park stop (about 8 to 10 minutes), then walk about 30 to 35 minutes along the trail to the park.",
+      "fare_note": "Shinkansen Tokyo to Nagano ¥8,250 (the adult reference price shown on JR East's eki-net booking site, fare and limited express ticket combined) + Nagano Dentetsu Nagano to Yudanaka ¥1,660 + Nagano Dentetsu limited express ticket ¥100 (unreserved; a reserved seat is ¥300 more) + bus Yudanaka to Snow Monkey Park ¥390 = ¥10,400 (one way, adult). Admission is extra.",
+      "mins": "About 2 h 15 min of travel at best (Shinkansen about 80 minutes at fastest, Nagano Dentetsu limited express about 44 minutes, bus about 10 minutes, not counting waits between them), then a 30 to 35 minute walk",
+      "last_back": "Bus from Snow Monkey Park at 18:55 (Yudanaka 19:09), connecting with the Nagano Dentetsu train from Yudanaka at 19:15, arriving Nagano 20:26; the last bus leaves at 19:01 (Yudanaka 19:15). The last Nagano Dentetsu train from Yudanaka to Nagano leaves at 21:17 and arrives at 22:31 (change at Shinshu-Nakano)"
+    },
+    "長野站（急行巴士 Ex24 直達）": {
+      "from": "Nagano Station (Ex24 express bus, direct)",
+      "steps": "From stop 24 at Nagano Station East Exit, take the Nagaden express bus Ex24, the Snow Monkey Park line, straight to the Snow Monkey Park stop (about 50 minutes). It runs every day from Dec 5, 2026 to Apr 5, 2027, with direct buses every 20 to 30 minutes in winter. Departures from Nagano Station East Exit: 8:00, 8:20, 8:40, 9:00, 9:20, 9:40, 10:00, 10:20, 10:40, 11:00, 11:30, 12:00, 12:30, 13:00, 13:30. Seats are limited and boarding is in queue order; if a bus is full you wait for the next one. Nagaden Bus asks passengers to buy the bus-and-admission set ticket online in advance; same-day tickets at the information center on the first floor of Nagano Station East Exit may not be sold once they run out, you can't pay on board, and convenience stores don't sell them.",
+      "fare_note": "Nagano Station East Exit to Snow Monkey Park ¥3,000 one way (adult, winter fare from Dec 5, 2026; children half price).",
+      "mins": "About 50 minutes (about 55 minutes back), then a 30 to 35 minute walk",
+      "last_back": "17:00 from Snow Monkey Park, arriving Nagano Station East Exit 17:55 (15 return buses between 11:00 and 17:00)"
+    },
+    "長野站（長野電鐵＋路線巴士）": {
+      "from": "Nagano Station (Nagano Dentetsu + local bus)",
+      "steps": "From the Nagano Dentetsu Nagano Station (underground platforms), take a train for Yudanaka to the end of the line at Yudanaka; about 44 minutes by limited express. At Yudanaka Station take a Nagaden local bus (the Okushiga Kogen line S, Shirane Kazan line K and Kanbayashi line 20 all stop there) to the Snow Monkey Park stop, about 8 to 10 minutes, then walk 30 to 35 minutes.",
+      "fare_note": "Nagano Dentetsu ¥1,660 + limited express ticket ¥100 (unreserved) + bus ¥390 = ¥2,150 (one way, adult). You can't tap in with Suica or other IC cards on Nagano Dentetsu; buy a ticket at the machine (it takes cash, credit cards, QR payments and transit IC cards).",
+      "mins": "From about 1 hour (not counting waits between connections), then a 30 to 35 minute walk",
+      "last_back": "Last bus from Snow Monkey Park at 19:01; last Nagano Dentetsu train from Yudanaka to Nagano at 21:17, arriving 22:31"
+    },
+    "湯田中站（路線巴士）": {
+      "from": "Yudanaka Station (local bus)",
+      "steps": "Winter timetable from Dec 5, 2026 to Apr 5, 2027 (same on weekdays and holidays). Yudanaka Station to Snow Monkey Park: 7:10, 7:40, 8:25, 9:18, 9:20, 10:48, 11:15, 11:53, 12:30, 13:15, 13:33, 15:20, 15:58, 16:25, 17:40, 18:20 (weekdays only), 18:43. Snow Monkey Park to Yudanaka: 6:50, 6:52 (weekdays only), 7:51 (weekdays only), 8:20, 9:21, 9:35, 10:28, 11:05, 11:41, 12:10, 12:26, 13:36, 13:50, 14:23, 15:06, 16:15, 16:51, 17:41, 17:56, 18:55, 19:01. Weekday-only buses don't run in the winter school holidays (Dec 24 to Jan 6) or the spring holidays (Mar 18 to Apr 5).",
+      "fare_note": "Yudanaka Station to Snow Monkey Park ¥390 (adult). On board you can also pay cashless, including PayPay, Alipay and contactless credit cards.",
+      "mins": "About 8 to 10 minutes",
+      "last_back": "19:01 from Snow Monkey Park, arriving Yudanaka 19:15"
+    }
+  },
+  "passes": {
+    "雪猴通票（SNOW MONKEY PASS）": {
+      "name": "SNOW MONKEY PASS",
+      "price_text": "Adults ¥5,100, children ¥2,550",
+      "who": "The terms don't limit it by nationality or to foreign visitors; adults and children can buy it. It's sold only at ticket machines at Nagano Dentetsu stations, not at the counter, and is valid only on the day you buy it.",
+      "covers": "One day of unlimited travel on the whole Nagano Dentetsu line (including the limited express ticket for unreserved seats), one round trip on the Nagaden local bus between Yudanaka Station and Snow Monkey Park, and one entry to Jigokudani Yaen-Koen. Not valid on the express bus. No refund if the park closes unexpectedly or the monkeys aren't there; it isn't sold while the park is closed.",
+      "where": "Ticket machines at 20 Nagano Dentetsu stations, including Nagano and Yudanaka; on sale from Dec 5, 2026 to mid-March 2027"
+    },
+    "雪猴通票巴士版（Snow Monkey Pass for Bus）": {
+      "name": "SNOW MONKEY PASS for BUS",
+      "price_text": "Return set: adults (junior high school age and over) ¥6,800, children (primary school) ¥3,400",
+      "who": "The terms don't limit it by nationality; buying online needs a Webket account.",
+      "covers": "A return trip on the Nagaden express bus between Nagano Station East Exit and the Snow Monkey Park stop, plus one entry to Jigokudani Yaen-Koen. Not valid on the local bus from Yudanaka Station. There's also a one-way set with the outbound bus and admission only. No refund if the monkeys aren't there.",
+      "where": "Online on Webket for travel dates from Dec 5, 2026 to Apr 5, 2027, from 0:00 ninety days before the travel date until the day before; same-day tickets from the ticket machine at the information center on the first floor of Nagano Station East Exit"
+    },
+    "JR 東日本鐵路周遊券": {
+      "name": "JR EAST PASS",
+      "price_text": "5 days ¥35,000, 10 days ¥50,000 (children 6 to 11 half price)",
+      "who": "Only for travellers with a non-Japanese passport; you need to show your original passport to buy it and to collect your tickets.",
+      "covers": "JR East lines (including the Shinkansen, so Tokyo to Nagano is covered) and the other railway companies listed in the terms. Nagano Dentetsu isn't on that list, so you need a separate ticket from Nagano to Yudanaka.",
+      "where": "JR East's official booking site or designated stations"
+    }
+  },
+  "rules": {
+    "不要讓猴子看到食物，也不能餵食；入園前把食物寄放好。": "Don't let the monkeys see any food, and don't feed them; put food away before you enter the park.",
+    "不能摸猴子、嚇猴子；小猴子靠近時也絕對不要伸手。": "Don't touch or frighten the monkeys; never reach out, even when a baby monkey comes close.",
+    "不要近距離盯著猴子的眼睛看，保持距離觀察；猴子靠近時要主動走開。": "Don't stare a monkey in the eye from close up; watch from a distance, and move away if a monkey comes towards you.",
+    "不能帶狗、貓等動物入園，導盲犬、導聾犬、肢體輔助犬也不行。": "No dogs, cats or other animals, including guide dogs, hearing dogs and service dogs.",
+    "可以用相機、手機拍照，也可以開閃光燈；但不能把相機或手機貼近猴子。": "You can take photos with a camera or phone, flash included, but don't push your camera or phone up close to the monkeys.",
+    "禁止自拍棒、空拍機、把相機伸進溫泉等特殊拍攝方式。": "Selfie sticks, drones, putting a camera into the hot spring and other special ways of filming are banned.",
+    "不能跟猴子一起泡溫泉，這裡不是溫泉設施。": "You can't bathe in the hot spring with the monkeys; it isn't a bathing facility.",
+    "不遵守規定的人可能會被請出公苑。": "Anyone who doesn't follow the rules may be asked to leave.",
+    "不能採集野生動植物、昆蟲。": "Don't collect wild plants, animals or insects."
+  },
+  "winter_tips": {
+    "從停車場或巴士站到公苑要走約 30 分鐘的未鋪裝山路；從上林溫泉到地獄谷約 2 公里，大致平坦但有部分坡道。": "From the car park or the bus stop it's about a 30-minute walk to the park on an unpaved mountain path; from Kanbayashi Onsen to Jigokudani is about 2 km, mostly flat with some slopes.",
+    "冬天建議穿雨靴或雪靴，準備簡易冰爪（簡易アイゼン）會更安全；冬季路面積雪結冰，要做好防寒和止滑。": "In winter, rain boots or snow boots are recommended, and simple slip-on crampons make it safer; the path is covered in snow and ice, so dress warmly and guard against slipping.",
+    "沿路與公苑內有坡道、高低差和樓梯，輪椅、推車都無法通行。": "There are slopes, steps and stairs on the way and inside the park, so wheelchairs and pushchairs can't get through.",
+    "2026/12/1～2027/3/31 渋溫泉那一側的地獄谷收費停車場封閉，冬季只能從上林溫泉這一側（公苑專用免費停車場）進去。": "From Dec 1, 2026 to Mar 31, 2027 the paid Jigokudani car park on the Shibu Onsen side is closed, so in winter the only way in is from the Kanbayashi Onsen side (the park's own free car park).",
+    "年末年始及 12 月～3 月的週六、日、國定假日會停用部分停車場，官方請遊客搭大眾運輸前往。": "Over New Year, and on Saturdays, Sundays and public holidays from December to March, some car parks are closed, and the park asks visitors to come by public transport.",
+    "猴子是野生的，可能整天都不出現；即使猴子不在、或公苑臨時休園，入園費與雪猴通票都不退。": "The monkeys are wild and may not show up all day; admission and the SNOW MONKEY PASS aren't refunded if the monkeys aren't there or the park closes unexpectedly."
+  },
+  "unverified": {
+    "北陸新幹線東京到長野，JR 東日本預約網站只列合計參考價格 8,250 日圓，乘車券與特急券各多少、這是指定席還是自由席的金額，沒有寫明。": "For the Hokuriku Shinkansen from Tokyo to Nagano, JR East's booking site lists only a combined reference price of ¥8,250; it doesn't break it down into fare and limited express ticket, or say whether it's for a reserved or unreserved seat.",
+    "長野往東京的北陸新幹線末班時刻還沒確認，回程前請查 JR 東日本時刻表。": "The time of the last Hokuriku Shinkansen from Nagano to Tokyo hasn't been confirmed; check the JR East timetable before heading back.",
+    "長野電鐵官方公布的全線時刻表是 2021 年 3 月 13 日修訂版，之後若有調整以車站公告為準。": "The full-line timetable Nagano Dentetsu publishes is the version revised on March 13, 2021; for any later changes, the station notices are what count.",
+    "長野電鐵普通車從長野到湯田中要多久，沒有統一的數字（部分班次要在信州中野或須坂轉車）。": "There's no single figure for how long a Nagano Dentetsu local train takes from Nagano to Yudanaka (some need a change at Shinshu-Nakano or Suzaka).",
+    "雪猴通票巴士版的單程套票（只含去程巴士與入園）價格還沒確認。": "The price of the one-way SNOW MONKEY PASS for BUS set (outbound bus and admission only) hasn't been confirmed.",
+    "雪猴通票（電車版）2027 年 3 月中旬的確切停售日期官方沒寫。": "The exact date in mid-March 2027 when the SNOW MONKEY PASS stops being sold isn't stated.",
+    "地獄谷野猿公苑票務中心的營業時間官方沒寫。": "The Ticket Center's opening hours aren't stated.",
+    "從東京直達的高速巴士「雪物語」冬季有沒有開、時刻與票價還沒確認。": "Whether the direct highway bus from Tokyo, Yuki Monogatari, runs this winter, and its times and fares, haven't been confirmed."
+  },
+  "conflicts": {
+    "大人年票價格": {
+      "what": "Adult annual pass price",
+      "text": "The Japanese hours and prices page gives ¥6,300 for an adult annual pass; the price revision notice on the same site (Sep 20, 2026) and the English page both give ¥6,000. This page follows the revision notice: ¥6,000."
+    },
+    "巴士站走到公苑要多久": {
+      "what": "Walking time from the bus stop to the park",
+      "text": "The Japanese access page says 35 minutes on foot from the Snow Monkey Park bus stop; the same site's first-visit page and online ticket page say about 30 minutes, and the description of the Yumichi Natural Trail says Kanbayashi Onsen to Jigokudani is about 2 km, around 30 minutes. This page says 30 to 35 minutes."
+    },
+    "長野電鐵特急到湯田中的時間": {
+      "what": "Nagano Dentetsu limited express time to Yudanaka",
+      "text": "The park's Japanese access page says 38 minutes by Nagano Dentetsu limited express; Nagano Dentetsu's own leaflet says 44 minutes, and so does the timetable (for example, Nagano 9:53, Yudanaka 10:37). This page follows the timetable: about 44 minutes."
+    },
+    "長野站直達巴士的時間": {
+      "what": "Journey time on the direct bus from Nagano Station",
+      "text": "The park's Japanese access page says 41 minutes on the express bus to Shiga Kogen; Nagaden Bus's winter Ex24 timetable gives 50 minutes from Nagano to Snow Monkey Park and 55 minutes back. This page follows the Nagaden Bus timetable. Note that in winter the bus to take is the Ex24 Snow Monkey Park express line; the Ex23 to Shiga Kogen doesn't stop at Snow Monkey Park."
+    }
+  },
+  "upcoming": {
+    "長電急行巴士 Ex24 冬季直達班次開始、冬季運賃開始；雪猴通票（電車版）開賣": "Winter direct Ex24 express buses and the winter fare start; the SNOW MONKEY PASS goes on sale",
+    "渋溫泉側地獄谷收費停車場冬季封閉結束": "Last day of the winter closure of the paid Jigokudani car park on the Shibu Onsen side",
+    "改夏季開放時間 8:30～17:00": "Summer hours start: 8:30–17:00",
+    "Ex24 冬季時刻表與雪猴通票巴士版網路販售使用期間結束": "Last day of the Ex24 winter timetable and of travel dates for the SNOW MONKEY PASS for BUS sold online"
+  }
+}
