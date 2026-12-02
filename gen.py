@@ -2029,6 +2029,10 @@ def topnav(cur=''):
             + link('/fukuoka/fukuoka-to-dazaifu/', '⛩️ 福岡到太宰府怎麼去')
             + link('/fukuoka/fukuoka-to-yufuin/', '♨️ 福岡到由布院怎麼去')
             + link('/nagoya/nagoya-to-takayama/', '🏔️ 名古屋到高山怎麼去')
+            + link('/sapporo/sapporo-to-otaru/', '🚃 札幌到小樽怎麼去')
+            + link('/hiroshima/hiroshima-to-miyajima/', '⛩️ 廣島到宮島怎麼去')
+            + link('/osaka/osaka-to-kobe/', '🚆 大阪到神戶怎麼去')
+            + link('/kyoto/kyoto-to-arashiyama/', '🎋 京都到嵐山怎麼去')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2177,6 +2181,8 @@ _AD_MAP = [
     ('tokyo/tokyo-to-karuizawa', 'activity2'), ('tokyo/tokyo-to-kamakura', 'activity2'),
     ('sapporo/sapporo-to-asahikawa', 'activity2'), ('fukuoka/fukuoka-to-dazaifu', 'activity2'),
     ('fukuoka/fukuoka-to-yufuin', 'activity2'), ('nagoya/nagoya-to-takayama', 'activity2'),
+    ('sapporo/sapporo-to-otaru', 'activity2'), ('hiroshima/hiroshima-to-miyajima', 'activity2'),
+    ('osaka/osaka-to-kobe', 'activity2'), ('kyoto/kyoto-to-arashiyama', 'activity2'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
@@ -3504,6 +3510,8 @@ _STK_PREFIX = sorted({
     '/tokyo/tokyo-to-karuizawa/': 'st/shinkansen', '/tokyo/tokyo-to-kamakura/': 'st/shinkansen',
     '/sapporo/sapporo-to-asahikawa/': 'st/shinkansen', '/fukuoka/fukuoka-to-dazaifu/': 'st/shinkansen',
     '/fukuoka/fukuoka-to-yufuin/': 'st/shinkansen', '/nagoya/nagoya-to-takayama/': 'st/shinkansen',
+    '/sapporo/sapporo-to-otaru/': 'st/shinkansen', '/hiroshima/hiroshima-to-miyajima/': 'st/shinkansen',
+    '/osaka/osaka-to-kobe/': 'st/shinkansen', '/kyoto/kyoto-to-arashiyama/': 'st/shinkansen',
     '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -33458,6 +33466,11 @@ if os.path.exists('corridors.json'):
             sm = []
             ch = min(priced, key=lambda r: r['fare']) if len({r['opt'] for r in priced}) > 1 else None
             fa = min(timed, key=_cr_min) if len({r['opt'] for r in timed}) > 1 else None
+            # 兩種方式同價或同時間就不說誰最便宜、最快
+            if ch and any(r['opt'] != ch['opt'] and r['fare'] == ch['fare'] for r in priced):
+                ch = None
+            if fa and any(r['opt'] != fa['opt'] and _cr_min(r) == _cr_min(fa) for r in timed):
+                fa = None
             bus_note = '；巴士是照時刻表的時間，塞車會更久' if fa and opts.get(fa['opt'], {}).get('kind') == 'bus' else ''
             if ch and fa and ch is fa:
                 sm.append(f'最便宜也最快：{html.escape(opts[ch["opt"]]["name"])}（{ch["fare"]:,} 円、{_cr_mins(ch)}{bus_note}）')
@@ -34140,6 +34153,177 @@ if os.path.exists('corridors.json'):
         return q
 
 
+    def _cr_fle(c, K, opt, st):
+        return next((x for x in c['C'][K]['first_last'] if x['opt'] == opt and x['from_station'] == st and x['day'] in ('平日', '每天')), None)
+
+    # ---- 札幌到小樽 ----
+    def _cr_ot_picks(c):
+        K = 'sapporo-otaru'
+        ap, lo, bs = _cr_o(c, K, 'jr_airport'), _cr_o(c, K, 'jr_local'), _cr_o(c, K, 'bus_otaru')
+        dn = re.search(r'札幌往小樽方向以快速身分直通的有 (\d+) 班（札幌 ([\d:]+)～([\d:]+) 發）', ap.get('freq') or '')
+        us = _crx(r'uシート 另加 ([\d,]+) 円', (c['R'](K, 'jr_airport', 'sapporo', 'otaru') or {}).get('fare_note'))
+        cn = _crx(r'新千歲機場直達小樽一天 (\d+) 班', ap.get('freq'))
+        ln = _crx(r'札幌往小樽方向每天 (\d+) 班', lo.get('freq'))
+        rt = _crx(r'往返 ([\d,]+) 円', bs.get('notes'))
+        return [
+            f'<b>最快</b>：JR 快速エアポート直通小樽 {c["fare"](K, "jr_airport", "sapporo", "otaru")}、{c["mins"](K, "jr_airport", "sapporo", "otaru")}'
+            + (f'，札幌出發直通的每天 {dn.group(1)} 班（{dn.group(2)}～{dn.group(3)}）' if dn else '')
+            + (f'；想坐對號座加 uシート {us} 円' if us else '') + '。',
+            f'<b>普通車同價</b>：{c["fare"](K, "jr_local", "sapporo", "otaru")}、{c["mins"](K, "jr_local", "sapporo", "otaru")}'
+            + (f'，每天 {ln} 班（含直通的エアポート）' if ln else '') + '，Suica 直接刷。',
+            f'<b>最便宜</b>：高速おたる号 {c["fare"](K, "bus_otaru", "sapporo", "otaru")}' + (f'（來回 {rt} 円）' if rt else '')
+            + f'、{c["mins"](K, "bus_otaru", "sapporo", "otaru")}，札幌駅前上車。',
+            f'<b>從新千歲機場直接去</b>：JR 直通小樽 {c["fare"](K, "jr_airport", "new_chitose", "otaru")}、{c["mins"](K, "jr_airport", "new_chitose", "otaru")}'
+            + (f'，每天 {cn} 班' if cn else '') + '。',
+            f'<b>末班</b>：札幌往小樽 {_crf(c["FL"](K, "jr_local", "札幌"))} 發；小樽回札幌 JR {_crf(c["FL"](K, "jr_local", "小樽"))} 發、'
+            f'高速巴士 {_crf(c["FL"](K, "bus_otaru", "小樽"))} 發。',
+        ]
+
+    def _cr_ot_faq(c):
+        K = 'sapporo-otaru'
+        mo = next((d for d in c['C'][K]['destinations'] if d['key'] == 'minami_otaru'), {})
+        area = _crx(r'（(.+)）', mo.get('name'))
+        aq = c['disc'](K, '水族館')
+        q = [
+            ('札幌到小樽搭 JR 還是巴士？',
+             f'JR {c["fare"](K, "jr_local", "sapporo", "otaru")}，快速エアポート {c["mins"](K, "jr_airport", "sapporo", "otaru")}、普通車 {c["mins"](K, "jr_local", "sapporo", "otaru")}；'
+             f'高速おたる号 {c["fare"](K, "bus_otaru", "sapporo", "otaru")}、{c["mins"](K, "bus_otaru", "sapporo", "otaru")}，便宜但比較慢；巴士是照時刻表的時間，路況不好會更久。'),
+            ('小樽站和南小樽站要在哪站下？',
+             (f'南小樽站靠近{area}；' if area else '') + f'札幌到南小樽 JR {c["fare"](K, "jr_local", "sapporo", "minami_otaru")}、'
+             f'快速エアポート {c["mins"](K, "jr_airport", "sapporo", "minami_otaru")}，車資和到小樽站一樣。'),
+            ('新千歲機場可以直接到小樽嗎？',
+             f'可以，JR 快速エアポート有直通小樽的班次，{c["fare"](K, "jr_airport", "new_chitose", "otaru")}、{c["mins"](K, "jr_airport", "new_chitose", "otaru")}；'
+             '上車前看終點站是不是小樽。'),
+            ('小樽回札幌最晚幾點？',
+             f'JR 末班 {_crf(c["FL"](K, "jr_local", "小樽"))} 發；高速おたる号末班 {_crf(c["FL"](K, "bus_otaru", "小樽"))} 發。'),
+        ]
+        if aq and aq.get('price'):
+            q.append(('有含交通的套票嗎？', f'{html.escape(aq["name"])} {aq["price"]:,} 円，{_cr_t(aq.get("valid") or "")}。'))
+        return q
+
+    # ---- 廣島到宮島 ----
+    def _cr_mj_picks(c):
+        K = 'hiroshima-miyajima'
+        tax = _crx(r'宮島訪問稅 (\d+) 円', (c['R'](K, 'jr_ferry', 'miyajimaguchi') or {}).get('fare_note'))
+        jq = _crx(r'土休日快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sanyo', 'hiroshima_st') or {}).get('transfer_note'))
+        jl, ml = _cr_fle(c, K, 'jr_ferry', '宮島'), _cr_fle(c, K, 'matsudai', '宮島')
+        jlast, mlast = (jl or {}).get('last'), (ml or {}).get('last')
+        hd = c['disc'](K, '一日乘車乘船')
+        hr, fr = c['R'](K, 'hiroden', 'hiroshima_st'), c['R'](K, 'matsudai', 'miyajimaguchi')
+        out = [
+            f'<b>從廣島站</b>：JR 山陽本線到宮島口 {c["fare"](K, "jr_sanyo", "hiroshima_st")}、{c["mins"](K, "jr_sanyo", "hiroshima_st")}'
+            + (f'（土休日快速 {jq} 分）' if jq else '') + f'，再轉渡輪 {c["fare"](K, "jr_ferry", "miyajimaguchi")}、{c["mins"](K, "jr_ferry", "miyajimaguchi")}'
+            + (f'，上島另付宮島訪問稅 {tax} 円' if tax else '') + '。',
+            f'<b>從原爆圓頂館一帶</b>：廣電 2 號線到廣電宮島口 {c["fare"](K, "hiroden", "genbaku_dome")}、{c["mins"](K, "hiroden", "genbaku_dome")}，'
+            f'碼頭就在旁邊；或從元安橋搭世界遺產航路直達宮島 {c["fare"](K, "aqua_heritage", "peace_park")}、{c["mins"](K, "aqua_heritage", "peace_park")}。',
+            f'<b>渡輪有兩家</b>：JR 西日本宮島渡輪和宮島松大汽船都是 {c["fare"](K, "jr_ferry", "miyajimaguchi")}；'
+            + ('JR Pass 可以直接搭 JR 渡輪；' if 'JR Pass' in (_cr_o(c, K, 'jr_ferry').get('notes') or '') else '')
+            + (f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}，晚上回程搭 JR。' if jlast and mlast and jlast > mlast else '。'),
+            f'<b>回廣島末班</b>：JR 宮島口 {_crf(c["FL"](K, "jr_sanyo", "宮島口"))} 發；廣電宮島口 {_crf(c["FL"](K, "hiroden", "廣電宮島口"))} 發。',
+        ]
+        if hd and hd.get('price') and hr and hr.get('fare') and fr and fr.get('fare'):
+            single = hr['fare'] * 2 + fr['fare'] * 2 + int(tax or 0)
+            df = hd['price'] - single
+            out.append(f'<b>廣電一日乘車乘船券</b> {hd["price"]:,} 円，含廣電全線與松大汽船來回、宮島訪問稅；'
+                       f'只搭廣電、松大汽船來回宮島，分開買是 {single:,} 円'
+                       + (f'，一日券貴 {df:,} 円，當天在市區再搭一趟廣電就划算。' if 0 < df < hr['fare'] else
+                          f'，一日券便宜 {-df:,} 円。' if df < 0 else '。'))
+        return out
+
+    def _cr_mj_faq(c):
+        K = 'hiroshima-miyajima'
+        jn = _cr_o(c, K, 'jr_ferry').get('notes') or ''
+        taxs = _crx(r'(上島要另付宮島訪問稅[^。]*。)', jn)
+        rt = _crx(r'往返 ([\d,]+) 円', _cr_o(c, K, 'aqua_heritage').get('notes'))
+        q = [
+            ('廣島到宮島最快怎麼去？',
+             f'廣島站搭 JR 山陽本線到宮島口 {c["mins"](K, "jr_sanyo", "hiroshima_st")}，轉渡輪{c["mins"](K, "jr_ferry", "miyajimaguchi")}。'
+             f'從和平公園出發就搭世界遺產航路直達，{c["mins"](K, "aqua_heritage", "peace_park")}。'),
+            ('宮島訪問稅怎麼付？', _cr_p(_cr_t(taxs)) if taxs else '上島時每人另付宮島訪問稅，買船票時一起付。'),
+            ('JR Pass 能搭宮島渡輪嗎？',
+             '可以直接搭 JR 西日本宮島渡輪，宮島訪問稅另付。' if 'JR Pass' in jn else '還沒確認。'),
+            ('世界遺產航路多少錢？',
+             f'單程 {c["fare"](K, "aqua_heritage", "peace_park")}' + (f'、來回 {rt} 円' if rt else '') + f'，{c["mins"](K, "aqua_heritage", "peace_park")}，宮島訪問稅另付。'),
+            ('宮島回廣島最晚幾點？',
+             f'JR 渡輪宮島末班 {_crf(_cr_fle(c, K, "jr_ferry", "宮島"))}、松大汽船 {_crf(_cr_fle(c, K, "matsudai", "宮島"))}；'
+             f'JR 宮島口回廣島末班 {_crf(c["FL"](K, "jr_sanyo", "宮島口"))} 發。'),
+        ]
+        return q
+
+    # ---- 大阪到神戶 ----
+    def _cr_kb_picks(c):
+        K = 'osaka-kobe'
+        mp = c['disc'](K, '關西迷你')
+        return [
+            f'<b>最快</b>：JR 新快速大阪到三ノ宮 {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}、{c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}。',
+            f'<b>最便宜</b>：阪急、阪神大阪梅田到神戶三宮都是 {c["fare"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}，'
+            f'阪急特急 {c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}、阪神 {c["mins"](K, "hanshin_main", "osaka_umeda", "sannomiya")}；兩家梅田站不是同一個站。',
+            f'<b>去元町、南京町</b>：阪神直達元町 {c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}、{c["mins"](K, "hanshin_main", "osaka_umeda", "motomachi")}；'
+            f'JR 新快速不停元町，要在三ノ宮換車。',
+            f'<b>住難波</b>：阪神なんば線快速急行直達神戶三宮 {c["fare"](K, "hanshin_namba", "namba", "sannomiya")}、{c["mins"](K, "hanshin_namba", "namba", "sannomiya")}。',
+            f'<b>新幹線</b>新大阪到新神戶 {c["fare"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}、{c["mins"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}；新神戶站和三ノ宮站不是同一個站。',
+            f'<b>回大阪末班</b>：JR 三ノ宮 {_crf(c["FL"](K, "jr_kobe", "三ノ宮"))}、阪急神戶三宮 {_crf(c["FL"](K, "hankyu_kobe", "神戸三宮"))}、'
+            f'阪神神戶三宮 {_crf(c["FL"](K, "hanshin_main", "神戸三宮"))} 發。',
+            (f'<b>JR 關西迷你周遊券</b> {mp["price"]:,} 円：{_cr_t(mp.get("valid") or "")}' + (f'，{_cr_who(mp)}' if _cr_who(mp) else '') + '。'
+             if mp and mp.get('price') else ''),
+        ]
+
+    def _cr_kb_faq(c):
+        K = 'osaka-kobe'
+        return [
+            ('大阪到神戶最便宜怎麼去？',
+             f'阪急或阪神，大阪梅田到神戶三宮 {c["fare"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}；JR 是 {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}。'),
+            ('大阪到神戶最快多久？',
+             f'JR 新快速大阪到三ノ宮 {c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}；阪急特急 {c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}。'),
+            ('去南京町要在哪站下？',
+             f'元町站。阪神直達元町 {c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}；JR 新快速不停元町，要在三ノ宮換車，{c["mins"](K, "jr_kobe", "osaka_umeda", "motomachi")}。'),
+            ('新神戶站和三宮一樣嗎？', '不一樣。新幹線停新神戶站，和三ノ宮站是不同車站。'),
+            ('從難波去神戶怎麼搭？',
+             f'阪神なんば線快速急行直達神戶三宮，{c["fare"](K, "hanshin_namba", "namba", "sannomiya")}、{c["mins"](K, "hanshin_namba", "namba", "sannomiya")}；其他班次在尼崎換車。'),
+            ('神戶回大阪最晚幾點？',
+             f'JR 三ノ宮末班 {_crf(c["FL"](K, "jr_kobe", "三ノ宮"))} 發；阪急 {_crf(c["FL"](K, "hankyu_kobe", "神戸三宮"))}、阪神 {_crf(c["FL"](K, "hanshin_main", "神戸三宮"))} 發。'),
+        ]
+
+    # ---- 京都到嵐山 ----
+    def _cr_ar_picks(c):
+        K = 'kyoto-arashiyama'
+        jq = _crx(r'快速、Ｅ快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sagano', 'kyoto_st') or {}).get('transfer_note'))
+        rd, rr = c['disc'](K, '嵐電 1 日'), c['R'](K, 'randen', 'shijo_omiya')
+        out = [
+            f'<b>從京都站</b>：JR 嵯峨野線到嵯峨嵐山 {c["fare"](K, "jr_sagano", "kyoto_st")}、{c["mins"](K, "jr_sagano", "kyoto_st")}'
+            + (f'（快速 {jq} 分）' if jq else '') + '。',
+            f'<b>從河原町、烏丸</b>：阪急京都線到桂換嵐山線，{c["fare"](K, "hankyu_arashiyama", "kawaramachi")}、{c["mins"](K, "hankyu_arashiyama", "kawaramachi")}，到阪急嵐山站。',
+            f'<b>從四條大宮</b>：嵐電直達嵐電嵐山站（天龍寺前），{c["fare"](K, "randen", "shijo_omiya")}、{c["mins"](K, "randen", "shijo_omiya")}。',
+            f'<b>市巴士 28 號</b>：京都駅前直達嵐山 {c["fare"](K, "city_bus_28", "kyoto_st")}、{c["mins"](K, "city_bus_28", "kyoto_st")}，比電車慢'
+            + ('；週末假日回程不停嵐山天龍寺前站牌' if '土曜與休日' in (_cr_o(c, K, 'city_bus_28').get('notes') or '') else '') + '。',
+            f'<b>回京都末班</b>：JR 嵯峨嵐山 {_crf(c["FL"](K, "jr_sagano", "嵯峨嵐山"))}、嵐電嵐山往四條大宮 {_crf(c["FL"](K, "randen", "嵐山"))}、'
+            f'阪急嵐山線往桂 {_crf(c["FL"](K, "hankyu_arashiyama", "嵐山"))} 發（只到桂）。',
+        ]
+        if rd and rd.get('price') and rr and rr.get('fare'):
+            n = -(-rd['price'] // rr['fare'])
+            out.append(f'<b>嵐電 1 日券</b> {rd["price"]:,} 円，單程 {rr["fare"]:,} 円，一天搭 {n} 次以上比較便宜。')
+        return out
+
+    def _cr_ar_faq(c):
+        K = 'kyoto-arashiyama'
+        rd, rr = c['disc'](K, '嵐電 1 日'), c['R'](K, 'randen', 'shijo_omiya')
+        q = [
+            ('京都站到嵐山怎麼去？',
+             f'JR 嵯峨野線到嵯峨嵐山 {c["fare"](K, "jr_sagano", "kyoto_st")}、{c["mins"](K, "jr_sagano", "kyoto_st")}；'
+             f'或市巴士 28 號直達嵐山 {c["fare"](K, "city_bus_28", "kyoto_st")}、{c["mins"](K, "city_bus_28", "kyoto_st")}。'),
+            ('河原町到嵐山怎麼去？',
+             f'阪急京都線到桂換嵐山線，{c["fare"](K, "hankyu_arashiyama", "kawaramachi")}、{c["mins"](K, "hankyu_arashiyama", "kawaramachi")}。'),
+            ('嵐山有三個車站，差在哪？',
+             'JR 嵯峨嵐山站、嵐電嵐山站（天龍寺前）、阪急嵐山站是三個不同的站，看從哪裡出發搭哪一條線。'),
+            ('嵐山回京都最晚幾點？',
+             f'JR 嵯峨嵐山末班 {_crf(c["FL"](K, "jr_sagano", "嵯峨嵐山"))} 發；嵐電往四條大宮 {_crf(c["FL"](K, "randen", "嵐山"))} 發；'
+             f'阪急嵐山線往桂 {_crf(c["FL"](K, "hankyu_arashiyama", "嵐山"))} 發（只到桂）。'),
+        ]
+        if rd and rd.get('price') and rr and rr.get('fare'):
+            q.append(('嵐電 1 日券划算嗎？',
+                      f'{rd["price"]:,} 円，單程 {rr["fare"]:,} 円，一天搭 {-(-rd["price"] // rr["fare"])} 次以上比較便宜。'))
+        return q
+
     _CR_PAGES = [
         dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
              title='東京到河口湖怎麼去：富士回遊、高速巴士的車資、時間、末班與訂票（2026）',
@@ -34291,6 +34475,63 @@ if os.path.exists('corridors.json'):
              picks=_cr_ty_picks, faq=_cr_ty_faq, crumb=('名古屋', '/nagoya/'), crumb_name='名古屋到高山',
              see_also=(f'接著去白川鄉看<a href="{U("/japan-takayama-shirakawago-bus/")}">高山到白川鄉巴士</a>；'
                        f'從機場進名古屋看<a href="{U("/nagoya/chubu-airport-to-city/")}">中部機場到名古屋</a>。')),
+        dict(url='/sapporo/sapporo-to-otaru/', corridors=['sapporo-otaru'],
+             title='札幌到小樽怎麼去：JR 快速エアポート、普通車、高速巴士的車資、時間與末班（2026）',
+             h1='札幌到小樽怎麼去：JR 還是高速おたる号',
+             desc=lambda c: (f'札幌到小樽：JR {c["fare"]("sapporo-otaru", "jr_local", "sapporo", "otaru")}（快速エアポート '
+                             f'{c["mins"]("sapporo-otaru", "jr_airport", "sapporo", "otaru")}）；高速おたる号 '
+                             f'{c["fare"]("sapporo-otaru", "bus_otaru", "sapporo", "otaru")}。新千歲機場直通小樽、南小樽站、末班與周遊券。'),
+             lede='札幌到小樽有 JR 和高速巴士兩種。JR 的快速エアポート和普通車同價，只差時間；巴士便宜一點但比較慢。'
+                  '去堺町通、音樂盒堂在南小樽站下比較近。每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'otaru'},
+             groups=[('sapporo-otaru', '札幌出發', {'sapporo'}),
+                     ('sapporo-otaru', '新千歲機場出發', {'new_chitose'})],
+             picks=_cr_ot_picks, faq=_cr_ot_faq, crumb=('札幌', '/sapporo/'), crumb_name='札幌到小樽',
+             see_also=(f'冬天去小樽看<a href="{U("/sapporo/otaru-snow-light-path/")}">小樽雪燈之路</a>；'
+                       f'從機場進札幌看<a href="{U("/sapporo/new-chitose-airport-to-city/")}">新千歲機場到札幌</a>。')),
+        dict(url='/hiroshima/hiroshima-to-miyajima/', corridors=['hiroshima-miyajima'],
+             title='廣島到宮島怎麼去：JR＋渡輪、廣電、世界遺產航路的車資、時間、末班與宮島訪問稅（2026）',
+             h1='廣島到宮島（嚴島神社）怎麼去：JR、廣電還是直達船',
+             desc=lambda c: (f'廣島到宮島：JR 到宮島口 {c["fare"]("hiroshima-miyajima", "jr_sanyo", "hiroshima_st")}＋渡輪 '
+                             f'{c["fare"]("hiroshima-miyajima", "jr_ferry", "miyajimaguchi")}；廣電 {c["fare"]("hiroshima-miyajima", "hiroden", "hiroshima_st")}；'
+                             f'和平公園直達船 {c["fare"]("hiroshima-miyajima", "aqua_heritage", "peace_park")}。宮島訪問稅、兩家渡輪末班、一日券。'),
+             lede='去宮島要先到宮島口再坐渡輪，或從和平公園搭直達船。廣島站出發搭 JR 最快，原爆圓頂館一帶出發搭廣電不用先回廣島站。'
+                  '上島每人要付宮島訪問稅。每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'miyajimaguchi', 'miyajima'},
+             groups=[('hiroshima-miyajima', '廣島站出發', {'hiroshima_st'}),
+                     ('hiroshima-miyajima', '原爆圓頂館、和平公園出發', {'genbaku_dome', 'peace_park'}),
+                     ('hiroshima-miyajima', '宮島口到宮島（渡輪）', {'miyajimaguchi'})],
+             picks=_cr_mj_picks, faq=_cr_mj_faq, crumb=('廣島', '/hiroshima/'), crumb_name='廣島到宮島',
+             see_also=(f'從機場進廣島市區看<a href="{U("/hiroshima/hiroshima-airport-to-city/")}">廣島機場到市區</a>。')),
+        dict(url='/osaka/osaka-to-kobe/', corridors=['osaka-kobe'],
+             title='大阪到神戶怎麼去：JR 新快速、阪急、阪神、新幹線的車資、時間與末班（2026）',
+             h1='大阪到神戶怎麼去：JR、阪急、阪神還是新幹線',
+             desc=lambda c: (f'大阪到神戶三宮：JR 新快速 {c["fare"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}、'
+                             f'{c["mins"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}；阪急、阪神 '
+                             f'{c["fare"]("osaka-kobe", "hankyu_kobe", "osaka_umeda", "sannomiya")}。元町南京町、神戶站、難波出發、新幹線與末班。'),
+             lede='大阪到神戶有 JR、阪急、阪神三家，加上新幹線。JR 最快、阪急阪神便宜；去元町南京町搭阪神可以直達，住難波搭阪神なんば線。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'sannomiya'},
+             groups=[('osaka-kobe', '梅田（大阪站）出發', {'osaka_umeda'}),
+                     ('osaka-kobe', '難波出發', {'namba'}),
+                     ('osaka-kobe', '新大阪出發（新幹線）', {'shin_osaka'})],
+             picks=_cr_kb_picks, faq=_cr_kb_faq, crumb=('大阪', '/osaka/'), crumb_name='大阪到神戶',
+             see_also=(f'到了神戶看<a href="{U("/kobe/")}">神戶</a>；大阪出發的其他路線：'
+                       f'<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>、<a href="{U("/osaka/kyoto-osaka-to-nara/")}">京都、大阪到奈良</a>。')),
+        dict(url='/kyoto/kyoto-to-arashiyama/', corridors=['kyoto-arashiyama'],
+             title='京都到嵐山怎麼去：JR 嵯峨野線、阪急、嵐電、市巴士 28 號的車資、時間與末班（2026）',
+             h1='京都到嵐山怎麼去：JR、阪急、嵐電還是巴士',
+             desc=lambda c: (f'京都到嵐山：京都站 JR {c["fare"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}、'
+                             f'{c["mins"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}；河原町阪急 {c["fare"]("kyoto-arashiyama", "hankyu_arashiyama", "kawaramachi")}；'
+                             f'四條大宮嵐電 {c["fare"]("kyoto-arashiyama", "randen", "shijo_omiya")}。嵐山三個車站差在哪、末班與一日券。'),
+             lede='嵐山有三個車站：JR 嵯峨嵐山、嵐電嵐山、阪急嵐山。京都站出發搭 JR，河原町、烏丸搭阪急，四條大宮、北野天滿宮一帶搭嵐電。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             groups=[('kyoto-arashiyama', '京都站出發', {'kyoto_st'}),
+                     ('kyoto-arashiyama', '河原町、烏丸出發', {'kawaramachi'}),
+                     ('kyoto-arashiyama', '四條大宮、北野白梅町出發（嵐電）', {'shijo_omiya', 'kitano'})],
+             picks=_cr_ar_picks, faq=_cr_ar_faq, crumb=('關西', '/kansai/'), crumb_name='京都到嵐山',
+             see_also=(f'到了嵐山吃什麼看<a href="{U("/kyoto/arashiyama-food/")}">嵐山美食</a>；'
+                       f'大阪出發先看<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>。')),
     ]
     for _P in _CR_PAGES:
         _P['picks'] = (lambda f: (lambda c: [p for p in f(c) if p]))(_P['picks'])
@@ -41095,6 +41336,13 @@ SEARCH_SYN = [
     ['鎌倉', 'kamakura', '鐮倉'],
     ['江之島', '江ノ島', '江の島', 'enoshima', '片瀨江之島', '片瀬江ノ島'],
     ['江之電', '江ノ電', '江電', 'enoden', 'のりおりくん'],
+    ['宮島', '嚴島', '厳島', '嚴島神社', '厳島神社', 'miyajima', 'itsukushima'],
+    ['宮島訪問稅', '宮島訪問税', '訪問稅'],
+    ['廣電', '広電', '廣島電鐵', '広島電鉄', 'hiroden'],
+    ['三宮', '三ノ宮', '三之宮', '神戸三宮', '神戶三宮', 'sannomiya'],
+    ['南京町', '元町', 'motomachi', 'nankinmachi'],
+    ['嵐山', 'arashiyama', '嵯峨嵐山', '渡月橋', '嵯峨野'],
+    ['嵐電', '京福電鐵', '京福電鉄', '京福', 'randen'],
     ['湘南新宿ライン', '湘南新宿線', 'shonan shinjuku line'],
     ['橫須賀線', '横須賀線', 'yokosuka line'],
     ['浪漫特快', 'ロマンスカー', 'romancecar', '小田急特急'],
