@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-winter-illumination.py 用的英文對照，以 winter.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 winter.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。沒有英文的項目英文頁先不放。",
- "_of": "da9ca974",
+ "_of": "5eab089d",
  "lights": {
   "丸之內燈飾 2026": {
    "name": "Marunouchi Illumination 2026",
@@ -236,6 +236,14 @@
    "access": "Around Nagasaki Shinchi Chinatown, Hamanomachi and the Kanko-dori arcade",
    "note": "About 15,000 Chinese lanterns. The Emperor's Parade is on Feb 13 and 20, the Mazu Procession on Feb 7 and 14, and there is a dragon dance every day.",
    "src_name": "travel nagasaki (Nagasaki City's official tourism site): 2027 Nagasaki Lantern Festival"
+  },
+  "小樽雪燈之路（第 29 回）": {
+   "name": "Otaru Snow Light Path (29th)",
+   "city": "Hokkaido, Otaru",
+   "time": "Lighting hours not announced yet (17:00 to 21:00 in 2024 to 2026)",
+   "access": "Otaru Canal, the former JNR Temiya Line, Otaru Art Base and Otaru Port Square",
+   "note": "Snow lanterns and floating candles on the canal rather than electric lights; Feb 6 to 11 overlaps with the Sapporo Snow Festival.",
+   "src_name": "Otaru Tourism Association: winter events calendar"
   }
  },
  "snow": {
@@ -334,11 +342,6 @@
    "name": "Nara Rurie",
    "city": "Nara",
    "why": "On Dec 2 the official site still showed the 2026 edition; the latest news was the closing notice of Feb 15, 2026, and no 2027 dates were out."
-  },
-  "小樽雪燈之路": {
-   "name": "Otaru Snow Light Path",
-   "city": "Otaru",
-   "why": "On Dec 2 the official site only had posts about the 28th edition (2026); dates for the 29th were not out."
   },
   "汐留 Caretta 燈飾": {
    "name": "Caretta Shiodome Illumination",

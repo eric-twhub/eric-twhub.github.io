@@ -452,6 +452,22 @@
    "src_name": "長崎市官方觀光網站 travel nagasaki・2027長崎ランタンフェスティバル",
    "page": null,
    "fee": null
+  },
+  {
+   "name": "小樽雪燈之路（第 29 回）",
+   "jp": "小樽雪あかりの路",
+   "region": "hokkaido",
+   "city": "北海道・小樽",
+   "from": "2027-02-06",
+   "to": "2027-02-13",
+   "time": "點燈時間還沒公布（2024～2026 年都是 17:00～21:00）",
+   "closed": null,
+   "access": "小樽運河、舊國鐵手宮線、小樽藝術村、おたるポートスクエア（小樽港）",
+   "note": "雪做的燈籠和運河上的浮球蠟燭，不是電燈燈飾；2/6～2/11 和札幌雪祭同時舉辦。",
+   "src": "https://otaru.gr.jp/winter",
+   "src_name": "小樽觀光協會・冬季活動行事曆",
+   "page": "/sapporo/otaru-snow-light-path/",
+   "fee": null
   }
  ],
  "snow": [
@@ -648,18 +664,6 @@
     "edition": "第 17 回"
    },
    "src": "https://rurie.jp/"
-  },
-  {
-   "name": "小樽雪燈之路",
-   "jp": "小樽雪あかりの路",
-   "city": "小樽",
-   "why": "官網 12/2 只有第 28 回（2026 年）的貼文，第 29 回日期沒公布。",
-   "last_year": {
-    "edition": "第 28 回（2026 年）",
-    "to": "2026-02-14",
-    "note": "官網貼文寫 2/14 結束，開始日首頁沒寫"
-   },
-   "src": "https://yukiakarinomichi.org/"
   },
   {
    "name": "汐留 Caretta 燈飾",

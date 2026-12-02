@@ -1989,6 +1989,7 @@ def topnav(cur=''):
             + link('/japan-ginzan-onsen/', '♨️ 銀山溫泉冬季怎麼預約')
             + link('/japan-ryuhyo-monogatari/', '🧊 流冰物語號怎麼訂')
             + link('/sapporo/snow-festival/', '❄️ 札幌雪祭 2027')
+            + link('/sapporo/otaru-snow-light-path/', '🕯️ 小樽雪燈之路 2027')
             + link('/japan-asahiyama-zoo/', '🐧 旭山動物園企鵝散步時間')
             + link('/nagoya/nabana-no-sato/', '🌸 名花之里燈海門票')
             + link('/japan-zao-juhyo/', '🌲 藏王樹冰點燈與雪怪車')
@@ -2191,7 +2192,7 @@ _AD_MAP = [
     ('japan-airline-card', 'transport'),
     ('japan-autumn-leaves', 'activity2'),
     ('kyoto/autumn-leaves', 'esim'),
-    ('sapporo/snow-festival', 'esim'),
+    ('sapporo/snow-festival', 'esim'), ('sapporo/otaru-snow-light-path', 'activity2'),
     ('japan-asahiyama-zoo', 'esim'),
     ('nagoya/nabana-no-sato', 'activity2'),
     ('japan-zao-juhyo', 'esim'),
@@ -3467,7 +3468,7 @@ _STK_PREFIX = sorted({
     '/nagasaki/huis-ten-bosch/': 'st/windmill', '/okinawa/churaumi/': 'st/whaleshark', '/osaka/kaiyukan/': 'st/whaleshark',
     '/japan-asahiyama-zoo/': 'st/penguin', '/japan-shirakawago-lightup/': 'st/gassho',
     '/japan-ginzan-onsen/': 'st/ginzan', '/japan-tsurunoyu/': 'st/rotenburo',
-    '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman',
+    '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman', '/sapporo/otaru-snow-light-path/': 'st/snowman',
     '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
     '/japan-new-year-hours/': 'st/calendar',
     '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
@@ -33164,6 +33165,171 @@ if os.path.exists('corridors.json'):
         _cr_page(_P)
 
 
+# ---------- 小樽雪燈之路 2027（第 29 回）：日期、會場、點燈時間、志工、從札幌怎麼去 ----------
+# 資料在 otaru.json（2026-12-02 查，實行委員會、小樽觀光協會、小樽市、JR 北海道、中央巴士官網）。
+# 點燈時間、志工招募公布前 hours／volunteer 是去年的，頁面會標年份；1/5 後點燈時間還是 null，建置會提醒。
+if os.path.exists('otaru.json'):
+    OTR = json.load(open('otaru.json', encoding='utf-8'))
+    _ot_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _ot_e = OTR['edition_2027']
+    _ot_sf = OTR['snowfes']
+    _ot_url = '/sapporo/otaru-snow-light-path/'
+    _ot_wd = '一二三四五六日'
+
+    def _ot_d(s, wd=True):
+        d = datetime.date.fromisoformat(s)
+        return f'{d.month}/{d.day}' + (f'（{_ot_wd[d.weekday()]}）' if wd else '')
+
+    def _ot_t(s):
+        s = re.sub(r'(\d) ?日圓', r'\1 円', s or '')
+        return html.escape(s)
+
+    _ot_from = datetime.date.fromisoformat(_ot_e['from']) if _ot_e.get('from') else None
+    _ot_to = datetime.date.fromisoformat(_ot_e['to']) if _ot_e.get('to') else None
+    _ot_over = None
+    if _ot_from and _ot_sf.get('from'):
+        _a = max(_ot_from, datetime.date.fromisoformat(_ot_sf['from']))
+        _b = min(_ot_to, datetime.date.fromisoformat(_ot_sf['to']))
+        if _a <= _b:
+            _ot_over = (_a, _b, (_b - _a).days + 1)
+    if not _ot_e.get('hours') and _ot_today >= datetime.date(2027, 1, 5):
+        print('  ⚠ 小樽雪燈之路 2027 點燈時間還沒補（otaru.json edition_2027.hours），看小樽觀光協會與實行委員會官網')
+    _ot_past = _ot_to and _ot_today > _ot_to
+    _ot_hist = OTR['history']
+    _ot_hh = sorted({h['hours'] for h in _ot_hist if h.get('hours')})
+    _ot_hours = (html.escape(_ot_e['hours']) if _ot_e.get('hours') else
+                 '還沒公布' + (f'（{_ot_hist[0]["year"]}～{_ot_hist[-1]["year"]} 年都是 {_ot_hh[0]}）' if len(_ot_hh) == 1 else ''))
+    _ot_vol = OTR['volunteer']
+    _ot_acc = OTR['access']
+    _ot_jr = next((a for a in _ot_acc if a['from'] == '札幌' and '快速' in a['mode']), None)
+    _ot_bus = next((a for a in _ot_acc if a['from'] == '札幌站前'), None)
+    _ot_cts = next((a for a in _ot_acc if a['from'] == '新千歲機場' and 'JR' in a['mode']), None)
+    _ot_walk = next((a for a in _ot_acc if a['to'] == '運河會場'), None)
+    _ot_days = (_ot_from - _ot_today).days if _ot_from else None
+
+    _ot_picks = [
+        (f'<b>2027 年第 29 回</b>：{_ot_d(_ot_e["from"])}～{_ot_d(_ot_e["to"])}，共 {(_ot_to - _ot_from).days + 1} 天'
+         + (f'，<mark>還有 {_ot_days} 天</mark>' if _ot_days and _ot_days > 0 else '') + '。'
+         if _ot_from else '<b>2027 年日期</b>：還沒公布。'),
+        f'<b>點燈時間</b>：{_ot_hours}。',
+        '<b>主會場</b>：' + '、'.join(html.escape(v['name']) for v in OTR['venues'] if '2027' in (v.get('note') or '') and '沒有列' not in (v.get('note') or '')) + '。',
+        (f'<b>和札幌雪祭同一趟</b>：雪祭 {_ot_d(_ot_sf["from"])}～{_ot_d(_ot_sf["to"])}，{_ot_d(_ot_over[0].isoformat())}～{_ot_d(_ot_over[1].isoformat())}'
+         f'這 {_ot_over[2]} 天兩邊同時辦，白天看雪祭、傍晚到小樽看點燈。' if _ot_over else ''),
+        (f'<b>從札幌去</b>：JR 快速エアポート {_ot_jr["fare"]:,} 円、{_ot_jr["mins"]} 分；'
+         f'高速おたる號 {_ot_bus["fare"]:,} 円、約 60 分。小樽站走到運河會場約 {_ot_walk["mins"]} 分。' if _ot_jr and _ot_bus and _ot_walk else ''),
+        f'<b>想當志工</b>：{"2027 年的招募還沒公告。" if _ot_vol["year_of_info"] < 2027 else ""}{_ot_vol["year_of_info"]} 年是官網線上表單報名，'
+        '每天 13:00～17:00，公告沒提報名費，也沒提交通住宿補助；做滿 4 小時發 1,000 円餐券。',
+    ]
+    _ot_picks = [p for p in _ot_picks if p]
+
+    def _ot_venue(v):
+        rows = [('在哪', v.get('where')), ('怎麼走', v.get('walk')), ('時間', v.get('hours'))]
+        return (f'<div class="memo"><b class="mt">🕯️ {html.escape(v["name"])}<small>（{html.escape(v["ja"])}）</small></b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ot_t(x)}</dd>' for k, x in rows if x)
+                + '</dl>' + (f'<p class="wnn">{_ot_t(v["note"])}</p>' if v.get('note') else '')
+                + f'<p class="lk"><a href="{html.escape(v["src"])}" target="_blank" rel="nofollow noopener">官方資料</a></p></div>')
+
+    _ot_vrows = [('怎麼報名', _ot_vol['how']), ('海外志工', _ot_vol['overseas']), ('費用', _ot_vol['cost']),
+                 ('時段', _ot_vol['period']), ('條件與工作', _ot_vol['conditions'])]
+    _ot_arows = ''.join(
+        f'<div class="apr"><div class="apm"><b>{html.escape(a["from"])} → {html.escape(a["to"])}</b><small>{_ot_t(a["mode"])}</small>'
+        + (f'<small>{_ot_t(a["note"])}</small>' if a.get('note') else '') + '</div>'
+        f'<div class="apv" data-l="車資">{"免費" if a["fare"] == 0 else format(a["fare"], ",") + " 円"}</div>'
+        f'<div class="apv" data-l="時間">{html.escape(str(a["mins"]))} 分</div></div>' for a in _ot_acc)
+
+    _ot_faq = [
+        ('小樽雪燈之路 2027 是哪幾天？',
+         (f'第 29 回是 2027 年 {_ot_d(_ot_e["from"])}到 {_ot_d(_ot_e["to"])}，小樽觀光協會已公布。' if _ot_from else '2027 年的日期還沒公布。')
+         + '往年都在 2 月上旬到中旬，' + '、'.join(f'{h["year"]} 年 {_ot_d(h["from"], False)}～{_ot_d(h["to"], False)}' for h in _ot_hist) + '。'),
+        ('點燈時間是幾點到幾點？',
+         (f'2027 年是 {_ot_e["hours"]}。' if _ot_e.get('hours') else
+          '2027 年的點燈時間官方寫細節決定後公布。' + '、'.join(f'{h["year"]} 年 {h["hours"]}' for h in _ot_hist) + '。')
+         + '天狗山會場往年時間比較短（2026 年點燈到 19:30）。'),
+        ('可以和札幌雪祭排同一趟嗎？',
+         (f'可以。札幌雪祭 2027 是 {_ot_d(_ot_sf["from"])}～{_ot_d(_ot_sf["to"])}，'
+          f'{_ot_d(_ot_over[0].isoformat())}～{_ot_d(_ot_over[1].isoformat())}兩邊同時舉辦。札幌到小樽 JR 快速エアポート {_ot_jr["mins"]} 分。'
+          if _ot_over and _ot_jr else '日期還沒對上。')),
+        ('志工怎麼報名？要錢嗎？',
+         f'{"2027 年的招募還沒公告。" if _ot_vol["year_of_info"] < 2027 else ""}{_ot_vol["year_of_info"]} 年是從官網線上表單報名（有日文與英文），活動當天到志工報到處報到；'
+         '招募公告沒提報名費，也沒提到交通住宿補助，單日做滿 4 小時發 1,000 円餐券，工具由主辦出借。'),
+        ('台灣人可以當志工嗎？',
+         '可以。官方日文介紹寫有韓國、台灣等許多海外志工參加，官網也有台灣志工團體交流的紀錄。官方沒有寫年齡或語言門檻。'),
+        ('從札幌怎麼去小樽？',
+         (f'JR 快速エアポート札幌到小樽 {_ot_jr["fare"]:,} 円、{_ot_jr["mins"]} 分；' if _ot_jr else '')
+         + (f'高速おたる號札幌站前到小樽站前 {_ot_bus["fare"]:,} 円、約 60 分，不用預約、可以刷交通 IC 卡。' if _ot_bus else '')
+         + (f'從新千歲機場搭 JR 直通班次 {_ot_cts["fare"]:,} 円、{_ot_cts["mins"]} 分。' if _ot_cts else '')),
+        ('可以帶三腳架、空拍機嗎？',
+         '實行委員會和小樽觀光協會都沒有寫三腳架與空拍機的規定。小樽市規定市內都市公園禁止個人操作空拍機，'
+         '但各會場是不是都市公園，官方沒有說明。人多的運河會場架腳架容易擋路，現場以工作人員指示為準。'),
+    ]
+    _ot_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _ot_faq]}, ensure_ascii=False)
+    _ot_ev = json.dumps({"@context": "https://schema.org", "@type": "Event", "name": "小樽雪燈之路 2027（第 29 回）",
+                         "startDate": _ot_e['from'], "endDate": _ot_e['to'],
+                         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                         "eventStatus": "https://schema.org/EventScheduled",
+                         "location": {"@type": "Place", "name": "小樽運河、舊國鐵手宮線ほか",
+                                      "address": {"@type": "PostalAddress", "addressLocality": "小樽市", "addressRegion": "北海道", "addressCountry": "JP"}},
+                         "isAccessibleForFree": True}, ensure_ascii=False) if _ot_from else ''
+    _ot_body = (
+        '<h1>小樽雪燈之路 2027：日期、點燈時間、會場、志工與從札幌怎麼去</h1>'
+        f'<p class="by">更新於 {OTR["checked"]}・資料來自實行委員會、小樽觀光協會、小樽市與交通業者官網</p>'
+        + ('<p class="warn">2027 年的小樽雪燈之路已經結束，下面是這一屆的資料；下一屆日期公布後會更新。</p>' if _ot_past else '')
+        + '<p class="ap">每年 2 月，小樽運河和舊手宮線鐵道沿路擺滿雪做的燈籠和運河上的浮球蠟燭，點燈靠的是志工和市民一盞一盞點。'
+        '日期跟札幌雪祭部分重疊，很多人排在同一趟。</p>'
+        '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in _ot_picks) + '</ul></div>'
+        '<nav class="atoc"><b>這篇有</b><ol><li><a href="#date">日期與歷年</a></li><li><a href="#venue">會場</a></li>'
+        '<li><a href="#access">從札幌、新千歲機場怎麼去</a></li><li><a href="#vol">當志工</a></li>'
+        '<li><a href="#rule">注意事項</a></li><li><a href="#faq">常見問題</a></li></ol></nav>'
+        '<h2 id="date">日期與歷年</h2>'
+        + (f'<p class="ap"><b>2027 年第 29 回：{_ot_d(_ot_e["from"])}～{_ot_d(_ot_e["to"])}</b>，點燈時間{"：" + html.escape(_ot_e["hours"]) if _ot_e.get("hours") else "還沒公布"}。'
+           '實行委員會官網與小樽市網頁更新前，日期以小樽觀光協會的冬季活動行事曆為準。</p>' if _ot_from else '')
+        + '<div class="aprs">' + ''.join(
+            f'<div class="apr ohr"><div class="apm"><b>第 {h["no"]} 回（{h["year"]} 年）</b></div>'
+            f'<div class="apv" data-l="期間">{_ot_d(h["from"])}～{_ot_d(h["to"])}</div>'
+            f'<div class="apv" data-l="點燈">{html.escape(h.get("hours") or "官網沒寫")}</div></div>' for h in reversed(_ot_hist)) + '</div>'
+        '<h2 id="venue">會場</h2>'
+        '<p class="ap">主會場之外，市內的町內會、商店街、學校也會各自布置「市民會場」，日期各自不同。</p>'
+        '<div class="memos">' + ''.join(_ot_venue(v) for v in OTR['venues']) + '</div>'
+        '<h2 id="access">從札幌、新千歲機場怎麼去</h2>'
+        f'<div class="aprs">{_ot_arows}</div>'
+        + (f'<h2>和札幌雪祭排同一趟</h2><p class="ap">{_ot_t(_ot_sf["note"])}</p>'
+           f'<p class="ap">札幌雪祭怎麼逛、住哪裡，看<a href="{U("/sapporo/snow-festival/")}">札幌雪祭 2027</a>。</p>' if _ot_over else '')
+        + '<h2 id="vol">當志工</h2>'
+        f'<p class="ap">下面是 {_ot_vol["year_of_info"]} 年的招募內容' + ('；2027 年的招募公告出來後會更新。' if _ot_vol['year_of_info'] < 2027 else '。') + '</p>'
+        '<div class="memo"><dl>' + ''.join(f'<dt>{k}</dt><dd>{_ot_t(x)}</dd>' for k, x in _ot_vrows if x) + '</dl>'
+        f'<p class="lk"><a href="{html.escape(_ot_vol["src"])}" target="_blank" rel="nofollow noopener">實行委員會志工招募</a></p></div>'
+        '<h2 id="rule">注意事項</h2><ul>' + ''.join(f'<li>{_ot_t(r["text"])}</li>' for r in OTR['rules']) + '</ul>'
+        + f'<p class="ap">2 月的北海道還看得到哪些燈飾，看<a href="{U("/japan-winter-illumination/")}">冬季點燈 2026～27</a>；'
+        f'想當天來回看雪，看<a href="{U("/japan-snow-day-trip/")}">當天來回看雪</a>。</p>'
+        + '<div id="faq"></div>' + faq_visible(_ot_faq)
+        + ('<details class="more"><summary>官方寫法不一致</summary><ul>'
+           + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_ot_t(c["text"])}</li>' for c in OTR['conflicts']) + '</ul></details>')
+        + ('<details class="more"><summary>還沒確認的</summary><ul>'
+           + ''.join(f'<li>{_ot_t(u)}</li>' for u in OTR['unverified']) + '</ul></details>')
+        + f'<p class="disc">日期、時間與車資以主辦單位與各業者官方公告為準，整理可能有疏漏。查證於 {OTR["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+    )
+    _ot_css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+               '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+               '.apr.ohr{grid-template-columns:minmax(0,1fr) 11em 8em}'
+               '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+               '.mt small{font-weight:400;color:var(--dim);font-size:.8rem}'
+               '@media(max-width:600px){.apr,.apr.ohr{grid-template-columns:repeat(2,minmax(0,1fr))}.apm{grid-column:1/-1}'
+               '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+               '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+    _ot_desc = ((f'小樽雪燈之路 2027（第 29 回）{_ot_d(_ot_e["from"], False)}～{_ot_d(_ot_e["to"], False)}，' if _ot_from else '小樽雪燈之路 2027，')
+                + '點燈時間、運河與手宮線等會場、志工怎麼報名與費用、從札幌與新千歲機場怎麼去、和札幌雪祭排同一趟。')
+    write(_ot_url.strip('/') + '/index.html',
+          head('小樽雪燈之路 2027：日期、點燈時間、會場、志工報名與交通', _ot_desc, _ot_url.strip('/') + '/',
+               '<script type="application/ld+json">' + _ot_ld + '</script>'
+               + ('<script type="application/ld+json">' + _ot_ev + '</script>' if _ot_ev else ''))
+          + topnav() + crumbs([('首頁', '/'), ('札幌', '/sapporo/'), ('小樽雪燈之路 2027', None)])
+          + _ot_css + '<article class="art">' + _ot_body + '</article>' + foot())
+    pages.append((_ot_url, 0.7))
+    print(f'   小樽雪燈之路頁：{"2027 " + _ot_d(_ot_e["from"], False) + "～" + _ot_d(_ot_e["to"], False) if _ot_from else "日期未公布"}、會場 {len(OTR["venues"])}、交通 {len(_ot_acc)}')
+
+
 # ---------- 跨年 2026～27 營業時間：百貨、電車跨夜、銀行 ATM、景點 ----------
 # 資料在 newyear.json（2026-12-02 查，只收業者自己的 2026-27 公告或官網常設規定）。只做營業時間與班次；
 # 倒數、初詣、除夜之鐘、初日出、燈飾歸主線的各地聖誕跨年頁（xmas-ny.json）。#rail 錨點主線那幾頁會連過來，不要改名。
@@ -39774,6 +39940,8 @@ SEARCH_SYN = [
     ['あをによし', 'aoniyoshi', '青丹吉'],
     ['雅洛', '京とれいん', 'kyo-train', '京trains'],
     ['怎麼去', '交通', '怎麼搭', '要多久', 'how to get'],
+    ['小樽', 'otaru'],
+    ['雪燈之路', '雪あかりの路', '雪燈', '雪明之路', 'yukiakari', 'snow light path'],
     ['跨年', '年末年始', '元旦', '新年', '正月', '過年', 'new year', 'newyear'],
     ['通宵', '終夜運転', '跨夜', '末班車延長'],
     ['銀山溫泉', 'ginzan'],
