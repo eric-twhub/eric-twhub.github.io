@@ -21,6 +21,10 @@
   "屋久島": "Yakushima"
  },
  "cells": {
+  "9:00～18:00（屋頂展望台 10:00～16:00）": "9:00–18:00 (rooftop observation deck 10:00–16:00)",
+  "8:51～17:03（上山末班）": "8:51–17:03 (last ride up at 17:03)",
+  "9:00～20:00（週六晚上以官網為準）": "9:00–20:00 (Saturday evenings: check the official site)",
+  "9:00～19:00（週六晚上以官網為準；年末年始以官網為準）": "9:00–19:00 (Saturday evenings and New Year: check the official site)",
   "10:00～17:00（大晦日）": "10:00–17:00 (New Year's Eve)",
   "10:00～20:00（入場到 19:40）": "10:00–20:00 (entry until 19:40)",
   "4:30～17:00（元旦）": "4:30–17:00 (New Year's Day)",
@@ -31,6 +35,7 @@
   "8:51～16:51（上山末班；年末年始以官網為準）": "8:51–16:51 (last ride up at 16:51; New Year: check the official site)",
   "9:00～17:00（屋頂展望台 10:00～16:00）": "9:00–17:00 (rooftop observation deck 10:00–16:00)",
   "9:00～17:00（屋頂展望台不開）": "9:00–17:00 (rooftop observation deck closed)",
+  "9:00～18:00（屋頂展望台不開）": "9:00–18:00 (rooftop observation deck closed)",
   "9:00～19:00（週六晚上以官網為準）": "9:00–19:00 (Saturday evening: check the official site)",
   "9:00～21:00（延長營業）": "9:00–21:00 (extended hours)",
   "9:00～22:00（延長營業）": "9:00–22:00 (extended hours)",

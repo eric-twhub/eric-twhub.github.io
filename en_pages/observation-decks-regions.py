@@ -509,8 +509,9 @@ if 'OBS' in globals() and OBS and '_OBS_CITY' in globals() and '_ob_cell' in glo
         def loc(r):
             F = _EOD_DECK[(r['region'], r['key'])][1]
             c, a = _eod_place(r['city'], F) or '', cx['x'][id(r)].get('area', '')
-            if P.get('show_region'):
-                return ', '.join(z for z in (_eod_place(r['region'], F) or P.get('region_names', {}).get(r['region'], ''), c) if z)
+            if P.get('show_region'):    # 跨區頁（免費、夜景）：地區，城市（城市和地區同名只寫一次，同中文 _ob_table）
+                rg = (P.get('region_names') or {}).get(r['region']) or _eod_place(r['region'], F) or ''
+                return ', '.join(z for z in (rg, c if r['city'] != r['region'] and c != rg else '') if z)
             if multi:
                 return ', '.join(z for z in (c, a if a != c else '') if z)
             return a or c
@@ -716,6 +717,44 @@ if 'OBS' in globals() and OBS and '_OBS_CITY' in globals() and '_ob_cell' in glo
           + '</article>' + js + en_foot(bool(kk)))
         pages.append(('/en' + url, 0.6))
         return True
+
+    # ---- 往後看：日期選單每天往後推一天，新的中文時間字串會陸續進來；先算 400 天，缺翻譯的提早列出來（不寫進頁面） ----
+    _EOD_AHEAD = 400
+
+    def _eod_ahead():
+        last = _ob_days[-1]
+        miss, bad = {}, {}
+        for r in OBS:
+            x, F = _EOD_DECK.get((r['region'], r['key']), (None, None))
+            if not F:
+                continue
+            try:
+                for i in range(_EOD_AHEAD + 1):
+                    d = _ob_today + datetime.timedelta(days=i)
+                    for z in r['cell'](d):
+                        if not z or (F['_file'], z) in miss:
+                            continue
+                        if _eod_tr(z, F, quiet=True) is None:
+                            _eod_tr_cache.pop((z, F['_file']), None)   # 別讓頁面產生時拿到快取而漏列待更新
+                            miss[(F['_file'], z)] = d
+            except Exception as e:
+                bad.setdefault((r['region'], str(e)), []).append(r['key'])
+        for (rg, e), ks in bad.items():
+            _eod_todo(f'往後看：{rg} {len(ks)} 處的時間算不出來（{e}；{"、".join(ks[:5])}…），這幾處沒檢查（多半是別的模組蓋掉了中文段落用的全域變數）')
+        for (f, z), d in sorted(miss.items(), key=lambda kv: kv[1]):
+            if d > last:    # 日期選單內的，頁面產生時本來就會列
+                _eod_todo(f'{os.path.basename(f)} 缺「{z}」的翻譯（{d.isoformat()} 起出現在日期選單）')
+    # 東京的時間函式（_td_cells）用到全域的 _ss、_hc，gen.py 後段和別的英文模組會拿同名變數做別的事；
+    # 往後看的這段時間暫時換回東京段落的值，算完照原樣放回去
+    _eod_keep = {k: globals()[k] for k in ('_ss', '_hc') if k in globals()}
+    try:
+        if isinstance(globals().get('_TDP'), dict):
+            _ss, _hc = _TDP.get('sunshine', _eod_keep.get('_ss')), _TDP.get('hachitama', _eod_keep.get('_hc'))
+        _eod_ahead()
+    except Exception as _eod_x:
+        _eod_todo(f'往後看的檢查失敗（{_eod_x}），略過')
+    finally:
+        globals().update(_eod_keep)
 
     _eod_mine = [l[len('# page:'):].split('|')[0].strip() for l in open(_EOD_SELF, encoding='utf-8') if l.startswith('# page:')]
     for _eod_u in _eod_mine:

@@ -120,10 +120,10 @@ if 'HKR' in globals():
     _ehr_rows = ''
     for _k in range(14):
         _d = _ehr_today + datetime.timedelta(days=_k)
-        _ss = _hkr_sunset(_d)
+        _hkr_ss = _hkr_sunset(_d)
         _h = _hkr_season(_d)
         _lu = int(_h['last_up'][:2]) * 60 + int(_h['last_up'][3:])
-        _go = _ss + 30 + 60
+        _go = _hkr_ss + 30 + 60
         _gotxt = 'after ' + _hkr_hm(_go) if _go <= _lu - 15 else '<small>Busy until the last car</small>'
         _shut = ''
         for _m in (_ehr_mt, _ehr_mn):
@@ -131,7 +131,7 @@ if 'HKR' in globals():
                 _shut = '<br><small>Maintenance shutdown</small>'
         _lastn = '' if _h is _ehr_cur else f'<br><small>Last car up changes to {_h["last_up"]}</small>'
         _ehr_rows += (f'<tr><td><b>{_ehr_d(_d, True)}</b>{"<br><small>Today</small>" if _k == 0 else ""}{_shut}{_lastn}</td>'
-                      f'<td>{_hkr_hm(_ss)} → <b>{_hkr_hm(_ss + 30)}</b></td>'
+                      f'<td>{_hkr_hm(_hkr_ss)} → <b>{_hkr_hm(_hkr_ss + 30)}</b></td>'
                       f'<td>{_gotxt}</td></tr>')
     _ehr_ss0 = _hkr_sunset(_ehr_today)
 
