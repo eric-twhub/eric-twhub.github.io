@@ -32804,7 +32804,7 @@ if os.path.exists('airport-city.json'):
                     + f'<div class="aprs">{rows}</div>')
 
         def _opt_card(o):
-            rows = [('座位', o.get('seat')), ('班次', o.get('freq')),
+            rows = [('座位', o.get('seat')), ('班次', re.sub(r'^照官方(?:時刻表|檢索)數：', '', o.get('freq') or '') or None),
                     ('IC 卡', ((_APC_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else ''))
                      if o.get('ic_ok') or o.get('ic_note') else None),
                     ('哪裡買', o.get('buy')), ('行李', o.get('luggage'))]
@@ -33035,6 +33035,7 @@ if os.path.exists('airport-city.json'):
             ]
         elif code == 'OKA':
             _t5 = re.search(r'每天 (\d+) 班', opts.get('tk05', {}).get('freq') or '')
+            _lma = re.search(r'A 區[^；，]*?每天只有 (\d+) 班', opts.get('limousine', {}).get('freq') or '')
             _yb = re.search(r'每天 (\d+) 班', opts.get('yanbaru_express', {}).get('freq') or '')
             _d1 = next((x for x in a['discounts'] if '1 日乘車券' in x['name']), None)
             _d2 = next((x for x in a['discounts'] if '2 日乘車券' in x['name']), None)
@@ -33068,7 +33069,7 @@ if os.path.exists('airport-city.json'):
                   + '。') if _d1 else '還沒確認。'),
                 ('那霸機場到美國村搭什麼？',
                  f'TK05 北谷直行接駁到北谷 Gateway，{fare("北谷（美國村）", "tk05")}、{mins("北谷（美國村）", "tk05")}'
-                 + (f'，每天 {_t5.group(1)} 班' if _t5 else '') + '；機場利木津巴士 A 區也到北谷 Gateway，但目前每天只有 1 班。'),
+                 + (f'，每天 {_t5.group(1)} 班' if _t5 else '') + (f'；機場利木津巴士 A 區也到北谷 Gateway，但目前每天只有 {_lma.group(1)} 班。' if _lma else '。')),
                 ('計程車有定額嗎？', _apc_t(_tx) if _tx else '還沒確認。'),
             ]
             if _bp:
@@ -33350,7 +33351,7 @@ if os.path.exists('corridors.json'):
             return rows
 
         def _opt_card(o):
-            rows = [('座位', o.get('seat')), ('班次', o.get('freq')),
+            rows = [('座位', o.get('seat')), ('班次', re.sub(r'^照官方(?:時刻表|檢索)數：', '', o.get('freq') or '') or None),
                     ('IC 卡', (_CR_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else '')
                      if o.get('kind') != 'car' else None),
                     ('預約', o.get('reserve')), ('哪裡買', o.get('buy'))]
@@ -33656,19 +33657,32 @@ if os.path.exists('corridors.json'):
         ]
 
     # ---- 東京到輕井澤 ----
+    def _cr_kz_busfare(c):
+        # 千曲線依乘車日三種票價，從 fare_note 抓最低到最高
+        r = c['R']('tokyo-karuizawa', 'seibu_chikuma', 'ikebukuro') or {}
+        m = re.search(r'依乘車日 ([\d,／]+)', r.get('fare_note') or '')
+        if not m:
+            return ''
+        v = sorted(int(x.replace(',', '')) for x in m.group(1).split('／') if x.strip(','))
+        return f'{v[0]:,}～{v[-1]:,} 円（依乘車日不同）' if len(v) > 1 else ''
+
     def _cr_kz_picks(c):
         K = 'tokyo-karuizawa'
         n_wd = re.search(r'平日 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'hokuriku_shinkansen'), ''))
         tw = c['disc'](K, 'TOKYO Wide')
+        _bf = _cr_kz_busfare(c)
+        _sb = re.search(r'每天 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'shibuya_kusatsu_bus'), ''))
+        _twd = re.search(r'連續 (\d+) 天', (tw or {}).get('valid') or '')
         return [
             f'<b>東京站出發</b>：北陸新幹線直達，{c["fare"](K, "hokuriku_shinkansen", "tokyo")}（えきねっと 指定席）、'
             f'{c["mins"](K, "hokuriku_shinkansen", "tokyo")}' + (f'，平日 {n_wd.group(1)} 班' if n_wd else '') + '，不用換車。',
             f'<b>從上野、大宮上車</b>比較便宜：上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、大宮 {c["fare"](K, "hokuriku_shinkansen", "omiya")}。',
-            f'<b>想省錢</b>：池袋、Busta 新宿的高速巴士千曲線 {c["fare"](K, "seibu_chikuma", "ikebukuro")}起（依乘車日不同），'
-            f'池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，要預約；澀谷出發的巴士每天只有 1 班，{c["fare"](K, "shibuya_kusatsu_bus", "shibuya")}。',
+            f'<b>想省錢</b>：池袋、Busta 新宿的高速巴士千曲線 {_bf or c["fare"](K, "seibu_chikuma", "ikebukuro")}，'
+            f'池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，要預約；澀谷出發的巴士'
+            + (f'每天只有 {_sb.group(1)} 班，' if _sb else '') + f'{c["fare"](K, "shibuya_kusatsu_bus", "shibuya")}。',
             f'<b>末班</b>：東京往輕井澤新幹線末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "東京"))} 發；'
             f'輕井澤回東京末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "輕井澤"))} 發。',
-            (f'<b>拿台灣護照</b>：JR TOKYO Wide Pass {tw["price"]:,} 円（連續 3 天），輕井澤在範圍內。' if tw and tw.get('price') else ''),
+            ((f'<b>拿台灣護照</b>：JR TOKYO Wide Pass {tw["price"]:,} 円' + (f'（連續 {_twd.group(1)} 天）' if _twd else '') + '，輕井澤在範圍內。') if tw and tw.get('price') else ''),
         ]
 
     def _cr_kz_faq(c):
@@ -33677,6 +33691,7 @@ if os.path.exists('corridors.json'):
         bs_l = c['FL'](K, 'seibu_chikuma', '輕井澤')
         tw = c['disc'](K, 'TOKYO Wide')
         rt = (c['R'](K, 'hokuriku_shinkansen', 'tokyo') or {}).get('fare')
+        _twd = re.search(r'連續 (\d+) 天', (tw or {}).get('valid') or '')
         q = [
             ('東京到輕井澤新幹線多少錢？',
              f'東京到輕井澤 {c["fare"](K, "hokuriku_shinkansen", "tokyo")}、上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、'
@@ -33691,7 +33706,7 @@ if os.path.exists('corridors.json'):
         ]
         if tw and tw.get('price') and rt:
             q.append(('JR TOKYO Wide Pass 去輕井澤划算嗎？',
-                      f'JR TOKYO Wide Pass {tw["price"]:,} 円，連續 3 天，輕井澤在範圍內；東京到輕井澤新幹線單程 {rt:,} 円，'
+                      f'JR TOKYO Wide Pass {tw["price"]:,} 円' + (f'，連續 {_twd.group(1)} 天' if _twd else '') + f'，輕井澤在範圍內；東京到輕井澤新幹線單程 {rt:,} 円，'
                       f'來回 {rt * 2:,} 円' + ('，一趟來回就超過周遊券的價格。' if rt * 2 > tw['price'] else '。')
                       + '只限持非日本護照的旅客。'))
         return q
@@ -33720,20 +33735,30 @@ if os.path.exists('corridors.json'):
         K = 'tokyo-kamakura'
         fp = c['disc'](K, 'Free Pass')
         nr = c['disc'](K, 'のりおりくん')
+        _opt = {o['key']: o for o in c['C'][K]['options']}
+        _yf = re.search(r'白天大約每 (\d+) 分鐘一班', _opt.get('jr_yokosuka', {}).get('freq') or '')
+        _en = re.search(r'鎌倉～江之島 ([\d,]+) 日圓[^，；]*，約 (\d+) 分鐘', _opt.get('enoden', {}).get('notes') or '')
+        _gn = {}
+        for _f, _nm in (('tokyo', '東京'), ('shinjuku', '新宿'), ('shibuya', '澀谷'), ('shinagawa', '品川')):
+            _r = c['R'](K, 'jr_yokosuka', _f) or c['R'](K, 'jr_shonan_shinjuku', _f) or {}
+            _m = re.search(r'Suica ([\d,]+)／紙本 ([\d,]+)（(\d+ 公里以內)）', _r.get('fare_note') or '')
+            if _m:
+                _gn.setdefault(_m.groups(), []).append(_nm)
         q = [
             ('東京到鎌倉怎麼搭最方便？',
-             f'東京站搭 JR 橫須賀線直達鎌倉，{c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}，白天大約每 15 分鐘一班，'
-             'Suica 直接刷進站。'),
+             f'東京站搭 JR 橫須賀線直達鎌倉，{c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}，'
+             + (f'白天大約每 {_yf.group(1)} 分鐘一班，' if _yf else '') + 'Suica 直接刷進站。'),
             ('新宿到鎌倉要換車嗎？',
              f'搭湘南新宿ライン 開往逗子的班次不用換車，{c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}、{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}；'
              '開往小田原、平塚的班次要在大船換橫須賀線。'),
             ('鎌倉到江之島怎麼去？',
-             f'搭江之電，鎌倉到江之島站約 24 分鐘、260 円。從東京直接去江之島，JR 到鎌倉再轉江之電合計 {c["fare"](K, "enoden", "tokyo", "enoshima_enoden")}；'
+             '搭江之電' + (f'，鎌倉到江之島站約 {_en.group(2)} 分鐘、{_en.group(1)} 円' if _en else '') + f'。從東京直接去江之島，JR 到鎌倉再轉江之電合計 {c["fare"](K, "enoden", "tokyo", "enoshima_enoden")}；'
              f'或 JR 到大船轉湘南單軌到湘南江之島，合計 {c["fare"](K, "shonan_monorail", "tokyo", "shonan_enoshima")}。'),
-            ('鎌倉的綠色車廂要多少？',
-             '橫須賀線、湘南新宿ライン都有綠色車廂（自由席），車資以外另付：東京、新宿、澀谷到鎌倉是 100 公里以內，Suica 1,000 円、紙本 1,260 円；'
-             '品川到鎌倉是 50 公里以內，Suica 750 円、紙本 1,010 円。'),
         ]
+        if _gn:
+            q.append(('鎌倉的綠色車廂要多少？',
+                      '橫須賀線、湘南新宿ライン都有綠色車廂（自由席），車資以外另付：'
+                      + '；'.join(f'{"、".join(n)}到鎌倉是 {k[2]}，Suica {k[0]} 円、紙本 {k[1]} 円' for k, n in _gn.items()) + '。'))
         if fp and fp.get('price'):
             q.append(('江之島・鎌倉 Free Pass 划算嗎？',
                       f'新宿出發 {fp["price"]:,} 円：{_cr_t(fp["valid"])}。小田急新宿到片瀨江之島單程 '
@@ -33813,7 +33838,7 @@ if os.path.exists('corridors.json'):
              h1='東京到輕井澤怎麼去：新幹線還是高速巴士',
              desc=lambda c: (f'東京到輕井澤：北陸新幹線 {c["fare"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}、'
                              f'{c["mins"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}，上野、大宮上車更便宜；'
-                             f'池袋、新宿高速巴士 {c["fare"]("tokyo-karuizawa", "seibu_chikuma", "ikebukuro")}起，首末班與 JR 周遊券。'),
+                             f'池袋、新宿高速巴士 {_cr_kz_busfare(c) or c["fare"]("tokyo-karuizawa", "seibu_chikuma", "ikebukuro")}，首末班與 JR 周遊券。'),
              lede='去輕井澤最快是北陸新幹線，東京站直達不用換車；想省錢可以搭池袋、新宿出發的高速巴士，要預約。'
                   '每個數字都引業者自己的官網或官方時刻表。',
              main_to={'karuizawa'},
