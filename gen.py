@@ -32118,7 +32118,7 @@ def _xny_page(key, R, kind):
     secs = ''
     for c, ic, lab in cats:
         xs = sorted([x for x in items if x['cat'] == c],
-                    key=lambda x: (_xny_state(x)[0] >= 3, _xny_state(x)[0], x.get('from') or '9'))
+                    key=lambda x: (_xny_state(x)[0] >= 3, bool(x.get('far')), _xny_state(x)[0], x.get('from') or '9'))  # far：郊外的排在同組後面
         intro = P.get('cat_intro', {}).get(c, '')
         secs += (f'<h2 id="{c}">{ic} {lab}</h2>'
                  + (f'<p class="ap">{intro}</p>' if intro else '')
