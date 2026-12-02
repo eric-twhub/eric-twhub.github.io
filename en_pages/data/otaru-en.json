@@ -1,0 +1,126 @@
+{
+  "_說明": "otaru.json 的英文對照（/en/sapporo/otaru-snow-light-path/，en_pages/otaru-snow-light-path.py 用）。venues 以中文 ja（日文會場名）、access 以「from|to|mode」、rules 與 unverified 以中文原文、conflicts 以中文 what 對應；volunteer、snowfes 是整段欄位。_of 是翻譯當時 otaru.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "b784f206",
+  "venues": {
+    "運河会場": {
+      "name": "Canal venue",
+      "where": "The walkway along Otaru Canal. In 2025 it ran from Asakusa Bridge to Chuo Bridge, with floating glass-ball candles on the canal; official goods and message candles are sold next to Asakusa Bridge.",
+      "walk": "8 minutes on foot from JR Otaru Station (Otaru City) / about 10 minutes (Otaru Tourism Association)",
+      "hours": "17:00–21:00 (2026)",
+      "note": "Message candles (write a wish on a paper cup, then it's lit and placed in the venue) are ¥100 each; in 2026 they were sold at the Asakusa Bridge plaza. During the event the gas lamps along the canal walkway are lit from 15:00. Still listed as a main venue for 2027."
+    },
+    "手宮線会場": {
+      "name": "Temiya Line venue",
+      "where": "The disused former JNR Temiya Line; in 2025 it ran from in front of the Museum of Literature to Chuo-dori, with the old rails still under the snow.",
+      "walk": "About 15 minutes on foot from JR Otaru Station (the Otaru Tourism Association's figure for the former JNR Temiya Line as a whole)",
+      "hours": "17:00–21:00 (2026)",
+      "note": "The 2026 venue map shows toilets on the first floor of the Otaru City Museum of Literature and Art Museum, which is also where the backstage tour met. Still listed as a main venue for 2027."
+    },
+    "小樽芸術村会場": {
+      "name": "Otaru Art Base venue",
+      "where": "The courtyard of Otaru Art Base (a square surrounded by early 20th-century historic buildings that now house art museums)",
+      "hours": "17:00–21:00 (2026)",
+      "note": "Has a big snow slide and a children's area; the opening ceremony (from 17:00 on February 7, 2026), a cappella singing and YOSAKOI dance are held here. Still listed as a main venue for 2027."
+    },
+    "天狗山会場": {
+      "name": "Mt. Tengu venue",
+      "where": "The top of Mt. Tengu (up by the Tenguyama Ropeway): heart-shaped snow installations with the night view over Otaru",
+      "walk": "Hokkaido Chuo Bus from stop 4 at the Otaru Station bus terminal to the Tenguyama Ropeway station, ¥240 for adults (2026 guide); the ropeway is ¥2,000 return for adults",
+      "hours": "Lit 17:00–19:30, open until 20:00 (2026 guide)",
+      "note": "Cancelled in bad weather; in 2025 it was cancelled on several days. It isn't on the list of main venues announced for 2027."
+    },
+    "おたるポートスクエア": {
+      "name": "Otaru Port Square",
+      "where": "A green space at the base of Pier 3 in Otaru Port (Minatomachi), next to the Otaru Port sightseeing boat terminal building",
+      "note": "Newly listed as a main venue for 2027, with a food event called World Soups and a big snow slide."
+    },
+    "あかりの市民会場": {
+      "name": "Community venues around the city",
+      "where": "Neighbourhood associations, shopping streets, schools, hospitals and others decorate their own spots around Otaru. In 2026 there were more than 20, including shrines, parks, several shopping streets, the Otaru International Information Center, primary and high schools, Otaru Civic Center, Otaru City Hall, Asari Jujigai and Zenibako.",
+      "hours": "Each venue sets its own dates",
+      "note": "Every community venue has different dates (in 2026, for example, Asari Jujigai ran Feb 7 to 11 and Zenibako Feb 14 to 15). Asarigawa Onsen wasn't on the 2026 list."
+    }
+  },
+  "volunteer": {
+    "how": "Sign up through the online form on the official site (there's a Japanese and an English form), then check in at the volunteer desk on the day. In 2026 the desk was in the Otaru Port sightseeing boat terminal building (Minatomachi 4-1). The 2024 notice said you could also sign up on the spot on the day, and join only for the time slots that suit you. Enquiries: the organizing committee office (Tourism Promotion Office, Otaru City Industry and Port Department), yukiakari@city.otaru.lg.jp, 0134-32-4111 ext. 7267.",
+    "overseas": "The organizers' Japanese introduction says many overseas volunteers take part, from Korea, Taiwan and elsewhere; their English page says overseas volunteers come from Korea and China. The 2026 recruitment poster also came in an English version.",
+    "cost": "The recruitment notice mentions no fee, and no help with travel or accommodation. If you work 4 hours or more in a day you get a ¥1,000 meal voucher for designated restaurants in Otaru. Tools (buckets, shovels, lighters) are lent by the organizers.",
+    "period": "2026: sign-up closed on February 5, 2026; volunteer slots ran from February 7 to 14, 13:00–17:00 every day. In 2024 the slots were 2 to 8 hours (including breaks) between about 13:00 and about 21:30.",
+    "conditions": "The organizers state no age or language requirement, only that people from primary school children to seniors take part every year. The work includes making snow lanterns and snow sculptures, lighting and collecting candles, selling message candles, taking photos for visitors, spreading anti-slip sand, collecting candles for reuse, counting visitors and handing out guides."
+  },
+  "access": {
+    "札幌|小樽|JR函館本線 快速エアポート（直通小樽的班次）": {
+      "from": "Sapporo", "to": "Otaru",
+      "mode": "JR Hakodate Line Rapid Airport (trains running through to Otaru)",
+      "note": "Unreserved seats need only the fare; a reserved u-seat costs extra (see where the official sources disagree, below, for the amount). The times are for through trains in the December 2026 timetable."
+    },
+    "札幌|小樽|JR函館本線 普通車": {
+      "from": "Sapporo", "to": "Otaru",
+      "mode": "JR Hakodate Line local train",
+      "note": "December 2026 timetable."
+    },
+    "新千歲機場|小樽|JR 快速エアポート（直通小樽的班次）": {
+      "from": "New Chitose Airport", "to": "Otaru",
+      "mode": "JR Rapid Airport (trains running through to Otaru)",
+      "note": "Through trains need no change at Sapporo; a reserved u-seat costs extra. Some trains need a change at Sapporo or Kita-Hiroshima."
+    },
+    "札幌站前|小樽站前|高速巴士 高速おたる号（北海道中央巴士、JR北海道巴士共同營運）": {
+      "from": "Sapporo Station (bus stop)", "to": "Otaru Station (bus stop)",
+      "mode": "Highway bus Kosoku Otaru (run jointly by Hokkaido Chuo Bus and JR Hokkaido Bus)",
+      "note": "About 60 min via Maruyama, about 63 min via Hokudai; return ticket ¥1,360. No booking needed, pay when you get off, transit IC cards accepted."
+    },
+    "新千歲機場|小樽站前|北海道中央巴士 機場聯絡巴士（小樽線）": {
+      "from": "New Chitose Airport", "to": "Otaru Station (bus stop)",
+      "mode": "Hokkaido Chuo Bus airport bus (Otaru line)",
+      "note": "Direct, no booking needed; in Otaru it also stops at hotels around Otaru Canal and at the Otaru Canal Bus Terminal. Cash, transit IC cards and contactless credit cards accepted."
+    },
+    "JR小樽站|運河會場|步行": {
+      "from": "JR Otaru Station", "to": "Canal venue",
+      "mode": "On foot",
+      "note": "Otaru City says 8 minutes; the Otaru Tourism Association says about 10 minutes."
+    },
+    "小樽站前巴士總站|天狗山纜車站|北海道中央巴士（4號月台）": {
+      "from": "Otaru Station bus terminal", "to": "Tenguyama Ropeway station",
+      "mode": "Hokkaido Chuo Bus (stop 4)",
+      "note": "The fare is as given in the 2026 event guide; the ropeway is ¥2,000 return for adults, about 5 minutes, open until 20:00 in winter."
+    }
+  },
+  "snowfes": "The Odori, Susukino and Tsudome sites all run from Thursday February 4 to Thursday February 11 (a national holiday). The Otaru Snow Light Path runs February 6 to 13, so from February 6 to 11 both events are on at the same time: you can see the Snow Festival in Sapporo during the day and take the JR or a bus to Otaru for the lights in the evening. When it set the dates for the 28th event, the organizing committee explained that it deliberately overlaps with the Sapporo Snow Festival to draw visitors, and avoids the end-of-term exams at Otaru University of Commerce, whose students are the core of the volunteers.",
+  "rules": {
+    "會場配置會依天氣調整。": "The venue layout can change with the weather.",
+    "天狗山會場遇到天氣不好會停辦（2025年開幕當天與期間多日停辦），運河、手宮線、藝術村會場照常。": "The Mt. Tengu venue is cancelled in bad weather (in 2025 it was cancelled on the opening day and on several other days); the Canal, Temiya Line and Otaru Art Base venues go ahead as usual.",
+    "留言蠟燭要在會場販售處購買（1個100日圓），寫好後放在會場雪地上；這是活動的重要收入。": "Message candles are sold at the venue stalls (¥100 each); write yours and it's placed in the snow at the venue. They're an important source of income for the event.",
+    "會場地面結冰容易滑，志工會沿路撒防滑沙，但官方提醒不少遊客沒穿雪靴。": "The ground at the venues is icy and slippery. Volunteers spread anti-slip sand, but the organizers note that many visitors come without snow boots.",
+    "手宮線會場的廁所在市立小樽文學館・美術館一樓（2026年會場地圖）。": "Toilets for the Temiya Line venue are on the first floor of the Otaru City Museum of Literature and Art Museum (2026 venue map).",
+    "北運河旁的運河公園，休息棟與公共廁所冬季關閉（2025～26年冬季是11月1日到隔年4月中旬）。": "At Canal Park beside the North Canal, the rest building and public toilets close in winter (in winter 2025–26, from November 1 to mid-April).",
+    "小樽市規定市內都市公園禁止個人操作無人機（不論有沒有航空法許可）；雪燈之路各會場是否屬於都市公園，官方沒有說明。": "Otaru City bans individuals from flying drones in the city's urban parks (whether or not you have permission under the Civil Aeronautics Act); the organizers don't say whether any of the Snow Light Path venues count as urban parks."
+  },
+  "unverified": {
+    "2027 年的點燈時間：官方寫細節決定後公布。": "The 2027 lighting hours: the organizers say details will be announced once decided.",
+    "2027 年還有沒有天狗山會場：公布的主會場名單沒有列。": "Whether there's a Mt. Tengu venue in 2027: it isn't on the announced list of main venues.",
+    "2027 年的志工招募還沒公告，報名方式、時段、餐券會不會沿用還不確定。": "Volunteer recruitment for 2027 hasn't been announced, so it isn't known whether the sign-up method, time slots and meal vouchers will stay the same.",
+    "志工的年齡、保險、語言條件，官網沒有另外寫明。": "The official site doesn't state age, insurance or language conditions for volunteers.",
+    "三腳架、空拍機的規定，實行委員會與小樽觀光協會都沒有寫。": "Neither the organizing committee nor the Otaru Tourism Association states rules on tripods or drones.",
+    "小樽站走到小樽藝術村、おたるポートスクエア要幾分鐘，官方沒有寫。": "The organizers don't say how many minutes it takes to walk from Otaru Station to Otaru Art Base or Otaru Port Square.",
+    "天狗山巴士 240 円是 2026 年會場導覽冊的寫法，中央巴士官網沒有另外列。": "The ¥240 bus fare to Mt. Tengu is from the 2026 event guide; Chuo Bus's own site doesn't list it separately.",
+    "市民會場有沒有朝里川溫泉：2026 年名單沒有，官方也沒有另外寫。": "Whether Asarigawa Onsen has a community venue: it wasn't on the 2026 list, and the organizers don't say otherwise."
+  },
+  "conflicts": {
+    "JR小樽站步行到小樽運河": {
+      "what": "Walking time from JR Otaru Station to Otaru Canal",
+      "text": "Otaru City says 8 minutes on foot from JR Otaru Station; the Otaru Tourism Association says about 10 minutes."
+    },
+    "快速エアポート 指定席（uシート）費用": {
+      "what": "Reserved u-seat charge on the Rapid Airport",
+      "text": "JR Hokkaido's 2025 fare revision table gives the seat reservation charge as ¥840 (from New Chitose Airport); JR Hokkaido's route search (December 2026 timetable) shows ¥1,000 for a reserved seat, both from Sapporo to Otaru and from New Chitose Airport to Otaru."
+    },
+    "第27回市民會場數量": {
+      "what": "Number of community venues at the 27th event (2025)",
+      "text": "Otaru City's event page says about 20 around the city; the Otaru Tourism Association's outline of the 27th event says about 30 (planned)."
+    },
+    "海外志工的國家": {
+      "what": "Where overseas volunteers come from",
+      "text": "The Japanese introduction page says \"Korea, Taiwan and others\"; the English page says \"Korea and China\"."
+    }
+  }
+}
