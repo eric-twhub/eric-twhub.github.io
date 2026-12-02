@@ -32101,7 +32101,7 @@ def _xny_page(key, R, kind):
               if x.get('status', '2026') in ('2026', 'annual') and x.get('from') and x['cat'] != 'transport'
               and x['from'] <= d <= (x.get('to') or x['from']) and d not in x.get('off', [])]
         if on:
-            rows += f'<tr><td>{lab}</td><td>{html.escape("、".join(on))}</td></tr>'
+            rows += f'<tr><td>{lab}</td><td>{html.escape("、".join(dict.fromkeys(on)))}</td></tr>'  # 同一處有兩項（撞鐘＋初詣）只列一次
     keytab = ('<div class="tw qk qw"><table><thead><tr><th>日子</th><th>有開或有活動的</th></tr></thead><tbody>'
               + rows + '</tbody></table></div>') if rows else ''
     _keynote = '只列官方已公布今年日期、或官網寫每年固定同一天的。只有去年資料、今年還沒公布的不算進來。'
