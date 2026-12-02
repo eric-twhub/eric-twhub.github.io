@@ -1585,6 +1585,7 @@ border:1px solid var(--line)}
 .xl .xw{font-size:.86rem;color:var(--dim);margin-top:2px}
 .xl .fdja{display:block;font-size:.8rem}
 .xl .xt{margin-top:4px;font-size:.94rem;line-height:1.6}
+.xl li.dim{opacity:.55}
 .xo{margin:4px 0 0;font-size:.88rem;color:var(--dim);line-height:1.65}
 .xo a{margin-left:4px}
 .xbadge{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:999px;
@@ -1859,6 +1860,29 @@ def _og_img(path):
     s = _og_slug(path)
     return f'{SITE}{BASE}/og/{s if s in OG_SLUGS else "default"}.png'
 
+_XNY_REG = None
+def _xny_regions():
+    global _XNY_REG
+    if _XNY_REG is None:
+        _XNY_REG = (list(json.load(open('xmas-ny.json', encoding='utf-8'))['regions'].values())
+                    if os.path.exists('xmas-ny.json') else [])
+    return _XNY_REG
+
+def _xny_has(r, kind):
+    return any(x['cat'] in {'xmas': ('illum', 'market', 'xmas'),
+                            'ny': ('countdown', 'joya', 'hatsumode', 'sunrise', 'newyear', 'ticket', 'transport')}[kind]
+               for x in r.get('items', []))
+
+_XNY_NAV = None
+def _xny_nav():
+    # 各地聖誕跨年頁的導覽連結：xmas-ny.json 有 items 的地區才放
+    global _XNY_NAV
+    if _XNY_NAV is None:
+        _d = json.load(open('xmas-ny.json', encoding='utf-8')) if os.path.exists('xmas-ny.json') else {'regions': {}}
+        _XNY_NAV = [p for r in _d['regions'].values() if r.get('items')
+                    for p in r.get('pages', {}).values() if p.get('navt')]
+    return _XNY_NAV
+
 def head(title,desc,path,extra='',wrap_cls=''):
     can=f'{SITE}{BASE}/{path}' if path else f'{SITE}{BASE}/'
     return f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
@@ -1966,6 +1990,7 @@ def topnav(cur=''):
             + link('/kyoto/autumn-leaves/', '🍁 京都賞楓要預約的地方')
             + link('/tokyo/autumn-leaves/', '🍁 東京賞楓要買票的地方')
             + link('/tokyo/christmas-market/', '🎄 東京聖誕市集門票與日期')
+            + ''.join(link('/' + _p['path'], _p['navt']) for _p in _xny_nav())
             + link('/tokyo/observation-decks/', '🌃 東京觀景台開放時間與門票')
             + ''.join(link(f'/{_c}/{_s}-food/', f'🍜 {_n}美食（Tabelog 高分與百名店）') for _s, _c, _n in
                       [(s, F.get('city', 'tokyo'), F.get('name', F['station'] + '站')) for s, F in (json.load(open('station-food.json', encoding='utf-8'))['stations'].items()
@@ -2198,6 +2223,8 @@ _AD_MAP = [
     ('japan-tsurunoyu', 'transport'),
     ('tokyo/autumn-leaves', 'esim'),
     ('tokyo/christmas-market', 'esim'),
+    ('tokyo/christmas', 'esim'), ('tokyo/new-year', 'esim'), ('osaka/christmas', 'esim'), ('osaka/new-year', 'esim'), ('hokkaido/christmas', 'esim'), ('hokkaido/new-year', 'esim'), ('kyoto/christmas', 'esim'), ('kyoto/new-year', 'esim'), ('okinawa/christmas', 'esim'), ('okinawa/new-year', 'esim'), ('fukuoka/christmas', 'esim'), ('fukuoka/new-year', 'esim'), ('nagoya/christmas', 'esim'), ('nagoya/new-year', 'esim'), ('yokohama/christmas', 'esim'), ('yokohama/new-year', 'esim'), ('kobe/christmas', 'esim'), ('kobe/new-year', 'esim'),
+    ('japan-disney-christmas', 'activity'), ('japan-disney-new-year', 'activity'), ('japan-usj-christmas', 'activity'), ('japan-usj-new-year', 'activity'),
     ('tokyo/observation-decks', 'activity2'),
     ('tokyo/observation-decks/tokyo-tower-view', 'activity2'), ('tokyo/observation-decks/fuji-view', 'activity2'),
     ('tokyo/observation-decks/skytree-view', 'activity2'),
@@ -3443,6 +3470,8 @@ _STK_PREFIX = sorted({
     '/japan-free-observation-decks/': '',
     '/japan-night-observation-decks/': '',
     '/hakodate/christmas-fantasy/': 'st/seatree',
+    '/tokyo/christmas/': 'st/lights', '/tokyo/new-year/': 'st/kadomatsu', '/osaka/christmas/': 'st/lights', '/osaka/new-year/': 'st/kadomatsu', '/hokkaido/christmas/': 'st/lights', '/hokkaido/new-year/': 'st/kadomatsu', '/kyoto/christmas/': 'st/lights', '/kyoto/new-year/': 'st/kadomatsu', '/okinawa/christmas/': 'st/lights', '/okinawa/new-year/': 'st/kadomatsu', '/fukuoka/christmas/': 'st/lights', '/fukuoka/new-year/': 'st/kadomatsu', '/nagoya/christmas/': 'st/lights', '/nagoya/new-year/': 'st/kadomatsu', '/yokohama/christmas/': 'st/lights', '/yokohama/new-year/': 'st/kadomatsu', '/kobe/christmas/': 'st/lights', '/kobe/new-year/': 'st/kadomatsu',
+    '/japan-disney-christmas/': 'st/ferris', '/japan-disney-new-year/': 'st/ferris', '/japan-usj-christmas/': 'st/ferris', '/japan-usj-new-year/': 'st/ferris',
     '/hakodate/ropeway/': 'st/ropeway',
     '/yonago/conan-museum/': 'st/conan',
     '/japan-takayama-shirakawago-bus/': 'st/skgbus',
@@ -4124,6 +4153,13 @@ for slug,name,codes,reg,hotelcity in CITIES:
             body += (f'<p class="lede">要去看藏王樹冰？'
                      f'<a href="{U("/japan-zao-juhyo/")}">纜車票價、夜間點燈哪幾天、宮城側雪怪車怎麼訂、從仙台怎麼去</a>'
                      f'（官網原文整理：夜間雪上車 7 天前開賣、山形站回程末班比點燈結束早）。</p>')
+        for _xr in _xny_regions():
+            if _xr['crumbs'][-1][1] == f'/{slug}/':
+                _xp = _xr['pages']
+                body += (f'<p class="lede">聖誕節和跨年去{_xr["name"]}？'
+                         + '、'.join(f'<a href="{U("/" + _xp[k]["path"])}">{t}</a>' for k, t in
+                                    (('xmas', '聖誕燈飾與市集'), ('ny', '跨年、撞鐘、初詣、初日出')) if k in _xp and _xny_has(_xr, k))
+                         + '（各主辦與寺社官網整理，標出今年還沒公布的）。</p>')
         if slug == 'kumamoto' and os.path.exists('kumamoto-ouenwari.json'):
             body += (f'<p class="lede">要住熊本？'
                      f'<a href="{U("/kumamoto/ouenwari/")}">熊本ふっこう応援割：住宿最多折 60%、台灣旅客也能用、在哪裡訂</a>'
@@ -31923,6 +31959,214 @@ if os.path.exists('tokyo-xmas.json'):
       + foot())
     pages.append(('/tokyo/christmas-market/', 0.7))
 
+# ---------- 各地聖誕節與跨年活動匯整（2026-12 起） ----------
+# 資料在 xmas-ny.json：regions 底下每一區（東京、大阪、北海道、京都、沖繩、福岡、名古屋、橫濱、神戶、迪士尼、環球影城）
+# 各出兩頁：聖誕頁（燈飾、市集、聖誕活動）與新年頁（跨年倒數、除夜之鐘、初詣、初日出、新年活動、跨年夜電車）。
+# 2026-12-02 使用者要求聖誕和新年分開成兩頁。每區的 pages.xmas／pages.ny 放各自的網址、標題、前言、FAQ、查不到的。
+# 每一項都引主辦、場地、市區公所或鐵道公司的官方頁面，status 分三態：
+#   2026 = 今年官方已公布；last_year = 只找到去年版（頁面寫「還沒公布」並附去年日期）；
+#   not_held = 官方明確公告今年不辦。查不到的寫進 unverified，不寫成「沒有」。
+# 每天會變的在這裡算（日本時間）：今天有哪些、幾號開始、已結束；12/24、12/25、12/31、1/1 各有哪些。
+_XNY_CATS = [('illum', '🎄', '聖誕燈飾'), ('market', '🎁', '聖誕市集'), ('xmas', '🎅', '聖誕節活動'),
+             ('countdown', '🎆', '跨年倒數'), ('joya', '🔔', '除夜之鐘'), ('hatsumode', '⛩️', '新年參拜（初詣）'),
+             ('sunrise', '🌅', '看新年第一道日出'), ('newyear', '🎍', '新年活動'), ('ticket', '🎫', '門票與入園'),
+             ('transport', '🚃', '跨年夜的電車')]
+XNY = json.load(open('xmas-ny.json', encoding='utf-8')) if os.path.exists('xmas-ny.json') else {'regions': {}}
+_xny_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+_xny_iso = _xny_today.isoformat()
+_xny_wd = '一二三四五六日'
+_XNY_PAGECATS = {'xmas': ('illum', 'market', 'xmas'),
+                  'ny': ('countdown', 'joya', 'hatsumode', 'sunrise', 'newyear', 'ticket', 'transport')}
+
+
+def _xny_md(s, wd=True):
+    d = datetime.date.fromisoformat(s)
+    return f'{d.month}/{d.day}' + (f'（{_xny_wd[d.weekday()]}）' if wd else '')
+
+
+def _xny_span(x, wd=True):
+    f, t = x.get('from'), x.get('to') or x.get('from')
+    if not f:
+        return ''
+    if f == t:
+        return _xny_md(f, wd)
+    return f'{_xny_md(f, wd)}～{_xny_md(t, wd)}'
+
+
+def _xny_state(x):
+    # 回傳 (排序群組, 徽章 HTML)：0 今天有、1 還沒開始、2 沒有日期或每年固定、3 去年資料、4 已結束、5 今年不辦
+    st = x.get('status', '2026')
+    if st == 'not_held':
+        return 5, '<span class="xbadge">今年不辦</span>'
+    if st == 'last_year':
+        return 3, '<span class="xbadge">今年還沒公布</span>'
+    if st == 'annual':
+        # 官網是沒標年份的常設年中行事頁：每年同一天，但今年的細節沒有另外公告
+        return 2, '<span class="xbadge">每年固定</span>'
+    f, t = x.get('from'), x.get('to') or x.get('from')
+    if not f:
+        return 2, ''
+    if f <= _xny_iso <= t and _xny_iso not in x.get('off', []):
+        return 0, '<span class="xbadge on">今天有</span>'
+    if _xny_iso < f:
+        return 1, f'<span class="xbadge">{_xny_md(f, False)} 開始</span>'
+    _n = _xny_next(x)
+    if _n:
+        # 期間內但今天沒辦（只在指定日辦的）
+        return 1, f'<span class="xbadge">下次 {_xny_md(_n, False)}</span>'
+    return 4, '<span class="xbadge">已結束</span>'
+
+
+def _xny_next(x):
+    # 今天以後（不含今天）下一個有辦的日子；沒有就回 None
+    f, t = x.get('from'), x.get('to') or x.get('from')
+    if not f:
+        return None
+    _d = max(_xny_today + datetime.timedelta(days=1), datetime.date.fromisoformat(f))
+    while _d.isoformat() <= t:
+        if _d.isoformat() not in x.get('off', []):
+            return _d.isoformat()
+        _d += datetime.timedelta(days=1)
+    return None
+
+
+def _xny_item(x):
+    g, badge = _xny_state(x)
+    _m = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(x.get('map') or x.get('name_ja') or x['name'])
+    ja = f'<span class="fdja">{html.escape(x["name_ja"])}</span>' if x.get('name_ja') and x['name_ja'] != x['name'] else ''
+    when = _xny_span(x)
+    if x.get('status') == 'last_year' and when:
+        when = f'去年是 {when}'
+    elif x.get('status') == 'annual' and when:
+        when = '每年 ' + _xny_span(x, False)
+    t = []
+    if when or x.get('hours'):
+        t.append(f'<b>{html.escape(when)}</b>' + (f'　{html.escape(x["hours"])}' if x.get('hours') else ''))
+    for k, lab in (('fee', '費用'), ('booking', '預約與購票')):
+        if x.get(k):
+            t.append(f'{lab}：{html.escape(x[k])}')
+    if x.get('note'):
+        t.append(html.escape(x['note']))
+    lk = (f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方</a>' if x.get('src') else '')
+    if x.get('cat') != 'transport' and not x.get('nomap'):
+        lk += f'　<a href="{html.escape(_m)}" target="_blank" rel="nofollow noopener">地圖</a>'
+    _cls = ' class="dim"' if g >= 4 else ''
+    return (f'<li{_cls}><div class="xh"><span class="xn">{html.escape(x["name"])}</span>{badge}</div>'
+            + ja + (f'<div class="xw">{html.escape(x["where"])}</div>' if x.get('where') else '')
+            + ''.join(f'<div class="xt">{s}</div>' for s in t)
+            + (f'<div class="xw">{lk}</div>' if lk else '') + '</li>')
+
+
+def _xny_live(u):
+    # 連到同系列的頁面時，對方那頁要真的會產生（還沒查完的地區不放死連結）
+    for _R in XNY['regions'].values():
+        for _k, _P in _R.get('pages', {}).items():
+            if '/' + _P['path'] == u:
+                return any(x['cat'] in _XNY_PAGECATS[_k] for x in _R.get('items', []))
+    # 同系列的網址格式，但地區還沒寫進資料：還沒有這頁
+    return not (u.endswith(('/christmas/', '/new-year/')) or u.startswith(('/japan-disney-christmas', '/japan-disney-new-year',
+                                                                           '/japan-usj-christmas', '/japan-usj-new-year')))
+
+
+def _xny_page(key, R, kind):
+    P = R['pages'][kind]
+    items = [x for x in R['items'] if x['cat'] in _XNY_PAGECATS[kind]]
+    if not items:
+        return
+    cats = [c for c in _XNY_CATS if any(x['cat'] == c[0] for x in items)]
+    live = [x for x in items if _xny_state(x)[0] == 0 and x['cat'] != 'transport']
+    soon = sorted([x for x in items if _xny_state(x)[0] == 1 and x['cat'] != 'transport'], key=_xny_next)
+    _end = max([x.get('to') or x.get('from') or '' for x in items if x.get('status', '2026') == '2026'] or [''])
+    if live:
+        today_s = f'今天（{_xny_md(_xny_iso)}）有的：' + '、'.join(x.get('short') or x['name'] for x in live) + '。'
+    elif _end and _xny_iso > _end:
+        today_s = f'今年{R["name"]}的' + ('聖誕' if kind == 'xmas' else '新年') + '活動都結束了，明年再見。'
+    else:
+        today_s = f'今天（{_xny_md(_xny_iso)}）還沒有活動開始。'
+    if soon:
+        _s = _xny_next(soon[0])
+        today_s += f'下一個是 {_xny_md(_s, False)} 的' + '、'.join(x.get('short') or x['name'] for x in soon if _xny_next(x) == _s) + '。'
+
+    # 四個重點日期各有哪些（只算今年已公布、有日期的）
+    _yr = int(R.get('year', 2026))
+    keyd = ([(f'{_yr}-12-24', '12/24 平安夜'), (f'{_yr}-12-25', '12/25 聖誕節')] if kind == 'xmas' else
+            [(f'{_yr}-12-31', '12/31 跨年夜'), (f'{_yr + 1}-01-01', '1/1 元旦'),
+             (f'{_yr + 1}-01-02', '1/2'), (f'{_yr + 1}-01-03', '1/3')])
+    _dtitle = '平安夜和聖誕節各有什麼' if kind == 'xmas' else '跨年夜到 1/3 各有什麼'
+    rows = ''
+    for d, lab in keyd:
+        on = [x.get('short') or x['name'] for x in items
+              if x.get('status', '2026') in ('2026', 'annual') and x.get('from') and x['cat'] != 'transport'
+              and x['from'] <= d <= (x.get('to') or x['from']) and d not in x.get('off', [])]
+        if on:
+            rows += f'<tr><td>{lab}</td><td>{html.escape("、".join(on))}</td></tr>'
+    keytab = ('<div class="tw qk"><table><thead><tr><th>日子</th><th>有開或有活動的</th></tr></thead><tbody>'
+              + rows + '</tbody></table></div>') if rows else ''
+    _keynote = '只列官方已公布今年日期、或官網寫每年固定同一天的。只有去年資料、今年還沒公布的不算進來。'
+    if kind == 'xmas':
+        # 聖誕頁：12/24、12/25 幾乎全部都有開，改列「聖誕節後還看得到的」
+        _after = sorted([x for x in items if x.get('status', '2026') == '2026' and (x.get('to') or '') > f'{_yr}-12-26'],
+                        key=lambda x: x['to'], reverse=True)
+        keytab = ('<div class="tw qk" style="max-width:560px"><table><thead><tr><th>聖誕節後還看得到的</th><th>到</th></tr></thead><tbody>'
+                  + ''.join(f'<tr><td>{html.escape(x.get("short") or x["name"])}</td><td>{_xny_md(x["to"], False)}</td></tr>' for x in _after)
+                  + '</tbody></table></div>') if _after else ''
+        _keynote = '其他的到 12/25（或更早）就結束。只列官方已公布今年日期的。'
+        _dtitle = '聖誕節過後還看得到哪些'
+
+    secs = ''
+    for c, ic, lab in cats:
+        xs = sorted([x for x in items if x['cat'] == c],
+                    key=lambda x: (_xny_state(x)[0] >= 3, _xny_state(x)[0], x.get('from') or '9'))
+        intro = P.get('cat_intro', {}).get(c, '')
+        secs += (f'<h2 id="{c}">{ic} {lab}</h2>'
+                 + (f'<p class="ap">{intro}</p>' if intro else '')
+                 + '<ul class="xl">' + ''.join(_xny_item(x) for x in xs) + '</ul>')
+
+    faq = [tuple(f) for f in P.get('faq', [])]
+    ld = '<script type="application/ld+json">' + json.dumps(
+        {'@context': 'https://schema.org', '@type': 'FAQPage',
+         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]},
+        ensure_ascii=False) + '</script>' if faq else ''
+    toc = ('<nav class="atoc"><b>這篇有</b><ol>'
+           + (f'<li><a href="#days">{_dtitle}</a></li>' if keytab else '')
+           + ('<li><a href="#pick">我會這樣排</a></li>' if P.get('picks') else '')
+           + ''.join(f'<li><a href="#{c}">{lab}</a></li>' for c, ic, lab in cats)
+           + ('<li><a href="#faq">常見問題</a></li>' if faq else '') + '</ol></nav>')
+    _sib = R['pages'].get('ny' if kind == 'xmas' else 'xmas')
+    _sib = ([('/' + _sib['path'], _sib['navt'], '跨年倒數、初詣、初日出、跨年夜電車' if kind == 'xmas' else '燈飾、市集、聖誕活動')]
+            if _sib and any(x['cat'] in _XNY_PAGECATS['ny' if kind == 'xmas' else 'xmas'] for x in R['items']) else [])
+    related = ''.join(f'<a class="ct" href="{U(u)}"><b>{html.escape(t)}</b><s>{html.escape(s)}</s></a>'
+                      for u, t, s in _sib + [tuple(r) for r in P.get('related', [])] if _xny_live(u))
+    write(P['path'] + 'index.html',
+      head(P['title'], P['desc'], P['path'], ld)
+      + topnav() + crumbs([('首頁', '/')] + [tuple(c) for c in R['crumbs']] + [(P['crumb'], None)])
+      + '<article class="art">'
+      + f'<h1>{html.escape(P["h1"])}</h1>'
+      + f'<p class="by">更新於 {XNY["checked"] if not R.get("checked") else R["checked"]}・資料來自各主辦、場地與鐵道公司官網</p>'
+      + ''.join(f'<p class="ap">{p}</p>' for p in P.get('intro', []))
+      + f'<p class="sticky">{html.escape(today_s)}</p>'
+      + toc
+      + ((f'<h2 id="days">{_dtitle}</h2>' + keytab
+          + f'<p class="disc">{_keynote}</p>') if keytab else '')
+      + (('<h2 id="pick">我會這樣排</h2><ul class="pick">'
+          + ''.join(f'<li>{p}</li>' for p in P['picks']) + '</ul>') if P.get('picks') else '')
+      + secs
+      + ('<div id="faq"></div>' + faq_visible(faq) if faq else '')
+      + (('<details class="more"><summary>這一篇查不到的</summary><ul>'
+          + ''.join(f'<li>{html.escape(u)}</li>' for u in P['unverified']) + '</ul></details>') if P.get('unverified') else '')
+      + (('<h2>延伸閱讀</h2><div class="cities">' + related + '</div>') if related else '')
+      + f'<p class="disc">日期與時間以各官方頁面為準，天候或人潮可能臨時變更或取消，整理可能有疏漏。'
+        f'查證於 {R.get("checked") or XNY["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + '</article>' + foot())
+    pages.append(('/' + P['path'], 0.7))
+
+
+for _xk, _xr in XNY['regions'].items():
+    for _xkind in ('xmas', 'ny'):
+        if _xr.get('items') and _xkind in _xr.get('pages', {}):
+            _xny_page(_xk, _xr, _xkind)
+
+
 # 觀景台登記表：東京、關西、九州三個區塊各自把每一處登記進來，城市頁與用途頁（在九州區塊後面）從這裡挑。
 OBS = []
 # 觀景台「附近順便去」：資料在 deck-nearby.json（{地區: {段落 id: [{name, ja, how, src, page?}]}}），只收官網或觀光局寫到的鄰近關係。
@@ -38447,6 +38691,11 @@ SEARCH_SYN = [
     ['觀景台', '展望台', '瞭望台', '展望室'],
     ['賞楓', '紅葉', '楓葉', '楓紅', '紅葉狩'],
     ['聖誕', '耶誕', 'christmas', 'xmas', 'クリスマス'],
+    ['跨年', '倒數', '倒数', 'countdown', 'カウントダウン', '年越し', '除夕'],
+    ['初詣', '新年參拜', '新年参拜', '過年參拜', '初詣で'],
+    ['初日出', '新年日出', '元旦日出', '第一道曙光', '初日の出'],
+    ['除夜之鐘', '除夜の鐘', '跨年敲鐘', '撞鐘', '敲鐘'],
+    ['燈飾', '燈光秀', '點燈', 'イルミネーション', 'illumination'],
     ['萬聖節', 'halloween', 'ハロウィン'],
     ['水族館', 'aquarium'],
     ['咖啡廳', '咖啡店', 'cafe', 'カフェ'],
