@@ -32487,7 +32487,7 @@ if os.path.exists('airport-city.json'):
                 f'直通都營淺草線到淺草 {fare("淺草", "keikyu")}、不用換車；到橫濱 {fare("橫濱", "keikyu")}。',
                 f'住<b>新宿、澀谷、池袋</b>：電車是京急到品川轉 JR，到新宿 {fare("新宿", "keikyu")}、{mins("新宿", "keikyu")}；'
                 f'行李多就搭利木津巴士，到新宿站西口 {fare("新宿", "limousine")}、{mins("新宿", "limousine")}，不用換車。',
-                f'住<b>濱松町、東京鐵塔一帶</b>：單軌電車到濱松町 {fare("濱松町", "monorail")}、機場快速 {mins("濱松町", "monorail")}。',
+                f'住<b>濱松町、大門一帶</b>：單軌電車到濱松町 {fare("濱松町", "monorail")}、機場快速 {mins("濱松町", "monorail")}。',
                 f'住<b>東京站、上野</b>：京急到品川轉 JR，到東京站 {fare("東京", "keikyu")}、到上野 {fare("上野", "keikyu")}。',
             ]
             faq = [
@@ -32564,9 +32564,9 @@ if os.path.exists('airport-city.json'):
             + ('<li><a href="#next">接下來會變的</a></li>' if up_next or up_past or a.get('suspended') else '')
             + '<li><a href="#faq">常見問題</a></li></ol></nav>'
             '<h2 id="dest">依目的地比：車資、時間、要不要換車</h2>'
-            '<p class="ap">車資是大人單程；IC 卡比車票便宜一點的，括號裡另寫。時間是官網或時刻表寫的，'
+            '<p class="ap">車資是大人單程；IC 卡比車票便宜一點的，另外用小字寫。時間是官網或時刻表寫的，'
             '「最快」是最快的班次，範圍是不同班次的差距。</p>'
-            + '<p class="lk">' + ''.join(f'<a href="#to-{i}">{html.escape(to)}{"站" if to == "東京" else ""}</a>' for i, to in enumerate(dests)) + '</p>'
+            + '<p class="lk apj">' + ''.join(f'<a href="#to-{i}">{html.escape(to)}{"站" if to == "東京" else ""}</a>' for i, to in enumerate(dests)) + '</p>'
             + ''.join(_dest_sec(i, to) for i, to in enumerate(dests))
             + '<h2 id="opts">每一種方式怎麼搭</h2>'
             f'<p class="ap">{_apc_t(a["terminal_note"])}</p>'
@@ -32603,7 +32603,7 @@ if os.path.exists('airport-city.json'):
               + _apc_css + '<article class="art">' + body + '</article>' + foot())
         pages.append((url, 0.7))
 
-    _apc_css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+    _apc_css = ('<style>.lk.apj{display:flex;flex-wrap:wrap;row-gap:4px}.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
                 '.apr{display:grid;grid-template-columns:minmax(0,1fr) 8.5em 6.5em 4.5em;gap:2px 12px;'
                 'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
                 '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
