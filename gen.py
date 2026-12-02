@@ -1992,6 +1992,8 @@ def topnav(cur=''):
             + link('/japan-asahiyama-zoo/', '🐧 旭山動物園企鵝散步時間')
             + link('/nagoya/nabana-no-sato/', '🌸 名花之里燈海門票')
             + link('/japan-zao-juhyo/', '🌲 藏王樹冰點燈與雪怪車')
+            + link('/japan-winter-illumination/', '✨ 1 月以後還看得到的冬季點燈')
+            + link('/japan-snow-day-trip/', '⛄ 當天來回去哪裡看雪')
             + link('/miyazaki/takachiho-gorge/', '🚣 高千穗峽划船怎麼預約')
             + link('/ishigaki/ferry/', '⛴️ 石垣島離島船票怎麼買')
             + link('/japan-tsurunoyu/', '♨️ 鶴之湯訂房與交通')
@@ -3452,6 +3454,7 @@ _STK_PREFIX = sorted({
     '/japan-asahiyama-zoo/': 'st/penguin', '/japan-shirakawago-lightup/': 'st/gassho',
     '/japan-ginzan-onsen/': 'st/ginzan', '/japan-tsurunoyu/': 'st/rotenburo',
     '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman',
+    '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
     '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -32000,6 +32003,281 @@ if os.path.exists('tokyo-xmas.json'):
       + foot())
     pages.append(('/tokyo/christmas-market/', 0.7))
 
+# ---------- 冬季點燈（1 月以後還在辦的）與當天來回看雪 ----------
+# 資料在 winter.json（2026-12-02 查，每一筆引主辦或場地官網）。點燈頁只收 2027-01-05 以後還在辦的；
+# 12 月就結束的聖誕燈飾歸各地聖誕跨年頁（xmas-ny.json 有的時候才連過去）。結束日過了的項目建置時自動拿掉。
+if os.path.exists('winter.json'):
+    WIN = json.load(open('winter.json', encoding='utf-8'))
+    _wn_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _wn_iso = _wn_today.isoformat()
+
+    def _wn_md(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}'
+
+    def _wn_ymd(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.year}/{d.month}/{d.day}'
+
+    def _wn_rng(a, b):
+        if not a and not b:
+            return ''
+        if a and b and a[:4] == b[:4]:
+            return f'{_wn_ymd(a)}～{_wn_md(b)}'
+        return f'{_wn_ymd(a) if a else "？"}～{_wn_ymd(b) if b else "官網沒寫"}'
+
+    _WN_REG = [('hokkaido', '北海道'), ('tohoku', '東北'), ('kanto', '東京與關東'), ('chubu', '中部（名古屋、靜岡、岐阜）'),
+               ('kansai', '關西'), ('kyushu', '九州')]
+    _wn_lights = [x for x in WIN['lights'] if x['to'] >= _wn_iso]
+    _wn_lights.sort(key=lambda x: (x['from'], x['to']))
+    _wn_n = len(_wn_lights)
+    _wn_now = [x for x in _wn_lights if x['from'] <= _wn_iso]
+    _wn_late = sorted(_wn_lights, key=lambda x: x['to'])[-3:][::-1]
+
+    def _wn_lk(x):
+        out = f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+        if x.get('page'):
+            out += f'<a href="{U(x["page"])}">站上整理</a>'
+        return f'<p class="lk">{out}</p>'
+
+    # 只在指定日點燈的：日期清單用站上既有的資料（藏王 zao.json、白川鄉 shirakawago.json），不另抄一份
+    _wn_days = {}
+    if os.path.exists('zao.json'):
+        _wn_days['/japan-zao-juhyo/'] = json.load(open('zao.json', encoding='utf-8'))['lightup']['dates']
+    if os.path.exists('shirakawago.json'):
+        _wn_days['/japan-shirakawago-lightup/'] = json.load(open('shirakawago.json', encoding='utf-8'))['dates']
+
+    def _wn_card(x):
+        _dd = _wn_days.get(x.get('page') or '')
+        _attr = (f' data-d="{",".join(_dd)}"' if _dd else '') + (f' data-w="{",".join(map(str, x["wd"]))}"' if x.get('wd') else '')
+        rows = [('期間', _wn_rng(x['from'], x['to']))]
+        if x.get('time'):
+            rows.append(('點燈', html.escape(x['time'])))
+        if x.get('closed'):
+            rows.append(('休息', html.escape(x['closed'])))
+        rows.append(('費用', html.escape(x['fee']) if x.get('fee') else '官網沒寫要收費'))
+        if x.get('access'):
+            rows.append(('交通', html.escape(x['access'])))
+        return (f'<div class="memo wnc" data-f="{x["from"]}" data-t="{x["to"]}"{_attr}>'
+                f'<b class="mt">{html.escape(x["name"])} <span class="wnon" hidden>這天有亮</span></b>'
+                f'<p class="wnjp">{html.escape(x["jp"])}・{html.escape(x["city"])}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows) + '</dl>'
+                + (f'<p class="wnn">{html.escape(x["note"])}</p>' if x.get('note') else '')
+                + _wn_lk(x) + '</div>')
+
+    _wn_secs = ''
+    for _k, _lab in _WN_REG:
+        _xs = [x for x in _wn_lights if x['region'] == _k]
+        if _xs:
+            _wn_secs += f'<h2 id="r-{_k}">{_lab}（{len(_xs)} 處）</h2><div class="memos">' + ''.join(_wn_card(x) for x in _xs) + '</div>'
+
+    _wn_pend = [p for p in WIN['pending'] if 'スキー' not in p['jp']]
+    _wn_pend_h = ''.join(
+        f'<li><b>{html.escape(p["name"])}</b>（{html.escape(p["jp"])}，{html.escape(p["city"])}）：{html.escape(p["why"])}'
+        + (f'去年是 {_wn_rng(p["last_year"].get("from"), p["last_year"].get("to"))}（{html.escape(p["last_year"].get("edition", ""))}），'
+           '今年的日期以官網公布為準。' if p.get('last_year') and p['last_year'].get('from') else '')
+        + f' <a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for p in _wn_pend)
+
+    # 12 月就結束的聖誕燈飾：連到各地聖誕跨年頁（那幾頁有在建置才連），否則連既有的聖誕頁
+    _wn_xm = []
+    if os.path.exists('xmas-ny.json'):
+        _wn_xm = [(u, n) for u, n in (('/tokyo/christmas-newyear/', '東京'), ('/osaka/christmas-newyear/', '大阪'),
+                                       ('/kyoto/christmas-newyear/', '京都'), ('/nagoya/christmas-newyear/', '名古屋'),
+                                       ('/hokkaido/christmas-newyear/', '北海道'), ('/fukuoka/christmas-newyear/', '福岡'),
+                                       ('/okinawa/christmas-newyear/', '沖繩'))]
+    _wn_xm_h = ('、'.join(f'<a href="{U(u)}">{n}</a>' for u, n in _wn_xm) if _wn_xm else
+                f'<a href="{U("/japan-seasonal-event/")}">日本聖誕節活動</a>、<a href="{U("/tokyo/christmas-market/")}">東京聖誕市集</a>')
+
+    # 選日期：每張卡有 data-f／data-t，選了日期就標出「這天有亮」並算數量
+    _wn_max = max(x['to'] for x in _wn_lights) if _wn_lights else _wn_iso
+    _wn_pk = ('<div class="tdpk" id="wnpk" hidden><b>你哪天在日本？</b>'
+              '<label class="tdmore">選日期<input type="date" id="wndt"></label>'
+              '<p class="disc" id="wnsum"></p>'
+              '<p class="disc">白川鄉、藏王照官網公布的點燈日，湯西川河川敷只算週五六日；其他是看期間，個別休息日請看各項的「休息」。</p></div>')
+    _wn_js = ('<script>(function(){var pk=document.getElementById("wnpk");if(!pk)return;'
+              'var t=new Date(Date.now()+324e5).toISOString().slice(0,10),inp=document.getElementById("wndt"),'
+              's=document.getElementById("wnsum"),cs=document.querySelectorAll(".wnc");'
+              'function show(k){var n=0,w=new Date(k+"T00:00:00Z").getUTCDay();cs.forEach(function(c){var on=c.getAttribute("data-f")<=k&&k<=c.getAttribute("data-t"),'
+              'dd=c.getAttribute("data-d"),dw=c.getAttribute("data-w");if(on&&dd)on=dd.split(",").indexOf(k)>=0;'
+              'if(on&&dw)on=dw.split(",").indexOf(String(w))>=0;'
+              'c.querySelector(".wnon").hidden=!on;c.classList.toggle("wnoff",!on);if(on)n++;});'
+              'var p=k.split("-");s.textContent=(k===t?"今天（日本時間 ":"")+(+p[1])+"/"+(+p[2])+(k===t?"）":"")+" 期間內的有 "+n+" 處，下面標「這天有亮」的就是。";}'
+              f'inp.min=t;inp.max="{_wn_max}";inp.value=t;inp.onchange=function(){{if(inp.value)show(inp.value)}};'
+              'pk.hidden=false;show(t);})();</script>')
+    _wn_css = ('<style>'
+      '.tdpk{border:2px dashed var(--edge);border-radius:14px;padding:12px 14px;margin:10px 0 14px;background:var(--paper)}'
+      '.tdpk>b{color:var(--ink);font-size:1.02rem;display:block;margin-bottom:6px}'
+      '.tdmore{display:flex;align-items:center;gap:8px;font-size:.9rem;flex-wrap:wrap}'
+      '.tdmore input{font:inherit;font-size:16px;padding:5px 8px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card)}'
+      '.tdpk .disc{margin:8px 0 0}'
+      '.wnjp{margin:-4px 0 8px;font-size:.86rem;color:#8a6d55}'
+      '.wnn{margin:8px 0 0;font-size:.92rem}'
+      '.wnon{display:inline-block;font-size:.78rem;background:#16a34a;color:#fff;border-radius:999px;padding:1px 8px;vertical-align:middle}'
+      '.wnon[hidden]{display:none}.wnc.wnoff{opacity:.55}'
+      '</style>')
+
+    _wn_free = [x for x in _wn_lights if not x.get('fee') or x['fee'].startswith(('街上燈飾免費', '東遊園地'))]
+    _sp = next((x for x in _wn_lights if x['name'].startswith('札幌白色燈樹節')), None)
+    _kb = next((x for x in _wn_lights if x['name'].startswith('神戶光之祭典')), None)
+    _otaru = next((p for p in _wn_pend if p['name'] == '小樽雪燈之路'), None)
+    _wn_faq = [
+        ('聖誕節過後，日本還有燈飾可以看嗎？',
+         f'有。本頁收的 {_wn_n} 處都在 1/5 以後還亮著，例如'
+         + '、'.join(f'{x["name"]}（到 {_wn_md(x["to"])}）' for x in _wn_late)
+         + '。12/25 就收的聖誕燈飾（御堂筋、大阪光之文藝復興、東京迪士尼聖誕等）沒有收在這頁。'),
+        ('哪些燈飾不用買票？',
+         '官網寫明免費、或只有部分區域收費的有：' + '、'.join(x['name'] for x in _wn_free if x.get('fee'))
+         + '。另外，' + '、'.join(x['name'] for x in _wn_free if not x.get('fee'))
+         + ' 的官網沒寫要收費，本頁照實寫「官網沒寫要收費」。白川鄉與藏王的點燈本身不收費，但要處理停車、跟團或付纜車費。'),
+    ]
+    if _sp:
+        _wn_faq.append(('札幌白色燈樹節 12/25 以後還有嗎？',
+                        '大通主會場 12/25 就收，但其他會場還亮著：' + _sp['note'].split('：', 1)[-1]))
+    if _kb:
+        _wn_faq.append(('神戶光之祭典是幾月？要門票嗎？',
+                        f'{_wn_rng(_kb["from"], _kb["to"])}，{_kb["note"].split("。")[0]}。{_kb["fee"]}。'))
+    if _otaru:
+        _wn_faq.append(('小樽雪燈之路 2027 是哪幾天？',
+                        '官網 12/2 還沒公布第 29 回（2027 年）的日期，只有去年第 28 回的貼文，寫 2/14 結束。'
+                        '本頁不拿去年的日期當今年寫，公布後會補上。'))
+    _wn_faq.append(('白川鄉點燈和藏王樹冰點燈是每天嗎？',
+                    '都不是。白川鄉只有 1/11、1/17、1/24、1/31 四個晚上，還要先處理停車或跟團；'
+                    '藏王樹冰點燈只在指定日，1 月多半是週末與三連休。兩個站上都有單獨一頁講怎麼去。'))
+    _wn_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _wn_faq]}, ensure_ascii=False)
+    _wn_conf = ''.join(f'<li>{html.escape(c["item"])}：{html.escape(c["a"])}；{html.escape(c["b"])}。{html.escape(c.get("note", ""))}</li>'
+                       for c in WIN['conflicts'] if c['item'] != '箱館山從大阪過去要多久')
+
+    write('japan-winter-illumination/index.html',
+      head(f'日本冬季點燈 2026～27：1 月、2 月去還看得到的 {_wn_n} 個燈飾（期間、點燈時間、門票）',
+           f'聖誕節過後還在亮的日本燈飾 {_wn_n} 處：丸之內、東京巨蛋城、相模湖、足利花卉公園、名花之里、伊豆高原、'
+           '神戶光之祭典、札幌白色燈樹節、函館、層雲峽冰瀑祭、弘前雪燈籠祭、豪斯登堡、長崎燈會。'
+           '每一處的期間、點燈時間、門票與交通都引官網，選日期就能看那天哪些有亮。',
+           'japan-winter-illumination/',
+           '<script type="application/ld+json">' + _wn_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本冬季點燈', None)])
+      + _wn_css
+      + '<article class="art">'
+      + f'<h1>日本冬季點燈 2026～27：1 月以後去還看得到的 {_wn_n} 個燈飾</h1>'
+      + f'<p class="by">更新於 {WIN["checked"]}・資料來自各主辦與場地官網</p>'
+      + '<p class="ap">很多燈飾 12/25 一過就收，1、2 月去日本的人常常撲空。這一頁只收<mark>1/5 以後還在亮的</mark>，'
+        '期間、點燈時間、要不要買票，每一處都回去翻官網查。</p>'
+      + f'<p class="ap">現在（日本時間 {_wn_md(_wn_iso)}）已經開始的有 {len(_wn_now)} 處；'
+        f'期間最長的是{_wn_late[0]["name"]}，做到 {_wn_ymd(_wn_late[0]["to"])}。</p>'
+      + _wn_pk
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#r-{k}">{lab}</a></li>' for k, lab in _WN_REG if any(x['region'] == k for x in _wn_lights))
+      + '<li><a href="#pending">日期還沒公布的</a></li><li><a href="#faq">常見問題</a></li></ol></nav>'
+      + _wn_secs
+      + '<h2 id="pending">2027 日期還沒公布的</h2>'
+      + '<p class="ap">這幾個每年都有，但官網 12/2 還沒放今年的日期，本頁不拿去年的日期當今年寫。</p>'
+      + f'<ul>{_wn_pend_h}</ul>'
+      + f'<p class="ap">12 月就結束的聖誕燈飾（各大商場的聖誕樹、御堂筋、大阪光之文藝復興等）請看：{_wn_xm_h}。</p>'
+      + f'<p class="ap">想在冬天摸到雪、玩雪橇：<a href="{U("/japan-snow-day-trip/")}">東京、大阪、名古屋當天來回去哪裡看雪</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_wn_faq)
+      + ('<details class="more"><summary>官方寫法不一致的地方</summary><ul>' + _wn_conf + '</ul></details>' if _wn_conf else '')
+      + '<details class="more"><summary>資料來源</summary><ul>'
+      + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
+                f'{html.escape(x.get("src_name") or x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _wn_lights)
+      + '</ul></details>'
+      + f'<p class="disc">期間與時間以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + '</article>' + _wn_js
+      + foot())
+    pages.append(('/japan-winter-illumination/', 0.7))
+
+    # ---- 當天來回看雪 ----
+    _WS_FROM = [('tokyo', '東京出發'), ('osaka', '大阪出發'), ('nagoya', '名古屋出發')]
+    _WS_SNOW = {'artificial': '人造雪（官網寫明）', 'natural': '自然雪', 'both': '自然雪＋人造雪'}
+
+    def _ws_season(x):
+        if x.get('season_text'):
+            return html.escape(x['season_text'])
+        if x.get('season_from') or x.get('season_to'):
+            return _wn_rng(x.get('season_from'), x.get('season_to')) + ('（予定）' if x.get('est') else '')
+        return '不是雪場，沒有營業期間'
+
+    def _ws_card(x):
+        rows = [('怎麼去', html.escape(x['how'])), ('期間', _ws_season(x))]
+        if x.get('season_note'):
+            rows.append(('注意', html.escape(x['season_note'])))
+        if x.get('snow'):
+            rows.append(('雪', _WS_SNOW.get(x['snow'], '')))
+        rows.append(('玩什麼', html.escape(x['what'])))
+        rows.append(('費用', html.escape(x['fee'])))
+        if x.get('rental'):
+            rows.append(('租借', html.escape(x['rental'])))
+        lk = f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+        if x.get('page'):
+            lk += f'<a href="{U(x["page"])}">站上整理</a>'
+        return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b>'
+                f'<p class="wnjp">{html.escape(x["jp"])}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows) + '</dl>'
+                + (f'<p class="wnn">{html.escape(x["note"])}</p>' if x.get('note') else '')
+                + f'<p class="lk">{lk}</p></div>')
+
+    _ws = [x for x in WIN['snow'] if not x.get('season_to') or x['season_to'] >= _wn_iso]
+    _ws_n = len(_ws)
+    _ws_secs = ''
+    for _k, _lab in _WS_FROM:
+        _xs = [x for x in _ws if x['from'] == _k]
+        if _xs:
+            _ws_secs += f'<h2 id="f-{_k}">{_lab}（{len(_xs)} 處）</h2><div class="memos">' + ''.join(_ws_card(x) for x in _xs) + '</div>'
+    _ws_free = [x for x in _ws if '免費' in x['fee'] and '玩雪' in x['fee'] or 'キッズピア免費' in x['fee']]
+    _ws_pend = [p for p in WIN['pending'] if 'スキー' in p['jp']]
+    _ws_faq = [
+        ('從東京出發，最快能摸到雪的地方是哪裡？',
+         '最近的是所澤的狹山滑雪場，室內、人造雪，西武球場前站出剪票口就到，入場大人 1,200 円。'
+         '想看真的雪山，GALA 湯澤是上越新幹線直達，JR 東日本旅遊寫東京站最快 71 分，車站就是雪場。'),
+        ('不會滑雪也能去嗎？',
+         f'本頁 {_ws_n} 處都有不滑雪也能玩的區域（雪橇、玩雪區或看雪景），除了白川鄉，各處官網都寫有雪衣或雪橇可以租。'),
+        ('哪裡可以免費玩雪？',
+         '官網寫玩雪區免費的有：' + '、'.join(x['name'] for x in _ws_free)
+         + '。箱館山只要付纜車往返，White Pia 高鷲的兒童雪地區免費但要自己到得了（官網列了名古屋發的巴士團）。'),
+        ('大阪出發要多久？官網寫的時間能信嗎？',
+         '要小心看。六甲山雪地公園官網寫「大阪市內約 60 分」是開車時間；箱館山同一個官網寫了 80、70、78 分三種，'
+         '78 分看起來只是到近江今津站的電車。本頁只寫官網的搭車路線，不替你加總時間。'),
+        ('雪場的人造雪和真的雪差在哪？',
+         '狹山是室內場，輕井澤王子官網寫雪道靠人工造雪機與降雪機、不怕雪不夠，兩處都不是下雪的山景。'
+         'GALA 湯澤、箱館山、琵琶湖 Valley 在山上，開幕日官網寫要看積雪。'),
+    ]
+    _ws_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _ws_faq]}, ensure_ascii=False)
+    write('japan-snow-day-trip/index.html',
+      head(f'日本哪裡看得到雪？東京、大阪、名古屋當天來回的 {_ws_n} 個玩雪地點（2026～27）',
+           f'不會滑雪也能玩雪：東京出發的 GALA 湯澤、狹山室內雪場、輕井澤王子、富士天、Yeti，大阪出發的六甲山、'
+           '琵琶湖 Valley、箱館山，名古屋出發的 White Pia 高鷲與白川鄉。每一處的營業期間、怎麼搭車、玩雪區費用與雪衣租借都引官網。',
+           'japan-snow-day-trip/',
+           '<script type="application/ld+json">' + _ws_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('當天來回看雪', None)])
+      + _wn_css
+      + '<article class="art">'
+      + f'<h1>東京、大阪、名古屋當天來回去哪裡看雪：{_ws_n} 個不會滑雪也能玩的地方</h1>'
+      + f'<p class="by">更新於 {WIN["checked"]}・資料來自各雪場與觀光官網</p>'
+      + '<p class="ap">住在大城市、只排得出一天，又想讓家人摸到雪，就看這一頁。只收搭大眾運輸當天來回得了、'
+        '有<mark>不滑雪也能玩的玩雪區</mark>的地方；營業期間、玩雪區費用、雪衣租借都照官網寫。</p>'
+      + '<p class="ap">開幕日大多寫「予定」，要看積雪；出發前一天再上官網確認一次。</p>'
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#f-{k}">{lab}</a></li>' for k, lab in _WS_FROM if any(x['from'] == k for x in _ws))
+      + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+      + _ws_secs
+      + (('<h2>還沒公布開放日的</h2><ul>' + ''.join(
+            f'<li><b>{html.escape(p["name"])}</b>（{html.escape(p["city"])}）：{html.escape(p["why"])} '
+            f'<a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for p in _ws_pend) + '</ul>')
+         if _ws_pend else '')
+      + f'<p class="ap">晚上想看燈飾：<a href="{U("/japan-winter-illumination/")}">日本冬季點燈 2026～27</a>（只收 1 月以後還在亮的）。'
+        f'要滑雪的話：<a href="{U("/japan-ski-resort/")}">日本滑雪場怎麼選</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_ws_faq)
+      + '<details class="more"><summary>資料來源</summary><ul>'
+      + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
+                f'{html.escape(x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _ws)
+      + '</ul></details>'
+      + f'<p class="disc">營業期間與票價以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + '</article>'
+      + foot())
+    pages.append(('/japan-snow-day-trip/', 0.7))
+
 # 觀景台登記表：東京、關西、九州三個區塊各自把每一處登記進來，城市頁與用途頁（在九州區塊後面）從這裡挑。
 OBS = []
 # 觀景台「附近順便去」：資料在 deck-nearby.json（{地區: {段落 id: [{name, ja, how, src, page?}]}}），只收官網或觀光局寫到的鄰近關係。
@@ -38406,6 +38684,8 @@ SEARCH_SYN = [
     ['旭山動物園', 'asahiyama'],
     ['藏王', 'zao'],
     ['樹冰', '雪怪'],
+    ['點燈', '燈飾', '燈海', '光雕', 'illumination', 'イルミネーション', 'イルミ', 'light up', 'lightup'],
+    ['看雪', '玩雪', '雪地', '雪橇', '堆雪人', '打雪仗', 'snow'],
     ['銀山溫泉', 'ginzan'],
     ['溫泉', 'onsen'],
     ['鶴之湯', '鶴の湯', 'tsurunoyu'],
