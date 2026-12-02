@@ -1,0 +1,184 @@
+{
+ "checked": "2026-12-02",
+ "name": "層雲峽溫泉冰瀑祭",
+ "name_ja": "層雲峡温泉氷瀑まつり",
+ "name_en": "Sounkyo Ice Fall Festival",
+ "edition": "第 52 屆（2027）",
+ "season": {
+  "start": "2027-01-23",
+  "end": "2027-03-07",
+  "text": "第 52 屆層雲峽溫泉冰瀑祭 2027 年 1 月 23 日（六）到 3 月 7 日（日），會場在上川町層雲峽溫泉的特設會場。",
+  "src": "https://sounkyo.net/hyoubaku/"
+ },
+ "hours": [
+  {
+   "period": "平日",
+   "open": "17:00",
+   "close": "21:30",
+   "last_entry": "21:15",
+   "note": "",
+   "src": "https://sounkyo.net/hyoubaku/"
+  },
+  {
+   "period": "週六、週日、國定假日",
+   "open": "11:00",
+   "close": "21:30",
+   "last_entry": "21:15",
+   "note": "",
+   "src": "https://sounkyo.net/hyoubaku/"
+  }
+ ],
+ "closed_days": {
+  "text": "會期內每天開放，官方沒寫公休日。",
+  "src": "https://sounkyo.net/hyoubaku/"
+ },
+ "fees": [
+  {
+   "who": "協力金（每人）",
+   "price": 1000,
+   "price_text": "1,000 日圓",
+   "note": "兒童是否同價、怎麼收，官方沒寫；2027 年的購票頁還沒開。",
+   "src": "https://sounkyo.net/hyoubaku/"
+  }
+ ],
+ "reservation": {
+  "needed": "no",
+  "text": "協力金制，官方沒有要求預約；官網的購票頁目前寫「Coming soon」。",
+  "src": "https://sounkyo.net/hyoubaku/ticket/"
+ },
+ "highlights": [
+  {
+   "name": "冰瀑會場（點燈）",
+   "name_ja": "氷瀑まつり会場",
+   "en": "Ice Fall Festival grounds",
+   "what": "由冰柱、冰牆與冰屋組成的冰之會場，晚上打上彩色燈光；2027 年海報的主題是「冰與光交織的感動奇幻世界」，畫面上也有煙火。",
+   "hours": "平日 17:00～21:30，週末假日 11:00～21:30",
+   "price": "協力金 1,000 日圓",
+   "src": "https://www.sounkyo.net/common/img/event/event_20261106_162712.jpg"
+  }
+ ],
+ "access": [
+  {
+   "from": "旭川站",
+   "steps": "旭川站前巴士觸控站（駅前バスタッチ）⑧號乘車處搭道北巴士「層雲峽・上川線」直達層雲峽，下車走約 5 分鐘到會場。旭川發往層雲峽每天 7 班：6:55、9:55、10:55、13:25、14:25、16:35、18:25。",
+   "fare": 2140,
+   "fare_note": "旭川到層雲峽 2,140 日圓（單程，大人；兒童 1,070 日圓）。道北巴士官方網路乘車券同價，可用手機買。",
+   "mins": "約 2 小時（6:55 發 8:54 到）",
+   "transfers": 0,
+   "last_back": "直達旭川最晚 17:00 層雲峽發（18:55 到旭川站前）。看完平日晚場：18:55 層雲峽發往上川（19:25 到上川森のテラス巴士觸控站），再轉 JR 20:24 上川發（21:22 到旭川）或 21:04 上川發的大雪號（21:44 到旭川）。",
+   "src": [
+    "https://sounkyo.net/common/img/content/content_20260630_164326.jpg",
+    "https://dohokubus.tourbooking-japan.com/A/ja-JP/product-list?tagIds=270",
+    "https://sounkyo.net/hyoubaku/access/",
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E4%B8%8A%E5%B7%9D&arv_node=%E6%97%AD%E5%B7%9D&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=19&minute=25&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal"
+   ]
+  },
+  {
+   "from": "上川站",
+   "steps": "JR 上川站前的道北巴士「上川森のテラス 巴士觸控站」搭往層雲峽的巴士，在「層雲峽溫泉」下車走約 5 分鐘到會場。上川發往層雲峽每天 10 班：8:24、9:30、10:50、11:24、12:24、14:00、14:54、15:54、18:04、19:54（其中 9:30、10:50、14:00 從上川始發，其他是旭川發的車）。",
+   "fare": 890,
+   "fare_note": "上川到層雲峽 890 日圓（單程，大人；兒童 450 日圓）。",
+   "mins": "約 30 分鐘",
+   "transfers": 0,
+   "last_back": "18:55 層雲峽發（19:25 到上川森のテラス巴士觸控站）。",
+   "src": [
+    "https://sounkyo.net/common/img/content/content_20260630_164326.jpg",
+    "https://dohokubus.tourbooking-japan.com/A/ja-JP/product-list?tagIds=270",
+    "https://sounkyo.net/hyoubaku/access/"
+   ]
+  },
+  {
+   "from": "札幌",
+   "steps": "札幌站搭 JR 特急 Lilac 或 Kamui 到旭川（約 1 小時 25 分），旭川站前轉道北巴士到層雲峽（約 2 小時）。也可以在旭川轉 JR 到上川站，再搭巴士約 30 分鐘。JR 北海道的特急全車指定席。",
+   "fare": 7580,
+   "fare_note": "JR 札幌到旭川車資 3,080 日圓＋特急指定席 2,360 日圓＋道北巴士旭川到層雲峽 2,140 日圓＝7,580 日圓（單程，大人）。",
+   "mins": "約 3 小時 30 分起（不含轉車等候）",
+   "transfers": 1,
+   "last_back": "當天回札幌：18:55 層雲峽發巴士到上川（19:25 到），轉 21:04 上川發的大雪號到旭川（21:44 到），再轉 22:00 旭川發的特急 Lilac 46 號，23:25 到札幌。這條回程 JR 上川到札幌 4,400 日圓＋特急指定席 2,360 日圓，加巴士 890 日圓，共 7,650 日圓。以上為 2027/2/10 的時刻。",
+   "src": [
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E6%97%AD%E5%B7%9D&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=8&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E4%B8%8A%E5%B7%9D&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=19&minute=25&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://sounkyo.net/common/img/content/content_20260630_164326.jpg"
+   ]
+  },
+  {
+   "from": "開車",
+   "steps": "旭川紋別自動車道上川層雲峽交流道下，走國道 39 號約 25 公里、30 分鐘；會場有免費停車場。",
+   "fare": null,
+   "fare_note": "",
+   "mins": "交流道起約 30 分鐘",
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "https://sounkyo.net/hyoubaku/access/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "name": "北海道鐵路周遊券",
+   "en": "Hokkaido Rail Pass",
+   "price": 22000,
+   "price_text": "連續 5 日：預購 22,000 日圓、車站購買 23,000 日圓；連續 7 日 28,000／29,000 日圓；連續 10 日 37,000／38,000 日圓（兒童 6～11 歲半價）",
+   "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本（在留卡、護照影本不受理）。",
+   "covers": "JR 北海道全線（北海道新幹線除外），可坐札幌到旭川、上川；道北巴士到層雲峽不在範圍內，要另外付車資。",
+   "where": "日本境外旅行社的兌換券、JR-EAST Train Reservation，或北海道指定車站",
+   "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+  },
+  {
+   "name": "札幌－富良野區域鐵路周遊券",
+   "en": "Sapporo-Furano Area Pass",
+   "price": 11000,
+   "price_text": "預購 11,000 日圓、車站購買 12,000 日圓（兒童 6～11 歲 5,500／6,000 日圓），連續 4 天",
+   "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本。",
+   "covers": "新千歲機場、札幌、小樽、富良野、美瑛、旭川之間的 JR，可坐札幌到旭川的特急；不能搭巴士，道北巴士要另外付。",
+   "where": "日本境外旅行社的兌換券、JR-EAST Train Reservation，或北海道指定車站",
+   "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+  }
+ ],
+ "rules": [],
+ "winter_tips": [
+  {
+   "text": "會場非常冷，要穿保暖衣物和有止滑的鞋子；會場休息處有賣手套和止滑鞋套。",
+   "src": "https://sounkyo.net/hyoubaku/"
+  },
+  {
+   "text": "平日 17:00 才開場，直達旭川的末班巴士 17:00 就從層雲峽發車；平日晚上看完只能搭 18:55 往上川的巴士再轉 JR，或住在層雲峽溫泉。",
+   "src": "https://sounkyo.net/common/img/content/content_20260630_164326.jpg"
+  }
+ ],
+ "history": [
+  {
+   "season": "第 51 屆（2026）",
+   "text": "2026/1/24～3/8。",
+   "src": "https://www.sounkyo.net/common/img/event/event_20251113_161917.jpg"
+  }
+ ],
+ "unverified": [
+  "2027 年的會場地圖、冰雕與看點、煙火日期官方還沒公布（地圖頁、冬季活動頁、購票頁都寫 Coming soon）。",
+  "協力金 1,000 日圓是否兒童同價、小孩幾歲免費，官方沒寫。",
+  "道北巴士時刻表是 2026/7/1 改點版，官方沒寫冬季是否變動；搭車前再確認。",
+  "會場有沒有現場規定（例如禁止空拍機、腳架），官方沒寫。"
+ ],
+ "conflicts": [
+  {
+   "what": "會場電話受理期間",
+   "text": "首頁上方寫冰瀑祭會場電話受理 1/24～3/8，頁尾寫 1/23～3/7；1/24～3/8 是上一屆（2026）的會期。會期照 2027 海報與首頁的 1/23～3/7。",
+   "src": "https://sounkyo.net/hyoubaku/"
+  }
+ ],
+ "upcoming": [
+  {
+   "what": "第 52 屆冰瀑祭開幕",
+   "date": "2027-01-23",
+   "kind": "on",
+   "src": "https://sounkyo.net/hyoubaku/"
+  },
+  {
+   "what": "第 52 屆冰瀑祭最後一天",
+   "date": "2027-03-07",
+   "kind": "until",
+   "src": "https://sounkyo.net/hyoubaku/"
+  }
+ ]
+}
