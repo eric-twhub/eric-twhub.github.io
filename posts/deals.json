@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,934（9 天有紀錄），這張低 48%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,816（9 天有紀錄），這張低 46%"
   ],
   "med": 10683,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 12
   },
   "mbase": {
-   "avg": 4934,
+   "avg": 4816,
    "days": 9,
    "month": 12
   },
@@ -48,19 +48,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,177（30 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,192（30 天有紀錄），這張低 59%"
   ],
   "med": 8942,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 3879,
+   "lo": 4334,
    "hi": 9367,
    "days": 42
   },
   "mbase": {
-   "avg": 8177,
+   "avg": 8192,
    "days": 30,
    "month": 12
   },
@@ -247,7 +247,7 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,304（29 天有紀錄），這張低 14%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,309（30 天有紀錄），這張低 14%"
   ],
   "med": 14405,
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9752&marker=775639",
@@ -256,15 +256,15 @@
   "usual": {
    "lo": 10178,
    "hi": 12559,
-   "days": 40
+   "days": 41
   },
   "mbase": {
-   "avg": 11304,
-   "days": 29,
+   "avg": 11309,
+   "days": 30,
    "month": 12
   },
   "rank": 2,
-  "n": 221
+  "n": 223
  },
  {
   "slug": "2026-12-02-transfer-tokyo-sendai",
