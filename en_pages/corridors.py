@@ -1,0 +1,893 @@
+# page: /tokyo/tokyo-to-kawaguchiko/ | Tokyo to Kawaguchiko: Fuji Excursion or highway bus | Trains and getting around
+# page: /tokyo/tokyo-to-nikko/ | Tokyo to Nikko: SPACIA X, Kegon or JR | Trains and getting around
+# page: /osaka/osaka-to-kyoto/ | Osaka to Kyoto: JR, Hankyu, Keihan or Shinkansen | Trains and getting around
+# page: /osaka/kyoto-osaka-to-nara/ | Kyoto and Osaka to Nara: Kintetsu or JR | Trains and getting around
+# 城市之間怎麼去四頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
+# 結論句與 FAQ 裡的數字也當場拿（算法照 gen.py「城市之間怎麼去」區段的 _cr_page）；中文頁結論句寫死的數字
+# （巴士每天幾班、網路價、特急券差價、到站時間等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
+# 顯示的文字在 en_pages/data/corridors-en.json：corridors 底下 options 以 key、routes 以「from|opt|dest_station_en」、
+# discounts 以中文 name；首末班站名、時間補充、首末班補充、unverified、upcoming 以中文原文、conflicts 以中文 what 對應。
+# 少一項就印「英文版待更新」、那一項英文頁先不放（不會印出中文）。
+# corridors-en.json 的 _of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊：中文改了建置會印「英文版待更新」，
+# 對照改完英文後把 _of 換成建置印出的新雜湊。中文頁寫死在 gen.py 的結論句、FAQ 照意思寫在這個檔，改中文那段要記得一起改。
+# 英文頁拿掉的：「拿台灣護照」的說法（改照 who 原文寫資格）、城市麵包屑、中文站的河口湖住宿連結；只寫 ¥，沒有 Klook／平台商品。
+# 全部全域變數用 _ecr_ 開頭，json 一律重新從檔案讀（不靠中文區段留下的 CRD 與 _cr_ 函式）。
+if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-en.json'):
+    _ecr_D = json.load(open('corridors.json', encoding='utf-8'))
+    _ecr_E = json.load(open('en_pages/data/corridors-en.json', encoding='utf-8'))
+    _ecr_src = {k: v for k, v in _ecr_D.items() if not k.startswith('_') and k != 'checked'}
+    _ecr_h = hashlib.sha1(json.dumps(_ecr_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
+    if _ecr_h != _ecr_E.get('_of'):
+        _en_todo.append(f'城市之間：corridors.json 改過（新雜湊 {_ecr_h}），對照 en_pages/data/corridors-en.json 更新英文後改 _of')
+
+    _ecr_es = html.escape
+    _ecr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _ecr_chk = _ecr_D['checked']
+    _ecr_chk_txt = f'{_EN_MON[int(_ecr_chk[5:7]) - 1]} {int(_ecr_chk[8:10])}, {_ecr_chk[:4]}'
+    _ECR = {c['id']: c for c in _ecr_D['corridors']}
+    _ECR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗'}
+    _ECR_IC = {'yes': 'Yes', 'no': 'No', 'partial': 'Partly', 'unknown': 'Not stated by the operator'}
+    _ecr_cjk = re.compile(r'[぀-ヿ㐀-鿿！-～]')
+
+    def _ecr_tr(d, key, what):
+        t = (d or {}).get(key)
+        if not t:
+            _en_todo.append(f'城市之間：{what}「{key}」沒有英文，英文頁先不放')
+        return t
+
+    def _ecr_yen(n):
+        return f'¥{n:,}'
+
+    def _ecr_hm(t):
+        return re.sub(r'^0(\d):', r'\1:', t) if t else t
+
+    def _ecr_re(pat, s, g=1):
+        m = re.search(pat, s or '')
+        return m.group(g) if m else None
+
+    def _ecr_n(pat, s):
+        # 抓數字（去掉千分位），抓不到回 None
+        v = _ecr_re(pat, s)
+        return int(v.replace(',', '')) if v else None
+
+    def _ecr_min(r):
+        n = re.search(r'\d+', str(r.get('mins') or ''))
+        return int(n.group()) if n else None
+
+    def _ecr_mins(r):
+        # 算法同中文頁 _cr_mins：約、最短／最快、範圍
+        m = r.get('mins')
+        if m is None:
+            return 'not yet confirmed'
+        k = r.get('mins_kind') or ''
+        s = str(m).replace('約 ', '約').replace('～', '–')
+        if s.startswith('約'):
+            return f'about {s[1:]} min'
+        if '最短' in k or '最快' in k:
+            return f'fastest {s} min'
+        if k.startswith('官方寫約'):
+            return f'about {s} min'
+        return f'{s} min'
+
+    def _ecr_mk(r):
+        # mins_kind 括號裡的補充，日期、時段拿掉；同中文頁 _cr_mk
+        m = re.search(r'（(.*)）', r.get('mins_kind') or '')
+        if not m:
+            return ''
+        s = re.sub(r'\d{4}-\d{2}-\d{2}( \d+ 時台)?[，、；]?', '', m.group(1)).strip('，、； ')
+        return (_ecr_tr(_ecr_E['mk'], s, '時間補充') or '') if s else ''
+
+    def _ecr_fare(r):
+        return _ecr_yen(r['fare']) if r and r.get('fare') is not None else 'not yet confirmed'
+
+    def _ecr_ud(d):
+        return f'{_EN_MON[int(d[5:7]) - 1]} {int(d[8:])}, {d[:4]}'
+
+    def _ecr_add(t, m):
+        # 「9:34」加 m 分鐘
+        if not t or m is None:
+            return None
+        h, mm = map(int, t.split(':'))
+        x = h * 60 + mm + m
+        return f'{x // 60 % 24}:{x % 60:02d}'
+
+    def _ecr_cap(s):
+        return s[:1].upper() + s[1:]
+
+    def _ecr_page(P):
+        zu = P['url']
+        cs = [_ECR[i] for i in P['corridors']]
+        CE = _ecr_E['corridors']
+        opts, ocid = {}, {}
+        for c in cs:
+            for o in c['options']:
+                if o['key'] not in opts:
+                    opts[o['key']] = o
+                    ocid[o['key']] = c['id']
+
+        def OT(k):
+            return (CE.get(ocid.get(k), {}).get('options') or {}).get(k) or {}
+
+        for k in opts:
+            _ecr_tr(CE.get(ocid[k], {}).get('options'), k, f'{ocid[k]} 交通方式')
+
+        def oname(k):
+            return OT(k).get('name') or opts.get(k, {}).get('en') or k
+
+        def oshort(k):
+            return OT(k).get('short') or oname(k)
+
+        def R(cid, opt, frm=None, to=None):
+            return next((r for r in _ECR[cid]['routes'] if r['opt'] == opt and (frm is None or r['from'] == frm)
+                         and (to is None or r['to'] == to)), None)
+
+        def fare(cid, opt, frm=None, to=None):
+            return _ecr_fare(R(cid, opt, frm, to))
+
+        def mins(cid, opt, frm=None, to=None):
+            r = R(cid, opt, frm, to)
+            return _ecr_mins(r) if r else 'not yet confirmed'
+
+        def FL(cid, opt, frm_kw, day='平日'):
+            return next((x for x in _ECR[cid]['first_last'] if x['opt'] == opt and frm_kw in x['from_station']
+                         and x['day'] in (day, '每天')), None)
+
+        def disc(cid, kw):
+            return next((x for x in _ECR[cid]['discounts'] if kw in x['name']), None)
+
+        def O(cid, k):
+            return next((o for o in _ECR[cid]['options'] if o['key'] == k), {})
+
+        def RT(cid, r):
+            return (CE.get(cid, {}).get('routes') or {}).get(f'{r["from"]}|{r["opt"]}|{r["dest_station_en"]}')
+
+        def dest(cid, r):
+            return (RT(cid, r) or {}).get('to') or r.get('dest_station_en') or ''
+
+        ctx = dict(R=R, fare=fare, mins=mins, FL=FL, disc=disc, O=O, oname=oname, oshort=oshort)
+
+        def _grp(i, label, cid, keys):
+            rs = [r for r in _ECR[cid]['routes'] if r['from'] in keys]
+            if not rs:
+                return ''
+            # 最便宜、最快只在主要目的地之間比，而且要有兩種以上的方式；同中文頁
+            main = [r for r in rs if not P.get('main_to') or r['to'] in P['main_to']]
+            priced = [r for r in main if r.get('fare') is not None]
+            timed = [r for r in main if _ecr_min(r) is not None]
+            sm = []
+            ch = min(priced, key=lambda r: r['fare']) if len({r['opt'] for r in priced}) > 1 else None
+            fa = min(timed, key=_ecr_min) if len({r['opt'] for r in timed}) > 1 else None
+            bus_note = ('; bus times are timetable times and traffic can make them longer'
+                        if fa and opts.get(fa['opt'], {}).get('kind') == 'bus' else '')
+            if ch and fa and ch is fa:
+                sm.append(f'Cheapest and fastest: {_ecr_es(oshort(ch["opt"]))} ({_ecr_yen(ch["fare"])}, {_ecr_mins(ch)}{bus_note})')
+            else:
+                if ch:
+                    sm.append(f'Cheapest: {_ecr_es(oshort(ch["opt"]))} ({_ecr_yen(ch["fare"])}, to {_ecr_es(dest(cid, ch))})')
+                if fa:
+                    sm.append(f'Fastest: {_ecr_es(oshort(fa["opt"]))} ({_ecr_mins(fa)}, to {_ecr_es(dest(cid, fa))}{bus_note})')
+            rows = ''
+            for r in sorted(rs, key=lambda r: (r.get('fare') is None, r.get('fare') or 0)):
+                o = opts.get(r['opt'], {})
+                t = _ecr_tr(CE.get(cid, {}).get('routes'), f'{r["from"]}|{r["opt"]}|{r["dest_station_en"]}', f'{cid} 路線') or {}
+                sub = _ecr_es(t.get('from') or r.get('from_station_en') or '') + ' → ' + _ecr_es(t.get('to') or r.get('dest_station_en') or '')
+                fn = r.get('fare_note') or ''
+                if fn in ('只需車資', '只付運賃，不用特急券'):
+                    fn = 'No limited express ticket needed'
+                elif fn == '同上':
+                    fn = ''
+                elif fn:
+                    if not t.get('fn'):
+                        _en_todo.append(f'城市之間：{cid} 路線「{r["from"]}|{r["opt"]}|{r["dest_station_en"]}」的 fare_note 沒有英文')
+                    fn = t.get('fn') or ''
+                tn = r.get('transfer_note') or ''
+                if tn and tn != '不用換車':
+                    if not t.get('tn'):
+                        _en_todo.append(f'城市之間：{cid} 路線「{r["from"]}|{r["opt"]}|{r["dest_station_en"]}」的 transfer_note 沒有英文')
+                    tn = t.get('tn') or ''
+                else:
+                    tn = ''
+                ic = (f'<small>IC {_ecr_yen(r["fare_ic"])}</small>'
+                      if r.get('fare') and r.get('fare_ic') and r['fare_ic'] != r['fare'] else '')
+                tr = r.get('transfers')
+                trs = 'Not yet confirmed' if tr is None else ('Direct' if not tr else f'{tr} change' + ('s' if tr > 1 else ''))
+                mk = _ecr_mk(r)
+                fa_ = f'<b>{_ecr_yen(r["fare"])}</b>' if r.get('fare') is not None else 'Not yet confirmed'
+                rows += (f'<div class="apr"><div class="apm">{_ECR_ICON.get(o.get("kind"), "")} <b>{_ecr_es(oname(r["opt"]))}</b>'
+                         f'<small>{sub}</small>' + (f'<small>{_ecr_es(fn)}</small>' if fn else '') + '</div>'
+                         f'<div class="apv" data-l="Fare">{fa_}{ic}</div>'
+                         f'<div class="apv" data-l="Time">{_ecr_cap(_ecr_mins(r))}' + (f'<small>{_ecr_es(mk)}</small>' if mk else '') + '</div>'
+                         f'<div class="apv" data-l="Changes">{trs}' + (f'<small>{_ecr_es(tn)}</small>' if tn else '') + '</div></div>')
+            return (f'<h3 id="g-{i}">{_ecr_es(label)}</h3>'
+                    + (f'<p class="apsm">{"; ".join(sm)}</p>' if sm else '')
+                    + f'<div class="aprs">{rows}</div>')
+
+        def st(s):
+            return _ecr_tr(_ecr_E['stations'], s, '首末班站名') or ''
+
+        def fln(s):
+            return _ecr_tr(_ecr_E['fl_notes'], s, '首末班補充') or ''
+
+        def _fl_sec(c):
+            byk = {}
+            for x in c['first_last']:
+                byk.setdefault((x['opt'], x['from_station'], x['to_station']), []).append(x)
+            rows = ''
+            for (opt, f, t), xs in byk.items():
+                wd = next((x for x in xs if x['day'] in ('平日', '每天')), None)
+                we = next((x for x in xs if x['day'] == '土休日'), None)
+
+                def cell(x):
+                    if not x:
+                        return 'Not listed'
+                    a, b = _ecr_hm(x.get('first')), _ecr_hm(x.get('last'))
+                    if a and b and a == b:
+                        return a
+                    return f'First {a or "not yet confirmed"}<br>Last {b or "not yet confirmed"}'
+                same = wd and we and cell(wd) == cell(we)
+                nw = (wd or {}).get('last_note') or ''
+                ne = (we or {}).get('last_note') or ''
+                if nw and ne and nw != ne and wd['day'] != '每天':
+                    notes = [x for x in (('Weekdays: ' + fln(nw)) if fln(nw) else '',
+                                         ('Weekends and holidays: ' + fln(ne)) if fln(ne) else '') if x]
+                else:
+                    notes = [fln(n) for n in (nw or ne,) if n and fln(n)]
+                o = opts.get(opt, {})
+                every = wd and wd['day'] == '每天'
+                rows += (f'<div class="apr flr"><div class="apm">{_ECR_ICON.get(o.get("kind"), "")} <b>{_ecr_es(oname(opt))}</b>'
+                         f'<small>{_ecr_es(st(f))} → {_ecr_es(st(t))}</small>'
+                         + ''.join(f'<small>{_ecr_es(n)}</small>' for n in notes) + '</div>'
+                         + (f'<div class="apv fl2" data-l="{"Every day" if every else "Weekdays, weekends and holidays"}">{cell(wd)}</div>'
+                            if same or every else
+                            f'<div class="apv" data-l="Weekdays">{cell(wd)}</div><div class="apv" data-l="Weekends and holidays">{cell(we)}</div>')
+                         + '</div>')
+            return rows
+
+        def _opt_card(o):
+            t = OT(o['key'])
+            rows = []
+            for lab, f in (('Seats', 'seat'), ('Frequency', 'freq'), ('IC cards', None), ('Booking', 'reserve'), ('Where to buy', 'buy')):
+                if f is None:
+                    if o.get('kind') == 'car':
+                        continue
+                    if o.get('ic_note') and not t.get('ic_note'):
+                        _en_todo.append(f'城市之間：{o["key"]} 的 ic_note 沒有英文')
+                    rows.append((lab, (_ECR_IC.get(o.get('ic_ok')) or 'Not stated by the operator')
+                                 + (': ' + t['ic_note'] if o.get('ic_note') and t.get('ic_note') else '')))
+                elif o.get(f):
+                    if t.get(f):
+                        rows.append((lab, t[f]))
+                    else:
+                        _en_todo.append(f'城市之間：{o["key"]} 的 {f} 沒有英文')
+            if o.get('notes') and not t.get('notes'):
+                _en_todo.append(f'城市之間：{o["key"]} 的 notes 沒有英文')
+            return (f'<div class="memo"><b class="mt">{_ECR_ICON.get(o.get("kind"), "")} {_ecr_es(oname(o["key"]))}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_ecr_es(v)}</dd>' for k, v in rows)
+                    + '</dl>' + (f'<p class="wnn">{_ecr_es(t["notes"])}</p>' if o.get('notes') and t.get('notes') else '')
+                    + (f'<p class="lk"><a href="{_ecr_es(o["src"])}" target="_blank" rel="nofollow noopener">Official site</a></p>' if o.get('src') else '')
+                    + '</div>')
+
+        def _disc_card(cid, x):
+            t = _ecr_tr(CE.get(cid, {}).get('discounts'), x['name'], f'{cid} 優惠票')
+            if not t:
+                return ''
+            if x.get('price_text'):
+                price = t.get('price_text') or ''
+                if not price:
+                    _en_todo.append(f'城市之間：優惠票「{x["name"]}」的 price_text 沒有英文')
+            elif x.get('price'):
+                price = _ecr_yen(x['price'])
+            else:
+                price = 'Not stated by the operator'
+            for f in ('who', 'valid', 'where', 'note'):
+                if x.get(f) and not t.get(f):
+                    _en_todo.append(f'城市之間：優惠票「{x["name"]}」的 {f} 沒有英文')
+            rows = [('Price', price), ('Who can buy', t.get('who')), ('What you get', t.get('valid')), ('Where to buy', t.get('where'))]
+            return (f'<div class="memo"><b class="mt">{_ecr_es(t.get("name") or x.get("en") or x["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_ecr_es(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_ecr_es(t["note"])}</p>' if x.get('note') and t.get('note') else '')
+                    + f'<p class="lk"><a href="{_ecr_es(x["src"])}" target="_blank" rel="nofollow noopener">Official site</a></p></div>')
+
+        # 接下來會變的：篩法同中文頁（on／until 過了就收；from 一直留著，到期提醒由中文頁印）
+        ups = []
+        for c in cs:
+            for u in c.get('upcoming') or []:
+                d, k = u['date'], u.get('kind', 'from')
+                if k in ('on', 'until') and d < _ecr_today:
+                    continue
+                ups.append(u)
+        ups.sort(key=lambda u: u['date'])
+        nxt = ''
+        for u in ups:
+            w = _ecr_tr(_ecr_E['upcoming'], u['what'], '接下來會變的')
+            if w:
+                d, k = _ecr_ud(u['date']), u.get('kind', 'from')
+                lab = {'on': f'On {d}', 'until': f'Until {d}', 'from': f'From {d}'}[k]
+                nxt += f'<li><b>{lab}</b>: {_ecr_es(w)}.</li>'
+
+        # 同一頁重複的優惠票只留第一張（同中文頁，以中文 name 判斷）
+        discs, seen = [], set()
+        for c in cs:
+            for x in c['discounts']:
+                if x['name'] not in seen:
+                    seen.add(x['name'])
+                    discs.append((c['id'], x))
+        dhtml = ''.join(_disc_card(cid, x) for cid, x in discs)
+
+        picks = [p for p in P['picks'](ctx) if p]
+        faq = [(q, a_) for q, a_ in P['faq'](ctx) if a_]
+        ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}}
+                                        for q, a_ in faq]}, ensure_ascii=False)
+        dest_html = ''.join(_grp(i, g[1], g[0], g[2]) for i, g in enumerate(P['groups']))
+        links = ''.join(f'<a href="#g-{i}">{_ecr_es(g[1])}</a>' for i, g in enumerate(P['groups']))
+        conf = ''
+        for c in cs:
+            for x in c.get('conflicts') or []:
+                t = _ecr_tr(_ecr_E['conflicts'], x['what'], '官方寫法不一致')
+                if t:
+                    conf += f'<li><b>{_ecr_es(t["what"])}</b>: {_ecr_es(t["text"])}</li>'
+        unv = []
+        for c in cs:
+            for u in c.get('unverified') or []:
+                if u not in unv:
+                    unv.append(u)
+        unv = ''.join(f'<li>{_ecr_es(t)}</li>' for t in (_ecr_tr(_ecr_E['unverified'], u, '還沒確認') for u in unv) if t)
+        srcs = []
+        for k, o in opts.items():
+            if o.get('src') and o['src'] not in [s for _, s in srcs]:
+                srcs.append((oname(k), o['src']))
+        extra = P['extra'](ctx) if P.get('extra') else ''
+        fl_html = ''.join((f'<h3>{_ecr_es(c["from_en"])} ↔ {_ecr_es(c["to_en"])}</h3>' if len(cs) > 1 else '')
+                          + f'<div class="aprs">{_fl_sec(c)}</div>' for c in cs)
+        see = P['see_also']()
+        body = (
+            f'<h1>{_ecr_es(P["h1"])}</h1>'
+            f'<p class="by">Updated {_ecr_chk} · from each operator\'s official site and timetables</p>'
+            f'<p class="ap">{_ecr_es(P["lede"](ctx))}</p>'
+            '<div class="pick"><b>The short answer</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul></div>'
+            '<nav class="atoc"><b>On this page</b><ol>'
+            '<li><a href="#dest">By starting point</a></li><li><a href="#firstlast">First and last trains</a></li>'
+            '<li><a href="#opts">Each way to travel</a></li>'
+            + (f'<li><a href="#extra">{_ecr_es(P["extra_title"])}</a></li>' if extra else '')
+            + ('<li><a href="#disc">Discount tickets</a></li>' if dhtml else '')
+            + ('<li><a href="#next">Coming changes</a></li>' if nxt else '')
+            + '<li><a href="#faq">FAQ</a></li></ol></nav>'
+            '<h2 id="dest">By starting point: fare, time and changes</h2>'
+            '<p class="ap">Fares are one-way adult fares, including any limited express ticket or paid seat; the small print '
+            'underneath breaks them down. Times are from the official sites or worked out from the official timetables, and a '
+            'range covers the difference between departures.</p>'
+            + f'<p class="lk apj">{links}</p>' + dest_html
+            + '<h2 id="firstlast">First and last trains</h2>'
+            '<p class="ap">Ordinary weekday and weekend times. Most operators run special timetables from Dec 31 to Jan 3; '
+            'check their notices for those days.</p>'
+            + fl_html
+            + '<h2 id="opts">Each way to travel: seats, IC cards, where to buy</h2>'
+            '<div class="memos">' + ''.join(_opt_card(o) for o in opts.values()) + '</div>'
+            + (f'<h2 id="extra">{_ecr_es(P["extra_title"])}</h2>' + extra if extra else '')
+            + (f'<h2 id="disc">Discount tickets</h2><div class="memos">{dhtml}</div>' if dhtml else '')
+            + (f'<h2 id="next">Coming changes</h2><ul>{nxt}</ul>' if nxt else '')
+            + (f'<p class="ap">{see}</p>' if see else '')
+            + '<div id="faq"></div>' + faq_visible(faq, 'FAQ')
+            + (f'<details class="more"><summary>Where the official sources disagree</summary><ul>{conf}</ul></details>' if conf else '')
+            + (f'<details class="more"><summary>Not yet confirmed</summary><ul>{unv}</ul></details>' if unv else '')
+            + '<details class="more"><summary>Sources</summary><ul>'
+            + ''.join(f'<li>{_ecr_es(n)}: <a href="{_ecr_es(s)}" rel="nofollow noopener" target="_blank">'
+                      f'{_ecr_es(s.split("//")[1].split("/")[0])}</a></li>' for n, s in srcs)
+            + '</ul></details>'
+            + f'<p class="disc">The operators\' official notices are what count for fares and times, and this summary may miss something. '
+              f'Checked on {_ecr_chk_txt}; if the operators change anything later, this page may not catch up straight away. '
+              'This page is an independent summary and has no connection with any of these companies.</p>'
+        )
+        page = (en_head(P['title'], P['desc'](ctx), zu, '<script type="application/ld+json">' + ld + '</script>')
+                + en_topnav(zu) + _ecr_css + '<article class="art">' + body + '</article>' + en_foot())
+        _left = sorted(set(_ecr_cjk.findall(re.sub(r'<script.*?</script>|<head>.*?</head>', '', body, flags=re.S))))
+        if _left:
+            _en_todo.append(f'城市之間：{EN_PAGES[zu]} 還有中日文字元 {"".join(_left)[:20]}')
+        write(EN_PAGES[zu].lstrip('/') + 'index.html', page)
+        pages.append((EN_PAGES[zu], 0.6))
+
+    _ecr_css = ('<style>.lk.apj{display:flex;flex-wrap:wrap;row-gap:4px}.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+                '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 7em 7.5em;gap:2px 12px;'
+                'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+                '.apr.flr{grid-template-columns:minmax(0,1fr) 9em 9em}.apr .fl2{grid-column:2/-1}'
+                '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+                '.apv{font-size:.95rem}'
+                '@media(max-width:600px){.apr{grid-template-columns:repeat(3,minmax(0,1fr))}.apr.flr{grid-template-columns:repeat(2,minmax(0,1fr))}'
+                '.apr .fl2{grid-column:1/-1}.apm{grid-column:1/-1}'
+                '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+                '.apsm{margin:.2em 0 .5em;font-size:.9rem;color:var(--dim)}'
+                '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+
+    def _ecr_link(zh, label):
+        u = EN_PAGES.get(zh)
+        return f'<a href="{U(u)}">{_ecr_es(label)}</a>' if u else ''
+
+    def _ecr_last(x, k='last'):
+        return _ecr_hm((x or {}).get(k)) or 'not yet confirmed'
+
+    # 「1 個月前上午 10 點」→「10:00, one month before」
+    def _ecr_sale(s):
+        m = re.search(r'(\d+) 個月前上午 (\d+) 點', s or '')
+        if not m:
+            return None
+        return f'{m.group(2)}:00, {"one month" if m.group(1) == "1" else m.group(1) + " months"} before'
+
+    # ---- Tokyo to Kawaguchiko ----
+    def _ecr_kw_nums(c):
+        K = 'tokyo-kawaguchiko'
+        bs = c['R'](K, 'bus_shinjuku')
+        tw = c['disc'](K, 'TOKYO Wide')
+        return dict(
+            online=_ecr_n(r'網路付款 ([\d,]+)', (bs or {}).get('fare_note')),
+            nbus=_ecr_n(r'每天 (\d+) 個出發時刻', c['O'](K, 'bus_shinjuku').get('freq')),
+            nfx=_ecr_n(r'每天 (\d+) 班定期車', c['O'](K, 'fuji_excursion').get('freq')),
+            nnrt=_ecr_n(r'每天 (\d+) 班往河口湖', c['O'](K, 'bus_narita').get('freq')),
+            sale=_ecr_sale(c['O'](K, 'fuji_excursion').get('reserve')),
+            tw=tw, twd=_ecr_n(r'連續 (\d+) 天', (tw or {}).get('valid')),
+            fl_down=c['FL'](K, 'fuji_excursion', '新宿'),
+            fl_up=c['FL'](K, 'fuji_excursion', '河口湖'),
+            fl_up_we=c['FL'](K, 'fuji_excursion', '河口湖', '土休日'),
+            fl_bus=c['FL'](K, 'bus_shinjuku', '河口湖'),
+        )
+
+    def _ecr_kw_lede(c):
+        n = _ecr_kw_nums(c)
+        return ('There are two ways to get to Kawaguchiko: a highway bus straight there, or a train along the JR Chuo Line onto '
+                'the Fujikyu Line. The bus is cheaper and more frequent but can get stuck in traffic; the Fuji Excursion avoids '
+                'traffic' + (f' but has only {n["nfx"]} regular trains a day' if n['nfx'] else '')
+                + ". Every number comes from the operator's own site or official timetable.")
+
+    def _ecr_kw_picks(c):
+        K = 'tokyo-kawaguchiko'
+        n = _ecr_kw_nums(c)
+        fx_to = c['fare'](K, 'fuji_excursion', to='kawaguchiko')
+        nr = c['R'](K, 'bus_narita')
+        return [
+            f'<b>Cheapest, most frequent</b>: the highway bus from Busta Shinjuku to Kawaguchiko Station, {c["fare"](K, "bus_shinjuku")}'
+            + (f' ({_ecr_yen(n["online"])} if you pay online)' if n['online'] else '')
+            + f', {c["mins"](K, "bus_shinjuku")}' + (f', {n["nbus"]} departures a day' if n['nbus'] else '')
+            + '; expect traffic on weekends and long weekends.',
+            f'<b>To avoid traffic</b>: JR Limited Express Fuji Excursion runs straight from Shinjuku to Kawaguchiko, {fx_to}, '
+            f'{c["mins"](K, "fuji_excursion", to="kawaguchiko")}'
+            + (f', but there are only {n["nfx"]} regular trains a day' if n['nfx'] else '')
+            + (f' (leaving Shinjuku {_ecr_last(n["fl_down"], "first")} to {_ecr_last(n["fl_down"])})' if n['fl_down'] else '')
+            + (f'; <mark>tickets go on sale at {n["sale"]} the travel date</mark>, so book early for weekends' if n['sale'] else '')
+            + '.',
+            f'<b>Fuji Excursion full</b>: take the Azusa or Kaiji to Otsuki and change to the Fujikyu Line, from '
+            f'{c["fare"](K, "chuo_ltd_transfer")}.',
+            f'<b>From Tokyo Station, Shibuya or Haneda</b>: all have direct buses: Tokyo Station {c["fare"](K, "bus_tokyo")}, '
+            f'Shibuya {c["fare"](K, "bus_shibuya")}, Haneda Airport {c["fare"](K, "bus_haneda")}'
+            + (f'; from Narita Airport it\'s from {_ecr_yen(nr["fare"])}' if nr and nr.get('fare') else '')
+            + (f', with only {n["nnrt"]} buses a day' if n['nnrt'] else '') + '.',
+            f'<b>Last trip back</b>: the last Fuji Excursion leaves Kawaguchiko at {_ecr_last(n["fl_up"])}; the last bus to '
+            f'Busta Shinjuku leaves Kawaguchiko Station at {_ecr_last(n["fl_bus"])}.',
+            (f'<b>Visiting Japan on a non-Japanese passport</b>: the JR TOKYO Wide Pass ({_ecr_yen(n["tw"]["price"])}'
+             + (f', {n["twd"]} days' if n['twd'] else '')
+             + ') covers both the JR and the Fujikyu sections of the Fuji Excursion at no extra charge.') if n['tw'] else '',
+        ]
+
+    def _ecr_kw_faq(c):
+        K = 'tokyo-kawaguchiko'
+        n = _ecr_kw_nums(c)
+        fx = c['O'](K, 'fuji_excursion')
+        ft = (_ecr_E['corridors'][K]['options'].get('fuji_excursion') or {})
+        arr_wd = _ecr_re(r'新宿 (\d+:\d+) 到', (n['fl_up'] or {}).get('last_note'))
+        arr_we = _ecr_re(r'新宿 (\d+:\d+) 到', (n['fl_up_we'] or {}).get('last_note'))
+        arr = ''
+        if arr_wd and arr_we and arr_wd != arr_we:
+            arr = f', arriving Shinjuku at {arr_wd} on weekdays and {arr_we} on weekends and holidays'
+        elif arr_wd:
+            arr = f', arriving Shinjuku at {arr_wd}'
+        book = ' '.join(x for x in (ft.get('reserve') if fx.get('reserve') else '',
+                                     ('Where to buy: ' + ft['buy'] + '.') if fx.get('buy') and ft.get('buy') else '',
+                                     ft.get('seat') if fx.get('seat') else '') if x)
+        return [
+            ('How do I get from Tokyo to Kawaguchiko?',
+             'There are two main ways: a highway bus straight to Kawaguchiko Station, or a train along the JR Chuo Line onto the '
+             f'Fujikyu Line. The bus from Busta Shinjuku is {c["fare"](K, "bus_shinjuku")} and {c["mins"](K, "bus_shinjuku")}; the '
+             f'Fuji Excursion from Shinjuku is {c["fare"](K, "fuji_excursion", to="kawaguchiko")} and '
+             f'{c["mins"](K, "fuji_excursion", to="kawaguchiko")} with no change. There are also direct buses from Tokyo Station '
+             f'({c["fare"](K, "bus_tokyo")}), Shibuya ({c["fare"](K, "bus_shibuya")}) and Haneda Airport ({c["fare"](K, "bus_haneda")}).'),
+            ('Fuji Excursion vs highway bus: which is better?',
+             f'The bus is cheaper and more frequent: {c["fare"](K, "bus_shinjuku")} and {c["mins"](K, "bus_shinjuku")} from Busta '
+             'Shinjuku' + (f', {n["nbus"]} departures a day' if n['nbus'] else '') + ', but it can get stuck in traffic. '
+             f'The Fuji Excursion is {c["fare"](K, "fuji_excursion", to="kawaguchiko")} and '
+             f'{c["mins"](K, "fuji_excursion", to="kawaguchiko")} and isn\'t affected by traffic'
+             + (f', but there are only {n["nfx"]} regular trains a day, so book early.' if n['nfx'] else '.')),
+            ('How do I book the Fuji Excursion, and when do tickets go on sale?', book),
+            ('Can I use Suica on the Fuji Excursion?',
+             'You can pay the fare with Suica, PASMO or another transit IC card, but you always need a separate limited express '
+             'ticket. If you ride through Otsuki on an IC card without leaving the station, the operators don\'t clearly say how '
+             'the JR and Fujikyu fares are charged, so buying a ticket is the safest option.'),
+            ('How long does it take from Tokyo to Kawaguchiko?',
+             f'Fuji Excursion from Shinjuku: {c["mins"](K, "fuji_excursion", to="kawaguchiko")}. Highway bus: '
+             f'{c["mins"](K, "bus_shinjuku")} from Busta Shinjuku, {c["mins"](K, "bus_tokyo")} from Tokyo Station; longer in traffic.'),
+            ('What time is the last train or bus back to Tokyo from Kawaguchiko?',
+             f'The last Fuji Excursion to Shinjuku leaves Kawaguchiko at {_ecr_last(n["fl_up"])}{arr}. The last highway bus to '
+             f'Busta Shinjuku leaves Kawaguchiko Station at {_ecr_last(n["fl_bus"])}.'),
+            ('Does the JR Pass cover the Fuji Excursion?',
+             ((f'The JR TOKYO Wide Pass ({_ecr_yen(n["tw"]["price"])}' + (f', {n["twd"]} days' if n['twd'] else '')
+               + ', sold only to holders of non-Japanese passports) covers reserved ordinary-car seats on the Fuji Excursion, with '
+               'nothing extra to pay on either the JR or the Fujikyu section. ') if n['tw'] else '')
+             + 'Whether the nationwide Japan Rail Pass covers it, and how much you pay for the Fujikyu section with it, isn\'t confirmed yet.'),
+        ]
+
+    # ---- Tokyo to Nikko ----
+    def _ecr_nk_nums(c):
+        K = 'tokyo-nikko'
+        loc = c['R'](K, 'tobu_local')
+        kg = c['R'](K, 'kegon', 'asakusa', 'tobu_nikko')
+        sx = c['R'](K, 'spacia_x', 'asakusa', 'tobu_nikko')
+        base = (loc or {}).get('fare')
+        fk = c['FL'](K, 'kegon', '東武日光')
+        jd = c['FL'](K, 'jr_direct', 'JR 新宿')
+        jdr = c['R'](K, 'jr_direct', 'shinjuku', 'tobu_nikko')
+        sh = c['FL'](K, 'shinkansen', 'JR 日光')
+        wh, al = c['disc'](K, 'world heritage'), c['disc'](K, 'all area')
+        bp = c['disc'](K, '巡迴巴士')
+        return dict(
+            base=base,
+            kg_lex=(kg['fare'] - base) if kg and kg.get('fare') and base else None,
+            sx_lex=(sx['fare'] - base) if sx and sx.get('fare') and base else None,
+            prem=_ecr_n(r'Premium Seat 特急券 ([\d,]+)', (sx or {}).get('fare_note')),
+            busy=_ecr_n(r'繁忙期特急券加 (\d+)', (sx or {}).get('fare_note')),
+            quiet=_ecr_n(r'閑散期減 (\d+)', (sx or {}).get('fare_note')),
+            nsx=_ecr_n(r'往東武日光 (\d+) 班', c['O'](K, 'spacia_x').get('freq')),
+            sale=_ecr_sale(c['O'](K, 'spacia_x').get('reserve')),
+            fk=fk, fk_arr=_ecr_re(r'末班[^。]*?淺草 (\d+:\d+) 到', (fk or {}).get('last_note')),
+            jd=jd, jd_arr=_ecr_add(_ecr_hm((jd or {}).get('first')), _ecr_min(jdr) if jdr else None),
+            jd_once=bool(jd and jd.get('first') and jd.get('first') == jd.get('last')),
+            sh=sh, sh_utsu=_ecr_re(r'接宇都宮 (\d+:\d+) 發', (sh or {}).get('last_note')),
+            sh_train=_ecr_re(r'やまびこ (\d+) 號', (sh or {}).get('last_note')),
+            sh_tokyo=_ecr_re(r'東京 (\d+:\d+) 到', (sh or {}).get('last_note')),
+            wh=wh, whd=_ecr_n(r'(\d+) 天', (wh or {}).get('valid')),
+            al=al, ald=_ecr_n(r'(\d+) 天', (al or {}).get('valid')),
+            bp=bp,
+        )
+
+    def _ecr_nk_lede(c):
+        return ('Most people go to Nikko on Tobu trains, straight from Asakusa or Kita-Senju. From Shinjuku or Ikebukuro there\'s '
+                'a JR-Tobu through limited express, and JR pass holders can take the Shinkansen and change to the JR Nikko Line. '
+                "Every number comes from the operator's own site or official timetable.")
+
+    def _ecr_nk_picks(c):
+        K = 'tokyo-nikko'
+        n = _ecr_nk_nums(c)
+        busy_up = any('繁忙期' in u['what'] for u in _ECR[K].get('upcoming') or [])
+        return [
+            f'<b>Simplest</b>: a Tobu limited express from Asakusa straight to Tobu-Nikko: Kegon or Revaty Kegon '
+            f'{c["fare"](K, "kegon", "asakusa", "tobu_nikko")}, SPACIA X Standard Seat {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}, '
+            f'{c["mins"](K, "kegon", "asakusa", "tobu_nikko")}, no change.',
+            f'<b>Cheapest</b>: Tobu local and rapid trains, fare only, {c["fare"](K, "tobu_local")}, with no limited express ticket, '
+            'but you change trains on the way.',
+            (f'<b>Staying in Shinjuku or Ikebukuro</b>: the JR-Tobu through Limited Express SPACIA Nikko '
+             + ('runs once a day, ' if n['jd_once'] else '')
+             + f'leaving JR Shinjuku at {_ecr_hm(n["jd"]["first"])}'
+             + (f' and arriving Tobu-Nikko at {n["jd_arr"]}' if n['jd_arr'] else '')
+             + "; <mark>IC cards aren't accepted</mark>, so buy your tickets first.") if n['jd'] and n['jd'].get('first') else '',
+            (f'<b>Visiting Japan on a foreign passport</b>: NIKKO PASS World Heritage Area is {_ecr_yen(n["wh"]["price"])}'
+             + (f' ({n["whd"]} days)' if n['whd'] else '')
+             + ' and includes one round trip between Asakusa and Shimo-Imaichi plus Tobu buses around the shrines and temples; '
+               'limited express tickets are extra.') if n['wh'] else '',
+            f'<b>Getting back</b>: the last Tobu limited express that runs every day leaves Tobu-Nikko at {_ecr_last(n["fk"])}'
+            + (f', arriving Asakusa at {n["fk_arr"]}' if n['fk_arr'] else '')
+            + '; later than that, take the JR Nikko Line to Utsunomiya and change to the Shinkansen.',
+            (f'<b>Busy and quiet days</b>: Tobu limited express tickets cost {_ecr_yen(n["busy"])} more on busy days and '
+             + (f'{_ecr_yen(n["quiet"])} less on quiet days' if n['quiet'] else 'less on quiet days')
+             + ('; this season\'s dates are under Coming changes below.' if busy_up else ', following Tobu\'s seasonal fare calendar.'))
+            if n['busy'] else '',
+        ]
+
+    def _ecr_nk_faq(c):
+        K = 'tokyo-nikko'
+        n = _ecr_nk_nums(c)
+        ts = _ECR[K].get('to_shrine') or {}
+        omote = next((f['fare'] for f in ts.get('fares', []) if f['stop'] == '表參道'), None)
+        lex = []
+        if n['kg_lex']:
+            lex.append(f'{_ecr_yen(n["kg_lex"])} for the Kegon or Revaty Kegon')
+        if n['sx_lex']:
+            lex.append(f'{_ecr_yen(n["sx_lex"])} for a SPACIA X Standard Seat')
+        if n['prem']:
+            lex.append(f'{_ecr_yen(n["prem"])} for a Premium Seat')
+        worth = []
+        if n['wh']:
+            worth.append(f'World Heritage Area: {_ecr_yen(n["wh"]["price"])}' + (f', {n["whd"]} days' if n['whd'] else '')
+                         + '; it includes one round trip between Asakusa and Shimo-Imaichi, Tobu trains between Shimo-Imaichi, '
+                           'Tobu-Nikko and Shin-Fujiwara, and Tobu buses in the World Heritage area.')
+        if n['al']:
+            worth.append(f'All Area: {_ecr_yen(n["al"]["price"])}' + (f', {n["ald"]} days' if n['ald'] else '')
+                         + '; it adds all Tobu buses around Nikko (Lake Chuzenji, Yumoto) and the Lake Chuzenji cruise boat.')
+        if n['base']:
+            worth.append(f'Without a pass, the Asakusa to Tobu-Nikko fare is {_ecr_yen(n["base"])} each way '
+                         f'({_ecr_yen(n["base"] * 2)} return)'
+                         + (f' and the World Heritage Sightseeing Bus day pass is {_ecr_yen(n["bp"]["price"])}' if n['bp'] else '') + '.')
+        return [
+            ('How do I get from Tokyo to Nikko for a day trip?',
+             f'Take a Tobu limited express from Asakusa or Kita-Senju straight to Tobu-Nikko: Kegon '
+             f'{c["fare"](K, "kegon", "asakusa", "tobu_nikko")}, SPACIA X Standard Seat {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}, '
+             f'{c["mins"](K, "kegon", "asakusa", "tobu_nikko")} from Asakusa. From Shinjuku or Ikebukuro there\'s a JR-Tobu through '
+             f'limited express. Coming back, the last Tobu limited express that runs every day leaves Tobu-Nikko at {_ecr_last(n["fk"])}'
+             + (f' and arrives Asakusa at {n["fk_arr"]}.' if n['fk_arr'] else '.')),
+            ("SPACIA X vs Kegon: what's the difference?",
+             ((f'The fare is the same, {_ecr_yen(n["base"])}; the difference is the limited express ticket: ' + ', '.join(lex)
+               + '. SPACIA X also has private rooms and other special seats. ') if n['base'] and lex else '')
+             + (f'SPACIA X has {n["nsx"]} regular trains a day to Tobu-Nikko, fewer than the Kegon. ' if n['nsx'] else '')
+             + (f'Limited express tickets for both go on sale at {n["sale"]} the travel date.' if n['sale'] else '')),
+            ('Can I use the JR Pass to get to Nikko?',
+             'The JR TOKYO Wide Pass covers the JR-Tobu through limited expresses (SPACIA Nikko, Kinugawa), and the Tohoku '
+             'Shinkansen to Utsunomiya with the JR Nikko Line; it doesn\'t cover Tobu limited expresses that start and end at Tobu '
+             'stations (SPACIA X, Kegon). Whether the nationwide Japan Rail Pass covers the through limited expresses isn\'t '
+             'confirmed yet.'),
+            ('Is the NIKKO PASS worth it?',
+             ('It depends on your plans, so here are the numbers to compare. ' + ' '.join(worth)
+              + ' Both passes are sold only to foreign visitors; limited express tickets and shrine and temple admission are extra.')
+             if worth else ''),
+            ('How do I get from the station to Toshogu Shrine?',
+             'World Heritage Sightseeing Buses (Tobu Bus) leave from outside both Tobu-Nikko and JR Nikko stations'
+             + (f'; it\'s {_ecr_yen(omote)} to Omotesando' if omote else '')
+             + (f', and a day pass is {_ecr_yen(n["bp"]["price"])}.' if n['bp'] else '.')),
+            ('What time is the last train from Nikko to Tokyo?',
+             f'The last Tobu limited express that runs every day leaves Tobu-Nikko at {_ecr_last(n["fk"])}'
+             + (f', arriving Asakusa at {n["fk_arr"]}.' if n['fk_arr'] else '.')
+             + ((f' Later, the JR Nikko Line leaves Nikko at {_ecr_last(n["sh"])}'
+                 + (f'; change at Utsunomiya to Shinkansen Yamabiko {n["sh_train"]} at {n["sh_utsu"]}' if n['sh_train'] and n['sh_utsu'] else '')
+                 + (f', arriving Tokyo at {n["sh_tokyo"]}.' if n['sh_tokyo'] else '.')) if n['sh'] else '')),
+        ]
+
+    def _ecr_nk_extra(c):
+        ts = _ECR['tokyo-nikko'].get('to_shrine')
+        T = _ecr_E.get('to_shrine') or {}
+        if not ts:
+            return ''
+        li = ''
+        for f in ts['fares']:
+            s = _ecr_tr(T.get('stops'), f['stop'], '東照宮巴士站名')
+            if s:
+                li += f'<li>{_ecr_es(s)}: {_ecr_yen(f["fare"])}</li>'
+        if ts.get('notes') and not T.get('notes'):
+            _en_todo.append('城市之間：to_shrine 的 notes 沒有英文')
+        return (f'<p class="ap">The {_ecr_es(T.get("name") or ts.get("en") or "")} leaves from outside both Tobu-Nikko and JR Nikko '
+                'stations. Fares from the station:</p><ul>' + li + '</ul>'
+                + (f'<p class="wnn">{_ecr_es(T["notes"])}</p>' if ts.get('notes') and T.get('notes') else '')
+                + f'<p class="lk"><a href="{_ecr_es(ts["src"])}" target="_blank" rel="nofollow noopener">Tobu Bus official site</a></p>')
+
+    # ---- Osaka to Kyoto ----
+    def _ecr_ok_nums(c):
+        K = 'osaka-kyoto'
+        hk = c['O'](K, 'hankyu_kyoto')
+        mp = c['disc'](K, '迷你')
+        hkr = c['R'](K, 'hankyu_kyoto', to='kawaramachi_gion')
+        khr = c['R'](K, 'keihan_main', 'yodoyabashi', 'kawaramachi_gion')
+        return dict(
+            garaku=_ecr_n(r'每天 (\d+) 個來回', hk.get('notes')),
+            pv=_ecr_n(r'PRiVACE 另加 (\d+) 円', (hkr or {}).get('fare_note')),
+            pv_days=_ecr_n(r'(\d+) 天前 0 時', hk.get('reserve')),
+            pc=_ecr_n(r'プレミアムカー另加 (\d+) 円', (khr or {}).get('fare_note')),
+            subway=_ecr_n(r'淀屋橋（約 (\d+) 分鐘）', c['O'](K, 'keihan_main').get('notes')),
+            mp=mp, mpd=_ecr_n(r'連續 (\d+) 天', (mp or {}).get('valid')),
+        )
+
+    def _ecr_ok_lede(c):
+        return ('Three railways link Osaka and Kyoto, and the difference is where they arrive: JR goes to Kyoto Station, Hankyu to '
+                'Shijo-Kawaramachi, and Keihan to Gion, Sanjo and Demachiyanagi. Decide which part of Kyoto you\'re heading for, '
+                "then check the tables below; every number comes from the operator's own site or official timetable.")
+
+    def _ecr_ok_picks(c):
+        K = 'osaka-kyoto'
+        n = _ecr_ok_nums(c)
+        return [
+            f'<b>To Kyoto Station</b>: the JR Special Rapid runs straight from Osaka Station, {c["fare"](K, "jr_special_rapid")}, '
+            f'{c["mins"](K, "jr_special_rapid")}, with no limited express ticket.',
+            f'<b>To Kawaramachi or Gion</b>: Hankyu from Osaka-umeda to Kyoto-kawaramachi, {c["fare"](K, "hankyu_kyoto", to="kawaramachi_gion")}, '
+            f'{c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}; Keihan from Yodoyabashi to Gion-shijo, '
+            f'{c["fare"](K, "keihan_main", "yodoyabashi", "kawaramachi_gion")}, the handiest for Gion and Kiyomizu-dera.',
+            f'<b>From Shin-Osaka</b>: the Shinkansen to Kyoto is {c["fare"](K, "jr_shinkansen")} (unreserved), '
+            f'{c["mins"](K, "jr_shinkansen")}, but you have to get to Shin-Osaka first.',
+            (f'<b>Weekends</b>: Hankyu\'s sightseeing train Kyo-train Garaku runs only on weekends and holidays, {n["garaku"]} round '
+             'trips a day, at the ordinary fare.') if n['garaku'] else '',
+            f'<b>Last trains</b>: JR from Osaka toward Kyoto {_ecr_last(c["FL"](K, "jr_special_rapid", "大阪"))}, Hankyu from '
+            f'Osaka-umeda {_ecr_last(c["FL"](K, "hankyu_kyoto", "大阪梅田"))}, Keihan from Yodoyabashi '
+            f'{_ecr_last(c["FL"](K, "keihan_main", "淀屋橋"))} (weekdays).',
+            (f'<b>Visiting Japan on a foreign passport</b>: the JR Kansai Mini Pass is {_ecr_yen(n["mp"]["price"])}'
+             + (f' ({n["mpd"]} days)' if n['mpd'] else '')
+             + ' and covers JR trains between Osaka, Kyoto, Nara and Kobe, but not the Shinkansen.') if n['mp'] else '',
+        ]
+
+    def _ecr_ok_faq(c):
+        K = 'osaka-kyoto'
+        n = _ecr_ok_nums(c)
+        F = c['FL']
+        jr_l, hk_l, kh_l = F(K, 'jr_special_rapid', '大阪'), F(K, 'hankyu_kyoto', '大阪梅田'), F(K, 'keihan_main', '淀屋橋')
+        jr_b, hk_b, kh_b = F(K, 'jr_special_rapid', '京都'), F(K, 'hankyu_kyoto', '京都河原町'), F(K, 'keihan_main', '祇園')
+        three = [('Hankyu from Osaka-umeda to Kyoto-kawaramachi', c['R'](K, 'hankyu_kyoto', to='kawaramachi_gion')),
+                 ('Keihan from Yodoyabashi to Gion-shijo', c['R'](K, 'keihan_main', 'yodoyabashi', 'kawaramachi_gion')),
+                 ('JR from Osaka to Kyoto', c['R'](K, 'jr_special_rapid'))]
+        three = sorted([(l, r) for l, r in three if r and r.get('fare') is not None], key=lambda x: x[1]['fare'])
+        no_lex = all((r.get('fare_note') or '').startswith('只需車資') for _, r in three)
+        khr = c['R'](K, 'keihan_main', 'yodoyabashi', 'kawaramachi_gion')
+        return [
+            ('What is the cheapest way from Osaka to Kyoto?',
+             ('Cheapest first: ' + '; '.join(f'{l}, {_ecr_yen(r["fare"])}' for l, r in three) + '.'
+              + (' None of these needs a limited express ticket.' if no_lex else '')) if three else ''),
+            ('How long does it take from Osaka to Kyoto?',
+             f'JR Special Rapid from Osaka to Kyoto: {c["mins"](K, "jr_special_rapid")}. Hankyu Limited Express from Osaka-umeda to '
+             f'Kyoto-kawaramachi: {c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}. Shinkansen from Shin-Osaka to Kyoto: '
+             f'{c["mins"](K, "jr_shinkansen")}.'),
+            ('What time is the last train from Osaka to Kyoto?',
+             f'On weekdays the last JR train from Osaka toward Kyoto is at {_ecr_last(jr_l)}, the last Hankyu from Osaka-umeda to '
+             f'Kyoto-kawaramachi at {_ecr_last(hk_l)}, and the last Keihan from Yodoyabashi at {_ecr_last(kh_l)}. In the other '
+             f'direction: JR from Kyoto toward Osaka {_ecr_last(jr_b)}, Hankyu from Kyoto-kawaramachi to Osaka-umeda '
+             f'{_ecr_last(hk_b)}, Keihan from Gion-shijo to Yodoyabashi {_ecr_last(kh_b)}.'),
+            ('What time is the first train from Osaka to Kyoto?',
+             f'On weekdays: JR from Osaka toward Kyoto {_ecr_last(jr_l, "first")}, Hankyu from Osaka-umeda '
+             f'{_ecr_last(hk_l, "first")}, Keihan from Yodoyabashi {_ecr_last(kh_l, "first")}.'),
+            ('When does the Kyo-train Garaku run, and does it cost extra?',
+             (f'Hankyu\'s Kyo-train Garaku runs only on weekends and holidays, {n["garaku"]} round trips a day between Osaka-umeda '
+              'and Kyoto-kawaramachi, at the ordinary fare with nothing extra to pay.') if n['garaku'] else ''),
+            ('How much are the Keihan Premium Car and Hankyu PRiVACE?',
+             ' '.join(x for x in (
+                 (f'Keihan Premium Car: {_ecr_yen(n["pc"])} on top of the fare from Yodoyabashi to Gion-shijo, Sanjo or '
+                  'Demachiyanagi.') if n['pc'] else '',
+                 (f'Hankyu PRiVACE: {_ecr_yen(n["pv"])} on top of the fare'
+                  + (f', bookable online from 0:00, {n["pv_days"]} days before travel.' if n['pv_days'] else '.')) if n['pv'] else '',
+             ) if x)),
+            ('How do I get from Namba to Kyoto?',
+             (f'There\'s no direct train from Namba. Take the Osaka Metro Midosuji Line to Yodoyabashi (about {n["subway"]} minutes) '
+              f'and change to Keihan; Yodoyabashi to Gion-shijo is {_ecr_fare(khr)}.') if n['subway'] else ''),
+        ]
+
+    # ---- Kyoto and Osaka to Nara ----
+    def _ecr_na_lede(c):
+        return ('There are two railways to Nara, Kintetsu and JR. Kintetsu-Nara Station is closer to Nara Park and Todaiji; the '
+                "JR Nara Line lets you stop at Fushimi Inari on the way. Every number comes from the operator's own site or "
+                'official timetable.')
+
+    def _ecr_na_picks(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        return [
+            '<b>Pick your station first</b>: for Nara Park, Todaiji and Kasuga Taisha, Kintetsu-Nara Station is closer than JR Nara Station.',
+            f'<b>From Kyoto</b>: Kintetsu Express to Kintetsu-Nara, {c["fare"](KN, "kintetsu_express")}, {c["mins"](KN, "kintetsu_express")}; '
+            f'Kintetsu Limited Express {c["fare"](KN, "kintetsu_ltd")}, {c["mins"](KN, "kintetsu_ltd")}. Many Express trains go to Tenri '
+            'or Kashiharajingu-mae and you change at Yamato-Saidaiji, so check the destination before boarding.',
+            f'<b>Fushimi Inari on the way</b>: on the JR Nara Line, Kyoto to Inari is {c["fare"](KN, "jr_nara_line", "kyoto_st", "inari")}, '
+            f'{c["mins"](KN, "jr_nara_line", "kyoto_st", "inari")}; after your visit, Inari to JR Nara is '
+            f'{c["fare"](KN, "jr_nara_line", "inari", "jr_nara")}.',
+            f'<b>From Osaka-Namba</b>: Kintetsu Rapid Express to Kintetsu-Nara, {c["fare"](ON, "kintetsu_nara_line")}, '
+            f'{c["mins"](ON, "kintetsu_nara_line")}, no change.',
+            f'<b>From Osaka Station (Umeda)</b>: JR Yamatoji Rapid to JR Nara, {c["fare"](ON, "jr_yamatoji", "osaka_jr")}, '
+            f'{c["mins"](ON, "jr_yamatoji", "osaka_jr")}; the last direct train back from Nara to Osaka Station is at '
+            f'{_ecr_last(c["FL"](ON, "jr_yamatoji", "奈良"))}, and after that you change at Tennoji or another station.',
+            f'<b>Sightseeing Limited Express Aoniyoshi</b>: Kyoto to Kintetsu-Nara {c["fare"](KN, "aoniyoshi")}; as a rule it runs '
+            'every day except Thursdays, and you need to book.',
+        ]
+
+    def _ecr_na_faq(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        F = c['FL']
+        kn_l, jn_l = F(KN, 'kintetsu_express', '近鐵奈良'), F(KN, 'jr_nara_line', '奈良')
+        on_l, oj_l = F(ON, 'kintetsu_nara_line', '近鐵奈良'), F(ON, 'jr_yamatoji', '奈良')
+        ao = c['R'](KN, 'aoniyoshi')
+        aom = re.search(r'車資 (\d+) 円＋特急券 (\d+) 円＋特別車両券 (\d+) 円', (ao or {}).get('fare_note') or '')
+        kp = c['disc'](KN, '近鐵')
+        mp = c['disc'](KN, '迷你')
+        mpd = _ecr_n(r'連續 (\d+) 天', (mp or {}).get('valid'))
+        osk = [('Kintetsu from Osaka-Namba to Kintetsu-Nara', c['R'](ON, 'kintetsu_nara_line')),
+               ('JR from Osaka Station to Nara', c['R'](ON, 'jr_yamatoji', 'osaka_jr')),
+               ('JR from Tennoji to Nara', c['R'](ON, 'jr_yamatoji', 'tennoji'))]
+        osk = sorted([(l, r) for l, r in osk if r and r.get('fare') is not None], key=lambda x: x[1]['fare'])
+        kin_n, kin_k = c['R'](ON, 'kintetsu_nara_line'), c['R'](KN, 'kintetsu_express')
+        return [
+            ('Kyoto to Nara: Kintetsu or JR?',
+             f'For Nara Park and Todaiji, take Kintetsu: Kintetsu-Nara Station is closer. The Kintetsu Express is '
+             f'{c["fare"](KN, "kintetsu_express")} and {c["mins"](KN, "kintetsu_express")}. To stop at Fushimi Inari on the way, take '
+             f'the JR Nara Line: {c["fare"](KN, "jr_nara_line", "kyoto_st", "jr_nara")} and {c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")} '
+             'to JR Nara, calling at Inari Station.'),
+            ('How long does it take from Kyoto to Nara?',
+             f'Kintetsu Limited Express {c["mins"](KN, "kintetsu_ltd")}, Kintetsu Express {c["mins"](KN, "kintetsu_express")}, '
+             f'JR Miyakoji Rapid {c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}.'),
+            ('How much is the Aoniyoshi sightseeing train?',
+             f'Kyoto to Kintetsu-Nara is {c["fare"](KN, "aoniyoshi")}'
+             + (f' (fare ¥{int(aom.group(1)):,} + limited express ticket ¥{int(aom.group(2)):,} + special car ticket ¥{int(aom.group(3)):,})' if aom else '')
+             + f'; Osaka-Namba to Kintetsu-Nara is {c["fare"](ON, "aoniyoshi")}. As a rule it runs every day except Thursdays; '
+               "check Kintetsu's operating calendar for other days it doesn't run."),
+            ('What is the cheapest way from Osaka to Nara?',
+             ('Cheapest first: ' + '; '.join(f'{l}, {_ecr_yen(r["fare"])}' for l, r in osk)
+              + '. None of these needs a limited express ticket.') if osk else ''),
+            ('What time is the last train from Nara back to Kyoto or Osaka?',
+             f'On weekdays the last direct Kintetsu train from Kintetsu-Nara to Kyoto is at {_ecr_last(kn_l)} (after that, change at '
+             f'Yamato-Saidaiji), and the last JR from Nara to Kyoto is at {_ecr_last(jn_l)}. The last Kintetsu from Kintetsu-Nara to '
+             f'Osaka-Namba is at {_ecr_last(on_l)}; the last direct JR to Osaka Station is at {_ecr_last(oj_l)}, and later trains mostly '
+             'go to JR Namba.'),
+            ('Is there a rail pass for a day trip to Nara?',
+             ' '.join(x for x in (
+                 (f'KINTETSU RAIL PASS 1day: {_ecr_yen(kp["price"])}, for temporary visitors entering Japan for sightseeing; '
+                  'limited expresses are extra.') if kp else '',
+                 (f'JR Kansai Mini Pass: {_ecr_yen(mp["price"])}' + (f' for {mpd} days' if mpd else '')
+                  + ', for foreign passport holders on a short-term stay; it covers the JR Nara and Yamatoji lines.') if mp else '',
+                 (f'For comparison, single fares to Kintetsu-Nara are {_ecr_fare(kin_n)} from Osaka-Namba and {_ecr_fare(kin_k)} '
+                  'from Kyoto.') if kin_n and kin_k else '',
+             ) if x)),
+            ('Can I visit Fushimi Inari on the way from Kyoto to Nara?',
+             f'Yes, on the JR Nara Line: Inari Station is right outside Fushimi Inari Taisha. Kyoto to Inari is '
+             f'{c["fare"](KN, "jr_nara_line", "kyoto_st", "inari")} and {c["mins"](KN, "jr_nara_line", "kyoto_st", "inari")}; Inari to '
+             f'JR Nara is {c["fare"](KN, "jr_nara_line", "inari", "jr_nara")} and {c["mins"](KN, "jr_nara_line", "inari", "jr_nara")} '
+             'on the Miyakoji Rapid.'),
+        ]
+
+    def _ecr_see(*parts):
+        return lambda: ' '.join(p for p in (f() for f in parts) if p)
+
+    def _ecr_s1(pre, items, post='.'):
+        # items 只留有英文版的連結，一個都沒有就整句不放
+        def f():
+            ls = [x for x in (_ecr_link(z, l) for z, l in items) if x]
+            return (pre + ' and '.join(ls) + post) if ls else ''
+        return f
+
+    _ECR_PAGES = [
+        dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
+             title='How to Get from Tokyo to Kawaguchiko (2026): Fuji Excursion vs Highway Bus, Fares, Times and Last Trains',
+             h1='Tokyo to Kawaguchiko: Fuji Excursion or highway bus?',
+             desc=lambda c: (f'Every way from Tokyo to Lake Kawaguchiko: highway bus from Busta Shinjuku '
+                             f'{c["fare"]("tokyo-kawaguchiko", "bus_shinjuku")}, Fuji Excursion '
+                             f'{c["fare"]("tokyo-kawaguchiko", "fuji_excursion", to="kawaguchiko")}. Fares, times, departures a day, '
+                             'how and when to book the Fuji Excursion, last trips back and passes for foreign visitors.'),
+             lede=_ecr_kw_lede, main_to={'kawaguchiko'},
+             groups=[('tokyo-kawaguchiko', 'From Shinjuku', {'shinjuku_jr', 'busta'}),
+                     ('tokyo-kawaguchiko', 'From Tokyo Station', {'tokyo'}),
+                     ('tokyo-kawaguchiko', 'From Shibuya', {'shibuya'}),
+                     ('tokyo-kawaguchiko', 'From Haneda or Narita Airport', {'hnd', 'nrt'})],
+             picks=_ecr_kw_picks, faq=_ecr_kw_faq,
+             see_also=_ecr_see(_ecr_s1('Flying in? See ', [('/tokyo/narita-airport-to-city/', 'Narita Airport to Tokyo'),
+                                                            ('/tokyo/haneda-airport-to-city/', 'Haneda Airport to central Tokyo')]),
+                               _ecr_s1('Another trip from Tokyo: ', [('/tokyo/tokyo-to-nikko/', 'Tokyo to Nikko')]))),
+        dict(url='/tokyo/tokyo-to-nikko/', corridors=['tokyo-nikko'],
+             title='Tokyo to Nikko Day Trip (2026): SPACIA X vs Kegon vs JR, Fares, Times, Last Trains and NIKKO PASS',
+             h1='Tokyo to Nikko: Tobu limited express, JR through train or Shinkansen?',
+             desc=lambda c: (f'How to get from Tokyo to Nikko: Tobu Kegon from Asakusa '
+                             f'{c["fare"]("tokyo-nikko", "kegon", "asakusa", "tobu_nikko")}, SPACIA X '
+                             f'{c["fare"]("tokyo-nikko", "spacia_x", "asakusa", "tobu_nikko")}, the JR-Tobu through train and the '
+                             'Shinkansen. Fares, times, first and last trains, whether NIKKO PASS and JR passes cover them, and '
+                             'getting from the station to Toshogu.'),
+             lede=_ecr_nk_lede, main_to={'tobu_nikko', 'jr_nikko'},
+             groups=[('tokyo-nikko', 'From Asakusa (Tobu)', {'asakusa'}),
+                     ('tokyo-nikko', 'From Kita-Senju (Tobu)', {'kitasenju'}),
+                     ('tokyo-nikko', 'From Shinjuku or Ikebukuro (JR through train)', {'shinjuku', 'ikebukuro'}),
+                     ('tokyo-nikko', 'From Tokyo Station (Shinkansen)', {'tokyo'})],
+             picks=_ecr_nk_picks, faq=_ecr_nk_faq, extra=_ecr_nk_extra, extra_title='From the station to Toshogu',
+             see_also=_ecr_see(_ecr_s1('Another trip from Tokyo: ', [('/tokyo/tokyo-to-kawaguchiko/', 'Tokyo to Kawaguchiko')]),
+                               _ecr_s1('Staying into January? See ', [('/japan-winter-illumination/', 'winter illuminations in Japan')]))),
+        dict(url='/osaka/osaka-to-kyoto/', corridors=['osaka-kyoto'],
+             title='Osaka to Kyoto (2026): Cheapest Train, JR vs Hankyu vs Keihan vs Shinkansen, First and Last Trains',
+             h1='Osaka to Kyoto: JR, Hankyu, Keihan or Shinkansen?',
+             desc=lambda c: (f'Every way from Osaka to Kyoto: JR Special Rapid {c["fare"]("osaka-kyoto", "jr_special_rapid")}, '
+                             f'Hankyu to Kyoto-kawaramachi {c["fare"]("osaka-kyoto", "hankyu_kyoto", to="kawaramachi_gion")}, '
+                             f'Keihan to Gion-shijo {c["fare"]("osaka-kyoto", "keihan_main", "yodoyabashi", "kawaramachi_gion")}. '
+                             'Fares and times by starting station, first and last trains, the Kyo-train Garaku and paid reserved seats.'),
+             lede=_ecr_ok_lede,
+             groups=[('osaka-kyoto', 'From Umeda (Osaka Station)', {'osaka_umeda'}),
+                     ('osaka-kyoto', 'From Shin-Osaka', {'shin_osaka'}),
+                     ('osaka-kyoto', 'From Yodoyabashi or Kyobashi (Keihan)', {'yodoyabashi', 'kyobashi'})],
+             picks=_ecr_ok_picks, faq=_ecr_ok_faq,
+             see_also=_ecr_see(_ecr_s1('Going on to Nara? See ', [('/osaka/kyoto-osaka-to-nara/', 'Kyoto and Osaka to Nara')]),
+                               _ecr_s1('Flying into Kansai? See ', [('/osaka/kansai-airport-to-city/', 'Kansai Airport to Osaka and Kyoto')]))),
+        dict(url='/osaka/kyoto-osaka-to-nara/', corridors=['kyoto-nara', 'osaka-nara'],
+             title='Kyoto and Osaka to Nara (2026): Kintetsu vs JR, Fares, Times, Last Trains and the Aoniyoshi',
+             h1='Kyoto and Osaka to Nara: Kintetsu or JR?',
+             desc=lambda c: (f'Kyoto to Nara: Kintetsu Express {c["fare"]("kyoto-nara", "kintetsu_express")}, JR Nara Line '
+                             f'{c["fare"]("kyoto-nara", "jr_nara_line", "kyoto_st", "jr_nara")}; Osaka-Namba to Nara '
+                             f'{c["fare"]("osaka-nara", "kintetsu_nara_line")}. Fares, times, first and last trains, stopping at '
+                             'Fushimi Inari on the way, and the Aoniyoshi sightseeing train.'),
+             lede=_ecr_na_lede, main_to={'kintetsu_nara', 'jr_nara'},
+             groups=[('kyoto-nara', 'From Kyoto Station', {'kyoto_st'}),
+                     ('kyoto-nara', 'From Inari (Fushimi Inari)', {'inari'}),
+                     ('osaka-nara', 'From Osaka-Namba (Kintetsu)', {'namba'}),
+                     ('osaka-nara', 'From Osaka Station or Tennoji (JR)', {'osaka_jr', 'tennoji'})],
+             picks=_ecr_na_picks, faq=_ecr_na_faq,
+             see_also=_ecr_see(_ecr_s1('Between Osaka and Kyoto: see ', [('/osaka/osaka-to-kyoto/', 'Osaka to Kyoto')]))),
+    ]
+    for _ecr_P in _ECR_PAGES:
+        if all(i in _ECR for i in _ecr_P['corridors']):
+            _ecr_page(_ecr_P)

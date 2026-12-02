@@ -1,0 +1,674 @@
+{
+  "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "65d8c4be",
+  "stations": {
+    "新宿": "Shinjuku",
+    "河口湖": "Kawaguchiko",
+    "Busta 新宿": "Busta Shinjuku",
+    "河口湖站": "Kawaguchiko Station",
+    "東京": "Tokyo",
+    "淺草": "Asakusa",
+    "東武日光": "Tobu-Nikko",
+    "JR 新宿": "JR Shinjuku",
+    "JR 日光": "JR Nikko",
+    "大阪": "Osaka",
+    "京都": "Kyoto",
+    "新大阪": "Shin-Osaka",
+    "大阪梅田": "Osaka-umeda",
+    "京都河原町": "Kyoto-kawaramachi",
+    "淀屋橋": "Yodoyabashi",
+    "祇園四條、三條、出町柳": "Gion-shijo, Sanjo, Demachiyanagi",
+    "祇園四條": "Gion-shijo",
+    "近鐵奈良（直達）": "Kintetsu-Nara (direct trains)",
+    "京都（直達）": "Kyoto (direct trains)",
+    "近鐵奈良": "Kintetsu-Nara",
+    "奈良": "Nara",
+    "大阪難波": "Osaka-Namba",
+    "大阪（環狀線）": "Osaka (Loop Line platforms)",
+    "奈良（直達）": "Nara (direct trains)",
+    "大阪站（直達）": "Osaka Station (direct trains)"
+  },
+  "mk": {
+    "特急": "Limited Express",
+    "日中特急，淀屋橋發車至祇園四條發車": "daytime Limited Express, departure from Yodoyabashi to departure from Gion-shijo",
+    "日中特急，淀屋橋發車至三條發車": "daytime Limited Express, departure from Yodoyabashi to departure from Sanjo",
+    "直達急行，平日日中": "direct Express, weekday daytime",
+    "直達特急，平日日中": "direct Limited Express, weekday daytime",
+    "14:55 發 15:28 到": "leaves 14:55, arrives 15:28",
+    "みやこ路快速": "Miyakoji Rapid",
+    "みやこ路快速；普通車 68 分鐘": "Miyakoji Rapid; 68 min by local train",
+    "快速急行，平日日中": "Rapid Express, weekday daytime",
+    "平日 10:47 發": "the 10:47 on weekdays",
+    "9:10 發，平日 9:45、土休日 9:44 到": "leaves 9:10, arrives 9:45 on weekdays, 9:44 on weekends and holidays",
+    "大和路快速": "Yamatoji Rapid"
+  },
+  "fl_notes": {
+    "定期車。另有季節加開的富士回遊 93 號（新宿 11:34 發），開到 2027/2/26 的平日，12/30～1/8 不開": "Regular trains. There's also the seasonal Fuji Excursion 93 (leaves Shinjuku 11:34) on weekdays until Feb 26, 2027, not running Dec 30 to Jan 8",
+    "另有季節加開的富士回遊 81 號（新宿 9:02 發，開到 2027/2/28 的假日與 12/30～1/3）": "There's also the seasonal Fuji Excursion 81 (leaves Shinjuku 9:02) on weekends and holidays until Feb 28, 2027, and Dec 30 to Jan 3",
+    "末班 17:41 發，新宿 19:48 到": "The last train leaves 17:41 and arrives Shinjuku 19:48",
+    "末班 17:41 發，新宿 19:40 到": "The last train leaves 17:41 and arrives Shinjuku 19:40",
+    "末班隔天 0:11 到；官方時刻表平日、假日共用": "The last bus arrives at 0:11 the next day; the official timetable is the same on weekdays and weekends",
+    "末班 22:00 到；官方時刻表平日、假日共用": "The last bus arrives at 22:00; the official timetable is the same on weekdays and weekends",
+    "末班 22:08 到河口湖": "The last train arrives at Kawaguchiko at 22:08",
+    "首班是リバティけごん 1 號（東武日光 8:25 到），末班是けごん 51 號（東武日光 22:50 到）；淺草 21:59 的リバティけごん 255 號只到新栃木": "The first is Revaty Kegon 1 (arrives Tobu-Nikko 8:25) and the last is Kegon 51 (arrives Tobu-Nikko 22:50); Revaty Kegon 255 at 21:59 from Asakusa only goes as far as Shin-Tochigi",
+    "往東武日光的定期班次是 1、3、5、11 號（7:50、9:00、10:00、15:00 發）；7、9 號往鬼怒川溫泉。另有臨時 909 號（9:09 發）與 61 號（8:09 發），只在官網運行月曆標示的日子開": "Regular trains to Tobu-Nikko are nos. 1, 3, 5 and 11 (leaving 7:50, 9:00, 10:00 and 15:00); nos. 7 and 9 go to Kinugawa-Onsen. Extra trains no. 909 (9:09) and no. 61 (8:09) run only on days marked on the official operating calendar",
+    "首班けごん 12 號（淺草 9:33 到）；每天開的末班是けごん 52 號（北千住 20:20、淺草 20:35 到）。鬼怒川溫泉出發的末班特急是きぬ 156 號 19:28 發、淺草 21:35 到": "The first is Kegon 12 (arrives Asakusa 9:33); the last that runs every day is Kegon 52 (arrives Kita-Senju 20:20, Asakusa 20:35). The last limited express from Kinugawa-Onsen is Kinu 156, leaving 19:28 and arriving Asakusa 21:35",
+    "SPACIA X 12 號，淺草 19:35 到": "SPACIA X 12, arrives Asakusa 19:35",
+    "スペーシア日光 1 號，每天 1 班；回程スペーシア日光 4 號東武日光 16:38 發、JR 新宿 18:35 到": "SPACIA Nikko 1, one train a day; the return, SPACIA Nikko 4, leaves Tobu-Nikko 16:38 and arrives JR Shinjuku 18:35",
+    "日光 21:52 發，宇都宮 22:32 到，接宇都宮 22:54 發的やまびこ 72 號，東京 23:44 到": "Leaves Nikko 21:52, arrives Utsunomiya 22:32, connects with Yamabiko 72 leaving Utsunomiya 22:54, arrives Tokyo 23:44",
+    "首班為普通車；末班為新快速": "The first train is a local; the last is a Special Rapid",
+    "首班、末班為普通車": "The first and last trains are locals",
+    "末班為急行，0:34 到京都河原町": "The last train is an Express, arriving Kyoto-kawaramachi 0:34",
+    "之後的班次只到桂、正雀、茨木市": "Later trains go only as far as Katsura, Shojaku or Ibarakishi",
+    "5:33 那班只到樟葉；末班 23:33 開往三條，到三條後改為普通車續開出町柳": "The 5:33 only goes as far as Kuzuha; the last train, 23:33, runs to Sanjo and carries on to Demachiyanagi as a local",
+    "末班 23:33 開往三條，到三條後改為普通車續開出町柳": "The last train, 23:33, runs to Sanjo and carries on to Demachiyanagi as a local",
+    "之後的班次只到淀、寢屋川市": "Later trains go only as far as Yodo or Neyagawashi",
+    "直達車；更早或更晚可搭往天理、橿原神宮前方向的車在大和西大寺換車": "Direct trains; earlier or later, take a train toward Tenri or Kashiharajingu-mae and change at Yamato-Saidaiji",
+    "土休日 8 點前沒有直達車，要在大和西大寺換車": "On weekends and holidays there are no direct trains before 8:00; change at Yamato-Saidaiji",
+    "之後要在大和西大寺換車": "After that, change at Yamato-Saidaiji",
+    "首班為區間準急；末班為快速急行": "The first train is a Section Semi-Express; the last is a Rapid Express",
+    "首班為普通車；末班為快速急行": "The first train is a local; the last is a Rapid Express",
+    "首班為開往尼崎的區間準急（經大阪難波）；之後的車只到大和西大寺、東花園": "The first train is a Section Semi-Express to Amagasaki (via Osaka-Namba); later trains go only as far as Yamato-Saidaiji or Higashi-Hanazono",
+    "之後的車只到大和西大寺、新田邊、東花園": "Later trains go only as far as Yamato-Saidaiji, Shin-Tanabe or Higashi-Hanazono",
+    "直達車；首班為區間快速。更早、更晚要先到天王寺換車": "Direct trains; the first is a Regional Rapid. Earlier or later, change at Tennoji",
+    "直達車；更早、更晚要先到天王寺換車": "Direct trains; earlier or later, change at Tennoji",
+    "20:30 之後奈良發的車多開往 JR 難波（末班 23:30），要到大阪站得在天王寺等站換車": "After 20:30 most trains from Nara go to JR Namba (last at 23:30); for Osaka Station, change at Tennoji or another station",
+    "20:30 之後奈良發的車多開往 JR 難波（末班 23:30）": "After 20:30 most trains from Nara go to JR Namba (last at 23:30)"
+  },
+  "unverified": {
+    "JR 東京～大月的車資還沒確認，所以東京站出發的直通普通列車總價先不列。": "The JR fare from Tokyo to Otsuki isn't confirmed yet, so there's no total for the through local train from Tokyo Station.",
+    "富士回遊在大月不出站直通時，只刷 Suica 怎麼扣 JR 與富士急兩段車資，官方沒有寫清楚。": "If you stay on the Fuji Excursion through Otsuki and pay with Suica alone, the operators don't clearly say how the JR and Fujikyu fares are charged.",
+    "全國版 JR Pass 能不能搭富士回遊、富士急段要補多少，還沒確認。": "Whether the nationwide Japan Rail Pass covers the Fuji Excursion, and how much you pay for the Fujikyu section, isn't confirmed yet.",
+    "搭「あずさ」「かいじ」到大月轉富士急，總共要多久、大月要等多久，依班次不同，本頁沒有列。": "The total time via the Azusa or Kaiji with a change to the Fujikyu Line at Otsuki, and the wait at Otsuki, depend on the train and aren't listed here.",
+    "新宿～富士五湖線京王的班次要在哪個網站訂，還沒確認；Busta 新宿、澀谷、羽田出發的巴士能不能刷 IC 卡，官網沒寫。": "Which website books Keio's buses on the Shinjuku to Fuji Five Lakes route isn't confirmed yet; the official sites don't say whether IC cards work on the buses from Busta Shinjuku, Shibuya or Haneda.",
+    "自駕中央道到河口湖 IC 的過路費依出發地、車種、ETC 時段而不同，本頁沒有列。": "Chuo Expressway tolls to Kawaguchiko IC depend on where you start, the vehicle and ETC time discounts, and aren't listed here.",
+    "2027 年 3 月 JR 與富士急的時刻改正、富士回遊會不會增減班，還沒公布。": "JR's and Fujikyu's March 2027 timetable changes, including whether Fuji Excursion services will be added or cut, haven't been announced.",
+    "成田機場線官方寫 6,000 円起，到河口湖站確切多少還沒確認。": "The Narita Airport bus is listed as from ¥6,000; the exact fare to Kawaguchiko Station isn't confirmed yet.",
+    "東武線刷交通 IC 卡的扣款金額，官網沒有另外列。": "Tobu doesn't list separate IC card fares on its site.",
+    "只搭東武普通車、快速轉乘到東武日光要多久、在哪裡換車、回東京的末班幾點，還沒確認。": "How long the trip takes on Tobu local and rapid trains alone, where you change, and the last such train back to Tokyo aren't confirmed yet.",
+    "JR 直通特急（スペーシア日光、きぬがわ）從 JR 新宿出發的合計車資，還沒確認。": "The total fare from JR Shinjuku on the JR-Tobu through limited expresses (SPACIA Nikko, Kinugawa) isn't confirmed yet.",
+    "東北新幹線東京～宇都宮加 JR 日光線的合計車資與特急券，還沒確認。": "The total fare and limited express charge for the Tohoku Shinkansen from Tokyo to Utsunomiya plus the JR Nikko Line aren't confirmed yet.",
+    "上野、大宮出發的新幹線本頁沒有列。": "Shinkansen trips from Ueno or Omiya aren't listed here.",
+    "けごん、リバティけごん每天幾班，本頁沒有列；車程是部分班次的時間。": "The number of Kegon and Revaty Kegon trains a day isn't listed here; the journey times are for some of the trains.",
+    "北千住到鬼怒川溫泉的 SPACIA X 車程，本頁沒有列。": "The SPACIA X journey time from Kita-Senju to Kinugawa-Onsen isn't listed here.",
+    "JR 日光站走到東武日光站要多久，官網沒寫。": "The official sites don't say how long the walk is between JR Nikko Station and Tobu-Nikko Station.",
+    "世界遺產巡迴巴士從車站到東照宮要坐多久，官網沒寫。": "The official site doesn't say how long the World Heritage Sightseeing Bus takes from the stations to Toshogu.",
+    "東京市區直達日光的高速巴士沒有找到官方路線；鬼怒川溫泉、日光～羽田機場、橫濱線的班次與票價還沒確認。": "No official highway bus route from central Tokyo straight to Nikko could be confirmed, so none is listed here; times and fares for the buses between Kinugawa-Onsen or Nikko and Haneda Airport or Yokohama aren't confirmed yet.",
+    "JR 新宿出發的きぬがわ號每天幾班，本頁沒有列。": "How many Kinugawa trains run a day from JR Shinjuku isn't listed here.",
+    "2027 年 3 月東武與 JR 的時刻改正、運賃調整，還沒公布。": "Tobu's and JR's March 2027 timetable and fare changes haven't been announced.",
+    "JR 西日本、阪急、京阪、近鐵的官網只列車票價，刷 IC 卡的扣款金額沒有另外列。": "JR West, Hankyu, Keihan and Kintetsu list only paper ticket fares on their sites, not separate IC card fares.",
+    "12/31～1/3 各家多半另有年末年始時刻，本頁的首末班是一般平日與週末假日。": "Most operators run special timetables from Dec 31 to Jan 3; the first and last trains on this page are for ordinary weekdays and weekends.",
+    "各家還沒公布 2027 年的票價調整或時刻改正。": "None of the operators has announced 2027 fare or timetable changes yet.",
+    "新大阪到京都的新幹線能不能只刷 ICOCA 搭（不另買特急券），還沒確認。": "Whether you can ride the Shinkansen from Shin-Osaka to Kyoto on ICOCA alone, without a separate limited express ticket, isn't confirmed yet.",
+    "JR 新快速付費座位「Aシート」「うれしート」的價格與買法，還沒確認。": "Prices for the paid A-Seat and Ureshi-to seats on the JR Special Rapid, and how to buy them, aren't confirmed yet.",
+    "京阪淀屋橋到祇園四條、三條的時間官方沒有直接寫，本頁是照時刻表兩站的發車時間算，實際到站約早 1 分鐘。": "Keihan doesn't state the time from Yodoyabashi to Gion-shijo or Sanjo; the times here run from departure at one station to departure at the other in the timetable, so you actually arrive about 1 minute earlier.",
+    "京阪プレミアムカー券能不能上車再補買，還沒確認（官方寫網路、月台售票機、車站窗口可以買，窗口只收現金）。": "Whether you can buy a Premium Car ticket after boarding isn't confirmed yet (the official site says you can buy one online, at platform machines and at station windows; windows take cash only).",
+    "京阪 KYOTO-OSAKA SIGHTSEEING PASS 官網只寫給訪日旅客，要不要出示護照、是否限短期滯在，沒寫清楚。": "Keihan's site only says the KYOTO-OSAKA SIGHTSEEING PASS is for visitors to Japan; it doesn't clearly say whether you need to show a passport or be on a short-term stay.",
+    "阪急目前官網只看到任何人都能買的「阪急1dayパス」，外國旅客專用的通票還有沒有在賣，還沒確認。": "Hankyu's site currently shows only the Hankyu One-Day Pass that anyone can buy; whether a pass just for foreign visitors is still sold isn't confirmed yet.",
+    "新大阪搭 JR 在來線到京都的車資與時間，本頁沒有列。": "Fares and times from Shin-Osaka to Kyoto on ordinary JR trains (not the Shinkansen) aren't listed here.",
+    "難波到京都沒有直達電車，可以先搭 Osaka Metro 御堂筋線到淀屋橋（約 6 分鐘）轉京阪，地鐵車資本頁沒有列。": "There's no direct train from Namba to Kyoto: you can take the Osaka Metro Midosuji Line to Yodoyabashi (about 6 minutes) and change to Keihan. The subway fare isn't listed here.",
+    "近鐵京都到近鐵奈良的 760 円取自近鐵あをによし頁的運賃表。": "The ¥760 Kintetsu fare from Kyoto to Kintetsu-Nara is from the fare table on Kintetsu's Aoniyoshi page.",
+    "近鐵特急券能不能在售票機用交通卡付款，還沒確認。": "Whether you can pay for Kintetsu limited express tickets at ticket machines with an IC card isn't confirmed yet.",
+    "JR 奈良線付費座位「うれしート」（330 円）在哪裡買，還沒確認。": "Where to buy the paid Ureshi-to seat (¥330) on the JR Nara Line isn't confirmed yet.",
+    "JR 特急「いにしへ」（週末假日京都 10:42 發、奈良 16:13 發，全車對號座）的費用，還沒確認。": "The cost of the JR Limited Express Inishie (weekends and holidays, leaving Kyoto 10:42 and Nara 16:13, all seats reserved) isn't confirmed yet.",
+    "あをによし週四以外哪幾天停駛，要看近鐵的行駛日曆。": "Apart from Thursdays, the days the Aoniyoshi doesn't run are on Kintetsu's operating calendar.",
+    "近鐵奈良回大阪難波的快速急行車程，本頁只確認過一班（43 分鐘）。": "For the Rapid Express from Kintetsu-Nara back to Osaka-Namba, the journey time is confirmed for only one train (43 minutes).",
+    "JR 大阪站經おおさか東線直達奈良的快速（平日傍晚 17:36～19:06 有 4 班）與週末的特急「まほろば」（9:58、14:15），車程與費用本頁沒有列。": "Times and fares aren't listed here for the direct rapid trains from JR Osaka Station to Nara via the Osaka Higashi Line (4 on weekday evenings, 17:36 to 19:06) or the weekend Limited Express Mahoroba (9:58, 14:15)."
+  },
+  "conflicts": {
+    "富士回遊最快車程": {
+      "what": "Fastest Fuji Excursion journey time",
+      "text": "The headline on Fujikyu's site gives the fastest Shinjuku to Kawaguchiko run as 1 hour 53 minutes; in JR's December 2026 timetable the fastest of the four regular trains is 10:30 to 12:24, 1 hour 54 minutes. This page goes by the timetable."
+    },
+    "JR 直通特急的車名": {
+      "what": "Names of the JR-Tobu through limited expresses",
+      "text": "Tobu's limited express timetable (revised March 14, 2026) and its booking page say SPACIA Nikko and Kinugawa (the booking page also lists SPACIA Kinugawa and Nikko), while JR East's English JR TOKYO Wide Pass page says Nikko, Kinugawa and SPACIA Kinugawa. This page uses the names in Tobu's timetable."
+    },
+    "淺草～東武日光車程": {
+      "what": "Asakusa to Tobu-Nikko journey time",
+      "text": "Tobu's English access page says about 1 hour 50 minutes direct; going by the timetables, SPACIA X takes 109 to 110 minutes and the Kegon-type trains 107 to 115 minutes. This page goes by the timetables."
+    },
+    "京阪淀屋橋到出町柳的車資": {
+      "what": "Keihan fare from Yodoyabashi to Demachiyanagi",
+      "text": "The worked example on Keihan's English Premium Car page gives the Yodoyabashi to Demachiyanagi fare as ¥470; the fare chart for Keihan's Yodoyabashi Station (revised October 1, 2025) gives ¥550. This page goes by the fare chart, ¥550."
+    }
+  },
+  "upcoming": {
+    "富士回遊 89 號「富士山馬拉松號」新宿 5:20 發、河口湖 7:15 到（回程 88 號河口湖 15:39 發）臨時運行": "special Fuji Excursion 89 for the Mt. Fuji Marathon runs, leaving Shinjuku 5:20 and arriving Kawaguchiko 7:15 (returning as no. 88 from Kawaguchiko at 15:39)",
+    "元旦臨時特急「富士初日の出號」（富士回遊 85 號）新宿 4:13 發、河口湖 6:17 到；回程 84 號河口湖 15:39 發": "New Year's Day special for the first sunrise of the year (Fuji Excursion 85) leaves Shinjuku 4:13 and arrives Kawaguchiko 6:17; the return, no. 84, leaves Kawaguchiko 15:39",
+    "季節加開的富士回遊 93、94 號（平日）運行，1/4～1/8 平日停駛": "seasonal Fuji Excursion 93 and 94 run on weekdays (not on the weekdays from Jan 4 to Jan 8)",
+    "季節加開的富士回遊 81、78 號（假日）運行": "seasonal Fuji Excursion 81 and 78 run on weekends and holidays",
+    "東武巴士世界遺產巡迴巴士部分路線變更（週六、週日、國定假日、部分週一與年末年始），到 2027/3/31": "some World Heritage Sightseeing Bus routes change on Saturdays, Sundays, national holidays, some Mondays and over the New Year period, until Mar 31, 2027",
+    "東武特急的特急券在繁忙期加 200 円：12/5、6、12、13、19、20、26～31，2027 年 1/1～4；2027 年 1/5～7 等閑散期減 200 円": "Tobu limited express tickets cost ¥200 more on busy days (Dec 5, 6, 12, 13, 19, 20 and 26 to 31, and Jan 1 to 4, 2027) and ¥200 less on quiet days such as Jan 5 to 7, 2027"
+  },
+  "to_shrine": {
+    "name": "World Heritage Sightseeing Bus (Tobu Bus)",
+    "notes": "From December 1, 2026 to March 31, 2027, some routes change on Saturdays, Sundays, national holidays, some Mondays and over the New Year period.",
+    "stops": {
+      "神橋": "Shinkyo (Shinkyo Bridge)",
+      "東照宮東參道入口・Hotel 清晃苑前": "Toshogu Higashi-sando Iriguchi / Hotel Seikoen-mae",
+      "勝道上人像前": "Shodo Shonin-zo-mae",
+      "表參道": "Omotesando",
+      "西參道茶屋": "Nishisando Chaya",
+      "大猷院・二荒山神社前": "Taiyuin / Futarasan-jinja-mae"
+    }
+  },
+  "corridors": {
+    "tokyo-kawaguchiko": {
+      "options": {
+        "fuji_excursion": {
+          "name": "JR Limited Express Fuji Excursion",
+          "short": "Fuji Excursion",
+          "seat": "All seats reserved (no unreserved cars). You can also buy a same-price seat-unspecified ticket and sit in any empty seat, but you have to move if someone with a reservation for that seat turns up.",
+          "ic_note": "you always need a separate limited express ticket. Suica, PASMO and other transit IC cards work on the whole Fujikyu Line. If you ride only the Fujikyu section (Otsuki to Kawaguchiko) you can only buy a seat-unspecified ticket; between Mt. Fuji (Fujisan) and Kawaguchiko a fare ticket alone lets you sit in an empty seat.",
+          "freq": "4 regular trains a day from Shinjuku (7:30, 8:30, 9:30, 10:30) and 4 back from Kawaguchiko (14:08, 14:58, 16:48, 17:41), plus extra seasonal trains. Between Shinjuku and Otsuki it runs coupled to an Azusa or Kaiji and splits at Otsuki.",
+          "buy": "JR East ticket offices, reserved-seat ticket machines, Eki-net, JR-EAST Train Reservation (for overseas visitors), major travel agencies; ticket windows at Kawaguchiko, Fuji-Q Highland, Mt. Fuji (Fujisan), Shimoyoshida and Tsurubunkadaigakumae stations on the Fujikyu Line",
+          "reserve": "Booking recommended. Reserved-seat limited express tickets go on sale at 10:00, one month before the travel date.",
+          "notes": "The price comes in parts: the JR fare from Shinjuku to Otsuki plus the JR limited express charge, then the Fujikyu fare from Otsuki to Kawaguchiko (¥1,170) plus the Fujikyu limited express charge (¥600). The JR charge is the flat Chuo Line limited express rate (up to 100 km: ¥1,020 bought in advance, ¥1,280 bought on board), and reserved and seat-unspecified tickets cost the same. Eki-net Q Ticket (from November 2026) doesn't sell the Fujikyu fare or limited express ticket, and its QR code doesn't open the transfer gates at Otsuki."
+        },
+        "chuo_ltd_transfer": {
+          "name": "JR Limited Express Azusa or Kaiji to Otsuki, then the Fujikyu Line",
+          "short": "Azusa or Kaiji + Fujikyu",
+          "seat": "JR section all reserved (seat-unspecified tickets too, as on the Fuji Excursion); no seat reservations on Fujikyu local trains",
+          "ic_note": "you need a separate JR limited express ticket; for the fare you can tap a Suica or other IC card at the Otsuki transfer gate and carry on onto the Fujikyu Line.",
+          "buy": "JR limited express ticket: JR ticket offices, reserved-seat ticket machines, Eki-net; Fujikyu Line: station ticket machines or an IC card",
+          "notes": "The backup when the Fuji Excursion is full. At Otsuki, change to a Fujikyu local train or to one of Fujikyu's own limited expresses, the Fujisan View Express or the Fujisan Limited Express (about 45 minutes from Otsuki to Kawaguchiko); these need a Fujikyu limited express charge, and a reserved seat costs extra."
+        },
+        "jr_through_local": {
+          "name": "JR through local train (Tokyo or Shinjuku direct to Kawaguchiko)",
+          "short": "JR through local train",
+          "seat": "Commuter-style seats (no reservations)",
+          "ic_note": "no limited express ticket, fare only; transit IC cards work on the whole Fujikyu Line.",
+          "freq": "2 trains a day to Kawaguchiko (leaving Tokyo in the late afternoon and evening) and 2 from Kawaguchiko to Tokyo (early morning); times differ slightly on weekdays and weekends.",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "E233 series trains; between Tokyo and Takao they run as rapid services (Commuter Rapid or Chuo Special Rapid on weekdays, Chuo Special Rapid on weekends and holidays), with no change at Otsuki. No through trains go to Kawaguchiko in the daytime."
+        },
+        "bus_shinjuku": {
+          "name": "Highway bus: Shinjuku to Fuji Five Lakes (Keio / Fujikyu)",
+          "short": "Highway bus from Busta Shinjuku",
+          "seat": "Assigned seats (you're given a seat when you buy; you can't choose it)",
+          "freq": "55 departures a day from Busta Shinjuku to Kawaguchiko Station (6:45 to 22:25), about every 10 minutes in the morning; 55 a day from Kawaguchiko Station to Busta Shinjuku (6:30 to 20:15). The same timetable on weekdays and weekends.",
+          "buy": "FUJIYAMA CONNECT (Fujikyu's official booking site; cheaper if you pay online), the Fujikyu call center, the Keio Highway Bus reservation center; in person: the Busta Shinjuku bus ticket counter (5:40 to 23:45), Kawaguchiko Station (6:30 to 19:00), Mt. Fuji (Fujisan) Station, the Fuji-Q Highland bus terminal",
+          "reserve": "Booking opens on the same date one month before travel and closes 10 minutes before departure; phone bookings on the first day start at 9:00.",
+          "notes": "Shinjuku to Fuji-Q Highland or Kawaguchiko Station: ¥2,200 for adults, ¥2,000 if you pay online; children half price. The operator gives about 1 hour 45 minutes from Busta Shinjuku to Kawaguchiko Station, and traffic can cause delays. Keio and Fujikyu buses roughly alternate."
+        },
+        "bus_tokyo": {
+          "name": "Highway bus: Tokyo Station to Fuji Five Lakes",
+          "short": "Highway bus from Tokyo Station",
+          "seat": "All seats reserved; buy your ticket in advance",
+          "ic_note": "tickets bought at the stop or on board are cash only; Suica, PASMO and other e-money aren't accepted.",
+          "freq": "17 buses a day from Tokyo Station to Kawaguchiko Station (6:20 to 18:10), 17 back (7:30 to 19:30)",
+          "buy": "Book through the Fujikyu call center or online, then pay at a convenience store or at a counter such as Kawaguchiko or Mt. Fuji (Fujisan) Station",
+          "reserve": "Booking opens on the same date of the previous month",
+          "notes": "Tokyo Station has two boarding points, Yaesu South Exit and Yaesu North Exit (Tekko Building); board at the one on your booking. Buses to Tokyo drop off at the Nihombashi Exit. No rest stop on the way."
+        },
+        "bus_shibuya": {
+          "name": "Highway bus: Shibuya to Fuji Five Lakes",
+          "short": "Highway bus from Shibuya",
+          "seat": "All seats reserved",
+          "freq": "12 buses a day from Shibuya Mark City to Kawaguchiko Station (6:05 to 19:00; the 19:00 runs on certain days only), 11 back",
+          "buy": "Book through the Fujikyu call center or online; pay at a convenience store or a counter",
+          "reserve": "Booking opens one month before travel",
+          "notes": "¥2,300 for adults, ¥2,100 if you pay online. Some buses go via Gotemba Premium Outlets and take longer. Run jointly by Fujikyu, Fuji Express, Tokyu Bus and Keio Bus."
+        },
+        "bus_haneda": {
+          "name": "Highway bus: Haneda Airport and Shinagawa to Fuji Five Lakes",
+          "short": "Highway bus from Haneda",
+          "seat": "Booked in advance for a specific bus; if there are empty seats on the day you can board without booking",
+          "freq": "2 buses a day to Kawaguchiko (Haneda Terminal 3 at 6:45 and 11:50), 2 back",
+          "buy": "Book through the Fujikyu call center or the Hassha Orai Net booking site, then pay by 17:00 the day before at a counter such as Kawaguchiko Station or at LAWSON or FamilyMart; Keikyu counters have their own booking channel",
+          "reserve": "Booking opens on the same date one month before travel; online bookings are for up to 3 people at a time",
+          "notes": "¥3,300 from Haneda Airport, ¥2,300 from the Konan Exit of Shinagawa Station."
+        },
+        "bus_narita": {
+          "name": "Highway bus: Narita Airport to Fuji Five Lakes",
+          "short": "Highway bus from Narita",
+          "seat": "No more passengers than seats",
+          "ic_note": "payment on board is cash only; Suica, PASMO and other e-money aren't accepted.",
+          "freq": "2 buses a day to Kawaguchiko (Terminal 3 at 10:25 and 10:55), 1 a day back",
+          "buy": "Book online or through the reservation center, then pay at a convenience store",
+          "reserve": "Booking opens on the same date of the previous month",
+          "notes": "The operator lists adult fares from ¥6,000; there's a rest stop on the way."
+        },
+        "car": {
+          "name": "Driving (Chuo Expressway)",
+          "short": "Driving",
+          "notes": "Take the Shuto Expressway onto the Chuo Expressway, then branch off toward Kawaguchiko IC at Otsuki JCT. Tolls depend on where you join, the vehicle type and ETC time discounts; check NEXCO Central Japan's official toll search before you go."
+        }
+      },
+      "routes": {
+        "shinjuku_jr|fuji_excursion|Kawaguchiko": {
+          "from": "Shinjuku", "to": "Kawaguchiko",
+          "fn": "Fare ¥2,580 (JR Shinjuku to Otsuki ¥1,410 + Fujikyu ¥1,170) + limited express ticket ¥1,620 (JR section ¥1,020 + Fujikyu section ¥600)"
+        },
+        "shinjuku_jr|fuji_excursion|Mt. Fuji (Fujisan)": {
+          "from": "Shinjuku", "to": "Mt. Fuji (Fujisan)",
+          "fn": "Fare ¥2,450 (JR Shinjuku to Otsuki ¥1,410 + Fujikyu ¥1,040) + limited express ticket ¥1,620 (JR section ¥1,020 + Fujikyu section ¥600)"
+        },
+        "shinjuku_jr|chuo_ltd_transfer|Kawaguchiko": {
+          "from": "Shinjuku", "to": "Kawaguchiko",
+          "fn": "Fare ¥2,580 + JR limited express ticket ¥1,020 (bought in advance); Fujikyu's own limited express from Otsuki adds a ¥400 limited express ticket (¥200 more for a reserved seat)",
+          "tn": "Change to the Fujikyu Line at Otsuki"
+        },
+        "tokyo|jr_through_local|Kawaguchiko": {
+          "from": "Tokyo", "to": "Kawaguchiko",
+          "fn": "JR fare from Tokyo to Otsuki + Fujikyu fare from Otsuki to Kawaguchiko ¥1,170 (IC ¥1,161); no limited express ticket",
+          "tn": "No change on the through trains; only 2 a day, late afternoon and evening"
+        },
+        "shinjuku_jr|jr_through_local|Kawaguchiko": {
+          "from": "Shinjuku", "to": "Kawaguchiko",
+          "fn": "JR Shinjuku to Otsuki ¥1,410 + Fujikyu ¥1,170; no limited express ticket",
+          "tn": "No change on the through trains; only 2 a day, late afternoon and evening"
+        },
+        "busta|bus_shinjuku|Kawaguchiko Station": {
+          "from": "Busta Shinjuku", "to": "Kawaguchiko Station",
+          "fn": "¥2,000 if you pay online; children half price"
+        },
+        "tokyo|bus_tokyo|Kawaguchiko Station": {
+          "from": "Tokyo Station (Yaesu South Exit)", "to": "Kawaguchiko Station",
+          "fn": "Children ¥1,150"
+        },
+        "shibuya|bus_shibuya|Kawaguchiko Station": {
+          "from": "Shibuya Mark City", "to": "Kawaguchiko Station",
+          "fn": "¥2,100 if you pay online; buses via Gotemba take longer"
+        },
+        "hnd|bus_haneda|Kawaguchiko Station": {
+          "from": "Haneda Airport Terminal 3", "to": "Kawaguchiko Station",
+          "fn": "¥2,300 from the Konan Exit of Shinagawa Station",
+          "tn": "Only 2 buses a day"
+        },
+        "nrt|bus_narita|Kawaguchiko Station": {
+          "from": "Narita Airport Terminal 3", "to": "Kawaguchiko Station",
+          "fn": "The operator lists it as from ¥6,000",
+          "tn": "Only 2 buses a day"
+        }
+      },
+      "discounts": {
+        "JR TOKYO Wide Pass": {
+          "price_text": "Adults ¥16,000, children ¥8,000",
+          "who": "Holders of a non-Japanese passport only; you have to show your original passport to buy and collect it",
+          "valid": "3 consecutive days from a start date you choose",
+          "where": "The ticket offices listed on JR East's official page on buying the pass, or book first on JR-EAST Train Reservation",
+          "note": "Covers JR East lines and the whole Fujikyu Line, including reserved ordinary-car seats on the Fuji Excursion (nothing extra to pay on either the JR or the Fujikyu section). Reserved seats on Fujikyu's own Fujisan View Express and Fujisan Limited Express, and the Fuji Tozan Densha, cost extra."
+        },
+        "富士急特急一日券（2 日間）": {
+          "name": "Fujikyu Limited Express Free Ticket (2 days)",
+          "price_text": "Adults ¥3,000, children ¥1,500",
+          "who": "Anyone",
+          "valid": "2 days",
+          "where": "Ticket windows at Otsuki, Tsurubunkadaigakumae, Shimoyoshida, Mt. Fuji (Fujisan), Fuji-Q Highland and Kawaguchiko stations; also sold as a mobile ticket",
+          "note": "Covers only the Fujikyu Line from Otsuki to Kawaguchiko (including unreserved seats on Fujikyu's own limited expresses); on the Fuji Excursion you still need a reserved limited express ticket or a seat-unspecified ticket, and the JR section is extra."
+        },
+        "富士山・富士五湖 Passport（富士急電車套票）": {
+          "price_text": "Adults ¥4,700, children ¥2,360",
+          "who": "Anyone",
+          "valid": "2 days",
+          "where": "The Fujikyu window at Otsuki Station, Mt. Fuji (Fujisan) Station, Kawaguchiko Station, Fujikyu bus counters such as Mori no Eki Asahigaoka, and major travel agencies; also sold as a mobile ticket",
+          "note": "The whole Fujikyu Line (Otsuki to Kawaguchiko) plus the Fuji Five Lakes sightseeing buses and regular local buses; limited expresses need a limited express ticket, and the buses to the Fifth Station and highway buses aren't included. A version covering only Shimoyoshida to Kawaguchiko costs ¥3,300."
+        }
+      }
+    },
+    "tokyo-nikko": {
+      "options": {
+        "spacia_x": {
+          "name": "Tobu Limited Express SPACIA X",
+          "short": "SPACIA X",
+          "seat": "All seats reserved: Standard Seat, Premium Seat and special room-type seats (Cockpit Suite ¥18,000 per room, Compartment ¥8,000 per room, Box Seat ¥400 per room, Cockpit Lounge ¥500 per person); the special seats are charged on top of a Standard Seat limited express ticket",
+          "ic_note": "you can pay the fare with PASMO, Suica or another transit IC card; the limited express ticket is separate",
+          "freq": "6 regular trains a day from Asakusa (4 to Tobu-Nikko, 2 to Kinugawa-Onsen) and 6 back, plus extra trains on some days",
+          "buy": "Online: Tobu's own booking site (TOBUCHIKE) or TOBU Japan Trip Tickets for overseas visitors; ticket machines or windows at Tobu stations; travel agencies such as Tobu Top Tours",
+          "reserve": "Booking recommended. Limited express tickets go on sale at 9:00, one month before the travel date",
+          "notes": "Tobu's official timetable gives about 1 hour 50 minutes from Asakusa to Tobu-Nikko. Seasonal limited express pricing applies only to the limited express ticket; special-seat charges stay the same"
+        },
+        "kegon": {
+          "name": "Tobu Limited Express Kegon / Revaty Kegon",
+          "short": "Kegon",
+          "seat": "All seats reserved",
+          "ic_note": "you can pay the fare with PASMO, Suica or another transit IC card; the limited express ticket is separate",
+          "buy": "Ticket machines and windows at Tobu stations, Tobu's online booking (TOBUCHIKE)",
+          "reserve": "Limited express tickets go on sale at 9:00, one month before the travel date",
+          "notes": "The Revaty Kegon usually runs coupled to a Revaty Aizu and splits at Shimo-Imaichi; the front 3 cars go to Tobu-Nikko. Trains to Kinugawa-Onsen are the Kinu and Revaty Kinu"
+        },
+        "tobu_local": {
+          "name": "Tobu local and rapid trains (with changes)",
+          "short": "Tobu local trains",
+          "seat": "Commuter seats (no reservations)",
+          "ic_note": "PASMO, Suica and other transit IC cards accepted",
+          "buy": "Ticket machines at Tobu stations, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "The cheapest way: fare only, ¥1,400 (Asakusa to Tobu-Nikko), but you have to change trains"
+        },
+        "jr_direct": {
+          "name": "JR-Tobu through Limited Express SPACIA Nikko / Kinugawa",
+          "short": "JR-Tobu through limited express",
+          "seat": "All seats reserved",
+          "ic_note": "you can't ride on PASMO, Suica or commuter passes; buy the limited express ticket and fare ticket beforehand",
+          "freq": "SPACIA Nikko: 1 round trip a day between JR Shinjuku and Tobu-Nikko; Kinugawa: JR Shinjuku to Kinugawa-Onsen",
+          "buy": "JR East's Eki-net (online) and ticket windows at Tobu stations; Tobu's ticket machines and TOBUCHIKE don't sell them",
+          "reserve": "JR-Tobu through limited express tickets go on sale at 10:00, one month before the travel date",
+          "notes": "Stops at JR Shinjuku, Ikebukuro, Urawa and Omiya, then joins the Tobu line at Kurihashi. About 2 hours from Shinjuku to Tobu-Nikko. The JR TOKYO Wide Pass covers it (see discount tickets)"
+        },
+        "shinkansen": {
+          "name": "Tohoku Shinkansen to Utsunomiya, then the JR Nikko Line",
+          "short": "Shinkansen + JR Nikko Line",
+          "seat": "The Shinkansen has unreserved and reserved cars (depending on the train); no reservations on Nikko Line local trains",
+          "freq": "JR Nikko Line from Utsunomiya to Nikko roughly once an hour in the daytime (weekdays 5:57 to 22:48); Nikko to Utsunomiya 5:07 to 21:52",
+          "buy": "JR East ticket offices, Eki-net",
+          "notes": "Arrives at JR Nikko Station, not Tobu-Nikko Station. Suits holders of the JR TOKYO Wide Pass or the Japan Rail Pass"
+        }
+      },
+      "routes": {
+        "asakusa|spacia_x|Tobu-Nikko": {
+          "from": "Asakusa", "to": "Tobu-Nikko",
+          "fn": "Fare ¥1,400 + Standard Seat limited express ticket ¥1,940; Premium Seat ticket ¥2,520 (¥3,920 in total). Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)"
+        },
+        "kitasenju|spacia_x|Tobu-Nikko": {
+          "from": "Kita-Senju", "to": "Tobu-Nikko",
+          "fn": "Fare ¥1,400 + Standard Seat limited express ticket ¥1,940; Premium Seat ticket ¥2,520. Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)"
+        },
+        "asakusa|spacia_x|Kinugawa-Onsen": {
+          "from": "Asakusa", "to": "Kinugawa-Onsen",
+          "fn": "Fare ¥1,590 + Standard Seat limited express ticket ¥1,940; Premium Seat ticket ¥2,520. Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)",
+          "tn": "No change (on trains bound for Kinugawa-Onsen)"
+        },
+        "kitasenju|spacia_x|Kinugawa-Onsen": {
+          "from": "Kita-Senju", "to": "Kinugawa-Onsen",
+          "fn": "Fare ¥1,400 + Standard Seat limited express ticket ¥1,940. Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)"
+        },
+        "asakusa|kegon|Tobu-Nikko": {
+          "from": "Asakusa", "to": "Tobu-Nikko",
+          "fn": "Fare ¥1,400 + limited express ticket ¥1,650 (same for the Kegon and Revaty Kegon). Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)",
+          "tn": "No change (on the Revaty Kegon the front 3 cars go to Tobu-Nikko and the rear 3 to Aizu-Tajima, so sit in the right car)"
+        },
+        "kitasenju|kegon|Tobu-Nikko": {
+          "from": "Kita-Senju", "to": "Tobu-Nikko",
+          "fn": "Fare ¥1,400 + limited express ticket ¥1,650. Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)"
+        },
+        "asakusa|kegon|Kinugawa-Onsen": {
+          "from": "Asakusa", "to": "Kinugawa-Onsen",
+          "fn": "Fare ¥1,590 + limited express ticket ¥1,650 (Kinu or Revaty Kinu). Regular-season prices; limited express tickets cost ¥200 more in busy periods and ¥200 less in quiet periods (dates on Tobu's seasonal fare calendar)",
+          "tn": "No change (on a Kinu or Revaty Kinu)"
+        },
+        "asakusa|tobu_local|Tobu-Nikko": {
+          "from": "Asakusa", "to": "Tobu-Nikko",
+          "tn": "You change trains on the way; where and how many times depends on the train"
+        },
+        "shinjuku|jr_direct|Tobu-Nikko": {
+          "from": "JR Shinjuku", "to": "Tobu-Nikko",
+          "fn": "JR fare + Tobu fare + limited express charge; IC cards not accepted, so buy the limited express ticket and fare ticket first",
+          "tn": "No change (SPACIA Nikko, 1 round trip a day)"
+        },
+        "ikebukuro|jr_direct|Tobu-Nikko": {
+          "from": "JR Ikebukuro", "to": "Tobu-Nikko"
+        },
+        "shinjuku|jr_direct|Kinugawa-Onsen": {
+          "from": "JR Shinjuku", "to": "Kinugawa-Onsen",
+          "tn": "No change (Kinugawa)"
+        },
+        "tokyo|shinkansen|Nikko": {
+          "from": "Tokyo", "to": "JR Nikko",
+          "fn": "JR fare + Tohoku Shinkansen limited express ticket (Tokyo to Utsunomiya)",
+          "tn": "Change at Utsunomiya to a JR Nikko Line local train; Utsunomiya to Nikko takes about 40 to 43 minutes, roughly once an hour in the daytime. Example: Yamabiko 51 leaves Tokyo 6:04 and arrives Utsunomiya 6:52, connecting with the 7:02 Nikko Line train that arrives Nikko 7:45 (101 minutes in all)"
+        }
+      },
+      "discounts": {
+        "NIKKO PASS world heritage area": {
+          "price_text": "Adults ¥3,000, children ¥1,500",
+          "who": "Sold only to foreign visitors; Japanese nationals travelling with a foreign visitor can also buy it",
+          "valid": "2 days",
+          "where": "Tobu's Tourist Information Center ASAKUSA, AC Hotel by Marriott Tokyo Ginza or Courtyard Marriott Ginza Tobu Hotel (on sale from one month before the day of use), or a digital ticket online",
+          "note": "Includes one round trip between Asakusa and Shimo-Imaichi, unlimited rides on Tobu lines between Shimo-Imaichi, Tobu-Nikko and Shin-Fujiwara, and Tobu buses within the World Heritage area; limited expresses need a separate limited express ticket, and shrine and temple admission isn't included"
+        },
+        "NIKKO PASS all area": {
+          "price_text": "Adults ¥8,000, children ¥4,000",
+          "who": "Sold only to foreign visitors; Japanese nationals travelling with a foreign visitor can also buy it",
+          "valid": "4 days",
+          "where": "The same places as the World Heritage Area pass",
+          "note": "Adds all Tobu buses in the Nikko area (Lake Chuzenji, Yumoto and more), the Lake Chuzenji cruise boat (mid-April to November 30), the Edo Wonderland shuttle and more; limited expresses need a separate limited express ticket"
+        },
+        "JR TOKYO Wide Pass（JR 東京廣域周遊券）": {
+          "price_text": "Adults ¥16,000, children ¥8,000",
+          "who": "Holders of a non-Japanese passport only; you have to show your original passport to buy and collect it",
+          "valid": "3 consecutive days from a start date you choose",
+          "where": "The ticket offices listed by JR East, or book first on JR-EAST Train Reservation",
+          "note": "Covers reserved ordinary-car seats on the JR-Tobu through limited expresses, and Tobu local and rapid trains between Shimo-Imaichi and Tobu-Nikko or Kinugawa-Onsen. Between Kurihashi and Shimo-Imaichi only the JR-Tobu through limited expresses are covered; Tobu limited expresses that start or end at a Tobu station (SPACIA X, Kegon and others) aren't. The JR Tohoku Shinkansen from Tokyo to Utsunomiya and the JR Nikko Line are covered too"
+        },
+        "世界遺產巡迴巴士一日券（世界遺産めぐり手形）": {
+          "price_text": "Adults ¥600, children ¥300",
+          "who": "Anyone",
+          "valid": "The day of use",
+          "where": "The Tourist Center window at Tobu-Nikko Station (8:20 to 16:20), or the NIKKO MaaS app",
+          "note": "Unlimited rides for the day, mainly on the World Heritage Sightseeing Bus route"
+        }
+      }
+    },
+    "osaka-kyoto": {
+      "options": {
+        "jr_special_rapid": {
+          "name": "JR Special Rapid Service (JR Kyoto Line)",
+          "short": "JR Special Rapid",
+          "seat": "Mostly unreserved; some trains have a paid reserved car (A-Seat or Ureshi-to)",
+          "ic_note": "tap in with ICOCA or another transit IC card.",
+          "freq": "4 Special Rapid trains an hour from Osaka toward Kyoto in the daytime (same on weekdays and weekends); first train 6:33 on weekdays, 7:15 on weekends and holidays",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "Fastest about 29 minutes from Osaka to Kyoto with no change; the fare is the same as on local trains, with no limited express charge."
+        },
+        "jr_shinkansen": {
+          "name": "Tokaido Shinkansen (Shin-Osaka to Kyoto)",
+          "short": "Shinkansen",
+          "seat": "Unreserved and reserved cars (Nozomi, Hikari, Kodama)",
+          "ic_note": "you need the fare plus a limited express ticket; whether you can go through the Shinkansen gates on ICOCA alone isn't confirmed yet.",
+          "freq": "157 trains toward Kyoto from Shin-Osaka on weekdays, 194 on weekends and holidays (6:00 to 22:30)",
+          "buy": "JR ticket machines, JR ticket offices",
+          "reserve": "No booking for unreserved seats; reserved seats are bought separately",
+          "notes": "The ride is about 13 to 14 minutes, but you have to get to Shin-Osaka first; the fare is ¥580 plus an ¥870 unreserved limited express ticket."
+        },
+        "hankyu_kyoto": {
+          "name": "Hankyu Kyoto Line (Limited Express, Semi-Limited Express and others)",
+          "short": "Hankyu",
+          "seat": "Mostly unreserved; car 4 of Limited Express, Commuter Limited Express and Semi-Limited Express trains is the paid reserved car PRiVACE",
+          "ic_note": "tap in with ICOCA or another IC card; if you add PRiVACE on board you can also pay from your IC card balance.",
+          "freq": "6 limited-express-type trains an hour (Limited Express, Semi-Limited Express and others) from Osaka-umeda to Kyoto-kawaramachi in the daytime",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking for ordinary cars; PRiVACE can be booked on the official site from 0:00, 14 days before travel",
+          "notes": "The terminus, Kyoto-kawaramachi, is at Shijo-Kawaramachi, and Karasuma is at Shijo-Karasuma; Hankyu doesn't go to JR Kyoto Station. The sightseeing train Kyo-train Garaku runs only on weekends and holidays, 4 round trips a day, at the ordinary fare."
+        },
+        "keihan_main": {
+          "name": "Keihan Main Line (Limited Express, Rapid Limited Express Rakuraku and others)",
+          "short": "Keihan",
+          "seat": "Mostly unreserved; Limited Express and some other trains have the paid reserved Premium Car (car 6; cars 5 and 6 on some trains)",
+          "ic_note": "ICOCA, Suica, PASMO and other IC cards work at the gates; the cashless platform machines that sell Premium Car tickets take IC cards too.",
+          "freq": "5 to 6 trains an hour with a Premium Car from Yodoyabashi in the daytime",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking for ordinary cars; Premium Car tickets go on sale at 10:00, 14 days before travel",
+          "notes": "Runs underground along the Kamo River, stopping at Gion-shijo, Sanjo and Demachiyanagi: the handiest line for Gion, Kiyomizu-dera and Shimogamo. Keihan doesn't go to JR Kyoto Station. From Namba, take the Osaka Metro Midosuji Line to Yodoyabashi (about 6 minutes) and change to Keihan."
+        }
+      },
+      "routes": {
+        "osaka_umeda|jr_special_rapid|Kyoto": {"from": "Osaka", "to": "Kyoto"},
+        "shin_osaka|jr_shinkansen|Kyoto": {
+          "from": "Shin-Osaka", "to": "Kyoto",
+          "fn": "Fare ¥580 + unreserved limited express ticket ¥870; with a reserved seat ¥2,880 in total on the Nozomi, ¥2,670 on the Hikari"
+        },
+        "osaka_umeda|hankyu_kyoto|Kyoto-kawaramachi": {
+          "from": "Osaka-umeda (Hankyu)", "to": "Kyoto-kawaramachi",
+          "fn": "No limited express ticket needed; PRiVACE ¥500 extra",
+          "tn": "The Kyo-train Garaku (Rapid Limited Express) also takes 43 minutes"
+        },
+        "osaka_umeda|hankyu_kyoto|Karasuma": {
+          "from": "Osaka-umeda (Hankyu)", "to": "Karasuma",
+          "fn": "No limited express ticket needed; PRiVACE ¥500 extra",
+          "tn": "At Karasuma you can change to the Kyoto Municipal Subway Karasuma Line for Kyoto Station"
+        },
+        "yodoyabashi|keihan_main|Gion-shijo": {
+          "from": "Yodoyabashi (Keihan)", "to": "Gion-shijo",
+          "fn": "No limited express ticket needed; Premium Car ¥500 extra"
+        },
+        "yodoyabashi|keihan_main|Sanjo": {
+          "from": "Yodoyabashi (Keihan)", "to": "Sanjo",
+          "fn": "No limited express ticket needed; Premium Car ¥500 extra"
+        },
+        "yodoyabashi|keihan_main|Demachiyanagi": {
+          "from": "Yodoyabashi (Keihan)", "to": "Demachiyanagi",
+          "fn": "No limited express ticket needed; Premium Car ¥500 extra"
+        },
+        "kyobashi|keihan_main|Gion-shijo": {
+          "from": "Kyobashi (Keihan)", "to": "Gion-shijo",
+          "fn": "No limited express ticket needed; Premium Car ¥500 extra",
+          "tn": "You can get to Kyobashi on the JR Osaka Loop Line"
+        }
+      },
+      "discounts": {
+        "京阪 京都・大阪觀光通票": {
+          "price_text": "1-day pass ¥1,650 / 24-hour pass ¥1,850",
+          "who": "For visitors to Japan (the operator's wording)",
+          "valid": "Unlimited rides on all Keihan lines (except the Otsu Line) and the Iwashimizu-hachimangu cable car; the 1-day pass can be started from 3:00 on the day of use, the 24-hour pass from any time you choose",
+          "where": "Digital ticket from Keihan's official site or trip.KANSAI (scan the QR code at the gates)",
+          "note": "The Premium Car is still ¥500 extra. There's also a Kyoto-only KYOTO SIGHTSEEING PASS (¥1,100 / ¥1,300) that doesn't cover the Osaka section."
+        },
+        "阪急 1day 通票": {
+          "price_text": "¥1,300 (adult tickets only)",
+          "who": "Anyone (not only foreign visitors)",
+          "valid": "Unlimited rides on all Hankyu lines (except the Kobe Kosoku Line) on any one day; usable between April 1, 2026 and April 30, 2027, within 3 months of buying it",
+          "where": "The Surutto QRtto website or the Hankyu app, paid by credit card; scan the QR code on your phone at the gates",
+          "note": "Osaka-umeda to Kyoto-kawaramachi is ¥410 one way; add up the trips you plan that day, such as Arashiyama, to compare."
+        },
+        "JR 關西迷你周遊券": {
+          "name": "JR Kansai Mini Pass",
+          "price_text": "3 days ¥3,000 (children ¥1,500)",
+          "who": "Holders of a foreign government passport entering Japan with Temporary Visitor status; not Japanese nationals, even with permanent residency in another country",
+          "valid": "3 consecutive days of unlimited JR Special Rapid, Rapid and local trains within the Kansai area; no Shinkansen, and limited expresses need a separate ticket",
+          "where": "Buy an exchange voucher (e-ticket) from a travel agency outside Japan, then exchange it in Japan with your passport",
+          "note": "The area covers Kyoto, Osaka, Namba, Kobe and Nara."
+        }
+      }
+    },
+    "kyoto-nara": {
+      "options": {
+        "kintetsu_express": {
+          "name": "Kintetsu Kyoto Line Express",
+          "short": "Kintetsu Express",
+          "seat": "Unreserved",
+          "ic_note": "tap in with ICOCA or another transit IC card.",
+          "freq": "About 1 to 2 Express trains an hour run straight from Kyoto to Kintetsu-Nara in the daytime; on other trains, change at Yamato-Saidaiji",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "Many Express trains go to Tenri or Kashiharajingu-mae; for central Nara you have to change at Yamato-Saidaiji, so check the destination before you board."
+        },
+        "kintetsu_ltd": {
+          "name": "Kintetsu Limited Express",
+          "short": "Kintetsu Limited Express",
+          "seat": "All seats reserved",
+          "ic_note": "you can pay the fare with ICOCA or another IC card; the limited express ticket is separate.",
+          "freq": "About 1 to 2 Limited Express trains an hour straight from Kyoto to Kintetsu-Nara in the daytime",
+          "buy": "Kintetsu's online ticketless service, limited express ticket windows at major Kintetsu stations",
+          "reserve": "All seats reserved; on sale from 10:30, one month before travel",
+          "notes": "About 33 minutes from Kyoto to Kintetsu-Nara: fare ¥760 plus a ¥520 limited express ticket."
+        },
+        "aoniyoshi": {
+          "name": "Kintetsu Sightseeing Limited Express Aoniyoshi",
+          "short": "Aoniyoshi",
+          "seat": "All seats reserved (twin seats and salon seats)",
+          "ic_note": "you can pay the fare with ICOCA or another IC card; the limited express ticket and special car ticket are separate.",
+          "freq": "3 trains a day from Kyoto to Kintetsu-Nara (10:55, 12:55, 14:55), 4 a day from Kintetsu-Nara to Kyoto",
+          "buy": "Kintetsu's online ticketless service, windows at major Kintetsu stations, travel agencies",
+          "reserve": "On sale from 10:30, one month before travel",
+          "notes": "As a rule it runs every day except Thursdays; days it doesn't run are on the official operating calendar. The cost is the fare + a ¥520 limited express charge + a ¥210 special car charge; one person using a twin seat also pays a child's limited express ticket and special car ticket. It can't be booked as a connection with other limited expresses."
+        },
+        "jr_nara_line": {
+          "name": "JR Nara Line (Miyakoji Rapid and others)",
+          "short": "JR Nara Line",
+          "seat": "Mostly unreserved; Miyakoji Rapid and Regional Rapid trains have a paid Ureshi-to car",
+          "ic_note": "tap in with ICOCA or another transit IC card.",
+          "freq": "2 Miyakoji Rapid trains an hour from Kyoto toward Nara in the daytime (weekdays, leaving 9:34 to 19:03)",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking for ordinary seats; Ureshi-to costs ¥330 extra",
+          "notes": "The Miyakoji Rapid stops at Inari (Fushimi Inari Taisha is right outside the station): Kyoto to Inari is 5 minutes and ¥150, so you can visit Fushimi Inari first and carry on to Nara on the same line. It arrives at JR Nara Station, further from Nara Park than Kintetsu-Nara Station. On weekends and holidays there's also one all-reserved Limited Express Inishie (leaving Kyoto 10:42, leaving Nara 16:13)."
+        }
+      },
+      "routes": {
+        "kyoto_st|kintetsu_express|Kintetsu-Nara": {
+          "from": "Kyoto (Kintetsu)", "to": "Kintetsu-Nara",
+          "tn": "On Express trains not bound for Kintetsu-Nara, change at Yamato-Saidaiji"
+        },
+        "kyoto_st|kintetsu_ltd|Kintetsu-Nara": {
+          "from": "Kyoto (Kintetsu)", "to": "Kintetsu-Nara",
+          "fn": "Fare ¥760 + limited express ticket ¥520"
+        },
+        "kyoto_st|aoniyoshi|Kintetsu-Nara": {
+          "from": "Kyoto (Kintetsu)", "to": "Kintetsu-Nara",
+          "fn": "Fare ¥760 + limited express ticket ¥520 + special car ticket ¥210 (per adult)"
+        },
+        "kyoto_st|jr_nara_line|Nara": {
+          "from": "Kyoto (JR)", "to": "JR Nara",
+          "fn": "No limited express ticket needed; Ureshi-to ¥330 extra"
+        },
+        "kyoto_st|jr_nara_line|Inari": {
+          "from": "Kyoto (JR)", "to": "Inari",
+          "tn": "Both the Miyakoji Rapid and local trains stop here"
+        },
+        "inari|jr_nara_line|Nara": {
+          "from": "Inari", "to": "JR Nara",
+          "fn": "No limited express ticket needed; Ureshi-to ¥330 extra"
+        }
+      },
+      "discounts": {
+        "近鐵周遊券 1 日": {
+          "price_text": "1 day ¥1,900 (children ¥950); 2 days ¥3,700 (children ¥1,850)",
+          "who": "Temporary visitors entering Japan for sightseeing (the operator's wording)",
+          "valid": "Unlimited Kintetsu rides within the designated Osaka, Nara and Kyoto area; limited expresses need a separate limited express ticket",
+          "where": "Digital ticket bought online (scan your phone at the gates); the magnetic paper ticket stopped being sold on March 31, 2025",
+          "note": "Carry your passport when you use it; the purchase conditions are on Kintetsu's English conditions page."
+        },
+        "JR 關西迷你周遊券": {
+          "name": "JR Kansai Mini Pass",
+          "price_text": "3 days ¥3,000 (children ¥1,500)",
+          "who": "Holders of a foreign government passport entering Japan with Temporary Visitor status; not Japanese nationals, even with permanent residency in another country",
+          "valid": "3 consecutive days of unlimited JR Rapid and local trains within the Kansai area; limited expresses need a separate ticket",
+          "where": "Buy an exchange voucher (e-ticket) from a travel agency outside Japan, then exchange it in Japan with your passport",
+          "note": "Covers Kyoto and Nara; paid seats such as Ureshi-to cost extra."
+        }
+      }
+    },
+    "osaka-nara": {
+      "options": {
+        "kintetsu_nara_line": {
+          "name": "Kintetsu Nara Line (Rapid Express, Express)",
+          "short": "Kintetsu Rapid Express",
+          "seat": "Unreserved",
+          "ic_note": "tap in with ICOCA or another transit IC card.",
+          "freq": "3 Rapid Express trains an hour from Osaka-Namba to Kintetsu-Nara in the daytime, plus about 2 to 3 Express trains",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "Many Rapid Express trains run through from Kobe-Sannomiya on the Hanshin line. Kintetsu-Nara Station is the closest to Nara Park and Todaiji."
+        },
+        "jr_yamatoji": {
+          "name": "JR Yamatoji Rapid (Yamatoji Line)",
+          "short": "JR Yamatoji Rapid",
+          "seat": "Mostly unreserved; some trains have a paid Ureshi-to car",
+          "ic_note": "tap in with ICOCA or another transit IC card.",
+          "freq": "4 Yamatoji Rapid trains an hour from Osaka Station (Loop Line) in the daytime",
+          "buy": "Ordinary ticket machines, or tap in with an IC card",
+          "reserve": "No booking for ordinary seats",
+          "notes": "Runs from Osaka Station round the Osaka Loop Line via Tennoji to Nara; boarding at Tennoji is quicker. In the evening most trains from Nara go to JR Namba, not Osaka Station. On weekday evenings there are also direct rapid trains via the Osaka Higashi Line (from the underground platforms at Osaka Station), and on weekends the Limited Express Mahoroba."
+        }
+      },
+      "routes": {
+        "namba|kintetsu_nara_line|Kintetsu-Nara": {"from": "Osaka-Namba", "to": "Kintetsu-Nara"},
+        "namba|kintetsu_ltd|Kintetsu-Nara": {
+          "from": "Osaka-Namba", "to": "Kintetsu-Nara",
+          "fn": "Fare ¥680 + limited express ticket ¥520"
+        },
+        "namba|aoniyoshi|Kintetsu-Nara": {
+          "from": "Osaka-Namba", "to": "Kintetsu-Nara",
+          "fn": "Fare ¥680 + limited express ticket ¥520 + special car ticket ¥210 (per adult)"
+        },
+        "osaka_jr|jr_yamatoji|Nara": {"from": "Osaka (JR)", "to": "JR Nara"},
+        "tennoji|jr_yamatoji|Nara": {"from": "Tennoji (JR)", "to": "JR Nara"}
+      },
+      "discounts": {}
+    }
+  }
+}
