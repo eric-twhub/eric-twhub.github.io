@@ -1,6 +1,6 @@
 {
  "_說明": "九州觀景台英文版（/en/kyushu/observation-decks/ 與六個城市頁）。產生器在 en_pages/observation-decks-regions.py，欄位說明見該檔與 DECK_TRANSLATE。_of 是翻譯當時中文的雜湊，_zh 是翻譯當時的中文原文（中文改了可以拿來比對）。",
- "_of": "ccfd642d",
+ "_of": "536b62cb",
  "zh_json": "kyushu-decks.json",
  "region": "九州",
  "places": {
@@ -72,7 +72,7 @@
  },
  "free_intro": "These don't need a ticket (or their official sites don't say they charge). The observation floors of prefectural and city government buildings mostly give only their opening hours; where a site doesn't actually say 'free', I say so for each one. A few mountain viewpoints don't even give opening hours on their official sites.",
  "unverified": {
-  "豪斯登堡 Domtoren：官網的逐日時間只公布到 11/30，展望室在哪一區、要不要另外收費官網沒寫明": "Huis Ten Bosch Domtoren: the official day-by-day hours only go up to Nov 30, and the official site doesn't make clear which area the observation room is in or whether it costs extra",
+  "豪斯登堡 Domtoren：官網的逐日時間按月公布，展望室在哪一區、要不要另外收費官網沒寫明": "Huis Ten Bosch Domtoren: the official site publishes day-by-day hours month by month, and doesn't make clear which area the observation room is in or whether it costs extra",
   "福岡市役所 15 樓展望大廳、北九州市役所、熊本縣廳：樓層表有展望樓層名稱，但官網沒寫有沒有對一般人開放": "Fukuoka City Hall 15th-floor observation lobby, Kitakyushu City Hall and Kumamoto Prefectural Office: the floor guides name an observation floor, but the official sites don't say whether it is open to the public",
   "宮崎：縣廳展望室沒有開放說明；宮崎市新廳舍的戶外展望空間官網寫預定令和 12 年度後半才啟用": "Miyazaki: there's no information on opening the prefectural office's observation room to visitors; for the outdoor viewing space in Miyazaki City's new office building, the official site says it is planned to open in the second half of fiscal Reiwa 12",
   "鷲尾愛宕神社（福岡）：神社官網寫是眺望景點，但沒寫參拜時間": "Washio Atago Shrine (鷲尾愛宕神社, Fukuoka): the shrine's site describes it as a viewpoint but doesn't give visiting hours",
@@ -221,7 +221,7 @@
    }
   },
   "kokura": {
-   "_of": "009c19af",
+   "_of": "55724387",
    "name": "Kokura Castle keep (小倉城)",
    "short": "Kokura Castle",
    "area": "Kokura",
@@ -230,7 +230,6 @@
    "floor": "5th floor of the keep",
    "hours": "November to March 9:00–19:00; April to October 9:00–20:00",
    "last": "30 minutes before closing",
-   "sat_text": "Extended for the Christmas market from Nov 20 to Nov 29: open until 21:00 on Fridays and Sundays, and until 22:00 on Saturdays. The extension notice calls the Saturday 22:00 closing 'normal hours', but the regular hours say 19:00, so check the official notice before going on a Saturday evening",
    "closed": "Open every day of the year",
    "price_detail": "Adults ¥500 (Kitakyushu residents ¥400), junior high and high school students ¥300, elementary school students ¥150, preschoolers free; these are the new prices from Apr 1, 2026. Combined ticket for Kokura Castle and Kokura Castle Garden ¥700",
    "book": "No booking needed; the official site links to online tickets",
@@ -250,7 +249,6 @@
     "floor": "天守閣 5 樓",
     "hours": "11～3 月 9:00～19:00；4～10 月 9:00～20:00",
     "last": "關門前 30 分",
-    "sat_text": "11/20～11/29 配合聖誕市集延長：週五、週日開到 21:00，週六開到 22:00。延長公告把週六 22:00 寫成「通常通り」，但一般營業時間寫到 19:00，週六晚上去之前先看官網公告",
     "closed": "全年無休",
     "price_detail": "大人 500 円（北九州市民 400 円）、國高中 300 円、小學生 150 円，未就學免費；2026/4/1 起的新價格。小倉城＋小倉城庭園共通券 700 円",
     "book": "不用預約；官網有網路購票連結",
@@ -500,7 +498,7 @@
    }
   },
   "rakutenchi": {
-   "_of": "e6e7980a",
+   "_of": "234d0913",
    "name": "Beppu Rakutenchi observation terrace (ラクテンチ), cable car and admission",
    "short": "Rakutenchi",
    "area": "Hills west of Beppu",
@@ -509,7 +507,7 @@
    "floor": "Observation terrace in the park (the official site doesn't give the height)",
    "hours": "9:30–17:00",
    "last": "Last entry 1 hour before the park closes; the last car on the cable car timetable is at 17:00",
-   "closed": "Closing days follow the official operating calendar: Nov 24, Dec 1, Dec 2, Dec 8, Dec 9, Dec 15, Dec 16, and Jan 12 to Jan 31, 2027; from December the hours differ from day to day",
+   "closed": "Closing days follow the official operating calendar: Dec 2, Dec 8, Dec 9, Dec 15, Dec 16, and Jan 12 to Jan 31, 2027; the hours differ from day to day",
    "price_detail": "If you enter from the lower cable car station (Main Gate), admission includes the cable car round trip: adults (junior high and older) ¥1,300, children (age 3 to elementary school) ¥600, 2 and under free. Entering from Otobaru Gate up the hill (no cable car) costs ¥1,100 for adults. Rides cost extra",
    "book": "The official site doesn't say you need to book",
    "station": "From the east exit of JR Beppu Station, take a Kamenoi bus to Nagarekawa-dori 12-chome (流川通り12丁目), walk about 10 minutes to the lower cable car station (Main Gate) and ride the cable car up. Check the Kamenoi bus timetable for the bus number before you go",
@@ -522,7 +520,7 @@
     "floor": "園內展望露台（官網沒寫標高）",
     "hours": "9:30～17:00",
     "last": "最後入園是閉園前 1 小時；纜車時刻表的末班是 17:00",
-    "closed": "休園日照官網營業日曆：11/24、12/1、12/2、12/8、12/9、12/15、12/16，2027/1/12～1/31；12 月起每天時間不同",
+    "closed": "休園日照官網營業日曆：12/2、12/8、12/9、12/15、12/16，2027/1/12～1/31；每天時間不同",
     "price_detail": "從纜車下站（メインゲート）入園，入園費含纜車往返：大人（國中以上）1,300 円、小孩（3 歲到小學生）600 円，2 歲以下免費。從山上的乙原ゲート入園（不搭纜車）大人 1,100 円。遊樂設施另外收費",
     "book": "官網沒寫要預約",
     "station": "JR 別府站東口搭龜之井巴士到「流川通り12丁目」，走約 10 分到纜車下站（メインゲート），搭纜車上山；巴士號碼出發前查龜之井巴士時刻表"
@@ -1558,7 +1556,7 @@
  },
  "pages": {
   "/kyushu/observation-decks/": {
-   "_of": "8b3b9498",
+   "_of": "a526e139",
    "title": "Kyushu Observation Decks: Hours and Prices for {n} Decks in Fukuoka, Kitakyushu, Nagasaki, Kumamoto, Beppu and Kagoshima",
    "desc": "{n} observation decks in Kyushu: opening hours, adult prices, whether to book and the nearest station for Fukuoka Tower, Mt. Sarakura, Kokura Castle, Kumamoto Castle, Beppu Global Tower and the Unzen Ropeway, plus viewpoints with no ticket such as Mt. Inasa, ACROS Fukuoka, Nagasaki City Hall, SAGA360 and Kumamoto City Hall. Pick a date to see that day's hours.",
    "h1": "Kyushu observation decks: opening hours and prices for all {n}",

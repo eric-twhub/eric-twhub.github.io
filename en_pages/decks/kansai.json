@@ -1,6 +1,6 @@
 {
  "_說明": "English text for the /en/ observation-deck pages built from kansai-decks.json (en_pages/observation-decks-regions.py). _zh holds the zh source text each entry was translated from.",
- "_of": "e4eff6c3",
+ "_of": "3c4b9b75",
  "zh_json": "kansai-decks.json",
  "region": "關西",
  "places": {
@@ -105,7 +105,7 @@
  },
  "free_intro": "These don't need a ticket (or their official sites don't say they charge), though some of them need a cable car ride up. Where an official site doesn't actually say 'free', I say so for each one.",
  "unverified": {
-  "HEP FIVE 摩天輪（梅田）：營運方官網查證時連不上（2026-11-19）；大阪觀光局頁寫 11:00～23:00（最後搭乘 22:45）、1,000 円、不定休，大阪樂遊護照可以免費搭，樂遊護照頁公告 11/19 臨時休": "HEP FIVE Ferris wheel (Umeda): the operator's site couldn't be reached when checking (Nov 19, 2026). An Osaka tourism bureau page gives 11:00–23:00 (last ride 22:45), ¥1,000 and irregular closing days; holders of a tourist pass called the Osaka Rakuyu Passport ride free, and that pass's page announced a temporary closure on Nov 19",
+  "HEP FIVE 摩天輪（梅田）：營運方官網查證時連不上（2026-11-19）；大阪觀光局頁寫 11:00～23:00（最後搭乘 22:45）、1,000 円、不定休，大阪樂遊護照可以免費搭": "HEP FIVE Ferris wheel (Umeda): the operator's site couldn't be reached when checking (Nov 19, 2026). An Osaka tourism bureau page gives 11:00–23:00 (last ride 22:45), ¥1,000 and irregular closing days; holders of a tourist pass called the Osaka Rakuyu Passport ride free",
   "天保山大摩天輪：營運方官網查證時連不上；大阪觀光局兩頁的票價不一樣（900 円、800 円），時間寫 10:00～21:00 或到 22:00，大阪港站走 5 分。天保山大摩天輪是大阪周遊卡可以免費搭的設施之一": "Tempozan Giant Ferris Wheel: the operator's site couldn't be reached when checking. Two Osaka tourism bureau pages give different prices (¥900 and ¥800) and say 10:00–21:00 or until 22:00, 5 min on foot from Osakako Station. It's one of the places the Osaka Amazing Pass lets you ride free",
   "Grand Front Osaka 屋頂庭園：官網只寫有超過 10,000 平方公尺的屋頂庭園，沒寫開放時間和要不要錢。": "Grand Front Osaka rooftop garden: the official site only says there's a rooftop garden of over 10,000 square meters, without opening hours or whether it costs anything.",
   "阿倍野 HARUKAS 16 樓庭園：官網樓層頁只有圖片，時間與是否免費讀不到。": "Abeno Harukas 16th-floor garden: the official floor page only has images, so the hours and whether it's free can't be read.",
@@ -470,13 +470,13 @@
    }
   },
   "rokko": {
-   "_of": "0edeb9be",
+   "_of": "34ef7c0f",
    "_zh": {
     "name": "六甲枝垂れ（六甲山頂展望台）",
     "short": "六甲枝垂れ",
     "area": "六甲山",
     "near": "六甲山上巴士「六甲 Garden Terrace」站下車",
-    "desc": "六甲 Garden Terrace 裡的展望台。上山要搭纜車再轉山上巴士，11/30 以後冬天的營業時間官網還沒公布。",
+    "desc": "六甲 Garden Terrace 裡的展望台。上山要搭纜車再轉山上巴士。冬季（2026/11/30～2027/1/11）平日 10:00～18:00、週六日與假日 10:00～20:00，1/12 以後的時間官網還沒公布。",
     "last": "關門前 30 分鐘",
     "price_detail": "大人（國中以上）1,000 円、4 歲到小學生 500 円；六甲纜車另計，單程 800 円、來回 1,550 円",
     "book": "現場買",
@@ -492,7 +492,7 @@
    "short": "Rokko Shidare",
    "area": "Mt. Rokko",
    "near": "At the Rokko Garden Terrace stop of the Rokko Sanjo bus",
-   "desc": "The observatory at Rokko Garden Terrace. You get up by cable car and then the mountaintop bus; the official site hasn't announced winter hours from Nov 30 yet.",
+   "desc": "The observatory at Rokko Garden Terrace. You get up by cable car and then the mountaintop bus. Winter hours (Nov 30, 2026 to Jan 11, 2027): weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 aren't on the official site yet.",
    "hours": "Mar 20 to Nov 29, 2026: 10:00–21:00; winter hours from Nov 30 not announced yet",
    "last": "30 minutes before closing",
    "price_detail": "Adults (junior high and older) ¥1,000, age 4 to elementary school ¥500; the Rokko Cable Car is extra, ¥800 one way, ¥1,550 return",
@@ -698,7 +698,7 @@
    "station": "From the north exit of JR Himeji Station, take a Shinki bus to Otemon-mae (大手門前) and walk about 5 min to the ticket office; or walk about 20 min from JR Himeji or Sanyo Himeji Station"
   },
   "khshosha": {
-   "_of": "e132abb7",
+   "_of": "72d6b262",
    "_zh": {
     "name": "書寫山纜車 山上展望甲板（書写山ロープウェイ ミオロッソ書写）",
     "short": "書寫山纜車",
@@ -707,7 +707,7 @@
     "desc": "連接山麓和書寫山圓教寺的纜車，全長 781 公尺、高低差 211 公尺，約 4 分。山上站旁的展望甲板「ミオロッソ書写」2022 年 3 月完成，看得到姬路市區、瀨戶內海一直到明石海峽大橋；纜車上看得到淡路島、明石海峽大橋、家島諸島、小豆島等瀨戶內海的景色，元旦早上可以在展望甲板看初日出。從山上站走約 15～20 分到圓教寺摩尼殿。",
     "floor": "山上站旁的展望甲板「ミオロッソ書写」，書寫山標高 371 公尺",
     "hours": "8:30～17:00（最後上行 16:45）",
-    "last": "最後上行 16:45（11/30 前的週日與假日 17:45）",
+    "last": "最後上行 16:45",
     "closed": "年中無休；2027/2/5～10/28 大規模改修停駛",
     "price_detail": "纜車來回大人 1,200 円、單程 700 円；小孩來回 600 円、單程 350 円。進圓教寺另收志納金：國中以上 800 円、小學生 500 円；山上到摩尼殿下的接駁小巴特別志納金 500 円（來回）",
     "book": "不用預約",
@@ -720,7 +720,7 @@
    "desc": "The ropeway links the foot of the mountain with Engyo-ji temple on Mt. Shosha: 781 m long, rising 211 m, about 4 minutes. Next to the summit station is the observation deck Mio Rosso Shosha, completed in March 2022, with views over Himeji city and the Seto Inland Sea as far as the Akashi Kaikyo Bridge. From the ropeway you see Awaji Island, the Akashi Kaikyo Bridge, the Ieshima Islands, Shodoshima and more of the Inland Sea, and on New Year's morning you can watch the first sunrise from the deck. Engyo-ji's Maniden hall is about 15 to 20 min on foot from the summit station.",
    "floor": "The Mio Rosso Shosha deck next to the summit station; Mt. Shosha is 371 m high",
    "hours": "8:30–17:00",
-   "last": "Last ride up 16:45 (17:45 on Sundays and holidays until Nov 30)",
+   "last": "Last ride up 16:45",
    "closed": "Open all year; suspended for major renovation from Feb 5 to Oct 28, 2027",
    "price_detail": "Ropeway: adults ¥1,200 return, ¥700 one way; children ¥600 return, ¥350 one way. Entering Engyo-ji costs an extra donation: ¥800 for junior high and older, ¥500 for elementary students; the minibus from the summit to below Maniden is a special ¥500 donation (return)",
    "book": "No booking needed",
@@ -978,7 +978,7 @@
    }
   },
   "tenrandai": {
-   "_of": "348a06f6",
+   "_of": "cb758bb4",
    "_zh": {
     "name": "六甲山 天覽台",
     "short": "六甲山 天覽台",
@@ -987,7 +987,7 @@
     "desc": "六甲纜車山頂站旁的展望台，標高 737 公尺，官網寫可以看大阪平原到和歌山方向。",
     "hours": "官網兩頁寫法不同（展望台頁 10:00～20:45，營運總表 7:10～21:00）",
     "station": "六甲纜車山上站下車就到（纜車單程 800 円、來回 1,550 円）",
-    "cond": "藝術祭期間（到 11/29）大人 500 円、小孩 200 円；之後要不要錢官網沒寫明",
+    "cond": "要不要錢官網沒寫明；六甲山藝術祭期間收費（2026 年到 11/29，大人 500 円、小孩 200 円）",
     "nearby": [
      "六甲山運動公園 GREENIA",
      "ROKKO 森之音博物館"
@@ -1000,7 +1000,7 @@
    "desc": "The observation deck next to the Rokko Cable Car's summit station, 737 m up; the official site says you can see from the Osaka Plain towards Wakayama.",
    "hours": "The official site gives different times on two pages (10:00–20:45 on the observation deck page, 7:10–21:00 in the operating overview)",
    "station": "Right by the summit station of the Rokko Cable Car (cable car ¥800 one way, ¥1,550 return)",
-   "cond": "During the art festival (until Nov 29) adults ¥500, children ¥200; after that, the official site doesn't make clear whether there's a charge",
+   "cond": "The official site doesn't make clear whether there's a charge; there is one during the Rokko-san art festival (in 2026 until Nov 29: adults ¥500, children ¥200)",
    "nearby": {
     "六甲山運動公園 GREENIA": [
      "Rokkosan Athletic Park GREENIA",

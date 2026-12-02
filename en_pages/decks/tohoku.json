@@ -1,5 +1,5 @@
 {
- "_of": "abbd1d81",
+ "_of": "1ab85fd4",
  "zh_json": "tohoku-decks.json",
  "region": "東北",
  "places": {
@@ -30,7 +30,7 @@
  "unverified": {
   "青函連絡船紀念船八甲田丸：官網（aomori-hakkoudamaru.com）11/19 查時回 403 連不上，煙突展望台的開放期間沒辦法從官網確認，先不放": "Hakkodamaru, the Seikan ferry memorial ship: its official site (aomori-hakkoudamaru.com) returned a 403 error when checked on Nov 19, so the opening season of the funnel observation deck couldn't be confirmed; left out for now",
   "弘前城天守：本丸付費區 11/24～3/31 天守休館（本丸改成免費入園），天守內部是曳屋資料展示，官網沒寫展望，不收": "Hirosaki Castle keep: in the paid main-enclosure area, the keep is closed Nov 24 to Mar 31 (the main enclosure becomes free to enter). Inside the keep is an exhibition about the keep being moved, and the official site doesn't mention a view, so it isn't included",
-  "岩木山（津軽岩木スカイライン、9 合目纜椅）：今年營業期間 4/23～11/8，現在已經冬季關閉": "Mt. Iwaki (the Tsugaru Iwaki Skyline and the chairlift at the 9th station): this year's season was Apr 23 to Nov 8, and it's now closed for winter",
+  "岩木山（津軽岩木スカイライン、9 合目纜椅）：2026 年營業期間 4/23～11/8，現在已經冬季關閉": "Mt. Iwaki (the Tsugaru Iwaki Skyline and the chairlift at the 9th station): the 2026 season was Apr 23 to Nov 8, and it's now closed for winter",
   "鮫角燈塔（八戶）：只在 5 月到 10 月的週末與假日開放登塔，現在不開": "Samekado lighthouse (鮫角灯台, Hachinohe): you can only climb it on weekends and holidays from May to October, so it isn't open now",
   "ASPAM 14 樓夜空のMUSIC BAR うみとひかり：官網營業時間表只寫「詳見 SNS」，沒寫時間與價格，先不放；10 樓みちのく料理 西むら是正式餐廳，不收": "ASPAM's 14th-floor music bar (夜空のMUSIC BAR うみとひかり): the official hours table only says to see social media, with no hours or prices, so it's left out for now. The 10th-floor Michinoku cuisine restaurant Nishimura is a full restaurant, so it isn't included",
   "Corasse 福島 12 樓展望餐廳 Ki-ichigo：是和食餐廳（松花堂便當、晚餐套餐），同層有免費的展望 Lounge，不另外收": "Corasse Fukushima's 12th-floor viewing restaurant Ki-ichigo: a Japanese restaurant (shokado bento boxes, dinner courses); the free viewing lounge on the same floor is listed, so the restaurant isn't listed separately",
@@ -41,7 +41,7 @@
  },
  "decks": {
   "hakkoda": {
-   "_of": "8335eb47",
+   "_of": "6bcf1c7a",
    "name": "Hakkoda Ropeway, Sancho Koen Station (八甲田ロープウェー 山頂公園駅)",
    "short": "Hakkoda Ropeway",
    "area": "Hakkoda",
@@ -50,7 +50,7 @@
    "floor": "Observation room inside Sancho Koen Station and an outdoor wooden viewing deck; the official site doesn't give the altitude",
    "hours": "9:00–15:40",
    "last": "First car up 9:00, last car up 15:40 (mid-November to February); from March to early November the last car is at 16:20. Every 15 to 20 min, about 10 min each way",
-   "closed": "No regular closing day stated. It stops every year in early November for maintenance (this year Nov 8 to Nov 17); it also stopped on Nov 18 for substation works and Nov 19 to Nov 20 for power outage work. Stops in strong wind and bad weather",
+   "closed": "No regular closing day stated. It stops every year in early November for maintenance. Stops in strong wind and bad weather",
    "price_detail": "Foot station to Sancho Koen Station: adults (junior high and older) ¥2,500 return, ¥1,550 one way; children (elementary school) ¥700 return, ¥450 one way; under school age free (fares from Aug 1, 2026). No pets",
    "book": "No booking needed",
    "station": "From JR Aomori Station take the JR bus to Hakkoda Ropeway Ekimae (八甲田ロープウェー駅前), about 80 min in winter, ¥1,290 one way (in winter part of the road is closed and the bus only runs between Aomori and Sukayu Onsen; the ropeway station is on the way). From the foot station the ropeway takes about 10 min to Sancho Koen Station",
@@ -63,7 +63,7 @@
     "floor": "山頂公園站內展望室與眺望木棧台，官網沒寫標高",
     "hours": "9:00～15:40",
     "last": "首班 9:00、上行末班 15:40（11 月中旬到 2 月）；3 月到 11 月上旬末班 16:20。15～20 分一班，單程約 10 分",
-    "closed": "官網沒寫定休日；每年 11 月上旬停駛做機械整備（今年 11/8～11/17），11/18 變電所工程停駛，11/19～11/20 停電作業停駛；強風、天候不好停駛",
+    "closed": "官網沒寫定休日；每年 11 月上旬停駛做機械整備；強風、天候不好停駛",
     "price_detail": "山麓站到山頂公園站：大人（國中以上）往返 2,500 円、單程 1,550 円；小孩（小學生）往返 700 円、單程 450 円；未上小學免費（2026/8/1 起的票價）。不能帶寵物上車",
     "book": "不用預約",
     "station": "JR 青森站搭 JR 巴士到「八甲田ロープウェー駅前」，冬季約 80 分、單程 1,290 円（冬季道路部分封閉，巴士只開青森到酸湯溫泉這段，纜車站在途中）。山麓站搭纜車約 10 分到山頂公園站"
@@ -282,7 +282,7 @@
    }
   },
   "selion": {
-   "_of": "3dfbfbfd",
+   "_of": "31ecfe7f",
    "name": "Port Tower Selion observatory (道の駅あきた港 ポートタワー・セリオン)",
    "short": "Selion",
    "area": "Tsuchizaki port",
@@ -293,7 +293,7 @@
    "last": "20:50",
    "closed": "No closing days stated; closes early in strong wind",
    "station": "From stop 4 at the Akita Station bus terminal take the Selion line bus (JR Akita Station west exit to Selion), about 25 min, ¥550; or walk about 25 min from JR Tsuchizaki Station",
-   "cond": "The observatory is free; it closes early in strong wind (on Nov 7, for example, it was only open until 17:30)",
+   "cond": "The observatory is free; it closes early in strong wind",
    "_zh": {
     "name": "港塔 Selion 展望台（道の駅あきた港 ポートタワー・セリオン）",
     "short": "Selion",
@@ -305,7 +305,7 @@
     "last": "20:50",
     "closed": "官網沒寫休日；強風時提早關",
     "station": "秋田站前巴士總站 4 號乘車處搭セリオン線（JR 秋田站西口～セリオン）約 25 分、550 円；或從 JR 土崎站走約 25 分",
-    "cond": "展望台免費；強風時展望台會提早關（例如 11/7 只開到 17:30）"
+    "cond": "展望台免費；強風時展望台會提早關"
    }
   },
   "marios": {
@@ -334,7 +334,7 @@
    }
   },
   "corasse": {
-   "_of": "e7848554",
+   "_of": "56f4bfc0",
    "name": "Corasse Fukushima 12th-floor viewing lounge (コラッセふくしま 展望ラウンジ)",
    "short": "Corasse Fukushima",
    "area": "Fukushima Station west exit",
@@ -342,7 +342,7 @@
    "desc": "A complex at the west exit of Fukushima Station. The viewing lounge at the south end of the 12th floor, glazed on three sides, looks over central Fukushima, the ridges of the Azuma mountains, the Fukushima basin and the Abukuma River.",
    "floor": "South end of the 12th floor",
    "hours": "9:00–21:00",
-   "closed": "The whole building closes on Nov 23 for equipment maintenance; New Year hours not stated",
+   "closed": "New Year hours not stated",
    "station": "About 3 min walk from the west exit of JR Fukushima Station",
    "cond": "Open to the public 9:00–21:00; the official site doesn't mention a charge. The same floor also has a Japanese restaurant, Ki-ichigo",
    "_zh": {
@@ -353,7 +353,7 @@
     "desc": "福島站西口的複合大樓，12 樓南端三面玻璃的展望 Lounge，可以一覽福島市區，看得到吾妻連峰的山稜、福島盆地和阿武隈川。",
     "floor": "12 樓南端",
     "hours": "9:00～21:00",
-    "closed": "11/23 館內設備維護全館休館；年末年始官網沒寫",
+    "closed": "年末年始官網沒寫",
     "station": "JR 福島站西口走約 3 分",
     "cond": "一般開放時間 9:00～21:00，官網沒寫收費；同層另有和食餐廳 Ki-ichigo"
    }

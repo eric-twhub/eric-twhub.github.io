@@ -80,7 +80,7 @@
    }
   },
   "setoohashitower": {
-   "_of": "83c27e0d",
+   "_of": "ea31e69a",
    "name": "Seto Ohashi Tower (瀬戸大橋タワー)",
    "short": "Seto Ohashi Tower",
    "area": "Seto Ohashi Memorial Park",
@@ -89,7 +89,7 @@
    "floor": "The cabin rises to 108 m above the ground (the lightning rod on top is at 132 m)",
    "hours": "9:00–17:00",
    "last": "16:20",
-   "closed": "Closed Mondays (the next day if Monday is a holiday: closed Nov 24 and Jan 12); the official site doesn't mention New Year",
+   "closed": "Closed Mondays (the next day if Monday is a holiday, e.g. closed Jan 12); the official site doesn't mention New Year",
    "price_detail": "Adults (high school age and over) ¥800, children (3 to junior high school age) ¥500; groups of 15 or more ¥720 / ¥450",
    "book": "The official site doesn't mention booking",
    "station": "About 20 min by bus or taxi from JR Sakaide Station (about 15 min by taxi from Utazu Station); for bus and shared taxi times, see the timetable linked from the Seto Ohashi Tower site",
@@ -102,14 +102,14 @@
     "floor": "展望室最高升到地上 108 公尺（塔頂避雷針 132 公尺）",
     "hours": "9:00～17:00",
     "last": "16:20",
-    "closed": "週一休（遇假日改隔天休：11/24、1/12 休）；年末年始官網沒寫",
+    "closed": "週一休（遇假日改隔天休，例如 1/12 休）；年末年始官網沒寫",
     "price_detail": "大人（高中以上）800 円、小孩（3 歲到國中）500 円；15 人以上團體 720 円、450 円",
     "book": "官網沒寫要預約",
     "station": "JR 坂出站搭巴士或計程車約 20 分（宇多津站搭計程車約 15 分）；巴士、共乘計程車班次看瀨戶大橋塔官網連到的時刻表"
    }
   },
   "kankakei": {
-   "_of": "09ed0f28",
+   "_of": "7f0da818",
    "name": "Kankakei Ropeway (寒霞渓ロープウェイ)",
    "short": "Kankakei Ropeway",
    "area": "Kankakei",
@@ -119,7 +119,7 @@
    "hours": "8:30–17:00",
    "last": "The last car is at closing time, and you can't do a return trip on it",
    "closed": "Open all year; stops for equipment upgrades, inspections or weather such as strong wind; see the operating calendar on the official site",
-   "price_detail": "Return, adults (junior high school age and over): ¥2,700 in November, ¥2,340 from Dec 1 to 10, ¥2,160 from Dec 11 to Mar 20; one way ¥1,500, ¥1,300 and ¥1,200 in the same periods. Elementary school students return ¥1,350, ¥1,170 and ¥1,080. One child under 6 rides free with each adult. A one-day ticket (not sold in November) is ¥3,000 for adults",
+   "price_detail": "Return, adults (junior high school age and over): ¥2,340 from Dec 1 to 10, ¥2,160 from Dec 11 to Mar 20; one way ¥1,300 and ¥1,200 in the same periods. Elementary school students return ¥1,170 and ¥1,080. One child under 6 rides free with each adult. A one-day ticket is ¥3,000 for adults",
    "book": "No booking needed; board in order at the station",
    "station": "From Takamatsu Port take the ferry, about 60 min (high-speed boat about 35 min), to Tonosho Port on Shodoshima, then the Olive Bus Sakate line or southern Fukuda line to Kusakabe Port, and change to the town bus to Kankakei, getting off at the terminus, Koun-tei; about 1 hour from Tonosho Port. The town bus runs every day except in November, when the Olive Bus Kankakei line runs instead",
    "_zh": {
@@ -132,7 +132,7 @@
     "hours": "8:30～17:00",
     "last": "末班就是關門時間，末班車不能來回",
     "closed": "全年無休；設備更新、檢修或強風等天候會停駛，看官網營業日曆",
-    "price_detail": "來回大人（國中以上）11 月 2,700 円、12/1～12/10 是 2,340 円、12/11～3/20 是 2,160 円；單程依序 1,500、1,300、1,200 円。小學生來回依序 1,350、1,170、1,080 円。未滿 6 歲每位大人可帶 1 位免費。一日券（11 月不賣）大人 3,000 円",
+    "price_detail": "來回大人（國中以上）12/1～12/10 是 2,340 円、12/11～3/20 是 2,160 円；單程依序 1,300、1,200 円。小學生來回依序 1,170、1,080 円。未滿 6 歲每位大人可帶 1 位免費。一日券大人 3,000 円",
     "book": "不用預約，到站依序搭乘",
     "station": "高松港搭渡輪約 60 分（高速船約 35 分）到小豆島土庄港，搭橄欖巴士坂手線或南回福田線到草壁港，轉往寒霞溪的町營巴士到終點紅雲亭，從土庄港約 1 小時。町營巴士 11 月以外每天開，11 月改由橄欖巴士寒霞溪線行駛"
    }
@@ -283,7 +283,7 @@
    }
   },
   "okayamajo": {
-   "_of": "4aa08796",
+   "_of": "d6245a3a",
    "name": "Okayama Castle keep (岡山城)",
    "short": "Okayama Castle",
    "area": "Marunouchi",
@@ -291,7 +291,7 @@
    "desc": "A keep with jet-black walls, also called Crow Castle. It burned down in an air raid in 1945, was rebuilt, and reopened in November 2022 after renovation. From the top floor you look down on the Asahi River, Okayama Korakuen garden across the river, and the city. The lift only goes to the 4th floor; the 5th and 6th floors are by stairs.",
    "floor": "Top floor of the keep (6th floor)",
    "hours": "9:00–17:30",
-   "last": "17:00 (20:00 during light-ups)",
+   "last": "17:00",
    "closed": "Closed Dec 29 to 31",
    "price_detail": "Adults (15 and over) ¥500, junior high school age and under free; combined ticket with Okayama Korakuen ¥800. Online tickets are sold on Asoview",
    "book": "No booking needed",
@@ -304,7 +304,7 @@
     "desc": "外牆漆黑、又叫「烏城」的天守，1945 年空襲燒毀後重建，2022 年 11 月整修後重新開館。最上層往下看得到旭川、對岸的岡山後樂園和岡山市區。電梯只到 4 樓，5、6 樓要走樓梯。",
     "floor": "天守最上層（6 樓）",
     "hours": "9:00～17:30",
-    "last": "17:00（點燈期間 20:00）",
+    "last": "17:00",
     "closed": "12/29～12/31 休館",
     "price_detail": "大人（15 歲以上）500 円，國中生以下免費；和岡山後樂園的共通券 800 円。Asoview 有網路票",
     "book": "不用預約",
@@ -312,7 +312,7 @@
    }
   },
   "sksymboltower": {
-   "_of": "d4b9d8e3",
+   "_of": "a5bd946b",
    "name": "Takamatsu Symbol Tower 29th-floor observation space (高松シンボルタワー 展望スペース)",
    "short": "Symbol Tower 29th floor",
    "area": "Takamatsu Port",
@@ -320,7 +320,7 @@
    "desc": "The tallest building in Shikoku, about 151 m high. The 29th-floor observation space looks over Takamatsu, the Seto Inland Sea and Yashima, with boats going between the islands. On clear days the 8th-floor rooftop plaza of the Hall building has views as far as Honshu and the Seto Ohashi Bridge.",
    "floor": "29th floor of the tower building (the building is about 151 m tall), plus the 8th-floor rooftop plaza of the Hall building",
    "hours": "10:00–20:00",
-   "closed": "Closes on irregular days or closes early at 17:00 (in November: Nov 4, 11, 12, 18 and 25 until 17:00); announced each month on the official site",
+   "closed": "Closes on irregular days or closes early at 17:00; announced each month on the official site",
    "station": "About 3 min walk from JR Takamatsu Station, about 5 min from Kotoden Takamatsu-Chikko Station; about 40 min by limousine bus from Takamatsu Airport",
    "cond": "The 29th-floor observation space is open to anyone and free; after 20:00 only customers of the cafe bar on the same floor, Sakagura Go to Ni Ten (酒蔵 伍と弐 天), can go in. No eating or drinking in the observation space. On closing days you can see part of the western view from the 29th-floor lift hall. The Hall building's 8th-floor rooftop plaza is also free and closes in bad weather or strong wind",
    "_zh": {
@@ -331,7 +331,7 @@
     "desc": "四國最高的大樓，高約 151 公尺。29 樓展望空間看得到高松市區、瀨戶內海和屋島，還有往來島嶼之間的船。Hall 棟 8 樓屋頂廣場天氣好時看得到遠處的本州和瀨戶大橋。",
     "floor": "塔棟 29 樓（大樓高約 151 公尺），另有 Hall 棟 8 樓屋頂廣場",
     "hours": "10:00～20:00",
-    "closed": "不定期休業或提早到 17:00 關（11 月是 11/4、11、12、18、25 到 17:00），每月在官網公告",
+    "closed": "不定期休業或提早到 17:00 關，每月在官網公告",
     "station": "JR 高松站走約 3 分、琴電高松築港站走約 5 分；高松機場搭利木津巴士約 40 分",
     "cond": "29 樓展望空間誰都能進、免費；20:00 以後只有同層咖啡酒吧「酒蔵 伍と弐 天」的客人能進。展望空間禁止飲食。休業日從 29 樓電梯廳可以看到西側一部分景色。Hall 棟 8 樓屋頂廣場也免費，天候差、強風時會關"
    }

@@ -1,6 +1,6 @@
 {
  "_說明": "English text for the /en/ observation-deck pages built from hokkaido-decks.json (en_pages/observation-decks-regions.py). _zh holds the zh source text each entry was translated from.",
- "_of": "23ab9556",
+ "_of": "40cb95b7",
  "zh_json": "hokkaido-decks.json",
  "region": "北海道",
  "places": {
@@ -85,7 +85,7 @@
   "小樽旭展望台：通往的市道 2026/11/13～2027/4/15 冬季封閉；毛無山展望所、平磯公園、手宮公園：小樽市官網寫冬季關閉": "Otaru Asahi observation point: the city road up is closed for winter from Nov 13, 2026 to Apr 15, 2027. Kenashiyama observation point, Hiraiso Park and Temiya Park: the Otaru city site says they're closed in winter",
   "美瑛新榮之丘、北西之丘展望台：觀光協會寫積雪期關閉": "Shin-Ei no Oka and Hokusei no Oka observation points in Biei: the tourism association says they're closed while there's snow",
   "稚內公園：園內道路 2026/10/31 起封閉，沒公告什麼時候解除；稚內北方紀念館（開基百年紀念塔）只在 4/29～10/31 開": "Wakkanai Park: the roads in the park have been closed since Oct 31, 2026, with no announcement of when they'll reopen; the Wakkanai Northern Memorial Museum (Centennial Memorial Tower) is only open Apr 29 to Oct 31",
-  "幌見峠展望停車場（札幌）：營業到 11/30，12/1～3/31 停業，開車進去要付停車費": "Horomi Pass viewing car park (Sapporo): open until Nov 30 and closed Dec 1 to Mar 31; there's a parking fee if you drive in",
+  "幌見峠展望停車場（札幌）：12/1～3/31 冬季停業，開車進去要付停車費": "Horomi Pass viewing car park (Sapporo): closed for winter Dec 1 to Mar 31; there's a parking fee if you drive in",
   "地球岬、測量山（室蘭）、美幌峠、細岡展望台（釧路濕原）、嵐山公園展望台（旭川）：官網只有景色介紹，沒寫開放時間，地球岬停車場 2026/4/1 起收費（普通車 500 円）": "Cape Chikyu, Mt. Sokuryo (Muroran), Bihoro Pass, the Hosooka observation point (Kushiro Marsh) and the Arashiyama Park observation point (Asahikawa): the official sites only describe the view and give no opening hours; the Cape Chikyu car park has charged since Apr 1, 2026 (¥500 for a standard car)",
   "札幌王子大飯店 28 樓 Top of Prince：晚餐 17:30～23:00、晚餐時段座位費 800 円＋服務費 13%，但下午茶時段兩頁官網寫法不一致（一頁寫平日也開，另一頁寫 9～11 月只開週六日與假日），先不放": "Top of Prince, 28th floor of Sapporo Prince Hotel: dinner 17:30–23:00 with an ¥800 seat charge plus 13% service at dinner, but two official pages disagree about afternoon tea (one says it's also open on weekdays, the other that from September to November it's only open on weekends and holidays), so it's left out for now",
   "ANA 皇冠假日札幌 26 樓 Sapporo View：座位費 800 円，營業時間只寫在 PDF 裡，這次沒讀到，先不放": "Sapporo View, 26th floor of ANA Crowne Plaza Sapporo: ¥800 seat charge, but the opening hours are only in a PDF that couldn't be read this time, so it's left out for now",
@@ -120,13 +120,13 @@
  },
  "decks": {
   "t38": {
-   "_of": "be1f105a",
+   "_of": "894bf4ab",
    "_zh": {
     "name": "JR Tower 展望室 T38",
     "short": "JR Tower T38",
     "area": "札幌站",
     "near": "JR 札幌站大樓（官網沒寫走幾分）",
-    "desc": "JR Tower 38 樓、地上 160 公尺的展望室，官網寫視野 360 度。10/14 札幌 Stellar Place 火災後臨時休業，10/19 已經恢復營業。",
+    "desc": "JR Tower 38 樓、地上 160 公尺的展望室，官網寫視野 360 度。",
     "floor": "38 樓（地上 160 公尺）",
     "hours": "10:00～22:00",
     "last": "21:30",
@@ -139,7 +139,7 @@
    "short": "JR Tower T38",
    "area": "Sapporo Station",
    "near": "In the JR Sapporo Station building (walking time not stated)",
-   "desc": "The observation room on the 38th floor of JR Tower, 160 m up; the official site says it has a 360-degree view. It closed temporarily after the Oct 14 fire at Sapporo Stellar Place and reopened on Oct 19.",
+   "desc": "The observation room on the 38th floor of JR Tower, 160 m up; the official site says it has a 360-degree view.",
    "floor": "38th floor (160 m above the ground)",
    "hours": "10:00–22:00",
    "last": "21:30",
@@ -408,7 +408,7 @@
    }
   },
   "tengu": {
-   "_of": "e2f91780",
+   "_of": "dd70faee",
    "_zh": {
     "name": "天狗山 山頂展望台（小樽天狗山纜車）",
     "short": "天狗山",
@@ -417,7 +417,7 @@
     "desc": "標高約 530 公尺的天狗山，官網寫山頂展望台看得到積丹半島、暑寒別連峰和日本海，夜景是北海道三大夜景之一。冬天第 3 展望台關閉。",
     "floor": "山頂展望台",
     "hours": "9:00～20:00（上山末班 19:48）",
-    "closed": "2026/11/4～11/27 秋季整備停駛，11/28 起冬季營業；開車上山的觀光道路冬季封閉",
+    "closed": "冬季營業到 3/28；開車上山的觀光道路冬季封閉",
     "price_detail": "冬季（11/28～3/28）往返大人（國中以上）2,000 円、小學生 1,000 円；夏季 1,800 円",
     "book": "不用預約",
     "station": "JR 小樽站前巴士總站 4 號乘車處搭往天狗山纜車的巴士（9 號）約 20 分，「ロープウエイ山麓駅」下車",
@@ -432,7 +432,7 @@
    "desc": "Mt. Tengu is about 530 m high; the official site says the summit observatory looks out over the Shakotan Peninsula, the Shokanbetsu mountains and the Sea of Japan, and the night view is one of Hokkaido's three great night views. The 3rd observation deck is closed in winter.",
    "floor": "Summit observatory",
    "hours": "9:00–20:00 (last ride up 19:48)",
-   "closed": "Suspended for autumn maintenance from Nov 4 to Nov 27, 2026, with winter operation from Nov 28; the scenic road up for cars is closed in winter",
+   "closed": "Winter operation until Mar 28; the scenic road up for cars is closed in winter",
    "price_detail": "Winter (Nov 28 to Mar 28) return: adults (junior high and older) ¥2,000, elementary students ¥1,000; ¥1,800 in summer",
    "book": "No booking needed",
    "station": "From stop 4 at the JR Otaru Station bus terminal, take the bus for the Tenguyama Ropeway (route 9), about 20 min, and get off at Ropeway Sanroku-eki (ロープウエイ山麓駅)",
@@ -524,7 +524,7 @@
    }
   },
   "kurodake": {
-   "_of": "d27843ed",
+   "_of": "047bfdb2",
    "_zh": {
     "name": "大雪山層雲峽 黑岳纜車",
     "short": "黑岳",
@@ -534,7 +534,7 @@
     "floor": "黑岳站屋頂露台（標高 1,300 公尺）",
     "hours": "8:00～16:00",
     "last": "上山末班是關門前 40 分",
-    "closed": "2026/11/9～11/30 整備停駛",
+    "closed": "官網沒寫定休日；每天 12:20 那班停駛（員工午休）",
     "price_detail": "往返大人（國中以上）3,000 円、小學生 1,500 円；2027/6/1 起大人往返 3,600 円",
     "book": "官網沒寫要預約",
     "station": "官網的設施頁沒寫交通",
@@ -552,7 +552,7 @@
    "floor": "Roof terrace of Kurodake Station (1,300 m above sea level)",
    "hours": "8:00–16:00",
    "last": "The last ride up is 40 minutes before closing",
-   "closed": "Suspended for maintenance from Nov 9 to Nov 30, 2026",
+   "closed": "No regular closing days stated; the 12:20 run is cancelled every day (staff lunch break)",
    "price_detail": "Return: adults (junior high and older) ¥3,000, elementary students ¥1,500; the adult return goes up to ¥3,600 from Jun 1, 2027",
    "book": "The official site doesn't mention booking",
    "station": "The official facility page doesn't give access information",

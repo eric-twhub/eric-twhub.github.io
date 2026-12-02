@@ -1,6 +1,6 @@
 {
  "_說明": "金澤觀景台英文版（/en/kanazawa/observation-decks/）。產生器在 en_pages/observation-decks-regions.py，欄位說明見該檔與 DECK_TRANSLATE。_of 是翻譯當時中文的雜湊，_zh 是翻譯當時的中文原文。",
- "_of": "986a45d8",
+ "_of": "549d050c",
  "zh_json": "kanazawa-decks.json",
  "region": "金澤",
  "places": {
@@ -70,7 +70,7 @@
   "金澤站周邊高樓：金澤日航飯店 30 樓酒吧收在「要在店裡消費才能上去的」；ANA 皇冠假日金澤 19 樓 La Brillier（17:30～23:30，金澤站兼六園口走 1 分）營業日只寫在 PDF 裡沒讀到，先不放": "High-rises around Kanazawa Station: the Hotel Nikko Kanazawa 30th-floor bar is listed under \"Order something to go up\". La Brillier on the 19th floor of the ANA Crowne Plaza Kanazawa (17:30–23:30, 1 min walk from the Kenrokuen exit of Kanazawa Station) gives its opening days only in a PDF this page couldn't read, so it's left out for now",
   "金澤城公園 菱櫓・五十間長屋：要買票的復原建築，官網沒有當作展望處介紹，沒收": "Hishi Yagura and Gojikken Nagaya at Kanazawa Castle Park: reconstructed buildings that need a ticket; the official site doesn't present them as viewpoints, so they're not included",
   "丸岡城天守（坂井市）：2025～2027 年度大規模修理中。11/9～12/11 天守不能進入；12/12～12/31 可以進去，但 1 樓部分圍起來施工，2、3 樓窗戶被遮住看不到外面，當觀景點沒有意義；2027 年以後的開放安排官網還沒公布": "Maruoka Castle keep (丸岡城天守, Sakai City): under major repairs from fiscal 2025 to 2027. From Nov 9 to Dec 11 the keep can't be entered; from Dec 12 to Dec 31 you can go in, but part of the 1st floor is fenced off for the work and the 2nd- and 3rd-floor windows are covered, so you can't see out and it's pointless as a viewpoint. Opening plans from 2027 haven't been announced",
-  "立山黒部アルペンルート（大観峰、黒部平、美女平的屋上展望台）：屋上展望台 2026/10/29～10/31 已經冬季關閉；全線營業到 11/30，11/25 起只能當天來回，11 月中旬以後立山側高原巴士很可能因雪停駛；2027 年開通日官網還沒公布": "Tateyama Kurobe Alpine Route (rooftop observation decks at Daikanbo, Kurobedaira and Bijodaira): the rooftop decks already closed for winter on Oct 29 to Oct 31, 2026; the route as a whole runs until Nov 30, as day trips only from Nov 25, and from mid-November the highland bus on the Tateyama side may well stop because of snow. The 2027 opening date hasn't been announced",
+  "立山黒部アルペンルート（大観峰、黒部平、美女平的屋上展望台）：2026 年全線營業到 11/30，現在是冬季停駛，屋上展望台也關閉；2027 年開通日官網還沒公布": "Tateyama Kurobe Alpine Route (rooftop observation decks at Daikanbo, Kurobedaira and Bijodaira): the 2026 season ran until Nov 30, and the route and its rooftop decks are now closed for winter. The 2027 opening date hasn't been announced",
   "富山縣廳屋上庭園：只查到每年限定期間開放給一般民眾，今年冬季到明年春的開放日期官網沒寫": "Toyama Prefectural Office rooftop garden: all this page found is that it opens to the public for a limited period each year; the official site doesn't give the dates for this winter through next spring",
   "富山站周邊大樓：沒查到開放給一般遊客的展望樓層；站前 Excel 飯店東急 15 樓、ANA 皇冠假日富山 19 樓收在「要在店裡消費才能上去的」": "Buildings around Toyama Station: no observation floors open to ordinary visitors were found; the 15th floor of the Toyama Excel Hotel Tokyu and the 19th floor of the ANA Crowne Plaza Toyama are listed under \"Order something to go up\"",
   "福井縣廳：沒查到開放個人參觀展望樓層的官方資訊": "Fukui Prefectural Office: no official information found on whether individual visitors can use an observation floor",
@@ -100,12 +100,12 @@
  },
  "decks": {
   "kenrokuen": {
-   "_of": "e31f9958",
+   "_of": "3721deda",
    "name": "Kenrokuen Garden viewpoint (兼六園 眺望台)",
    "short": "Kenrokuen viewpoint",
    "area": "Kenrokuen",
    "near": "About 5 min walk from the Kenrokuen-shita/Kanazawa-jo (兼六園下・金沢城) Hokutetsu bus stop to the Katsurazaka entrance",
-   "desc": "Kenrokuen is one of Japan's three great gardens, and of its six classic qualities (rokusho), \"the view\" (chobo) is experienced here. The viewpoint is 53 m above sea level and looks toward Mt. Utatsu, the Hakusan mountains and the Noto Peninsula, with the streets of Kanazawa below; in the February snow you can see the snow-covered Hakusan range, Mt. Io and Mt. Tomuro. There are benches and a wooden sign reading 眺望台, and it is one of Kanazawa City's designated viewpoints. The yukitsuri snow ropes are up from about November to mid-March. Autumn light-up evenings, with free entry during the light-up: Nov 21, 22, 28 and 29.",
+   "desc": "Kenrokuen is one of Japan's three great gardens, and of its six classic qualities (rokusho), \"the view\" (chobo) is experienced here. The viewpoint is 53 m above sea level and looks toward Mt. Utatsu, the Hakusan mountains and the Noto Peninsula, with the streets of Kanazawa below; in the February snow you can see the snow-covered Hakusan range, Mt. Io and Mt. Tomuro. There are benches and a wooden sign reading 眺望台, and it is one of Kanazawa City's designated viewpoints. The yukitsuri snow ropes are up from about November to mid-March.",
    "floor": "53 m above sea level",
    "hours": "Oct 16 to the end of February 8:00–17:00, Mar 1 to Oct 15 7:00–18:00. There's also free early-morning entry from November to February, 6:00–7:45, through the Renchimon and Zuishinzaka entrances only",
    "last": "16:30 (17:30 from Mar 1 to Oct 15)",
@@ -134,7 +134,7 @@
     "short": "兼六園 眺望台",
     "area": "兼六園",
     "near": "北鐵巴士「兼六園下・金沢城」站下車走約 5 分到桂坂口",
-    "desc": "日本三名園之一的兼六園，「六勝」裡的「眺望」就在這裡體驗。眺望台海拔 53 公尺，看得到卯辰山、白山山系與能登半島方向，眼下是金澤市街；2 月雪景時看得到白雪覆蓋的白山連峰、醫王山與戶室山。現場有長椅和寫著「眺望台」的木牌，是金澤市指定的眺望點。雪吊大約 11 月到 3 月中旬；11/21、22、28、29 晚上點燈，點燈時段免費入園。",
+    "desc": "日本三名園之一的兼六園，「六勝」裡的「眺望」就在這裡體驗。眺望台海拔 53 公尺，看得到卯辰山、白山山系與能登半島方向，眼下是金澤市街；2 月雪景時看得到白雪覆蓋的白山連峰、醫王山與戶室山。現場有長椅和寫著「眺望台」的木牌，是金澤市指定的眺望點。雪吊大約 11 月到 3 月中旬。",
     "floor": "海拔 53 公尺",
     "hours": "10/16～2 月底 8:00～17:00、3/1～10/15 7:00～18:00；另有免費早朝入園，11～2 月 6:00～7:45，只能從蓮池門口、随身坂口進",
     "last": "16:30（3/1～10/15 是 17:30）",
@@ -351,7 +351,7 @@
    }
   },
   "hdshinhotaka": {
-   "_of": "ae7d9ba1",
+   "_of": "a4f93bd9",
    "name": "Shinhotaka Ropeway, Nishihotakaguchi Station observation deck (新穂高ロープウェイ 西穂高口駅展望台)",
    "short": "Shinhotaka Ropeway",
    "area": "Shinhotaka Onsen",
@@ -360,7 +360,7 @@
    "floor": "Rooftop observation deck of Nishihotakaguchi Station, 2,156 m above sea level",
    "hours": "Apr 1 to Nov 30 8:30–17:00, Dec 1 to Mar 31 9:00–16:30 (from the first car up at Shinhotaka Onsen Station to the last car down to Nabedaira Kogen Station; from 8:00 all of August and on weekends and holidays in October)",
    "last": "Last car up on the first ropeway 16:00, last car up on the second ropeway 16:15, last car down from Nishihotakaguchi 16:45; from Dec 1 to Mar 31 these are 15:30, 15:45 and 16:15. The first ropeway leaves on the hour and half hour, the second at :15 and :45",
-   "closed": "No regular closing days, open all year. Services stop for scheduled maintenance once or twice a year (the whole line was suspended Nov 24 to Nov 27, 2026), and in strong wind or bad weather",
+   "closed": "No regular closing days, open all year. Services stop for scheduled maintenance once or twice a year, and in strong wind or bad weather",
    "price_detail": "First and second ropeways together (Shinhotaka Onsen to Nishihotakaguchi), round trip: adults (junior high and older) ¥3,800, children (elementary school) ¥1,900; one way adults ¥2,400, children ¥1,200. Preschool children with an adult ride free. Second ropeway only (Shirakabadaira to Nishihotakaguchi), round trip: adults ¥3,700. Luggage over 6 kg needs a luggage ticket (¥1,000 round trip); skis, snowboards and other snow gear can't be taken up. Tickets up are valid only on the day of issue; tickets down are valid for 3 days including the day of issue. The Otoku-pon ticket, with a ¥1,500 voucher for food and shopping on site, is ¥4,500 for adults. Nohi Bus's Okuhida Marugoto Value Kippu, a 2-day ticket from Takayama, is ¥7,700 for adults and includes 2 days of unlimited Takayama to Shinhotaka buses plus a ropeway round trip. Credit cards, QR-code payments, transport IC cards and other e-money accepted",
    "book": "No booking needed; buy from the ticket machines or the window. Web advance tickets are sold on the official site. To queue less you can add a priority boarding ticket (going up only, ¥300 per person, limited numbers)",
    "station": "From the Takayama Nohi Bus Center next to JR Takayama Station, take the Nohi bus Hirayu/Shinhotaka line to the Shinhotaka Ropeway (新穂高ロープウェイ) terminus, about 1 hour 36 minutes to 1 hour 45 minutes, ¥2,200 one way for adults. Buses leave Takayama at 7:00 and 7:40, then hourly at :40 from 8:40 to 17:40 (the 7:00 arrives 8:45, the 7:40 arrives 9:16, the 12:40 arrives 14:16, the 13:40 arrives 15:25). The last bus back to Takayama leaves the ropeway at 16:55 (arriving 18:31); the 17:55 only goes as far as Hirayu Onsen. In winter (Dec 1 to Mar 31) the last car up on the first ropeway is at 15:30, so the 13:40 bus from Takayama arrives only 5 minutes before it. The bus stop is right in front of Shinhotaka Onsen Station: take the first ropeway to Nabedaira Kogen Station, walk next door to Shirakabadaira Station and take the second ropeway to Nishihotakaguchi Station. Buses can be badly delayed by snow on the road or traffic in Takayama; when boarding at Takayama or Hirayu Onsen, buy your ticket at the window or a machine first",
@@ -373,7 +373,7 @@
     "floor": "西穗高口站屋頂展望台，標高 2,156 公尺",
     "hours": "4/1～11/30 8:30～17:00、12/1～3/31 9:00～16:30（新穗高溫泉站上行首班到鍋平高原站下行末班；8 月整月與 10 月週六日假日 8:00 起）",
     "last": "第 1 纜車上行末班 16:00、第 2 纜車上行末班 16:15、西穗高口站下行末班 16:45；12/1～3/31 依序是 15:30、15:45、16:15。第 1 纜車每小時 00、30 分發車，第 2 纜車每小時 15、45 分發車",
-    "closed": "沒有固定休日，全年營業；每年 1～2 次定期檢修停駛（2026/11/24～11/27 全線停駛），強風或天候不好時會停駛",
+    "closed": "沒有固定休日，全年營業；每年 1～2 次定期檢修停駛，強風或天候不好時會停駛",
     "price_detail": "第 1、第 2 纜車連續搭（新穗高溫泉站～西穗高口站）來回：大人（國中以上）3,800 円、小孩（小學生）1,900 円；單程大人 2,400 円、小孩 1,200 円。學齡前兒童由大人陪同免費。只搭第 2 纜車（しらかば平站～西穗高口站）來回大人 3,700 円。超過 6kg 的行李要買行李票（來回 1,000 円），滑雪板、雪板等雪具不能帶上去。上行票限發票當天，下行票含發票當天 3 天內有效。附 1,500 円館內餐飲購物券的「お得～ポン」大人 4,500 円。濃飛巴士的「奧飛驒まるごとバリューきっぷ」高山出發 2 日券大人 7,700 円，含高山～新穗高巴士 2 日自由搭乘與纜車來回。可刷信用卡，也收條碼支付與交通 IC 卡等電子錢包",
     "book": "不用預約，現場售票機或窗口買；官網有 WEB 預售票。想少排隊可以加買優先乘車券（只限上行，每人 300 円，數量有限）",
     "station": "JR 高山站旁的高山濃飛巴士中心搭濃飛巴士平湯・新穗高線到終點「新穂高ロープウェイ」，約 1 小時 36 分～1 小時 45 分，單程大人 2,200 円。高山發車時間 7:00、7:40，之後 8:40～17:40 每小時 40 分一班（7:00 發 8:45 到、7:40 發 9:16 到、12:40 發 14:16 到、13:40 發 15:25 到）；回高山的末班是纜車站 16:55 發（18:31 到高山），17:55 那班只到平湯溫泉。冬季（12/1～3/31）第 1 纜車上行末班 15:30，13:40 從高山發的車到站時離末班只剩 5 分。巴士站就在新穗高溫泉站前，搭第 1 纜車到鍋平高原站，走到隔壁しらかば平站換第 2 纜車到西穗高口站。路上積雪或高山市區塞車時巴士會大幅誤點，高山與平湯溫泉上車要先在窗口或售票機買票"
@@ -929,7 +929,7 @@
    }
   },
   "ogimachijoato": {
-   "_of": "fbcc2418",
+   "_of": "58cdbc51",
    "name": "Ogimachi Castle Ruins observation deck (荻町城跡展望台)",
    "short": "Ogimachi observation deck",
    "area": "Ogimachi",
@@ -938,7 +938,7 @@
    "floor": "On the plateau of the Ogimachi castle ruins (height not stated)",
    "hours": "Not stated (outdoor observation deck)",
    "closed": "Not stated; the shuttle may stop running in snow, ice or poor visibility",
-   "station": "From the west exit of Kanazawa Station, take the Shirakawa-go line bus, run jointly by Hokutetsu and Nohi, to Shirakawa-go (白川郷), about 1 hour 15 minutes; all seats are reserved, so book first; ¥2,800 one way (¥2,900 from Dec 1). There, take the observation deck shuttle from beside the Wada House (up 9:00–11:40 and 13:20–15:40, every 20 minutes, ¥300 one way, cash on board), or walk 15–20 minutes on the path behind the Wada House",
+   "station": "From the west exit of Kanazawa Station, take the Shirakawa-go line bus, run jointly by Hokutetsu and Nohi, to Shirakawa-go (白川郷), about 1 hour 15 minutes; all seats are reserved, so book first; ¥2,900 one way. There, take the observation deck shuttle from beside the Wada House (up 9:00–11:40 and 13:20–15:40, every 20 minutes, ¥300 one way, cash on board), or walk 15–20 minutes on the path behind the Wada House",
    "cond": "You can only go up on foot or by shuttle. The observation deck car park has been closed since Dec 28, 2023; if you drive, park at the Seseragi Park car park (8:00–17:00)",
    "notes": {
     "2027-01-11": "Shirakawa-go light-up day: from 15:30 the village entrances are gated and you can't get in without an entry ticket; by day, take a route bus that reaches Shirakawa-go by 15:20. No driving up to the Ogimachi observation deck this day",
@@ -961,7 +961,7 @@
     "floor": "荻町城跡台地上（高度官網沒寫）",
     "hours": "官網沒寫（戶外展望台）",
     "closed": "官網沒寫；積雪、結冰、視線不良時接駁車可能停駛",
-    "station": "金澤站西口搭北鐵、濃飛共同經營的白川鄉線巴士到「白川郷」約 1 小時 15 分，全車指定席要先預約，單程 2,800 円（12/1 起 2,900 円）；到了從和田家旁搭展望台接駁車，上行 9:00～11:40、13:20～15:40 每 20 分一班，單程 300 円（車上付現），或從和田家後面步道走 15～20 分",
+    "station": "金澤站西口搭北鐵、濃飛共同經營的白川鄉線巴士到「白川郷」約 1 小時 15 分，全車指定席要先預約，單程 2,900 円；到了從和田家旁搭展望台接駁車，上行 9:00～11:40、13:20～15:40 每 20 分一班，單程 300 円（車上付現），或從和田家後面步道走 15～20 分",
     "cond": "只能走路或搭接駁車上去；展望台停車場 2023/12/28 起封閉，自己開車要停せせらぎ公園停車場（8:00～17:00）",
     "notes": {
      "2027-01-11": "白川鄉點燈日：15:30 起集落入口設閘門，沒有入場票進不去，白天搭路線巴士要搭 15:20 以前到白川郷的車；荻町城跡展望台這天禁止開車上去",
@@ -1125,28 +1125,28 @@
    }
   },
   "hdonsenji": {
-   "_of": "390242e7",
+   "_of": "a0c7c49f",
    "name": "Onsenji Temple, Gero (医王霊山 温泉寺)",
    "short": "Gero Onsenji Temple",
    "area": "Gero Onsen town",
    "near": "About 15 min walk from JR Gero Station",
-   "desc": "A Rinzai Zen temple halfway up Mt. Nakane, the \"Gero Fuji\", founded in 1671. It enshrines the Yakushi Nyorai who, legend says, turned into a white heron to show the villagers where the hot spring was. Climb the 173 stone steps and go through the gate, and the temple grounds look out over Gero. Hot-spring water flows from the Yu-Yakushi Nyorai statue in front of the main hall. 2026 autumn-leaves light-up: Nov 13 to Nov 23, sunset to 21:00.",
+   "desc": "A Rinzai Zen temple halfway up Mt. Nakane, the \"Gero Fuji\", founded in 1671. It enshrines the Yakushi Nyorai who, legend says, turned into a white heron to show the villagers where the hot spring was. Climb the 173 stone steps and go through the gate, and the temple grounds look out over Gero. Hot-spring water flows from the Yu-Yakushi Nyorai statue in front of the main hall.",
    "floor": "Temple grounds halfway up Mt. Nakane (height not stated)",
    "hours": "Sunrise–sunset",
    "closed": "Open every day; New Year hours not stated",
    "station": "About 15 minutes on foot from Gero Station on the JR Takayama line (some sources say about 20), climbing 173 stone steps from the Jizo-do hall in the hot-spring town. From Nagoya Station, about 1 hour 30 minutes on the Takayama line to Gero",
-   "cond": "Free to visit any time before sunset (until 21:00 during the autumn-leaves light-up); 173 stone steps to climb",
+   "cond": "Free to visit any time before sunset; 173 stone steps to climb",
    "_zh": {
     "name": "溫泉寺（醫王霊山 温泉寺）",
     "short": "下呂溫泉寺",
     "area": "下呂溫泉街",
     "near": "JR 下呂站走約 15 分",
-    "desc": "建在「下呂富士」中根山半山腰的臨濟宗寺院，1671 年創建，供奉傳說化身白鷺告訴村民溫泉所在的藥師如來。爬完 173 段石階、穿過山門進到境內，就能一覽下呂的街景。本堂前的湯藥師如來像會流出溫泉水。2026 年紅葉點燈 11/13～11/23，日落到 21:00。",
+    "desc": "建在「下呂富士」中根山半山腰的臨濟宗寺院，1671 年創建，供奉傳說化身白鷺告訴村民溫泉所在的藥師如來。爬完 173 段石階、穿過山門進到境內，就能一覽下呂的街景。本堂前的湯藥師如來像會流出溫泉水。",
     "floor": "中根山半山腰的境內（高度官網沒寫）",
     "hours": "日出～日落",
     "closed": "無休；年末年始官網沒寫",
     "station": "JR 高山本線下呂站走約 15 分（也有資料寫約 20 分），從溫泉街的地藏堂爬 173 段石階上去；名古屋站搭高山本線到下呂站約 1 小時 30 分",
-    "cond": "參拜免費，日落前可以自由參拜（紅葉點燈期間到 21:00）；要爬 173 段石階"
+    "cond": "參拜免費，日落前可以自由參拜；要爬 173 段石階"
    }
   },
   "nikkokz": {
@@ -1200,7 +1200,7 @@
    }
   },
   "anatoyama": {
-   "_of": "6e076672",
+   "_of": "49ed777a",
    "name": "ANA Crowne Plaza Toyama, 19th-floor Astral",
    "short": "ANA Crowne Plaza Toyama 19F",
    "area": "Otemachi",
@@ -1215,12 +1215,12 @@
     "name": "ANA 皇冠假日富山 19 樓 Astral",
     "short": "ANA 富山 19 樓",
     "area": "大手町",
-    "near": "市內電車「國際會議場前」下車就到",
+    "near": "市內電車「国際会議場前」下車就到",
     "desc": "從 19 樓看富山街景的夜景。",
     "floor": "19 樓",
     "hours": "17:30～23:30（週五六與假日前一天到 24:00）",
     "closed": "全年無休",
-    "station": "富山地鐵市內電車「國際會議場前」電停下車就到",
+    "station": "富山地鐵市內電車「国際会議場前」電停下車就到",
     "cond": "不用住宿，座位費 600 円"
    }
   }

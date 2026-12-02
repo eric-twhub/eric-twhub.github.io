@@ -1,5 +1,5 @@
 {
- "_of": "22939196",
+ "_of": "cbd7b3ed",
  "zh_json": "koshin-decks.json",
  "region": "富士五湖・甲信",
  "places": {
@@ -40,7 +40,7 @@
   "山梨縣廳防災新館：縣府的廳舍介紹（防災新館 1～9 樓）沒有展望設施，1 樓是やまなしプラザ和珠寶博物館，不收": "Yamanashi Prefectural Office disaster-prevention annex: the prefecture's building guide (floors 1 to 9 of the annex) shows no viewing facility; the 1st floor has the Yamanashi Plaza and a jewelry museum, so it isn't listed",
   "舊碓氷峠見晴台（輕井澤）：輕井澤町官網只介紹看得到淺間山、八岳等山景，沒寫大眾運輸怎麼去；開車路線另有交通管制公告，先不收": "Old Usui Pass viewpoint (旧碓氷峠見晴台, Karuizawa): Karuizawa Town's site only says you can see mountains such as Mt. Asama and the Yatsugatake range, without saying how to get there by public transport, and there's a separate traffic-control notice for the road, so it isn't listed for now",
   "輕井澤其他：雲場池是池畔散步道不算觀景台；輕井澤町與觀光協會網站沒找到一般遊客能搭的展望纜車或展望台": "Elsewhere in Karuizawa: Kumoba Pond is a pondside walk, not an observation deck, and neither Karuizawa Town's site nor the tourism association's has a viewing ropeway or observation deck open to ordinary visitors",
-  "白馬八方尾根：夏季營業 11/3 已結束，冬季 12/1 開季（預定；官網寫的星期和日期對不上，2026/12/1 是週二）；官網只有滑雪用吊椅票，沒找到給不滑雪遊客的觀光往返票和時間，不收": "Hakuba Happo-one: the summer season ended on Nov 3 and the winter season opens on Dec 1 (planned; the day of the week on the official site doesn't match the date, as Dec 1, 2026 is a Tuesday); the official site only has lift tickets for skiers, with no sightseeing round-trip ticket or hours for non-skiers, so it isn't listed",
+  "白馬八方尾根：夏季營業 11/3 已結束，冬天是滑雪季；官網只有滑雪用吊椅票，沒找到給不滑雪遊客的觀光往返票和時間，不收": "Hakuba Happo-one: the summer season ended on Nov 3, and winter is the ski season; the official site only has lift tickets for skiers, with no sightseeing round-trip ticket or hours for non-skiers, so it isn't listed",
   "白馬跳台競技場：一般人可以付費搭吊椅到起跳點（大人 370 円，12/1～3/31 是 9:00～15:30，12 月上旬停駛），但縣府頁面沒寫大眾運輸怎麼去，也沒寫看得到什麼景色，先不收": "Hakuba Ski Jumping Stadium: anyone can pay to ride the chairlift up to the top of the jump (adults ¥370, 9:00 to 15:30 from Dec 1 to Mar 31, not running in early December), but the prefecture's page doesn't say how to get there by public transport or what you can see, so it isn't listed for now",
   "Hotel Buena Vista 14 樓 ソルプレーサ（松本）：最上層看得到北阿爾卑斯和松本夜景，但 2026/4/17 起改成以宴會為主的空間，餐廳是法國菜、鐵板燒套餐，屬於正式用餐，不收": "Sorpresa, 14th floor of Hotel Buena Vista (Matsumoto): the top floor looks out on the Northern Alps and Matsumoto at night, but from Apr 17, 2026 it became mainly a banquet space, and the restaurant serves French and teppanyaki set courses, which is formal dining, so it isn't listed",
   "和田峠みはらし広場（甲府）：縣觀光網只寫甲府站搭計程車約 15 分或開車，停車位約 2 格，只能開車或計程車，不收": "Wada Pass viewing plaza (和田峠みはらし広場, Kofu): the prefecture's tourism site only says about 15 minutes by taxi from Kofu Station, or by car, with about 2 parking spaces; you can only get there by car or taxi, so it isn't listed",
@@ -48,7 +48,7 @@
  },
  "decks": {
   "kskawaguchirw": {
-   "_of": "b9aab82c",
+   "_of": "eb125a0b",
    "_zh": {
     "name": "河口湖富士山全景纜車（～河口湖～富士山パノラマロープウェイ）",
     "short": "河口湖纜車",
@@ -58,7 +58,7 @@
     "floor": "山頂展望台（標高 1,075 公尺）",
     "hours": "首班時間官網沒寫～17:20（上山末班 17:00）",
     "last": "上山末班 17:00、下山末班 17:20；12/1～2/28 上山末班 16:20、下山末班 16:40。天候差時末班會提早",
-    "closed": "基本上全年無休（年末年始照常營業）；2026/12/7～12/18 年度總檢停駛（預定）；11/25、11/26 月檢只開到 15:20；強風、打雷、降雪時停駛",
+    "closed": "基本上全年無休（年末年始照常營業）；2026/12/7～12/18 年度總檢停駛（預定）；強風、打雷、降雪時停駛",
     "price_detail": "往返大人（國中以上）1,200 円、小孩（小學生）600 円；單程大人 800 円、小孩 400 円（2026/11/1 起的價格）。未上小學的孩子每位大人可帶 1 位免費。另有加遊覽船的套票大人 1,700 円",
     "book": "不用預約，排隊依序搭乘（官網另有指定搭乘時間的票）",
     "station": "富士急行線河口湖站走路或搭周遊巴士約 15 分；周遊巴士紅線在「遊覧船・ロープウェイ入口」下車走約 3 分。從湖畔站搭纜車約 3 分到山頂"
@@ -71,7 +71,7 @@
    "floor": "Summit observation deck (1,075 m above sea level)",
    "hours": "First ride time not stated, until 17:20 (last ride up 17:00)",
    "last": "Last ride up 17:00, last ride down 17:20; from Dec 1 to Feb 28, last ride up 16:20 and last ride down 16:40. The last rides are earlier in bad weather",
-   "closed": "Basically open all year (including New Year); suspended for annual inspection Dec 7 to Dec 18, 2026 (planned); on Nov 25 and 26 it runs only until 15:20 for the monthly inspection; stops in strong wind, thunder and snow",
+   "closed": "Basically open all year (including New Year); suspended for annual inspection Dec 7 to Dec 18, 2026 (planned); stops in strong wind, thunder and snow",
    "price_detail": "Round trip: adults (junior high and older) ¥1,200, children (elementary school) ¥600; one way: adults ¥800, children ¥400 (prices from Nov 1, 2026). Each adult can bring 1 preschool child free. There is also a combined ticket with a lake cruise, ¥1,700 for adults",
    "book": "No booking needed; you queue and ride in turn (the official site also sells tickets with a set boarding time)",
    "station": "About 15 min from Kawaguchiko Station (Fujikyu Line) on foot or by sightseeing bus; on the Red Line sightseeing bus, get off at Yuransen Ropeway Iriguchi (遊覧船・ロープウェイ入口) and walk about 3 min. The ropeway takes about 3 min from the lakeside station to the top"

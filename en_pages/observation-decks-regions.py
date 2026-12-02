@@ -61,7 +61,7 @@ if 'OBS' in globals() and OBS and '_OBS_CITY' in globals() and '_ob_cell' in glo
                  'kyoto-decks.json': 'KT', 'kanto-decks.json': 'KN', 'tokyo-decks.json': 'TD'}
     # 區域頁的中文文字在 gen.py 哪一段（從含第一個字串的那一行到含第二個字串的那一行）
     _EOD_HUB_SRC = {
-        '/kyushu/observation-decks/': ('ky_faq = [', "pages.append(('/kyushu/observation-decks/'"),
+        '/kyushu/observation-decks/': ('    ky_faq = [', "pages.append(('/kyushu/observation-decks/'"),
         '/kansai/observation-decks/': ('kd_faq = [', "pages.append(('/kansai/observation-decks/'"),
         '/hokkaido/observation-decks/': ('# ---- 北海道懶人包', "srcs=[(r['name'], next(e['src'] for e in HK["),
         '/kanto/observation-decks/': ('# ---- 首都圈懶人包', "srcs=[(r['name'], next(e['src'] for e in KN["),

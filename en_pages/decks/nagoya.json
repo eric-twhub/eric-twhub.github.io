@@ -1,6 +1,6 @@
 {
  "_說明": "名古屋觀景台英文版（/en/nagoya/observation-decks/，含近郊 _ngx）。產生器在 en_pages/observation-decks-regions.py，欄位說明見該檔與 DECK_TRANSLATE。",
- "_of": "1b8438f0",
+ "_of": "a2aef68f",
  "zh_json": "nagoya-decks.json",
  "region": "名古屋",
  "places": {
@@ -31,7 +31,6 @@
   "10:00～16:00（臨時開館）": "10:00–16:00 (special opening)",
   "10:00～21:00（夜間開館）": "10:00–21:00 (evening opening)",
   "11:00～18:00（除夕）": "11:00–18:00 (New Year's Eve)",
-  "11:00～23:00（燈飾 17:00 起，12/1 起 16:30 起）": "11:00–23:00 (illuminations from 17:00, or from 16:30 starting Dec 1)",
   "5:00～18:00（元旦曙光運轉）": "5:00–18:00 (New Year's Day early service for the first sunrise)",
   "5:30～8:30 看日出（5:00 開門、8:00 最後入場）；白天有沒有營業官網沒寫": "5:30–8:30 for the sunrise (doors open 5:00, last entry 8:00); daytime opening not stated",
   "6:00～19:00（參宮巴士年末年始有開）": "6:00–19:00 (the Sangu bus runs over New Year)",
@@ -78,7 +77,8 @@
   "遊覽船從鳥羽 Marine Terminal 9:00 或 9:30 起開船，最後一班 15:30 或 16:00（分 A／B／C 三種班表）；最後一班船不能上島（年末年始以官網為準）": "Cruise boats leave Toba Marine Terminal from 9:00 or 9:30, last boat 15:30 or 16:00 (three timetables: A, B and C); you can't land on the island from the last boat (New Year: check the official site)",
   "酒吧 17:30～23:30": "Bar 17:30–23:30",
   "酒吧 17:30～23:30（年末年始以官網為準）": "Bar 17:30–23:30 (New Year: check the official site)",
-  "纜車檢修停駛": "Ropeway suspended for maintenance"
+  "纜車檢修停駛": "Ropeway suspended for maintenance",
+  "11:00～23:00（燈飾 16:30 起）": "11:00–23:00 (illuminations from 16:30)"
  },
  "phrases": [],
  "table_notes": {},
@@ -108,7 +108,7 @@
   "春日井、瀨戶、豐田、蒲郡：沒找到市府或觀光協會把一般人可上去看景的展望處寫清楚的頁面（春日井市役所只查到展望餐廳），先不放": "Kasugai, Seto, Toyota and Gamagori: I couldn't find a city or tourism association page that clearly describes a viewpoint the public can go up to (for Kasugai City Hall I only found a restaurant with a view), so they're left out for now",
   "犬山城：2027/1/26 文化財防火デー（去年當天免費開放、9:45～10:35 消防演習天守不能進）今年還沒公告": "Inuyama Castle: nothing has been announced yet for Cultural Property Fire Prevention Day on Jan 26, 2027 (last year admission was free that day, and the keep was closed 9:45–10:35 for a fire drill)",
   "御在所纜車：2027/1/1 有沒有初日出特別運轉、年末年始時間官網還沒公告；官網寫 12/1～3/31 冬季時間，樹冰要看天氣": "Gozaisho Ropeway: the official site hasn't announced yet whether there's a special first-sunrise service on Jan 1, 2027, or the New Year hours; it gives winter hours for Dec 1 to Mar 31, and whether you see rime ice depends on the weather",
-  "ツインアーチ138：11/21～22、12/26～27、1/2～3 晚上的展望階活動寫到 21:00，但開館時間表的夜間期間只寫 11/23～12/25": "Twin Arch 138: evening events on the observation floor on Nov 21 and 22, Dec 26 and 27 and Jan 2 and 3 are listed until 21:00, but the opening-hours calendar only gives evening opening for Nov 23 to Dec 25",
+  "ツインアーチ138：12/26～27、1/2～3 晚上的展望階活動寫到 21:00，但開館時間表的夜間期間只寫 11/23～12/25": "Twin Arch 138: evening events on the observation floor on Dec 26 and 27 and Jan 2 and 3 are listed until 21:00, but the opening-hours calendar only gives evening opening for Nov 23 to Dec 25",
   "豐橋市役所展望大廳：市府兩頁寫法不一致（「休日も利用できる」vs 物語館「休館日 なし（市役所閉庁日を除く）」），年末年始休但沒寫確切日期": "Toyohashi City Hall observation lobby: two of the city's pages disagree (one says it can be used on holidays too; the Monogatari-kan page says \"closed: none (except days City Hall is closed)\"); it's closed over New Year, but the exact dates aren't given",
   "名花之里 Island 富士（桑名）：大人 800 円，11 月的時間官網有寫，12 月以後還沒公布；在名花之里園內，沒有單獨列，看名花之里那篇": "Island Fuji at Nabana no Sato (Kuwana): adults ¥800; the official site gives November's hours but hasn't announced them from December on. It's inside Nabana no Sato, so it isn't listed separately; see our Nabana no Sato guide",
   "中日大樓 7 樓屋頂廣場（榮）：看得到榮的街景，但開放時間與收費官網沒寫": "Chunichi Building 7th-floor rooftop plaza (Sakae): you can see the streets of Sakae, but the official site gives neither opening hours nor prices",
@@ -127,7 +127,7 @@
  },
  "decks": {
   "miraitower": {
-   "_of": "e4f90fb5",
+   "_of": "82f50ed9",
    "name": "Chubu Electric Power MIRAI TOWER (中部電力 MIRAI TOWER, formerly Nagoya TV Tower)",
    "short": "MIRAI TOWER",
    "area": "Sakae",
@@ -136,7 +136,7 @@
    "floor": "Sky Deck (indoors, 90 m above the ground) and Sky Balcony (outdoors, 100 m above the ground)",
    "hours": "10:00–21:00",
    "last": "20 minutes before closing",
-   "closed": "No regular closing days; the whole tower is closed Jan 25 to Jan 27, 2027 for maintenance. From Nov 1 to Feb 28 it opens in two sessions, day and evening, and you can't enter between them",
+   "closed": "No regular closing days; the whole tower is closed Jan 25 to Jan 27, 2027 for maintenance. From Nov 1 to Feb 28 it opens in two sessions, day and evening, and you can't enter between them. Phase 1 of the repainting of the tower runs Jan 4 to Mar 31, 2027 (planned); the work areas will be wrapped in protective sheeting, and the official site doesn't say whether the observation decks are affected",
    "price_detail": "Daytime: adults (high school and older) ¥1,300, junior high and elementary school students ¥800, preschoolers free. From Nov 16 to Feb 28 the evening is the light show \"NAKED Tenku no STAR ILLUMINATION 2026\": adults ¥1,800, junior high and elementary school students ¥800, preschoolers free, with no discounts of any kind in the evening. Holders of a disability certificate and one companion pay half (adults ¥650)",
    "book": "No booking needed; buy at the 1st-floor ticket counter. The official site links to advance tickets (webket) but doesn't say they're cheaper; evening light-show tickets are only said to be sold at the 1st-floor counter",
    "station": "Straight up from exit 4B by the south ticket gate of Hisaya-odori Station (Sakura-dori and Meijo subway lines); 3 min from exit 3 or 4 of Sakae Station (Higashiyama and Meijo lines); 3 min from exits 3 and 4 of Sakaemachi Station (Meitetsu Seto Line); the Me~guru sightseeing bus stop Chubu Denryoku MIRAI TOWER is right there",
@@ -166,7 +166,7 @@
     "floor": "Sky Deck（室內，地上 90 公尺）、Sky Balcony（戶外，地上 100 公尺）",
     "hours": "10:00～21:00",
     "last": "閉館前 20 分",
-    "closed": "沒有定休日；2027/1/25～1/27 塔體維護全館休館。11/1～2/28 白天和晚上分兩段營業，中間那段不能入場",
+    "closed": "沒有定休日；2027/1/25～1/27 塔體維護全館休館。11/1～2/28 白天和晚上分兩段營業，中間那段不能入場。塔身塗裝工程第一期 2027/1/4～3/31（預定），施工處會包上防護布，官網沒寫對展望台有沒有影響",
     "price_detail": "白天：大人（高中以上）1,300 円、國中小學生 800 円，未上小學免費。11/16～2/28 晚上是燈光秀「NAKED 天空のSTAR ILLUMINATION 2026」票價：大人 1,800 円、國中小學生 800 円、未上小學免費，晚上沒有任何折扣。持身障手帳本人與 1 名陪同者半價（大人 650 円）",
     "book": "不用預約，1 樓售票櫃台買；官網有前售票（webket）連結，沒寫比較便宜；晚上燈光秀票只寫在 1 樓售票櫃台賣",
     "station": "地下鐵櫻通線、名城線久屋大通站南剪票口 4B 出口上來就到；東山線、名城線榮站 3 號或 4 號出口上來走 3 分；名鐵瀨戶線榮町站 3、4 號出口走 3 分；觀光巴士 Me~guru「中部電力 MIRAI TOWER」站下車就到",
@@ -325,7 +325,7 @@
    }
   },
   "portbuilding": {
-   "_of": "2942f8d8",
+   "_of": "61c0c345",
    "name": "Nagoya Port Building observation room (名古屋港ポートビル 展望室)",
    "short": "Nagoya Port Building",
    "area": "Nagoya Port",
@@ -334,7 +334,7 @@
    "floor": "7th-floor observation room (53 m above the ground)",
    "hours": "9:30–17:00",
    "last": "16:30",
-   "closed": "Temporarily closed Aug 1 to Nov 30, 2026. Closed Mondays (the next day if Monday is a holiday), but open on Mondays during Golden Week, July to September, New Year and the spring holidays; also closed Jan 19 to Jan 22, 2027. Open as usual 9:30–17:00 from Dec 29 to Jan 3",
+   "closed": "Closed Mondays (the next day if Monday is a holiday), but open on Mondays during Golden Week, July to September, New Year and the spring holidays; also closed Jan 19 to Jan 22, 2027. Open as usual 9:30–17:00 from Dec 29 to Jan 3",
    "price_detail": "Adults and high school students ¥300, junior high and elementary school students ¥200, children 4 and over (preschool) free; re-entry allowed on the same day. Combined ticket for the observation room, the Maritime Museum and the Antarctic research ship Fuji: adults ¥710, junior high and elementary ¥400; four-venue ticket adding the aquarium: adults ¥2,440. Ticket machines are on the 1st floor of the Port Building",
    "book": "No booking needed",
    "station": "5 min from exit 3 of Nagoyako Station, the end of the Meiko subway line (to Garden Pier). From Sakae, take the Meijo Line toward Kanayama and change to the Meiko Line, or change to the Meiko Line at Kanayama Station",
@@ -361,7 +361,7 @@
     "floor": "7 樓展望室（地上 53 公尺）",
     "hours": "9:30～17:00",
     "last": "16:30",
-    "closed": "2026/8/1～11/30 臨時休館；每週一休（遇假日改隔天）、黃金週、7～9 月、年末年始、春假不休；2027/1/19～1/22 也休館。12/29～1/3 照常 9:30～17:00",
+    "closed": "每週一休（遇假日改隔天）、黃金週、7～9 月、年末年始、春假不休；2027/1/19～1/22 也休館。12/29～1/3 照常 9:30～17:00",
     "price_detail": "大人、高中生 300 円，國中小學生 200 円，4 歲以上幼兒免費，當天可重複入館；展望室、海洋博物館、南極觀測船富士號三館共通券大人 710 円、國中小學生 400 円；加水族館的四館共通券大人 2,440 円。售票機在港灣大樓 1 樓",
     "book": "不用預約",
     "station": "地下鐵名港線終點名古屋港站 3 號出口走 5 分（到花園碼頭）；榮站搭名城線往金山方向轉名港線，或在金山站轉名港線",
@@ -744,7 +744,7 @@
    }
   },
   "gozaisho": {
-   "_of": "0d73066e",
+   "_of": "c3728046",
    "name": "Gozaisho Ropeway and summit park (御在所ロープウエイ)",
    "short": "Gozaisho Ropeway",
    "area": "Yunoyama Onsen",
@@ -755,7 +755,7 @@
    "last": "April to November: last ride up 17:00, last ride down 17:20; December to March: last ride up 16:00, last ride down 16:30",
    "closed": "In principle open all year; fully closed Dec 14 to Dec 22, 2026 for equipment inspection; may stop at short notice in strong wind or lightning",
    "price_detail": "Ropeway adults (junior high and older) ¥2,600 return, ¥1,500 one way; children (4 to elementary school age) ¥1,300 return, ¥750 one way; under 4 free. The sightseeing chairlift at the top is extra: ropeway station to summit station ¥700 return, ¥400 one way, ¥1,000 for a 1-day ticket; COCORU swing ¥500 (3 minutes, cash only)",
-   "book": "No booking needed; you can buy tickets in advance on the official site and the Mie Kotsu app (exchange them at a staffed window). On weekends and holidays from Oct 31 to Nov 29 it's busy, and the official site says you may wait a long time",
+   "book": "No booking needed; you can buy tickets in advance on the official site and the Mie Kotsu app (exchange them at a staffed window)",
    "station": "From Kintetsu Nagoya Station take a limited express about 30 minutes to Kintetsu Yokkaichi Station, change to a local train about 30 minutes to Yunoyama-Onsen Station, then take a Mie Kotsu bus about 10 minutes to Yunoyama Onsen / Gozaisho Ropeway-mae (湯の山温泉・御在所ロープウエイ前); the ropeway is right there",
    "nearby": {
     "朝陽台廣場・展望露台 FURURU": [
@@ -782,7 +782,7 @@
     "last": "4～11 月上山末班 17:00、下山末班 17:20；12～3 月上山末班 16:00、下山末班 16:30",
     "closed": "原則上全年無休；2026/12/14～12/22 設備點檢全休；強風、打雷時會臨時停駛",
     "price_detail": "纜車大人（國中以上）來回 2,600 円、單程 1,500 円；小孩（4 歲～小學生）來回 1,300 円、單程 750 円；未滿 4 歲免費。山上觀光吊椅另計：纜車站～頂上站來回 700 円、單程 400 円、1 日券 1,000 円；COCORU 盪鞦韆 500 円（3 分，只收現金）",
-    "book": "不用預約；官網和三重交通 App 可以先買票（到有人窗口換票）；10/31～11/29 週六日、假日人多，官網寫可能要等很久",
+    "book": "不用預約；官網和三重交通 App 可以先買票（到有人窗口換票）",
     "station": "近鐵名古屋站搭特急約 30 分到近鐵四日市站，轉普通車約 30 分到湯の山溫泉站，再搭三重交通巴士約 10 分到「湯の山温泉・御在所ロープウエイ前」下車即到",
     "nearby": [
      "朝陽台廣場・展望露台 FURURU",
@@ -923,14 +923,14 @@
    }
   },
   "dnbskygarden": {
-   "_of": "d6b4e57b",
+   "_of": "38447482",
    "name": "Dai Nagoya Building 5F Sky Garden (大名古屋ビルヂング スカイガーデン)",
    "short": "Dai Nagoya Sky Garden",
    "area": "Nagoya Station",
    "near": "1 min walk from Nagoya Station (subway)",
    "desc": "From Nov 11 to Dec 25, 2026 the 10th-anniversary Christmas illuminations, \"White Forest Fantasy\", turn the garden into a silvery forest with more than 100,000 lights, a 4 m Christmas tree and a carriage of light you can sit in; the official site says the lights blend with the night view around Nagoya Station.",
    "floor": "Open-air garden on the 5th floor",
-   "hours": "11:00–23:00 (illuminations from 17:00, or from 16:30 starting Dec 1)",
+   "hours": "11:00–23:00 (illuminations from 16:30)",
    "closed": "May close in bad weather",
    "station": "1 min on foot from Nagoya Station on the Higashiyama and Sakura-dori subway lines (a passage from the Higashiyama Line concourse leads straight in); 3 min from JR, Meitetsu and Kintetsu Nagoya stations; 5 min from the Shinkansen",
    "cond": "A rooftop garden on the 5th floor of a shopping building; the official site says entry is free during the Christmas illuminations. No smoking, no alcohol, keep off the planted areas, no tripods; may close in bad weather",
@@ -955,7 +955,7 @@
     "near": "地下鐵名古屋站走 1 分",
     "desc": "2026/11/11～12/25 是開業 10 週年聖誕燈飾「White Forest Fantasy」，10 萬顆以上燈泡把庭園布置成白銀森林，有 4 公尺的聖誕樹與可以坐的光之馬車；官網寫燈飾和名站夜景交織。",
     "floor": "5 樓戶外庭園",
-    "hours": "11:00～23:00（燈飾 17:00 起，12/1 起 16:30 起）",
+    "hours": "11:00～23:00（燈飾 16:30 起）",
     "closed": "天候不好時可能關閉",
     "station": "地下鐵東山線、櫻通線名古屋站走 1 分（東山線大廳有連絡通道直通）；JR、名鐵、近鐵名古屋站走 3 分；新幹線走 5 分",
     "cond": "商場 5 樓的空中庭園；聖誕燈飾期間官網寫入場免費。禁菸、禁止飲酒、不能進綠地、不能用三腳架；天候不好時可能關閉",
@@ -1112,14 +1112,14 @@
    }
   },
   "heiwaaqua": {
-   "_of": "bafb5bc8",
+   "_of": "00a043f6",
    "name": "Heiwa Park Aqua Tower (平和公園アクアタワー)",
    "short": "Heiwa Park Aqua Tower",
    "area": "Chikusa Ward",
    "near": "Right at the Hikarigaoka (光ヶ丘) city bus stop",
    "desc": "A facility of Nagoya's Waterworks and Sewerage Bureau. To the east you see Mt. Sanage and Mt. Dando, to the south Higashiyama Sky Tower, and to the west the high-rises around Nagoya Station and the Suzuka Mountains.",
    "hours": "10:00–16:00 (weekends and holidays only)",
-   "closed": "Closed on weekdays (open weekends and holidays only); closed Dec 29 to Jan 3. Special opening on Fri, Nov 27",
+   "closed": "Closed on weekdays (open weekends and holidays only); closed Dec 29 to Jan 3",
    "station": "Right at the Hikarigaoka (光ヶ丘) city bus stop",
    "cond": "Free; weekends and holidays only",
    "_zh": {
@@ -1129,7 +1129,7 @@
     "near": "市營巴士「光ヶ丘」下車就到",
     "desc": "名古屋市上下水道局的設施，東邊看得到猿投山、段戸山，南邊是東山 Sky Tower，西邊是名古屋站的高樓群與鈴鹿山脈。",
     "hours": "10:00～16:00（只開週六日與假日）",
-    "closed": "平日休（只開週六日與假日）；12/29～1/3 休。11/27（五）臨時開館",
+    "closed": "平日休（只開週六日與假日）；12/29～1/3 休",
     "station": "市營巴士「光ヶ丘」下車就到",
     "cond": "免費，只開週六日與假日"
    }

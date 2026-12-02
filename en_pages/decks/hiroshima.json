@@ -30,7 +30,8 @@
   "纜車 9:00～17:00；天守 9:00～16:45（年末年始以官網為準）": "Ropeway 9:00–17:00; castle keep 9:00–16:45 (New Year: check the official site)",
   "纜車 9:00～21:00（17:00～21:00 夜間運行，山頂站旁展望廣場有竹燈籠點燈、天文觀測，19:30 錦帶橋河原放約 2 分鐘煙火）；天守 9:00～16:45": "Ropeway 9:00–21:00 (evening runs 17:00–21:00, with bamboo lanterns and stargazing on the viewing plaza by the summit station, and about 2 minutes of fireworks from the Kintaikyo riverbank at 19:30); castle keep 9:00–16:45",
   "要消費（午餐 4,500 円起）": "Order required (lunch from ¥4,500)",
-  "要消費（單點 759 円起）": "Order required (items from ¥759)"
+  "要消費（單點 759 円起）": "Order required (items from ¥759)",
+  "10:00～翌 1:00（跨年倒數活動，最後售票 23:45；活動票價官網之後公告）": "10:00–1:00 (next day) (New Year countdown event, last tickets 23:45; event prices to be announced on the official site)"
  },
  "phrases": [],
  "table_notes": {},
@@ -58,7 +59,7 @@
  },
  "decks": {
   "orizuru": {
-   "_of": "ec2ef742",
+   "_of": "7873ef50",
    "name": "Orizuru Tower rooftop observation deck, Hiroshima no Oka (おりづるタワー ひろしまの丘)",
    "short": "Orizuru Tower",
    "area": "next to the Atomic Bomb Dome",
@@ -67,12 +68,13 @@
    "floor": "Rooftop (RF) wooden observation deck; the building has 14 floors above ground and is 51.5 m tall",
    "hours": "10:00–18:00",
    "last": "17:30 (same-day ticket sales and entry to the rooftop deck end 30 min before closing)",
-   "closed": "The official hours page doesn't list regular closing days. The rooftop deck may close in bad weather or strong wind, and there are no refunds if entry is restricted because of the weather. The official site announces its hours month by month and hasn't announced them from December yet",
+   "closed": "The official hours page doesn't list regular closing days. The whole building closes Jan 12 to 13, 2027 for maintenance. The rooftop deck may close in bad weather or strong wind, and there are no refunds if entry is restricted because of the weather. The official site announces its hours month by month and hasn't announced them from January 2027 yet",
    "price_detail": "Adults ¥2,200, junior and senior high school students ¥1,400, elementary school children ¥900, children 4 and over ¥600; adding your own folded paper crane to the Orizuru Wall costs ¥100 more. Groups of 15 or more: adults ¥2,100. Holders of a disability certificate and one companion (elementary school age or older): adults ¥1,100. You can go in and out as often as you like on the day (ask staff for a hand stamp at the exit). Children of elementary school age and under can't enter alone and must be with an adult 18 or over",
    "book": "No booking needed. The official site sells online tickets at the same price as at the door; they aren't tied to a date, are valid for a year from purchase, are scanned as a QR code at the entrance, and can't be refunded",
    "station": "From Hiroshima Station take the Hiroden tram about 20 min to Genbaku-Domu-mae; it's right there. Coming back from Miyajima, you can take the Hiroshima World Heritage Sea Route high-speed boat about 48 min to Motoyasu Pier, then walk 3 min. From Hiroshima Airport take the limousine bus about 60 min to Hiroshima Bus Center, then walk about 5 min",
    "notes": {
-    "2026-11-28": "The 12th-floor Orizuru Hiroba at Orizuru Tower closes at 17:00 this day; the rooftop deck stays open until 18:00 as usual"
+    "2026-11-28": "The 12th-floor Orizuru Hiroba at Orizuru Tower closes at 17:00 this day; the rooftop deck stays open until 18:00 as usual",
+    "2026-12-21": "The 12th-floor Orizuru Hiroba at Orizuru Tower closes at 17:00 this day; the rooftop deck stays open until 18:00 as usual"
    },
    "nearby": {
     "平和記念公園": [
@@ -97,12 +99,13 @@
     "floor": "屋頂（RF）木平台展望台；大樓地上 14 層、高 51.5 公尺",
     "hours": "10:00～18:00",
     "last": "17:30（當日票販售與屋頂展望台入場到閉館前 30 分）",
-    "closed": "官網營業時間頁沒寫定休日；天候不佳或強風時屋頂展望台可能關閉，因天候限制入場也不退票。官網按月公告營業時間，12 月以後還沒公告",
+    "closed": "官網營業時間頁沒寫定休日；2027/1/12～1/13 設備維護全館休館；天候不佳或強風時屋頂展望台可能關閉，因天候限制入場也不退票。官網按月公告營業時間，2027 年 1 月以後還沒公告",
     "price_detail": "大人 2,200 円、國高中生 1,400 円、小學生 900 円、4 歲以上幼兒 600 円；想把自己折的紙鶴投進「おりづるの壁」另加 100 円。15 人以上團體大人 2,100 円；持身障手帳本人與小學生以上陪同者大人 1,100 円。當天可以重複進出（出口請工作人員蓋手章）。小學生以下不能單獨入場，要有 18 歲以上大人陪同",
     "book": "不用預約；官網有網路票，價格和現場一樣，不指定日期、購買後一年內有效，入口直接掃 QR code 進場，不能退票",
     "station": "從廣島站搭廣島電鐵路面電車約 20 分到「原爆ドーム前」站，下車就到；從宮島回來可搭高速船「廣島世界遺產航路」約 48 分到元安棧橋，再走 3 分；從廣島機場搭利木津巴士約 60 分到廣島巴士中心，再走約 5 分",
     "notes": {
-     "2026-11-28": "12 樓おりづる広場這天 17:00 關閉，屋頂展望台照常開到 18:00"
+     "2026-11-28": "12 樓おりづる広場這天 17:00 關閉，屋頂展望台照常開到 18:00",
+     "2026-12-21": "12 樓おりづる広場這天 17:00 關閉，屋頂展望台照常開到 18:00"
     },
     "nearby": [
      "平和記念公園",
@@ -222,7 +225,7 @@
    }
   },
   "fukuyamajo": {
-   "_of": "ebefd765",
+   "_of": "97e81a77",
    "name": "Fukuyama Castle keep and museum (福山城博物館)",
    "short": "Fukuyama Castle",
    "area": "Fukuyama Station north exit",
@@ -231,8 +234,8 @@
    "floor": "5th (top) floor, Tenku no Ma",
    "hours": "9:00–17:00",
    "last": "16:30",
-   "closed": "Closed Mondays (if Monday is a holiday it opens and closes on the next weekday instead: open Nov 23, closed Nov 24; open Jan 11, closed Jan 12); closed Dec 28 to Dec 31; temporarily closed Nov 25 to Nov 26 to change exhibitions. The official site announces opening days month by month and hasn't announced them from December yet",
-   "price_detail": "General admission ¥500; groups of 20 or more, JAF members and some others ¥400; high school students and younger free. Prices differ during special exhibitions: the autumn special exhibition on Fukuyama swords runs until Nov 23, general ¥700. From Nov 27 to Jan 24, 2027 there's a winter exhibition of new acquisitions",
+   "closed": "Closed Mondays (if Monday is a holiday it opens and closes on the next weekday instead, e.g. open Jan 11, closed Jan 12); closed Dec 28 to Dec 31. The official site announces opening days month by month, so check it before you go",
+   "price_detail": "General admission ¥500; groups of 20 or more, JAF members and some others ¥400; high school students and younger free. Prices differ during special exhibitions. Until Jan 24, 2027 there's a winter exhibition of new acquisitions",
    "book": "No booking needed (groups have their own booking system)",
    "station": "From Hiroshima Station take the Sanyo Shinkansen to Fukuyama Station (the official site doesn't give the journey time), then walk about 5 min from the north exit (Fukuyama Castle exit). The south steps are steep and the east steps gentler; with a pushchair or wheelchair, use the north slope. A small paid electric bus, Gurisuro (グリスロ), also runs from the station to the plaza in front of the keep",
    "nearby": {
@@ -254,8 +257,8 @@
     "floor": "5 樓最上層「天空之間」",
     "hours": "9:00～17:00",
     "last": "16:30",
-    "closed": "週一休館（週一遇假日照開，改休之後最近的平日：11/23 開、11/24 休；1/11 開、1/12 休）；年末 12/28～12/31 休館；11/25～11/26 換展臨時休館。官網按月公告開館日，12 月以後還沒公告",
-    "price_detail": "一般 500 円；20 人以上團體或持 JAF 會員證等 400 円；高中生以下免費。特別展期間票價不同：秋季特別展「福山刀劍物語」到 11/23，一般 700 円。11/27～2027/1/24 是冬季企劃展「新收藏品展」",
+    "closed": "週一休館（週一遇假日照開，改休之後最近的平日，例如 1/11 開、1/12 休）；年末 12/28～12/31 休館。官網按月公告開館日，出發前看官網",
+    "price_detail": "一般 500 円；20 人以上團體或持 JAF 會員證等 400 円；高中生以下免費。特別展期間票價不同。2027/1/24 前是冬季企劃展「新收藏品展」",
     "book": "不用預約（團體另有預約方式）",
     "station": "從廣島站搭山陽新幹線到福山站（官網沒寫車程），北口（福山城口）出站走約 5 分；南側階梯路線較陡，東側階梯較緩，推嬰兒車或輪椅走北側坡道。站前也有收費的小型電動巴士「グリスロ」開到天守前廣場",
     "nearby": [
@@ -265,7 +268,7 @@
    }
   },
   "iwakunijo": {
-   "_of": "cd9717d8",
+   "_of": "dccfea5b",
    "name": "Iwakuni Castle Ropeway and castle keep (岩国城)",
    "short": "Iwakuni Castle ropeway + keep",
    "area": "Kintaikyo",
@@ -274,8 +277,8 @@
    "floor": "Observatory on the top floor of the keep; the ropeway's summit station is on Shiroyama, about 200 m above sea level",
    "hours": "Ropeway 9:00–17:00; castle keep 9:00–16:45",
    "last": "Enter the keep by 16:30; the ropeway leaves on the hour and at 15, 30 and 45 past, the last at 17:00",
-   "closed": "The ropeway and the keep close on the same days: all day Nov 26 for maintenance; from 14:00 on Dec 23 and Dec 31; and Jan 12 to Feb 19, 2027 for annual maintenance (ropeway suspended all day, keep closed). The hiking trail from Momijidani Park up to Iwakuni Castle has been closed since a landslide in heavy rain on Jun 25, 2026, and the official site doesn't say when it will reopen",
-   "price_detail": "Ropeway return: adults ¥900, elementary school children ¥400 (one way: adults ¥500, children ¥250). Keep: adults (junior high and older) ¥350, elementary school children ¥200. Combined ticket for Kintaikyo Bridge, the ropeway and the keep: adults ¥1,550, children ¥700. Discounts with a disability certificate (keep: adults ¥170). Ropeway tickets for the Nov 21 evening runs: adults ¥900, children ¥400",
+   "closed": "The ropeway and the keep close on the same days: from 14:00 on Dec 23 and Dec 31; and Jan 12 to Feb 19, 2027 for annual maintenance (ropeway suspended all day, keep closed). The hiking trail from Momijidani Park up to Iwakuni Castle has been closed since a landslide in heavy rain on Jun 25, 2026, and the official site doesn't say when it will reopen",
+   "price_detail": "Ropeway return: adults ¥900, elementary school children ¥400 (one way: adults ¥500, children ¥250). Keep: adults (junior high and older) ¥350, elementary school children ¥200. Combined ticket for Kintaikyo Bridge, the ropeway and the keep: adults ¥1,550, children ¥700. Discounts with a disability certificate (keep: adults ¥170)",
    "book": "No booking needed",
    "station": "From Hiroshima Station take the JR Sanyo Line to Iwakuni Station, about 44 min, then a bus for Kintaikyo from in front of the station, about 20 min; or take a direct highway bus from Hiroshima Bus Center to Kintaikyo, about 50 min (¥950 one way). By shinkansen, get off at Shin-Iwakuni Station and take a bus for Kintaikyo, about 15 min. From Kintaikyo Bridge walk about 10 min to the ropeway's foot station in front of Kikko Park; the ropeway takes about 3 min to the summit station, then it's about 10 min on foot to the keep",
    "nearby": {
@@ -297,8 +300,8 @@
     "floor": "天守頂樓展望台；纜車山頂站在標高約 200 公尺的城山",
     "hours": "纜車 9:00～17:00；天守 9:00～16:45",
     "last": "天守 16:30 前入館；纜車每小時 0、15、30、45 分發車，最後到 17:00",
-    "closed": "纜車與天守同一天停：11/26 全天檢修；12/23、12/31 下午 2 點起停；2027/1/12～2/19 年度檢修全天停駛、天守休館。紅葉谷公園往岩國城的登山步道 2026/6/25 因大雨土石崩落封閉，官網沒寫何時恢復",
-    "price_detail": "纜車往返大人 900 円、小學生 400 円（單程大人 500 円、小學生 250 円）；天守大人（國中以上）350 円、小學生 200 円。錦帶橋＋纜車＋天守三合一套票大人 1,550 円、小學生 700 円。持身障手帳可打折（天守大人 170 円）。11/21 夜間運行的纜車票大人 900 円、小學生 400 円",
+    "closed": "纜車與天守同一天停：12/23、12/31 下午 2 點起停；2027/1/12～2/19 年度檢修全天停駛、天守休館。紅葉谷公園往岩國城的登山步道 2026/6/25 因大雨土石崩落封閉，官網沒寫何時恢復",
+    "price_detail": "纜車往返大人 900 円、小學生 400 円（單程大人 500 円、小學生 250 円）；天守大人（國中以上）350 円、小學生 200 円。錦帶橋＋纜車＋天守三合一套票大人 1,550 円、小學生 700 円。持身障手帳可打折（天守大人 170 円）",
     "book": "不用預約",
     "station": "從廣島站搭 JR 山陽本線到岩國站約 44 分，站前搭往錦帶橋的巴士約 20 分；或從廣島巴士中心搭高速巴士直達錦帶橋約 50 分（單程 950 円）。新幹線可在新岩國站下車，搭往錦帶橋的巴士約 15 分。錦帶橋走約 10 分到吉香公園前的纜車山麓站，纜車約 3 分到山頂站，再走約 10 分到天守",
     "nearby": [

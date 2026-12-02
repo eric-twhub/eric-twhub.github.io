@@ -18,8 +18,8 @@
   "9:00～20:00（17:00 起夜間運行，只賣來回票）": "9:00–20:00 (night service from 17:00, round-trip tickets only)",
   "9:20～20:00（17:00 起夜間運行，只賣來回票）": "9:20–20:00 (night service from 17:00, round-trip tickets only)",
   "冬季停駛：這季營業到 12/13，2027 年開始營業日官網還沒公布": "Closed for winter: this season ran until Dec 13, and the 2027 opening date isn't announced yet",
-  "年末年始的開放時間縣府還沒公布；去年元旦 6:00～8:00 只開放給初日出抽籤中選的人": "New Year hours not announced yet by the prefecture; last New Year's Day, 6:00–8:00 was only for winners of the first-sunrise lottery",
-  "換新車停駛：現行車輛 1/11 最後運行，新車預定 2 月中旬開始（確切日期官網還沒公布）": "Suspended while new cars are brought in: the current cars made their last run on Jan 11, and the new cars are due to start in mid-February (exact date not announced yet)"
+  "換新車停駛：現行車輛 1/11 最後運行，新車預定 2 月中旬開始（確切日期官網還沒公布）": "Suspended while new cars are brought in: the current cars made their last run on Jan 11, and the new cars are due to start in mid-February (exact date not announced yet)",
+  "年末年始的開放時間縣府還沒公布；2026 年元旦 6:00～8:00 只開放給初日出抽籤中選的人": "New Year hours not announced yet by the prefecture; on New Year's Day 2026, 6:00–8:00 was only for winners of the first-sunrise lottery"
  },
  "phrases": [],
  "table_notes": {},
@@ -39,13 +39,13 @@
  },
  "decks": {
   "nktsukubacable": {
-   "_of": "12aeee6c",
+   "_of": "003261a1",
    "_zh": {
     "name": "筑波山纜車（筑波山ケーブルカー）",
     "short": "筑波山纜車",
     "area": "筑波山神社",
     "near": "筑波山接駁巴士「筑波山神社入口」下車走約 10 分到宮脇站",
-    "desc": "1925 年開業的登山纜車，從筑波山神社旁的宮脇站到山頂的筑波山頂站（御幸ヶ原），全長 1,634 公尺、高低差 495 公尺，約 8 分。山頂看得到筑波市街、東京晴空塔、都心高樓群、富士山、淺間山與日光那須連山。山頂站旁的コマ展望台 1 樓是賣店、2 樓是展望餐廳、3 樓是免費的屋頂展望台。11 月週末與 11/24～27 晚上有紅葉夜間運行。",
+    "desc": "1925 年開業的登山纜車，從筑波山神社旁的宮脇站到山頂的筑波山頂站（御幸ヶ原），全長 1,634 公尺、高低差 495 公尺，約 8 分。山頂看得到筑波市街、東京晴空塔、都心高樓群、富士山、淺間山與日光那須連山。山頂站旁的コマ展望台 1 樓是賣店、2 樓是展望餐廳、3 樓是免費的屋頂展望台。",
     "floor": "筑波山頂站標高 800 公尺（宮脇站 305 公尺）",
     "hours": "9:00～17:00",
     "last": "時間是首班到末班，宮脇站和筑波山頂站同時發車，每 20 分一班",
@@ -58,7 +58,7 @@
    "short": "Mt. Tsukuba Cable Car",
    "area": "Tsukubasan Shrine",
    "near": "About 10 min walk to Miyawaki Station from the Tsukubasan Jinja Iriguchi (筑波山神社入口) shuttle bus stop",
-   "desc": "A mountain cable car opened in 1925. It runs from Miyawaki Station, next to Tsukubasan Shrine, to Tsukubasan-cho Station at the summit (Miyukigahara): 1,634 m long with a height difference of 495 m, in about 8 minutes. From the top you can see Tsukuba city, Tokyo Skytree, the high-rises of central Tokyo, Mt. Fuji, Mt. Asama and the Nikko and Nasu mountains. Next to the summit station is the Koma Tenbodai, with a shop on the 1st floor, a restaurant with a view on the 2nd and a free rooftop observation deck on the 3rd. In November there are evening autumn-leaf runs on weekends and on Nov 24 to 27.",
+   "desc": "A mountain cable car opened in 1925. It runs from Miyawaki Station, next to Tsukubasan Shrine, to Tsukubasan-cho Station at the summit (Miyukigahara): 1,634 m long with a height difference of 495 m, in about 8 minutes. From the top you can see Tsukuba city, Tokyo Skytree, the high-rises of central Tokyo, Mt. Fuji, Mt. Asama and the Nikko and Nasu mountains. Next to the summit station is the Koma Tenbodai, with a shop on the 1st floor, a restaurant with a view on the 2nd and a free rooftop observation deck on the 3rd.",
    "floor": "Tsukubasan-cho Station is 800 m above sea level (Miyawaki Station 305 m)",
    "hours": "9:00–17:00",
    "last": "The hours are first to last departure; cars leave Miyawaki and Tsukubasan-cho stations at the same time, every 20 minutes",
@@ -97,7 +97,7 @@
    "station": "From Akihabara, take the Tsukuba Express (TX) rapid to Tsukuba Station (about 45 min), then change to the Tsukubasan Shuttle Bus (筑波山シャトルバス): about 30 min to Numata, about 10 min to Tsukubasan Jinja Iriguchi, then about 10 min more to the last stop, Tsutsujigaoka (つつじヶ丘), which is the ropeway's Tsutsujigaoka Station. The ropeway takes about 6 min to Nyotaisan Station"
   },
   "nkmitotower": {
-   "_of": "dc8e87c7",
+   "_of": "31a3c732",
    "_zh": {
     "name": "水戶藝術館 塔（水戸芸術館 シンボルタワー）",
     "short": "水戶藝術館塔",
@@ -107,7 +107,8 @@
     "floor": "展望室在塔的 3 樓，地上 86.4 公尺（塔高 100 公尺）",
     "hours": "9:30～18:00",
     "last": "官網沒寫最後入場時間",
-    "closed": "每週一休（遇假日改週二休），年末年始休（今年是 12/27～1/4）",
+    "sat_text": "週六日與假日 9:30～19:00",
+    "closed": "每週一休（遇假日改週二休），年末年始休（2026/12/27～2027/1/4）",
     "price_detail": "大人 200 円、國中小學生 100 円。5/5 兒童節國中小學生免費",
     "book": "不用預約",
     "station": "JR 水戶站北口巴士總站 4～7 號乘車處的巴士都會停「泉町1丁目」，約 10 分，下車過國道 50 號直走約 2 分。從東京站八重洲南口搭高速巴士「みと号」（赤塚路線）約 100 分也到泉町1丁目"
@@ -120,10 +121,11 @@
    "floor": "The observation room is on the tower's 3rd level, 86.4 m above the ground (the tower is 100 m tall)",
    "hours": "9:30–18:00",
    "last": "The official site doesn't give a last entry time",
-   "closed": "Mondays (Tuesday when Monday is a holiday) and over New Year (this time Dec 27 to Jan 4)",
+   "closed": "Mondays (Tuesday when Monday is a holiday) and over New Year (Dec 27, 2026 to Jan 4, 2027)",
    "price_detail": "Adults ¥200, elementary and junior high students ¥100. Elementary and junior high students are free on May 5 (Children's Day)",
    "book": "No booking needed",
-   "station": "All buses from stops 4 to 7 at the JR Mito Station north exit bus terminal stop at Izumicho 1-chome (泉町1丁目), about 10 min; get off, cross National Route 50 and walk straight on for about 2 min. The Mito-go (みと号) highway bus from the Yaesu South Exit of Tokyo Station (Akatsuka route) also goes to Izumicho 1-chome, about 100 min"
+   "station": "All buses from stops 4 to 7 at the JR Mito Station north exit bus terminal stop at Izumicho 1-chome (泉町1丁目), about 10 min; get off, cross National Route 50 and walk straight on for about 2 min. The Mito-go (みと号) highway bus from the Yaesu South Exit of Tokyo Station (Akatsuka route) also goes to Izumicho 1-chome, about 100 min",
+   "sat_text": "Weekends and holidays 9:30–19:00"
   },
   "nkoarai": {
    "_of": "6d3bb3ba",
@@ -184,7 +186,7 @@
    "station": "From stop 1, 2, 6, 7, 11, 12 or 13 at the JR Utsunomiya Station west exit bus terminal, take a bus to Kencho-mae (県庁前), then walk about 15 min"
   },
   "nkkannon": {
-   "_of": "b48d8eaa",
+   "_of": "6bf5de67",
    "_zh": {
     "name": "高崎白衣大觀音 胎內（高崎白衣大観音）",
     "short": "高崎白衣大觀音",
@@ -194,7 +196,7 @@
     "floor": "胎內 9 樓（觀音肩膀的高度），官網沒寫像高",
     "hours": "9:00～16:30",
     "last": "官網沒寫最後入場時間；爬到 9 樓腳力好的人約 15 分",
-    "closed": "官網沒寫休日；去年 12/22 大掃除整天臨時休業，今年的日期官網還沒公布",
+    "closed": "官網沒寫休日；2025/12/22 大掃除整天臨時休業，2026 年的日期官網還沒公布",
     "price_detail": "胎內參拜：高中以上 300 円、國中以下 100 円；30 人以上團體 200 円、50 円。出示身心障礙手冊免費",
     "book": "不用預約",
     "station": "JR 高崎站西口 8 號乘車處搭「ぐるりん」觀音山線（片岡・觀音山方向）約 20 分，在「白衣観音前」下車走約 2 分；前一站「観音山頂」下車走約 10 分，可以逛參道和土產店"
@@ -207,13 +209,13 @@
    "floor": "9th level inside the statue (shoulder height); the official site doesn't give the statue's height",
    "hours": "9:00–16:30",
    "last": "The official site doesn't give a last entry time; climbing to the 9th level takes about 15 minutes if you're fit",
-   "closed": "No closing days given on the official site; last year it closed all day on Dec 22 for cleaning, and this year's date isn't announced yet",
+   "closed": "No closing days given on the official site; it closed all day on Dec 22, 2025 for cleaning, and the 2026 date isn't announced yet",
    "price_detail": "Entry to the inside: high school and older ¥300, junior high and younger ¥100; groups of 30 or more ¥200 and ¥50. Free with a disability certificate",
    "book": "No booking needed",
    "station": "From stop 8 at the JR Takasaki Station west exit, take the Gururin (ぐるりん) Kannonyama line (toward Kataoka and Kannonyama) about 20 min to Byakue Kannon-mae (白衣観音前), then walk about 2 min. If you get off one stop earlier at Kannon Sancho (観音山頂), it's about 10 min on foot along the approach, past the souvenir shops"
   },
   "nkchuzenji": {
-   "_of": "0f76e4c1",
+   "_of": "23858b1d",
    "_zh": {
     "name": "日光山中禪寺 立木觀音 五大堂（日光山中禅寺 立木観音）",
     "short": "中禪寺五大堂",
@@ -221,7 +223,7 @@
     "near": "東武巴士「立木観音入口」下車走約 15 分",
     "desc": "784 年勝道上人建立的寺，是世界遺產日光山輪王寺的別院，本尊是刻在桂樹立木上的十一面千手觀音（國家重要文化財）。五大堂供奉五大明王，天花板有堅山南風畫的大雲龍，從五大堂看中禪寺湖的景色非常壯觀。",
     "floor": "五大堂（中禪寺湖畔高台上），官網沒寫標高",
-    "hours": "8:00～16:00",
+    "hours": "4～10 月 8:00～17:00；3 月、11 月 8:00～16:00；12～2 月 8:30～15:30",
     "last": "關門前 30 分停止受理",
     "closed": "官網沒寫休日",
     "price_detail": "中禪寺參拜費：大人（高中以上）500 円、小孩（國中小學生）200 円；20 人以上團體 450 円、180 円；身心障礙者大人 100 円、小孩免費",
@@ -234,7 +236,7 @@
    "near": "About 15 min walk from the Tachiki Kannon Iriguchi (立木観音入口) Tobu bus stop",
    "desc": "A temple founded in 784 by the priest Shodo, and a branch temple of Rinnoji, part of the Nikko World Heritage site. Its main image is an eleven-headed, thousand-armed Kannon carved into a living katsura tree (an Important Cultural Property). The Godaido enshrines the Five Great Wisdom Kings, its ceiling has a large dragon in the clouds painted by Katayama Nanpu, and the view of Lake Chuzenji from the hall is magnificent.",
    "floor": "The Godaido, on high ground above Lake Chuzenji; the official site doesn't give the elevation",
-   "hours": "8:00–16:00",
+   "hours": "April to October 8:00–17:00; March and November 8:00–16:00; December to February 8:30–15:30",
    "last": "Admission stops 30 minutes before closing",
    "closed": "Not stated on the official site",
    "price_detail": "Chuzenji admission: adults (high school and older) ¥500, children (elementary and junior high) ¥200; groups of 20 or more ¥450 and ¥180; visitors with disabilities ¥100 for adults, free for children",
@@ -298,7 +300,7 @@
    "cond": "Free; there's a café, YAMATOYA COFFEE 32, on the south side of the 32nd floor and a restaurant on the 31st"
   },
   "nktakasakicity": {
-   "_of": "aebff465",
+   "_of": "264542c7",
    "_zh": {
     "name": "高崎市役所 21 樓展望大廳（高崎市役所 展望ロビー）",
     "short": "高崎市役所",
@@ -311,7 +313,7 @@
     "station": "JR 高崎站西口 9 號乘車處搭都心循環線（高崎站～市役所～高崎總合醫療中心～高崎站），在「市役所」下車；從高崎站走路官網沒寫幾分",
     "cond": "每天開放，官網沒寫收費。南側展望大廳平日只開到 18:00；除了 21 樓餐廳，展望大廳裡不能吃東西",
     "notes": {
-     "2027-01-01": "去年元旦 7:30 以前只有初日出抽籤中選的人能上 21 樓，今年的安排市府還沒公布"
+     "2027-01-01": "2026 年元旦 7:30 以前只有初日出抽籤中選的人能上 21 樓，2027 年的安排市府還沒公布"
     }
    },
    "name": "Takasaki City Hall 21st-floor observation lobby (高崎市役所 展望ロビー)",
@@ -325,11 +327,11 @@
    "station": "From stop 9 at the JR Takasaki Station west exit, take the Toshin Junkan loop bus (Takasaki Station, City Hall, Takasaki General Medical Center, Takasaki Station) and get off at Shiyakusho (市役所); the official site doesn't say how long it takes on foot from Takasaki Station",
    "cond": "Open every day; the official site doesn't say whether it charges. The south observation lobby closes at 18:00 on weekdays; no eating in the observation lobby, except in the 21st-floor restaurant",
    "notes": {
-    "2027-01-01": "Last New Year's Day, only winners of the first-sunrise lottery could go up to the 21st floor before 7:30; the city hasn't announced this year's arrangements"
+    "2027-01-01": "On New Year's Day 2026, only winners of the first-sunrise lottery could go up to the 21st floor before 7:30; the city hasn't announced the 2027 arrangements"
    }
   },
   "nktochigikencho": {
-   "_of": "cfb20945",
+   "_of": "bdfa6fef",
    "_zh": {
     "name": "栃木縣廳 15 樓展望大廳（栃木県庁 展望ロビー）",
     "short": "栃木縣廳",
@@ -338,7 +340,7 @@
     "desc": "一覽日光連山與宇都宮街景的展望大廳，2023 年獲選日本夜景遺產，開到晚上 9 點。",
     "floor": "本館 15 樓",
     "hours": "8:30～21:00",
-    "closed": "縣廳閉館日不開（這 90 天內是 11/28、12/19、1/9～1/10、2/13～2/14），12/29～1/3 不開",
+    "closed": "縣廳閉館日不開（已公布到 2027 年 3 月，表上可以選日期看），12/29～1/3 不開",
     "station": "JR 宇都宮站西口巴士總站 38 號乘車處的巴士在「栃木県庁舎前」下車就到；1、2、6、7、11、12、13 號乘車處的巴士在「県庁前」下車往北走約 5 分。從 JR 宇都宮站西口走約 25 分，東武宇都宮站走約 12 分",
     "cond": "1 樓和 15 樓的縣民服務區可以自由參觀，沒寫收費；同層有展望餐廳「とちぎ食彩堂じゅうごや」"
    },
@@ -349,12 +351,12 @@
    "desc": "An observation lobby looking out on the Nikko mountains and the streets of Utsunomiya. It was chosen as a Japan Night View Heritage site in 2023 and is open until 21:00.",
    "floor": "15th floor of the main building",
    "hours": "8:30–21:00",
-   "closed": "Closed when the prefectural office building is closed (in the 90 days this page covers: Nov 28, Dec 19, Jan 9 to 10 and Feb 13 to 14), and Dec 29 to Jan 3",
+   "closed": "Closed when the prefectural office building is closed (dates announced up to March 2027; pick a date in the table to check), and Dec 29 to Jan 3",
    "station": "Buses from stop 38 at the JR Utsunomiya Station west exit bus terminal stop right outside, at Tochigi Kenchosha-mae (栃木県庁舎前); buses from stops 1, 2, 6, 7, 11, 12 and 13 stop at Kencho-mae (県庁前), about 5 min walk to the north. About 25 min on foot from the JR Utsunomiya Station west exit, or about 12 min from Tobu Utsunomiya Station",
    "cond": "The residents' areas on the 1st and 15th floors are open to visitors, with no charge mentioned; on the same floor there's a restaurant with a view, Tochigi Shokusaido Jugoya"
   },
   "nkibarakikencho": {
-   "_of": "33eaf382",
+   "_of": "bb0c1d02",
    "_zh": {
     "name": "茨城縣廳 25 樓展望大廳（茨城県庁 展望ロビー）",
     "short": "茨城縣廳",

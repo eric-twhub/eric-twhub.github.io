@@ -16,12 +16,12 @@
   "14:00～23:00（最後點餐 22:00；年末年始以官網為準）": "14:00–23:00 (last order 22:00; New Year: check the official site)",
   "8:30～15:00（16:00 關門）": "8:30–15:00 (gates close at 16:00)",
   "8:30～17:00；晚上樹冰點燈 17:00～21:00（晚上最後上行 19:45，晚上大人 4,600 円）": "8:30–17:00; evening rime-ice light-up 17:00–21:00 (last ride up in the evening 19:45; evening adult fare ¥4,600)",
-  "9:15～16:45，會隨季節與天候調整（11/19 是到 16:15）": "9:15–16:45, varies with the season and weather (Nov 19: until 16:15)",
   "入園自由；石垣與伊達政宗騎馬像點燈：日落～23:00": "Open access; stone walls and Date Masamune statue lit from sunset to 23:00",
   "官網沒寫公園開放時間": "Park hours not stated",
   "無休（祈禱受理 9:00～17:00）": "Open every day (prayer requests 9:00–17:00)",
   "要消費（咖啡 1,300 円）": "Order required (coffee ¥1,300)",
-  "隨時開放": "Always open"
+  "隨時開放": "Always open",
+  "9:15～16:45，會隨季節與天候調整": "9:15–16:45, varies with the season and weather"
  },
  "phrases": [],
  "table_notes": {},
@@ -94,14 +94,14 @@
    }
   },
   "benyland": {
-   "_of": "c7ef697d",
+   "_of": "e777a333",
    "name": "Yagiyama Benyland Ferris wheel (八木山ベニーランド 観覧車)",
    "short": "Benyland Ferris wheel + entry",
    "area": "Yagiyama",
    "near": "About 5 min walk from exit East 1 of Yagiyama Zoological Park subway station",
    "desc": "An amusement park on Yagiyama that opened in 1968, next to Yagiyama Zoological Park. The Ferris wheel has classic-style deluxe gondolas; on clear days you can see the Pacific and the Zao mountains. The park doesn't open in the evening.",
    "floor": "The official site doesn't give the Ferris wheel's height",
-   "hours": "9:15–16:45, varies with the season and weather (Nov 19: until 16:15)",
+   "hours": "9:15–16:45, varies with the season and weather",
    "last": "Entry tickets are sold until 30 min before closing",
    "closed": "Many closed days from November to February: in November, December and early January it's mostly open on weekends only; closed Dec 21 to Jan 1; open Jan 2 to 3 and Jan 9 to 11; closed for winter Jan 12 to Mar 5",
    "price_detail": "You need an entry ticket first: adults (junior high and older) ¥1,200, children (age 3 to elementary school) ¥600, 65 and over ¥600, 2 and under free. The Ferris wheel is ¥400 per person, paid with a ride ticket from the machines inside the park or a one-day pass (adults ¥4,200, children ¥3,600, entry included); children under 3 must ride with an adult. Cards, e-money and QR-code payments are accepted at the entrance, but it's cash only inside the park",
@@ -120,7 +120,7 @@
     "near": "地下鐵八木山動物公園站東 1 出口走約 5 分",
     "desc": "1968 年開園的遊樂園，在八木山上，隔壁是八木山動物公園。摩天輪是古典風的豪華車廂，晴天白天看得到太平洋，也看得到藏王連峰。遊樂園沒有夜間營業。",
     "floor": "官網沒寫摩天輪高度",
-    "hours": "9:15～16:45，會隨季節與天候調整（11/19 是到 16:15）",
+    "hours": "9:15～16:45，會隨季節與天候調整",
     "last": "入園券賣到閉園前 30 分",
     "closed": "11 月到 2 月有很多休園日：11～12 月與 1 月上旬多半只開週末，12/21～1/1 休園，1/2～1/3、1/9～1/11 有開，1/12～3/5 冬季休園",
     "price_detail": "要先買入園券：大人（國中以上）1,200 円、小孩（3 歲到小學生）600 円、65 歲以上 600 円，2 歲以下免費。摩天輪每人 400 円，用園內售票機買的乘車券或一日券（大人 4,200 円、小孩 3,600 円，含入園）搭乘；3 歲以下要大人陪同。入口可以刷卡、電子錢包、條碼支付，園內只收現金",
@@ -175,7 +175,7 @@
    }
   },
   "zao": {
-   "_of": "b5b2ef53",
+   "_of": "85b67748",
    "name": "Zao Ropeway, Jizo Sancho Station (蔵王ロープウェイ 地蔵山頂駅)",
    "short": "Zao rime ice",
    "area": "Zao Onsen",
@@ -185,8 +185,8 @@
    "hours": "8:30–17:00",
    "last": "With a round-trip ticket to Jizo Sancho Station, the last ride up from the foot station is at 16:00",
    "closed": "No closing days stated; services stop in bad weather",
-   "price_detail": "Foot station to Jizo Sancho Station return: adults ¥4,400, children (elementary school) ¥2,200; one way, adults ¥2,200. Return to Juhyo Kogen Station only: adults ¥2,200. This season's light-up poster gives the Jizo Sancho return as ¥4,600 for adults and ¥2,300 for children, which differs from the fare page, and the official site has no notice of a price rise. During the evening light-up: adults ¥4,600, children (6 to 11) ¥2,300. Refunds cost ¥100 per ticket",
-   "book": "No booking needed. The official site sells online priority tickets (through Asoview) that only give you a priority lane going up on the Sanroku line; they weren't on sale yet when checked on Nov 12",
+   "price_detail": "Foot station to Jizo Sancho Station return: adults ¥4,400, children (elementary school) ¥2,200; one way, adults ¥2,200. Return to Juhyo Kogen Station only: adults ¥2,200. The 2026-27 winter light-up poster gives the Jizo Sancho return as ¥4,600 for adults and ¥2,300 for children, which differs from the fare page, and the official site has no notice of a price rise. During the evening light-up: adults ¥4,600, children (6 to 11) ¥2,300. Refunds cost ¥100 per ticket",
+   "book": "No booking needed. The official site sells online priority tickets (through Asoview) that only give you a priority lane going up on the Sanroku line; check the official site for when they go on sale",
    "station": "Get from Sendai to Yamagata Station (JR Senzan Line or highway bus). From stop 1 at the east exit of Yamagata Station take the Yamako bus to Zao Onsen, about 36 to 40 min, to the last stop, Zao Onsen bus terminal, then walk about 15 min to Zao Sanroku Station. The Sanroku line takes about 7 min to Juhyo Kogen Station; change to the Sancho line, about 10 min to Jizo Sancho Station. For the seasonal direct bus from Sendai Station to Zao Onsen, the official site currently only has last season's information (Dec 20, 2025 to Mar 15, 2026)",
    "nearby": {
     "藏王溫泉": [
@@ -204,8 +204,8 @@
     "hours": "8:30～17:00",
     "last": "地藏山頂站往返票，山麓站最後上行 16:00",
     "closed": "官網沒寫休日；天候不好會停駛",
-    "price_detail": "山麓站到地藏山頂站往返：大人 4,400 円、小孩（小學生）2,200 円；單程大人 2,200 円。只到樹冰高原站往返大人 2,200 円。今年點燈海報寫的地藏山頂往返是大人 4,600 円、小孩 2,300 円，和票價頁不一樣，官網沒有漲價公告。晚上點燈時段大人 4,600 円、小孩（6～11 歲）2,300 円。退票每張收 100 円手續費",
-    "book": "不用預約；官網有網路優先票（Asoview），只在山麓線上行走優先通道，11/12 查時還沒開賣",
+    "price_detail": "山麓站到地藏山頂站往返：大人 4,400 円、小孩（小學生）2,200 円；單程大人 2,200 円。只到樹冰高原站往返大人 2,200 円。2026-27 冬季點燈海報寫的地藏山頂往返是大人 4,600 円、小孩 2,300 円，和票價頁不一樣，官網沒有漲價公告。晚上點燈時段大人 4,600 円、小孩（6～11 歲）2,300 円。退票每張收 100 円手續費",
+    "book": "不用預約；官網有網路優先票（Asoview），只在山麓線上行走優先通道，開賣時間以官網為準",
     "station": "仙台到山形站（JR 仙山線或高速巴士），從山形站東口 1 號乘車處搭山交巴士往藏王溫泉約 36～40 分，到終點藏王溫泉巴士總站，再走約 15 分到藏王山麓站。山麓線約 7 分到樹冰高原站，換山頂線約 10 分到地藏山頂站。仙台站直達藏王溫泉的季節巴士，官網目前只有上一季（2025/12/20～2026/3/15）的資料",
     "nearby": [
      "藏王溫泉"

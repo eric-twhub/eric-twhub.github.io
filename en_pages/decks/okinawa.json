@@ -76,17 +76,17 @@
  },
  "decks": {
   "shurijo": {
-   "_of": "9e1b3228",
+   "_of": "8a7a4411",
    "name": "Shurijo Castle Park paid area and Agari-no-Azana (首里城公園 東のアザナ)",
    "short": "Shurijo paid area",
    "area": "Shuri",
    "near": "About 15 min walk from Shuri monorail station to Shureimon gate; about 1 min from the Shurijo-mae (首里城前) bus stop",
-   "desc": "Agari-no-Azana, a lookout platform at the castle's eastern end, is inside the paid area, about 140 m above sea level. It looks over the town outside the castle and over the area behind the Seiden main hall (Ouchibara), and on clear days you can see Kudaka Island. The Seiden, which burned down in 2019, reopened to the public from noon on Nov 23, 2026.",
+   "desc": "Agari-no-Azana, a lookout platform at the castle's eastern end, is inside the paid area, about 140 m above sea level. It looks over the town outside the castle and over the area behind the Seiden main hall (Ouchibara), and on clear days you can see Kudaka Island. The Seiden, which burned down in 2019, reopened to the public on Nov 23, 2026.",
    "floor": "Agari-no-Azana: a lookout platform at the castle's eastern end, about 140 m above sea level",
    "hours": "April to November 8:30–19:00; December to March 8:30–18:00",
    "last": "April to November 18:30; December to March 17:30",
-   "closed": "No regular closing day stated. The whole park closed on Nov 22, 2026 for the Seiden completion ceremony, and the paid area opened only at 12:00 on Nov 23",
-   "price_detail": "From Nov 23, 2026: adults ¥1,000, high school students ¥760, elementary and junior high school students ¥370, under 6 free (until Nov 21 it was adults ¥400, high school ¥300, elementary and junior high ¥160). The price is the same whether or not you go into the Seiden. Show a monorail one-day or two-day pass at the window for the group price (adults ¥800). Holders of a disability certificate and one companion go free. Cards, transport IC cards and various QR-code payments are accepted",
+   "closed": "No regular closing day stated",
+   "price_detail": "Adults ¥1,000, high school students ¥760, elementary and junior high school students ¥370, under 6 free. The price is the same whether or not you go into the Seiden. Show a monorail one-day or two-day pass at the window for the group price (adults ¥800). Holders of a disability certificate and one companion go free. Cards, transport IC cards and various QR-code payments are accepted",
    "book": "No booking needed for the paid area outside the Seiden, including Agari-no-Azana. Going inside the Seiden needs a booking: buy an entry ticket with a timed slot for viewing the inside. Slots from Jan 1, 2027 go on sale at 13:00 on the 1st of the month two months before; if there are places left on the day, they're sold online and at the Kofukumon ticket office until 15 min before the slot starts",
    "station": "Take the monorail (Yui Rail) from Naha Airport Station about 27 min to Shuri Station (adults ¥360), then walk about 15 min from the south exit to Shureimon gate; or from Shuri Station take Naha Bus 7 or 8 (Shurijo Shitamachi line) to Shurijo-mae (首里城前), about 1 min walk to Shureimon. Buses 1, 14, 17 and 346 go to Shurijo Koen Iriguchi (首里城公園入口), about 5 min on foot. By taxi about 40 to 60 min from Naha Airport, about 15 to 25 min from Kokusai-dori. The official site recommends public transport, as the car parks are often full in the morning. Agari-no-Azana is in the paid area (inside the Hoshinmon gate)",
    "notes": {
@@ -111,12 +111,12 @@
     "short": "首里城有料區",
     "area": "首里",
     "near": "單軌首里站走約 15 分到守禮門；巴士「首里城前」走約 1 分",
-    "desc": "城郭東端的物見台「東のアザナ」在有料區域裡，標高約 140 公尺，可以眺望城外的街景，以及正殿後方、御內原一帶，天氣好時看得到久高島。2019 年燒毀的正殿，2026/11/23 中午起重新公開。",
+    "desc": "城郭東端的物見台「東のアザナ」在有料區域裡，標高約 140 公尺，可以眺望城外的街景，以及正殿後方、御內原一帶，天氣好時看得到久高島。2019 年燒毀的正殿，2026/11/23 重新公開。",
     "floor": "東のアザナ：城郭東端的物見台，標高約 140 公尺",
     "hours": "4～11 月 8:30～19:00；12～3 月 8:30～18:00",
     "last": "4～11 月 18:30；12～3 月 17:30",
-    "closed": "官網沒寫定休日；2026/11/22 正殿完工典禮全園休園，11/23 有料區域 12:00 才開",
-    "price_detail": "2026/11/23 起：大人 1,000 円、高中生 760 円、國中小學生 370 円、未滿 6 歲免費（11/21 以前是大人 400 円、高中生 300 円、國中小學生 160 円）。有沒有進正殿都是同一個價。在窗口出示單軌一日券、二日券可算團體價（大人 800 円）。持身障手帳本人與 1 名陪同者免費。可刷卡、交通 IC 卡（含悠遊卡）、多種條碼支付",
+    "closed": "官網沒寫定休日",
+    "price_detail": "大人 1,000 円、高中生 760 円、國中小學生 370 円、未滿 6 歲免費。有沒有進正殿都是同一個價。在窗口出示單軌一日券、二日券可算團體價（大人 800 円）。持身障手帳本人與 1 名陪同者免費。可刷卡、交通 IC 卡（含悠遊卡）、多種條碼支付",
     "book": "東のアザナ等正殿以外的有料區域不用預約；正殿內部是預約制，要買附時段的「入場券（正殿內觀覽預約あり）」，2027/1/1 以後的場次在入場日兩個月前的 1 日 13:00 開賣，當天有空位才會在網路與廣福門售票處賣到時段開始前 15 分",
     "station": "單軌電車（ゆいレール）從那霸機場站約 27 分到首里站（大人 360 円），從首里站南口走約 15 分到守禮門；或在首里站前轉那霸巴士 7、8 號首里城下町線到「首里城前」，走約 1 分到守禮門；1、14、17、346 號到「首里城公園入口」走約 5 分。計程車從那霸機場約 40～60 分、從國際通約 15～25 分。官網建議搭大眾運輸，上午停車場常客滿。東のアザナ在有料區域（奉神門以內）",
     "notes": {
@@ -130,7 +130,7 @@
    }
   },
   "busena": {
-   "_of": "2723a3d1",
+   "_of": "8ea9215d",
    "name": "Busena Marine Park underwater observatory (ブセナ海中公園)",
    "short": "Busena underwater observatory",
    "area": "Busena",
@@ -139,7 +139,7 @@
    "floor": "Observation room below sea level (holds 24 people at a time)",
    "hours": "November to March 9:00–17:30; April to October 9:00–18:00",
    "last": "November to March 17:00; April to October 17:30",
-   "closed": "No regular closing day, but there are extra closing days every month: Nov 19, Nov 24, Nov 29, Dec 6, Dec 13, Dec 18, Dec 22, Dec 25 and Dec 29; those from January aren't announced yet. It also closes when the sea is rough",
+   "closed": "No regular closing day, but there are extra closing days every month: Dec 6, Dec 13, Dec 18, Dec 22, Dec 25 and Dec 29; those from January aren't announced yet. It also closes when the sea is rough",
    "price_detail": "Underwater observatory: adults (high school and older) ¥1,050, children (4 to junior high) ¥530; combined ticket with the glass-bottom boat: adults ¥2,100, children ¥1,050. Group prices for 10 or more. Holders of a disability certificate and one companion pay half. Cards are only accepted at the ticket office (Beach House), until 16:30; no e-money",
    "book": "No booking needed; individuals and small parties go in in order of arrival. Only groups of 10 or more can book",
    "station": "By regular bus get off at Busena Resort-mae (ブセナリゾート前); by airport limousine bus at The Busena Terrace (ザ・ブセナテラス); the official site doesn't say how far it is on foot from there. By car about 5 min from Kyoda IC on the Okinawa Expressway, with a free car park for about 200 cars (tell the guard you're going to the marine park). From the ticket office (Beach House) next to the car park it's about 15 min on foot to the underwater observatory, or take the free shuttle inside the park (about every 20 min; from November to March the last one to the observatory leaves the ticket office at 16:40)",
@@ -152,7 +152,7 @@
     "floor": "海面下的展望室（一次可容納 24 人）",
     "hours": "11～3 月 9:00～17:30；4～10 月 9:00～18:00",
     "last": "11～3 月 17:00；4～10 月 17:30",
-    "closed": "沒有定休日，但每月有臨時休館日：11/19、11/24、11/29、12/6、12/13、12/18、12/22、12/25、12/29；1 月以後的臨時休館日官網還沒公布。海況不好時也會停止營業",
+    "closed": "沒有定休日，但每月有臨時休館日：12/6、12/13、12/18、12/22、12/25、12/29；1 月以後的臨時休館日官網還沒公布。海況不好時也會停止營業",
     "price_detail": "海中展望塔：大人（高中以上）1,050 円、小孩（4 歲到國中）530 円；加玻璃船的套票大人 2,100 円、小孩 1,050 円。10 人以上有團體價。持身障手帳本人與 1 名陪同者半價。只有售票處（ビーチハウス）能刷卡，收到 16:30；不收電子錢包",
     "book": "不用預約，個人與 10 人以下照到場順序入場；10 人以上團體才收預約",
     "station": "路線巴士在「ブセナリゾート前」下車，機場利木津巴士在「ザ・ブセナテラス」下車，官網沒寫下車後走幾分。開車從沖繩自動車道許田 IC 約 5 分，免費停車場約 200 台（跟警衛說來海中公園）。停車場旁的售票處（ビーチハウス）走到海中展望塔約 15 分，也可以搭園內免費接駁車（約 20 分一班；11～3 月要去展望塔的末班 16:40 從售票處發車）"
@@ -357,7 +357,7 @@
    }
   },
   "shuriwest": {
-   "_of": "8704c964",
+   "_of": "576ac4d3",
    "name": "Iri-no-Azana, Shurijo Castle (首里城 西のアザナ)",
    "short": "Iri-no-Azana (Shurijo)",
    "area": "Shuri",
@@ -365,7 +365,7 @@
    "desc": "A lookout platform on the west side of the castle, about 130 m above sea level, looking over the streets of Naha and Naha port, with the Kerama Islands on the horizon. It's the best place to look both outside and inside the castle at once.",
    "floor": "About 130 m above sea level",
    "hours": "April to November 8:00–19:30; December to March 8:00–18:30",
-   "closed": "No regular closing day stated. The whole park closed on Nov 22, 2026, and the free area opened only at 11:15 on Nov 23",
+   "closed": "No regular closing day stated",
    "station": "Take the monorail (Yui Rail) from Naha Airport Station about 27 min to Shuri Station (adults ¥360), then walk about 15 min from the south exit to Shureimon gate; or from Shuri Station take Naha Bus 7 or 8 (Shurijo Shitamachi line) to Shurijo-mae (首里城前), about 1 min walk to Shureimon. Buses 1, 14, 17 and 346 go to Shurijo Koen Iriguchi (首里城公園入口), about 5 min on foot. By taxi about 40 to 60 min from Naha Airport, about 15 to 25 min from Kokusai-dori. The official site recommends public transport, as the car parks are often full in the morning. Iri-no-Azana is in the free area inside the castle walls; you don't need to enter the paid area",
    "cond": "In the free area inside the castle walls (you're in it once you pass the Kankaimon or Kyukeimon gates); no ticket needed",
    "nearby": {
@@ -390,7 +390,7 @@
     "desc": "城郭西側、標高約 130 公尺的物見台，看得到那霸市街與那霸港，遠方水平線上有慶良間諸島，是同時眺望城外與城內最好的地方。",
     "floor": "標高約 130 公尺",
     "hours": "4～11 月 8:00～19:30；12～3 月 8:00～18:30",
-    "closed": "官網沒寫定休日；2026/11/22 全園休園，11/23 免費區域 11:15 才開",
+    "closed": "官網沒寫定休日",
     "station": "單軌電車（ゆいレール）從那霸機場站約 27 分到首里站（大人 360 円），從首里站南口走約 15 分到守禮門；或在首里站前轉那霸巴士 7、8 號首里城下町線到「首里城前」，走約 1 分到守禮門；1、14、17、346 號到「首里城公園入口」走約 5 分。計程車從那霸機場約 40～60 分、從國際通約 15～25 分。官網建議搭大眾運輸，上午停車場常客滿。西のアザナ在城郭內的免費區域，不用進有料區域",
     "cond": "在城郭內的免費區域（歡會門、久慶門等進來就是），不用買票",
     "nearby": [

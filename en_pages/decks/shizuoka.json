@@ -404,7 +404,7 @@
    "station": "7 minutes on foot from JR Kakegawa Station"
   },
   "omaezakilh": {
-   "_of": "fda8cf89",
+   "_of": "7e529e1d",
    "_zh": {
     "name": "御前埼燈塔（御前埼灯台）",
     "short": "御前埼燈塔",
@@ -414,7 +414,7 @@
     "floor": "塔高 22 公尺（地面到頂部），燈火離平均水面 54 公尺",
     "hours": "9:00～12:00、13:00～16:00",
     "last": "各時段結束前 15 分",
-    "closed": "官網沒寫定休日；中午 12:00～13:00 暫停受理；2026/11/13 曾因修繕整天停止參觀",
+    "closed": "官網沒寫定休日；中午 12:00～13:00 暫停受理",
     "price_detail": "參觀捐款國中以上 300 円；小學以下、身障手帳持有人與 1 名陪同者不收",
     "book": "官網沒寫要預約",
     "station": "JR 靜岡站搭靜鐵巴士到相良營業所（約 1 小時 10 分），轉相良御前崎線到「御前崎海洋センター」（約 25 分），走約 10 分；或 JR 東海道線菊川站搭靜鐵巴士菊川浜岡線到浜岡營業所（約 40 分），轉御前崎市內線到「御前崎海洋センター」（約 30 分），走約 10 分"
@@ -427,7 +427,7 @@
    "floor": "Tower 22 m from the ground to the top; the light is 54 m above mean sea level",
    "hours": "9:00–12:00, 13:00–16:00",
    "last": "15 minutes before the end of each session",
-   "closed": "No regular closing days on the official site; no entry from 12:00 to 13:00; it was closed all day on Nov 13, 2026 for repairs",
+   "closed": "No regular closing days on the official site; no entry from 12:00 to 13:00",
    "price_detail": "Visitor donation ¥300 for junior high and older; nothing for elementary school and younger, or for disability certificate holders and one companion",
    "book": "The official site doesn't mention booking",
    "station": "From JR Shizuoka Station take a Shizutetsu bus to the Sagara depot (相良営業所, about 1 hour 10 minutes), change to the Sagara-Omaezaki line to Omaezaki Kaiyo Center (御前崎海洋センター, about 25 minutes) and walk about 10 minutes. Or from Kikugawa Station on the JR Tokaido Line take the Shizutetsu bus Kikugawa-Hamaoka line to the Hamaoka depot (浜岡営業所, about 40 minutes), change to the Omaezaki city line to Omaezaki Kaiyo Center (about 30 minutes) and walk about 10 minutes"
@@ -519,13 +519,13 @@
    }
   },
   "jukkoku": {
-   "_of": "d8d98c96",
+   "_of": "8312c60c",
    "_zh": {
     "name": "十國峠全景纜車（十国峠パノラマケーブルカー）",
     "short": "十國峠",
     "area": "十國峠",
     "near": "熱海站搭伊豆箱根巴士約 40 分到「十国峠登り口」，下車就是山麓站",
-    "desc": "從山麓 3 分鐘就到山頂的懷舊纜車，山頂名字來自從這裡看得到伊豆、駿河、相模、武藏、安房等「十個國」。天氣好時看得到富士山、南阿爾卑斯、駿河灣、湘南海岸與三浦半島，很晴朗時還看得到橫濱、東京的高樓與千葉的房總半島，想看遠一點建議上午來。山頂的「PANORAMA TERRACE 1059」有可以坐、可以躺的各種造型木平台。2026/11/7～2027/2/27 的週六與 11/22、12/25、1/10 晚上有點燈活動。纜車預定 2027 年夏天換成四周大玻璃的新斜坡列車。",
+    "desc": "從山麓 3 分鐘就到山頂的懷舊纜車，山頂名字來自從這裡看得到伊豆、駿河、相模、武藏、安房等「十個國」。天氣好時看得到富士山、南阿爾卑斯、駿河灣、湘南海岸與三浦半島，很晴朗時還看得到橫濱、東京的高樓與千葉的房總半島，想看遠一點建議上午來。山頂的「PANORAMA TERRACE 1059」有可以坐、可以躺的各種造型木平台。到 2027/2/27 的週六（1/2 除外）與 12/25、1/10 晚上有點燈活動。纜車預定 2027 年夏天換成四周大玻璃的新斜坡列車。",
     "floor": "山頂展望區 PANORAMA TERRACE 1059；纜車全長 316 公尺、高低差 101 公尺",
     "hours": "9:00～17:00（每小時 0、15、30、45 分發車）",
     "last": "下山最後一班 17:00",
@@ -544,7 +544,7 @@
    "short": "Jukkoku Pass",
    "area": "Jukkoku Pass",
    "near": "About 40 min by Izuhakone bus from Atami Station to Jukkokutoge Noboriguchi (十国峠登り口); the foot station is right at the stop",
-   "desc": "An old-style cable car that takes 3 minutes from the foot to the summit. The pass is named for the \"ten provinces\" you can see from here, including Izu, Suruga, Sagami, Musashi and Awa. In good weather you can see Mt. Fuji, the Southern Alps, Suruga Bay, the Shonan coast and the Miura Peninsula, and on very clear days even the high-rises of Yokohama and Tokyo and the Boso Peninsula in Chiba; come in the morning for the best chance of a long view. The PANORAMA TERRACE 1059 at the summit has wooden platforms of different shapes to sit or lie on. There's an evening illumination event on Saturdays from Nov 7, 2026 to Feb 27, 2027, and on Nov 22, Dec 25 and Jan 10. The cable car is due to be replaced in summer 2027 by a new funicular train with large windows all round.",
+   "desc": "An old-style cable car that takes 3 minutes from the foot to the summit. The pass is named for the \"ten provinces\" you can see from here, including Izu, Suruga, Sagami, Musashi and Awa. In good weather you can see Mt. Fuji, the Southern Alps, Suruga Bay, the Shonan coast and the Miura Peninsula, and on very clear days even the high-rises of Yokohama and Tokyo and the Boso Peninsula in Chiba; come in the morning for the best chance of a long view. The PANORAMA TERRACE 1059 at the summit has wooden platforms of different shapes to sit or lie on. There's an evening illumination event on Saturdays until Feb 27, 2027 (except Jan 2), and on Dec 25 and Jan 10. The cable car is due to be replaced in summer 2027 by a new funicular train with large windows all round.",
    "floor": "Summit viewing area PANORAMA TERRACE 1059; the cable car is 316 m long with a height difference of 101 m",
    "hours": "9:00–17:00 (departures at :00, :15, :30 and :45)",
    "last": "Last car down 17:00",
@@ -563,7 +563,7 @@
    }
   },
   "acao": {
-   "_of": "c9880e46",
+   "_of": "4d73177a",
    "_zh": {
     "name": "ACAO FOREST（アカオフォレスト）",
     "short": "ACAO FOREST",
@@ -574,7 +574,7 @@
     "hours": "9:00～17:00",
     "last": "16:00",
     "closed": "全年無休，天候惡劣可能臨時休園",
-    "price_detail": "大人 2,500 円起（依季節變動，11/19 當天是 2,500 円）、小學生 1,000 円、未上小學免費；帶寵物不論幾隻另收 1,000 円；持身障手帳請在售票處出示",
+    "price_detail": "大人 2,500 円起（依季節變動）、小學生 1,000 円、未上小學免費；帶寵物不論幾隻另收 1,000 円；持身障手帳請在售票處出示",
     "book": "不用預約；官網首頁有 KKday 電子票連結",
     "station": "熱海站前圓環（麥當勞前）搭免費接駁車（車身有 ACAO 標誌的藍色車，22 人座、不能預約、先到先坐）；熱海站發車 9:50、10:50、11:35、12:20、13:05、13:50、14:35、15:25（末班），回程 11:10～17:05 共 9 班，在第一停車場入口上車。也可以從熱海站 6 號乘車處搭東海巴士往網代方向約 15 分，「アカオ フォレスト」下車；計程車約 15 分"
    },
@@ -587,7 +587,7 @@
    "hours": "9:00–17:00",
    "last": "16:00",
    "closed": "Open every day of the year; may close at short notice in bad weather",
-   "price_detail": "Adults from ¥2,500 (varies by season; it was ¥2,500 on Nov 19), elementary school students ¥1,000, preschoolers free; ¥1,000 extra if you bring pets, however many; disability certificate holders should show it at the ticket counter",
+   "price_detail": "Adults from ¥2,500 (varies by season), elementary school students ¥1,000, preschoolers free; ¥1,000 extra if you bring pets, however many; disability certificate holders should show it at the ticket counter",
    "book": "No booking needed; the official site's home page links to KKday e-tickets",
    "station": "Free shuttle from the roundabout in front of Atami Station (in front of McDonald's): a blue 22-seat bus with the ACAO logo, no booking, first come first served. From Atami Station at 9:50, 10:50, 11:35, 12:20, 13:05, 13:50, 14:35 and 15:25 (last); 9 return runs from 11:10 to 17:05, boarding at the entrance to the first car park. Or from stop 6 at Atami Station take a Tokai bus towards Ajiro, about 15 minutes, to アカオ フォレスト. About 15 minutes by taxi"
   },
@@ -723,13 +723,13 @@
    }
   },
   "izupanorama": {
-   "_of": "d8b9c527",
+   "_of": "c3ec0550",
    "_zh": {
     "name": "伊豆全景公園 碧露台（伊豆パノラマパーク・碧テラス）",
     "short": "伊豆全景公園",
     "area": "伊豆長岡",
     "near": "伊豆長岡站搭伊豆箱根巴士到「伊豆の国市役所伊豆パノラマパーク(碧テラス)」，走 1～2 分",
-    "desc": "搭纜車約 7 分鐘到標高 452 公尺的葛城山頂，山頂「碧テラス」有水盤展望平台，天氣好時看得到富士山和駿河灣，水面還會倒映出「逆さ富士」。往前走有橢圓形展望台「アクアリング」、林間步道與圓形展望點「グランドループ」，另有免費的富士見足湯。11/21～11/29 有紅葉點燈與駿河灣夕陽活動，開到 20:00。",
+    "desc": "搭纜車約 7 分鐘到標高 452 公尺的葛城山頂，山頂「碧テラス」有水盤展望平台，天氣好時看得到富士山和駿河灣，水面還會倒映出「逆さ富士」。往前走有橢圓形展望台「アクアリング」、林間步道與圓形展望點「グランドループ」，另有免費的富士見足湯。",
     "floor": "葛城山頂標高 452 公尺；纜車全長 1,800 公尺、約 7 分",
     "hours": "9:00～17:00（上山最後一班 16:30）",
     "last": "上山最後一班：10/16～2/15 是 16:30、2/16～10/15 是 17:00",
@@ -746,7 +746,7 @@
    "short": "Izu Panorama Park",
    "area": "Izu-Nagaoka",
    "near": "Izuhakone bus from Izu-Nagaoka Station to 伊豆の国市役所伊豆パノラマパーク(碧テラス), then 1 to 2 min on foot",
-   "desc": "A ropeway of about 7 minutes takes you up to the summit of Mt. Katsuragi, 452 m above sea level. At the summit, Ao Terrace has a water-basin viewing deck where in good weather you can see Mt. Fuji and Suruga Bay, with an upside-down Fuji reflected in the water. Further on are an oval observation deck (Aqua Ring), a woodland path and a round viewpoint (Grand Loop), plus a free footbath with a view of Mt. Fuji. From Nov 21 to Nov 29 there's an autumn-leaf illumination and Suruga Bay sunset event, open until 20:00.",
+   "desc": "A ropeway of about 7 minutes takes you up to the summit of Mt. Katsuragi, 452 m above sea level. At the summit, Ao Terrace has a water-basin viewing deck where in good weather you can see Mt. Fuji and Suruga Bay, with an upside-down Fuji reflected in the water. Further on are an oval observation deck (Aqua Ring), a woodland path and a round viewpoint (Grand Loop), plus a free footbath with a view of Mt. Fuji.",
    "floor": "Summit of Mt. Katsuragi, 452 m above sea level; the ropeway is 1,800 m long, about 7 minutes",
    "hours": "9:00–17:00 (last ride up 16:30)",
    "last": "Last ride up: 16:30 from Oct 16 to Feb 15, 17:00 from Feb 16 to Oct 15",
@@ -804,7 +804,7 @@
    }
   },
   "shizuokakencho": {
-   "_of": "eb81192c",
+   "_of": "b386dd82",
    "_zh": {
     "name": "靜岡縣廳別館 21 樓富士山展望大廳（静岡県庁別館21階富士山展望ロビー）",
     "short": "縣廳富士山展望大廳",
@@ -813,7 +813,7 @@
     "desc": "縣廳別館是靜岡縣的防災中樞，21 樓開放成展望大廳，可以從上空眺望靜岡市區，天氣好時看得到富士山、南阿爾卑斯與駿河灣",
     "floor": "別館 21 樓",
     "hours": "8:30～18:00",
-    "closed": "每月第 3 個週六與隔天週日休館；12/29～1/3 休館（1/1 清晨開放看日出）；有工程或典禮時可能不開放。2027/1/16～17 是照每月第 3 個週六日的規則推算",
+    "closed": "每月第 3 個週六與隔天週日休館；12/29～1/3 休館，但 2027/1/1 6:30～8:00 開放看初日出（下雨取消）；有工程或典禮時可能不開放",
     "station": "JR 靜岡站北口沿縣道 27 號（井川湖御幸線）往北走 15 分；從青葉停車場側的出入口進去，搭正面電梯到 21 樓。不用預約或登記",
     "cond": "縣廳別館 21 樓的展望大廳，不用預約或登記；有工程或典禮時可能不開放，開放日也可能有展示或活動在使用。大廳內禁止飲食"
    },
@@ -824,7 +824,7 @@
    "desc": "The Prefectural Office Annex is Shizuoka's disaster-management hub, and its 21st floor is open as an observation lobby looking over Shizuoka city, with Mt. Fuji, the Southern Alps and Suruga Bay in good weather.",
    "floor": "21st floor of the Annex",
    "hours": "8:30–18:00",
-   "closed": "The 3rd Saturday of each month and the Sunday after; Dec 29 to Jan 3 (open early on Jan 1 for the sunrise); may be closed for construction work or ceremonies. Jan 16 and 17, 2027 are worked out from the 3rd-weekend rule",
+   "closed": "The 3rd Saturday of each month and the Sunday after; Dec 29 to Jan 3, except that on Jan 1, 2027 it opens 6:30–8:00 for the first sunrise (cancelled if it rains); may be closed for construction work or ceremonies",
    "station": "From the north exit of JR Shizuoka Station walk north along Prefectural Road 27 (Ikawako-Miyuki line) for 15 minutes; go in by the entrance on the Aoba car park side and take the elevator straight ahead to the 21st floor. No booking or registration needed",
    "cond": "Free observation lobby on the 21st floor of the Annex; no booking or registration needed. It may be closed for construction work or ceremonies, and on open days exhibitions or events may be using it. No eating or drinking in the lobby"
   },
@@ -1075,7 +1075,7 @@
    "cond": "A national historic site, the ruins of a Warring States mountain castle; free entry, no set hours. Some areas are closed because of construction work until the end of March 2027 (planned)"
   },
   "darumayama": {
-   "_of": "c255bc12",
+   "_of": "2cd66d80",
    "_zh": {
     "name": "達磨山高原休息站（だるま山高原レストハウス）",
     "short": "達磨山高原",
@@ -1084,7 +1084,7 @@
     "desc": "達磨山高原上的休息站，整面玻璃窗看出去是隔著駿河灣的富士山，可以邊看邊吃飯、喝茶，也賣伊豆伴手禮；旁邊有小屋與露營場。這裡也是達磨山健行路線的起點，從這一帶眺望的駿河灣與富士山被選為伊豆三景之一。",
     "floor": "官網沒寫",
     "hours": "10:00～16:30（10～3 月；餐點最後點餐 16:00）",
-    "closed": "週二、週三為主，每月不同（11/24～1/28 的休業日已列在日曆）；天候不好臨時休業",
+    "closed": "週二、週三為主，每月不同（1/28 以前的休業日已列在日曆）；天候不好臨時休業",
     "station": "伊豆箱根鐵道修善寺站搭東海巴士往戸田方向約 30 分，「だるま山高原レストハウス」下車；班次少，要先查時刻。從三島站到修善寺站怎麼接官網沒寫",
     "cond": "有展望的休息站兼餐廳，進去用餐或休息；只收現金"
    },
@@ -1095,7 +1095,7 @@
    "desc": "A rest house on the Mt. Daruma plateau, with full-length windows looking across Suruga Bay to Mt. Fuji; you can eat or have tea while you look, and it sells Izu souvenirs. There are cabins and a campsite next to it. It's also the start of the Mt. Daruma hiking route, and the view of Suruga Bay and Mt. Fuji from around here was chosen as one of the Three Views of Izu.",
    "floor": "Not stated on the official site",
    "hours": "10:00–16:30 (October to March; last food order 16:00)",
-   "closed": "Mostly Tuesdays and Wednesdays, varying by month (closing days from Nov 24 to Jan 28 are on the calendar); closes at short notice in bad weather",
+   "closed": "Mostly Tuesdays and Wednesdays, varying by month (closing days up to Jan 28 are on the calendar); closes at short notice in bad weather",
    "station": "From Shuzenji Station on the Izuhakone Railway take a Tokai bus towards Heda, about 30 minutes, and get off at だるま山高原レストハウス; buses are infrequent, so check the timetable first. The official site doesn't say how to get from Mishima Station to Shuzenji Station",
    "cond": "A rest house and restaurant with a view; go in to eat or take a break. Cash only"
   },
