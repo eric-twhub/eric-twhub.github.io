@@ -665,7 +665,7 @@
    "name": "汐留 Caretta 燈飾",
    "jp": "カレッタ汐留 イルミネーション",
    "city": "東京・汐留",
-   "why": "官網 12/2 顯示維護中（HTTP 503），讀不到。",
+   "why": "官網 12/2 維護中，查不到今年的日期。",
    "last_year": null,
    "src": "https://www.caretta.jp/"
   },
@@ -673,7 +673,7 @@
    "name": "新宿 Terrace City 燈飾",
    "jp": "新宿テラスシティ イルミネーション",
    "city": "東京・新宿",
-   "why": "官網連不上（curl 與瀏覽器都失敗）。",
+   "why": "官網 12/2 連不上，查不到今年的日期。",
    "last_year": null,
    "src": "https://www.shinjuku-terracecity.jp/"
   },
@@ -693,7 +693,7 @@
    "b": "同官網今年點燈海報：4,600 円",
    "src_a": "https://zaoropeway.co.jp/winter/guide.php",
    "src_b": "https://zaoropeway.co.jp/winter/juhyo_illusion.php",
-   "note": "站上 zao.json 已記錄並列，12/2 沒重查。"
+   "note": "兩個數字都列出，出發前以官網為準。"
   },
   {
    "item": "足利花卉公園夜之部時間",
@@ -717,7 +717,7 @@
    "b": "方案頁「配合燈飾舉辦」的期間 2026/11/19～2027/2/28；見どころ頁寫燈樹演出 11/20 起",
    "src_a": "https://www.tokyo-dome.co.jp/illumination/",
    "src_b": "https://www.tokyo-dome.co.jp/illumination/plan",
-   "note": "結束日 2/28 有直接寫；開始日是推的。"
+   "note": "結束日 2/28 官網有寫；開始日只有方案頁看得到。"
   }
  ]
 }
