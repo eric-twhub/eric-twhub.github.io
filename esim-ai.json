@@ -49,88 +49,255 @@
    "id": "116063167",
    "name": "日本 DOCOMO 原生 5G eSIM｜本地IP・All AI & TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     45
+    ],
+    "daily": "每日 1～100GB",
+    "total": "共 3～100GB",
+    "price": [
+     4,
+     3558
+    ]
+   }
   },
   {
    "id": "37658069",
    "name": "日本 SoftBank 5G 原生網路 eSIM｜日本IP・All AI & TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     180
+    ],
+    "daily": "每日 1～30GB",
+    "total": "共 3～100GB",
+    "price": [
+     9,
+     3873
+    ]
+   }
   },
   {
    "id": "45999298",
    "name": "日本 5G eSIM｜支持 Google Maps/ChatGPT",
    "type": "漫遊",
-   "ip": "香港/新加坡"
+   "ip": "香港/新加坡",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～50GB",
+    "price": [
+     3,
+     4783
+    ]
+   }
   },
   {
    "id": "53364471",
    "name": "日本 docomo 原生 5G eSIM｜支援 Google Maps / TikTok / ChatGPT",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～50GB",
+    "price": [
+     3,
+     5269
+    ]
+   }
   },
   {
    "id": "60668384",
    "name": "日本KDDI(au)原生網路5G eSIM｜可使用ChatGPT",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     3,
+     30
+    ],
+    "daily": "每日 100GB",
+    "price": [
+     141,
+     1847
+    ]
+   }
   },
   {
    "id": "65888019",
    "name": "日本 5G eSIM｜雙網・可用ChatGPT",
    "type": "漫遊",
-   "ip": "香港/新加坡"
+   "ip": "香港/新加坡",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 3～50GB",
+    "price": [
+     3,
+     2537
+    ]
+   }
   },
   {
    "id": "87433725",
    "name": "日本 DOCOMO IIJmio 5G 原生 eSIM｜日本IP・All AI & TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～50GB",
+    "price": [
+     2,
+     3555
+    ]
+   }
   },
   {
    "id": "54439224",
    "name": "日本 au KDDI 5G eSIM｜原生網路｜可用 AI & TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     3,
+     30
+    ],
+    "daily": "每日 100GB",
+    "total": "共 12～30GB",
+    "price": [
+     114,
+     1831
+    ]
+   }
   },
   {
    "id": "90813962",
    "name": "日本 5G eSIM｜雙網・可用ChatGPT｜日租型/總量型",
    "type": "漫遊",
    "ip": "香港/新加坡",
-   "rule": "china"
+   "rule": "china",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～50GB",
+    "price": [
+     3,
+     4047
+    ]
+   }
   },
   {
    "id": "50656609",
    "name": "日本 5G eSIM｜雙網·支援ChatGPT & Google Maps",
    "type": "漫遊",
    "ip": "香港/新加坡",
-   "rule": "gpt"
+   "rule": "gpt",
+   "plan": {
+    "days": [
+     1,
+     90
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～100GB",
+    "price": [
+     3,
+     4583
+    ]
+   }
   },
   {
    "id": "96410548",
    "name": "日本 KDDI 5G 本地eSIM｜支援All AI/TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     3,
+     30
+    ],
+    "daily": "每日 100GB",
+    "total": "共 12～30GB",
+    "price": [
+     114,
+     1831
+    ]
+   }
   },
   {
    "id": "57492468",
    "name": "日本 SoftBank 5G eSIM｜全面支援 AI 與 TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     90
+    ],
+    "daily": "每日 0.5～30GB",
+    "total": "共 3～100GB",
+    "price": [
+     7,
+     4333
+    ]
+   }
   },
   {
    "id": "89609826",
    "name": "日本 Docomo 5G eSIM｜可用TikTok & ChatGPT",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 1～100GB",
+    "price": [
+     3,
+     2133
+    ]
+   }
   },
   {
    "id": "110214554",
    "name": "【日本】5G eSIM｜可用Google Maps/Chat GPT",
    "type": "漫遊",
    "ip": "香港",
-   "flag": "標題寫可用 ChatGPT，IP 欄位卻只寫香港，而 OpenAI 的開放清單沒有香港"
+   "flag": "標題寫可用 ChatGPT，IP 欄位卻只寫香港，而 OpenAI 的開放清單沒有香港",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.8～100GB",
+    "total": "共 3～50GB",
+    "price": [
+     3,
+     2209
+    ]
+   }
   },
   {
    "id": "87027462",
@@ -138,25 +305,72 @@
    "type": "本地",
    "ip": null,
    "ip_text": "沒有 IP 欄位，內文寫「日本本地IP，非漫遊服務」",
-   "ip_inferred": "日本"
+   "ip_inferred": "日本",
+   "plan": {
+    "days": [
+     3,
+     30
+    ],
+    "daily": "每日 100GB",
+    "total": "共 12～30GB",
+    "price": [
+     113,
+     1861
+    ]
+   }
   },
   {
    "id": "57469493",
    "name": "日本 5G/4G eSIM｜三網覆蓋",
    "type": "漫遊",
-   "ip": "香港/新加坡"
+   "ip": "香港/新加坡",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～100GB",
+    "total": "共 3～50GB",
+    "price": [
+     3,
+     4626
+    ]
+   }
   },
   {
    "id": "69300542",
    "name": "日本 docomo 5G eSIM｜全面支援 AI 與 TikTok",
    "type": "本地",
-   "ip": "日本"
+   "ip": "日本",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～10GB",
+    "total": "共 3～50GB",
+    "price": [
+     3,
+     1471
+    ]
+   }
   },
   {
    "id": "97731298",
    "name": "日本 5G eSIM｜每日方案｜每日 1GB",
    "type": "漫遊",
-   "ip": "香港"
+   "ip": "香港",
+   "plan": {
+    "days": [
+     1,
+     14
+    ],
+    "daily": "每日 1GB",
+    "price": [
+     25,
+     248
+    ]
+   }
   },
   {
    "id": "88307332",
@@ -196,37 +410,107 @@
    "id": "579625",
    "name": "日本原生 5G eSIM｜無限流量｜AI & TikTok 可用",
    "kind": "jp_ip",
-   "quote": "日本三大電信商原生線路，本地 IP"
+   "quote": "日本三大電信商原生線路，本地 IP",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 1～5GB 或吃到飽",
+    "total": "共 3～50GB",
+    "price": [
+     17,
+     4840
+    ]
+   }
   },
   {
    "id": "163781",
    "name": "Docomo/Softbank 日本原生 eSIM｜支援ChatGPT",
    "kind": "jp_ip",
-   "quote": "Nippon SIM 所有 SIM/eSIM 皆為日本 IP 原生卡，可正常使用 ChatGPT"
+   "quote": "Nippon SIM 所有 SIM/eSIM 皆為日本 IP 原生卡，可正常使用 ChatGPT",
+   "plan": {
+    "days": [
+     1,
+     180
+    ],
+    "daily": "每日 1～3GB 或吃到飽（5、7 天）",
+    "total": "共 1～50GB",
+    "price": [
+     59,
+     1509
+    ]
+   }
   },
   {
    "id": "615662",
    "name": "SoftBank 原生5G/4G 日本 eSIM｜支援各AI工具",
    "kind": "jp_ip",
-   "quote": "Nippon SIM 所有SIM/eSIM 皆為日本IP 原生卡，可正常使用ChatGPT"
+   "quote": "Nippon SIM 所有SIM/eSIM 皆為日本IP 原生卡，可正常使用ChatGPT",
+   "plan": {
+    "days": [
+     3,
+     30
+    ],
+    "total": "共 5～30GB",
+    "price": [
+     256,
+     480
+    ]
+   }
   },
   {
    "id": "243815",
    "name": "KDDI 5G 高速原生日本eSIM｜支援ChatGPT",
    "kind": "native",
-   "quote": "此eSIM由日本KDDI(au)直接提供原生網路服務，非漫遊上網"
+   "quote": "此eSIM由日本KDDI(au)直接提供原生網路服務，非漫遊上網",
+   "plan": {
+    "days": [
+     3,
+     31
+    ],
+    "daily": "吃到飽（另有 10Mbps 輕速版）",
+    "total": "4 天 12GB、7 天 21GB",
+    "price": [
+     181,
+     2020
+    ]
+   }
   },
   {
    "id": "530339",
    "name": "KDDI (au)日本 eSIM｜5G 高速上網",
    "kind": "native",
-   "quote": "電信商 KDDI，網路類型：本地"
+   "quote": "電信商 KDDI，網路類型：本地",
+   "plan": {
+    "days": [
+     4,
+     7
+    ],
+    "total": "4 天 12GB、7 天 21GB",
+    "price": [
+     181,
+     289
+    ]
+   }
   },
   {
    "id": "149025",
    "name": "日本 eSIM｜SoftBank 5G 高速無限流量｜日本原生網路支援 ChatGPT 及 Gemini",
    "kind": "native",
-   "quote": "採用日本 SoftBank 電信原生網路，支援ChatGPT及 Gemini"
+   "quote": "採用日本 SoftBank 電信原生網路，支援ChatGPT及 Gemini",
+   "plan": {
+    "days": [
+     1,
+     30
+    ],
+    "daily": "每日 0.5～3GB 或吃到飽",
+    "total": "共 10～50GB",
+    "price": [
+     16,
+     1989
+    ]
+   }
   },
   {
    "id": "121004",
@@ -628,5 +912,8 @@
     "查不到。xAI 的常見問題只寫依所在地區提供免費或付費方案，使用政策寫不可以在 xAI 沒有提供服務的地區使用，但沒有列出是哪些地區。"
    ]
   ]
- }
+ },
+ "price_checked": "2026-12-03",
+ "price_note": "價格是 2026-12-03 在 Trip.com、KKday 台灣站看到的新台幣售價，涵蓋該商品所有天數與流量組合，含當時的限時折扣。最低價通常是 1 天、最小流量的組合，最高價是最多天、吃到飽或最大流量的組合；實際價格以下單頁為準。",
+ "billing_note": "日租型：每天有一包高速流量，用完降速、隔天重置，適合每天用量差不多的行程。總量型：整趟共用一包流量，哪天用多用少都可以，用完就降速。很多商品兩種都有，下單時選。"
 }

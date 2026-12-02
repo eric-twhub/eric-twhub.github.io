@@ -8142,6 +8142,21 @@ if EAI:
             return {'jp'}, '商品說明寫日本電信商的原生網路（沒直接寫 IP）', False
         return None, '', False
 
+    def _eai_plan(r):
+        pl = r.get('plan')
+        if not pl:
+            return '<small>商品頁沒寫</small>', '<small>商品頁沒寫</small>'
+        b = []
+        if pl.get('daily'):
+            b.append(f'<b>日租型</b> {html.escape(pl["daily"])}')
+        if pl.get('total'):
+            b.append(f'<b>總量型</b> {html.escape(pl["total"])}')
+        d0, d1 = pl['days']
+        bill = '<br>'.join(b) + f'{_eai_sm}' + (f'{d0}～{d1} 天' if d1 != d0 else f'{d0} 天') + '</small>'
+        p0, p1 = pl['price']
+        price = f'NT${p0:,}' + (f'～{p1:,}' if p1 != p0 else '')
+        return bill, f'<b>{price}</b>'
+
     def _eai_pick(t):
         ok = set(_eai_allow(t))
         trip = []
@@ -8213,21 +8228,26 @@ if EAI:
             ex = ''
             if slug == 'gemini' and 'hk' in rt:
                 ex = f'{_eai_sm}網頁版、Android App 可以；AI Studio 的清單沒有香港</small>'
+            bill, price = _eai_plan(r)
             rows += (f'<tr><td><a href="{html.escape(_eai_trip(r["id"], slug))}" target="_blank" '
                      f'rel="nofollow noopener sponsored">{html.escape(r["name"])}</a></td>'
                      f'<td>{html.escape(r["type"])}</td>'
                      f'<td><b>{html.escape(_eai_names([k for k, _ in _eai_rg if k in rt]))}</b></td>'
+                     f'<td>{bill}</td><td>{price}</td>'
                      f'<td class="win">{html.escape(why)}{ex}</td></tr>')
         trip_tbl = ('<div class="tw"><table><thead><tr><th>商品</th><th>資源類型</th><th>IP 出口</th>'
+                    '<th>計費方式與天數</th><th>價格區間</th>'
                     '<th>依據</th></tr></thead><tbody>' + rows + '</tbody></table></div>') if trip else (
                     '<p class="lede">目前沒有判斷得出能用的商品。</p>')
         kk_rows = ''
         for r, rt, why, sure in kk:
+            bill, price = _eai_plan(r)
             kk_rows += (f'<tr><td><a href="{html.escape(kkday("https://www.kkday.com/zh-tw/product/" + r["id"], "esim-" + slug, r["id"]))}" '
                         f'target="_blank" rel="nofollow noopener sponsored">{html.escape(r["name"])}</a></td>'
+                        f'<td>{bill}</td><td>{price}</td>'
                         f'<td>「{html.escape(r["quote"])}」</td>'
                         f'<td class="{"win" if sure else ""}">{html.escape(why)}</td></tr>')
-        kk_tbl = ('<div class="tw"><table><thead><tr><th>商品</th><th>商品頁原文</th><th>依據</th>'
+        kk_tbl = ('<div class="tw"><table><thead><tr><th>商品</th><th>計費方式與天數</th><th>價格區間</th><th>商品頁原文</th><th>依據</th>'
                   '</tr></thead><tbody>' + kk_rows + '</tbody></table></div>') if kk else ''
 
         if t.get('pick'):
@@ -8271,10 +8291,13 @@ if EAI:
           + f'<h2>{html.escape(name)} 開放哪些地區</h2>' + rule_p
           + f'<p class="disc">出處：{_eai_src(t)}</p>'
           + f'<h2>Trip.com：IP 欄位對得上的 {len(trip)} 個</h2>'
-          + f'<p class="lede">{html.escape(EAI["trip_src_note"])}</p>' + trip_tbl
+          + f'<p class="lede">{html.escape(EAI["trip_src_note"])}</p>'
+          + f'<p class="lede">{html.escape(EAI["billing_note"])}</p>' + trip_tbl
+          + f'<p class="disc">{html.escape(EAI["price_note"])}</p>'
           + (f'<h2>KKday：商品說明寫得出來的 {len(kk)} 個</h2>'
              '<p class="lede">KKday 的商品頁沒有固定的 IP 欄位，下表抄的是商品說明裡的原文。'
-             '只寫「原生網路」的，IP 不會繞到國外的機會高，但商品頁沒直接寫 IP。</p>' + kk_tbl if kk else '')
+             '只寫「原生網路」的，IP 不會繞到國外的機會高，但商品頁沒直接寫 IP。</p>' + kk_tbl
+             + f'<p class="disc">{html.escape(EAI["price_note"])}</p>' if kk else '')
           + '<h2>到了日本，三步自己驗</h2>' + steps
           + '<h2>注意事項</h2>' + _eai_ct_for(slug)
           + faq_visible(faq)
