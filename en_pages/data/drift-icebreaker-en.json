@@ -1,0 +1,384 @@
+{
+  "_說明": "drift-icebreaker.json 的英文對照（/en/japan-drift-ice-icebreaker/，en_pages/winter-spots.py 用）。sites 以中文地點 name 對應，每個地點裡的對應方式同 tomamu-icevillage-en.json；drift_ice 是氣象廳平年值區塊（places 以中文地點、history 以中文 season 對應，short 是結論句用的第一句）；bits 是結論句與 FAQ 用的中文片段（以中文原文對應）。_of 是翻譯當時 drift-icebreaker.json（不含 _ 開頭與 checked）的雜湊。",
+  "_of": "78ddef52",
+  "sites": {
+    "網走流冰觀光破冰船 Aurora 號": {
+      "name": "Aurora, the Abashiri drift ice sightseeing icebreaker",
+      "season": "The 2026–27 winter season runs from January 20 to March 31; Wednesday, January 20, 2027 is the first winter sailing day.",
+      "hours": {
+        "大型船 Aurora，1/20～1/31": {
+          "period": "Large ship Aurora, Jan 20 to Jan 31",
+          "note": "4 sailings a day, at 9:00, 11:00, 13:00 and 15:00, about 1 hour each. Check in by 20 minutes before departure; check-in closes 5 minutes before departure."
+        },
+        "大型船 Aurora，2 月": {
+          "period": "Large ship Aurora, February",
+          "note": "5 regular sailings: 9:30, 11:00, 12:30, 14:00 and 15:30, plus extra 8:00 and 16:45 sailings on some days. About 1 hour each; times may shift depending on the drift ice."
+        },
+        "大型船 Aurora，3/1～3/14": {
+          "period": "Large ship Aurora, Mar 1 to Mar 14",
+          "note": "5 sailings a day: 9:30, 11:00, 12:30, 14:00 and 15:30."
+        },
+        "大型船 Aurora，3/15～3/31": {
+          "period": "Large ship Aurora, Mar 15 to Mar 31",
+          "note": "3 sailings a day: 9:30, 11:30 and 13:30."
+        },
+        "小型船 Aurora 3（外海航線，預定 3 月）": {
+          "period": "Small ship Aurora 3 (offshore route, planned for March)",
+          "note": "Two sailings, at 9:00 and 13:00, listed as extra sailings, about 2 hours each; cancelled when there's no drift ice."
+        }
+      },
+      "closed_days": "It sails every day during the season, but sailings are cancelled in bad weather or rough seas; the decision is made about 1 hour before departure. A sailing may also be cancelled if there are fewer passengers than the minimum. People with bookings aren't contacted individually, so check the day's sailing status on the official site yourself.",
+      "fees": {
+        "大人（國中生以上），大型船": {
+          "who": "Adults (junior high school age and over), large ship",
+          "price_text": "¥7,000 (tax included)",
+          "note": "Groups of 15 or more ¥6,650."
+        },
+        "小學生，大型船": {
+          "who": "Elementary school children, large ship",
+          "price_text": "¥3,500 (tax included)",
+          "note": "Groups ¥3,330."
+        },
+        "幼兒": {
+          "who": "Infants",
+          "price_text": "Free"
+        },
+        "大型船特別席（加價）": {
+          "who": "Special seats on the large ship (extra charge)",
+          "price_text": "¥500",
+          "note": "50 reserved seats at the front of the 2nd floor; they can't be booked and go first come, first served once you board, and the crew collect the charge after the ship sets off."
+        },
+        "大人（國中生以上），小型船 Aurora 3 外海航線": {
+          "who": "Adults (junior high school age and over), small ship Aurora 3 offshore route",
+          "price_text": "¥9,800 (tax included)",
+          "note": "Groups ¥9,310."
+        },
+        "小學生，小型船 Aurora 3 外海航線": {
+          "who": "Elementary school children, small ship Aurora 3 offshore route",
+          "price_text": "¥4,900 (tax included)",
+          "note": "Groups ¥4,660."
+        },
+        "持身心障礙手冊（第一種、療育手冊 A、精神障礙 1～3 級）": {
+          "who": "Holders of a Japanese disability certificate (category 1, ryoiku techo A, or mental disability grades 1 to 3)",
+          "price_text": "Half the basic fare",
+          "note": "If you book online you pay the normal price first, and the difference is refunded at the counter on the day when you show your certificate."
+        }
+      },
+      "reservation": "It isn't fully reservation-only: if there are seats left you can board on the day, but you'll be turned away when it's full, so booking ahead is recommended. Online bookings are paid in advance by credit card, or you can book by phone (0152-43-6000, 9:00–17:00; the phone line is closed on weekends and holidays before the season opens on January 20). All seats are unreserved and passengers board in the order they queue. Whether you book online or by phone, every passenger has to fill in a passenger list, which you can download from the official site and bring filled in.",
+      "refund": {
+        "text": "If you cancel: free until 23:59 the day before you sail, 100% charged from 0:00 on the day. If a sailing is cancelled for weather or sea conditions: full refund; online card payments are cancelled or refunded to your card by the company, so you don't have to do anything, but other costs such as transport and accommodation aren't compensated. If the route is changed or the trip shortened, you may get a partial refund under the company's rules, depending on the distance and time sailed. No refund if you're late.",
+        "no_ice": "When there's no drift ice, the large ship still sails, as a sea cruise to Cape Notoro; the small ship Aurora 3 is cancelled. The operator doesn't say whether you get a refund when the ship sails without drift ice."
+      },
+      "highlights": {
+        "大型船おーろら": {
+          "name": "Aurora (large icebreaker)",
+          "what": "An icebreaker that moves forward by crushing the drift ice under its own weight. Each trip takes about 1 hour and goes at most 10 km out within that hour, so it doesn't always reach the drift ice. On board there's a heated cabin, outdoor decks, a kiosk on the 2nd floor and men's and women's toilets.",
+          "hours": "See the timetable",
+          "price": "Adults ¥7,000"
+        },
+        "小型船おーろら3 沖合航路": {
+          "name": "Aurora 3 offshore route (small ship)",
+          "what": "An offshore route of about 2 hours that only sails when there's drift ice, planned for March.",
+          "hours": "9:00 and 13:00",
+          "price": "Adults ¥9,800"
+        },
+        "流氷の動物たち": {
+          "name": "Wildlife on the drift ice",
+          "what": "With luck you may see Steller's sea eagles, white-tailed eagles and seals resting on the ice, and now and then a red fox or an Ezo sika deer; wildlife isn't guaranteed, and you won't see sea angels (clione) from the ship."
+        }
+      },
+      "access": {
+        "網走站": {
+          "from": "Abashiri Station",
+          "steps": "From Abashiri Station take the direct bus to the boarding point, about 10 minutes, or a taxi or car, about 8 minutes, to the Michi-no-Eki \"Ryuhyo Kaido Abashiri\" roadside station, where you board the Aurora.",
+          "fare_note": "The official page doesn't give the bus fare.",
+          "mins": "About 10 minutes by bus"
+        },
+        "女滿別機場": {
+          "from": "Memanbetsu Airport",
+          "steps": "Take the direct bus from Memanbetsu Airport to Abashiri Station (about 30 minutes; the Abashiri tourism association says about 35 minutes from the Abashiri bus terminal to the airport), then the direct bus about 10 minutes to the Michi-no-Eki \"Ryuhyo Kaido Abashiri\" roadside station. Buses from the airport to Abashiri leave when flights arrive; buses from Abashiri to the airport leave the Abashiri bus terminal about 70 minutes before each flight departs.",
+          "fare_note": "The official pages don't give the airport bus or city bus fares.",
+          "mins": "About 40 to 45 minutes (not counting the wait between buses)"
+        },
+        "札幌": {
+          "from": "Sapporo",
+          "steps": "Take the JR Okhotsk limited express from Sapporo Station straight to Abashiri Station, 2 trains a day: the 6:52 (Okhotsk 1, arriving 12:17) and the 15:30 (Okhotsk 3, arriving 20:52). At other times you can take a limited express to Asahikawa and change to the Taisetsu for Abashiri (about 4 hours). From Abashiri Station, take the bus about 10 minutes to the boarding point. JR Hokkaido limited expresses are all reserved seats, so reserve a seat first.",
+          "fare_note": "JR fare ¥7,700 + limited express reserved seat ¥3,170 = ¥10,870 (one way, adults, Sapporo to Abashiri direct). The bus from Abashiri Station to the boarding point is extra.",
+          "mins": "About 5 hr 22–25 min by limited express, plus about 10 minutes by bus",
+          "last_back": "The last direct train to Sapporo leaves Abashiri Station at 14:36 (Okhotsk 4, arriving in Sapporo at 20:02); changing at Asahikawa, the last one leaves Abashiri Station at 17:49 (the Taisetsu, changing at Asahikawa to the Lilac 46, arriving in Sapporo at 23:25). Times are for February 10, 2027."
+        },
+        "紋別（Garinko 號）": {
+          "from": "Mombetsu (Garinko Go)",
+          "steps": "The winter \"Eastern Hokkaido Express Bus\" no. 1 leaves hotels in Mombetsu at 10:00 and Mombetsu Garinko Station at 10:15, and reaches the Aurora boarding point (Michi-no-Eki \"Ryuhyo Kaido Abashiri\" roadside station) at 12:45, stopping there for 150 minutes; in February and March you can take the 14:00 Aurora during the stop. It then continues to Utoro. Book by 17:00 three days before you ride.",
+          "fare_note": "Mombetsu to Abashiri ¥5,900 (adults, including a ¥200 contribution to the Okhotsk drift ice trust movement; children ¥2,950).",
+          "mins": "About 2 hr 30 min",
+          "last_back": "Back to Mombetsu: bus no. 2 leaves the Aurora boarding point at 13:10 and reaches Mombetsu Garinko Station at 15:20."
+        }
+      },
+      "passes": {
+        "北海道鐵路周遊券": {
+          "name": "Hokkaido Rail Pass",
+          "price_text": "5 consecutive days: ¥22,000 bought in advance, ¥23,000 bought at a station; 7 consecutive days ¥28,000 / ¥29,000; 10 consecutive days ¥37,000 / ¥38,000 (children 6 to 11 half price)",
+          "who": "Foreign visitors holding a non-Japanese passport; you must show your valid original passport when you exchange or buy it (residence cards and passport copies aren't accepted).",
+          "where": "An exchange order from a travel agency outside Japan, JR-EAST Train Reservation, or designated stations in Hokkaido",
+          "covers": "Ordinary-car reserved and non-reserved seats on limited express, rapid and local trains on all JR Hokkaido lines (except the Hokkaido Shinkansen), including the Okhotsk limited express and the Taisetsu from Sapporo to Abashiri. JR Hokkaido limited expresses are all reserved seats, so reserve a seat before you board."
+        }
+      },
+      "rules": {
+        "每位乘客都要填乘船名簿（網路、電話預約都一樣）。": "Every passenger has to fill in a passenger list (whether booking online or by phone).",
+        "為避免打擾其他乘客與保護隱私，個人以營利為目的的直播謝絕。": "To avoid disturbing other passengers and to protect their privacy, personal live streaming for profit isn't allowed.",
+        "全船自由座，不論有沒有預約，都照在剪票口排隊的順序上船。": "All seats are unreserved; with or without a booking, passengers board in the order they queue at the ticket gate."
+      },
+      "winter_tips": {
+        "客艙有暖氣，但到戶外的展望甲板、側甲板非常冷，氣溫約零下 10 度到 0 度，海上更冷。": "The cabin is heated, but the outdoor observation deck and side decks are very cold, around -10°C to 0°C, and colder still out at sea.",
+        "流冰是自然現象，不保證看得到；流冰會隨風和潮流移動，前一天有、隔天沒有是常有的事，也沒有比較容易看到的時段。往年 2 月中旬到 3 月上旬看到的機率較高，但近年流冰靠岸變晚、面積變小。": "Drift ice is a natural phenomenon and isn't guaranteed; it moves with the wind and currents, so it's common for it to be there one day and gone the next, and there's no time of day when it's easier to see. In past years the chances were higher from mid-February to early March, but in recent years the ice has reached the shore later and covered a smaller area.",
+        "即使浪高在航行標準內，船也可能晃得厲害；船上不提供暈船藥，要自己準備。": "Even when the waves are within sailing limits, the ship can roll a lot; no seasickness medicine is provided on board, so bring your own.",
+        "大型船上下船有工作人員協助，但船內移動要走樓梯，輪椅使用有很大限制。": "Staff help you on and off the large ship, but moving around inside means using stairs, so wheelchair use is very limited.",
+        "道之驛「流氷街道網走」1 樓有投幣置物櫃，停車場免費。": "The Michi-no-Eki \"Ryuhyo Kaido Abashiri\" roadside station has coin lockers on the 1st floor, and parking is free."
+      },
+      "unverified": {
+        "網走站、女滿別機場到 Aurora 號乘船處的巴士車資與時刻，官方頁面沒寫。": "The official pages don't give bus fares or times from Abashiri Station or Memanbetsu Airport to the Aurora boarding point.",
+        "沒有流冰、大型船改成到能取岬的海上遊覽時，退不退費或補差額，官方沒寫。": "The operator doesn't say whether you get a refund, or part of the fare back, when there's no drift ice and the large ship runs a sea cruise to Cape Notoro instead.",
+        "小型船 Aurora 3 是否每天都開、3 月哪幾天開，官方只寫「3 月預定」且標為臨時班次。": "Whether the small ship Aurora 3 sails every day, and on which days in March: the operator only says \"planned for March\" and lists them as extra sailings.",
+        "2025、2026 年的流冰體驗率與出航率，官方表格只更新到 2024 年。": "Drift ice encounter rates and sailing rates for 2025 and 2026: the official table only goes up to 2024.",
+        "英文名稱官方沒有統一寫法，用的是意譯。": "The operator has no single official English name; the name used here is a translation."
+      },
+      "conflicts": {
+        "札幌到網走站的時間": {
+          "what": "Journey time from Sapporo to Abashiri Station",
+          "text": "The Aurora's access page gives both \"about 5 hr 30 min\" and \"about 5 hr 50 min\" on the same page; JR times for February 10, 2027 show 5 hr 22–25 min by direct limited express. This page follows the JR times."
+        },
+        "女滿別機場到網走的巴士時間": {
+          "what": "Bus time from Memanbetsu Airport to Abashiri",
+          "text": "The Aurora's site says the direct bus to Abashiri Station takes about 30 minutes; the Abashiri tourism association says about 35 minutes from the Abashiri bus terminal to the airport. Both are listed."
+        }
+      },
+      "upcoming": {
+        "Aurora 號冬季開航": "The Aurora's winter season starts",
+        "2 月班表開始（最多每天 7 班，含不定期班）": "February timetable starts (up to 7 sailings a day, including extra sailings)",
+        "3 月下旬改每天 3 班": "Late-March timetable starts: 3 sailings a day",
+        "Aurora 號冬季航期結束": "Last day of the Aurora's winter season"
+      }
+    },
+    "紋別流冰破冰船 Garinko 號 III IMERU": {
+      "name": "Garinko Go III IMERU, the Mombetsu drift ice icebreaker",
+      "season": "The 2027 winter season runs from Friday, January 15 to Wednesday, March 31, sailing every day; bookings opened on October 9, 2026.",
+      "hours": {
+        "1/15～1/31（每天）": {
+          "period": "Jan 15 to Jan 31 (every day)",
+          "note": "3 sailings a day: 10:00, 12:00 and 14:00."
+        },
+        "2 月，週一（2/1、2/8、2/15、2/22）": {
+          "period": "February, Mondays (Feb 1, 8, 15, 22)",
+          "note": "10:30, 12:30, 14:30 and 16:15."
+        },
+        "2 月，週二（2/2、2/9、2/16、2/23 假日）": {
+          "period": "February, Tuesdays (Feb 2, 9, 16, 23; Feb 23 is a holiday)",
+          "note": "8:45, 10:30, 12:30, 14:30 and 16:15."
+        },
+        "2 月，週三（2/3、2/10、2/17、2/24）": {
+          "period": "February, Wednesdays (Feb 3, 10, 17, 24)",
+          "note": "10:30, 12:30 and 14:30."
+        },
+        "2 月，週四（2/4、2/11 假日、2/18、2/25）": {
+          "period": "February, Thursdays (Feb 4, 11, 18, 25; Feb 11 is a holiday)",
+          "note": "8:45, 10:30, 12:30, 14:30 and 16:15."
+        },
+        "2 月，週五（2/5、2/12、2/19、2/26）": {
+          "period": "February, Fridays (Feb 5, 12, 19, 26)",
+          "note": "10:30, 12:30, 14:30 and 16:15."
+        },
+        "2 月，週六日（2/6～7、2/13～14、2/20～21、2/27～28）": {
+          "period": "February, Saturdays and Sundays (Feb 6–7, 13–14, 20–21, 27–28)",
+          "note": "8:45, 10:30, 12:30, 14:30 and 16:15."
+        },
+        "3/1（一）、3/5（五）": {
+          "period": "Mar 1 (Mon) and Mar 5 (Fri)",
+          "note": "10:30, 12:30, 14:30 and 16:15."
+        },
+        "3/2（二）、3/4（四）、3/6～3/7（六日）": {
+          "period": "Mar 2 (Tue), Mar 4 (Thu), Mar 6–7 (Sat, Sun)",
+          "note": "8:45, 10:30, 12:30, 14:30 and 16:15."
+        },
+        "3/3（三）、3/8～3/22（每天）": {
+          "period": "Mar 3 (Wed), and Mar 8 to Mar 22 (every day)",
+          "note": "10:30, 12:30 and 14:30."
+        },
+        "3/23～3/31（每天）": {
+          "period": "Mar 23 to Mar 31 (every day)",
+          "note": "Only one sailing, at 12:30."
+        }
+      },
+      "hours_note": "The times shown are the first and last departures. Extra sailings may be added; they are announced on the official site once decided.",
+      "closed_days": "It sails every day during the season; sailings are cancelled in bad weather, and passengers aren't contacted individually, so check the sailing information on the official site.",
+      "fees": {
+        "大人（13 歲以上，國中生以上），1 月與 3 月": {
+          "who": "Adults (13 and over, junior high school age and over), January and March",
+          "price_text": "¥5,000"
+        },
+        "大人（13 歲以上，國中生以上），2 月": {
+          "who": "Adults (13 and over, junior high school age and over), February",
+          "price_text": "¥6,000"
+        },
+        "小學生（6～12 歲），1 月與 3 月": {
+          "who": "Elementary school children (6 to 12), January and March",
+          "price_text": "¥2,500"
+        },
+        "小學生（6～12 歲），2 月": {
+          "who": "Elementary school children (6 to 12), February",
+          "price_text": "¥3,000"
+        },
+        "幼兒（0～5 歲，未就學）": {
+          "who": "Infants (0 to 5, not yet at school)",
+          "price_text": "Free"
+        },
+        "大人，鄂霍次克塔套票": {
+          "who": "Adults, set ticket with Okhotsk Tower",
+          "price_text": "January and March ¥6,000, February ¥7,000 (junior high school students ¥5,500 / ¥6,500, elementary school children ¥3,000 / ¥3,500)",
+          "note": "Includes entry to Okhotsk Tower (10:00–17:00, last entry 16:30), valid only on the day you sail, before or after your cruise; if you take an evening sailing, go to the tower before it. No refund if you don't go that day."
+        },
+        "持身心障礙手冊": {
+          "who": "Holders of a Japanese disability certificate",
+          "price_text": "January and March adults ¥2,500, February ¥3,000 (elementary school children ¥1,250 / ¥1,500)",
+          "note": "Applies only if you show your certificate at check-in."
+        }
+      },
+      "reservation": "It isn't fully reservation-only: you can board on the day if there are seats, but it gets very crowded on the day, so booking by phone or online is recommended (online 24 hours, with an English version). Online bookings are paid in advance by credit card; phone bookings are paid at the ticket counter on the day (cash, credit card, PayPay, Alipay, WeChat Pay and others). Everyone has to go to the counter between 60 and 30 minutes before departure to exchange for a QR code boarding ticket (online bookings too), and boarding starts 15 minutes before departure. Anyone who didn't book online has to fill in a passenger list first.",
+      "refund": {
+        "text": "Cancellation fees if you cancel: 10% from 14 to 8 days before the sailing date, 30% from 7 to 2 days before, 50% the day before, 100% on the day. Cancelling because you \"can't see drift ice, or might not\" is charged the same; so is injury or illness (waived for COVID-19 or influenza with a positive test certificate from a medical institution). Changes can be made online or by phone until 17:30 the day before.",
+        "no_ice": "The operator doesn't say whether the ship sails or whether you get a refund when there's no drift ice; it only says that if you cancel yourself because you can't see drift ice, the normal fees apply."
+      },
+      "highlights": {
+        "アルキメディアンスクリュー": {
+          "name": "Breaking ice with Archimedean screws",
+          "what": "Two large screws on the bow drill through the drift ice as the ship moves forward, and the broken ice floats up alongside the hull; from the drift ice viewing area at the bow on the 3rd floor you can watch the ice break up close.",
+          "price": "Included in the fare"
+        },
+        "ガリンコ号Ⅲ IMERU": {
+          "name": "Garinko Go III IMERU",
+          "what": "The third-generation Garinko Go, in service since January 2021, carrying up to 235 people; the 1st-floor sofa seats are close to the water and roll less, the 2nd floor has an accessible cabin and an onboard shop (winter only), and the 3rd-floor seats face the windows."
+        },
+        "2027年元旦クルーズ": {
+          "name": "New Year's Day 2027 sunrise cruise",
+          "what": "Departs at 6:30 on January 1, 2027 (about 45 minutes) to watch the first sunrise of the year over the Sea of Okhotsk from the ship; limited to 110 people, online booking only; it sails even if it's cloudy or snowing and you can't see the sunrise, with no refund.",
+          "hours": "Departs 6:30",
+          "price": "Adults ¥7,800, elementary school children ¥3,900, infants free"
+        },
+        "ふたご座流星群と冬の星空クルーズ": {
+          "name": "Geminids and winter stargazing cruise",
+          "what": "A 60-minute night cruise departing at 17:30 on December 12, 2026, limited to 40 people; cancelled and refunded if fewer than 20 adults book or the weather is bad.",
+          "hours": "Departs 17:30",
+          "price": "Adults ¥7,800, elementary school children ¥3,900, infants free"
+        }
+      },
+      "access": {
+        "札幌": {
+          "from": "Sapporo",
+          "steps": "From stop 4 in front of Sapporo Station, take the \"Ryuhyo Mombetsu\" highway bus to the Mombetsu bus terminal (all seats reserved, booking required); then take a bus about 7 minutes to Okhotsk Tower Iriguchi and walk about 15 minutes to the Garinko Go boarding point (Kaiyo Koryukan). Buses leave Sapporo at 8:50, 14:50 and 16:50, 3 a day.",
+          "fare_note": "Sapporo to Mombetsu ¥5,600 (one way, adults; return ¥10,300). The bus from the Mombetsu bus terminal to Okhotsk Tower Iriguchi is extra; the official page doesn't give the fare.",
+          "mins": "About 4 hr 20 min by the highway bus timetable (arriving about 20 minutes later from December to March), plus about 7 minutes by bus and about 15 minutes on foot",
+          "last_back": "15:30 from the Mombetsu bus terminal (Ryuhyo Mombetsu), timetabled to reach Sapporo Station at 19:50, about 20 minutes later from December to March."
+        },
+        "旭川站": {
+          "from": "Asahikawa Station",
+          "steps": "From stop 8 in front of Asahikawa Station, take the \"Tokkyu Okhotsk\" highway bus to the Mombetsu bus terminal, 2 a day (12:45 and 17:15); then change to a bus about 7 minutes to Okhotsk Tower Iriguchi and walk about 15 minutes. Booking required.",
+          "fare_note": "Asahikawa to Mombetsu ¥3,600 (one way, adults; return ¥6,800). The city bus in Mombetsu is extra.",
+          "mins": "About 3 hours, plus about 7 minutes by bus and about 15 minutes on foot",
+          "last_back": "11:45 from the Mombetsu bus terminal (Tokkyu Okhotsk), arriving at Asahikawa Station at 14:45."
+        },
+        "紋別機場": {
+          "from": "Mombetsu Airport",
+          "steps": "ANA flies from Haneda to Okhotsk Mombetsu Airport every day (about 1 hr 45 min); a free shuttle bus runs from the airport to the Kaiyo Koryukan (the Garinko Go boarding point) in about 8 minutes.",
+          "fare_note": "The operator describes it as a free shuttle bus.",
+          "mins": "About 8 minutes"
+        },
+        "女滿別機場": {
+          "from": "Memanbetsu Airport",
+          "steps": "There's no direct bus from Memanbetsu Airport to Mombetsu; by train and bus it takes 4 to 5 hours one way, so the operator recommends driving (about 2 hours) or the winter Express Bus.",
+          "mins": "About 2 hours by car"
+        },
+        "網走（Aurora 號）": {
+          "from": "Abashiri (Aurora)",
+          "steps": "The winter \"Eastern Hokkaido Express Bus\" no. 2 leaves the Aurora boarding point (Michi-no-Eki \"Ryuhyo Kaido Abashiri\" roadside station) at 13:10, passes Saroma-ko Tsuruga Resort at 14:00 and reaches Mombetsu Garinko Station at 15:20, in time for a Garinko Go III sailing between 16:00 and 16:30, then hotels in Mombetsu at 15:30. It runs every day from January 29 to February 28, 2027; book by 17:00 three days before you ride.",
+          "fare_note": "Abashiri to Mombetsu ¥5,900 (adults, including a ¥200 contribution to the Okhotsk drift ice trust movement; children ¥2,950).",
+          "mins": "About 2 hr 10 min",
+          "last_back": "Back to Abashiri: bus no. 1 leaves Mombetsu Garinko Station at 10:15 and reaches the Aurora boarding point at 12:45."
+        }
+      },
+      "passes": {
+        "北海道鐵路周遊券": {
+          "name": "Hokkaido Rail Pass",
+          "price_text": "5 consecutive days: ¥22,000 bought in advance, ¥23,000 bought at a station; 7 consecutive days ¥28,000 / ¥29,000; 10 consecutive days ¥37,000 / ¥38,000 (children 6 to 11 half price)",
+          "who": "Foreign visitors holding a non-Japanese passport; you must show your valid original passport when you exchange or buy it (residence cards and passport copies aren't accepted).",
+          "where": "An exchange order from a travel agency outside Japan, JR-EAST Train Reservation, or designated stations in Hokkaido",
+          "covers": "All JR Hokkaido lines (except the Hokkaido Shinkansen), as far as Asahikawa or Abashiri; but there's no JR line to Mombetsu, and the highway buses from Sapporo and Asahikawa to Mombetsu aren't covered (the JR Hokkaido Bus Sapporo to Mombetsu route can't be used)."
+        }
+      },
+      "rules": {
+        "依海上運送法修正，每位乘客都要填乘船名簿；網路預約時已填乘船者姓名的，當天有變動才需要訂正。": "Under the amended Marine Transportation Act, every passenger has to fill in a passenger list; if you entered the passengers' names when booking online, you only need to correct them on the day if something has changed.",
+        "為避免打擾其他乘客與保護隱私，船上禁止用社群平台直播。": "To avoid disturbing other passengers and to protect their privacy, live streaming on social media is prohibited on board.",
+        "輪椅可直接上船，要事先打電話告知；2 樓是無障礙樓層，到 1 樓、3 樓只能走樓梯。": "Wheelchairs can roll straight on board; phone ahead to let them know. The 2nd floor is the accessible floor; the 1st and 3rd floors can only be reached by stairs."
+      },
+      "winter_tips": {
+        "嚴冬氣溫約零下 15 度到 0 度，船上特別冷，要做好保暖。": "In the depths of winter it's around -15°C to 0°C, and it's especially cold on the ship, so dress warmly.",
+        "流冰初日往年約 1 月下旬，終日約 3 月中旬；高峰在 2 月上旬到 3 月上旬，但每年差很多，不保證看得到。": "Drift ice usually first appears around late January and is last seen around mid-March; the peak is early February to early March, but it varies a lot from year to year and isn't guaranteed.",
+        "當天櫃台非常擁擠，出航前 30 分鐘就停止受理，要預留時間。": "The counter gets very crowded on the day and stops accepting passengers 30 minutes before departure, so leave yourself plenty of time.",
+        "海洋交流館有免費停車場。": "The Kaiyo Koryukan has a free car park."
+      },
+      "unverified": {
+        "每趟航程多久，2027 年冬季頁面沒寫。": "The 2027 winter page doesn't say how long each cruise lasts.",
+        "沒有流冰時是否照常出航、是否退費，官方沒寫；只寫因為看不到流冰而自己取消要照規定收費。": "The operator doesn't say whether the ship sails or whether you get a refund when there's no drift ice; it only says that if you cancel yourself because you can't see drift ice, the normal fees apply.",
+        "因天候停航時一般航班的退費方式，官方只在特別航班寫明會退費，一般冬季航班沒寫。": "Refunds for regular sailings cancelled because of the weather: the operator only states a refund for special cruises, not for regular winter sailings.",
+        "紋別巴士總站到オホーツクタワー入口的巴士是哪家、車資與班次，官方沒寫。": "Which company runs the bus from the Mombetsu bus terminal to Okhotsk Tower Iriguchi, and its fare and frequency: the operator doesn't say.",
+        "冬季市內接駁巴士「ガリヤ号」與紋別機場免費接送巴士的 2027 年時刻表還沒公布（官網連結的是 2024 年的表）。": "The 2027 timetables for the winter city shuttle bus \"Gariya-go\" and the free Mombetsu Airport shuttle haven't been published (the official site links to the 2024 timetable).",
+        "紋別機場免費接送巴士要不要預約、配合哪幾班飛機，2027 年的說明還沒公布。": "Whether the free Mombetsu Airport shuttle needs booking and which flights it meets: the 2027 details haven't been published."
+      },
+      "conflicts": {},
+      "upcoming": {
+        "雙子座流星群夜間航班": "Geminids night cruise",
+        "元旦日出航班 6:30 出航": "New Year's Day sunrise cruise, departing at 6:30",
+        "Garinko 號冬季航期開始": "The Garinko Go's winter season starts",
+        "冬季 Express Bus（紋別、網走、宇登呂）開始行駛": "The winter Express Bus (Mombetsu, Abashiri, Utoro) starts running",
+        "2 月起票價調高（大人 6,000 日圓）": "February fares start (adults ¥6,000)",
+        "冬季 Express Bus 最後一天": "Last day of the winter Express Bus",
+        "3 月起票價回到大人 5,000 日圓": "March fares: back to ¥5,000 for adults",
+        "改成每天只有 12:30 一班": "Down to one sailing a day, at 12:30",
+        "Garinko 號冬季航期結束": "Last day of the Garinko Go's winter season"
+      }
+    }
+  },
+  "unverified": {
+    "網走 2026 年（2025～26 季）的流冰初日與靠岸初日，網走地方氣象台頁面沒有列出。": "The Abashiri Local Meteorological Office's pages don't list the dates drift ice was first seen and first reached the shore at Abashiri in 2026 (the 2025–26 season)."
+  },
+  "conflicts": {},
+  "drift_ice": {
+    "places": {
+      "網走": "Abashiri",
+      "紋別": "Mombetsu"
+    },
+    "history": {
+      "2025 年": {
+        "season": "2025",
+        "text": "At Abashiri, drift ice was first seen on Feb 15, 24 days later than normal and the latest since records began in 1946; it first reached the shore on Feb 17, 13 days later than normal.",
+        "short": "drift ice was first seen at Abashiri on Feb 15, 24 days later than normal and the latest since records began in 1946"
+      },
+      "2024 年": {
+        "season": "2024",
+        "text": "At Abashiri, drift ice was first seen on Jan 19 and first reached the shore on Jan 22."
+      }
+    },
+    "this_season": "For the 2026–27 season, the Abashiri Local Meteorological Office will only publish sea ice information on the dates drift ice is first seen and first reaches the shore once it has observed them."
+  },
+  "bits": {
+    "流冰初日是第一次在視野內海面看到流冰的日子；靠岸初日是流冰靠岸、沿岸水道消失、船無法航行的第一天。": "\"Drift ice first seen\" is the first day drift ice is seen on the sea within view; \"first reaches the shore\" is the first day the ice comes right up to the shore, the open-water channel along the coast disappears and ships can no longer sail.",
+    "流冰終日 2021 年起不再觀測": "No longer observed since 2021",
+    "2007 年起不再觀測，平年值依 17 年資料": "No longer observed since 2007; normals based on 17 years of data",
+    "大型船改成到能取岬的海上遊覽照常開": "the large ship still sails, as a sea cruise to Cape Notoro",
+    "用船身重量壓碎流冰前進的破冰船，一趟約 1 小時，1 小時內最遠開到單程 10 公里，不一定每趟都到得了流冰帶": "it crushes the drift ice under its own weight; a trip takes about 1 hour and goes at most 10 km out, so it doesn't always reach the drift ice",
+    "船頭兩支大型螺旋鑽一邊鑽碎流冰一邊前進，碎冰會從船身旁浮上來": "two large screws on the bow drill through the drift ice as it moves forward, and the broken ice floats up alongside the hull",
+    "全額退費，網路刷卡的由公司取消刷卡或退回信用卡，不用自己操作；但交通、住宿等其他費用不補償": "full refund; online card payments are cancelled or refunded to your card by the company, so you don't have to do anything, but other costs such as transport and accommodation aren't compensated",
+    "不是完全預約制，當天有空位就能上船；客滿會被拒，建議先預約": "it isn't fully reservation-only; you can board on the day if there are seats, but you'll be turned away when it's full, so booking ahead is recommended",
+    "不是完全預約制，當天有空位可以上船，但當天非常擁擠，建議打電話或上網預約（網路 24 小時，有英文版）": "it isn't fully reservation-only; you can board on the day if there are seats, but it gets very crowded, so booking by phone or online is recommended (online 24 hours, with an English version)",
+    "但紋別沒有 JR，札幌、旭川到紋別的高速巴士不在範圍內（JR 北海道巴士的札幌～紋別路線不能搭）。": "but there's no JR line to Mombetsu, and the highway buses from Sapporo and Asahikawa to Mombetsu aren't covered (the JR Hokkaido Bus Sapporo to Mombetsu route can't be used)."
+  }
+}

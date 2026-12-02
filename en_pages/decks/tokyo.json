@@ -1,0 +1,615 @@
+{
+ "_說明": "首都圈總表（/kanto/observation-decks/）裡東京 28 筆的英文：name／short／near 照 en_pages/tokyo-observation-decks.py 的 _ETD，兩頁一致；這些只出現在總表，沒有段落。",
+ "_of": "309ddec9",
+ "zh_json": "tokyo-decks.json",
+ "region": "東京",
+ "places": {
+  "東京": "Tokyo"
+ },
+ "cells": {
+  "10:00～18:00（臨時休館日未公布）": "10:00–18:00 (extra closing days not announced yet)",
+  "7:30～23:00（週五六到 23:30）": "7:30–23:00 (Fri and Sat until 23:30)",
+  "7:30～23:00（週五六到 23:30）（年末年始以官網為準）": "7:30–23:00 (Fri and Sat until 23:30; New Year: check the official site)",
+  "9:00～21:30（這個月有幾天保養休館，日期未公布）": "9:00–21:30 (a few maintenance closures this month, dates not announced)",
+  "T1・T2 6:30～22:00；T3 24 小時": "Terminals 1 and 2 6:30–22:00; Terminal 3 24 hours",
+  "元旦休館": "Closed on New Year's Day",
+  "兩間都休": "Both rooms closed",
+  "南 9:30～22:00；北 9:30～17:30": "South 9:30–22:00; North 9:30–17:30",
+  "南 9:30～22:00；北休": "South 9:30–22:00; North closed",
+  "南、北都是 7:30～17:30": "South and North both 7:30–17:30",
+  "南休；北 9:30～22:00": "South closed; North 9:30–22:00",
+  "官網沒寫（餐廳 11:00 起）": "Not stated (restaurants from 11:00)",
+  "要消費（咖啡 800 円起）": "Order required (coffee from ¥800)",
+  "要消費（官網沒寫價格）": "Order required (price not stated)",
+  "要消費（飲料 2,000 円起）": "Order required (drinks from ¥2,000)",
+  "酒吧 17:00～翌 1:00": "Bar 17:00–1:00 (next day)",
+  "酒吧 17:00～翌 1:00（年末年始以官網為準）": "Bar 17:00–1:00 (next day; New Year: check the official site)",
+  "預定 12 月上旬重開，日期未公告": "Reopening planned for early December; date not announced"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {
+  "18946": [
+   "Tokyo City View observatory ticket (Roppongi Hills)",
+   "Tokyo"
+  ],
+  "166262": [
+   "Sunshine Aquarium and Sunshine 60 Observatory tickets",
+   "Tokyo"
+  ]
+ },
+ "free_intro": "These don't need a ticket. The first 9 say on their official sites that they're free; the rest only give opening hours, without saying whether they charge, and I say so for each one. The Tokyo Metropolitan Government Building is the best known; its official site says you may queue 20 to 30 minutes to get in. Shibuya Hikarie and the upper floors of the Skytree shopping complex often come up online, but their official sites don't mention a free viewing area, so they aren't listed here.",
+ "unverified": {
+  "六本木之丘屋頂的 Sky Deck（露天甲板）：官網目前沒有公開的營業資訊，不列": "Sky Deck on the Roppongi Hills roof (open-air deck): the official site currently gives no opening information, so it isn't listed",
+  "陽光 60 展望台 2027 年 1 月以後哪些日子算旺季，官網價格日曆還沒公布": "Sunshine 60 Observatory: which days from January 2027 count as peak days; the official price calendar isn't out yet",
+  "台場球體展望室 12 月以後的休館日與年末年始的營業時間，官網還沒公布": "Fuji TV Hachitama in Odaiba: closing days from December and New Year hours aren't on the official site yet",
+  "澀谷 Hikarie 11 樓：官方常見問題寫明沒有展望台，11 樓是劇場與餐廳的大廳": "Shibuya Hikarie 11th floor: the official FAQ says there's no observation deck; the 11th floor is the lobby for the theater and restaurants",
+  "晴空塔商店街 30、31 樓：是餐廳樓層，官網沒寫不消費能不能進去看": "Tokyo Solamachi 30th and 31st floors: these are restaurant floors, and the official site doesn't say whether you can go up just to look",
+  "新宿野村大樓 50 樓：找不到大樓官網，只有第三方資料，不列": "Shinjuku Nomura Building 50th floor: no official building site found, only third-party information, so it isn't listed",
+  "東京都廳 2027/3/7（東京馬拉松那天）：開室月曆寫 9:30 開，官網內文寫約 11:00 才開，以官網當天公告為準": "Tokyo Metropolitan Government Building on Mar 7, 2027 (Tokyo Marathon day): the opening calendar says 9:30, but the text on the official site says around 11:00; go by the official notice on the day",
+  "澀谷 PARCO 10 樓屋頂：官網只有活動空間的介紹，沒寫開放時間與要不要錢": "Shibuya PARCO 10th-floor rooftop: the official site only describes it as an event space, with no opening hours or prices",
+  "東急 Plaza 銀座（已改名 GinzaNovo）屋頂：官方樓層圖標示改裝中，沒有寫完工日期": "Tokyu Plaza Ginza (now renamed GinzaNovo) rooftop: the official floor map shows it under renovation, with no completion date",
+  "丸大樓 5 樓露台：官網找不到開放資訊；新丸大樓 7 樓露台官網只有餐廳的營業時間": "Marunouchi Building 5th-floor terrace: no opening information on the official site; for the Shin-Marunouchi Building 7th-floor terrace, the official site only gives restaurant hours",
+  "東京中城日比谷 6 樓 Park View Garden：官網只寫 8:00 起可以上去，沒寫幾點關、要不要錢": "Tokyo Midtown Hibiya 6th-floor Park View Garden: the official site only says you can go up from 8:00, not when it closes or whether it's free",
+  "竹芝 Skip Terrace：官網只寫在 2～6 樓，沒寫開放時間": "Takeshiba Skip Terrace: the official site only says it's on floors 2 to 6, with no opening hours",
+  "豐島區役所 10 樓「豐島之森」：官網沒寫開放時間": "Toshima City Office 10th-floor \"Toshima no Mori\": no opening hours on the official site",
+  "SHIBU NIWA 12 月以後的時間：官網每月公告，還沒出": "SHIBU NIWA hours from December: the official site announces them month by month, and they aren't out yet",
+  "彩虹大橋步道 2026～27 年跨年的時間：官網還沒公告（去年是 12/31 10:00 開到 1/1 18:00）": "Rainbow Bridge walkway over New Year 2026 to 2027: not announced on the official site yet (last year it was open from 10:00 on Dec 31 to 18:00 on Jan 1)",
+  "汐留 Caretta 46 樓：官網從 10/22 起停站維護。舊版官網寫 46 樓免費的 SKY VIEW 看得到台場與彩虹大橋，東京鐵塔只寫在同層餐廳的介紹裡；官網恢復後再查": "Caretta Shiodome 46th floor: the official site has been down for maintenance since Oct 22. The old site said the free SKY VIEW on the 46th floor looks over Odaiba and Rainbow Bridge, and mentioned Tokyo Tower only in a description of a restaurant on the same floor; to be checked again when the site is back",
+  "虎之門之丘 TOKYO NODE 45～49 樓：一般人能上 45 樓，49 樓屋頂只限 49 樓餐廳客人或活動參加者，官網沒寫看得到東京鐵塔": "Toranomon Hills TOKYO NODE, floors 45 to 49: anyone can go up to the 45th floor; the 49th-floor rooftop is only for guests of the 49th-floor restaurants or event visitors; the official site doesn't say you can see Tokyo Tower",
+  "安達仕東京 52 樓 Rooftop Bar：官網擋自動讀取，沒能核對": "Andaz Tokyo 52nd-floor Rooftop Bar: the official site blocks automated reading, so it couldn't be checked",
+  "霞關大樓：找不到官方的展望資訊": "Kasumigaseki Building: no official information about a viewing area found"
+ },
+ "decks": {
+  "roppongi": {
+   "_of": "a8a8881c",
+   "name": "Tokyo City View, Roppongi Hills",
+   "short": "Tokyo City View",
+   "near": "3 min walk from Roppongi Station exit 1C",
+   "area": "Roppongi",
+   "_zh": {
+    "name": "六本木之丘 東京 City View",
+    "area": "六本木",
+    "near": "六本木站 1C 出口走 3 分",
+    "desc": "森大樓 52 樓的室內展望台，晚上開到 22:00。網路票比現場便宜 200 円，當天還有空位的話也可以直接去買。",
+    "floor": "森大樓 52 樓",
+    "hours": "10:00～22:00",
+    "last": "21:30",
+    "closed": "沒有固定公休，展覽或活動準備時可能部分區域不能進",
+    "price_detail": "大人網路 2,200 円、現場 2,400 円；高中與大學生 1,600／1,700 円；4 歲到國中 1,000／1,100 円；65 歲以上 1,900／2,100 円；3 歲以下免費。平日假日同價",
+    "book": "網路票要指定日期與時段；當天時段還有空位的話不用預約，可以直接在森大樓 3 樓的售票處買當日票",
+    "station": "日比谷線六本木站 1C 出口走地下通道約 3 分鐘；大江戶線六本木站 3 號出口約 6 分鐘",
+    "nearby": [
+     "森美術館",
+     "東京中城"
+    ]
+   }
+  },
+  "sunshine": {
+   "_of": "2c9c53d6",
+   "name": "Sunshine 60 Observatory",
+   "short": "Sunshine 60",
+   "near": "3 min walk from Higashi-Ikebukuro Station to Sunshine City",
+   "area": "Ikebukuro",
+   "_zh": {
+    "name": "陽光 60 展望台（池袋）",
+    "area": "池袋",
+    "near": "東池袋站走 3 分到陽光城",
+    "desc": "官網說周圍沒有其他高樓，可以 360 度看得很遠，晚上看得到東京鐵塔和東京都廳。票價是付費觀景台裡最便宜的，平日 700 円。",
+    "floor": "陽光 60 大樓 60 樓，海拔 251 公尺",
+    "closed": "官網的全年營業時間沒有列休館日",
+    "price_detail": "大人（高中生以上）平日 700 円、週末與假日 900 円、旺季 900 円、最旺季 1,200 円；國中小學生 500／600／600／800 円；學齡前免費。網路和現場同價",
+    "book": "週末、假日與特定日要先在網路買指定時段的票（來場日 7 天前開賣）；平日可以直接在 60 樓售票處買當日票",
+    "station": "有樂町線東池袋站 6、7 號出口走地下通道約 3 分鐘、JR 池袋站 35 號出口約 8 分鐘到陽光城，再從 B1 搭展望台專用電梯",
+    "nearby": [
+     "陽光水族館",
+     "天象館「滿天」",
+     "南夢宮城",
+     "陽光 60 通"
+    ]
+   }
+  },
+  "hachitama": {
+   "_of": "8b55e116",
+   "name": "Fuji TV Spherical Observatory \"Hachitama\"",
+   "short": "Fuji TV Hachitama",
+   "near": "3 min walk from Daiba Station south exit",
+   "area": "Odaiba",
+   "_zh": {
+    "name": "富士電視台 球體展望室（台場）",
+    "area": "台場",
+    "near": "台場站南口走 3 分",
+    "desc": "台場那顆大球，官網說看的是臨海一帶的全景。18:00 就關、週一休，比較適合白天排進台場行程。",
+    "floor": "富士電視台大樓 25 樓的球體，離地約 100 公尺",
+    "hours": "10:00～18:00",
+    "last": "17:30",
+    "closed": "週一休（週一是假日就隔天休）",
+    "price_detail": "高中生以上 800 円、國中小學生 500 円、幼兒免費；有活動時可能改成特別票價",
+    "book": "不用也不能預約，到現場的售票處買",
+    "station": "百合海鷗號台場站南口約 3 分鐘、臨海線東京電訊港站 B 出口約 5 分鐘"
+   }
+  },
+  "tocho": {
+   "_of": "3af603ae",
+   "name": "Tokyo Metropolitan Government Building observatories",
+   "short": "Tokyo Metropolitan Government Building",
+   "near": "Directly connected to Tochomae Station",
+   "area": "Shinjuku",
+   "_zh": {
+    "name": "東京都廳 展望室",
+    "short": "東京都廳展望室",
+    "area": "新宿",
+    "near": "都廳前站直通",
+    "desc": "免費觀景台裡最有名的一個。官網說西邊是看富士山的方向，12 月到 2 月空氣比較清楚，看得到的日子比較多；東北邊看得到晴空塔。晚上大樓東側牆面有光雕投影，天候不佳以外每天上映，在樓下的都民廣場看。",
+    "floor": "第一本廳舍 45 樓，南、北兩間",
+    "hours": "南展望室 9:30～22:00；北展望室 9:30～17:30（南邊休室那天北邊開到 22:00）；最後入室是關門前 30 分鐘",
+    "closed": "南展望室每月第 1、3 個週二休，北展望室第 2、4 個週一休（遇到假日就隔天休）；12/29～1/3（1/1 除外）兩間都休",
+    "station": "大江戶線都廳前站直通；JR 新宿站西口走路約 10 分鐘",
+    "cond": "免費，從第一本廳舍 1 樓搭專用電梯；官網說要排隊 20～30 分鐘"
+   }
+  },
+  "asakusa": {
+   "_of": "ab52aa8e",
+   "name": "Asakusa Culture Tourist Information Center, 8th-floor terrace",
+   "short": "Asakusa Culture Tourist Info Center",
+   "near": "1 min walk from Asakusa Station exit 2",
+   "area": "Asakusa",
+   "_zh": {
+    "name": "淺草文化觀光中心 8 樓展望露台",
+    "short": "淺草文化觀光中心",
+    "area": "淺草",
+    "near": "淺草站 2 號出口走 1 分",
+    "desc": "官網說從 8 樓看得到淺草的街景和晴空塔。樓不高，但就在淺草站旁邊，逛完淺草順路上去很方便。",
+    "floor": "8 樓露台",
+    "hours": "9:00～22:00",
+    "closed": "全年無休，維修時可能休館",
+    "station": "銀座線淺草站 2 號出口約 1 分鐘；都營淺草線淺草站 A4 出口約 2 分鐘",
+    "cond": "免費",
+    "nearby": [
+     "雷門",
+     "仲見世通",
+     "淺草寺"
+    ]
+   }
+  },
+  "kitte": {
+   "_of": "090aa189",
+   "name": "KITTE Marunouchi rooftop garden (6th floor)",
+   "short": "KITTE rooftop garden",
+   "near": "1 min walk from Tokyo Station",
+   "area": "Tokyo Station",
+   "_zh": {
+    "name": "KITTE 丸之內 6 樓屋頂庭園",
+    "short": "KITTE 屋頂庭園",
+    "area": "東京車站",
+    "near": "東京站走 1 分",
+    "desc": "官網說可以一覽東京車站丸之內站舍，紅磚的車站就在正前方。",
+    "floor": "6 樓屋頂庭園",
+    "hours": "平日 11:00～23:00，週末假日 11:00～22:00；天氣不好可能關閉",
+    "closed": "1/1 與法定檢查日全館休",
+    "station": "JR 東京站走路約 1 分鐘；丸之內線東京站地下道直通",
+    "cond": "免費",
+    "nearby": [
+     "東京車站丸之內站舍",
+     "Intermediatheque 博物館",
+     "舊東京中央郵便局長室"
+    ]
+   }
+  },
+  "bunkyo": {
+   "_of": "d2f72def",
+   "name": "Bunkyo Civic Center, 25th-floor observation lounge",
+   "short": "Bunkyo Civic Center",
+   "near": "1 min walk from Korakuen Station",
+   "area": "Korakuen",
+   "_zh": {
+    "name": "文京 Civic Center 25 樓展望休息區",
+    "short": "文京 Civic Center",
+    "area": "後樂園",
+    "near": "後樂園站走 1 分",
+    "desc": "文京區公所的大樓，官網說東邊看得到晴空塔，西邊是新宿高樓和富士山。整修後 2026/11/30 重新開放。",
+    "floor": "25 樓",
+    "hours": "9:00～20:30",
+    "closed": "12/29～1/3、5 月第 3 個週日；2026/12/20 臨時休館",
+    "station": "丸之內線、南北線後樂園站約 1 分鐘；三田線、大江戶線春日站約 1 分鐘",
+    "cond": "免費"
+   }
+  },
+  "funabori": {
+   "_of": "f92718fe",
+   "name": "Tower Hall Funabori observatory",
+   "short": "Tower Hall Funabori",
+   "near": "1 min walk from Funabori Station north exit",
+   "area": "Funabori, Edogawa",
+   "_zh": {
+    "name": "船堀 Tower Hall 展望室",
+    "short": "船堀 Tower Hall",
+    "area": "江戶川區船堀",
+    "near": "船堀站北口走 1 分",
+    "desc": "往西看得到晴空塔，西南是東京鐵塔和富士山，南邊是海螢火，東南邊是迪士尼樂園。",
+    "floor": "高 115 公尺的塔上，展望室在 103 公尺",
+    "hours": "9:00～21:30",
+    "closed": "12/28～1/4 休；2 月、8 月有幾天保養休館（日期另外公告）；暴風等天氣會停",
+    "station": "都營新宿線船堀站北口走約 1 分",
+    "cond": "免費（展望塔不收費，團體要預約）"
+   }
+  },
+  "nerima": {
+   "_of": "1de37565",
+   "name": "Nerima City Office, 20th-floor observation lobby",
+   "short": "Nerima City Office 20F",
+   "near": "5 min walk from Nerima Station west exit",
+   "area": "Nerima",
+   "_zh": {
+    "name": "練馬區役所 20 樓展望大廳",
+    "short": "練馬區役所 20F",
+    "area": "練馬",
+    "near": "練馬站西口走 5 分",
+    "desc": "從 80 公尺高看富士山和新宿高樓群，空氣清楚時看得到橫濱 Landmark Tower 和筑波山；每年 1 月和 11 月 21 日前後的傍晚有機會看到鑽石富士。",
+    "floor": "本廳舍 20 樓（地上 80 公尺）",
+    "hours": "9:00～21:30",
+    "closed": "每月第 4 個週日、12/29～1/3 休（區公所閉廳日）",
+    "station": "西武池袋線練馬站西口走 5 分、都營大江戶線練馬站走 7 分",
+    "cond": "免費",
+    "nearby": [
+     "展望餐廳",
+     "香草露台"
+    ]
+   }
+  },
+  "gatebridge": {
+   "_of": "bc9633d7",
+   "name": "Tokyo Gate Bridge walkway",
+   "short": "Tokyo Gate Bridge",
+   "near": "Toei bus Ki 11 from Shin-Kiba Station to the last stop",
+   "area": "Wakasu, Koto",
+   "_zh": {
+    "name": "東京 Gate Bridge 步道",
+    "short": "東京 Gate Bridge",
+    "area": "江東區若洲",
+    "near": "新木場站搭都巴士木 11 到終點",
+    "desc": "跨海的長橋，步道只在靠市區那一側，官網提醒橋上沒有廁所。",
+    "floor": "橋上步道（戶外）",
+    "hours": "6:00～19:00，最後入場 18:30；16:30 以後不能下到海之森那一側",
+    "closed": "每月第 3 個週二、12 月第 1 個週二休（遇假日隔天休）；強風、大雨、積雪或結冰時可能限制通行",
+    "station": "新木場站搭都巴士「木 11」到終點「若洲キャンプ場前」",
+    "cond": "免費（是一般道路，不收通行費）",
+    "nearby": [
+     "若洲公園",
+     "海之森公園"
+    ]
+   }
+  },
+  "ebisu": {
+   "_of": "dcb86840",
+   "name": "Yebisu Garden Place Tower, 38th-floor SKY LOUNGE",
+   "short": "Ebisu SKY LOUNGE",
+   "near": "5 min walk from Ebisu Station east exit",
+   "area": "Ebisu",
+   "_zh": {
+    "name": "惠比壽花園廣場塔 38 樓 SKY LOUNGE",
+    "short": "惠比壽 SKY LOUNGE",
+    "area": "惠比壽",
+    "near": "惠比壽站東口走 5 分",
+    "desc": "38 樓的展望大廳免費開放，看得到東京鐵塔和彩虹大橋。這層是餐廳樓層，開到 23:30，吃完飯順便看夜景很方便。",
+    "floor": "惠比壽花園廣場塔 38 樓（餐廳樓層 TOP of YEBISU）",
+    "hours": "11:00～23:30",
+    "closed": "沒有公布休館日；年末年始時間可能變動",
+    "station": "JR 惠比壽站東口走約 5 分（沿 Yebisu Skywalk 電動步道）；日比谷線惠比壽站 1 號出口走約 7 分",
+    "cond": "免費"
+   }
+  },
+  "marubiru": {
+   "_of": "d470591d",
+   "name": "Marunouchi Building, 35th-floor free viewing space",
+   "short": "Marunouchi Building 35F",
+   "near": "Directly connected to Tokyo Station",
+   "area": "Tokyo Station",
+   "_zh": {
+    "name": "丸大樓 35 樓 免費展望空間",
+    "short": "丸大樓 35 樓",
+    "area": "東京車站",
+    "near": "東京站直結",
+    "desc": "35 樓的免費展望空間，大片玻璃窗朝霞關、虎之門方向，看得到國會議事堂、皇居外苑、東京鐵塔和彩虹大橋，空氣清澈的日子看得到富士山。晚上是夜景。",
+    "floor": "丸大樓 35 樓（餐廳樓層）",
+    "hours": "官網沒寫 35 樓這個空間的開放時間；同樓餐廳平日與週六 11:00～23:00、週日假日 11:00～22:00，大樓 1/1 與法定點檢日休",
+    "closed": "大樓 1/1 與法定點檢日休",
+    "station": "JR 東京站直結",
+    "cond": "免費"
+   }
+  },
+  "shibuniwa": {
+   "_of": "aad2160c",
+   "name": "SHIBU NIWA, Tokyu Plaza Shibuya 17th floor",
+   "short": "SHIBU NIWA",
+   "near": "Directly connected to JR Shibuya Station west exit",
+   "area": "Shibuya",
+   "_zh": {
+    "name": "東急 Plaza 澀谷 17 樓 SHIBU NIWA",
+    "short": "SHIBU NIWA",
+    "area": "澀谷",
+    "near": "JR 澀谷站西口直通",
+    "desc": "可以往下看澀谷十字路口的人潮和夜景。",
+    "floor": "17 樓屋頂",
+    "hours": "11:00～20:00（11 月的時間，官網每月公告）",
+    "closed": "1/1 全館休，另有不定休；天氣不好會關，官網不公告開關，看現場告示",
+    "station": "JR 澀谷站西口連絡通路「澀谷 Fukuras 步行甲板」直通；東急、京王、地鐵澀谷站走約 3 分",
+    "cond": "一般人可以使用，官網沒寫收費或免費"
+   }
+  },
+  "ginzasix": {
+   "_of": "5de10887",
+   "name": "GINZA SIX rooftop garden",
+   "short": "GINZA SIX rooftop",
+   "near": "2 min walk from Ginza Station exit A3",
+   "area": "Ginza",
+   "_zh": {
+    "name": "GINZA SIX 屋頂庭園",
+    "short": "GINZA SIX 屋頂",
+    "area": "銀座",
+    "near": "銀座站 A3 出口走 2 分",
+    "desc": "銀座最大、開放給一般人的屋頂庭園，開到 23:00。",
+    "floor": "屋頂（RF），約 4,000 平方公尺",
+    "hours": "7:00～23:00",
+    "closed": "天氣不好、包場或活動時可能關閉或限制區域",
+    "station": "銀座站 A3 出口走 2 分、東銀座站 A1 出口走 3 分",
+    "cond": "官網沒寫收費或免費；冬天屋頂的溜冰場（2026/11/14～2027/2/14）另外收費，大人 2,000 円",
+    "nearby": [
+     "歌舞伎座"
+    ]
+   }
+  },
+  "toyosu": {
+   "_of": "1d30295c",
+   "name": "Toyosu Market rooftop green plaza",
+   "short": "Toyosu Market rooftop",
+   "near": "Shijo-mae Station (walking time not stated)",
+   "area": "Toyosu",
+   "_zh": {
+    "name": "豐洲市場 屋頂綠化廣場",
+    "short": "豐洲市場屋頂",
+    "area": "豐洲",
+    "near": "市場前站（官網沒寫分鐘）",
+    "desc": "市場大樓屋頂的草坪廣場，看得到彩虹大橋和東京鐵塔。",
+    "floor": "市場屋頂（從豐洲 Gururi 公園走上去）",
+    "hours": "5:00～23:00，市場休市日也開",
+    "closed": "市場休市日也照常開放",
+    "station": "百合海鷗號市場前站（官網沒寫走幾分）",
+    "cond": "東京都中央卸売市場官網沒寫收費或免費",
+    "nearby": [
+     "豐洲 千客萬來",
+     "東京豐洲 萬葉俱樂部"
+    ]
+   }
+  },
+  "haneda": {
+   "_of": "6915e9c1",
+   "name": "Haneda Airport observation decks",
+   "short": "Haneda Airport decks",
+   "near": "Each terminal's station (walking time not stated)",
+   "area": "Haneda",
+   "_zh": {
+    "name": "羽田機場 展望台",
+    "short": "羽田機場展望台",
+    "area": "羽田",
+    "near": "各航廈站（官網沒寫分鐘）",
+    "desc": "第 1 航廈是 360 度全景，第 2 航廈天氣好看得到迪士尼、幕張和房總半島，第 3 航廈看得到東京鐵塔和晴空塔。",
+    "floor": "第 1 航廈 6 樓與屋頂、第 2 航廈 5 樓、第 3 航廈",
+    "hours": "第 1、2 航廈 6:30～22:00；第 3 航廈 24 小時；第 2 航廈室內的 FLIGHT DECK TOKYO 5:00～23:00",
+    "closed": "天氣或保安原因可能關閉",
+    "station": "京急、東京單軌電車各航廈站（官網沒寫走幾分）",
+    "cond": "官網沒寫收費或免費",
+    "nearby": [
+     "江戶小路"
+    ]
+   }
+  },
+  "rainbow": {
+   "_of": "1f8f33c6",
+   "name": "Rainbow Bridge walkway (Rainbow Promenade)",
+   "short": "Rainbow Bridge walkway",
+   "near": "Entrances on the Shibaura and Odaiba sides (no station named)",
+   "area": "Shibaura to Odaiba",
+   "_zh": {
+    "name": "彩虹大橋 步道（Rainbow Promenade）",
+    "short": "彩虹大橋步道",
+    "area": "芝浦～台場",
+    "near": "芝浦側、台場側出入口（官網沒寫車站）",
+    "desc": "走在彩虹大橋旁的步道上，從芝浦走到台場。",
+    "floor": "橋上步道，全長約 1.7 公里（走 20～30 分）",
+    "hours": "4/1～10/31 9:00～21:00、11/1～3/31 10:00～18:00，最後入場是關門前 30 分鐘",
+    "closed": "每月第 3 個週一休（遇假日隔天休）；維修或天氣不好可能不能進",
+    "station": "芝浦側、台場側各有出入口（官網沒寫車站）",
+    "cond": "東京都港灣局官網沒寫收費或免費"
+   }
+  },
+  "carrot": {
+   "_of": "5cd9a067",
+   "name": "Sky Carrot observation lobby, Sangenjaya",
+   "short": "Sky Carrot",
+   "near": "3 min walk from Sangenjaya Station",
+   "area": "Sangenjaya",
+   "_zh": {
+    "name": "三軒茶屋 Sky Carrot 展望大廳",
+    "short": "Sky Carrot",
+    "area": "三軒茶屋",
+    "near": "三軒茶屋站走 3 分",
+    "desc": "季節對的話看得到富士山，東邊看都心夜景和東京鐵塔。",
+    "floor": "Carrot Tower 26 樓（地上 124 公尺）",
+    "hours": "9:30～22:00",
+    "closed": "每月第 2 個週三、12/29～1/1 休",
+    "station": "田園都市線三軒茶屋站走 3 分，2 樓搭專用電梯",
+    "cond": "世田谷區官網沒寫收費或免費（東急電鐵的介紹寫免費）",
+    "nearby": [
+     "世田谷公共劇場"
+    ]
+   }
+  },
+  "meguro": {
+   "_of": "c3b6556f",
+   "name": "Meguro Sky Garden",
+   "short": "Meguro Sky Garden",
+   "near": "3 min walk from Ikejiri-Ohashi Station",
+   "area": "Ikejiri-Ohashi",
+   "_zh": {
+    "name": "目黑天空庭園",
+    "short": "目黑天空庭園",
+    "area": "池尻大橋",
+    "near": "池尻大橋站走 3 分",
+    "desc": "可以從展望甲板隔著松樹看富士山。",
+    "hours": "7:00～21:00",
+    "closed": "沒有休園日，天氣不好可能關",
+    "station": "東急田園都市線池尻大橋站走約 3 分",
+    "cond": "目黑區官網沒寫收費或免費"
+   }
+  },
+  "hokutopia": {
+   "_of": "6789e625",
+   "name": "Hokutopia, 17th-floor observation lobby",
+   "short": "Hokutopia 17F",
+   "near": "Directly connected to Oji Station exit 5",
+   "area": "Oji",
+   "_zh": {
+    "name": "北とぴあ 17 樓展望大廳",
+    "short": "北とぴあ 17F",
+    "area": "王子",
+    "near": "王子站 5 號出口直通",
+    "desc": "三面有窗，看得到飛鳥山公園、晴空塔、埼玉新都心，王子站那一側的窗戶看得到新幹線。",
+    "floor": "17 樓",
+    "hours": "8:30～22:00（全館開館時間，官網沒寫展望大廳另外的時間）",
+    "closed": "12/28 臨時休館、12/29～1/3 休",
+    "station": "地鐵南北線王子站 5 號出口直通、JR 王子站北口走 2 分",
+    "cond": "官網沒寫收費或免費",
+    "nearby": [
+     "飛鳥山公園"
+    ]
+   }
+  },
+  "azabudai": {
+   "_of": "3a100ca8",
+   "name": "Azabudai Hills Mori JP Tower, 34th-floor Sky Room Cafe & Bar",
+   "short": "Azabudai Hills 34F",
+   "near": "Directly connected to Kamiyacho Station",
+   "area": "Azabudai",
+   "_zh": {
+    "name": "麻布台之丘 森 JP Tower 34 樓 Sky Room Cafe & Bar",
+    "short": "麻布台之丘 34 樓",
+    "area": "麻布台",
+    "near": "神谷町站直結",
+    "desc": "麻布台之丘最高的森 JP Tower，33、34 樓是 Hills House。大部分是會員區，但 34 樓的咖啡吧和 33 樓的 Dining 33 一般人也能用，看得到東京鐵塔，距離非常近。年末年始公休，包場時會臨時休業，出發前看官網公告。",
+    "floor": "森 JP Tower 33・34 樓（Hills House）",
+    "hours": "34 樓 Sky Room Cafe & Bar 9:00～21:00；包場時會提早結束或臨時休業，官網公告約兩週內的營業時間；33 樓 Dining 33 午餐 11:00～15:00、晚餐 18:00～23:00",
+    "closed": "年末年始休；包場日臨時休業",
+    "station": "日比谷線神谷町站 5 號出口直結；南北線六本木一丁目站 4 號出口直結",
+    "cond": "不用門票，在 34 樓咖啡吧點東西就能坐（咖啡 800 円起，含稅）；33 樓 Dining 33 是一般人也能訂的餐廳。33 樓的大廳一般人能不能只上來看景，官網沒寫"
+   }
+  },
+  "stellar": {
+   "_of": "6e7c37b3",
+   "name": "The Prince Park Tower Tokyo, 33rd-floor Stellar Garden",
+   "short": "Prince Park Tower 33F",
+   "near": "Akabanebashi and Shibakoen stations",
+   "area": "Shibakoen",
+   "_zh": {
+    "name": "東京王子公園塔飯店 33 樓 Stellar Garden",
+    "short": "王子公園塔 33 樓",
+    "area": "芝公園",
+    "near": "赤羽橋站、芝公園站",
+    "desc": "芝公園旁飯店最上層的酒吧兼餐廳，東京鐵塔就在窗外。坐吧檯不收座位費，最省；想坐正對鐵塔的窗邊位要加座位費。",
+    "floor": "飯店最上層 33 樓",
+    "hours": "酒吧 17:00～翌 1:00（最後點餐 0:30）；晚餐 17:00～22:00；早餐 7:00～10:30",
+    "closed": "官網沒寫休日",
+    "station": "浜松町、赤羽橋、芝公園、大門站都能走到（官網沒寫幾分）；浜松町（大門）有免費接駁巴士",
+    "cond": "不用住宿。吧檯座飲料 2,000 円起、不收座位費；正對東京鐵塔的座位另收座位費每人 2,000～3,000 円；另加服務費 15%。酒吧區限 18 歲以上"
+   }
+  },
+  "edition": {
+   "_of": "720b93e1",
+   "name": "The Tokyo EDITION, Toranomon, 31st-floor Lobby Bar",
+   "short": "Tokyo EDITION Toranomon 31F",
+   "near": "Kamiyacho Station",
+   "area": "Kamiyacho",
+   "_zh": {
+    "name": "東京艾迪遜虎之門 31 樓 Lobby Bar",
+    "short": "東京艾迪遜虎之門 31 樓",
+    "area": "神谷町",
+    "near": "神谷町站",
+    "desc": "飯店設在 31 樓的大廳酒吧，東京灣和東京鐵塔都在眼前。從早上開到深夜，白天喝咖啡、晚上喝一杯都行。",
+    "floor": "東京 World Gate 神谷町 Trust Tower 31 樓（飯店大廳）",
+    "hours": "週日到週四 7:30～23:00；週五、週六 7:30～23:30；下午茶 12:00～17:00",
+    "closed": "官網沒寫休日",
+    "station": "官網沒寫車站；大樓在日比谷線神谷町站旁",
+    "cond": "不用住宿，住客以外的人也能用；官網沒寫低消或座位費"
+   }
+  },
+  "fairmont": {
+   "_of": "a90d5f9f",
+   "name": "Fairmont Tokyo, 35th-floor Kiln & Tonic",
+   "short": "Fairmont 35F",
+   "near": "6 min walk from Hamamatsucho Station south exit",
+   "area": "Hamamatsucho",
+   "_zh": {
+    "name": "東京費爾蒙酒店 35 樓 Kiln & Tonic",
+    "short": "費爾蒙 35 樓",
+    "area": "浜松町",
+    "near": "浜松町站南口走 6 分",
+    "desc": "浜松町海邊新大樓裡的飯店，35 樓全日餐廳有露台，看得到東京灣和東京鐵塔。43 樓的酒吧 DRIFTWOOD 晚上開，也看得到東京鐵塔。",
+    "floor": "BLUE FRONT SHIBAURA TOWER S 35 樓（另有 43 樓酒吧 DRIFTWOOD）",
+    "hours": "35 樓 Kiln & Tonic 每天 7:00～22:00（早餐 7:00～10:30、午餐 11:30～14:30、晚餐 17:30～22:00）；43 樓 DRIFTWOOD 每天 18:00～24:00",
+    "closed": "每天營業",
+    "station": "浜松町站南口走約 6 分",
+    "cond": "不用住宿，在餐廳用餐就能上去；官網沒寫低消或座位費。43 樓 DRIFTWOOD 晚上 10 點後限 20 歲以上"
+   }
+  },
+  "minatoku": {
+   "_of": "8a967605",
+   "name": "Minato City Office, 11th-floor Restaurant Port (staff cafeteria)",
+   "short": "Minato City Office 11F cafeteria",
+   "near": "5 min walk from Daimon Station",
+   "area": "Shibakoen",
+   "_zh": {
+    "name": "港區役所 11 樓 Restaurant Port（員工餐廳）",
+    "short": "港區役所 11 樓餐廳",
+    "area": "芝公園",
+    "near": "大門站走 5 分",
+    "desc": "港區役所 11 樓的員工餐廳，看得到東京鐵塔，一般人也能吃。只開平日白天，價格是員工餐廳等級，適合平日中午順路。",
+    "floor": "港區役所 11 樓",
+    "hours": "平日早餐 7:45～8:45、午餐 11:00～14:00、喫茶 14:00～16:30（最後點餐 16:00）；週六日、假日與 12/29～1/3 休",
+    "closed": "週六日、國定假日、12/29～1/3 休",
+    "station": "大門站 A6 出口走 5 分；御成門站 A2 出口走 5 分；JR 浜松町站北口走 10 分",
+    "cond": "區公所的員工餐廳，一般民眾也能用；要點餐，價格官網沒寫"
+   }
+  },
+  "skytree": {
+   "name": "Tokyo Skytree",
+   "short": "Skytree",
+   "near": "Directly connected to Oshiage and Tokyo Skytree stations",
+   "area": "Oshiage",
+   "_zh": {
+    "short": "東京晴空塔",
+    "near": "押上站、東京晴空塔站直通"
+   }
+  },
+  "tower": {
+   "name": "Tokyo Tower",
+   "short": "Tokyo Tower",
+   "near": "5 min walk from Akabanebashi Station",
+   "area": "Shibakoen",
+   "_zh": {
+    "short": "東京鐵塔",
+    "near": "赤羽橋站走 5 分"
+   }
+  },
+  "shibuya": {
+   "name": "SHIBUYA SKY",
+   "short": "SHIBUYA SKY",
+   "near": "Directly connected to Shibuya Station",
+   "area": "Shibuya",
+   "_zh": {
+    "short": "SHIBUYA SKY",
+    "near": "澀谷站直通"
+   }
+  }
+ },
+ "pages": {}
+}

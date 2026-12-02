@@ -1,0 +1,209 @@
+{
+  "_說明": "tohoku-snow.json 的英文對照（/en/japan-hirosaki-yokote-snow-festival/，en_pages/winter-spots.py 用）。sites 以中文地點 name 對應，每個地點裡的對應方式同 tomamu-icevillage-en.json；bits 是結論句用的中文片段（以中文原文對應）。周遊券的資格照 who 原文寫，不寫中文頁的「拿台灣護照來觀光的可以買」。_of 是翻譯當時 tohoku-snow.json（不含 _ 開頭與 checked）的雜湊。",
+  "_of": "da2f13f0",
+  "sites": {
+    "弘前城雪燈籠祭": {
+      "name": "Hirosaki Castle Snow Lantern Festival",
+      "season": "The 51st Hirosaki Castle Snow Lantern Festival runs for 5 days, from Wednesday, February 10 to Sunday, February 14, 2027, in Hirosaki Park (the Hirosaki Castle ruins, a national historic site). The opening is at 10:00 on February 10, in the park.",
+      "hours": {
+        "2/10～2/13": {
+          "period": "Feb 10 to Feb 13",
+          "note": "Snow lanterns and snow sculptures are lit from 16:30 (sunset) to 21:00, and candles are lit in the mini snow huts."
+        },
+        "2/14（最後一天）": {
+          "period": "Feb 14 (last day)",
+          "note": "Lit from 16:30 to 20:00."
+        }
+      },
+      "closed_days": "Held every day of the 5-day festival.",
+      "fees": {
+        "所有人": {
+          "who": "Everyone",
+          "price_text": "Free",
+          "note": "The paid areas of Hirosaki Park (the Honmaru of Hirosaki Castle and the Kita-no-kuruwa) are free to enter from November 24 to March 31; but the Hirosaki Castle keep is closed from November 24 to March 31."
+        }
+      },
+      "reservation": "You walk around the park freely; the organiser doesn't ask you to book.",
+      "highlights": {
+        "雪燈籠": {
+          "name": "Snow lanterns and snow sculptures",
+          "what": "Snow lanterns and snow sculptures large and small, each one made by local residents, about 150 across the park; at night the snow-covered castle keep and old pine trees are lit up too. If the snow isn't good, works may be changed or cancelled.",
+          "hours": "Lit 16:30–21:00 (to 20:00 on Feb 14)",
+          "price": "Free"
+        },
+        "ミニかまくら": {
+          "name": "Mini snow huts by the lotus pond",
+          "what": "About 300 mini snow huts (mini kamakura) around the lotus pond in the Nishi-no-kuruwa, with candles inside.",
+          "hours": "Evenings",
+          "price": "Free"
+        },
+        "大雪像": {
+          "name": "Large snow sculpture",
+          "what": "A large snow sculpture of a historic building at the main venue in the Yon-no-maru; the 2027 subject hasn't been announced yet.",
+          "price": "Free"
+        },
+        "津軽錦絵大回廊": {
+          "name": "Tsugaru Nishiki-e corridor",
+          "what": "A corridor made by reusing painted lantern panels from the Hirosaki Neputa Festival, with neputa festival music playing inside, so you can feel the summer festival in winter; it's on the path in front of the Ni-no-maru amusement area, and there's also a mini corridor of residents' work at the Gejo-bashi bridge.",
+          "price": "Free"
+        },
+        "弘前雪明かり": {
+          "name": "Hirosaki Yuki-akari (snow candles)",
+          "what": "At the Kita-no-kuruwa you're given a candle to place wherever you like, and everyone's candles join up into a field of light; candle holders painted by local elementary school children are on show too.",
+          "hours": "17:00–21:00 (to 20:00 on Feb 14); candles handed out from 18:00 until they run out",
+          "price": "Free"
+        },
+        "りんごのフォトスポット／錦の灯り": {
+          "name": "Apple photo spot and Nishiki lanterns",
+          "what": "In the Yon-no-maru there's a photo spot made from a big apple-shaped neputa lantern, and lanterns decorated with neputa paintings light the way at your feet.",
+          "price": "Free"
+        },
+        "雪あそびエリア": {
+          "name": "Snow play area",
+          "what": "On the north side of the Recreation Plaza you can borrow children's sledges and play with coloured water (Feb 11 to Feb 14); on the south side you can borrow snow balance bikes and more (Feb 10 to Feb 12).",
+          "hours": "10:00–16:00 (last entry 15:00)"
+        },
+        "出店／弘前公園物産館": {
+          "name": "Food stalls and the Hirosaki Park local products shop",
+          "what": "About 20 food stalls in the Yon-no-maru, with an eating tent in the middle; the local products shop also sells specialities from Hirosaki's friendship cities, Ota in Gunma Prefecture and Imabari in Ehime Prefecture.",
+          "hours": "10:00–21:00 (to 20:00 on Feb 14)"
+        },
+        "冬に咲くさくらライトアップ": {
+          "name": "Winter cherry blossom light-up (nearby event)",
+          "what": "Snow on the branches of the cherry trees along the outer moat is lit up so it looks like cherry blossom in full bloom; along the outer moat from near the entrance of the Civic Hall to near the Aomori Prefecture Hirosaki health and welfare office building.",
+          "hours": "Dec 1, 2026 to Feb 28, 2027, sunset to 21:30",
+          "price": "Free"
+        }
+      },
+      "access": {
+        "東京": {
+          "from": "Tokyo",
+          "steps": "From Tokyo Station take the Tohoku Shinkansen Hayabusa to Shin-Aomori, then change to a JR Ou Main Line rapid or local train to Hirosaki; from Hirosaki Station walk, or take a bus or taxi, to Hirosaki Park.",
+          "fare_note": "Tokyo to Hirosaki ¥18,440 (the adult reference price shown on JR East's eki-net: fare plus Shinkansen reserved-seat express ticket, for Hayabusa 5 on January 8, 2027 changing to an Ou Main Line rapid). The bus from Hirosaki Station to the park is extra.",
+          "mins": "From about 3 hr 43 min, Tokyo to Hirosaki (leaves 8:18, arrives 12:01)",
+          "last_back": "Times for January 8, 2027: 18:03 from Hirosaki Station (Tsugaru 43 limited express, changing to Hayabusa 42), arriving in Tokyo at 22:04, reference price ¥19,490; the same day there's also the 18:58 Resort Shirakami 5 from Hirosaki connecting to Hayabusa 44, arriving in Tokyo at 23:04. Check times for the February festival dates before you go."
+        },
+        "弘前站": {
+          "from": "Hirosaki Station",
+          "steps": "About 30 minutes on foot; about 10 minutes by taxi; or take the Konan Bus city loop bus about 15 minutes to Shiyakusho-mae, then walk about 4 minutes to Hirosaki Park.",
+          "fare_note": "The official page doesn't give the bus fare.",
+          "mins": "About 15 minutes by bus plus a 4-minute walk"
+        },
+        "大館能代機場": {
+          "from": "Odate-Noshiro Airport",
+          "steps": "During the festival a direct airport shuttle runs from Odate-Noshiro Airport to Hirosaki, timed for ANA's Haneda to Odate-Noshiro flights, 2 round trips a day; it stops at Tsugaru-han Neputa Mura, close to the venue. You can ride one way.",
+          "fare_note": "¥3,300 per person one way (tax included).",
+          "mins": "About 80 minutes",
+          "operating": "Feb 11 to Feb 14, 2027"
+        }
+      },
+      "passes": {
+        "JR 東日本鐵路周遊券": {
+          "name": "JR EAST PASS",
+          "price_text": "5 consecutive days: adults (12 and over) ¥35,000, children (6 to 11) ¥17,500; 10 consecutive days: ¥50,000 / ¥25,000",
+          "who": "Travellers with a non-Japanese passport (Japanese nationals can't use it); this pass doesn't require \"Temporary Visitor\" status. The person using it must show their own valid original passport when buying.",
+          "covers": "All JR East lines (including ordinary-car reserved seats on the Tohoku and Akita Shinkansen), plus Aoimori Railway, IGR Iwate Galaxy Railway and others; not the Tokaido Shinkansen. Green Cars and GranClass cost extra.",
+          "where": "JR East's online booking system (JR-EAST Train Reservation), travel agencies outside Japan, and station ticket offices in Japan"
+        }
+      },
+      "rules": {
+        "弘前公園內禁止未經許可飛行空拍機等無人機。": "Flying drones or other unmanned aircraft in Hirosaki Park without permission is prohibited.",
+        "寵物不能在園內散步（輔助犬除外）；裝在籠子、寵物推車或抱著可以入園，但不能進建築物。": "Pets can't be walked in the park (assistance dogs excepted); they can come in if they're in a cage or pet stroller or carried, but not into buildings.",
+        "弘前公園沒有停車場。": "Hirosaki Park has no car park."
+      },
+      "winter_tips": {
+        "會場的雪結冰非常滑，要穿不易滑的鞋子，注意腳下。": "Snow at the venue freezes and gets very slippery; wear non-slip shoes and watch your step.",
+        "雪燈籠、雪像等作品會依積雪狀況變更或取消。": "Snow lanterns, snow sculptures and other works may be changed or cancelled depending on the snow."
+      },
+      "unverified": {
+        "弘前站到弘前公園的弘南巴士循環巴士車資與班次，官方頁面沒寫。": "The official page doesn't give fares or frequency for the Konan Bus loop bus from Hirosaki Station to Hirosaki Park.",
+        "2027 年大雪像的題材還沒公布。": "The subject of the 2027 large snow sculpture hasn't been announced.",
+        "官方沒有寫「入場免費」字樣；免費是依弘前公園收費區冬季免費入園的規定。": "The organiser doesn't actually say \"free entry\"; it's free because the paid areas of Hirosaki Park are free to enter in winter.",
+        "2 月會期的新幹線與奧羽本線時刻、價格（2027/1/8 以外的日期可能不同）。": "Shinkansen and Ou Main Line times and prices for the February festival dates (dates other than January 8, 2027 may differ).",
+        "英文名稱沒有找到官方英文版的寫法，用的是意譯。": "No official English name was found; the English name used here is a translation."
+      },
+      "conflicts": {},
+      "upcoming": {
+        "第 51 屆弘前城雪燈籠祭開幕（10:00 開幕式）": "The 51st Hirosaki Castle Snow Lantern Festival opens (opening ceremony at 10:00)",
+        "大館能代機場到弘前的機場接駁車開始行駛": "The airport shuttle from Odate-Noshiro Airport to Hirosaki starts running",
+        "雪燈籠祭最後一天（到 20:00）": "Last day of the Snow Lantern Festival (until 20:00)",
+        "冬日櫻花點燈結束": "Last day of the winter cherry blossom light-up"
+      }
+    },
+    "橫手雪祭「雪屋」": {
+      "name": "Yokote Snow Festival (Kamakura)",
+      "season": "Held on Friday, February 12 and Saturday, February 13, 2027 (Reiwa 9). As a trial until 2029, it's moved to the second Friday and Saturday of February; in 2028 that's Friday, February 11 and Saturday, February 12.",
+      "hours": {
+        "2/12～2/13": {
+          "period": "Feb 12 to Feb 13"
+        }
+      },
+      "closed_days": "It's on for 2 days only.",
+      "fees": {
+        "所有人": {
+          "who": "Everyone",
+          "price_text": "Not stated by the official site",
+          "note": "Kamakura is a traditional Koshogatsu (Little New Year) event honouring the water god: children invite people into the snow huts for amazake, and originally visitors made an offering to the water god enshrined inside, praying for safety."
+        }
+      },
+      "reservation": "The official site doesn't say whether you need to book.",
+      "venues": "In front of the main Yokote City Hall building, Yokote Park, Futaba-cho, and other spots around the city.",
+      "highlights": {
+        "かまくら": {
+          "name": "Kamakura snow huts",
+          "what": "A Koshogatsu (Little New Year) tradition honouring the water god, about 450 years old. During the festival there are about 60 snow huts around the city; children inside say \"haitte tanse\" (please come in) and \"ogande tanse\" (please pray to the water god) and offer you amaeko (amazake, a sweet rice drink). The water god is enshrined inside, and people pray for a safe home, good business and a good harvest.",
+          "hours": "18:00–21:00"
+        },
+        "かまくらの作り方": {
+          "name": "How a kamakura is built",
+          "what": "Mark out a circle about 3.5 m across, pile snow about 3 m high and pack it down, cut an entrance 1.3 m high and 0.7 m wide at the front, hollow out the inside leaving walls 50 cm thick, and finally make an altar at the front."
+        }
+      },
+      "access": {
+        "東京": {
+          "from": "Tokyo",
+          "steps": "From Tokyo Station take the Akita Shinkansen Komachi to Omagari, then change to the JR Ou Main Line to Yokote; from Yokote Station, head to each venue.",
+          "fare_note": "Tokyo to Yokote ¥17,790 (the adult reference price shown on JR East's eki-net: fare plus Shinkansen reserved-seat express ticket, for Komachi 15 on January 8, 2027 changing to the Ou Main Line).",
+          "mins": "About 3 hr 45 min to 4 hours",
+          "last_back": "Times for January 8, 2027: 19:04 from Yokote Station (Ou Main Line to Omagari, changing to Komachi 44), arriving in Tokyo at 23:04. Check times for the February festival dates before you go."
+        },
+        "橫手站": {
+          "from": "Yokote Station",
+          "steps": "A taxi to the Kamakura-kan is about ¥710 (reference fare); local buses in the city are run by Ugo Kotsu, so ask Ugo Kotsu for times and fares.",
+          "fare_note": "Reference taxi fare to the Kamakura-kan."
+        }
+      },
+      "passes": {
+        "JR 東日本鐵路周遊券": {
+          "name": "JR EAST PASS",
+          "price_text": "5 consecutive days: adults (12 and over) ¥35,000, children (6 to 11) ¥17,500; 10 consecutive days: ¥50,000 / ¥25,000",
+          "who": "Travellers with a non-Japanese passport (Japanese nationals can't use it); this pass doesn't require \"Temporary Visitor\" status. The person using it must show their own valid original passport when buying.",
+          "covers": "All JR East lines (including ordinary-car reserved seats on the Tohoku and Akita Shinkansen), plus Aoimori Railway, IGR Iwate Galaxy Railway and others; not the Tokaido Shinkansen. Green Cars and GranClass cost extra.",
+          "where": "JR East's online booking system (JR-EAST Train Reservation), travel agencies outside Japan, and station ticket offices in Japan"
+        }
+      },
+      "rules": {},
+      "winter_tips": {
+        "活動在 2 月中旬晚上 18:00～21:00 的戶外舉行。": "The event is held outdoors in mid-February, in the evening from 18:00 to 21:00."
+      },
+      "unverified": {
+        "參觀雪屋要不要錢、雪屋內的甜酒要不要付費，官方沒寫。": "The official site doesn't say whether visiting the snow huts or the amazake inside costs anything.",
+        "要不要預約、是否有雪屋內用餐等付費體驗，官方沒寫。": "The official site doesn't say whether you need to book, or whether there are paid experiences such as eating inside a snow hut.",
+        "橫手站走到各會場要多久、有沒有祭典接駁巴士，官方沒寫；市內路線巴士（羽後交通）的時刻與車資官方頁面沒列。": "The official site doesn't say how long the walk from Yokote Station to each venue is or whether there's a festival shuttle bus; the official pages don't list times or fares for Ugo Kotsu's local buses.",
+        "2027 年各會場的雪屋數量、迷你雪屋與點燈內容還沒公布。": "The number of snow huts at each venue, the mini snow huts and the lighting for 2027 haven't been announced.",
+        "2 月會期的新幹線與奧羽本線時刻、價格（2027/1/8 以外的日期可能不同）。": "Shinkansen and Ou Main Line times and prices for the February festival dates (dates other than January 8, 2027 may differ).",
+        "英文名稱沒有找到官方英文版的寫法，用的是意譯。": "No official English name was found; the English name used here is a translation."
+      },
+      "conflicts": {},
+      "upcoming": {
+        "橫手雪屋第一天": "First day of Yokote Kamakura",
+        "橫手雪屋最後一天": "Last day of Yokote Kamakura"
+      }
+    }
+  },
+  "unverified": {},
+  "conflicts": {},
+  "bits": {
+    "持非日本國籍護照的旅客（日本籍不能用）": "it's for travellers with a non-Japanese passport (Japanese nationals can't use it)"
+  }
+}

@@ -1,0 +1,671 @@
+{
+ "_of": "1ab85fd4",
+ "zh_json": "tohoku-decks.json",
+ "region": "東北",
+ "places": {
+  "青森": "Aomori",
+  "秋田": "Akita",
+  "會津若松": "Aizu-Wakamatsu",
+  "弘前": "Hirosaki",
+  "八戶": "Hachinohe",
+  "盛岡": "Morioka",
+  "福島": "Fukushima",
+  "郡山": "Koriyama",
+  "花卷": "Hanamaki",
+  "五所川原": "Goshogawara"
+ },
+ "cells": {
+  "6:30～8:00（只開放看元旦日出）": "6:30–8:00 (open only for the New Year's Day sunrise)",
+  "8:00～16:30（11:30～12:30 爆破作業不能進場）": "8:00–16:30 (no entry 11:30–12:30 during blasting)",
+  "冬季休館": "Closed for winter",
+  "園內隨時可以散步；りんごの家等設施 9:00～17:00": "Park open any time; buildings such as Ringo no Ie 9:00–17:00",
+  "官網沒寫展望デッキ的時間（航廈 6:00～22:00）": "Deck hours not stated (terminal 6:00–22:00)",
+  "官網沒寫送迎デッキ的時間（航廈冬季 6:30～22:00）": "Deck hours not stated (terminal in winter 6:30–22:00)",
+  "要消費（麵類 650 円起）": "Order required (noodles from ¥650)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For viewpoints in buildings, parks and airports, official sites often give only the opening hours and say neither that they charge nor that they're free; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "青函連絡船紀念船八甲田丸：官網（aomori-hakkoudamaru.com）11/19 查時回 403 連不上，煙突展望台的開放期間沒辦法從官網確認，先不放": "Hakkodamaru, the Seikan ferry memorial ship: its official site (aomori-hakkoudamaru.com) returned a 403 error when checked on Nov 19, so the opening season of the funnel observation deck couldn't be confirmed; left out for now",
+  "弘前城天守：本丸付費區 11/24～3/31 天守休館（本丸改成免費入園），天守內部是曳屋資料展示，官網沒寫展望，不收": "Hirosaki Castle keep: in the paid main-enclosure area, the keep is closed Nov 24 to Mar 31 (the main enclosure becomes free to enter). Inside the keep is an exhibition about the keep being moved, and the official site doesn't mention a view, so it isn't included",
+  "岩木山（津軽岩木スカイライン、9 合目纜椅）：2026 年營業期間 4/23～11/8，現在已經冬季關閉": "Mt. Iwaki (the Tsugaru Iwaki Skyline and the chairlift at the 9th station): the 2026 season was Apr 23 to Nov 8, and it's now closed for winter",
+  "鮫角燈塔（八戶）：只在 5 月到 10 月的週末與假日開放登塔，現在不開": "Samekado lighthouse (鮫角灯台, Hachinohe): you can only climb it on weekends and holidays from May to October, so it isn't open now",
+  "ASPAM 14 樓夜空のMUSIC BAR うみとひかり：官網營業時間表只寫「詳見 SNS」，沒寫時間與價格，先不放；10 樓みちのく料理 西むら是正式餐廳，不收": "ASPAM's 14th-floor music bar (夜空のMUSIC BAR うみとひかり): the official hours table only says to see social media, with no hours or prices, so it's left out for now. The 10th-floor Michinoku cuisine restaurant Nishimura is a full restaurant, so it isn't included",
+  "Corasse 福島 12 樓展望餐廳 Ki-ichigo：是和食餐廳（松花堂便當、晚餐套餐），同層有免費的展望 Lounge，不另外收": "Corasse Fukushima's 12th-floor viewing restaurant Ki-ichigo: a Japanese restaurant (shokado bento boxes, dinner courses); the free viewing lounge on the same floor is listed, so the restaurant isn't listed separately",
+  "信夫山（福島）：福島市資料只有烏ヶ崎展望デッキ的整修報告，沒找到官方的開放時間與交通介紹，先不放": "Mt. Shinobu (信夫山, Fukushima): Fukushima City only has a report on renovating the Karasugasaki observation deck; no official opening hours or access information was found, so it's left out for now",
+  "寒風山（男鹿）：旅遊書寫從 JR 羽立站搭計程車約 30 分，沒有大眾運輸可到，不收": "Mt. Kanpu (寒風山, Oga): guidebooks say it's about 30 min by taxi from JR Hadachi Station, with no public transport, so it isn't included",
+  "十和田湖瞰湖台、發荷峠、御鼻部山展望台：旅遊書寫的都是開車去，瞰湖台的道路 11/25～4/25 冬季封閉，不收": "Lake Towada's Kankodai viewpoint, Hakka Pass and Mt. Ohanabe observatory: guidebooks all describe driving there, and the road to Kankodai is closed for winter Nov 25 to Apr 25, so they aren't included",
+  "岩山展望台（盛岡）：查到的介紹都寫從盛岡站開車約 20 分，沒找到官方的大眾運輸資訊，不收": "Iwayama observatory (岩山, Morioka): every description found says it's about 20 min by car from Morioka Station, and no official public transport information was found, so it isn't included"
+ },
+ "decks": {
+  "hakkoda": {
+   "_of": "6bcf1c7a",
+   "name": "Hakkoda Ropeway, Sancho Koen Station (八甲田ロープウェー 山頂公園駅)",
+   "short": "Hakkoda Ropeway",
+   "area": "Hakkoda",
+   "near": "Hakkoda Ropeway Ekimae (八甲田ロープウェー駅前) stop on the JR bus",
+   "desc": "The summit station, Sancho Koen Station, has an observation room inside and a wooden viewing deck outside. On clear days you can see Mt. Iwaki and the Tsugaru and Shimokita peninsulas, and at the very least central Aomori. In winter there's rime ice on the Hakkoda mountains; the ropeway runs all year, but the summit walking trails are currently closed by snow. It stops when the wind is 25 m/s or more or in bad weather.",
+   "floor": "Observation room inside Sancho Koen Station and an outdoor wooden viewing deck; the official site doesn't give the altitude",
+   "hours": "9:00–15:40",
+   "last": "First car up 9:00, last car up 15:40 (mid-November to February); from March to early November the last car is at 16:20. Every 15 to 20 min, about 10 min each way",
+   "closed": "No regular closing day stated. It stops every year in early November for maintenance. Stops in strong wind and bad weather",
+   "price_detail": "Foot station to Sancho Koen Station: adults (junior high and older) ¥2,500 return, ¥1,550 one way; children (elementary school) ¥700 return, ¥450 one way; under school age free (fares from Aug 1, 2026). No pets",
+   "book": "No booking needed",
+   "station": "From JR Aomori Station take the JR bus to Hakkoda Ropeway Ekimae (八甲田ロープウェー駅前), about 80 min in winter, ¥1,290 one way (in winter part of the road is closed and the bus only runs between Aomori and Sukayu Onsen; the ropeway station is on the way). From the foot station the ropeway takes about 10 min to Sancho Koen Station",
+   "_zh": {
+    "name": "八甲田纜車 山頂公園站（八甲田ロープウェー 山頂公園駅）",
+    "short": "八甲田纜車",
+    "area": "八甲田",
+    "near": "JR 巴士「八甲田ロープウェー駅前」下車",
+    "desc": "山頂公園站內有展望室，外面有眺望木棧台。天氣好時看得到岩木山、津軽半島和下北半島，至少也看得到青森市區。冬天八甲田山上有樹冰，纜車一年四季都開；現在山頂遊步道因積雪不能走。風速 25 m/s 以上或天候不好會停駛。",
+    "floor": "山頂公園站內展望室與眺望木棧台，官網沒寫標高",
+    "hours": "9:00～15:40",
+    "last": "首班 9:00、上行末班 15:40（11 月中旬到 2 月）；3 月到 11 月上旬末班 16:20。15～20 分一班，單程約 10 分",
+    "closed": "官網沒寫定休日；每年 11 月上旬停駛做機械整備；強風、天候不好停駛",
+    "price_detail": "山麓站到山頂公園站：大人（國中以上）往返 2,500 円、單程 1,550 円；小孩（小學生）往返 700 円、單程 450 円；未上小學免費（2026/8/1 起的票價）。不能帶寵物上車",
+    "book": "不用預約",
+    "station": "JR 青森站搭 JR 巴士到「八甲田ロープウェー駅前」，冬季約 80 分、單程 1,290 円（冬季道路部分封閉，巴士只開青森到酸湯溫泉這段，纜車站在途中）。山麓站搭纜車約 10 分到山頂公園站"
+   }
+  },
+  "aspam": {
+   "_of": "1f916fe9",
+   "name": "ASPAM 13th-floor observation deck (青森県観光物産館アスパム)",
+   "short": "ASPAM",
+   "area": "Aomori port",
+   "near": "About 8 min walk from the east exit of JR Aomori Station",
+   "desc": "A triangular tourism and local products building by Aomori port. The 13th-floor observation deck, 51 m above the ground, gives a 360-degree view of central Aomori, the Shimokita, Tsugaru and Natsudomari peninsulas, Mutsu Bay and the Hakkoda mountains, plus the Aomori Bay Bridge and the Hakkodamaru ship, with different views by day and by night. In good conditions you can see Hokkaido.",
+   "floor": "13th floor (51 m above the ground)",
+   "hours": "9:00–18:00",
+   "last": "Not stated",
+   "closed": "The whole building is closed Dec 31 and Jan 14 to Jan 15 (equipment maintenance); these hours are for the period Nov 1, 2026 to Mar 31, 2027",
+   "price_detail": "Observation deck only (ticket C): adults (19 and over) ¥500, ages 6 to 18 ¥200. 360-degree 3D theatre plus observation deck (ticket A): adults ¥900, ages 6 to 18 ¥400. Preschool children free; 10% off for groups of 10 or more",
+   "book": "No booking needed",
+   "station": "About 8 min walk from the east exit of JR Aomori Station; from Shin-Aomori Station it's one stop, about 6 min, on the JR Ou Line to Aomori Station",
+   "_zh": {
+    "name": "ASPAM 13 樓展望台（青森県観光物産館アスパム 13階展望台）",
+    "short": "ASPAM",
+    "area": "青森港",
+    "near": "JR 青森站東口走約 8 分",
+    "desc": "青森港邊三角形的觀光物產館，13 樓展望台在地上 51 公尺，360 度看得到青森市區、下北、津軽、夏泊三個半島和陸奧灣、八甲田山群，還有青森 Bay Bridge 和八甲田丸，白天晚上景色不同。天氣條件好時可以看到北海道。",
+    "floor": "13 樓（地上 51 公尺）",
+    "hours": "9:00～18:00",
+    "last": "官網沒寫最後入場時間",
+    "closed": "12/31 與 1/14～1/15（設備檢修）全館休館；時間是 2026/11/1～2027/3/31 這一期的",
+    "price_detail": "只上展望台（C 券）：大人（19 歲以上）500 円、6～18 歲 200 円；360° 3D 影像劇場＋展望台套票（A 券）大人 900 円、6～18 歲 400 円。未上學的孩子免費，10 人以上團體 9 折",
+    "book": "不用預約",
+    "station": "JR 青森站東口走約 8 分；從新青森站搭 JR 奧羽本線 1 站約 6 分到青森站"
+   }
+  },
+  "osumi": {
+   "_of": "5d8a5147",
+   "name": "Osumi-yagura turret of Kubota Castle, Senshu Park (久保田城 御隅櫓)",
+   "short": "Osumi-yagura turret",
+   "area": "Senshu Park",
+   "near": "About 15 min walk from the west exit of JR Akita Station",
+   "desc": "A corner turret rebuilt at the north-west corner of Kubota Castle's main enclosure for Akita City's 100th anniversary; it was originally a lookout and weapons store. The observation deck looks over central Akita, and inside there are exhibits about the Satake clan.",
+   "floor": "Observation deck on the turret's top floor; the official site doesn't give its height",
+   "hours": "9:00–16:30",
+   "last": "Not stated",
+   "closed": "Closed for winter Dec 1 to Mar 31",
+   "price_detail": "General ¥150 (groups of 20 or more ¥120), high school students and younger free",
+   "book": "No booking needed",
+   "station": "About 15 min walk from the west exit of JR Akita Station; it's at the north-west corner of the main enclosure in Senshu Park (the Kubota Castle site)",
+   "_zh": {
+    "name": "久保田城御隅櫓（千秋公園）",
+    "short": "御隅櫓",
+    "area": "千秋公園",
+    "near": "JR 秋田站西口走約 15 分",
+    "desc": "秋田市制 100 週年時在久保田城本丸西北角復原的角櫓，原本是瞭望和放武器的地方。從展望台可以一覽秋田市區，館內有佐竹氏相關的展示。",
+    "floor": "櫓的最上層展望台，官網沒寫高度",
+    "hours": "9:00～16:30",
+    "last": "官網沒寫最後入場時間",
+    "closed": "12/1～3/31 冬季休館",
+    "price_detail": "一般 150 円（20 人以上團體 120 円），高中生以下免費",
+    "book": "不用預約",
+    "station": "JR 秋田站西口走約 15 分，在千秋公園（久保田城跡）本丸西北角"
+   }
+  },
+  "tsurugajo": {
+   "_of": "92688d8b",
+   "name": "Tsurugajo Castle keep, Aizu (鶴ヶ城 天守閣)",
+   "short": "Tsurugajo Castle",
+   "area": "Otemachi",
+   "near": "City loop bus from JR Aizu-Wakamatsu Station",
+   "desc": "Aizu's famous castle, first built about 630 years ago, held out against fierce attacks in the Boshin War. Today's keep is a rebuilt five-storey tower with the red roof tiles typical of snow country. Levels 1 to 4 are a museum, and the top (5th) level is an observation floor where you look out from the keep; you can also use your phone to overlay Edo-period scenery on today's view.",
+   "floor": "Observation floor on the 5th level of the keep",
+   "hours": "8:30–17:00",
+   "last": "16:30",
+   "closed": "Open every day",
+   "price_detail": "Keep museum: adults ¥410, children (elementary and junior high) ¥150. Joint ticket with the Rinkaku teahouse: adults ¥520; joint ticket for the keep, Rinkaku and the Oyakuen garden: adults ¥730. The ticket office only takes cash in yen; the official site sells online tickets you can pay for by card",
+   "book": "No booking needed; online tickets available",
+   "station": "From JR Aizu-Wakamatsu Station the city loop buses Haikara-san (ハイカラさん) and Akabe (あかべぇ) go there (the official site doesn't say which stop or how long; check the Aizu Bus timetable before you go). Aizu Bus highway services from Sendai and Koriyama also stop at Tsurugajo / Godochosha (鶴ヶ城・合同庁舎)",
+   "_zh": {
+    "name": "鶴之城天守閣（鶴ヶ城 天守閣）",
+    "short": "鶴之城",
+    "area": "追手町",
+    "near": "JR 會津若松站搭市區周遊巴士",
+    "desc": "約 630 年前築城的會津名城，戊辰戰爭時撐過激烈攻擊。現在的天守是重建的層塔型五層天守，屋頂是雪國特有的紅瓦。1～4 層是博物館展示，最上面第 5 層是展望層，可以看天守外的景色，還能用手機把江戶時代的風景疊在現在的景色上對照。",
+    "floor": "天守第 5 層展望層",
+    "hours": "8:30～17:00",
+    "last": "16:30",
+    "closed": "無休",
+    "price_detail": "天守閣博物館 大人 410 円、小孩（中小學生）150 円；和茶室麟閣共通券大人 520 円，天守閣＋麟閣＋御藥園三設施共通券大人 730 円。售票處只收現金日圓，官網有可以刷卡的網路票",
+    "book": "不用預約，有網路票",
+    "station": "JR 會津若松站搭市區周遊巴士「ハイカラさん」「あかべぇ」可到（官網沒寫在哪站下、要坐多久，出發前看會津巴士時刻）；仙台、郡山出發的會津巴士高速線也停「鶴ヶ城・合同庁舎」"
+   }
+  },
+  "ringopark": {
+   "_of": "2c6d49ce",
+   "name": "Suribachiyama in Hirosaki Apple Park (弘前市りんご公園 すり鉢山)",
+   "short": "Hirosaki Apple Park",
+   "area": "Shimizu-Tomita",
+   "near": "Ringo Koen (りんご公園) or Tokiwazaka Iriguchi (常盤坂入口) stop on the Konan bus",
+   "desc": "An artificial hill 83 m above sea level, built in the Edo period as a backstop for musket and cannon practice, with a pavilion on top and another at its western foot. You see the whole of Apple Park and about 1,500 hectares of apple orchards around it, with Mt. Iwaki to the west, Kudoji temple to the south, the Shirakami mountains to the south-west, the Tsugaru mountains and Mt. Bonju to the north, and the Hakkoda range to the east.",
+   "floor": "Top of Suribachiyama (83 m above sea level)",
+   "hours": "Park open any time; buildings such as Ringo no Ie 9:00–17:00",
+   "closed": "Open all year",
+   "station": "From stop 7 at Hirosaki bus terminal (also via stop 6 at the central exit of JR Hirosaki Station) take the Konan bus for Nishimeya Village Office / Soma, about 20 min, get off at Tokiwazaka Iriguchi (常盤坂入口) and walk about 7 min; buses for Soma between 8:00 and 16:00 also stop at Ringo Koen (りんご公園). Fare ¥300",
+   "cond": "Free entry, open all year",
+   "_zh": {
+    "name": "弘前市蘋果公園 すり鉢山（弘前市りんご公園 すり鉢山）",
+    "short": "蘋果公園",
+    "area": "清水富田",
+    "near": "弘南巴士「りんご公園」或「常盤坂入口」下車",
+    "desc": "江戶時代當鐵砲、大砲練習靶子堆的人造小山，標高 83 公尺，頂上和西側山腳各有一座涼亭。看得到整個蘋果公園和附近約 1,500 公頃的蘋果園，西邊是岩木山，南邊久渡寺、西南白神山地、北邊津軽山地與梵珠山、東邊八甲田連峰。",
+    "floor": "すり鉢山山頂（標高 83 公尺）",
+    "hours": "園內隨時可以散步；りんごの家等設施 9:00～17:00",
+    "closed": "年中無休",
+    "station": "弘前巴士總站 7 號乘車處（經 JR 弘前站中央口 6 號乘車處）搭往西目屋村役場／相馬的弘南巴士約 20 分，「常盤坂入口」下車走約 7 分；8 點到 16 點這幾班往相馬的車會停「りんご公園」。車資 300 円",
+    "cond": "入園免費、年中無休"
+   }
+  },
+  "grettower": {
+   "_of": "c7ad6d52",
+   "name": "Gret Tower Minato in Tatehana Park (グレットタワーみなと)",
+   "short": "Gret Tower",
+   "area": "Minatomachi",
+   "near": "About 10 min walk from Mutsu-Minato Station (JR Hachinohe Line)",
+   "desc": "A park observation tower on high ground at the mouth of the Niida River; the name comes from a word meaning everything in the local Nanbu dialect. From the observation room you see Hachinohe's sea and townscape, and on clear days the Hakkoda range. The park also has Minacchi (みなっ知), which covers the Great East Japan Earthquake and the history of the Minato area, and it's one of Hachinohe's cherry blossom spots.",
+   "floor": "Observation room floor 20 m up (47 m above sea level); the tower is 24.2 m tall",
+   "hours": "9:00–19:00",
+   "closed": "Closed Mondays (the next day if Monday is a holiday); closed Dec 29 to Jan 3",
+   "station": "About 10 min walk from Mutsu-Minato Station on the JR Hachinohe Line; or take a Hachinohe city bus to Minato Honcho (湊本町) and walk about 10 min. From the car park below the park it's up steps",
+   "cond": "The tower is free; it's lit from sunset to 22:00",
+   "_zh": {
+    "name": "館鼻公園 Gret Tower 港（グレットタワーみなと）",
+    "short": "Gret Tower",
+    "area": "湊町",
+    "near": "JR 八戶線陸奧湊站走約 10 分",
+    "desc": "新井田川河口高台上的公園展望塔，名字取自南部腔「全部」的意思，展望室看得到八戶的海和街景，天氣好時看得到八甲田連峰。公園裡還有介紹東日本大震災與湊地區歷史的「みなっ知」，也是八戶的賞櫻名所。",
+    "floor": "展望室樓板高 20 公尺（標高 47 公尺），塔高 24.2 公尺",
+    "hours": "9:00～19:00",
+    "closed": "每週一休（遇假日改隔天休）；12/29～1/3 休",
+    "station": "JR 八戶線陸奧湊站走約 10 分；或八戶市營巴士「湊本町」下車走約 10 分。公園下停車場上去要走階梯",
+    "cond": "展望塔免費；塔的燈光日落到 22:00"
+   }
+  },
+  "marient": {
+   "_of": "338c786b",
+   "name": "Marient, Hachinohe Fisheries Science Museum, 5th-floor viewing hall (マリエント 5階展望ホール)",
+   "short": "Marient",
+   "area": "Samemachi",
+   "near": "About 16 min walk from Same Station (JR Hachinohe Line)",
+   "desc": "A fisheries science museum by the harbour. The 5th-floor viewing hall looks over the sea side of the building, with Kabushima island, Port Island and Hachinohe port outside the windows. Inside there's a big tank of fish from the waters off Hachinohe and a touch pool.",
+   "floor": "5th-floor viewing hall",
+   "hours": "9:00–17:00",
+   "closed": "Open all year (some temporary closing days)",
+   "station": "About 16 min walk from Same Station on the JR Hachinohe Line; or take the Tanesashi Coast sightseeing bus Umineko-go (うみねこ号) to Suisan Kagakukan-mae (水産科学館前), or a Hachinohe city bus to Misakicho (岬町)",
+   "cond": "The 5th-floor viewing hall is normally open free as a rest area where you can eat (it's sometimes booked out); the museum's exhibits charge separately, general ¥300",
+   "_zh": {
+    "name": "八戶市水產科學館 Marient 5 樓展望廳（マリエント 5階展望ホール）",
+    "short": "Marient",
+    "area": "鮫町",
+    "near": "JR 八戶線鮫站走約 16 分",
+    "desc": "港邊的水產科學館，5 樓展望廳可以一覽館的海側，窗外看得到蕪島、Port Island 和八戶港。館內有八戶近海魚大水槽與觸摸池。",
+    "floor": "5 樓展望廳",
+    "hours": "9:00～17:00",
+    "closed": "年中無休（有臨時休館日）",
+    "station": "JR 八戶線鮫站走約 16 分；或種差海岸遊覽巴士「うみねこ号」在「水産科学館前」下車、八戶市營巴士在「岬町」下車",
+    "cond": "5 樓展望廳平常當成可以吃東西的休息區免費開放（有時會被包場）；館內展示另外收費，一般 300 円"
+   }
+  },
+  "hachinohecanyon": {
+   "_of": "7df46486",
+   "name": "Hachinohe Canyon mine observatory (八戸キャニオン)",
+   "short": "Hachinohe Canyon",
+   "area": "Matsudate",
+   "near": "About 10 min walk from the Mikozawa (神子沢) stop on the Nanbu bus",
+   "desc": "Officially the Hachinohe limestone mine: an open-pit limestone mine dug below sea level, its deepest point at minus 170 m, nicknamed the place in Japan farthest from the sky. The pit measures 1,000 m east to west and 1,800 m north to south. You can't go into the pit; you take in its scale from the mine observatory.",
+   "floor": "Mine observatory",
+   "hours": "8:00–16:30 (no entry 11:30–12:30 during blasting)",
+   "closed": "The observatory can't be visited Aug 13 to Aug 16 and Dec 29 to Jan 3",
+   "station": "From Hachinohe Chushingai bus terminal take a Nanbu bus toward the city hospital via Hashikami and Matsudate, get off at Mikozawa (神子沢) and walk about 10 min",
+   "cond": "You can go up to the observatory during visiting hours; the official site doesn't mention a charge. There are no toilets",
+   "_zh": {
+    "name": "八戶峽谷 礦山展望台（八戸キャニオン）",
+    "short": "八戶峽谷",
+    "area": "松館",
+    "near": "南部巴士「神子沢」下車走約 10 分",
+    "desc": "正式名稱是八戶石灰礦山，是海面以下開採的露天石灰石礦山，最深處海拔負 170 公尺，被叫做「日本離天空最遠的地方」，採掘場東西 1,000 公尺、南北 1,800 公尺。不能進採掘場，從礦山展望台看整個規模。",
+    "floor": "礦山展望台",
+    "hours": "8:00～16:30（11:30～12:30 爆破作業不能進場）",
+    "closed": "8/13～8/16 與 12/29～1/3 不能進到展望台",
+    "station": "八戶中心街巴士總站搭南部巴士往市民病院經由階上、松館方向，「神子沢」下車走約 10 分",
+    "cond": "參觀時間內可以上展望台，官網沒寫收費；沒有廁所"
+   }
+  },
+  "ashigezaki": {
+   "_of": "45f4a6a4",
+   "name": "Ashigezaki observatory (葦毛崎展望台)",
+   "short": "Ashigezaki",
+   "area": "Samemachi",
+   "near": "About 40 min walk from Same Station (JR Hachinohe Line)",
+   "desc": "An observatory on the cape in front of the Samekado lighthouse. At the end of the Pacific War it was a Japanese military facility; it's now open to the public, looking out over the Pacific. It's the starting point of the Tanesashi Coast walking trail, and there's a shop at the foot.",
+   "floor": "Observatory on the cape",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "About 40 min walk from Same Station on the JR Hachinohe Line; or take the Tanesashi Coast sightseeing bus Umineko-go (うみねこ号) to Ashigezaki Tenbodai-mae (葦毛崎展望台前) (the official page doesn't say whether it runs in winter)",
+   "cond": "An observatory open to the public; the official site gives neither hours nor prices",
+   "_zh": {
+    "name": "葦毛崎展望台",
+    "short": "葦毛崎",
+    "area": "鮫町",
+    "near": "JR 八戶線鮫站走約 40 分",
+    "desc": "鮫角燈塔前岬角上的展望台，太平洋戰爭末期是舊日本軍的軍事設施，現在一般開放，可以眺望太平洋。是種差海岸遊步道的起點，山腳下有賣店。",
+    "floor": "岬角上的展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 八戶線鮫站走約 40 分；或搭種差海岸遊覽巴士「うみねこ号」在「葦毛崎展望台前」下車（官網這頁沒寫冬天有沒有開）",
+    "cond": "一般開放的展望台，官網沒寫時間與收費"
+   }
+  },
+  "selion": {
+   "_of": "31ecfe7f",
+   "name": "Port Tower Selion observatory (道の駅あきた港 ポートタワー・セリオン)",
+   "short": "Selion",
+   "area": "Tsuchizaki port",
+   "near": "Selion (セリオン) bus stop, the end of the line",
+   "desc": "A 143 m port tower whose observatory, 100 m above the ground, gives a 360-degree view of central Akita and the Sea of Japan; on clear days there are sunsets, and you can see Mt. Taihei and as far as Mt. Chokai. At night you see Akita's city lights, and the tower is lit 16:30–24:00. There's a café at 94 m.",
+   "floor": "100 m above the ground (the tower is 143 m tall)",
+   "hours": "9:00–21:00",
+   "last": "20:50",
+   "closed": "No closing days stated; closes early in strong wind",
+   "station": "From stop 4 at the Akita Station bus terminal take the Selion line bus (JR Akita Station west exit to Selion), about 25 min, ¥550; or walk about 25 min from JR Tsuchizaki Station",
+   "cond": "The observatory is free; it closes early in strong wind",
+   "_zh": {
+    "name": "港塔 Selion 展望台（道の駅あきた港 ポートタワー・セリオン）",
+    "short": "Selion",
+    "area": "土崎港",
+    "near": "巴士「セリオン」終點下車",
+    "desc": "全高 143 公尺的港塔，地上 100 公尺的展望台 360 度看得到秋田市區和日本海，天氣好時有夕陽，也看得到太平山，遠到鳥海山。晚上看秋田市區夜景，塔身 16:30～24:00 點燈。94 公尺另有咖啡店。",
+    "floor": "地上 100 公尺（塔高 143 公尺）",
+    "hours": "9:00～21:00",
+    "last": "20:50",
+    "closed": "官網沒寫休日；強風時提早關",
+    "station": "秋田站前巴士總站 4 號乘車處搭セリオン線（JR 秋田站西口～セリオン）約 25 分、550 円；或從 JR 土崎站走約 25 分",
+    "cond": "展望台免費；強風時展望台會提早關"
+   }
+  },
+  "marios": {
+   "_of": "20f56e6b",
+   "name": "Marios 20th-floor observation room (マリオス展望室)",
+   "short": "Marios",
+   "area": "Morioka Station west exit",
+   "near": "3 min walk from the west exit of Morioka Station",
+   "desc": "The Morioka regional exchange center building at the west exit of Morioka Station; the observation room on the top floor looks over Morioka.",
+   "floor": "20th floor (top floor)",
+   "hours": "9:00–18:00",
+   "closed": "The whole building is closed on Jan 1 (on Jan 1, 2027 it opens 6:30–8:00 for the sunrise)",
+   "station": "About 3 min walk from the west exit of JR Morioka Station; from Hanamaki Airport take the limited express bus about 40 min to Morioka Eki Nishiguchi (盛岡駅西口), then walk 1 min",
+   "cond": "The official site doesn't mention a charge; the observation room sometimes hosts art exhibitions and similar displays",
+   "_zh": {
+    "name": "Marios 20 樓展望室（マリオス展望室）",
+    "short": "Marios",
+    "area": "盛岡站西口",
+    "near": "盛岡站西口走 3 分",
+    "desc": "盛岡站西口的盛岡地域交流中心大樓，從最上層的展望室可以一覽盛岡。",
+    "floor": "20 樓（最上層）",
+    "hours": "9:00～18:00",
+    "closed": "1/1 全館休館（2027/1/1 早上 6:30～8:00 開放看日出）",
+    "station": "JR 盛岡站西口走約 3 分；從花卷機場搭特急巴士約 40 分到「盛岡駅西口」，下車走 1 分",
+    "cond": "官網沒寫收費；展望室有時會辦畫展等展示"
+   }
+  },
+  "corasse": {
+   "_of": "56f4bfc0",
+   "name": "Corasse Fukushima 12th-floor viewing lounge (コラッセふくしま 展望ラウンジ)",
+   "short": "Corasse Fukushima",
+   "area": "Fukushima Station west exit",
+   "near": "3 min walk from the west exit of JR Fukushima Station",
+   "desc": "A complex at the west exit of Fukushima Station. The viewing lounge at the south end of the 12th floor, glazed on three sides, looks over central Fukushima, the ridges of the Azuma mountains, the Fukushima basin and the Abukuma River.",
+   "floor": "South end of the 12th floor",
+   "hours": "9:00–21:00",
+   "closed": "New Year hours not stated",
+   "station": "About 3 min walk from the west exit of JR Fukushima Station",
+   "cond": "Open to the public 9:00–21:00; the official site doesn't mention a charge. The same floor also has a Japanese restaurant, Ki-ichigo",
+   "_zh": {
+    "name": "Corasse 福島 12 樓展望 Lounge（コラッセふくしま 展望ラウンジ）",
+    "short": "Corasse 福島",
+    "area": "福島站西口",
+    "near": "JR 福島站西口走 3 分",
+    "desc": "福島站西口的複合大樓，12 樓南端三面玻璃的展望 Lounge，可以一覽福島市區，看得到吾妻連峰的山稜、福島盆地和阿武隈川。",
+    "floor": "12 樓南端",
+    "hours": "9:00～21:00",
+    "closed": "年末年始官網沒寫",
+    "station": "JR 福島站西口走約 3 分",
+    "cond": "一般開放時間 9:00～21:00，官網沒寫收費；同層另有和食餐廳 Ki-ichigo"
+   }
+  },
+  "bigi": {
+   "_of": "52b35c9d",
+   "name": "Koriyama Big-i 22nd-floor observation lobby (郡山市ふれあい科学館 展望ロビー)",
+   "short": "Big-i",
+   "area": "Koriyama Station west exit",
+   "near": "About 1 min walk from the west exit of JR Koriyama Station",
+   "desc": "The lobby of a science museum in a high-rise in front of Koriyama Station, 96 m above the ground. There are zoomable TV telescopes (¥100 for 2 min) and a 40-square-metre N-gauge model railway, and the floor is laid with a satellite photo of Koriyama.",
+   "floor": "22nd floor (96 m above the ground)",
+   "hours": "10:00–20:00",
+   "last": "19:30",
+   "closed": "The whole building is closed Jan 1 and Jan 18 to Jan 22 (the observation lobby too)",
+   "station": "About 1 min walk from the west exit of JR Koriyama Station; the science museum is on floors 20 to 24 of the Big-i building. From Fukushima Airport a direct bus takes about 40 min to Koriyama Station",
+   "cond": "The observation lobby is free; the museum's exhibition area and planetarium charge separately. On Mondays and at the end of the year the exhibition area is closed, but the observation lobby stays open",
+   "_zh": {
+    "name": "郡山 Big-i 22 樓展望大廳（郡山市ふれあい科学館 展望ロビー）",
+    "short": "Big-i",
+    "area": "郡山站西口",
+    "near": "JR 郡山站西口走約 1 分",
+    "desc": "郡山站前高樓裡的科學館大廳，地上 96 公尺。有可以變焦的電視望遠鏡（每次 2 分 100 円），還有 40 平方公尺的 N 規鐵道模型，地板鋪了郡山市的衛星照片。",
+    "floor": "22 樓（地上 96 公尺）",
+    "hours": "10:00～20:00",
+    "last": "19:30",
+    "closed": "全館休館日 1/1、1/18～1/22（展望大廳也關）",
+    "station": "JR 郡山站西口走約 1 分，在 Big-i 大樓 20～24 樓的科學館裡；從福島機場搭直達巴士約 40 分到郡山站",
+    "cond": "展望大廳免費；科學館的展示區、天象儀另外收費。週一和年末是展示區休館，展望大廳照開"
+   }
+  },
+  "iimoriyama": {
+   "_of": "ef9c5679",
+   "name": "Mt. Iimori (飯盛山)",
+   "short": "Mt. Iimori",
+   "area": "Ikkimachi",
+   "near": "5 min walk from the Iimoriyama-shita (飯盛山下) stop on the city loop bus",
+   "desc": "A small hill about 2 km east of central Aizu-Wakamatsu, looking over the old castle town, with the graves of the 19 Byakkotai samurai on top. Behind the Iimori branch shop on the hill there's an observatory looking over Aizu, Tsurugajo Castle included.",
+   "floor": "On the hill (around the Byakkotai graves)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Take the Aizu-Wakamatsu city loop bus Haikara-san (ハイカラさん) or Akabe (あかべぇ) to Iimoriyama-shita (飯盛山下), then walk about 5 min to the foot of the hill",
+   "cond": "You can walk up the stone steps; the moving walkway (Slope Conveyor) costs adults (junior high and older) ¥250, elementary school children ¥150",
+   "_zh": {
+    "name": "飯盛山",
+    "short": "飯盛山",
+    "area": "一箕町",
+    "near": "市區周遊巴士「飯盛山下」下車走 5 分",
+    "desc": "會津若松市區東邊約 2 公里、可以一覽城下町的小山，山上有白虎隊十九士墓。山上的飯盛分店後面有展望台，看得到包含鶴之城在內的會津市區。",
+    "floor": "山上（白虎隊墓所一帶）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "會津若松市區周遊巴士「ハイカラさん」「あかべぇ」在「飯盛山下」下車，走約 5 分到山腳",
+    "cond": "可以走石階上山；搭電動坡道「スロープコンベア」大人（國中以上）250 円、小學生 150 円"
+   }
+  },
+  "aomoriairport": {
+   "_of": "9133d47f",
+   "name": "Aomori Airport observation deck (送迎デッキ)",
+   "short": "Aomori Airport",
+   "area": "Otani",
+   "near": "About 35 min by airport bus from Aomori Station",
+   "desc": "An observation deck in the Aomori Airport terminal. The official site doesn't say which floor it's on or what you can see.",
+   "floor": "Not stated",
+   "hours": "Deck hours not stated (terminal in winter 6:30–22:00)",
+   "closed": "Not stated",
+   "station": "About 35 min by airport bus from in front of JR Aomori Station",
+   "cond": "The terminal has an observation deck; the official site gives neither hours nor prices",
+   "_zh": {
+    "name": "青森機場 送迎デッキ",
+    "short": "青森機場",
+    "area": "大谷",
+    "near": "青森站前搭機場巴士約 35 分",
+    "desc": "青森機場航廈裡的送迎デッキ。官網沒寫在幾樓、看得到什麼。",
+    "floor": "官網沒寫",
+    "hours": "官網沒寫送迎デッキ的時間（航廈冬季 6:30～22:00）",
+    "closed": "官網沒寫",
+    "station": "JR 青森站前搭機場連絡巴士約 35 分",
+    "cond": "航廈內有送迎デッキ，官網沒寫開放時間與收費"
+   }
+  },
+  "akitaairport": {
+   "_of": "3ba26943",
+   "name": "Akita Airport observation deck (展望デッキ)",
+   "short": "Akita Airport",
+   "area": "Yuwa",
+   "near": "About 40 min by airport bus from the west exit of Akita Station",
+   "desc": "The observation deck on the 3rd floor of Akita Airport's domestic terminal. The official site doesn't say what you can see.",
+   "floor": "3rd floor of the domestic terminal",
+   "hours": "Deck hours not stated (terminal 6:00–22:00)",
+   "closed": "Not stated",
+   "station": "About 40 min by airport bus from the west exit of JR Akita Station",
+   "cond": "There's an observation deck on the 3rd floor of the domestic terminal; the official site gives neither hours nor prices",
+   "_zh": {
+    "name": "秋田機場 展望デッキ",
+    "short": "秋田機場",
+    "area": "雄和",
+    "near": "秋田站西口搭機場巴士約 40 分",
+    "desc": "秋田機場國內線航廈 3 樓的展望デッキ。官網沒寫看得到什麼。",
+    "floor": "國內線航廈 3 樓",
+    "hours": "官網沒寫展望デッキ的時間（航廈 6:00～22:00）",
+    "closed": "官網沒寫",
+    "station": "JR 秋田站西口搭機場連絡巴士約 40 分",
+    "cond": "國內線航廈 3 樓有展望デッキ，官網沒寫開放時間與收費"
+   }
+  },
+  "hanamakiairport": {
+   "_of": "0e8523b0",
+   "name": "Iwate Hanamaki Airport 3rd-floor observation deck (送迎デッキ)",
+   "short": "Hanamaki Airport",
+   "area": "Hanamaki",
+   "near": "About 45 min by airport bus from Morioka Station",
+   "desc": "The observation deck on the 3rd floor of the Hanamaki Airport terminal, reached by a ramp. The official site doesn't say what you can see.",
+   "floor": "3rd floor of the terminal",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "About 45 min by airport bus from Morioka Station, ¥1,500; the nearest station, JR Hanamaki-Kuko, is about 4 km from the airport, so you need a bus or taxi from there",
+   "cond": "3rd-floor observation deck; the official site gives neither hours nor prices. No eating, drinking or smoking on the deck; there's a children's play area by the entrance",
+   "_zh": {
+    "name": "岩手花卷機場 3 樓送迎デッキ",
+    "short": "花卷機場",
+    "area": "花卷",
+    "near": "盛岡站搭機場巴士約 45 分",
+    "desc": "花卷機場航廈 3 樓的送迎デッキ，有坡道可以上去。官網沒寫看得到什麼。",
+    "floor": "航廈 3 樓",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "盛岡站搭機場連絡巴士約 45 分、1,500 円；最近的 JR 花卷空港站離機場約 4 公里，要搭巴士或計程車",
+    "cond": "3 樓送迎デッキ，官網沒寫開放時間與收費；デッキ上不能飲食、吸菸，出入口旁有兒童遊戲區"
+   }
+  },
+  "fukushimaairport": {
+   "_of": "6d8dca01",
+   "name": "Fukushima Airport observation deck (展望デッキ)",
+   "short": "Fukushima Airport",
+   "area": "Tamakawa",
+   "near": "About 40 min by airport bus from Koriyama Station",
+   "desc": "The observation deck on the 3rd floor of the domestic terminal, under a large roof, so you can use it on rainy days too.",
+   "floor": "3rd floor of the domestic terminal",
+   "hours": "6:30–19:00",
+   "closed": "Not stated",
+   "station": "About 40 min by airport bus from JR Koriyama Station, adults ¥1,200 one way (departures timed to flights)",
+   "cond": "Free entry",
+   "_zh": {
+    "name": "福島機場 展望デッキ",
+    "short": "福島機場",
+    "area": "玉川村",
+    "near": "郡山站搭機場巴士約 40 分",
+    "desc": "國內線航廈 3 樓的展望デッキ，有大屋頂遮著，下雨天也能用。",
+    "floor": "國內線航廈 3 樓",
+    "hours": "6:30～19:00",
+    "closed": "官網沒寫",
+    "station": "JR 郡山站搭機場巴士約 40 分、大人單程 1,200 円（配合航班時刻發車）",
+    "cond": "入場免費"
+   }
+  },
+  "tachineputa": {
+   "_of": "396d823d",
+   "name": "Tachineputa no Yakata 6th-floor viewing lounge Harunire (立佞武多の館 展望ラウンジ「春楡」)",
+   "short": "Tachineputa no Yakata 6th floor",
+   "area": "Goshogawara Station",
+   "near": "About 5 min walk from JR Goshogawara Station",
+   "desc": "The hall that displays the 23 m tachineputa festival floats. Its top floor is a viewing lounge with about 80 seats where you can eat while looking over Goshogawara, Mt. Iwaki and the Tsugaru Plain.",
+   "floor": "6th floor (top floor)",
+   "hours": "11:00–14:30 (last order 14:00)",
+   "closed": "Closed Wednesdays and Thursdays (may change for holidays or events); the whole building is closed Jan 1",
+   "station": "About 5 min walk from JR Goshogawara Station; about 45 min from Hirosaki on the JR Gono Line; about 45 min by bookable shared taxi from Aomori Airport",
+   "cond": "You eat in the restaurant: shijimi clam ramen ¥1,350, soba or udon from ¥650, apple juice ¥350. The official site doesn't say whether you also need a ticket for the tachineputa exhibition hall (adults ¥800) to go up to the 6th floor; it may be full when groups book it out",
+   "_zh": {
+    "name": "立佞武多之館 6 樓展望 Lounge 春楡（立佞武多の館 展望ラウンジ「春楡」）",
+    "short": "立佞武多之館 6 樓",
+    "area": "五所川原站",
+    "near": "JR 五所川原站走約 5 分",
+    "desc": "展示祭典用高 23 公尺立佞武多的會館，最上層是展望 Lounge，約 80 席，可以一邊吃飯一邊看五所川原市區、岩木山和津軽平原。",
+    "floor": "6 樓（最上層）",
+    "hours": "11:00～14:30（最後點餐 14:00）",
+    "closed": "每週三、四定休（遇節日或活動會變）；1/1 全館休館",
+    "station": "JR 五所川原站走約 5 分；弘前搭 JR 五能線約 45 分；從青森機場搭預約制共乘計程車約 45 分",
+    "cond": "要在店裡用餐；蜆拉麵 1,350 円、蕎麥麵或烏龍麵 650 円起、蘋果汁 350 円。官網沒寫上 6 樓要不要另買立佞武多展示室門票（展示室大人 800 円）；團體包場時可能客滿"
+   }
+  }
+ },
+ "pages": {
+  "/tohoku/observation-decks/": {
+   "_of": "46fb1691",
+   "title": "Tohoku Observation Decks: Hours and Prices for {n} Decks in Aomori, Akita, Iwate and Fukushima (Pick a Date)",
+   "desc": "Observation decks and viewpoints in Aomori, Hirosaki, Hachinohe, Akita, Morioka and Fukushima: opening hours, adult prices and closing days for the Hakkoda Ropeway, ASPAM, Port Tower Selion, Tsurugajo Castle, Koriyama Big-i and more. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Tohoku observation decks: opening hours and prices for all {n}",
+   "intro": [
+    {
+     "text": "{n} places in Aomori, Akita, Iwate and Fukushima where you can go up for a view. In Aomori: the Hakkoda Ropeway, the 13th floor of ASPAM, Aomori Airport and Tachineputa no Yakata in Goshogawara. In Hirosaki: Apple Park. In Hachinohe: Gret Tower, Marient, Hachinohe Canyon and Ashigezaki. In Akita: Selion, the Osumi-yagura turret and Akita Airport. In Morioka and Hanamaki: Marios and Hanamaki Airport. In Fukushima, Koriyama and Aizu: Corasse Fukushima, Big-i, Tsurugajo Castle, Mt. Iimori and Fukushima Airport. Sendai, Matsushima, Yamadera and Zao have {link:/sendai/observation-decks/|their own page}. For airports and outdoor viewpoints, official sites often only say the place exists, without hours or prices, and the table says so as it is.",
+     "alt": "{n} places in Aomori, Akita, Iwate and Fukushima where you can go up for a view. In Aomori: the Hakkoda Ropeway, the 13th floor of ASPAM, Aomori Airport and Tachineputa no Yakata in Goshogawara. In Hirosaki: Apple Park. In Hachinohe: Gret Tower, Marient, Hachinohe Canyon and Ashigezaki. In Akita: Selion, the Osumi-yagura turret and Akita Airport. In Morioka and Hanamaki: Marios and Hanamaki Airport. In Fukushima, Koriyama and Aizu: Corasse Fukushima, Big-i, Tsurugajo Castle, Mt. Iimori and Fukushima Airport. Sendai, Matsushima, Yamadera and Zao aren't on this page. For airports and outdoor viewpoints, official sites often only say the place exists, without hours or prices, and the table says so as it is."
+    }
+   ],
+   "picks": [
+    "<b>Free</b>: {names_free} are stated as free.",
+    "<b>In central Aomori</b>: the 13th floor of ASPAM is ¥500 for adults, about 8 min on foot from the east exit of Aomori Station, with views of Mutsu Bay and the Hakkoda mountains. For rime ice, take the JR bus up to the Hakkoda Ropeway, ¥2,500 return for adults.",
+    "<b>At night</b>: Akita Port's Selion is free and open until 21:00, Koriyama Big-i until 20:00 and Corasse Fukushima until 21:00; Hachinohe's Gret Tower is open until 19:00 in winter and closed Mondays.",
+    "<b>Castles</b>: the top level of Tsurugajo's keep in Aizu is an observation floor, adults ¥410; Akita's Osumi-yagura turret is closed for winter from December to March.",
+    {
+     "dated": [
+      [
+       "2026-11-20",
+       "The Hakkoda Ropeway is suspended Nov 19 to Nov 20 for power outage work"
+      ],
+      [
+       "2027-01-15",
+       "ASPAM in Aomori is closed Dec 31 and Jan 14 to Jan 15"
+      ],
+      [
+       "2027-01-22",
+       "Koriyama Big-i is closed Jan 1 and Jan 18 to Jan 22"
+      ],
+      [
+       "2027-03-31",
+       "Akita's Osumi-yagura turret is closed for winter Dec 1 to Mar 31"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": ". ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are there free observation decks in Tohoku?",
+     "a": "These are stated as free: {names_free}. For Marios in Morioka, the 12th floor of Corasse Fukushima and Mt. Iimori in Aizu, the official sites say neither that they charge nor that they're free.",
+     "alt": "For Marios in Morioka, the 12th floor of Corasse Fukushima and Mt. Iimori in Aizu, the official sites say neither that they charge nor that they're free."
+    },
+    [
+     "Is Port Tower Selion in Akita free?",
+     "The observatory is free and open 9:00–21:00. It's 100 m above the ground, with views of central Akita and the Sea of Japan. From stop 4 in front of Akita Station take the Selion line bus, about 25 min. The observatory closes early in strong wind."
+    ],
+    [
+     "Does the Hakkoda Ropeway run in winter?",
+     "It runs all year. In winter the first car is at 9:00 and the last car up at 15:40; from March to October the last car is at 16:20. Adults ¥2,500 return. It stops when the wind is 25 m/s or more or in bad weather, and the summit trails can't be walked in winter because of the snow."
+    ],
+    [
+     "What are ASPAM's opening hours?",
+     "9:00–18:00, and the 13th-floor observation deck is ¥500 for adults; closed Dec 31 and Jan 14 to Jan 15. About 8 min on foot from the east exit of Aomori Station."
+    ],
+    [
+     "Is Koriyama Big-i's observation lobby open on Mondays?",
+     "Yes. On Mondays the science museum's exhibition area is closed, but the 22nd-floor observation lobby stays open, 10:00–20:00, free. The whole building is closed Jan 1 and Jan 18 to Jan 22."
+    ]
+   ],
+   "related": [
+    [
+     "/sendai/observation-decks/",
+     "🗼 Sendai observation decks",
+     "Sendai, Matsushima, Yamadera, Zao"
+    ],
+    [
+     "/japan-zao-juhyo/",
+     "❄️ Getting to the Zao rime ice",
+     "Ropeway fares, snow cat tours"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Viewpoints whose official sites say they're free"
+    ]
+   ],
+   "_zh": {
+    "lede": "青森、秋田、岩手、福島能上去看景的地方，共 19 處：青森 4 處（八甲田纜車、ASPAM 13 樓、青森機場、五所川原立佞武多之館）、弘前 1 處（蘋果公園）、八戶 4 處（Gret Tower、Marient、八戶峽谷、葦毛崎）、秋田 3 處（Selion、御隅櫓、秋田機場）、盛岡與花卷 2 處、福島郡山會津 5 處（Corasse 福島、Big-i、鶴之城、飯盛山、福島機場）。仙台、松島、山寺、藏王在仙台觀景台那一頁。機場與戶外展望點很多官網只寫有這個地方，沒寫時間或收不收，表上照實寫。",
+    "picks": [
+     "<b>不想花錢</b>：蘋果公園、Gret Tower、Marient、Selion、Big-i、福島機場寫明免費。",
+     "<b>在青森市區</b>：ASPAM 13 樓大人 500 円，青森站東口走約 8 分，看得到陸奧灣和八甲田山；想看樹冰就搭 JR 巴士上八甲田纜車，往返大人 2,500 円。",
+     "<b>晚上去</b>：秋田港 Selion 免費開到 21:00，郡山 Big-i 開到 20:00，Corasse 福島開到 21:00；八戶 Gret Tower 冬天到 19:00，週一休。",
+     "<b>看城</b>：會津鶴之城天守最上層是展望層，大人 410 円；秋田御隅櫓 12～3 月冬季休館。",
+     "<b>這陣子要注意</b>：青森 ASPAM 12/31、1/14～1/15 休館；郡山 Big-i 1/1、1/18～1/22 全館休館；秋田御隅櫓 12/1～3/31 冬季休館。"
+    ],
+    "faq": [
+     [
+      "東北有免費的觀景台嗎？",
+      "寫明免費的有：蘋果公園、Gret Tower、Marient、Selion、Big-i、福島機場。盛岡 Marios、Corasse 福島 12 樓、會津飯盛山沒寫收費也沒寫免費。"
+     ],
+     [
+      "秋田港 Selion 要錢嗎？",
+      "展望台免費，9:00～21:00，地上 100 公尺，看得到秋田市區和日本海。秋田站前 4 號乘車處搭 Selion 線約 25 分。強風時展望台會提早關。"
+     ],
+     [
+      "八甲田纜車冬天有開嗎？",
+      "一年四季都開。冬季 9:00 起、上行末班 15:40，3～10 月到 16:20；往返大人 2,500 円。風速 25 m/s 以上或天候不好會停駛，山頂遊步道冬天因積雪不能走。"
+     ],
+     [
+      "青森 ASPAM 幾點開？",
+      "9:00～18:00，13 樓展望台大人 500 円；12/31、1/14～1/15 休館。青森站東口走約 8 分。"
+     ],
+     [
+      "郡山 Big-i 的展望大廳週一有開嗎？",
+      "有。週一是科學館的展示區休館，22 樓展望大廳照開，10:00～20:00、免費；1/1、1/18～1/22 全館休館。"
+     ]
+    ],
+    "related": [
+     [
+      "/sendai/observation-decks/",
+      "🗼 仙台觀景台",
+      "仙台、松島、山寺、藏王"
+     ],
+     [
+      "/japan-zao-juhyo/",
+      "❄️ 藏王樹冰怎麼去",
+      "纜車票價、雪怪車"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   }
+  }
+ }
+}

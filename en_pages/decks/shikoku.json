@@ -1,0 +1,893 @@
+{
+ "_of": "87227a2c",
+ "zh_json": "shikoku-decks.json",
+ "region": "四國・岡山",
+ "places": {
+  "宇多津": "Utazu",
+  "坂出": "Sakaide",
+  "小豆島": "Shodoshima",
+  "德島": "Tokushima",
+  "鳴門": "Naruto",
+  "松山": "Matsuyama",
+  "高知": "Kochi",
+  "岡山": "Okayama",
+  "高松": "Takamatsu",
+  "琴平": "Kotohira",
+  "倉敷": "Kurashiki"
+ },
+ "cells": {
+  "24 小時（公園常時開放）": "24 hours (the park is always open)",
+  "6:00～17:30（元旦）": "6:00–17:30 (New Year's Day)",
+  "9:00～19:30（11～12 月週六日與假日延長）": "9:00–19:30 (later closing on weekends and holidays in November and December)",
+  "9:00～20:30（秋季點燈，天守入場到 20:00）": "9:00–20:30 (autumn light-up; last entry to the keep 20:00)",
+  "官網沒寫（高島屋這天 18:00 打烊）": "Not stated (Takashimaya closes at 18:00 this day)",
+  "要消費（價格官網沒寫）": "Order needed (prices not stated)",
+  "要消費（座位費 1,350 円）": "Order needed (cover charge ¥1,350)",
+  "要消費（歡樂時光 3 杯 2,500 円）": "Order needed (happy hour, 3 drinks ¥2,500)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For viewpoints in buildings, shrines and parks, official sites often give only the opening hours and say neither that they charge nor that they're free; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "栗林公園 飛來峰：入園大人 500 円、11 月 6:30～17:00，飛來峰是園內最好的觀景點，但它是庭園裡的築山，看的是庭園本身，不是城市或海景，先不放": "Hiraiho in Ritsurin Garden: garden entry is ¥500 for adults, 6:30–17:00 in November, and Hiraiho is the best viewpoint in the garden, but it's an artificial hill inside the garden, and what you see is the garden itself, not the city or the sea, so it's left out for now",
+  "玉藻公園（高松城跡）：香川縣觀光協會頁面只寫開門時間、入園 300 円和陳列館，沒寫有展望處": "Tamamo Park (Takamatsu Castle ruins): the Kagawa tourism association page only gives opening times, the ¥300 entry fee and the exhibition hall, with no mention of a viewpoint",
+  "丸龜城天守：大人 400 円、9:00～16:30，丸龜市官網沒寫從天守看得到什麼；11 月下旬～2/26 本丸鋪裝工程有通行管制，先不放": "Marugame Castle keep: adults ¥400, 9:00–16:30, but the Marugame city site doesn't say what you can see from the keep; there are access restrictions for paving work in the Honmaru from late November to Feb 26, so it's left out for now",
+  "青之山展望台（宇多津）：香川縣觀光協會只寫從坂出 IC 開車到山頂停車場，沒寫大眾運輸，不收": "Aonoyama viewpoint (Utazu): the Kagawa tourism association only describes driving from the Sakaide IC to the summit car park, with no public transport, so it isn't included",
+  "聖通寺山展望台 Sun Angelina（宇多津）：和婚禮會場合在一起的展望台，只寫坂出 IC 開車 10 分，不收": "Shotsujiyama viewpoint, Sun Angelina (Utazu): a viewpoint combined with a wedding venue; the only directions are a 10 min drive from the Sakaide IC, so it isn't included",
+  "屋島觀光網 yashima-navi.jp：11/19 查時系統維護中，屋島山上的資料用香川縣觀光協會與琴電巴士的頁面": "The Yashima tourism site yashima-navi.jp: it was under maintenance when we checked on Nov 19, so the information on the top of Yashima comes from the Kagawa tourism association and Kotoden Bus pages",
+  "Escahill 鳴門（エスカヒル・鳴門）：沒找到營運單位的官網，時間票價只在第三方網站，先不放": "Escahill Naruto (エスカヒル・鳴門): we couldn't find an official site from the operator, and hours and prices are only on third-party sites, so it's left out for now",
+  "高知龍馬機場送迎露台：機場官網 11/19 連不上，只有第三方資料，先不放": "Kochi Ryoma Airport observation deck: the airport's official site couldn't be reached on Nov 19 and there's only third-party information, so it's left out for now",
+  "筆山公園（高知）：市府頁面只介紹山頂看得到高知城、浦戶灣，沒寫大眾運輸怎麼去，不收": "Hitsuzan Park (Kochi): the city page only says the summit looks out to Kochi Castle and Urado Bay, without saying how to get there by public transport, so it isn't included",
+  "桂濱 坂本龍馬像旁的期間限定展望台（龍馬に大接近）：過去在春季搭鷹架開放，沒找到 2026 年秋冬有開的官方資料": "The limited-time viewing platform beside the Sakamoto Ryoma statue at Katsurahama (龍馬に大接近): in the past it was opened on scaffolding in spring, but we found no official information that it's open in autumn or winter 2026",
+  "五台山公園新展望設施：縣府 2025 年 7 月公布原訂 2026 年春開幕，11/19 沒找到開幕與營業的官方資料（現有展望露台已收）": "New viewing facility at Godaisan Park: in July 2025 the prefecture said it was due to open in spring 2026, but on Nov 19 we found no official information on its opening or hours (the existing viewing terrace is listed)",
+  "岡山後樂園 唯心山：後樂園裡的築山，看的是庭園本身，不是城市景色，不另外收（後樂園入園要買票）": "Yuishinzan in Okayama Korakuen: an artificial hill inside Korakuen, and what you see is the garden itself, not the city, so it isn't listed separately (Korakuen needs an entry ticket)",
+  "水島展望台（倉敷）：岡山觀光網只寫從 JR 兒島站搭計程車，沒寫巴士或步行路線，不收": "Mizushima viewpoint (Kurashiki): the Okayama tourism site only says to take a taxi from JR Kojima Station, with no bus or walking route, so it isn't included",
+  "倉敷市廳舍：倉敷市官網沒寫有對外開放的展望室，不收": "Kurashiki City Hall: the city site doesn't mention an observation room open to the public, so it isn't included",
+  "王子が岳、種松山公園、亀島山、圓通寺公園（倉敷夜景）：倉敷觀光網的夜景頁建議開車或租車前往，沒寫大眾運輸，不收": "Ojigatake, Tanematsuyama Park, Kameshimayama and Entsuji Park (Kurashiki night views): the Kurashiki tourism site's night-view page recommends driving or renting a car and doesn't mention public transport, so they aren't included",
+  "岡山站周邊高樓：沒找到有對外開放展望樓層的官方資料": "High-rises around Okayama Station: we found no official information about an observation floor open to the public",
+  "ANA Crowne Plaza 岡山：官網 11/19 連不上，高樓酒吧有沒有寫景色查不到，先不放": "ANA Crowne Plaza Okayama: the official site couldn't be reached on Nov 19, so we couldn't check whether its high-floor bar mentions a view; left out for now",
+  "備中松山城（高梁）：官網 11/19 連不上，先不放": "Bitchu Matsuyama Castle (Takahashi): the official site couldn't be reached on Nov 19, so it's left out for now"
+ },
+ "decks": {
+  "goldtower": {
+   "_of": "fcea856e",
+   "name": "Gold Tower sky aquarium SORAKIN (ゴールドタワー ソラキン)",
+   "short": "Gold Tower",
+   "area": "Utazu",
+   "near": "About 12 min walk from JR Utazu Station",
+   "desc": "Utazu's landmark, a 158 m observation tower covered in about 7,000 gold half-mirror panels. The observation level, SORAKIN, puts goldfish and tropical fish tanks inside the tower, and from the observation floor 119 m above the ground the islands of the Seto Inland Sea and the Seto Ohashi Bridge are right in front of you, with chairs and vending machines so you can sit and watch. The rooftop SkyDeck looks out to the Kagawa mountains and the sun setting between the islands of the Inland Sea.",
+   "floor": "Observation floor 119 m above the ground (the tower is 158 m tall), plus the rooftop SkyDeck",
+   "hours": "10:00–18:00",
+   "last": "17:30 on weekdays, 21:30 on weekends and holidays",
+   "closed": "Closed Dec 10 for equipment maintenance; the official site doesn't give other closing days",
+   "price_detail": "SORAKIN entry: adults (junior high school age and over) ¥1,800, children (1 year to elementary school age) ¥1,200. The rooftop SkyDeck is an extra ¥500 for adults and ¥300 for children, and can only be bought together with SORAKIN; you reach the SkyDeck by stairs, and it closes at short notice in bad weather",
+   "book": "The official site doesn't mention booking",
+   "station": "From Takamatsu Station take the JR Yosan Line to Utazu Station (the official site doesn't give the journey time), then walk about 12 min, or about 4 min by taxi",
+   "_zh": {
+    "name": "Gold Tower 天空水族館 SORAKIN（ゴールドタワー ソラキン）",
+    "short": "Gold Tower",
+    "area": "宇多津",
+    "near": "JR 宇多津站走約 12 分",
+    "desc": "外牆貼了約 7,000 片金色半反射鏡、高 158 公尺的觀景塔，是宇多津的地標。展望層 SORAKIN 把金魚和熱帶魚水族箱放進塔裡，地上 119 公尺的展望樓層眼前就是瀨戶內海的島嶼和瀨戶大橋，有椅子和自動販賣機可以坐著看。屋頂的 SkyDeck 可以看香川的山和沉進瀨戶內海島嶼之間的夕陽。",
+    "floor": "展望樓層地上 119 公尺（塔高 158 公尺），屋頂 SkyDeck",
+    "hours": "10:00～18:00",
+    "last": "平日 17:30、週六日與假日 21:30",
+    "closed": "12/10 設備維護休館；其他休日官網沒寫",
+    "price_detail": "SORAKIN 入館大人（國中以上）1,800 円、小孩（1 歲到小學生）1,200 円。屋頂 SkyDeck 另加大人 500 円、小孩 300 円，只能和 SORAKIN 一起買；SkyDeck 要走樓梯上去，天候不好會臨時關閉",
+    "book": "官網沒寫要預約",
+    "station": "高松站搭 JR 予讚線到宇多津站（官網沒寫車程），走約 12 分；搭計程車約 4 分"
+   }
+  },
+  "setoohashitower": {
+   "_of": "ea31e69a",
+   "name": "Seto Ohashi Tower (瀬戸大橋タワー)",
+   "short": "Seto Ohashi Tower",
+   "area": "Seto Ohashi Memorial Park",
+   "near": "About 20 min by bus from JR Sakaide Station",
+   "desc": "A rotating observation tower in Seto Ohashi Memorial Park, at the foot of the Seto Ohashi Bridge. The doughnut-shaped cabin holds 100 people and turns slowly three times as it rises to 108 m above the ground, about 10 minutes in all. To the north are the Seto Ohashi Bridge, Yoshima, Iwakurojima and Hitsuishijima islands and Mt. Washu, and you can see trains and cars on the bridge; to the east, the Sakaide industrial area and Goshikidai; to the west, Honjima and other Inland Sea islands; to the south, the Sanuki Mountains. There's a cafe on the tower's 2nd floor.",
+   "floor": "The cabin rises to 108 m above the ground (the lightning rod on top is at 132 m)",
+   "hours": "9:00–17:00",
+   "last": "16:20",
+   "closed": "Closed Mondays (the next day if Monday is a holiday, e.g. closed Jan 12); the official site doesn't mention New Year",
+   "price_detail": "Adults (high school age and over) ¥800, children (3 to junior high school age) ¥500; groups of 15 or more ¥720 / ¥450",
+   "book": "The official site doesn't mention booking",
+   "station": "About 20 min by bus or taxi from JR Sakaide Station (about 15 min by taxi from Utazu Station); for bus and shared taxi times, see the timetable linked from the Seto Ohashi Tower site",
+   "_zh": {
+    "name": "瀨戶大橋塔（瀬戸大橋タワー）",
+    "short": "瀨戶大橋塔",
+    "area": "瀨戶大橋紀念公園",
+    "near": "JR 坂出站搭巴士約 20 分",
+    "desc": "瀨戶大橋橋頭、瀨戶大橋紀念公園裡的旋轉式展望塔。可坐 100 人的甜甜圈形展望室一邊慢慢轉 3 圈、一邊升到地上 108 公尺，全程約 10 分。北邊是瀨戶大橋和與島、岩黑島、櫃石島、鷲羽山，看得到橋上的列車和汽車；東邊是坂出工業區和五色台，西邊是本島等瀨戶內海的島嶼，南邊是讚岐山脈。塔 2 樓有咖啡店。",
+    "floor": "展望室最高升到地上 108 公尺（塔頂避雷針 132 公尺）",
+    "hours": "9:00～17:00",
+    "last": "16:20",
+    "closed": "週一休（遇假日改隔天休，例如 1/12 休）；年末年始官網沒寫",
+    "price_detail": "大人（高中以上）800 円、小孩（3 歲到國中）500 円；15 人以上團體 720 円、450 円",
+    "book": "官網沒寫要預約",
+    "station": "JR 坂出站搭巴士或計程車約 20 分（宇多津站搭計程車約 15 分）；巴士、共乘計程車班次看瀨戶大橋塔官網連到的時刻表"
+   }
+  },
+  "kankakei": {
+   "_of": "7f0da818",
+   "name": "Kankakei Ropeway (寒霞渓ロープウェイ)",
+   "short": "Kankakei Ropeway",
+   "area": "Kankakei",
+   "near": "Koun-tei Station at the foot (こううん駅)",
+   "desc": "Kankakei is one of Japan's three most beautiful gorges, and the ropeway rides up and down between its odd-shaped rocks and sheer cliffs, about 5 min each way, with views of the gorge and the Seto Inland Sea from the air. The 40-seat cars run every 12 min, or every 6 min when it's busy. The autumn leaves turn from around early to late November, starting at the summit and spreading down the mountain.",
+   "floor": "Summit station (the official site doesn't give the altitude)",
+   "hours": "8:30–17:00",
+   "last": "The last car is at closing time, and you can't do a return trip on it",
+   "closed": "Open all year; stops for equipment upgrades, inspections or weather such as strong wind; see the operating calendar on the official site",
+   "price_detail": "Return, adults (junior high school age and over): ¥2,340 from Dec 1 to 10, ¥2,160 from Dec 11 to Mar 20; one way ¥1,300 and ¥1,200 in the same periods. Elementary school students return ¥1,170 and ¥1,080. One child under 6 rides free with each adult. A one-day ticket is ¥3,000 for adults",
+   "book": "No booking needed; board in order at the station",
+   "station": "From Takamatsu Port take the ferry, about 60 min (high-speed boat about 35 min), to Tonosho Port on Shodoshima, then the Olive Bus Sakate line or southern Fukuda line to Kusakabe Port, and change to the town bus to Kankakei, getting off at the terminus, Koun-tei; about 1 hour from Tonosho Port. The town bus runs every day except in November, when the Olive Bus Kankakei line runs instead",
+   "_zh": {
+    "name": "寒霞溪纜車（寒霞渓ロープウェイ）",
+    "short": "寒霞溪纜車",
+    "area": "寒霞溪",
+    "near": "山腳紅雲亭站（こううん駅）",
+    "desc": "日本三大溪谷美之一的寒霞溪，纜車在奇岩和垂直的大岩壁之間上下，單程約 5 分，可以從空中看溪谷和瀨戶內海。40 人座車廂每 12 分一班，人多時 6 分一班。紅葉大約 11 月上旬到下旬，山頂先紅、再往山腳延伸。",
+    "floor": "山頂站（官網沒寫標高）",
+    "hours": "8:30～17:00",
+    "last": "末班就是關門時間，末班車不能來回",
+    "closed": "全年無休；設備更新、檢修或強風等天候會停駛，看官網營業日曆",
+    "price_detail": "來回大人（國中以上）12/1～12/10 是 2,340 円、12/11～3/20 是 2,160 円；單程依序 1,300、1,200 円。小學生來回依序 1,170、1,080 円。未滿 6 歲每位大人可帶 1 位免費。一日券大人 3,000 円",
+    "book": "不用預約，到站依序搭乘",
+    "station": "高松港搭渡輪約 60 分（高速船約 35 分）到小豆島土庄港，搭橄欖巴士坂手線或南回福田線到草壁港，轉往寒霞溪的町營巴士到終點紅雲亭，從土庄港約 1 小時。町營巴士 11 月以外每天開，11 月改由橄欖巴士寒霞溪線行駛"
+   }
+  },
+  "bizan": {
+   "_of": "405a4f70",
+   "name": "Mt. Bizan Ropeway (あわぎん眉山ロープウエイ)",
+   "short": "Mt. Bizan Ropeway",
+   "area": "Awa Odori Kaikan",
+   "near": "5th floor of the Awa Odori Kaikan",
+   "desc": "A ropeway from the Awa Odori Kaikan in central Tokushima straight up to the summit of Mt. Bizan, with new cars after 25 years. The summit looks over the whole Tokushima Plain facing the Kii Channel, with the Yoshino River below and the Onaruto Bridge and Awaji Island in the distance, and on clear days the Kii Peninsula. Both stations are lit up every day from sunset to 22:00.",
+   "floor": "Summit of Mt. Bizan (the official site doesn't give the altitude)",
+   "hours": "9:00–17:30",
+   "last": "The official site doesn't give the last car",
+   "closed": "The official site doesn't give regular closing days (the Awa Odori Kaikan is closed Dec 28 to Jan 1, but the ropeway runs); between November and March there are days it stops or changes hours, and it also stops in bad weather",
+   "price_detail": "Return, adults (junior high school age and over) ¥1,500, one way ¥900; elementary school students return ¥800, one way ¥500",
+   "book": "The official site doesn't mention booking",
+   "station": "The foot station is on the 5th floor of the Awa Odori Kaikan, about 6 min to the summit (this page of the official site doesn't say how long the walk is from JR Tokushima Station)",
+   "_zh": {
+    "name": "眉山纜車（あわぎん眉山ロープウエイ）",
+    "short": "眉山纜車",
+    "area": "阿波舞會館",
+    "near": "阿波舞會館 5 樓",
+    "desc": "從德島市區的阿波舞會館直上眉山山頂的纜車，車廂相隔 25 年換新。山頂是面向紀伊水道的德島平野全景，看得到吉野川，遠處是大鳴門橋和淡路島，天氣好時看得到紀伊半島。山麓站和山頂站每天日落到 22:00 點燈。",
+    "floor": "眉山山頂（官網沒寫標高）",
+    "hours": "9:00～17:30",
+    "last": "官網沒寫末班時間",
+    "closed": "官網沒寫固定休日（阿波舞會館 12/28～1/1 休館，纜車照開）；11～3 月之間有停駛或改時間的日子，天候不好也會停",
+    "price_detail": "來回大人（國中以上）1,500 円、單程 900 円；小學生來回 800 円、單程 500 円",
+    "book": "官網沒寫要預約",
+    "station": "山麓站在阿波舞會館 5 樓，搭到山頂約 6 分（官網這頁沒寫從 JR 德島站走幾分）"
+   }
+  },
+  "uzunomichi": {
+   "_of": "b996d066",
+   "name": "Uzu-no-Michi walkway, Onaruto Bridge (大鳴門橋遊歩道 渦の道)",
+   "short": "Uzu-no-Michi",
+   "area": "Naruto Park",
+   "near": "About 5 min walk from the Naruto Koen (鳴門公園) bus stop",
+   "desc": "A walkway over the sea inside the girders of the Onaruto Bridge, 450 m out to an observation room 45 m above the water. The observation room is a loop corridor, and glass panels in the floor let you look straight down at the Naruto Strait. The strait has one of the three strongest tidal currents in the world, and at spring tides in spring and autumn the whirlpools can reach 20 to 30 m across. They aren't there all the time; the official site posts each day's high and low tide times.",
+   "floor": "45 m above the sea",
+   "hours": "9:00–17:00",
+   "last": "30 min before closing (16:30 from October to February)",
+   "closed": "Closed the 2nd Monday of March, June, September and December; closed Dec 14 to 16, 2026; the official site doesn't mention New Year",
+   "price_detail": "Adults ¥510, junior high and high school students ¥410, elementary school students ¥260, under 6 free. A combined ticket with the Onaruto Bridge Memorial Hall Eddy is ¥900 for adults online",
+   "book": "No booking needed; the official site sells tickets online",
+   "station": "From JR Tokushima Station take the Tokushima Bus, about 80 min, to Naruto Koen (鳴門公園), then walk about 5 min. About 25 min by bus from JR Naruto Station, or about 40 min by bus from Tokushima Awaodori Airport",
+   "_zh": {
+    "name": "渦之道（大鳴門橋遊歩道 渦の道）",
+    "short": "渦之道",
+    "area": "鳴門公園",
+    "near": "巴士「鳴門公園」下車走約 5 分",
+    "desc": "走在大鳴門橋橋桁裡的海上遊步道，走 450 公尺到展望室，離海面 45 公尺。展望室是繞一圈的迴廊，腳下的玻璃窗可以往下看鳴門海峽。鳴門海峽是世界三大潮流之一，春秋大潮時漩渦直徑可達 20～30 公尺；漩渦不是隨時都有，官網每天公布滿潮、乾潮時間。",
+    "floor": "海面上 45 公尺",
+    "hours": "9:00～17:00",
+    "last": "關門前 30 分（10～2 月 16:30）",
+    "closed": "每年 3、6、9、12 月的第 2 個週一休；2026 年 12/14～12/16 臨時休館；年末年始官網沒寫",
+    "price_detail": "大人 510 円、國高中生 410 円、小學生 260 円，未滿 6 歲免費。和大鳴門橋架橋紀念館 Eddy 的共通券網路價大人 900 円",
+    "book": "不用預約，官網有網路票",
+    "station": "JR 德島站前搭德島巴士約 80 分到「鳴門公園」，下車走約 5 分；JR 鳴門站前搭巴士約 25 分，德島阿波舞機場搭巴士約 40 分"
+   }
+  },
+  "matsuyamajo": {
+   "_of": "3ab786ce",
+   "name": "Matsuyama Castle keep (松山城)",
+   "short": "Matsuyama Castle",
+   "area": "Shiroyama",
+   "near": "The ropeway station is right at the Ropeway-mae (ロープウェイ前) Iyotetsu bus stop",
+   "desc": "A hilltop castle on Mt. Katsu, 132 m above sea level, with one of Japan's 12 surviving original keeps. The view from the keep has one star in the Michelin Green Guide: Mt. Takanawa to the north, the Iyo Sea to the west, central Matsuyama and the Saragamine range to the south, and Mt. Ishizuchi in the distance to the east. The ropeway runs 8:30–17:30 (until 17:00 in December and January), and the chairlift 8:30–17:00, stopping in rain.",
+   "floor": "Keep (Mt. Katsu, 132 m above sea level)",
+   "hours": "9:00–17:00",
+   "last": "30 min before closing",
+   "closed": "Closed only on the 3rd Wednesday of December (Dec 16) for cleaning",
+   "price_detail": "Keep: adults ¥520, elementary school students ¥160; the Honmaru square is free. The ropeway and chairlift use the same ticket: adults ¥520 return, ¥270 one way, children ¥260 return; the chairlift is for elementary school age and over",
+   "book": "No booking needed",
+   "station": "Take Iyotetsu bus route 52 to Ropeway-mae (ロープウェイ前), which is right at Shinonomeguchi ropeway station. Take the ropeway or chairlift to Chojagadan at the top, then walk about 10 min to the keep. It's about 30 min from the 1st floor of Shinonomeguchi Station to the keep ticket office, so allow an hour. You can also walk up the castle path, about 25 to 30 min to the Honmaru square",
+   "_zh": {
+    "name": "松山城天守（松山城）",
+    "short": "松山城",
+    "area": "城山",
+    "near": "伊予鐵巴士「ロープウェイ前」下車就是纜車站",
+    "desc": "標高 132 公尺勝山山頂的平山城，天守是現存 12 天守之一。從天守看出去的景色獲米其林綠色指南一星：北邊是高繩山，西邊是伊予灘，南邊是松山市區和皿嶺連峰，東邊遠處看得到石鎚山。纜車 8:30～17:30（12～1 月到 17:00），吊椅 8:30～17:00、下雨停駛。",
+    "floor": "天守（勝山標高 132 公尺）",
+    "hours": "9:00～17:00",
+    "last": "關門前 30 分",
+    "closed": "只有 12 月第 3 個週三（12/16）大掃除休館",
+    "price_detail": "天守大人 520 円、小學生 160 円；本丸廣場免費。纜車和吊椅用同一種票：來回大人 520 円、單程 270 円，小孩來回 260 円；吊椅限小學生以上",
+    "book": "不用預約",
+    "station": "搭伊予鐵巴士 52 號路線在「ロープウェイ前」下車，就是纜車東雲口站；搭纜車或吊椅到山頂長者ヶ平，再走約 10 分到天守。從東雲口站 1 樓到天守售票處約 30 分，建議預留 1 小時。也可以從登城道走上去，約 25～30 分到本丸廣場"
+   }
+  },
+  "kururin": {
+   "_of": "426f1412",
+   "name": "Kururin Ferris wheel (大観覧車くるりん)",
+   "short": "Kururin Ferris wheel",
+   "area": "Matsuyama-shi Station",
+   "near": "Iyotetsu Matsuyama-shi Station",
+   "desc": "A Ferris wheel on the roof of Iyotetsu Takashimaya, 45 m across, with its highest point 85 m above the ground (about 106 m above sea level); one turn takes about 15 min. There aren't many tall buildings around, so to the north you're at about the same height as Matsuyama Castle, to the south you see the whole Matsuyama Plain, to the northwest the islands of the Inland Sea, and at night the city lights. Two of the cabins have see-through floors and seats.",
+   "floor": "Highest point 85 m above the ground",
+   "hours": "10:00–21:00",
+   "last": "20:45 (ticket machines sell until 20:40)",
+   "closed": "Closed when Iyotetsu Takashimaya is closed (closed Jan 1); stops for maintenance a few days a year",
+   "price_detail": "Regular cabin ¥1,000 per person, see-through floor cabin ¥1,500 per person; same price from elementary school age up, and preschool children with a parent ride free",
+   "book": "No booking needed",
+   "station": "Board on the 9th floor of Iyotetsu Takashimaya at Iyotetsu Matsuyama-shi Station (the official site doesn't say how long the walk is from the platform)",
+   "_zh": {
+    "name": "大觀覽車 Kururin（大観覧車くるりん）",
+    "short": "Kururin 摩天輪",
+    "area": "松山市站",
+    "near": "伊予鐵松山市站",
+    "desc": "伊予鐵高島屋屋頂的摩天輪，直徑 45 公尺，最高點離地 85 公尺（海拔約 106 公尺），轉一圈約 15 分。四周沒什麼高樓，北邊和松山城差不多高，南邊一覽松山平野，西北看得到瀨戶內海的島嶼，晚上看市區夜景。有 2 台地板和座椅都是透明的車廂。",
+    "floor": "最高點離地 85 公尺",
+    "hours": "10:00～21:00",
+    "last": "20:45（售票機賣到 20:40）",
+    "closed": "跟著伊予鐵高島屋休（1/1 休）；一年有幾天設備檢修停駛",
+    "price_detail": "一般車廂每人 1,000 円、透明地板車廂每人 1,500 円；小學生以上同價，未上小學的孩子由家長陪同免費",
+    "book": "不用預約",
+    "station": "在伊予鐵松山市站的伊予鐵高島屋 9 樓搭（官網沒寫從月台走幾分）"
+   }
+  },
+  "kochijo": {
+   "_of": "c316f03d",
+   "name": "Kochi Castle keep (高知城)",
+   "short": "Kochi Castle",
+   "area": "Kochi Park",
+   "near": "About 3 min walk from the Kochijo-mae (高知城前) tram stop",
+   "desc": "The castle Yamauchi Kazutoyo built after he was given Tosa for his service at the Battle of Sekigahara. Its keep, Honmaru palace and the rest of the Honmaru buildings from the Edo period all survive, the only castle in Japan where that's the case. The keep looks out over Kochi. Hours are extended during Golden Week and the Yosakoi festival.",
+   "floor": "Keep (the official site doesn't give the height)",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Closed Dec 26 to Jan 1",
+   "price_detail": "Keep, Kaitokukan and other buildings: ¥500 for 18 and over, free under 18 (show a student ID or similar); combined tickets with the Kochi Castle Museum of History from ¥800",
+   "book": "No booking needed",
+   "station": "From JR Kochi Station take the tram about 7 min to Harimayabashi, change, and ride about 8 min to Kochijo-mae (高知城前), then walk about 3 min; or take a bus from the Kochi Station bus terminal about 10 min to Kochijo-mae and walk about 3 min; or walk about 25 min from Kochi Station",
+   "_zh": {
+    "name": "高知城天守（高知城）",
+    "short": "高知城",
+    "area": "高知公園",
+    "near": "路面電車「高知城前」下車走約 3 分",
+    "desc": "山內一豐因關原之戰的功勞受封土佐後築的城。江戶時代建的天守、本丸御殿等本丸建築全部留存到現在，全日本只有這裡。從天守可以眺望高知市區。黃金週、夜來祭期間會延長開館。",
+    "floor": "天守（官網沒寫高度）",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "12/26～1/1 休館",
+    "price_detail": "天守、懷德館等 18 歲以上 500 円，未滿 18 歲免費（要出示學生證等）；和高知城歷史博物館的套票 800 円起",
+    "book": "不用預約",
+    "station": "JR 高知站前搭路面電車約 7 分到はりまや橋轉車，再約 8 分到「高知城前」，下車走約 3 分；高知站巴士總站搭巴士約 10 分到「高知城前」走約 3 分；從高知站走約 25 分"
+   }
+  },
+  "okayamajo": {
+   "_of": "d6245a3a",
+   "name": "Okayama Castle keep (岡山城)",
+   "short": "Okayama Castle",
+   "area": "Marunouchi",
+   "near": "About 10 min walk from the Shiroshita (城下) tram stop",
+   "desc": "A keep with jet-black walls, also called Crow Castle. It burned down in an air raid in 1945, was rebuilt, and reopened in November 2022 after renovation. From the top floor you look down on the Asahi River, Okayama Korakuen garden across the river, and the city. The lift only goes to the 4th floor; the 5th and 6th floors are by stairs.",
+   "floor": "Top floor of the keep (6th floor)",
+   "hours": "9:00–17:30",
+   "last": "17:00",
+   "closed": "Closed Dec 29 to 31",
+   "price_detail": "Adults (15 and over) ¥500, junior high school age and under free; combined ticket with Okayama Korakuen ¥800. Online tickets are sold on Asoview",
+   "book": "No booking needed",
+   "station": "From JR Okayama Station take the Okayama Electric Tramway about 5 min to Shiroshita (城下), then walk about 10 min; or take a bus to Kencho-mae (県庁前) and walk about 5 min. The bus from Okayama Momotaro Airport to Okayama Station takes about 30 min",
+   "_zh": {
+    "name": "岡山城天守（岡山城）",
+    "short": "岡山城",
+    "area": "丸之內",
+    "near": "路面電車「城下」下車走約 10 分",
+    "desc": "外牆漆黑、又叫「烏城」的天守，1945 年空襲燒毀後重建，2022 年 11 月整修後重新開館。最上層往下看得到旭川、對岸的岡山後樂園和岡山市區。電梯只到 4 樓，5、6 樓要走樓梯。",
+    "floor": "天守最上層（6 樓）",
+    "hours": "9:00～17:30",
+    "last": "17:00",
+    "closed": "12/29～12/31 休館",
+    "price_detail": "大人（15 歲以上）500 円，國中生以下免費；和岡山後樂園的共通券 800 円。Asoview 有網路票",
+    "book": "不用預約",
+    "station": "JR 岡山站前搭岡山電氣軌道路面電車約 5 分到「城下」，下車走約 10 分；或搭巴士到「県庁前」走約 5 分；岡山桃太郎機場搭巴士約 30 分到岡山站"
+   }
+  },
+  "sksymboltower": {
+   "_of": "a5bd946b",
+   "name": "Takamatsu Symbol Tower 29th-floor observation space (高松シンボルタワー 展望スペース)",
+   "short": "Symbol Tower 29th floor",
+   "area": "Takamatsu Port",
+   "near": "About 3 min walk from JR Takamatsu Station",
+   "desc": "The tallest building in Shikoku, about 151 m high. The 29th-floor observation space looks over Takamatsu, the Seto Inland Sea and Yashima, with boats going between the islands. On clear days the 8th-floor rooftop plaza of the Hall building has views as far as Honshu and the Seto Ohashi Bridge.",
+   "floor": "29th floor of the tower building (the building is about 151 m tall), plus the 8th-floor rooftop plaza of the Hall building",
+   "hours": "10:00–20:00",
+   "closed": "Closes on irregular days or closes early at 17:00; announced each month on the official site",
+   "station": "About 3 min walk from JR Takamatsu Station, about 5 min from Kotoden Takamatsu-Chikko Station; about 40 min by limousine bus from Takamatsu Airport",
+   "cond": "The 29th-floor observation space is open to anyone and free; after 20:00 only customers of the cafe bar on the same floor, Sakagura Go to Ni Ten (酒蔵 伍と弐 天), can go in. No eating or drinking in the observation space. On closing days you can see part of the western view from the 29th-floor lift hall. The Hall building's 8th-floor rooftop plaza is also free and closes in bad weather or strong wind",
+   "_zh": {
+    "name": "高松 Symbol Tower 29 樓展望空間（高松シンボルタワー 展望スペース）",
+    "short": "Symbol Tower 29 樓",
+    "area": "高松港",
+    "near": "JR 高松站走約 3 分",
+    "desc": "四國最高的大樓，高約 151 公尺。29 樓展望空間看得到高松市區、瀨戶內海和屋島，還有往來島嶼之間的船。Hall 棟 8 樓屋頂廣場天氣好時看得到遠處的本州和瀨戶大橋。",
+    "floor": "塔棟 29 樓（大樓高約 151 公尺），另有 Hall 棟 8 樓屋頂廣場",
+    "hours": "10:00～20:00",
+    "closed": "不定期休業或提早到 17:00 關，每月在官網公告",
+    "station": "JR 高松站走約 3 分、琴電高松築港站走約 5 分；高松機場搭利木津巴士約 40 分",
+    "cond": "29 樓展望空間誰都能進、免費；20:00 以後只有同層咖啡酒吧「酒蔵 伍と弐 天」的客人能進。展望空間禁止飲食。休業日從 29 樓電梯廳可以看到西側一部分景色。Hall 棟 8 樓屋頂廣場也免費，天候差、強風時會關"
+   }
+  },
+  "kagawakencho": {
+   "_of": "204454ac",
+   "name": "Kagawa Prefectural Office main building 21st-floor observation room (香川県庁舎本館 展望室)",
+   "short": "Kagawa Prefectural Office 21st floor",
+   "area": "Bancho",
+   "near": "About 10 min walk from Kotoden Kawaramachi Station",
+   "desc": "The observation room on the 21st floor of the prefectural office's main building looks over the Seto Inland Sea, Yashima, Shodoshima, Mt. Mine and Takamatsu; the film Kencho no Hoshi was shot here. The East building next door is an early masterpiece by the architect Kenzo Tange.",
+   "floor": "21st floor of the main building",
+   "hours": "Weekdays 8:30–17:15",
+   "closed": "Weekends, holidays and Dec 29 to Jan 3",
+   "station": "About 10 min walk from Kotoden Kawaramachi Station, about 20 min from JR Takamatsu Station",
+   "cond": "The table uses the main building's hours; the official site doesn't give the observation room's own hours or say whether it charges",
+   "_zh": {
+    "name": "香川縣廳本館 21 樓展望室（香川県庁舎本館 展望室）",
+    "short": "香川縣廳 21 樓",
+    "area": "番町",
+    "near": "琴電瓦町站走約 10 分",
+    "desc": "縣廳本館 21 樓的展望室，一覽瀨戶內海、屋島、小豆島、峰山和高松市區，電影《縣廳之星》在這裡拍過。旁邊的東館是建築師丹下健三的早期代表作。",
+    "floor": "本館 21 樓",
+    "hours": "平日 8:30～17:15",
+    "closed": "週六日、假日與 12/29～1/3",
+    "station": "琴電瓦町站走約 10 分、JR 高松站走約 20 分",
+    "cond": "表上用縣廳本館的時間；展望室自己的開放時間和收費官網沒寫"
+   }
+  },
+  "yashima": {
+   "_of": "872ba7ac",
+   "name": "Top of Yashima (Yashimaru, Shishi-no-Reigan) (やしまーる、獅子の霊巌)",
+   "short": "Top of Yashima",
+   "area": "Yashima",
+   "near": "Terminus of the Yashima summit shuttle bus",
+   "desc": "A roof-shaped lava plateau, the site of a battle in the Genpei War. From the top you see the calm Seto Inland Sea, Takamatsu and the islands, and around Shishi-no-Reigan you get Takamatsu's night view. Yashimaru, built in 2022, is a glass-walled corridor building about 200 m long whose viewing space looks over Takamatsu and the many islands of the Inland Sea, with cafe seating. Yashimaji Temple and the New Yashima Aquarium are also on top.",
+   "floor": "Top of Yashima (the official site doesn't give the altitude)",
+   "hours": "9:00–17:00",
+   "closed": "Yashimaru is closed Tuesdays (the next weekday if Tuesday is a holiday); the official site doesn't mention New Year",
+   "station": "From JR Takamatsu Station take the JR about 16 min to Yashima Station, then the Yashima summit shuttle bus about 18 min; or the shuttle bus from Kotoden Yashima Station takes about 10 min. On weekends, holidays and in the winter school holidays (Dec 25 to Jan 7) there's also a direct bus from Takamatsu Station, about 35 min, 4 a day. The last bus down is 16:54 on weekdays; on weekends and holidays there's also a 19:44 bus straight to Takamatsu Station. On some Fridays, Saturdays and days before holidays there are extra evening buses, with the last bus down at 21:06",
+   "cond": "Entry to Yashimaru is free; the Genpei War panorama artwork costs ¥1,000 extra for high school age and over. The table shows Yashimaru's hours; the official sites don't give hours for outdoor viewpoints such as Shishi-no-Reigan and Dankorei",
+   "notes": {
+    "2026-11-20": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-11-21": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-11-22": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-11-27": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-11-28": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-04": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-05": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-11": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-12": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-18": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-19": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-25": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2026-12-26": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-08": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-09": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-10": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-15": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-16": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-22": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-23": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-29": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06",
+    "2027-01-30": "Extra evening shuttle buses run on Yashima today; the last bus down is at 21:06"
+   },
+   "_zh": {
+    "name": "屋島山上（やしまーる、獅子の霊巌）",
+    "short": "屋島山上",
+    "area": "屋島",
+    "near": "屋島山上接駁巴士終點",
+    "desc": "源平合戰的古戰場，屋頂形的熔岩台地。山上看得到風平浪靜的瀨戶內海、高松市區和島嶼；獅子の霊巌一帶晚上看得到高松夜景。2022 年蓋的やしまーる是約 200 公尺長的玻璃迴廊建築，展望空間看得到高松市區和瀨戶內海的多島美，有咖啡座。屋島寺、新屋島水族館也在山上。",
+    "floor": "屋島山上（官網沒寫標高）",
+    "hours": "9:00～17:00",
+    "closed": "やしまーる週二休（遇假日改隔天平日休）；年末年始官網沒寫",
+    "station": "JR 高松站搭 JR 約 16 分到屋島站，轉屋島山上接駁巴士約 18 分；琴電屋島站搭接駁巴士約 10 分。週六日、假日與寒假（12/25～1/7）另有高松站直達班車約 35 分，一天 4 班。平日下山末班 16:54，週六日與假日另有 19:44 直達高松站的班次；部分週五、週六與假日前一天加開夜間班車，下山末班 21:06",
+    "cond": "やしまーる入館免費，源平合戰全景畫作品高中以上 1,000 円另計。表上是やしまーる的時間；獅子の霊巌、談古嶺等戶外展望點官網沒寫開放時間",
+    "notes": {
+     "2026-11-20": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-11-21": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-11-22": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-11-27": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-11-28": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-04": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-05": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-11": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-12": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-18": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-19": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-25": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2026-12-26": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-08": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-09": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-10": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-15": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-16": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-22": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-23": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-29": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06",
+     "2027-01-30": "這天有屋島山上接駁巴士夜間加班車，下山末班 21:06"
+    }
+   }
+  },
+  "takamatsuairport": {
+   "_of": "cbd49803",
+   "name": "Takamatsu Airport 3rd-floor observation deck (高松空港 展望デッキ)",
+   "short": "Takamatsu Airport",
+   "area": "Takamatsu Airport",
+   "near": "3rd floor of the terminal",
+   "desc": "The observation deck on the 3rd floor of the terminal, where you can watch planes take off and land, with views of the Seto Inland Sea and the Sanuki Plain.",
+   "floor": "3rd floor of the terminal",
+   "hours": "5:45–22:00",
+   "closed": "The official site doesn't give closing days",
+   "station": "About 45 min by limousine bus from Takamatsu Station (¥1,300), about 30 min from Kawaramachi (¥1,000)",
+   "cond": "The table uses the terminal's opening hours, which change with the flight schedule; the official site doesn't give the deck's own hours or say whether it charges. The terminal is being renovated, so check the latest floor map on the official site for the deck's location",
+   "_zh": {
+    "name": "高松機場 3 樓展望台（高松空港 展望デッキ）",
+    "short": "高松機場",
+    "area": "高松機場",
+    "near": "航廈 3 樓",
+    "desc": "航廈 3 樓的展望台，看得到飛機起降，也看得到風光明媚的瀨戶內海和讚岐平野。",
+    "floor": "航廈 3 樓",
+    "hours": "5:45～22:00",
+    "closed": "官網沒寫休日",
+    "station": "高松站搭利木津巴士約 45 分（1,300 円），瓦町約 30 分（1,000 円）",
+    "cond": "表上用航廈開館時間，會隨航班調整；展望台自己的開放時間和收費官網沒寫。航廈正在改裝，位置以官網最新樓層圖為準"
+   }
+  },
+  "angelroad": {
+   "_of": "43ea47b8",
+   "name": "Angel Road, Yakusoku-no-Oka viewpoint (エンジェルロード 約束の丘展望台)",
+   "short": "Angel Road",
+   "area": "Tonosho",
+   "near": "Kokusai Hotel (Angel Road-mae) (国際ホテル（エンジェルロード前）) bus stop",
+   "desc": "A sandbar that rises out of the sea at low tide; the legend says that if you walk across it holding hands with someone special, your wish comes true. On Bentenjima, before the sandbar, you can climb to the Yakusoku-no-Oka viewpoint and ring the bell of happiness with the sandbar behind you. It's lovely from sunrise to sunset.",
+   "floor": "On Bentenjima (the official site doesn't give the height)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Takamatsu Port take the ferry, about 60 min (high-speed boat about 35 min), to Tonosho Port on Shodoshima, then the Nishiura line bus about 10 min to Kokusai Hotel (Angel Road-mae) (国際ホテル（エンジェルロード前）); or walk about 15 min from the Tonosho town office",
+   "cond": "The sandbar only appears at low tide; the Tonosho town site has a 2026 tide table PDF. The information shop is open 9:00–16:30 (shifted around low tide). Nakayoshima is private land and Oyoshima is a YMCA camp, so you can't wander onto them",
+   "_zh": {
+    "name": "天使之路 約束之丘展望台（エンジェルロード 約束の丘展望台）",
+    "short": "天使之路",
+    "area": "土庄",
+    "near": "巴士「国際ホテル（エンジェルロード前）」下車",
+    "desc": "退潮時從海裡浮現的沙洲，傳說和重要的人牽手走過會實現願望。走上沙洲前的弁天島可以爬到約束之丘展望台，以沙洲為背景敲幸福之鐘，從早上的朝陽到傍晚的夕陽都好看。",
+    "floor": "弁天島上（官網沒寫高度）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "高松港搭渡輪約 60 分（高速船約 35 分）到小豆島土庄港，轉路線巴士西浦線約 10 分，在「国際ホテル（エンジェルロード前）」下車；從土庄町公所走約 15 分",
+    "cond": "沙洲只有退潮時才會出現，土庄町官網有 2026 年潮汐表 PDF。案內所賣店 9:00～16:30（隨乾潮時間前後調整）。中余島是私有地、大余島是 YMCA 營地，不能隨意進入"
+   }
+  },
+  "konpira": {
+   "_of": "175b9c79",
+   "name": "Kotohiragu Shrine, viewpoint in front of the main shrine (金刀比羅宮)",
+   "short": "Kotohiragu Shrine",
+   "area": "Kotohira",
+   "near": "About 15 min walk from Kotoden Kotohira Station to the start of the stone steps",
+   "desc": "A shrine on Mt. Zozu, known as Konpira-san. You climb 785 stone steps to the main shrine, 251 m above sea level, and the square in front of it is the viewpoint, looking across the Sanuki Plain to the Seto Ohashi Bridge and Sanuki Fuji. The torii to the right of the main shrine leads to the approach to the inner shrine, another 583 steps.",
+   "floor": "Square in front of the main shrine (251 m above sea level)",
+   "hours": "6:00–18:00",
+   "closed": "Open every day",
+   "station": "From Takamatsu-Chikko take the Kotoden Kotohira Line to Kotoden Kotohira Station, then walk about 15 min to the start of the stone steps (about 20 min from JR Kotohira Station). From the first step it's 785 steps to the main shrine, about 30 min to 1 hour one way (the official visitor guide and home page give different times)",
+   "cond": "Free to visit; the shrine's official site doesn't give visiting hours, and the 6:00–18:00 in the table comes from the Kagawa tourism association. The shrine has no car park",
+   "_zh": {
+    "name": "金刀比羅宮 御本宮前展望台（金刀比羅宮）",
+    "short": "金刀比羅宮",
+    "area": "琴平",
+    "near": "琴電琴平站走約 15 分到石階起點",
+    "desc": "象頭山上的神社，人稱「こんぴらさん」。爬 785 段石階到海拔 251 公尺的御本宮，御本宮前的廣場就是展望台，看得到讚岐平野另一頭的瀨戶大橋和讚岐富士。御本宮右側的鳥居是往奧社的參道，再爬 583 段。",
+    "floor": "御本宮前廣場（海拔 251 公尺）",
+    "hours": "6:00～18:00",
+    "closed": "無休",
+    "station": "高松築港搭琴電琴平線到琴電琴平站，走約 15 分到參道石階起點（JR 琴平站約 20 分）。從第 1 段爬 785 段石階到御本宮，單程約 30 分到 1 小時（官方參拜指南和首頁寫法不同）",
+    "cond": "參拜免費；金刀比羅宮官網沒寫參拜時間，表上的 6:00～18:00 出自香川縣觀光協會。神社沒有停車場"
+   }
+  },
+  "matsuyamasogo": {
+   "_of": "43950a0b",
+   "name": "Matsuyama Sogo Park observation tower (松山総合公園 展望塔)",
+   "short": "Matsuyama Sogo Park",
+   "area": "Asahigaoka",
+   "near": "About 5 min walk from the Matsuyama Sogo Koen-mae (松山総合公園前) city bus stop",
+   "desc": "The viewing plaza was certified as a Japan Night View Heritage site (natural night view) in August 2022, with views of central Matsuyama, the busy area around Matsuyama Station and the lit-up Matsuyama Castle (the castle is only lit up in summer). The observation tower looks out over central Matsuyama towards the castle.",
+   "floor": "Observation tower (the official site doesn't give the height)",
+   "hours": "9:00–17:00",
+   "closed": "The official site doesn't give closing days",
+   "station": "Take city bus route 10 (towards Tsuda Danchi) to Matsuyama Sogo Koen-mae (松山総合公園前), then walk about 5 min to the east entrance; or take the Iyotetsu Takahama Line to Kinuyama or Nishi-Kinuyama Station and walk about 15 min to the north entrance",
+   "cond": "The observation tower and management building are open 9:00–17:00 (until 21:00 from July to September; the city's FAQ says until 19:30 in July and August). There's no time limit on entering the park on foot, and you can go to the viewing plaza at night",
+   "_zh": {
+    "name": "松山綜合公園 展望塔（松山総合公園 展望塔）",
+    "short": "松山綜合公園",
+    "area": "朝日ヶ丘",
+    "near": "市內巴士「松山総合公園前」下車走約 5 分",
+    "desc": "展望廣場 2022 年 8 月獲認定日本夜景遺產（自然夜景遺產），看得到松山市區、松山站一帶的鬧區，也看得到點燈的松山城（松山城點燈只在夏季）。展望塔看得到松山市區和松山城方向。",
+    "floor": "展望塔（官網沒寫高度）",
+    "hours": "9:00～17:00",
+    "closed": "官網沒寫休日",
+    "station": "搭市內巴士 10 號路線（往津田團地）在「松山総合公園前」下車，走約 5 分到東入口；或搭伊予鐵高濱線到衣山站或西衣山站，走約 15 分到北入口",
+    "cond": "展望塔和管理棟 9:00～17:00 能進（7～9 月到 21:00；市府 FAQ 另寫 7、8 月到 19:30）。走路進公園沒有時間限制，展望廣場晚上也能去"
+   }
+  },
+  "dogopark": {
+   "_of": "c6cfab27",
+   "name": "Dogo Park, Yuzuki Castle ruins viewpoint (道後公園)",
+   "short": "Dogo Park",
+   "area": "Dogo",
+   "near": "Right at Dogo Koen (道後公園) tram stop",
+   "desc": "A park on the site of Yuzuki Castle, home of the Kono clan, the medieval governors of Iyo. In the middle is a hill about 31 m high, and the viewpoint on top looks out over the Matsuyama Plain. It's also a well-known cherry blossom spot.",
+   "floor": "Top of the hill (about 31 m high)",
+   "hours": "24 hours (the park is always open)",
+   "closed": "The park is open every day",
+   "station": "Take the Iyotetsu city tram to Dogo Koen (道後公園); it's right there",
+   "cond": "The park is always open and free; the Yuzuki Castle museum and other exhibits are open 9:00–17:00 and free, closed Mondays (the next day if Monday is a holiday) and Dec 29 to Jan 3",
+   "_zh": {
+    "name": "道後公園 湯築城跡展望台（道後公園）",
+    "short": "道後公園",
+    "area": "道後",
+    "near": "市內電車「道後公園」站下車就到",
+    "desc": "中世紀伊予守護河野氏的居城湯築城遺址整修成的公園，中央是高約 31 公尺的丘陵，山頂展望台遠望松山平野。也是賞櫻名所。",
+    "floor": "丘陵山頂（丘陵高約 31 公尺）",
+    "hours": "24 小時（公園常時開放）",
+    "closed": "公園無休",
+    "station": "搭伊予鐵市內電車到「道後公園」站，下車就到",
+    "cond": "公園常時開放、免費；湯築城資料館等展示設施 9:00～17:00、免費，週一（遇假日改隔天）與 12/29～1/3 休"
+   }
+  },
+  "matsuyamaairport": {
+   "_of": "67c311c6",
+   "name": "Matsuyama Airport 3rd-floor observation deck (松山空港 送迎デッキ)",
+   "short": "Matsuyama Airport",
+   "area": "Matsuyama Airport",
+   "near": "3rd floor of the terminal",
+   "desc": "The observation deck on the 3rd floor of the terminal. SKY PARK on the same floor has counter seats where you can rest and watch the planes.",
+   "floor": "3rd floor of the terminal",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Route bus from JR Matsuyama Station ¥530, from Matsuyama-shi Station ¥640; limousine bus ¥1,000 (the official site doesn't give journey times)",
+   "cond": "The official site doesn't give the deck's hours or say whether it charges; SKY PARK on the same floor (flight simulator ¥200 a go, capsule toys and more) is open 8:30–19:00",
+   "_zh": {
+    "name": "松山機場 3 樓送迎露台（松山空港 送迎デッキ）",
+    "short": "松山機場",
+    "area": "松山機場",
+    "near": "航廈 3 樓",
+    "desc": "航廈 3 樓的送迎露台。同層的 SKY PARK 有吧台座位，可以邊看飛機邊休息。",
+    "floor": "航廈 3 樓",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 松山站搭路線巴士 530 円、松山市站 640 円，利木津巴士 1,000 円（官網沒寫車程）",
+    "cond": "送迎露台的開放時間和收費官網沒寫；同層 SKY PARK（飛行模擬器 1 次 200 円、扭蛋等）8:30～19:00"
+   }
+  },
+  "godaisan": {
+   "_of": "6a6923c6",
+   "name": "Godaisan Park viewing terrace (五台山公園 展望テラス)",
+   "short": "Godaisan",
+   "area": "Godaisan",
+   "near": "Godaisan Tenbodai (五台山展望台) stop on the MY Yu bus",
+   "desc": "Godaisan Park, 139 m above sea level, has a viewing terrace looking over Kochi and Urado Bay. Next to it are Chikurinji, temple 31 of the Shikoku pilgrimage, and the Makino Botanical Garden, and it's a well-known azalea spot.",
+   "floor": "On the slopes of Godaisan (139 m above sea level)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Kochi Station take the MY Yu (MY遊) sightseeing bus to Godaisan Tenbodai (五台山展望台) (Godaisan ticket ¥1,000 for adults)",
+   "cond": "The old observation deck closed and was demolished in April 2022, and the new viewing terrace opened on Sep 22, 2022; the prefecture is also building a new viewing facility, whose opening and hours haven't been announced",
+   "_zh": {
+    "name": "五台山公園 展望露台（五台山公園 展望テラス）",
+    "short": "五台山",
+    "area": "五台山",
+    "near": "MY遊巴士「五台山展望台」下車",
+    "desc": "海拔 139 公尺的五台山公園，展望露台看得到高知市區和浦戶灣。旁邊是四國靈場第 31 號札所竹林寺和縣立牧野植物園，也是杜鵑名所。",
+    "floor": "五台山山腰（五台山海拔 139 公尺）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "高知站搭周遊巴士 MY遊巴士，在「五台山展望台」下車（五台山券大人 1,000 円）",
+    "cond": "舊展望台 2022 年 4 月關閉拆除，2022 年 9 月 22 日新設的展望露台開放；縣府另外在整修新的展望設施，開幕和營業時間還沒公布"
+   }
+  },
+  "washuzan": {
+   "_of": "d7e0960d",
+   "name": "Mt. Washu viewpoint (鷲羽山)",
+   "short": "Mt. Washu",
+   "area": "Shimotsui",
+   "near": "About 5 min walk from the Washuzan Daini Tenbodai (鷲羽山第二展望台) bus stop",
+   "desc": "One of the best-known sights in Setonaikai National Park; from the top you see the islands scattered across the sea, the Seto Ohashi Bridge and Shikoku on the other side. It was named a Japan Night View Heritage site in 2004, and on Saturdays, holidays and some other days the Seto Ohashi Bridge is lit up after sunset.",
+   "floor": "Summit of Mt. Washu (the official site doesn't give the altitude)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Okayama Station take the JR Seto-Ohashi Line to Kojima Station (the official site doesn't give the journey time), then the Shimotsui loop bus Tokohai (とこはい号) about 30 min to Washuzan Daini Tenbodai (鷲羽山第二展望台), and walk about 5 min",
+   "cond": "There are two viewpoints on top, one by the rest house and one by the visitor center; the official site doesn't give hours or say whether they charge",
+   "_zh": {
+    "name": "鷲羽山展望台（鷲羽山）",
+    "short": "鷲羽山",
+    "area": "下津井",
+    "near": "巴士「鷲羽山第二展望台」下車走約 5 分",
+    "desc": "瀨戶內海國立公園裡的代表性景點，從山頂看得到點在海上的多島美、瀨戶大橋和對岸的四國。2004 年選為日本夜景遺產，週六、假日等日子日落後瀨戶大橋會點燈。",
+    "floor": "鷲羽山山頂（官網沒寫標高）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "岡山站搭 JR 瀨戶大橋線到兒島站（官網沒寫車程），轉下津井循環線巴士「とこはい号」約 30 分到「鷲羽山第二展望台」，下車走約 5 分",
+    "cond": "山上有休憩所旁和遊客中心旁兩處展望台，開放時間和收費官網沒寫"
+   }
+  },
+  "achijinja": {
+   "_of": "eb8a9b29",
+   "name": "Achi Shrine (Mt. Tsurugata) (阿智神社)",
+   "short": "Achi Shrine",
+   "area": "Kurashiki Bikan Historical Quarter",
+   "near": "About 15 min walk from JR Kurashiki Station",
+   "desc": "A shrine on Mt. Tsurugata next to the Kurashiki Bikan Historical Quarter; from the grounds you look down on the roofs of the quarter's white-walled houses. The grounds have a wisteria, Achi no Fuji (阿知の藤), 300 to 500 years old.",
+   "floor": "On Mt. Tsurugata (the official site doesn't give the height)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "About 15 min walk from JR Kurashiki Station",
+   "cond": "The official site doesn't give visiting hours or say whether it charges",
+   "_zh": {
+    "name": "阿智神社（鶴形山）",
+    "short": "阿智神社",
+    "area": "倉敷美觀地區",
+    "near": "JR 倉敷站走約 15 分",
+    "desc": "倉敷美觀地區旁鶴形山上的神社，從境內可以俯瞰美觀地區的白壁屋頂。境內有樹齡 300～500 年的藤樹「阿知の藤」。",
+    "floor": "鶴形山上（官網沒寫高度）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 倉敷站走約 15 分",
+    "cond": "參拜時間和收費官網沒寫"
+   }
+  },
+  "okayamaairport": {
+   "_of": "e9ec2b77",
+   "name": "Okayama Momotaro Airport 3rd-floor observation deck (岡山桃太郎空港 送迎デッキ)",
+   "short": "Okayama Airport",
+   "area": "Okayama Airport",
+   "near": "3rd floor of the terminal",
+   "desc": "The observation deck on the 3rd floor of the domestic terminal, where you can watch planes take off and land.",
+   "floor": "3rd floor of the terminal",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "About 30 min by airport bus from JR Okayama Station",
+   "cond": "The official site doesn't give the deck's hours or say whether it charges",
+   "_zh": {
+    "name": "岡山桃太郎機場 3 樓送迎露台（岡山桃太郎空港 送迎デッキ）",
+    "short": "岡山機場",
+    "area": "岡山機場",
+    "near": "航廈 3 樓",
+    "desc": "國內線航廈 3 樓的送迎露台，可以看飛機起降。",
+    "floor": "航廈 3 樓",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 岡山站搭機場巴士約 30 分",
+    "cond": "送迎露台的開放時間和收費官網沒寫"
+   }
+  },
+  "gotoni": {
+   "_of": "83c6e29b",
+   "name": "Sakagura Go to Ni Ten cafe and bar, Takamatsu Symbol Tower 29th floor (酒蔵 伍と弐 天)",
+   "short": "Symbol Tower 29th-floor bar",
+   "area": "Takamatsu Port",
+   "near": "About 3 min walk from JR Takamatsu Station",
+   "desc": "A cafe bar inside the 29th-floor observation space of Symbol Tower. You can't eat or drink in the observation space itself, so this is where to come if you want food and drinks with the view of the Seto Inland Sea and Takamatsu; after 20:00 you also need to order here to see the night view.",
+   "floor": "Inside the 29th-floor observation space of the tower building",
+   "hours": "10:00–23:45 (last order 23:15)",
+   "closed": "Irregular closing days; check the 29th-floor observation space's notices",
+   "station": "About 3 min walk from JR Takamatsu Station, about 5 min from Kotoden Takamatsu-Chikko Station",
+   "cond": "You don't need to be staying anywhere. It's inside the free observation space, and after 20:00 only this bar's customers can use the space; the official site doesn't give prices. Cash, credit cards and e-money accepted",
+   "_zh": {
+    "name": "高松 Symbol Tower 29 樓 CAFE＆BAR 酒蔵 伍と弐 天",
+    "short": "Symbol Tower 29 樓酒吧",
+    "area": "高松港",
+    "near": "JR 高松站走約 3 分",
+    "desc": "Symbol Tower 29 樓展望空間裡的咖啡酒吧。展望空間本身禁止飲食，想邊吃喝邊看瀨戶內海和高松市區就在這裡；20:00 以後要看夜景也要在這裡消費。",
+    "floor": "塔棟 29 樓展望空間內",
+    "hours": "10:00～23:45（最後點餐 23:15）",
+    "closed": "不定休，看 29 樓展望空間的營業公告",
+    "station": "JR 高松站走約 3 分、琴電高松築港站走約 5 分",
+    "cond": "不用住宿。開在免費展望空間裡，20:00 以後展望空間只開放給這家店的客人；價格官網沒寫。可以付現金、信用卡、電子錢包"
+   }
+  },
+  "astro": {
+   "_of": "e2c99d27",
+   "name": "Bar Astro, 21st floor of JR Hotel Clement Takamatsu (バー アストロ)",
+   "short": "Clement Takamatsu 21st floor",
+   "area": "Takamatsu Station",
+   "near": "Next to JR Takamatsu Station (this page of the official site doesn't say how long the walk is)",
+   "desc": "A bar on the 21st floor of JR Hotel Clement Takamatsu; out of the window are the lights moving on the sea at night, a red lighthouse and the lights of passing boats.",
+   "floor": "21st floor",
+   "hours": "17:00–23:00 (last order 22:45)",
+   "closed": "Closed Sundays and Mondays",
+   "station": "In JR Hotel Clement Takamatsu next to JR Takamatsu Station; this page of the official site doesn't say how long the walk is from the station",
+   "cond": "Open to non-guests; no entry under 20. Happy hour 17:00–19:00, any 3 drinks from a set list for ¥2,500; the official site doesn't mention a cover charge",
+   "_zh": {
+    "name": "JR Hotel Clement 高松 21 樓 Bar Astro（バー アストロ）",
+    "short": "Clement 高松 21 樓",
+    "area": "高松站",
+    "near": "JR 高松站旁（官網這頁沒寫走幾分）",
+    "desc": "JR Hotel Clement 高松 21 樓的酒吧，窗外是夜裡海上流動的光、紅色燈塔和往來的船燈。",
+    "floor": "21 樓",
+    "hours": "17:00～23:00（最後點餐 22:45）",
+    "closed": "週日、週一休",
+    "station": "在 JR 高松站旁的 JR Hotel Clement 高松，官網這頁沒寫從車站走幾分",
+    "cond": "不用住宿；未滿 20 歲不能進。17:00～19:00 歡樂時光，限定酒單選 3 杯 2,500 円；座位費官網沒寫"
+   }
+  },
+  "leaders": {
+   "_of": "d45610b9",
+   "name": "Main Bar Leaders, 19th floor of Hotel Granvia Okayama (メインバー リーダーズ)",
+   "short": "Granvia Okayama 19th floor",
+   "area": "Okayama Station",
+   "near": "Next to JR Okayama Station (this page of the official site doesn't say how long the walk is)",
+   "desc": "A 31-seat bar on the 19th floor of Hotel Granvia Okayama, where you can have a drink with Okayama's night view.",
+   "floor": "19th floor",
+   "hours": "17:30–23:30 (last order for food 22:00, drinks 23:00)",
+   "closed": "This page of the official site doesn't give closing days",
+   "station": "In Hotel Granvia Okayama next to JR Okayama Station; this page of the official site doesn't say how long the walk is from the station",
+   "cond": "Open to non-guests. Cover charge ¥1,350 per person (tax included); this page of the official site doesn't mention an age limit",
+   "_zh": {
+    "name": "Hotel Granvia 岡山 19 樓 Main Bar Leaders（メインバー リーダーズ）",
+    "short": "Granvia 岡山 19 樓",
+    "area": "岡山站",
+    "near": "JR 岡山站旁（官網這頁沒寫走幾分）",
+    "desc": "Hotel Granvia 岡山 19 樓的酒吧，共 31 席，可以邊喝酒邊看岡山夜景。",
+    "floor": "19 樓",
+    "hours": "17:30～23:30（餐點最後點餐 22:00、飲料 23:00）",
+    "closed": "官網這頁沒寫公休日",
+    "station": "在 JR 岡山站旁的 Hotel Granvia 岡山，官網這頁沒寫從車站走幾分",
+    "cond": "不用住宿。座位費每人 1,350 円（含稅）；官網這頁沒寫年齡限制"
+   }
+  }
+ },
+ "pages": {
+  "/shikoku/observation-decks/": {
+   "_of": "849a465e",
+   "title": "Shikoku and Okayama Observation Decks: Hours and Prices for {n} Viewpoints, from Takamatsu to Naruto and Matsuyama (Pick a Date)",
+   "desc": "Observation decks in Shikoku and Okayama: opening hours, adult prices and closing days for Symbol Tower, Yashima, Gold Tower, the Seto Ohashi Tower, Kankakei, Uzu-no-Michi, Matsuyama, Kochi and Okayama castles and more. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Shikoku and Okayama observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "{n} places in Shikoku's four prefectures and Okayama where you can go up for a view. Takamatsu and nearby: Symbol Tower's 29th floor, the Kagawa Prefectural Office, Yashima, Gold Tower, the Seto Ohashi Tower, Kotohiragu Shrine, and Kankakei and Angel Road on Shodoshima. Tokushima and Naruto: the Mt. Bizan Ropeway and Uzu-no-Michi. Matsuyama: Matsuyama Castle, the Kururin Ferris wheel, Matsuyama Sogo Park and Dogo Park. Kochi: Kochi Castle and Godaisan. Okayama and Kurashiki: Okayama Castle, Mt. Washu and Achi Shrine. The list also includes airport decks and a few high-floor bars. For shrines, parks and airport decks, official sites often give only the location, with no hours or prices; the table says so where that's the case."
+   ],
+   "picks": [
+    "<b>In central Takamatsu</b>: Symbol Tower's 29th floor is free, 10:00–20:00, with views of the Seto Inland Sea and Yashima; after 20:00 you need to order at the bar on the same floor to stay.",
+    "<b>Yashima</b>: entry to Yashimaru is free, and it's closed Tuesdays; on some Fridays, Saturdays and days before holidays it's open until 21:00, with extra evening shuttle buses.",
+    "<b>Castles</b>: the keeps of Matsuyama Castle (adults ¥520), Kochi Castle (¥500) and Okayama Castle (¥500) all look out over their cities.",
+    "<b>Whirlpools</b>: Naruto's Uzu-no-Michi runs inside the girders of the Onaruto Bridge, ¥510 for adults; about 80 min by bus from JR Tokushima Station.",
+    {
+     "text": "<b>Kankakei on Shodoshima</b>: a return ropeway ticket is ¥2,340 for adults until Dec 10, then ¥2,160 from Dec 11.",
+     "until": "2026-12-10"
+    },
+    {
+     "text": "<b>Kankakei on Shodoshima</b>: a return ropeway ticket is ¥2,160 for adults until Mar 20.",
+     "from": "2026-12-11"
+    },
+    {
+     "dated": [
+      [
+       "2026-12-10",
+       "Gold Tower is closed Dec 10 for equipment maintenance"
+      ],
+      [
+       "2026-12-16",
+       "Uzu-no-Michi is closed Dec 14 to 16, and Matsuyama Castle is closed Dec 16 for cleaning"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": "; ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are there free observation decks in Shikoku?",
+     "a": "These are stated as free: {names_free}. The Kagawa Prefectural Office's 21st floor, Takamatsu Airport, Godaisan and Mt. Washu say neither that they charge nor that they're free.",
+     "alt": "The Kagawa Prefectural Office's 21st floor, Takamatsu Airport, Godaisan and Mt. Washu say neither that they charge nor that they're free."
+    },
+    [
+     "Does the Takamatsu Symbol Tower observation space charge?",
+     "The 29th-floor observation space is open to anyone and free, 10:00–20:00; after 20:00 only customers of the cafe bar on the same floor can go in. No eating or drinking in the observation space. About 3 min walk from JR Takamatsu Station."
+    ],
+    [
+     "How much is the Kankakei Ropeway?",
+     "A return ticket for adults is ¥2,340 from Dec 1 to 10 and ¥2,160 from Dec 11 to Mar 20. Hours are 8:30–17:00 from Dec 1 to 20 and 8:30–16:30 from Dec 21 to Mar 20. If you go up on the last car, you can't do a return trip."
+    ],
+    [
+     "When is the Seto Ohashi Tower closed?",
+     "Mondays, or the next day if Monday is a holiday (for example, closed Jan 12); 9:00–17:00, adults ¥800. About 20 min by bus or taxi from JR Sakaide Station."
+    ],
+    [
+     "How late is Okayama Castle open?",
+     "Usually 9:00–17:30, adults ¥500."
+    ]
+   ],
+   "related": [
+    [
+     "/hiroshima/observation-decks/",
+     "🗼 Hiroshima observation decks",
+     "Miyajima, Onomichi, Fukuyama"
+    ],
+    [
+     "/kansai/observation-decks/",
+     "🌆 Kansai observation decks",
+     "Umeda, Tsutenkaku, Kobe"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Viewpoints whose official sites say they're free"
+    ]
+   ],
+   "_zh": {
+    "lede": "四國四縣加上岡山能上去看景的地方，共 25 處：高松與近郊 11 處（Symbol Tower 29 樓、香川縣廳、屋島、Gold Tower、瀨戶大橋塔、金刀比羅宮、小豆島寒霞溪與天使之路）、德島與鳴門 2 處（眉山纜車、渦之道）、松山 5 處（松山城、Kururin 摩天輪、松山綜合公園、道後公園）、高知 2 處（高知城、五台山）、岡山與倉敷 5 處（岡山城、鷲羽山、阿智神社）。神社、公園與機場的展望處官網常常只寫地點，沒寫時間或收不收，表上照實寫。",
+    "picks": [
+     "<b>在高松市區</b>：Symbol Tower 29 樓免費，10:00～20:00，看得到瀨戶內海和屋島；20:00 以後要在同層的店消費才能留下。",
+     "<b>屋島</b>：やしまーる入館免費，週二休；部分週五、週六與假日前一天開到 21:00，會加開夜間接駁巴士。",
+     "<b>看城</b>：松山城天守大人 520 円、高知城 500 円、岡山城 500 円，三座城的天守都看得到整個市區。",
+     "<b>看漩渦</b>：鳴門的渦之道走在大鳴門橋橋桁裡，大人 510 円；JR 德島站前搭巴士約 80 分。",
+     "<b>小豆島寒霞溪</b>：纜車往返大人 12/1～12/10 2,340 円、12/11 起 2,160 円。",
+     "<b>這陣子要注意</b>：Gold Tower 12/10 設備維護休館；渦之道 12/14～12/16 臨時休館，松山城 12/16 大掃除休館。"
+    ],
+    "faq": [
+     [
+      "四國有免費的觀景台嗎？",
+      "寫明免費的有：Symbol Tower 29 樓、屋島山上、金刀比羅宮、道後公園。香川縣廳 21 樓、高松機場、五台山、鷲羽山沒寫收費也沒寫免費。"
+     ],
+     [
+      "高松 Symbol Tower 展望空間要錢嗎？",
+      "29 樓展望空間誰都能進、免費，10:00～20:00；20:00 以後只有同層咖啡酒吧的客人能進。展望空間禁止飲食。JR 高松站走約 3 分。"
+     ],
+     [
+      "寒霞溪纜車多少錢？",
+      "往返大人 12/1～12/10 是 2,340 円，12/11～3/20 是 2,160 円。12/1～12/20 8:30～17:00，12/21～3/20 8:30～16:30。最後一班上去就不能搭往返。"
+     ],
+     [
+      "瀨戶大橋塔哪天休？",
+      "週一休，遇假日改隔天休（例如 1/12 休），9:00～17:00，大人 800 円。JR 坂出站搭巴士或計程車約 20 分。"
+     ],
+     [
+      "岡山城開到幾點？",
+      "平常 9:00～17:30，大人 500 円。"
+     ]
+    ],
+    "related": [
+     [
+      "/hiroshima/observation-decks/",
+      "🗼 廣島觀景台",
+      "宮島、尾道、福山"
+     ],
+     [
+      "/kansai/observation-decks/",
+      "🌆 關西觀景台懶人包",
+      "梅田、通天閣、神戶"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   }
+  }
+ }
+}

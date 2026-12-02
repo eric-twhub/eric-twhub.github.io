@@ -1,0 +1,283 @@
+{
+ "_of": "4f90d986",
+ "zh_json": "niigata-decks.json",
+ "region": "新潟",
+ "places": {
+  "彌彥": "Yahiko",
+  "新潟": "Niigata"
+ },
+ "cells": {
+  "10:00～日落": "10:00 to sunset",
+  "年末年始也開放；去年 1/1 是 6:00～17:15（可以看元旦日出），今年的時間縣府還沒公布": "Open over New Year; last year Jan 1 was 6:00–17:15 (for the New Year's sunrise), and the prefecture hasn't announced this year's hours yet",
+  "冬季營業切換停駛": "Suspended to switch to winter operation"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For observation floors in buildings, official sites often give only the opening hours and say neither that they charge nor that they're free; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "日和山展望台（新潟市）：高約 9 公尺的小展望塔，沒找到官方的開放時間與介紹，先不放": "Hiyoriyama observatory (日和山展望台, Niigata City): a small observation tower about 9 m high; no official opening hours or description were found, so it's left out for now",
+  "Hotel Okura 新潟 最上層 Starlight：官網只看到聖誕晚餐、年末年始自助餐這類活動場次，沒看到平常對外營業的時間，先不放": "Starlight on the top floor of Hotel Okura Niigata: the official site only shows events such as a Christmas dinner and a New Year buffet, with no regular opening hours to the public, so it's left out for now",
+  "Mediaship 20 樓鐵板燒餐廳：正式餐廳，同層有展望樓層，不另外收": "The teppanyaki restaurant on the 20th floor of Mediaship: a full restaurant; the observation floor on the same floor is listed, so it isn't listed separately",
+  "Hotel 日航新潟 Sky Lounge PANORAMA：在 Befco 展望室同層，展望室免費，寫在 Befco 那一格": "Sky Lounge PANORAMA at Hotel Nikko Niigata: on the same floor as the Befco observation room, which is free; it's covered in the Befco entry",
+  "佐渡尖閣灣揚島遊園：從兩津港搭巴士還要很久，第三方資料的冬季營業與票價彼此不一致，官方營業資訊沒查到，先不放；佐渡其他展望點（大佐渡 Skyline 等）以開車為主": "Senkakuwan Ageshima Park (尖閣湾揚島遊園, Sado): a long bus ride from Ryotsu port, third-party information on winter opening and prices is inconsistent, and no official opening information was found, so it's left out for now; Sado's other viewpoints (such as the Osado Skyline) are mainly for drivers",
+  "彌彥山 Skyline：開車用的山岳道路，沒有大眾運輸，不收（山頂用纜車上去，見彌彥山纜車）": "Yahiko Skyline: a mountain road for cars with no public transport, so it isn't included (the way up to the summit is the Mt. Yahiko Ropeway)"
+ },
+ "decks": {
+  "yahiko": {
+   "_of": "8101b06b",
+   "name": "Mt. Yahiko Ropeway summit station (弥彦山ロープウェイ)",
+   "short": "Mt. Yahiko Ropeway",
+   "area": "Yahiko",
+   "near": "About 2 min by free shuttle bus from beside the worship hall of Yahiko Shrine to the foot station",
+   "desc": "A 1,000 m ropeway, about 5 minutes from the foot station to the summit station. The summit is 634 m above sea level, with the Sea of Japan and Sado Island to the west and the Echigo Plain to the east. At the top there's Panorama Tower, a viewing cabin that turns as it rises about 100 m (about 8 min), and the Climbing Car, an inclined lift between the car park and the observation building with views of the Sea of Japan and Sado. In winter it gets as cold as minus 5 degrees on the mountain.",
+   "floor": "Summit (634 m above sea level)",
+   "hours": "9:00–16:00",
+   "last": "Last car up 15:40, last car down 16:00, about every 18 min (the official site only publishes the times for the current day; these are for Nov 19, and they change with the season and weather)",
+   "closed": "No closing days stated; times change or services stop in bad weather. Suspended Dec 1 to Dec 4, 2026 to switch to winter operation; from Dec 5 only the ropeway and the summit ramen shop are open. Panorama Tower doesn't run in winter: the ropeway company gives its season as April to the end of November, while Niigata Kanko Navi says it closes for winter from Nov 6",
+   "price_detail": "Ropeway: adults (12 and over) ¥1,500 return, ¥800 one way; children (3 to 11) ¥750 return, ¥400 one way; under 3 free. Panorama Tower at the summit costs extra: adults ¥650, children ¥350",
+   "book": "No booking needed",
+   "station": "From Niigata Station take the JR Echigo Line to Yoshida Station and change to the Yahiko Line for Yahiko Station (the official site doesn't give the journey time from Niigata; from Tsubame-Sanjo Station the Yahiko Line takes about 20 min). Walk about 20 min from Yahiko Station to Yahiko Shrine, then take the free shuttle bus from beside the worship hall, about 2 min, to the foot station (it leaves at 5, 20, 35 and 50 past each hour; about 10 min on foot). The ropeway takes about 5 min to the summit station",
+   "_zh": {
+    "name": "彌彥山纜車 山頂站（弥彦山ロープウェイ）",
+    "short": "彌彥山纜車",
+    "area": "彌彥",
+    "near": "彌彥神社拜殿旁搭免費接駁巴士約 2 分到山麓站",
+    "desc": "山麓站到山頂站 1,000 公尺、約 5 分鐘的纜車，山頂標高 634 公尺，西邊是看得到佐渡的日本海，東邊是越後平原。山頂有回轉昇降式展望塔 Panorama Tower（轉著再往上升約 100 公尺，約 8 分），還有連接停車場和展望大樓、看得到日本海與佐渡的斜行電梯 Climbing Car。冬天山上會冷到零下 5 度。",
+    "floor": "山頂（標高 634 公尺）",
+    "hours": "9:00～16:00",
+    "last": "上行末班 15:40、下行末班 16:00，約 18 分一班（官網只公布當天的時刻，這是 11/19 的；季節與天候會改）",
+    "closed": "官網沒寫休日；天候不好會改時間或停駛。2026/12/1～12/4 冬季營業切換停駛，12/5 起只開纜車和山頂拉麵店。Panorama Tower 冬天不開：纜車公司寫營業期是 4 月到 11 月底，にいがた観光ナビ則寫 11/6 起冬季休業",
+    "price_detail": "纜車大人（12 歲以上）往返 1,500 円、單程 800 円；小孩（3～11 歲）往返 750 円、單程 400 円，3 歲以下免費。山頂回轉昇降展望塔 Panorama Tower 另外收費，大人 650 円、小孩 350 円",
+    "book": "不用預約",
+    "station": "新潟站搭 JR 越後線到吉田站換彌彥線到彌彥站（官網沒寫從新潟站要多久；燕三條站搭彌彥線約 20 分），彌彥站走約 20 分到彌彥神社，從拜殿旁搭免費接駁巴士約 2 分到山麓站（每小時 5、20、35、50 分發車，走路約 10 分），纜車約 5 分到山頂站"
+   }
+  },
+  "kijdeck": {
+   "_of": "cff8cac0",
+   "name": "Niigata Airport 4th-floor observation deck (展望デッキ)",
+   "short": "Niigata Airport",
+   "area": "Matsuhama",
+   "near": "About 25 to 33 min by airport bus from Niigata Station",
+   "desc": "The observation deck on the 4th floor of the Niigata Airport terminal, where you can watch planes and the ground crews' vehicles up close.",
+   "floor": "4th floor of the terminal",
+   "hours": "7:10–20:00",
+   "closed": "May close in bad weather; hours change when the flight schedule changes",
+   "price_detail": "Adults ¥100, children ¥50, with group discounts",
+   "book": "No booking needed",
+   "station": "About 25 to 33 min by airport bus from Niigata Station",
+   "_zh": {
+    "name": "新潟機場 4 樓展望デッキ",
+    "short": "新潟機場",
+    "area": "松濱",
+    "near": "新潟站搭機場巴士約 25～33 分",
+    "desc": "新潟機場航廈 4 樓的展望デッキ，可以近看起降的客機和地勤作業車。",
+    "floor": "航廈 4 樓",
+    "hours": "7:10～20:00",
+    "closed": "天候不好可能關閉；航班時刻改了開放時間會跟著變",
+    "price_detail": "大人 100 円、小孩 50 円，有團體折扣",
+    "book": "不用預約",
+    "station": "新潟站搭機場巴士約 25～33 分"
+   }
+  },
+  "befco": {
+   "_of": "bbc82d8f",
+   "name": "Befco Bakauke observation room, Toki Messe (Befcoばかうけ展望室)",
+   "short": "Toki Messe 31st floor",
+   "area": "Bandaijima",
+   "near": "Right at the Toki Messe (朱鷺メッセ) bus stop",
+   "desc": "On the 31st floor of the Toki Messe Bandaijima Building, about 125 m above the ground, this is the highest observation room on the Sea of Japan coast, with a 360-degree view of Niigata, the Sea of Japan, Sado Island and the Gozu mountains. To the south are Niigata Station, the city and the Bandai Bridge over the Shinano River, a popular night-view photo spot; to the west, the old town around the former Niigata Customs House and Sado Island out at sea; to the east, the Gozu mountains right in front, with fishing boats coming and going below; to the north, Niigata West Port, used by Sado Kisen and Shin Nihonkai ferries, with Awashima island in the distance.",
+   "floor": "31st floor (about 125 m above the ground; the building is 140.5 m tall)",
+   "hours": "8:00–22:00",
+   "last": "21:30",
+   "closed": "No regular closing day stated; closes for events or other reasons",
+   "station": "From stop 17 at the Niigata Station bus terminal take the Toki Messe / Sado Kisen line, about 14 min (Niigata Kanko Navi says about 16 min), to Toki Messe (朱鷺メッセ); or walk about 20 min from the Bandai exit of Niigata Station",
+   "cond": "The observation room is free. On the same floor, Sky Lounge PANORAMA (10:00–20:00, last order 19:30) lets you eat with the view, but you don't need to order to use the observation room. Hours are shortened or it closes when there are events",
+   "_zh": {
+    "name": "Befco 米菓展望室（Befcoばかうけ展望室）",
+    "short": "朱鷺 Messe 31 樓",
+    "area": "萬代島",
+    "near": "巴士「朱鷺メッセ」下車就到",
+    "desc": "朱鷺 Messe 萬代島大樓 31 樓、地上約 125 公尺，是日本海側最高的展望室，360 度看得到新潟市區、日本海、佐渡島和五頭連峰。南側是新潟站與市區、信濃川上的萬代橋，是熱門夜景攝影點；西側是舊新潟稅關所在的老街一帶和日本海上的佐渡島；東側眼前是五頭連峰，腳下有漁船進出；北側是佐渡汽船、新日本海渡輪進出的新潟西港，遠方看得到粟島。",
+    "floor": "31 樓（地上約 125 公尺，大樓高 140.5 公尺）",
+    "hours": "8:00～22:00",
+    "last": "21:30",
+    "closed": "官網沒寫固定休日；有活動或其他原因會休館",
+    "station": "新潟站巴士總站 17 號乘車處搭「朱鷺メッセ・佐渡汽船」線約 14 分（にいがた観光ナビ寫約 16 分），「朱鷺メッセ」下車；從新潟站萬代口走約 20 分",
+    "cond": "展望室免費；同層的 Sky Lounge PANORAMA（10:00～20:00，最後點餐 19:30）可以邊吃邊看，不消費也能上展望室。有活動時會縮短時間或休館"
+   }
+  },
+  "mediaship": {
+   "_of": "8ecd89e3",
+   "name": "Mediaship 20th-floor observation floor, Sora no Hiroba (メディアシップ そらの広場)",
+   "short": "Mediaship 20th floor",
+   "area": "Bandai",
+   "near": "About 10 min walk from Niigata Station",
+   "desc": "The Niigata Nippo newspaper building. Its 20th-floor observation floor, about 100 m above the ground, has a 360-degree view, with sunsets over the Sea of Japan and Niigata's night view.",
+   "floor": "20th floor (about 100 m above the ground)",
+   "hours": "8:00–23:00",
+   "closed": "Not stated",
+   "station": "About 10 min walk or about 5 min by taxi from Niigata Station",
+   "cond": "The official site doesn't mention a charge; entry may be restricted during events",
+   "_zh": {
+    "name": "Mediaship 20 樓そらの広場 展望樓層（メディアシップ）",
+    "short": "Mediaship 20 樓",
+    "area": "萬代",
+    "near": "新潟站走約 10 分",
+    "desc": "新潟日報的大樓，20 樓展望樓層地上約 100 公尺，360 度景觀，可以看日本海的夕陽和新潟夜景。",
+    "floor": "20 樓（地上約 100 公尺）",
+    "hours": "8:00～23:00",
+    "closed": "官網沒寫",
+    "station": "新潟站走約 10 分，搭計程車約 5 分",
+    "cond": "官網沒寫收費；有活動時會限制入場"
+   }
+  },
+  "next21": {
+   "_of": "74c61882",
+   "name": "NEXT21 19th-floor viewing lounge (NEXT21 展望ラウンジ)",
+   "short": "NEXT21",
+   "area": "Furumachi",
+   "near": "1 min walk from the Furumachi (古町) bus stop",
+   "desc": "A commercial complex in Furumachi. The viewing lounge on the 19th, top floor, 101 m above the ground, looks over central Niigata and out to the Sea of Japan, with sunsets and a night view.",
+   "floor": "19th floor (101 m above the ground)",
+   "hours": "8:30–21:00",
+   "closed": "Not stated",
+   "station": "From Niigata Station take the B1 Bandai-bashi line bus about 10 min to Furumachi (古町), then walk 1 min; or walk about 25 min from Niigata Station. Take the glass lift to the 18th floor, then the escalator up to the 19th",
+   "cond": "Anyone can go in; the official site doesn't mention a charge. It may be closed during events. Wheelchair users should ask the security guard or the disaster prevention center",
+   "_zh": {
+    "name": "NEXT21 19 樓展望 Lounge（NEXT21 展望ラウンジ）",
+    "short": "NEXT21",
+    "area": "古町",
+    "near": "巴士「古町」下車走 1 分",
+    "desc": "古町的商業複合大樓，最上層 19 樓的展望 Lounge 在地上 101 公尺，可以一覽新潟市區，看得到日本海，也能看夕陽和夜景。",
+    "floor": "19 樓（地上 101 公尺）",
+    "hours": "8:30～21:00",
+    "closed": "官網沒寫",
+    "station": "新潟站搭 B1 萬代橋線巴士約 10 分，「古町」下車走 1 分；從新潟站走約 25 分。搭透明電梯到 18 樓，再搭手扶梯上 19 樓",
+    "cond": "誰都可以自由進入，官網沒寫收費；有活動時可能不能進。坐輪椅的人請找警衛或防災中心"
+   }
+  },
+  "kencho": {
+   "_of": "180f9076",
+   "name": "Niigata Prefectural Office 18th-floor observation corridor (新潟県庁 展望回廊)",
+   "short": "Niigata Prefectural Office",
+   "area": "Shinkocho",
+   "near": "Right at the Kencho (県庁) bus stop",
+   "desc": "An indoor, glass-walled corridor on the 18th floor of the prefectural office's administration building, about 67 m above the ground, with a 360-degree view that takes in the Sea of Japan and Mt. Yahiko.",
+   "floor": "18th floor of the administration building (about 67 m above the ground)",
+   "hours": "8:30–17:15",
+   "closed": "No closing days; weekdays 8:30–17:15, weekends and holidays 10:00 to sunset",
+   "station": "From stop 14 at the Niigata Station bus terminal take the C1 Kencho line, about 22 min, to Kencho (県庁); or from stop 10 take the S2 Toyano line or S3 Mizushimacho line, about 18 min, to Kencho-mae (県庁前). About 10 min by taxi from Niigata Station",
+   "cond": "Free; on weekends and holidays only the 18th-floor observation corridor is open",
+   "_zh": {
+    "name": "新潟縣廳 18 樓展望回廊（新潟県庁 展望回廊）",
+    "short": "新潟縣廳",
+    "area": "新光町",
+    "near": "巴士「県庁」下車就到",
+    "desc": "新潟縣廳行政廳舍 18 樓，地上約 67 公尺、玻璃帷幕的室內回廊，360 度看得到日本海和彌彥山。",
+    "floor": "行政廳舍 18 樓（地上約 67 公尺）",
+    "hours": "8:30～17:15",
+    "closed": "無；平日 8:30～17:15，週六日與假日 10:00～日落",
+    "station": "新潟站巴士總站 14 號乘車處搭 C1 縣廳線約 22 分「県庁」下車；或 10 號乘車處搭 S2 鳥屋野線、S3 水島町線約 18 分「県庁前」下車。從新潟站搭計程車約 10 分",
+    "cond": "免費；週六日與假日只開放 18 樓展望回廊"
+   }
+  }
+ },
+ "pages": {
+  "/niigata/observation-decks/": {
+   "_of": "5185bb00",
+   "title": "Niigata Observation Decks: Hours and Prices for {n} Decks, from Toki Messe to Mt. Yahiko (Pick a Date)",
+   "desc": "Observation decks in Niigata and on Mt. Yahiko: opening hours, adult prices and closing days for the 31st floor of Toki Messe, Mediaship, NEXT21, the Niigata Prefectural Office, Niigata Airport and the Mt. Yahiko Ropeway. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Niigata observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "{n} places in Niigata and on Mt. Yahiko where you can go up for a view: four high-rises (the 31st floor of Toki Messe, the 20th floor of Mediaship, the 19th floor of NEXT21 and the 18th floor of the Niigata Prefectural Office), the 4th-floor observation deck at Niigata Airport, and the Mt. Yahiko Ropeway, which you can reach by train and bus. Of the four high-rises, Toki Messe and the prefectural office say they're free; the other two don't mention a charge."
+   ],
+   "picks": [
+    "<b>If you only go to one</b>: the 31st floor of Toki Messe is free and open until 22:00, with views of the Bandai Bridge, central Niigata and, on clear days, Sado Island; it's about 14 min by bus from stop 17 at the Niigata Station bus terminal.",
+    "<b>Sunsets</b>: the 20th floor of Mediaship is open until 23:00 and the 19th floor of NEXT21 until 21:00; both look out to sunsets over the Sea of Japan.",
+    "<b>Weekends</b>: the 18th-floor observation corridor of the Niigata Prefectural Office opens from 10:00 until sunset on weekends, and 8:30–17:15 on weekdays.",
+    "<b>Mt. Yahiko</b>: the ropeway is ¥1,500 return for adults, and from the top you see the Sea of Japan, Sado and the Echigo Plain. Panorama Tower at the summit stops in winter, but the ropeway keeps running; the official site posts each day's timetable."
+   ],
+   "faq": [
+    {
+     "q": "Are there free observation decks in Niigata?",
+     "a": "These are stated as free: {names_free}. The 20th floor of Mediaship and the 19th floor of NEXT21 say neither that they charge nor that they're free, and anyone can go in.",
+     "alt": "The 20th floor of Mediaship and the 19th floor of NEXT21 say neither that they charge nor that they're free, and anyone can go in."
+    },
+    [
+     "How late is the Toki Messe observation room open?",
+     "8:00–22:00, and it's free. On the same floor, Sky Lounge PANORAMA (10:00–20:00) lets you eat with the view, but you don't need to order to use the observation room; hours are shortened or it closes when there are events."
+    ],
+    [
+     "Is the Niigata Prefectural Office observation corridor open on weekends?",
+     "Yes. Weekdays 8:30–17:15; weekends and holidays from 10:00 until sunset, when only the 18th-floor observation corridor is open. It's also open over New Year, but the prefecture hasn't announced the New Year's Day hours yet."
+    ],
+    [
+     "Does the Niigata Airport observation deck charge?",
+     "Yes. The 4th-floor observation deck is ¥100 for adults, open 7:10–20:00, with planes taking off and landing up close. About 25 to 33 min by airport bus from Niigata Station."
+    ]
+   ],
+   "related": [
+    [
+     "/tohoku/observation-decks/",
+     "🗼 Tohoku observation decks",
+     "Aomori, Akita, Hachinohe, Fukushima"
+    ],
+    [
+     "/sendai/observation-decks/",
+     "🗼 Sendai observation decks",
+     "Sendai, Matsushima, Yamadera, Zao"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Viewpoints whose official sites say they're free"
+    ]
+   ],
+   "_zh": {
+    "lede": "新潟市區與彌彥山能上去看景的地方，共 6 處：朱鷺 Messe 31 樓、Mediaship 20 樓、NEXT21 19 樓、新潟縣廳 18 樓四座高樓，新潟機場 4 樓展望デッキ，以及搭電車加巴士到得了的彌彥山纜車。四座高樓裡朱鷺 Messe 與縣廳寫明免費，另外兩座沒寫收費。",
+    "picks": [
+     "<b>只去一個</b>：朱鷺 Messe 31 樓免費、開到 22:00，看得到萬代橋、新潟市區和天氣好時的佐渡島；新潟站巴士總站 17 號乘車處搭車約 14 分。",
+     "<b>看夕陽</b>：Mediaship 20 樓開到 23:00、NEXT21 19 樓開到 21:00，都看得到日本海的夕陽。",
+     "<b>週末</b>：新潟縣廳 18 樓展望回廊週末 10:00 開到日落，平日 8:30～17:15。",
+     "<b>彌彥山</b>：纜車往返大人 1,500 円，山頂看得到日本海與佐渡、越後平原；山頂的 Panorama Tower 冬天停，纜車照開，官網每天公布當天時刻。"
+    ],
+    "faq": [
+     [
+      "新潟有免費的觀景台嗎？",
+      "寫明免費的有：朱鷺 Messe 31 樓、新潟縣廳。Mediaship 20 樓與 NEXT21 19 樓沒寫收費也沒寫免費，誰都可以進去。"
+     ],
+     [
+      "朱鷺 Messe 展望室開到幾點？",
+      "8:00～22:00，免費。同層的 Sky Lounge PANORAMA 10:00～20:00 可以邊吃邊看，不消費也能上展望室；有活動時會縮短時間或休館。"
+     ],
+     [
+      "新潟縣廳展望回廊週末有開嗎？",
+      "有。平日 8:30～17:15，週六日與假日 10:00 開到日落，週末只開放 18 樓展望回廊。年末年始也開放，元旦的時間縣府還沒公布。"
+     ],
+     [
+      "新潟機場展望デッキ要錢嗎？",
+      "要。4 樓展望デッキ大人 100 円，7:10～20:00，可以近看飛機起降。新潟站搭機場巴士約 25～33 分。"
+     ]
+    ],
+    "related": [
+     [
+      "/tohoku/observation-decks/",
+      "🗼 東北觀景台",
+      "青森、秋田、八戶、福島"
+     ],
+     [
+      "/sendai/observation-decks/",
+      "🗼 仙台觀景台",
+      "仙台、松島、山寺、藏王"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   }
+  }
+ }
+}

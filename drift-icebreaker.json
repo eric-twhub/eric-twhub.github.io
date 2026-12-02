@@ -1,0 +1,752 @@
+{
+ "checked": "2026-12-02",
+ "name": "北海道流冰破冰船（網走 Aurora 號、紋別 Garinko 號）",
+ "name_ja": "流氷砕氷船（網走 おーろら／紋別 ガリンコ号）",
+ "name_en": "Hokkaido drift ice icebreakers (Abashiri Aurora / Mombetsu Garinko Go)",
+ "drift_ice": {
+  "text": "氣象廳 1991～2020 年平年值：網走流冰初日 1/22（平年並範圍 1/19～1/27）、流冰靠岸初日 2/4（1/30～2/10）、流冰終日 4/6；紋別流冰初日 1/24、靠岸初日 2/9、終日 3/30（紋別 2007 年起不再觀測，平年值是 17 年的資料）。流冰初日是第一次在視野內海面看到流冰的日子；靠岸初日是流冰靠岸、沿岸水道消失、船無法航行的第一天。",
+  "normals": [
+   {
+    "place": "網走",
+    "first_ice": "01-22",
+    "first_ice_range": "01-19～01-27",
+    "fast_ice": "02-04",
+    "fast_ice_range": "01-30～02-10",
+    "last_ice": "04-06",
+    "note": "流冰終日 2021 年起不再觀測"
+   },
+   {
+    "place": "紋別",
+    "first_ice": "01-24",
+    "first_ice_range": "01-20～01-27",
+    "fast_ice": "02-09",
+    "fast_ice_range": "02-04～02-12",
+    "last_ice": "03-30",
+    "note": "2007 年起不再觀測，平年值依 17 年資料"
+   }
+  ],
+  "this_season": "2026～27 季的流冰初日、靠岸初日，網走地方氣象台要等觀測到才會發布海氷情報。",
+  "history": [
+   {
+    "season": "2025 年",
+    "text": "網走流冰初日 2/15，比平年晚 24 天，是 1946 年有統計以來最晚；靠岸初日 2/17，比平年晚 13 天。",
+    "src": [
+     "https://www.data.jma.go.jp/abashiri/shosai/seaice_report/seaice_report2025-1.pdf",
+     "https://www.data.jma.go.jp/abashiri/shosai/seaice_report/seaice_report2025-2.pdf"
+    ]
+   },
+   {
+    "season": "2024 年",
+    "text": "網走流冰初日 1/19、靠岸初日 1/22。",
+    "src": "https://www.data.jma.go.jp/abashiri/shosai/seaice_report/seaice_report2025-2.pdf"
+   }
+  ],
+  "src": [
+   "https://www.data.jma.go.jp/kaiyou/db/seaice/hokkaido/hokkaido_normal.html",
+   "https://www.data.jma.go.jp/abashiri/shosai/seaice_report.html"
+  ]
+ },
+ "sites": [
+  {
+   "name": "網走流冰觀光破冰船 Aurora 號",
+   "name_ja": "網走流氷観光砕氷船おーろら",
+   "name_en": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+   "season": {
+    "start": "2027-01-20",
+    "end": "2027-03-31",
+    "text": "2026～27 冬季航期 1 月 20 日到 3 月 31 日，2027/1/20（三）是冬季開航日。",
+    "src": "https://www.ms-aurora.com/abashiri/prices/"
+   },
+   "hours": [
+    {
+     "period": "大型船 Aurora，1/20～1/31",
+     "open": "09:00",
+     "close": "15:00",
+     "last_entry": null,
+     "note": "每天 4 班：9:00、11:00、13:00、15:00 出航，每趟約 1 小時。出航前 20 分鐘要辦好登船手續，出航前 5 分鐘停止受理。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "period": "大型船 Aurora，2 月",
+     "open": "09:30",
+     "close": "15:30",
+     "last_entry": null,
+     "note": "固定 5 班：9:30、11:00、12:30、14:00、15:30；另有不定期加開的 8:00 與 16:45 班。每趟約 1 小時，時間可能依流冰狀況前後調整。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "period": "大型船 Aurora，3/1～3/14",
+     "open": "09:30",
+     "close": "15:30",
+     "last_entry": null,
+     "note": "每天 5 班：9:30、11:00、12:30、14:00、15:30。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "period": "大型船 Aurora，3/15～3/31",
+     "open": "09:30",
+     "close": "13:30",
+     "last_entry": null,
+     "note": "每天 3 班：9:30、11:30、13:30。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "period": "小型船 Aurora 3（外海航線，預定 3 月）",
+     "open": "09:00",
+     "close": "13:00",
+     "last_entry": null,
+     "note": "9:00、13:00 兩班，標示為臨時班次，每趟約 2 小時；沒有流冰時停航。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    }
+   ],
+   "closed_days": {
+    "text": "航期內每天航行，但天候、海況不佳會停航；出航約 1 小時前決定開不開。人數不足最低出航人數也可能停航。已預約的人不會個別通知，要自己看官網當天運航狀況。",
+    "src": "https://www.ms-aurora.com/abashiri/faq/"
+   },
+   "fees": [
+    {
+     "who": "大人（國中生以上），大型船",
+     "price": 7000,
+     "price_text": "7,000 日圓（含稅）",
+     "note": "15 人以上團體 6,650 日圓。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "who": "小學生，大型船",
+     "price": 3500,
+     "price_text": "3,500 日圓（含稅）",
+     "note": "團體 3,330 日圓。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "who": "幼兒",
+     "price": 0,
+     "price_text": "免費",
+     "note": "",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "who": "大型船特別席（加價）",
+     "price": 500,
+     "price_text": "500 日圓",
+     "note": "2 樓前方的指定座位，共 50 席，不接受預約，當天上船後先到先坐，開船後船員來收費。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "who": "大人（國中生以上），小型船 Aurora 3 外海航線",
+     "price": 9800,
+     "price_text": "9,800 日圓（含稅）",
+     "note": "團體 9,310 日圓。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "who": "小學生，小型船 Aurora 3 外海航線",
+     "price": 4900,
+     "price_text": "4,900 日圓（含稅）",
+     "note": "團體 4,660 日圓。",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "who": "持身心障礙手冊（第一種、療育手冊 A、精神障礙 1～3 級）",
+     "price": null,
+     "price_text": "基本票價 5 折",
+     "note": "網路預約先付一般價，當天在窗口出示手冊後退差額。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    }
+   ],
+   "reservation": {
+    "needed": "partial",
+    "text": "不是完全預約制，當天有空位就能上船；客滿會被拒，建議先預約。網路預約用信用卡先付款，也可以打電話（0152-43-6000，受理 9:00～17:00；1/20 開航前週末與假日不接電話）。座位全部自由入座，照排隊順序上船。不論網路或電話預約，每位乘客都要填乘船名簿，可先從官網下載填好帶去。",
+    "src": "https://www.ms-aurora.com/abashiri/faq/"
+   },
+   "refund": {
+    "text": "自己取消：搭船前一天 23:59 前免費，當天 0:00 起收 100%。因天候、海況停航：全額退費，網路刷卡的由公司取消刷卡或退回信用卡，不用自己操作；但交通、住宿等其他費用不補償。航線變更或縮短航程時，依航行距離、時間等，照公司標準可能部分退費。自己遲到不退費。",
+    "no_ice": "沒有流冰時，大型船改成到能取岬的海上遊覽照常開；小型船 Aurora 3 停航。沒有流冰照常開船時退不退費，官方沒寫。",
+    "src": [
+     "https://www.ms-aurora.com/abashiri/cancel/",
+     "https://www.ms-aurora.com/abashiri/faq/",
+     "https://www.ms-aurora.com/abashiri/prices/"
+    ]
+   },
+   "highlights": [
+    {
+     "name": "大型船 Aurora",
+     "name_ja": "大型船おーろら",
+     "en": "Aurora (large icebreaker)",
+     "what": "用船身重量壓碎流冰前進的破冰船，一趟約 1 小時，1 小時內最遠開到單程 10 公里，不一定每趟都到得了流冰帶；船上有暖氣客艙、戶外甲板、2 樓小賣部與男女廁所。",
+     "hours": "見班表",
+     "price": "大人 7,000 日圓",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "name": "小型船 Aurora 3 外海航線",
+     "name_ja": "小型船おーろら3 沖合航路",
+     "en": "Aurora 3 offshore route",
+     "what": "約 2 小時的外海航線，有流冰才開，預定 3 月出航。",
+     "hours": "9:00、13:00",
+     "price": "大人 9,800 日圓",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "name": "流冰上的野生動物",
+     "name_ja": "流氷の動物たち",
+     "en": "Wildlife on the drift ice",
+     "what": "運氣好可以看到虎頭海鵰、白尾海鵰、在流冰上休息的海豹，偶爾有北狐、蝦夷鹿；野生動物不保證看得到，船上也看不到冰海天使（クリオネ）。",
+     "hours": "",
+     "price": "",
+     "src": "https://www.ms-aurora.com/abashiri/about/"
+    }
+   ],
+   "access": [
+    {
+     "from": "網走站",
+     "steps": "網走站搭往乘船處的直達巴士約 10 分鐘，或搭計程車、開車約 8 分鐘，到道之驛「流氷街道網走」，Aurora 號就在這裡上船。",
+     "fare": null,
+     "fare_note": "巴士車資官方頁面沒寫。",
+     "mins": "巴士約 10 分鐘",
+     "transfers": 0,
+     "last_back": null,
+     "src": [
+      "https://www.ms-aurora.com/abashiri/access/"
+     ]
+    },
+    {
+     "from": "女滿別機場",
+     "steps": "女滿別機場搭直達巴士到網走站（約 30 分鐘；網走市觀光協會寫網走巴士總站到機場約 35 分鐘），再轉直達巴士約 10 分鐘到道之驛「流氷街道網走」。機場往網走的巴士配合航班到站發車；網走往機場的巴士在班機起飛前約 70 分鐘從網走巴士總站發車。",
+     "fare": null,
+     "fare_note": "機場巴士與市內巴士車資官方頁面沒寫。",
+     "mins": "約 40～45 分鐘（不含轉車等候）",
+     "transfers": 1,
+     "last_back": null,
+     "src": [
+      "https://www.ms-aurora.com/abashiri/access/",
+      "https://visit-abashiri.jp/access/"
+     ]
+    },
+    {
+     "from": "札幌",
+     "steps": "札幌站搭 JR 特急オホーツク（鄂霍次克號）直達網走站，每天 2 班：6:52 發（1 號，12:17 到）、15:30 發（3 號，20:52 到）。其他時段可搭特急到旭川，再轉往網走的大雪號（約 4 小時）。網走站再轉巴士約 10 分鐘到乘船處。JR 北海道的特急全車指定席，要先劃位。",
+     "fare": 10870,
+     "fare_note": "JR 車資 7,700 日圓＋特急指定席 3,170 日圓＝10,870 日圓（單程，大人，札幌到網走直達）。網走站到乘船處的巴士車資另計。",
+     "mins": "特急約 5 小時 22～25 分，加巴士約 10 分鐘",
+     "transfers": 1,
+     "last_back": "直達札幌最晚 14:36 網走站發（特急オホーツク 4 號，20:02 到札幌）；在旭川轉車最晚 17:49 網走站發（大雪號，旭川轉特急 Lilac 46 號，23:25 到札幌）。以上為 2027/2/10 的時刻。",
+     "src": [
+      "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%B6%B2%E8%B5%B0&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=6&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+      "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%B6%B2%E8%B5%B0&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=12&minute=30&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+      "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E7%B6%B2%E8%B5%B0&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=12&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+      "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E7%B6%B2%E8%B5%B0&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2027&month=02&day=10&hour=15&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+      "https://www.ms-aurora.com/abashiri/access/"
+     ]
+    },
+    {
+     "from": "紋別（Garinko 號）",
+     "steps": "冬季「東北海道 Express Bus」1 號：紋別市內飯店 10:00、紋別 Garinko Station 10:15 發，12:45 到 Aurora 號乘船處（道之驛「流氷街道網走」），停留 150 分鐘，2～3 月可在停留時間內搭 14:00 的 Aurora 號；之後續開往宇登呂。要在搭車 3 天前 17:00 前預約。",
+     "fare": 5900,
+     "fare_note": "紋別到網走 5,900 日圓（大人，含鄂霍次克流冰信託運動協力金 200 日圓；兒童 2,950 日圓）。",
+     "mins": "約 2 小時 30 分",
+     "transfers": 0,
+     "last_back": "回紋別：2 號 13:10 從 Aurora 號乘船處發車，15:20 到紋別 Garinko Station。",
+     "src": [
+      "https://easthokkaido.com/expressbus_winter/route1/",
+      "https://easthokkaido.com/expressbus_winter/route2/"
+     ]
+    }
+   ],
+   "passes": [
+    {
+     "name": "北海道鐵路周遊券",
+     "en": "Hokkaido Rail Pass",
+     "price": 22000,
+     "price_text": "連續 5 日：預購 22,000 日圓、車站購買 23,000 日圓；連續 7 日 28,000／29,000 日圓；連續 10 日 37,000／38,000 日圓（兒童 6～11 歲半價）",
+     "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本（在留卡、護照影本不受理）。",
+     "covers": "JR 北海道全線（北海道新幹線除外）特急、快速、普通列車的普通車廂指定席與自由席，可坐札幌到網走的特急オホーツク與大雪號。JR 北海道的特急全車指定席，上車前要先劃位。",
+     "where": "日本境外旅行社的兌換券、JR-EAST Train Reservation，或北海道指定車站",
+     "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+    }
+   ],
+   "rules": [
+    {
+     "text": "每位乘客都要填乘船名簿（網路、電話預約都一樣）。",
+     "src": "https://www.ms-aurora.com/abashiri/"
+    },
+    {
+     "text": "為避免打擾其他乘客與保護隱私，個人以營利為目的的直播謝絕。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "text": "全船自由座，不論有沒有預約，都照在剪票口排隊的順序上船。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    }
+   ],
+   "winter_tips": [
+    {
+     "text": "客艙有暖氣，但到戶外的展望甲板、側甲板非常冷，氣溫約零下 10 度到 0 度，海上更冷。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "text": "流冰是自然現象，不保證看得到；流冰會隨風和潮流移動，前一天有、隔天沒有是常有的事，也沒有比較容易看到的時段。往年 2 月中旬到 3 月上旬看到的機率較高，但近年流冰靠岸變晚、面積變小。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "text": "即使浪高在航行標準內，船也可能晃得厲害；船上不提供暈船藥，要自己準備。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "text": "大型船上下船有工作人員協助，但船內移動要走樓梯，輪椅使用有很大限制。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    },
+    {
+     "text": "道之驛「流氷街道網走」1 樓有投幣置物櫃，停車場免費。",
+     "src": "https://www.ms-aurora.com/abashiri/faq/"
+    }
+   ],
+   "history": [
+    {
+     "season": "2024 年",
+     "text": "流冰初日 1/20、靠岸 1/22、流冰航行 1/20～3/28 共 51 天，流冰體驗率 83%、出航率 88%。",
+     "src": "https://www.ms-aurora.com/abashiri/about/"
+    },
+    {
+     "season": "2023 年",
+     "text": "流冰初日 2/5、靠岸 2/10、流冰航行 2/3～3/12 共 32 天，流冰體驗率 68%、出航率 84%。",
+     "src": "https://www.ms-aurora.com/abashiri/about/"
+    }
+   ],
+   "unverified": [
+    "網走站、女滿別機場到 Aurora 號乘船處的巴士車資與時刻，官方頁面沒寫。",
+    "沒有流冰、大型船改成到能取岬的海上遊覽時，退不退費或補差額，官方沒寫。",
+    "小型船 Aurora 3 是否每天都開、3 月哪幾天開，官方只寫「3 月預定」且標為臨時班次。",
+    "2025、2026 年的流冰體驗率與出航率，官方表格只更新到 2024 年。",
+    "英文名稱官方沒有統一寫法，用的是意譯。"
+   ],
+   "conflicts": [
+    {
+     "what": "札幌到網走站的時間",
+     "text": "Aurora 號交通頁同一頁寫了「約 5 小時 30 分」與「約 5 小時 50 分」兩種；2027/2/10 的 JR 時刻特急直達是 5 小時 22～25 分。這裡照 JR 時刻。",
+     "src": "https://www.ms-aurora.com/abashiri/access/"
+    },
+    {
+     "what": "女滿別機場到網走的巴士時間",
+     "text": "Aurora 號寫直達巴士約 30 分鐘到網走站；網走市觀光協會寫網走巴士總站到機場約 35 分鐘。兩個都列。",
+     "src": "https://visit-abashiri.jp/access/"
+    }
+   ],
+   "upcoming": [
+    {
+     "what": "Aurora 號冬季開航",
+     "date": "2027-01-20",
+     "kind": "on",
+     "src": "https://www.ms-aurora.com/abashiri/news/detail/?id=657"
+    },
+    {
+     "what": "2 月班表開始（最多每天 7 班，含不定期班）",
+     "date": "2027-02-01",
+     "kind": "from",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "what": "3 月下旬改每天 3 班",
+     "date": "2027-03-15",
+     "kind": "from",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    },
+    {
+     "what": "Aurora 號冬季航期結束",
+     "date": "2027-03-31",
+     "kind": "until",
+     "src": "https://www.ms-aurora.com/abashiri/prices/"
+    }
+   ]
+  },
+  {
+   "name": "紋別流冰破冰船 Garinko 號 III IMERU",
+   "name_ja": "流氷砕氷船ガリンコ号Ⅲ IMERU",
+   "name_en": "Garinko Go III IMERU",
+   "season": {
+    "start": "2027-01-15",
+    "end": "2027-03-31",
+    "text": "2027 年冬季航期 1 月 15 日（五）到 3 月 31 日（三），每天航行；2026/10/9 已開放預約。",
+    "src": "https://o-tower.co.jp/garinkogo.html"
+   },
+   "hours": [
+    {
+     "period": "1/15～1/31（每天）",
+     "open": "10:00",
+     "close": "15:00",
+     "last_entry": null,
+     "note": "每天 3 班：10:00、12:00、14:00。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週一（2/1、2/8、2/15、2/22）",
+     "open": "10:30",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週二（2/2、2/9、2/16、2/23 假日）",
+     "open": "08:45",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "8:45、10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週三（2/3、2/10、2/17、2/24）",
+     "open": "10:30",
+     "close": "14:30",
+     "last_entry": null,
+     "note": "10:30、12:30、14:30。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週四（2/4、2/11 假日、2/18、2/25）",
+     "open": "08:45",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "8:45、10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週五（2/5、2/12、2/19、2/26）",
+     "open": "10:30",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "2 月，週六日（2/6～7、2/13～14、2/20～21、2/27～28）",
+     "open": "08:45",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "8:45、10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "3/1（一）、3/5（五）",
+     "open": "10:30",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "3/2（二）、3/4（四）、3/6～3/7（六日）",
+     "open": "08:45",
+     "close": "16:15",
+     "last_entry": null,
+     "note": "8:45、10:30、12:30、14:30、16:15。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "3/3（三）、3/8～3/22（每天）",
+     "open": "10:30",
+     "close": "14:30",
+     "last_entry": null,
+     "note": "10:30、12:30、14:30。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "period": "3/23～3/31（每天）",
+     "open": "12:30",
+     "close": "12:30",
+     "last_entry": null,
+     "note": "只有 12:30 一班。",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    }
+   ],
+   "hours_note": "open、close 是首班與末班的出航時間。另可能加開臨時班，決定後公布在官網。",
+   "closed_days": {
+    "text": "航期內每天航行；天候不佳會停航，停航不個別通知，看官網運航資訊。",
+    "src": "https://o-tower.co.jp/garinkogo.html"
+   },
+   "fees": [
+    {
+     "who": "大人（13 歲以上，國中生以上），1 月與 3 月",
+     "price": 5000,
+     "price_text": "5,000 日圓",
+     "note": "",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "大人（13 歲以上，國中生以上），2 月",
+     "price": 6000,
+     "price_text": "6,000 日圓",
+     "note": "",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "小學生（6～12 歲），1 月與 3 月",
+     "price": 2500,
+     "price_text": "2,500 日圓",
+     "note": "",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "小學生（6～12 歲），2 月",
+     "price": 3000,
+     "price_text": "3,000 日圓",
+     "note": "",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "幼兒（0～5 歲，未就學）",
+     "price": 0,
+     "price_text": "免費",
+     "note": "",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "大人，鄂霍次克塔套票",
+     "price": 6000,
+     "price_text": "1 月與 3 月 6,000 日圓、2 月 7,000 日圓（國中生 5,500／6,500 日圓，小學生 3,000／3,500 日圓）",
+     "note": "含鄂霍次克塔入館（10:00～17:00，最後入館 16:30），只限搭船當天、在搭船前後去；搭傍晚班的人要在搭船前去；當天沒去不退費。",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "who": "持身心障礙手冊",
+     "price": 2500,
+     "price_text": "1 月與 3 月大人 2,500 日圓、2 月 3,000 日圓（小學生 1,250／1,500 日圓）",
+     "note": "辦登船手續時出示手冊才適用。",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    }
+   ],
+   "reservation": {
+    "needed": "partial",
+    "text": "不是完全預約制，當天有空位可以上船，但當天非常擁擠，建議打電話或上網預約（網路 24 小時，有英文版）。網路預約用信用卡先付；電話預約當天在售票櫃台付（現金、信用卡、PayPay、支付寶、微信支付等）。所有人都要在出航前 60 分鐘到 30 分鐘之間到櫃台換 QR code 乘船券（網路預約也要），出航前 15 分鐘開始上船。網路預約以外的人要先填乘船名簿。",
+    "src": "https://o-tower.co.jp/faq.html"
+   },
+   "refund": {
+    "text": "自己取消的手續費：出航日 14～8 天前 10%、7～2 天前 30%、前一天 50%、當天 100%。因為「看不到流冰或可能看不到」而取消，同樣收取消費；受傷生病也一樣（新冠或流感附醫療機構陽性證明可免收）。行程變更在前一天 17:30 前可在網路或電話辦理。",
+    "no_ice": "沒有流冰時船開不開、退不退費，官方沒寫；官方只寫因為看不到流冰而自己取消要照規定收費。",
+    "src": [
+     "https://o-tower.co.jp/garinkogo.html",
+     "https://o-tower.co.jp/faq.html"
+    ]
+   },
+   "highlights": [
+    {
+     "name": "阿基米德螺旋鑽破冰",
+     "name_ja": "アルキメディアンスクリュー",
+     "en": "Archimedean screws",
+     "what": "船頭兩支大型螺旋鑽一邊鑽碎流冰一邊前進，碎冰會從船身旁浮上來；3 樓船頭的流冰見學所可以近看破冰。",
+     "hours": "",
+     "price": "含在船票",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "name": "Garinko 號 III IMERU",
+     "name_ja": "ガリンコ号Ⅲ IMERU",
+     "en": "Garinko Go III IMERU",
+     "what": "2021 年 1 月就航的第 3 代 Garinko 號，可載 235 人；1 樓沙發座離海面近、比較不晃，2 樓無障礙客艙與船上商店（只限冬季），3 樓座位面向窗戶。",
+     "hours": "",
+     "price": "",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "name": "2027 元旦日出航班",
+     "name_ja": "2027年元旦クルーズ",
+     "en": "New Year's Day cruise",
+     "what": "2027/1/1 6:30 出航（約 45 分鐘），在船上看鄂霍次克海的初日出；限 110 人、網路預約；陰天下雪看不到日出也照開、不退費。",
+     "hours": "06:30 出航",
+     "price": "大人 7,800 日圓、小學生 3,900 日圓、幼兒免費",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "name": "雙子座流星群與冬季星空航班",
+     "name_ja": "ふたご座流星群と冬の星空クルーズ",
+     "en": "Winter stargazing cruise",
+     "what": "2026/12/12 17:30 出航的 60 分鐘夜間航班，限 40 人，大人不到 20 人或天候不佳停航並退費。",
+     "hours": "17:30 出航",
+     "price": "大人 7,800 日圓、小學生 3,900 日圓、幼兒免費",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    }
+   ],
+   "access": [
+    {
+     "from": "札幌",
+     "steps": "札幌站前④乘車處搭高速巴士「流冰紋別號」（流氷もんべつ号）到紋別巴士總站，全車指定席、要先預約；再搭巴士約 7 分鐘到「オホーツクタワー入口」，下車走約 15 分鐘到 Garinko 號乘船處（海洋交流館）。札幌發 8:50、14:50、16:50，每天 3 班。",
+     "fare": 5600,
+     "fare_note": "札幌到紋別 5,600 日圓（單程，大人；來回 10,300 日圓）。紋別巴士總站到オホーツクタワー入口的巴士車資另計，官方沒寫。",
+     "mins": "高速巴士時刻表約 4 小時 20 分（12～3 月到站晚約 20 分鐘），再加巴士約 7 分鐘、步行約 15 分鐘",
+     "transfers": 1,
+     "last_back": "15:30 紋別巴士總站發（流冰紋別號），時刻表 19:50 到札幌站前，12～3 月約晚 20 分鐘。",
+     "src": [
+      "https://www.chuo-bus.co.jp/highway/pocket/pdf/monbetsu.pdf",
+      "https://o-tower.co.jp/images/access-bus-3.png"
+     ]
+    },
+    {
+     "from": "旭川站",
+     "steps": "旭川站前⑧乘車處搭高速巴士「特急鄂霍次克號」（特急オホーツク号）到紋別巴士總站，每天 2 班（12:45、17:15 發）；再轉巴士約 7 分鐘到オホーツクタワー入口，步行約 15 分鐘。要先預約。",
+     "fare": 3600,
+     "fare_note": "旭川到紋別 3,600 日圓（單程，大人；來回 6,800 日圓）。紋別市內巴士車資另計。",
+     "mins": "約 3 小時，再加巴士約 7 分鐘、步行約 15 分鐘",
+     "transfers": 1,
+     "last_back": "11:45 紋別巴士總站發（特急鄂霍次克號），14:45 到旭川站前。",
+     "src": [
+      "https://www.chuo-bus.co.jp/highway/pocket/pdf/monbetsu.pdf",
+      "https://o-tower.co.jp/images/access-bus-3.png"
+     ]
+    },
+    {
+     "from": "紋別機場",
+     "steps": "羽田到鄂霍次克紋別機場每天有 ANA 航班（約 1 小時 45 分）；機場有免費接送巴士約 8 分鐘到海洋交流館（Garinko 號乘船處）。",
+     "fare": 0,
+     "fare_note": "官方寫為免費接送巴士。",
+     "mins": "約 8 分鐘",
+     "transfers": 0,
+     "last_back": null,
+     "src": [
+      "https://o-tower.co.jp/access.html",
+      "https://o-tower.co.jp/images/access-airplane4.png",
+      "https://o-tower.co.jp/images/access-bus-3.png"
+     ]
+    },
+    {
+     "from": "女滿別機場",
+     "steps": "女滿別機場沒有直達紋別的巴士；搭電車和巴士轉乘單程要 4～5 小時，官方建議開車（約 2 小時）或搭冬季 Express Bus。",
+     "fare": null,
+     "fare_note": "",
+     "mins": "開車約 2 小時",
+     "transfers": null,
+     "last_back": null,
+     "src": [
+      "https://o-tower.co.jp/faq.html",
+      "https://o-tower.co.jp/images/access-airplane4.png"
+     ]
+    },
+    {
+     "from": "網走（Aurora 號）",
+     "steps": "冬季「東北海道 Express Bus」2 號：13:10 從 Aurora 號乘船處（道之驛「流氷街道網走」）發車，14:00 經佐呂間湖鶴雅度假村，15:20 到紋別 Garinko Station，可接 16:00～16:30 出航的 Garinko 號 III，15:30 到紋別市內飯店。2027/1/29～2/28 每天行駛，要在搭車 3 天前 17:00 前預約。",
+     "fare": 5900,
+     "fare_note": "網走到紋別 5,900 日圓（大人，含鄂霍次克流冰信託運動協力金 200 日圓；兒童 2,950 日圓）。",
+     "mins": "約 2 小時 10 分",
+     "transfers": 0,
+     "last_back": "回網走：1 號 10:15 從紋別 Garinko Station 發車，12:45 到 Aurora 號乘船處。",
+     "src": [
+      "https://easthokkaido.com/expressbus_winter/route2/",
+      "https://easthokkaido.com/expressbus_winter/route1/"
+     ]
+    }
+   ],
+   "passes": [
+    {
+     "name": "北海道鐵路周遊券",
+     "en": "Hokkaido Rail Pass",
+     "price": 22000,
+     "price_text": "連續 5 日：預購 22,000 日圓、車站購買 23,000 日圓；連續 7 日 28,000／29,000 日圓；連續 10 日 37,000／38,000 日圓（兒童 6～11 歲半價）",
+     "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本（在留卡、護照影本不受理）。",
+     "covers": "JR 北海道全線（北海道新幹線除外），可坐到旭川或網走；但紋別沒有 JR，札幌、旭川到紋別的高速巴士不在範圍內（JR 北海道巴士的札幌～紋別路線不能搭）。",
+     "where": "日本境外旅行社的兌換券、JR-EAST Train Reservation，或北海道指定車站",
+     "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+    }
+   ],
+   "rules": [
+    {
+     "text": "依海上運送法修正，每位乘客都要填乘船名簿；網路預約時已填乘船者姓名的，當天有變動才需要訂正。",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "text": "為避免打擾其他乘客與保護隱私，船上禁止用社群平台直播。",
+     "src": "https://o-tower.co.jp/faq.html"
+    },
+    {
+     "text": "輪椅可直接上船，要事先打電話告知；2 樓是無障礙樓層，到 1 樓、3 樓只能走樓梯。",
+     "src": "https://o-tower.co.jp/faq.html"
+    }
+   ],
+   "winter_tips": [
+    {
+     "text": "嚴冬氣溫約零下 15 度到 0 度，船上特別冷，要做好保暖。",
+     "src": "https://o-tower.co.jp/faq.html"
+    },
+    {
+     "text": "流冰初日往年約 1 月下旬，終日約 3 月中旬；高峰在 2 月上旬到 3 月上旬，但每年差很多，不保證看得到。",
+     "src": "https://o-tower.co.jp/faq.html"
+    },
+    {
+     "text": "當天櫃台非常擁擠，出航前 30 分鐘就停止受理，要預留時間。",
+     "src": "https://o-tower.co.jp/faq.html"
+    },
+    {
+     "text": "海洋交流館有免費停車場。",
+     "src": "https://o-tower.co.jp/faq.html"
+    }
+   ],
+   "unverified": [
+    "每趟航程多久，2027 年冬季頁面沒寫。",
+    "沒有流冰時是否照常出航、是否退費，官方沒寫；只寫因為看不到流冰而自己取消要照規定收費。",
+    "因天候停航時一般航班的退費方式，官方只在特別航班寫明會退費，一般冬季航班沒寫。",
+    "紋別巴士總站到オホーツクタワー入口的巴士是哪家、車資與班次，官方沒寫。",
+    "冬季市內接駁巴士「ガリヤ号」與紋別機場免費接送巴士的 2027 年時刻表還沒公布（官網連結的是 2024 年的表）。",
+    "紋別機場免費接送巴士要不要預約、配合哪幾班飛機，2027 年的說明還沒公布。"
+   ],
+   "conflicts": [],
+   "upcoming": [
+    {
+     "what": "雙子座流星群夜間航班",
+     "date": "2026-12-12",
+     "kind": "on",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "what": "元旦日出航班 6:30 出航",
+     "date": "2027-01-01",
+     "kind": "on",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "what": "Garinko 號冬季航期開始",
+     "date": "2027-01-15",
+     "kind": "on",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    },
+    {
+     "what": "冬季 Express Bus（紋別、網走、宇登呂）開始行駛",
+     "date": "2027-01-29",
+     "kind": "from",
+     "src": "https://easthokkaido.com/expressbus_winter/route1/"
+    },
+    {
+     "what": "2 月起票價調高（大人 6,000 日圓）",
+     "date": "2027-02-01",
+     "kind": "from",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "what": "冬季 Express Bus 最後一天",
+     "date": "2027-02-28",
+     "kind": "until",
+     "src": "https://easthokkaido.com/expressbus_winter/route1/"
+    },
+    {
+     "what": "3 月起票價回到大人 5,000 日圓",
+     "date": "2027-03-01",
+     "kind": "from",
+     "src": "https://o-tower.co.jp/images/2027-fee-2.jpg"
+    },
+    {
+     "what": "改成每天只有 12:30 一班",
+     "date": "2027-03-23",
+     "kind": "from",
+     "src": "https://o-tower.co.jp/images/schedule-2027-3.png"
+    },
+    {
+     "what": "Garinko 號冬季航期結束",
+     "date": "2027-03-31",
+     "kind": "until",
+     "src": "https://o-tower.co.jp/garinkogo.html"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "網走 2026 年（2025～26 季）的流冰初日與靠岸初日，網走地方氣象台頁面沒有列出。"
+ ],
+ "conflicts": []
+}

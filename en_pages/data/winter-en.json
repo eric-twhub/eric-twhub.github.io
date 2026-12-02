@@ -1,0 +1,382 @@
+{
+ "_說明": "en_pages/japan-winter-illumination.py 用的英文對照，以 winter.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 winter.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。沒有英文的項目英文頁先不放。",
+ "_of": "5eab089d",
+ "lights": {
+  "丸之內燈飾 2026": {
+   "name": "Marunouchi Illumination 2026",
+   "city": "Tokyo, Marunouchi",
+   "time": "16:00 to 23:00 (until midnight during December; a different start time on Nov 12, the day of the lighting ceremony)",
+   "access": "Along Naka-dori in Marunouchi, a short walk from Tokyo, Yurakucho or Nijubashimae stations",
+   "note": "The 25th year: about 1.2 km of Naka-dori and about 200 street trees lit in champagne gold. Until Dec 25 the same area also has the Harry Potter-themed MARUNOUCHI BRIGHT HOLIDAY; that one is a Christmas event and is gone by January.",
+   "src_name": "Chiyoda City Tourism Association: Marunouchi Illumination 2026"
+  },
+  "HIBIYA Magic Time Illumination 2026": {
+   "name": "HIBIYA Magic Time Illumination 2026",
+   "city": "Tokyo, Hibiya (Tokyo Midtown Hibiya)",
+   "time": "16:00 to 23:00 (special shows every hour on the hour and at half past)",
+   "access": "Around Tokyo Midtown Hibiya; Hibiya or Yurakucho stations",
+   "note": "The colours change after Christmas: from Dec 26 the base is midnight blue with layers of purple, pink and white, so in January and February you see a different display from the Christmas one.",
+   "src_name": "Tokyo Midtown Hibiya: HIBIYA Magic Time Illumination 2026"
+  },
+  "東京中城「光之散步道」": {
+   "name": "Tokyo Midtown \"Path of Light\" (Hikari no Sanpomichi)",
+   "city": "Tokyo, Roppongi",
+   "time": "17:00 to 23:00 (light shows every hour on the hour and at half past)",
+   "access": "Around the Tokyo Midtown garden entrance; directly connected to Roppongi Station",
+   "note": "The main MIDWINTER LIGHTS display and the Christmas tree end on Dec 25; from January only this path is lit. The outdoor RALPH LAUREN MIDTOWN ICE RINK stays open until Feb 23.",
+   "src_name": "Tokyo Midtown: MIDTOWN CHRISTMAS 2026"
+  },
+  "惠比壽花園廣場 Baccarat ETERNAL LIGHTS": {
+   "name": "Baccarat ETERNAL LIGHTS, Yebisu Garden Place",
+   "city": "Tokyo, Ebisu",
+   "access": "Central square of Yebisu Garden Place; JR Ebisu Station",
+   "note": "The Baccarat crystal chandelier stays until Jan 11 (a public holiday). The other lights and the Christmas market there end on Dec 25, but the official site says \"some of the illuminations\" continue until Feb 28.",
+   "src_name": "Yebisu Garden Place: event list"
+  },
+  "東京巨蛋城冬季燈飾 2026": {
+   "name": "Tokyo Dome City Winter Illumination 2026",
+   "city": "Tokyo, Suidobashi",
+   "time": "17:00 to midnight (some areas 17:00 to 21:00)",
+   "access": "Around Tokyo Dome City; JR Suidobashi or Korakuen stations",
+   "note": "The 22nd edition, with more than a million lights. The theme is SNOW DOME, in collaboration with Cinnamoroll; from Jan 1 a special video for Cinnamoroll's 25th anniversary is shown.",
+   "src_name": "Tokyo Dome City: Winter Illumination 2026"
+  },
+  "讀賣樂園寶石燈飾 2026": {
+   "name": "Yomiuriland Jewellumination 2026",
+   "city": "Tokyo, Inagi",
+   "closed": "Follows the amusement park's opening calendar",
+   "access": "Inside Yomiuriland",
+   "note": "The 17th season; the official count is 138 days in all. Lighting design by Motoko Ishii.",
+   "fee": "Park admission needed; see the official site for prices",
+   "src_name": "Yomiuriland: Jewellumination"
+  },
+  "相模湖 Illumillion": {
+   "name": "Sagamiko Illumillion",
+   "city": "Kanagawa, Sagamihara (Lake Sagami)",
+   "closed": "Some closed days; from Apr 5 open only on Saturdays, Sundays and holidays",
+   "access": "JR Chuo Line to Sagamiko Station, then a bus toward Mikagi, about 8 minutes, to the Sagamiko MORI MORI-mae stop",
+   "note": "The main show, Oto-Illumi, starts every 15 minutes once the lights are on and lasts about 7 minutes. From February it becomes Oto-Illumi Spring, with different songs and artists.",
+   "fee": "Park admission needed; prices vary by date (see the official opening calendar)",
+   "src_name": "Sagamiko MORI MORI: Sagamiko Illumillion"
+  },
+  "東京德國村冬季燈飾 2026-2027": {
+   "name": "Tokyo German Village Winter Illumination 2026-2027",
+   "city": "Chiba, Sodegaura",
+   "time": "Sunset to 20:00 (the park is open 9:30 to 20:00)",
+   "access": "Kapina-go highway bus from JR Chiba Station, or a local bus from JR Sodegaura Station (adults ¥600; extra buses on weekends and holidays during the illumination)",
+   "note": "This year's theme is \"Why USA!?\", for the park's 25th anniversary. The travel times on the official access page are all by car; it gives none for public transport.",
+   "fee": "Admission: adults ¥1,500, age 4 to primary school ¥800; parking ¥1,500",
+   "src_name": "Tokyo German Village: Winter Illumination 2026-2027"
+  },
+  "足利花卉公園「光之花庭」": {
+   "name": "Ashikaga Flower Park \"Garden of Light Flowers\"",
+   "city": "Tochigi, Ashikaga",
+   "time": "The evening session opens at 15:30 and the lights come on around 16:30 to 17:00; until 20:30 on weekdays and 21:00 on weekends and holidays (30 minutes later from mid-November to early January; on Dec 2 the official site showed 21:00 on weekdays and 21:30 on weekends and holidays)",
+   "closed": "Closed Dec 31",
+   "access": "JR Ryomo Line, Ashikaga Flower Park Station",
+   "note": "Ranked first in the 4th International Illumination Award (announced on the official site on Nov 24). The official end date is \"Feb 14 (planned)\".",
+   "fee": "Evening session: adults ¥1,500, age 4 to primary school ¥800 (day and evening tickets are sold separately)",
+   "src_name": "Ashikaga Flower Park: admission and opening hours"
+  },
+  "江之島「湘南的寶石」2026-2027": {
+   "name": "Enoshima \"Jewel of Shonan\" (Shonan no Hoseki) 2026-2027",
+   "city": "Kanagawa, Fujisawa (Enoshima)",
+   "time": "Weekdays and Dec 31 to Jan 3: 17:00 to 20:00; weekends, holidays and Dec 19 to 30: 17:00 to 21:00; from Jan 16 the start moves to 17:30",
+   "access": "Odakyu Line, Katase-Enoshima Station",
+   "note": "Second place for the Excellent Story Award in the event category of the 4th International Illumination Award.",
+   "fee": "The street lights are free. The main venue, the Samuel Cocking Garden, costs ¥500 for adults and ¥250 for children after 17:00; the Enoshima Sea Candle (the lighthouse observation tower) costs ¥800 for adults and ¥400 for children",
+   "src_name": "Enoshima Sea Candle: Jewel of Shonan 2026-2027"
+  },
+  "湯西川溫泉雪屋祭": {
+   "name": "Yunishigawa Onsen Kamakura (Snow Hut) Festival",
+   "city": "Tochigi, Nikko (Yunishigawa Onsen)",
+   "time": "Mini snow huts lit 17:30 to 21:00",
+   "closed": "The mini snow huts on the riverbank are lit only on Fridays, Saturdays and Sundays (not Monday to Thursday)",
+   "access": "Yagan Railway Aizu-Kinugawa Line to Yunishigawa-Onsen Station, then a bus of about 25 minutes to the last stop and a walk of about 5 minutes",
+   "note": "During the same period the Heike no Sato village museum has bamboo lanterns called Heike Akari; there is also a separate winter run of Heike Akari from Jan 8 to Jan 24, 2027.",
+   "fee": "Mini snow huts on the riverbank: free. Heike no Sato: adults ¥700, primary and junior high students ¥300",
+   "src_name": "Nikko City Tourism Association: Yunishigawa Onsen Kamakura Festival"
+  },
+  "神戶光之祭典（第 32 回）": {
+   "name": "Kobe Luminarie (32nd)",
+   "city": "Hyogo, Kobe",
+   "time": "Dusk to 21:30",
+   "access": "Meriken Park: about 10 minutes' walk from Motomachi Station. Higashi Yuenchi: about 10 minutes' walk south from Sannomiya Station (any line)",
+   "note": "Since 2024 it has been held in late January instead of December. The theme of this year's work is \"Minato ni tomoru, sen no shirabe\" (a thousand melodies lit at the harbour).",
+   "fee": "Higashi Yuenchi and the former foreign settlement are free. The main area in Meriken Park needs a ticket for a set date and time: in advance ¥500 on weekdays and ¥750 on weekends, on the day ¥1,000 on weekdays and ¥1,500 on weekends; free for primary school age and under",
+   "src_name": "32nd Kobe Luminarie official site"
+  },
+  "日本環球影城「環球影城節日奇境」": {
+   "name": "Universal Studios Japan \"Universal Holiday Wonders\"",
+   "city": "Osaka, Konohana",
+   "access": "JR Yumesaki Line, Universal City Station",
+   "note": "It runs longer than Tokyo Disney's Christmas event (which ends Dec 25): until Jan 17. There is a night-time Christmas show and projection mapping on Hogwarts Castle.",
+   "fee": "Park ticket needed",
+   "src_name": "Universal Studios Japan: Universal Holiday Wonders",
+   "src_lang": "zh"
+  },
+  "枚方公園「光之遊樂園」": {
+   "name": "Hirakata Park \"Amusement Park of Light\" (Hikari no Yuenchi)",
+   "city": "Osaka, Hirakata",
+   "closed": "Follows the park's opening days",
+   "access": "Keihan Main Line, Hirakatakoen Station",
+   "note": "Once the lights come on, only the night-time rides operate.",
+   "fee": "Park admission only. Entry after 16:00 with an unlimited-ride pass voucher: adults ¥3,900, primary school ¥3,300, small children ¥2,500",
+   "src_name": "Hirakata Park: Hikari no Yuenchi"
+  },
+  "名花之里冬季燈海": {
+   "name": "Nabana no Sato Winter Illumination",
+   "city": "Mie, Kuwana (Nagashima)",
+   "time": "Weekdays 10:00 to 21:00, holidays 10:00 to 22:00 (entry stops 30 minutes before closing)",
+   "closed": "Closed Jan 6 and 7, 2027",
+   "access": "Bus from Kintetsu Nagashima Station, about 10 minutes, or a direct bus from the Meitetsu Bus Center",
+   "note": "From late February to late March, night lighting of the Kawazu cherry blossoms and weeping plum trees is added.",
+   "fee": "Dec 26 to Feb 28: ¥3,200 at the gate, ¥3,000 at convenience stores; Mar 1 to May 31: ¥2,500; primary school age and under free with an adult",
+   "src_name": "Nabana no Sato: illumination"
+  },
+  "白川鄉點燈（第 41 回）": {
+   "name": "Shirakawa-go Light-up (41st)",
+   "city": "Gifu, Shirakawa village",
+   "time": "17:30 to 19:30",
+   "closed": "Only four evenings: Jan 11, 17, 24 and 31",
+   "access": "Access is managed: a lodging lottery, reserved parking or a bus tour",
+   "note": "Not a continuous run, just four evenings. The list of travel agency tours was due out at 13:00 on Dec 2.",
+   "fee": "The light-up itself is free, but if you drive you must first buy a space in the designated car park; the viewpoint needs a stay in the village (by lottery) or a bus tour that includes a viewpoint ticket",
+   "src_name": "Shirakawa-go Tourist Association: light-up overview"
+  },
+  "伊豆高原 Granillumi 第 12 季": {
+   "name": "Izu Kogen Granillumi, 12th season",
+   "city": "Shizuoka, Ito (Izu Granpal Park)",
+   "time": "16:30 to 21:30 (last entry 20:45)",
+   "closed": "Apr 6 to Jul 17: weekends and holidays only (every day during Golden Week)",
+   "access": "Tokai Bus from Izukyu Izu-Kogen Station, about 20 minutes (the official site warns buses may stop running before the park closes, so check the timetable first)",
+   "note": "Runs until Aug 31, 2027, the longest on this list. First place for Excellent Technology at the International Illumination Award 2026, two years running.",
+   "fee": "Weekdays: adults ¥1,800, children ¥1,000, small children ¥500; weekends and holidays ¥1,900 / ¥1,100 / ¥500 (adult means junior high and over)",
+   "src_name": "Izu Kogen Granillumi official site"
+  },
+  "札幌白色燈樹節（第 46 回）": {
+   "name": "Sapporo White Illumination (46th)",
+   "city": "Hokkaido, Sapporo",
+   "time": "16:30 to 22:00 (Sapporo Station south plaza until midnight; Nakajima Park 10:00 to 20:00; the start time shifts with sunset)",
+   "access": "Around Odori subway station and Sapporo Station",
+   "note": "The main Odori site runs only until Dec 25. Still lit after New Year: Ekimae-dori until Feb 11, the Former Hokkaido Government Office (Akarenga) until Feb 28, Sapporo Station south plaza, Kita-3-jo Plaza (Akapla) and Minami-ichijo-dori until Mar 14, and Nakajima Park only from Jan 9 to Jan 28.",
+   "src_name": "Sapporo White Illumination official site"
+  },
+  "函館冬季燈光 Hakodate Winter Lights": {
+   "name": "Hakodate Winter Lights",
+   "city": "Hokkaido, Hakodate",
+   "time": "Sunset to 22:00 (Goryoboshi no Yume at Goryokaku until 19:00)",
+   "access": "Four areas: Hachiman-zaka and Kaiko-dori, the JR Hakodate Station front and Daimon, Yunokawa Onsen, and Goryokaku",
+   "note": "From this year three events (Hakodate Winter Festival, Yunokawa Winter Lights and Goryoboshi no Yume) run under one name. Besides the bay area, the winter fireworks now have a Yunokawa venue too.",
+   "src_name": "Hakodate Winter Lights official site"
+  },
+  "札幌雪祭（第 77 回）": {
+   "name": "Sapporo Snow Festival (77th)",
+   "city": "Hokkaido, Sapporo",
+   "time": "Odori site lit until 22:00; Susukino site until 23:00 (22:00 on the last day)",
+   "access": "Odori and Susukino subway stations",
+   "note": "Not an illumination event, but the big snow sculptures are lit and have projection mapping at night. The official site says details of each 2027 site will be updated in mid-December.",
+   "src_name": "Sapporo Snow Festival official site"
+  },
+  "層雲峽溫泉冰瀑祭（第 52 回）": {
+   "name": "Sounkyo Onsen Ice Waterfall Festival (52nd)",
+   "city": "Hokkaido, Kamikawa (Sounkyo Onsen)",
+   "time": "Weekdays 17:00 to 21:30, weekends and holidays 11:00 to 21:30 (last entry 21:15)",
+   "note": "The ice sculptures and ice caves are lit in colour at night. The official site warns that the venue is extremely cold; wear non-slip shoes.",
+   "fee": "Contribution ¥1,000",
+   "src_name": "Sounkyo Tourist Association: 52nd Sounkyo Onsen Ice Waterfall Festival"
+  },
+  "千歲・支笏湖冰濤祭": {
+   "name": "Chitose Lake Shikotsu Ice Festival",
+   "city": "Hokkaido, Chitose (Shikotsuko Onsen)",
+   "time": "10:00 to 20:00 (lit 16:30 to 20:00)",
+   "closed": "Open every day during the festival",
+   "note": "Ice sculptures made by spraying and freezing water from Lake Shikotsu: \"Shikotsu blue\" by day, coloured lights at night.",
+   "fee": "Paid (free for primary school age and under); the official source doesn't give the amount",
+   "src_name": "Hokkaido Tourism Organization: Chitose Lake Shikotsu Ice Festival"
+  },
+  "藏王樹冰點燈": {
+   "name": "Zao Snow Monsters Light-up",
+   "city": "Yamagata, Zao Onsen",
+   "time": "17:00 to 21:00 (last ropeway up at 19:45)",
+   "closed": "Only on set days (31 in all)",
+   "access": "Zao Ropeway base station, Zao Onsen",
+   "note": "Not every day; in January mostly weekends and three-day weekends. Cancelled in bad weather or if the snow-covered trees collapse.",
+   "fee": "The light-up is free; the ropeway round trip is ¥4,600 for adults (the official fares page says ¥4,400, so both are listed)",
+   "src_name": "Zao Ropeway: snow monster light-up"
+  },
+  "弘前城雪燈籠祭（第 51 回）": {
+   "name": "Hirosaki Castle Snow Lantern Festival (51st)",
+   "city": "Aomori, Hirosaki",
+   "time": "10:00 to 21:00 (until 20:00 on the last day); snow lanterns and sculptures lit 16:30 to 21:00",
+   "access": "Hirosaki Park",
+   "note": "About 150 snow lanterns and about 300 mini snow huts in Nishi-no-kuruwa (this may change if there isn't enough snow). The recreation square has a snow play area where you can borrow sleds.",
+   "src_name": "Hirosaki Tourism and Convention Bureau: Hirosaki Castle Snow Lantern Festival"
+  },
+  "弘前公園「冬季盛開的櫻花」點燈": {
+   "name": "Hirosaki Park \"Cherry Blossoms in Winter\" Light-up",
+   "city": "Aomori, Hirosaki",
+   "time": "Sunset to 21:30",
+   "access": "Hirosaki Park outer moat (from around the Civic Hall entrance to around the Aomori Prefecture Hirosaki health and welfare office building)",
+   "note": "The snow sitting on the cherry branches is lit so the trees look as if they were in full bloom in winter. How good it looks depends on whether there is snow on the branches that day.",
+   "src_name": "Hirosaki Tourism and Convention Bureau: winter in Hirosaki"
+  },
+  "豪斯登堡「光之王國」": {
+   "name": "Huis Ten Bosch \"Kingdom of Light\"",
+   "city": "Nagasaki, Sasebo",
+   "time": "Follows the park's opening hours (different each day; see the official hours page)",
+   "access": "JR Huis Ten Bosch Station",
+   "note": "From Dec 26 the new light shows \"The Starlight Million\" and \"Crystal Stella\" run until Feb 25. Grand Prize at the International Illumination Award 2026.",
+   "fee": "Park admission needed (1-Day Passport ¥7,600 for adults on standard days; there are cheaper evening entry tickets)",
+   "src_name": "Huis Ten Bosch: Kingdom of Light"
+  },
+  "長崎燈會 2027": {
+   "name": "Nagasaki Lantern Festival 2027",
+   "city": "Nagasaki, Nagasaki city",
+   "access": "Around Nagasaki Shinchi Chinatown, Hamanomachi and the Kanko-dori arcade",
+   "note": "About 15,000 Chinese lanterns. The Emperor's Parade is on Feb 13 and 20, the Mazu Procession on Feb 7 and 14, and there is a dragon dance every day.",
+   "src_name": "travel nagasaki (Nagasaki City's official tourism site): 2027 Nagasaki Lantern Festival"
+  },
+  "小樽雪燈之路（第 29 回）": {
+   "name": "Otaru Snow Light Path (29th)",
+   "city": "Hokkaido, Otaru",
+   "time": "Lighting hours not announced yet (17:00 to 21:00 in 2024 to 2026)",
+   "access": "Otaru Canal, the former JNR Temiya Line, Otaru Art Base and Otaru Port Square",
+   "note": "Snow lanterns and floating candles on the canal rather than electric lights; Feb 6 to 11 overlaps with the Sapporo Snow Festival.",
+   "src_name": "Otaru Tourism Association: winter events calendar"
+  }
+ },
+ "snow": {
+  "GALA 湯澤": {
+   "name": "GALA Yuzawa",
+   "how": "Joetsu Shinkansen straight to GALA Yuzawa Station (the station building is the ski area's base); JR East's travel site says the fastest trip from Tokyo Station takes 71 minutes",
+   "season_note": "Dec 12 to 18: gondola and sightseeing chairlift only, no skiing; the slopes open from Dec 19. The South Area is closed for 2026-27.",
+   "what": "Yukiasobi Park at the bottom of the Central Area: a sled run (with a covered snow escalator) and a separate free-play snow area, fenced all round. You can also ride the sightseeing chairlift up to the Ai no Kane (Bell of Love) viewpoint. No skiing needed.",
+   "note": "Sleds can only be used in Yukiasobi Park.",
+   "fee": "Gondola plus snow play set: adults ¥6,500 (¥5,500 online), children ¥3,400 (¥2,500 online). The official site doesn't say whether the snow play area itself costs anything",
+   "rental": "Snow wear (jacket and trousers), one day: ¥5,500 for junior high and older, ¥3,000 for primary school and younger; sled ¥2,500"
+  },
+  "輕井澤王子大飯店滑雪場": {
+   "name": "Karuizawa Prince Hotel Ski Resort",
+   "how": "About 10 minutes' walk or about 2 minutes by taxi from the south exit of Karuizawa Station (Hokuriku Shinkansen); there is also a free shuttle bus",
+   "season_note": "Ski center and East Area Oct 31 to Mar 31; West Area Dec 19 to Mar 22 (planned).",
+   "what": "Snowman Park: a sled-only run, a snow escalator and a tubing run; open to non-skiers. The sightseeing chairlift (the East Area high-speed chair, round trip) runs Dec 19 to Mar 31 for views from the top.",
+   "note": "The official site says the slopes rely on snowmaking machines and snow guns, so a lack of snow isn't a worry; on Dec 2 the status showed \"artificial snow\". Snowman Park is open 9:00 to 16:30.",
+   "fee": "Snowman Park needs an entry ticket (age 3 and over; the price varies by period and isn't listed on the official site). Sightseeing chairlift: adults ¥3,000, children ¥2,000",
+   "rental": "Rental available (prices weren't on the official page we read)"
+  },
+  "狹山滑雪場（室內）": {
+   "name": "Sayama Ski Area (indoor)",
+   "how": "Seibu Sayama Line (or Yamaguchi Line) to Seibukyujo-mae Station; it's straight ahead as you leave the ticket gate",
+   "season_note": "Usually 10:00 to 21:00; only until 17:00 on Oct 30, Dec 31, Jan 1 and Mar 28; opens at 14:00 on Jan 23.",
+   "what": "An indoor ski slope. The Snow Park is a dedicated snow play area where you can sled, with activities such as snowball fights every day.",
+   "note": "Not a real snowy mountain but an indoor slope in Tokorozawa (the operator's press release says about 150 tonnes of snow are spread every day). Good if you just want to touch snow; it's the closest to Tokyo.",
+   "fee": "Entry: adults ¥1,200 (no skiing); sleds: large ¥200, small ¥100 (60 minutes)",
+   "rental": "Snow jacket ¥3,000, trousers ¥2,000 (no gloves or boots)"
+  },
+  "富士天滑雪度假村": {
+   "name": "Fujiten Snow Resort",
+   "how": "Official shuttle bus from Kawaguchiko Station (out at 9:50 and 11:15; back at 15:45 and 16:45; ¥4,400 round trip; Dec 25 to Feb 28). From Tokyo to Kawaguchiko there is the Keio highway bus (linked from the official site, which doesn't give the travel time)",
+   "season_text": "Mid-December 2026 to early April 2027 (planned)",
+   "season_note": "The official site only says it plans to open in mid-December, and gives the children's snow area as \"mid-December 2026 to early April 2027 (planned)\", with no exact dates. The Mount Fuji view chairlift and observation deck open early, on Dec 5.",
+   "what": "Chibikko Ai Land: a sled-only run (with a 50 m moving walkway), a snow play area and a seasonal mini Mount Fuji made of snow.",
+   "note": "You can play in the snow with Mount Fuji in view. The shuttle bus only runs until Feb 28, earlier than the resort closes.",
+   "fee": "Children's snow area ¥1,400 (same for adults and children; free under 3)",
+   "rental": "Sled ¥1,000; snow wear available to rent"
+  },
+  "Snow Park Yeti": {
+   "name": "Snow Park Yeti",
+   "how": "Local bus from JR Gotemba Station (¥1,840 one way), or the official direct bus from Shinjuku, about 2 hours 30 minutes (it includes a 1-day ski fee, so it's meant for skiers)",
+   "season_note": "The official calendar runs to March 2027, with some exception days; Oct 23 is when the local bus starts. The sled-only run is due to open in early December (planned).",
+   "what": "A sled-only run (ordinary plastic sleds only), at the second station (ni-gome) of Mount Fuji. Non-skiers buy a viewing ticket to get in.",
+   "note": "One of the earliest ski areas to open each year; open until 22:00 (with some exception days).",
+   "fee": "Viewing ticket for non-skiers: adults ¥1,700, children and seniors ¥1,200",
+   "rental": "Snow wear ¥4,600 (children and seniors ¥3,600); sled ¥1,000"
+  },
+  "六甲山雪地公園": {
+   "name": "Rokkosan Snow Park",
+   "how": "Bus from Hankyu Rokko, JR Rokkomichi or Hanshin Mikage station to the Rokko Cable lower station, the cable car up (about 10 minutes), then the Rokko Sanjo bus to the Snow Park-mae stop, about 1 minute's walk",
+   "what": "Snow Land, an area just for sleds and snow play, completely separate from the ski slopes: a sled area with a moving walkway, snowman makers you can borrow for free, and snowball targets.",
+   "note": "The official site's \"about 35 minutes from Kobe, about 60 minutes from central Osaka\" are driving times. Snow Land is open 9:00 to 17:00.",
+   "fee": "Adults ¥2,800, age 3 to primary school ¥1,400; sled ¥500 (¥1,000 deposit)",
+   "rental": "Snow wear can be rented on its own (see the official site for prices)"
+  },
+  "琵琶湖 Valley": {
+   "name": "Biwako Valley",
+   "how": "JR Kosei Line to Shiga Station (no change from Kyoto Station; from Osaka, change from the Special Rapid to a local train at Kyoto), then a Kojaku bus of about 10 minutes and the ropeway up",
+   "season_note": "Ropeway Dec 18 to Mar 22; skiing from Dec 25 (planned, depending on snow); the snow play area's opening date \"depends on the snow\", and it runs until Mar 22.",
+   "what": "Snow Land in front of the summit station: sledding and free snow play with no chairlift needed, at 1,100 m. Shovels and other snow toys are free to use.",
+   "note": "Closed entirely for maintenance from Nov 24 to Dec 17.",
+   "fee": "Facility ticket (the official site says 2026-27 prices are still being prepared); sled ¥500 (60 minutes)",
+   "rental": "Snow wear sets available"
+  },
+  "箱館山滑雪場": {
+   "name": "Hakodateyama Ski Area",
+   "how": "JR Kosei Line to Omi-Imazu Station (the official site says about 48 minutes from Kyoto Station and about 78 minutes from Osaka Station), then a Kokoku bus from stop 2 in front of the station, about 20 minutes (¥220), to Hakodateyama; walk 40 m to the gondola station, and the gondola takes about 8 minutes up",
+   "season_note": "The official access page gives Dec 25 to Mar 22 for 2026-27, depending on snow.",
+   "what": "The Play Zone at the top is free to enter, with sledding (there is a moving walkway). There is also 8-person snow rafting at ¥1,000 a ride and snowshoe walking. You can see Lake Biwa.",
+   "note": "If you only want to play in the snow, a gondola round trip is all you need; with a round-trip train ticket to Omi-Imazu Station there is a \"train discount\".",
+   "fee": "The snow play area is free; you only pay for the gondola round trip: adults ¥2,800, 18 and under ¥1,400",
+   "rental": "Snow wear (jacket and trousers): adults ¥3,500, 12 and under ¥2,500; sled ¥1,000"
+  },
+  "White Pia 高鷲": {
+   "name": "White Pia Takasu",
+   "how": "The day-trip bus tour from Nagoya listed on the official site (Tripal Tour): leaves the Taiko-dori exit of JR Nagoya Station at 7:50 and arrives about 10:20; returns at 16:40, back at Nagoya Station about 19:10. Runs Dec 12 to Mar 21 (planned)",
+   "season_note": "The official price table has an opening rate from Nov 28 to Dec 13 and a regular rate from Dec 14 to Mar 28; the actual opening depends on snow (the official site posts a separate planned-opening notice).",
+   "what": "Kids Pia: a sled-only run and a big snow mound, free entry, 9:00 to 16:00 (no moving walkway).",
+   "note": "The bus tour is a travel agency product (whether a lift ticket is included depends on the plan); check prices on the agency's page.",
+   "fee": "Kids Pia children's snow area: free",
+   "rental": "Snow wear sets from ¥4,300 for adults; sled ¥500"
+  },
+  "白川鄉合掌村（看雪景）": {
+   "name": "Shirakawa-go (snowy village views)",
+   "how": "The official site says there is no station nearby: take a highway bus from a station such as Nagoya, a little over two hours from Nagoya",
+   "season_note": "Not a ski area, so there is no season; how much snow there is depends on the year. There are four light-up evenings in January.",
+   "what": "Seeing the gassho-zukuri farmhouses under snow and walking around the village; it isn't a snow play facility.",
+   "note": "On the light-up evenings (Jan 11, 17, 24 and 31) traffic and parking are fully controlled; check the light-up details before you go.",
+   "fee": "No ticket needed to see the snowy village"
+  }
+ },
+ "pending": {
+  "奈良瑠璃繪": {
+   "name": "Nara Rurie",
+   "city": "Nara",
+   "why": "On Dec 2 the official site still showed the 2026 edition; the latest news was the closing notice of Feb 15, 2026, and no 2027 dates were out."
+  },
+  "汐留 Caretta 燈飾": {
+   "name": "Caretta Shiodome Illumination",
+   "city": "Tokyo, Shiodome",
+   "why": "On Dec 2 the official site was down for maintenance, so this year's dates couldn't be checked."
+  },
+  "新宿 Terrace City 燈飾": {
+   "name": "Shinjuku Terrace City Illumination",
+   "city": "Tokyo, Shinjuku",
+   "why": "On Dec 2 the official site couldn't be reached, so this year's dates couldn't be checked."
+  },
+  "めいほう滑雪場 雪地樂園": {
+   "name": "Meiho Ski Resort Snow Land",
+   "city": "Gifu, Gujo",
+   "why": "The official site says Snow Land's opening date will be announced once decided. There is a free shuttle bus from Gujo-Hachiman (mid-December to late March) and travel agency bus tours from Nagoya."
+  }
+ },
+ "conflicts": {
+  "藏王樹冰點燈纜車費": {
+   "item": "Zao light-up ropeway fare",
+   "a": "Zao Ropeway fares page: summit round trip ¥4,400 for adults",
+   "b": "this year's light-up poster on the same site: ¥4,600",
+   "note": "Both figures are listed here; check the official site before you go."
+  },
+  "足利花卉公園夜之部時間": {
+   "item": "Ashikaga Flower Park evening hours",
+   "a": "the table on the admission page: weekdays 15:30 to 20:30, weekends and holidays 15:30 to 21:00, with a note that hours are 30 minutes longer from mid-November to early January",
+   "b": "\"today\" on the same site's home page: evening session 15:30 to 21:00, until 21:30 on weekends and holidays",
+   "note": "The 30-minute extension reconciles the two, so it isn't a real contradiction; but after early January, go by the times in the table."
+  },
+  "東京巨蛋城燈飾開始日": {
+   "item": "Tokyo Dome City illumination start date",
+   "a": "the main illumination page only says LIGHT UP 17:00 to 24:00, with no dates",
+   "b": "the plans page gives a tie-in period of Nov 19, 2026 to Feb 28, 2027, and the highlights page says the tree show starts on Nov 20",
+   "note": "The Feb 28 end date is on the official site; the start date only appears on the plans page."
+  }
+ }
+}

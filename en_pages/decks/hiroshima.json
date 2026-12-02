@@ -1,0 +1,803 @@
+{
+ "_of": "c403c74c",
+ "zh_json": "hiroshima-decks.json",
+ "region": "廣島",
+ "places": {
+  "廣島": "Hiroshima",
+  "宮島": "Miyajima",
+  "尾道": "Onomichi",
+  "福山": "Fukuyama",
+  "岩國": "Iwakuni",
+  "吳": "Kure",
+  "三原": "Mihara"
+ },
+ "cells": {
+  "10:00～23:00（17:30 起晚餐）": "10:00–23:00 (dinner from 17:30)",
+  "10:00～23:00（17:30 起晚餐；年末年始以官網為準）": "10:00–23:00 (dinner from 17:30; New Year: check the official site)",
+  "24 小時開放（電梯在纜車營業結束後關閉）": "Open 24 hours (the lift closes when the ropeway stops for the day)",
+  "24 小時開放；元旦清晨電梯到 8:30 才能用": "Open 24 hours; on New Year's Day morning the lift isn't available until 8:30",
+  "5:00～23:00（比治山公園整體的開放時間）": "5:00–23:00 (opening hours of Hijiyama Park as a whole)",
+  "6:30～17:15（元旦看日出臨時運行，官網寫日出大約 7:10 前後）": "6:30–17:15 (special early run for the New Year's sunrise; the official site says sunrise is around 7:10)",
+  "8:30～17:15（只開平日）": "8:30–17:15 (weekdays only)",
+  "9:00～17:15（每 15 分一班，人多時加開）": "9:00–17:15 (every 15 min, more often when busy)",
+  "上山 9:00～16:00，下山末班 16:30": "Up 9:00–16:00, last ride down 16:30",
+  "上山 9:00～16:00，下山末班 16:30（年末年始以官網為準）": "Up 9:00–16:00, last ride down 16:30 (New Year: check the official site)",
+  "官網沒寫（附設免費停車場 8:00～20:00）": "Not stated (free car park 8:00–20:00)",
+  "常時開放": "Always open",
+  "纜車 9:00～14:00（14:00 起檢修停駛，天守同時休館）": "Ropeway 9:00–14:00 (stops at 14:00 for maintenance; the keep closes too)",
+  "纜車 9:00～14:00（14:00 起為元旦運轉準備停駛，天守同時休館）": "Ropeway 9:00–14:00 (stops at 14:00 to prepare for New Year's Day services; the keep closes too)",
+  "纜車 9:00～17:00；天守 9:00～16:45": "Ropeway 9:00–17:00; castle keep 9:00–16:45",
+  "纜車 9:00～17:00；天守 9:00～16:45（年末年始以官網為準）": "Ropeway 9:00–17:00; castle keep 9:00–16:45 (New Year: check the official site)",
+  "纜車 9:00～21:00（17:00～21:00 夜間運行，山頂站旁展望廣場有竹燈籠點燈、天文觀測，19:30 錦帶橋河原放約 2 分鐘煙火）；天守 9:00～16:45": "Ropeway 9:00–21:00 (evening runs 17:00–21:00, with bamboo lanterns and stargazing on the viewing plaza by the summit station, and about 2 minutes of fireworks from the Kintaikyo riverbank at 19:30); castle keep 9:00–16:45",
+  "要消費（午餐 4,500 円起）": "Order required (lunch from ¥4,500)",
+  "要消費（單點 759 円起）": "Order required (items from ¥759)",
+  "10:00～翌 1:00（跨年倒數活動，最後售票 23:45；活動票價官網之後公告）": "10:00–1:00 (next day) (New Year countdown event, last tickets 23:45; event prices to be announced on the official site)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {
+  "171128": [
+   "Orizuru Tower admission ticket",
+   "Hiroshima"
+  ]
+ },
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For viewpoints on hilltops, in parks and on the city hall roof, official sites often give only the opening hours and say neither that they charge nor that they're free; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "廣島城天守：老舊安全疑慮，2026/3/22 閉館，只能看外觀，內部不能登閣（廣島市官網、廣島城官網）": "Hiroshima Castle keep: closed since Mar 22, 2026 over safety concerns about the ageing building; you can only see it from outside and can't go up inside (Hiroshima City and Hiroshima Castle official sites)",
+  "廣島站大樓 minamoa 9 樓屋頂「ソラモア広場」：minamoa 官方有介紹，但開放時間與收費沒寫，先不放": "Sora Moa Hiroba (ソラモア広場) on the 9th-floor roof of the minamoa Hiroshima Station building: minamoa's official site describes it but gives neither hours nor prices, so it's left out for now",
+  "灰ヶ峰展望台（吳）：縣與吳市觀光官網寫的公共交通是生活巴士「神山峠」下車再走約 1 小時 30 分，實際上是開車景點，沒收": "Haigamine observatory (灰ヶ峰, Kure): the prefecture's and Kure City's tourism sites give public transport as a community bus to Kozan-toge (神山峠) and then about 1 hour 30 minutes on foot; in practice it's a place to drive to, so it isn't included",
+  "休山展望台（吳）：巴士下車後走約 1 小時 30 分，同上沒收": "Yasumiyama observatory (休山, Kure): about 1 hour 30 minutes on foot from the bus, so likewise not included",
+  "高烏台展望台（吳，音戶之瀨戶公園）：巴士下車後走 45 分～1 小時，沒收": "Takagarasu-dai observatory (高烏台, Kure, in Ondo no Seto Park): 45 minutes to 1 hour on foot from the bus, so not included",
+  "二葉山：找不到官方觀光頁的展望資訊，沒收": "Mt. Futaba (二葉山): no viewpoint information found on official tourism pages, so not included",
+  "廣島縣廳：找不到開放給一般人的展望樓層，沒收": "Hiroshima Prefectural Office: no observation floor open to the public was found, so not included",
+  "Mazda Stadium 周邊：球場沒有一般開放的展望設施資訊，沒收": "Around Mazda Stadium: no information found on viewing facilities open to the public, so not included",
+  "繪下山公園（廣島）：全天開放、免費，但大眾運輸怎麼到這頁沒寫，先不放": "Eshitayama Park (絵下山公園, Hiroshima): open all day and free, but this page couldn't establish how to get there by public transport, so it's left out for now",
+  "大和博物館 4 樓吳港展望露台：要不要門票沒寫清楚，先不放": "Kure Port observation terrace on the 4th floor of the Yamato Museum: it isn't clear whether you need an admission ticket, so it's left out for now",
+  "高見山展望台（尾道）：11/24～2027/3 底展望台施工": "Takamiyama observatory (高見山, Onomichi): under construction from Nov 24 to the end of March 2027",
+  "仙醉島（鞆の浦）：市府頁只寫渡船往返大人 240 円、隨時可去，沒寫島上展望台與看得到什麼": "Sensuijima (仙酔島, Tomonoura): the city's page only says the ferry costs ¥240 return for adults and you can go any time; it doesn't mention an observatory on the island or what you can see",
+  "鞆の浦歷史民俗資料館（鞆城跡）：市府頁沒有景色的描述（一般 150 円、9:00～17:00、週一休）": "Tomonoura Museum of History and Folklore (on the Tomo Castle site): the city's page doesn't describe the view (general admission ¥150, 9:00 to 17:00, closed Mondays)"
+ },
+ "decks": {
+  "orizuru": {
+   "_of": "7873ef50",
+   "name": "Orizuru Tower rooftop observation deck, Hiroshima no Oka (おりづるタワー ひろしまの丘)",
+   "short": "Orizuru Tower",
+   "area": "next to the Atomic Bomb Dome",
+   "near": "Right at Genbaku-Domu-mae tram stop (Hiroden)",
+   "desc": "A 14-storey building next to the Atomic Bomb Dome, topped by an open-air wooden deck surrounded by netting, where the wind blows straight in. From here you see the Peace Memorial Park and the Atomic Bomb Dome together, and on clear days Mt. Misen on Miyajima in the distance: both of Hiroshima's World Heritage sites at once. There's a takeaway coffee bar on the deck. On the way down you can walk the wood-clad spiral ramp, Sanpo-zaka, all the way to the ground.",
+   "floor": "Rooftop (RF) wooden observation deck; the building has 14 floors above ground and is 51.5 m tall",
+   "hours": "10:00–18:00",
+   "last": "17:30 (same-day ticket sales and entry to the rooftop deck end 30 min before closing)",
+   "closed": "The official hours page doesn't list regular closing days. The whole building closes Jan 12 to 13, 2027 for maintenance. The rooftop deck may close in bad weather or strong wind, and there are no refunds if entry is restricted because of the weather. The official site announces its hours month by month and hasn't announced them from January 2027 yet",
+   "price_detail": "Adults ¥2,200, junior and senior high school students ¥1,400, elementary school children ¥900, children 4 and over ¥600; adding your own folded paper crane to the Orizuru Wall costs ¥100 more. Groups of 15 or more: adults ¥2,100. Holders of a disability certificate and one companion (elementary school age or older): adults ¥1,100. You can go in and out as often as you like on the day (ask staff for a hand stamp at the exit). Children of elementary school age and under can't enter alone and must be with an adult 18 or over",
+   "book": "No booking needed. The official site sells online tickets at the same price as at the door; they aren't tied to a date, are valid for a year from purchase, are scanned as a QR code at the entrance, and can't be refunded",
+   "station": "From Hiroshima Station take the Hiroden tram about 20 min to Genbaku-Domu-mae; it's right there. Coming back from Miyajima, you can take the Hiroshima World Heritage Sea Route high-speed boat about 48 min to Motoyasu Pier, then walk 3 min. From Hiroshima Airport take the limousine bus about 60 min to Hiroshima Bus Center, then walk about 5 min",
+   "notes": {
+    "2026-11-28": "The 12th-floor Orizuru Hiroba at Orizuru Tower closes at 17:00 this day; the rooftop deck stays open until 18:00 as usual",
+    "2026-12-21": "The 12th-floor Orizuru Hiroba at Orizuru Tower closes at 17:00 this day; the rooftop deck stays open until 18:00 as usual"
+   },
+   "nearby": {
+    "平和記念公園": [
+     "Peace Memorial Park (平和記念公園)",
+     "about 10 min walk from the park to Orizuru Tower"
+    ],
+    "EDION Peace Wing 廣島足球場": [
+     "EDION Peace Wing Hiroshima (football stadium)",
+     "about 10 min walk from Orizuru Tower"
+    ],
+    "原爆圓頂": [
+     "Atomic Bomb Dome (原爆ドーム)",
+     "right next to Orizuru Tower"
+    ]
+   },
+   "_zh": {
+    "name": "廣島折鶴塔 屋頂展望台「ひろしまの丘」",
+    "short": "折鶴塔",
+    "area": "原爆圓頂旁",
+    "near": "廣電原爆ドーム前站下車就到",
+    "desc": "原爆圓頂旁的 14 層大樓，頂樓是四周圍著網子、風直接吹得進來的木平台展望台。從這裡可以同時看到平和記念公園與原爆圓頂，晴天時遠方看得到宮島的彌山，一次望見廣島兩處世界遺產；平台上有外帶咖啡吧。下樓可以走木頭包覆的螺旋坡道「散步坂」一路走回地面。",
+    "floor": "屋頂（RF）木平台展望台；大樓地上 14 層、高 51.5 公尺",
+    "hours": "10:00～18:00",
+    "last": "17:30（當日票販售與屋頂展望台入場到閉館前 30 分）",
+    "closed": "官網營業時間頁沒寫定休日；2027/1/12～1/13 設備維護全館休館；天候不佳或強風時屋頂展望台可能關閉，因天候限制入場也不退票。官網按月公告營業時間，2027 年 1 月以後還沒公告",
+    "price_detail": "大人 2,200 円、國高中生 1,400 円、小學生 900 円、4 歲以上幼兒 600 円；想把自己折的紙鶴投進「おりづるの壁」另加 100 円。15 人以上團體大人 2,100 円；持身障手帳本人與小學生以上陪同者大人 1,100 円。當天可以重複進出（出口請工作人員蓋手章）。小學生以下不能單獨入場，要有 18 歲以上大人陪同",
+    "book": "不用預約；官網有網路票，價格和現場一樣，不指定日期、購買後一年內有效，入口直接掃 QR code 進場，不能退票",
+    "station": "從廣島站搭廣島電鐵路面電車約 20 分到「原爆ドーム前」站，下車就到；從宮島回來可搭高速船「廣島世界遺產航路」約 48 分到元安棧橋，再走 3 分；從廣島機場搭利木津巴士約 60 分到廣島巴士中心，再走約 5 分",
+    "notes": {
+     "2026-11-28": "12 樓おりづる広場這天 17:00 關閉，屋頂展望台照常開到 18:00",
+     "2026-12-21": "12 樓おりづる広場這天 17:00 關閉，屋頂展望台照常開到 18:00"
+    },
+    "nearby": [
+     "平和記念公園",
+     "EDION Peace Wing 廣島足球場",
+     "原爆圓頂"
+    ]
+   }
+  },
+  "miyajimarw": {
+   "_of": "887ac4df",
+   "name": "Miyajima Ropeway and Shishiiwa Station (宮島ロープウエー 獅子岩駅)",
+   "short": "Miyajima Ropeway",
+   "area": "Miyajima",
+   "near": "About 25 min walk from Miyajima Pier to Momijidani Station (free shuttle bus from the Momijidani Park entrance)",
+   "desc": "From Momijidani you ride an 8-person continuous gondola, then change to a 35-person shuttle car up to Shishiiwa Station: a two-stage ropeway, which is rare in Japan. The Shishiiwa line got new cars, Sora and Umi, in March 2026. Around the summit of Mt. Misen you see the mountains of Shikoku and Kyushu in the distance and the islands of the Seto Inland Sea close by; from Shishiiwa Station it's about another 30 min on foot to the summit.",
+   "floor": "Shishiiwa Station (summit station)",
+   "hours": "Up 9:00–16:00, last ride down 16:30",
+   "last": "Last ride up 16:00",
+   "closed": "No regular closing day stated; it stops in bad weather. The 2026 annual maintenance was done in June, and the official site hasn't announced any winter suspension",
+   "price_detail": "Return: adults (junior high and older) ¥2,000, elementary school children ¥1,000; one way: adults ¥1,100, elementary school children ¥550. One child aged 1 to 5 rides free with each adult; further children pay the elementary school fare. Groups of 15 or more and people 65 and over (with proof of age): adults ¥1,800 return. Holders of a disability certificate: adults ¥1,000 return. Momijidani Station takes credit cards, transport IC cards and PayPay; Shishiiwa Station is cash only",
+   "book": "No booking needed on ordinary days. On busy designated days you must book online first (bookings open 3 months ahead); in November the designated days are the 21st, 22nd, 23rd, 28th and 29th, and there are none in December or January",
+   "station": "From Hiroshima Station take the JR to Miyajimaguchi Station, about 30 min (or from Genbaku-Domu-mae in the city centre take the Hiroden tram about 45 min to Hiroden Miyajima-guchi), walk about 1 min to the pier, and take the ferry about 10 min to Miyajima Pier. From the pier it's about 10 min on foot to Itsukushima Shrine and about 6 min more to Momijidani Park; from the park walk about 10 min to the ropeway's Momijidani Station, or take the free shuttle bus, about 3 min (from 9:50, about every 20 min, no service 12:10–13:10). Ride the Momijidani line about 10 min, then change to the Shishiiwa line, about 4 min to Shishiiwa Station",
+   "notes": {
+    "2026-11-21": "The Miyajima Ropeway is on a designated booking day: book a time slot on the official site first",
+    "2026-11-22": "The Miyajima Ropeway is on a designated booking day: book a time slot on the official site first",
+    "2026-11-23": "The Miyajima Ropeway is on a designated booking day: book a time slot on the official site first",
+    "2026-11-28": "The Miyajima Ropeway is on a designated booking day: book a time slot on the official site first",
+    "2026-11-29": "The Miyajima Ropeway is on a designated booking day: book a time slot on the official site first"
+   },
+   "nearby": {
+    "紅葉谷公園": [
+     "Momijidani Park (紅葉谷公園)",
+     "about 10 min walk from Momijidani Station"
+    ],
+    "嚴島神社": [
+     "Itsukushima Shrine (嚴島神社)",
+     "about 10 min walk from Momijidani Station to Momijidani Park, then about 6 min more"
+    ],
+    "彌山展望台": [
+     "Mt. Misen observatory (弥山展望台)",
+     "about 30 min walk from Shishiiwa Station"
+    ]
+   },
+   "_zh": {
+    "name": "宮島纜車與獅子岩站",
+    "short": "宮島纜車",
+    "area": "宮島",
+    "near": "宮島棧橋走約 25 分到紅葉谷站（紅葉谷公園入口有免費接駁巴士）",
+    "desc": "從紅葉谷搭 8 人座的循環式纜車，再轉 35 人座的交走式纜車到獅子岩站，日本少見的兩段式纜車。獅子岩線 2026/3 換上新車廂「空號」「海號」。彌山山頂一帶遠方看得到四國、九州的山，近處是瀨戶內海大小島嶼；從獅子岩站往山頂還要走約 30 分。",
+    "floor": "山頂站獅子岩站",
+    "hours": "上山 9:00～16:00，下山末班 16:30",
+    "last": "上山末班 16:00",
+    "closed": "官網沒寫定休日；天候不佳會停駛。年度定期檢修 2026 年在 6 月做過，官網目前沒有公告冬季停駛",
+    "price_detail": "往返：大人（國中以上）2,000 円、小學生 1,000 円；單程：大人 1,100 円、小學生 550 円。1～5 歲由一位大人陪同可免費一人，第二人起收小學生票。15 人以上團體與 65 歲以上（要出示年齡證明）往返大人 1,800 円。持身障手帳大人往返 1,000 円。紅葉谷站可刷信用卡、交通 IC 卡、PayPay，獅子岩站只收現金",
+    "book": "平日不用預約；人多的「特定日」一定要先網路預約（3 個月前開放），11 月的特定日是 21、22、23、28、29 日，12 月、1 月沒有特定日",
+    "station": "從廣島站搭 JR 到宮島口站約 30 分（或從市中心原爆ドーム前搭廣電約 45 分到廣電宮島口），走約 1 分到棧橋，搭渡輪約 10 分到宮島棧橋；棧橋走約 10 分到嚴島神社、再走約 6 分到紅葉谷公園，從公園走約 10 分到纜車紅葉谷站，或在免費接駁巴士站搭車約 3 分（接駁巴士 9:50 起約 20 分一班，12:10～13:10 停開）。纜車先搭紅葉谷線約 10 分，再轉獅子岩線約 4 分到獅子岩站",
+    "notes": {
+     "2026-11-21": "這天是預約制特定日，一定要先在官網預約搭乘時段",
+     "2026-11-22": "這天是預約制特定日，一定要先在官網預約搭乘時段",
+     "2026-11-23": "這天是預約制特定日，一定要先在官網預約搭乘時段",
+     "2026-11-28": "這天是預約制特定日，一定要先在官網預約搭乘時段",
+     "2026-11-29": "這天是預約制特定日，一定要先在官網預約搭乘時段"
+    },
+    "nearby": [
+     "紅葉谷公園",
+     "嚴島神社",
+     "彌山展望台"
+    ]
+   }
+  },
+  "senkojirw": {
+   "_of": "26be03d3",
+   "name": "Senkojiyama Ropeway (千光寺山ロープウェイ)",
+   "short": "Senkojiyama Ropeway",
+   "area": "Senkoji Park",
+   "near": "About 15 min walk from JR Onomichi Station to the foot station, or about 5 min by eastbound bus to Nagaeguchi (長江口)",
+   "desc": "A 3-minute ride through the air from central Onomichi up to Senkoji Park, passing over a shrine and temples. On the way you see the Onomichi Channel and views over Onomichi and the Seto Inland Sea; the summit station is right next to the PEAK observatory. Pets can ride in a carrier cage.",
+   "floor": "The summit station is in Senkoji Park",
+   "hours": "9:00–17:15 (every 15 min, more often when busy)",
+   "last": "17:15",
+   "closed": "No regular closing day. Suspended Dec 7 to Dec 25 for annual maintenance (done every December); during that time you can walk up and down, about 30 min each way, and the PEAK observatory stays open 24 hours as usual. It also stops in bad weather or for unscheduled maintenance",
+   "price_detail": "Junior high and older: return ¥700, one way ¥500; elementary school and younger: return ¥350, one way ¥250; one preschool child rides free with each adult. Discounts if you show JAF membership, the JR-WEST RAIL PASS and some others: adults ¥630 return (show it before buying). Groups of 30 or more: adults ¥630 return",
+   "book": "No booking needed",
+   "station": "From Hiroshima Station take the JR Sanyo Line to Onomichi Station (the official site doesn't give the journey time), then walk about 15 min to the foot station, or take an eastbound bus from in front of the station about 5 min to Nagaeguchi (長江口); it's right there. From JR Shin-Onomichi Station, a bus for Onomichi Station (via Nagae) takes about 10 min to Nagaeguchi. The ropeway takes about 3 min to the summit station",
+   "nearby": {
+    "千光寺": [
+     "Senkoji temple (千光寺)",
+     "about 10 min walk from the summit station"
+    ],
+    "文學小徑": [
+     "Path of Literature (文学のこみち)",
+     "the path from the summit station to Senkoji"
+    ],
+    "貓之細道": [
+     "Cat Alley (猫の細道)",
+     "between the three-storey pagoda and Ushitora Shrine; you pass through this area if you walk down"
+    ]
+   },
+   "_zh": {
+    "name": "千光寺山纜車",
+    "short": "千光寺山纜車",
+    "area": "千光寺公園",
+    "near": "JR 尾道站走約 15 分到山麓站；或搭往東的巴士約 5 分在長江口下車就到",
+    "desc": "從尾道市區到千光寺公園約 3 分鐘的空中散步，纜車從神社和寺院上方通過。沿途看得到尾道水道與尾道、瀨戶內的景色；山頂站緊鄰展望台 PEAK。可帶裝在籠子裡的寵物同乘。",
+    "floor": "山頂站在千光寺公園內",
+    "hours": "9:00～17:15（每 15 分一班，人多時加開）",
+    "last": "17:15",
+    "closed": "沒有定休日；12/7～12/25 年度檢修停駛（每年 12 月檢修），停駛期間可以走路上下山，單程約 30 分，展望台 PEAK 照常 24 小時開放；天候不佳或臨時檢修也會停駛",
+    "price_detail": "國中以上：往返 700 円、單程 500 円；小學生以下：往返 350 円、單程 250 円，未上學兒童由大人陪同可免費一人。出示 JAF、JR-WEST RAIL PASS 等打折：大人往返 630 円（要買票前出示）。30 人以上團體大人往返 630 円",
+    "book": "不用預約",
+    "station": "從廣島站搭 JR 山陽本線到尾道站（官網沒寫車程），走約 15 分到山麓站，或在站前搭往東的巴士約 5 分到「長江口」下車就到；JR 新尾道站搭往尾道站（經長江）的巴士約 10 分到長江口。纜車約 3 分到山頂站",
+    "nearby": [
+     "千光寺",
+     "文學小徑",
+     "貓之細道"
+    ]
+   }
+  },
+  "fukuyamajo": {
+   "_of": "97e81a77",
+   "name": "Fukuyama Castle keep and museum (福山城博物館)",
+   "short": "Fukuyama Castle",
+   "area": "Fukuyama Station north exit",
+   "near": "About 5 min walk from the north exit (Fukuyama Castle exit) of JR Fukuyama Station",
+   "desc": "A five-storey keep first built in 1622 and rebuilt in 1966. A major renovation in 2022 restored its exterior to match old photographs, including the iron-plated north wall, the only one on any castle keep in Japan. Inside is a museum, and the top (5th) floor, Tenku no Ma, has a 360-degree view over Fukuyama.",
+   "floor": "5th (top) floor, Tenku no Ma",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Closed Mondays (if Monday is a holiday it opens and closes on the next weekday instead, e.g. open Jan 11, closed Jan 12); closed Dec 28 to Dec 31. The official site announces opening days month by month, so check it before you go",
+   "price_detail": "General admission ¥500; groups of 20 or more, JAF members and some others ¥400; high school students and younger free. Prices differ during special exhibitions. Until Jan 24, 2027 there's a winter exhibition of new acquisitions",
+   "book": "No booking needed (groups have their own booking system)",
+   "station": "From Hiroshima Station take the Sanyo Shinkansen to Fukuyama Station (the official site doesn't give the journey time), then walk about 5 min from the north exit (Fukuyama Castle exit). The south steps are steep and the east steps gentler; with a pushchair or wheelchair, use the north slope. A small paid electric bus, Gurisuro (グリスロ), also runs from the station to the plaza in front of the keep",
+   "nearby": {
+    "福山美術館": [
+     "Fukuyama Museum of Art (ふくやま美術館)",
+     "in the cultural area next to Fukuyama Castle"
+    ],
+    "廣島縣立歷史博物館": [
+     "Hiroshima Prefectural Museum of History (広島県立歴史博物館)",
+     "in the cultural area next to Fukuyama Castle"
+    ]
+   },
+   "_zh": {
+    "name": "福山城天守（福山城博物館）",
+    "short": "福山城",
+    "area": "福山站北口",
+    "near": "JR 福山站北口（福山城口）走約 5 分",
+    "desc": "1622 年築城、1966 年重建的五層天守，2022 年大整修後外觀照古照片復原，包括全國唯一的天守北面鐵板外牆。館內是博物館，最上層 5 樓「天空之間」可以 360 度展望福山市區。",
+    "floor": "5 樓最上層「天空之間」",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "週一休館（週一遇假日照開，改休之後最近的平日，例如 1/11 開、1/12 休）；年末 12/28～12/31 休館。官網按月公告開館日，出發前看官網",
+    "price_detail": "一般 500 円；20 人以上團體或持 JAF 會員證等 400 円；高中生以下免費。特別展期間票價不同。2027/1/24 前是冬季企劃展「新收藏品展」",
+    "book": "不用預約（團體另有預約方式）",
+    "station": "從廣島站搭山陽新幹線到福山站（官網沒寫車程），北口（福山城口）出站走約 5 分；南側階梯路線較陡，東側階梯較緩，推嬰兒車或輪椅走北側坡道。站前也有收費的小型電動巴士「グリスロ」開到天守前廣場",
+    "nearby": [
+     "福山美術館",
+     "廣島縣立歷史博物館"
+    ]
+   }
+  },
+  "iwakunijo": {
+   "_of": "dccfea5b",
+   "name": "Iwakuni Castle Ropeway and castle keep (岩国城)",
+   "short": "Iwakuni Castle ropeway + keep",
+   "area": "Kintaikyo",
+   "near": "About 10 min walk from Kintaikyo Bridge to the ropeway's foot station, then about 10 min from the summit station to the keep",
+   "desc": "The ropeway climbs from the foot station in front of Kikko Park up Shiroyama, about 200 m above sea level, with a recorded commentary on Iwakuni's history. From the car you see Kikko Park, the Nishiki River and Kintaikyo Bridge, and the old castle town, as far as Iwakuni Kintaikyo Airport and the islands of the Seto Inland Sea. The plaza by the summit station has a mechanical clock tower and an observatory. The keep, rebuilt in 1962, has three roofs and four floors; the top floor is an observatory looking over Kintaikyo Bridge, Iwakuni, the Iwakuni air base and the islands of the Seto Inland Sea, as far as Shikoku and Miyajima.",
+   "floor": "Observatory on the top floor of the keep; the ropeway's summit station is on Shiroyama, about 200 m above sea level",
+   "hours": "Ropeway 9:00–17:00; castle keep 9:00–16:45",
+   "last": "Enter the keep by 16:30; the ropeway leaves on the hour and at 15, 30 and 45 past, the last at 17:00",
+   "closed": "The ropeway and the keep close on the same days: from 14:00 on Dec 23 and Dec 31; and Jan 12 to Feb 19, 2027 for annual maintenance (ropeway suspended all day, keep closed). The hiking trail from Momijidani Park up to Iwakuni Castle has been closed since a landslide in heavy rain on Jun 25, 2026, and the official site doesn't say when it will reopen",
+   "price_detail": "Ropeway return: adults ¥900, elementary school children ¥400 (one way: adults ¥500, children ¥250). Keep: adults (junior high and older) ¥350, elementary school children ¥200. Combined ticket for Kintaikyo Bridge, the ropeway and the keep: adults ¥1,550, children ¥700. Discounts with a disability certificate (keep: adults ¥170)",
+   "book": "No booking needed",
+   "station": "From Hiroshima Station take the JR Sanyo Line to Iwakuni Station, about 44 min, then a bus for Kintaikyo from in front of the station, about 20 min; or take a direct highway bus from Hiroshima Bus Center to Kintaikyo, about 50 min (¥950 one way). By shinkansen, get off at Shin-Iwakuni Station and take a bus for Kintaikyo, about 15 min. From Kintaikyo Bridge walk about 10 min to the ropeway's foot station in front of Kikko Park; the ropeway takes about 3 min to the summit station, then it's about 10 min on foot to the keep",
+   "nearby": {
+    "錦帶橋": [
+     "Kintaikyo Bridge (錦帯橋)",
+     "about 10 min walk from the ropeway's foot station"
+    ],
+    "吉香公園": [
+     "Kikko Park (吉香公園)",
+     "the ropeway's foot station is in front of the park"
+    ]
+   },
+   "_zh": {
+    "name": "岩國城纜車與岩國城天守",
+    "short": "岩國城纜車＋天守",
+    "area": "錦帶橋",
+    "near": "錦帶橋走約 10 分到纜車山麓站，山頂站再走約 10 分到天守",
+    "desc": "纜車從吉香公園前的山麓站上到標高約 200 公尺的城山，車上有語音介紹岩國歷史；從纜車看得到吉香公園、錦川與錦帶橋、舊城下町，遠到岩國錦帶橋機場與瀨戶內海島嶼。山頂站廣場有機關鐘塔和展望台。天守是 1962 年重建的三層四樓，頂樓是展望台，看得到錦帶橋、岩國市區、岩國航空基地、瀨戶內海島嶼，遠到四國與宮島。",
+    "floor": "天守頂樓展望台；纜車山頂站在標高約 200 公尺的城山",
+    "hours": "纜車 9:00～17:00；天守 9:00～16:45",
+    "last": "天守 16:30 前入館；纜車每小時 0、15、30、45 分發車，最後到 17:00",
+    "closed": "纜車與天守同一天停：12/23、12/31 下午 2 點起停；2027/1/12～2/19 年度檢修全天停駛、天守休館。紅葉谷公園往岩國城的登山步道 2026/6/25 因大雨土石崩落封閉，官網沒寫何時恢復",
+    "price_detail": "纜車往返大人 900 円、小學生 400 円（單程大人 500 円、小學生 250 円）；天守大人（國中以上）350 円、小學生 200 円。錦帶橋＋纜車＋天守三合一套票大人 1,550 円、小學生 700 円。持身障手帳可打折（天守大人 170 円）",
+    "book": "不用預約",
+    "station": "從廣島站搭 JR 山陽本線到岩國站約 44 分，站前搭往錦帶橋的巴士約 20 分；或從廣島巴士中心搭高速巴士直達錦帶橋約 50 分（單程 950 円）。新幹線可在新岩國站下車，搭往錦帶橋的巴士約 15 分。錦帶橋走約 10 分到吉香公園前的纜車山麓站，纜車約 3 分到山頂站，再走約 10 分到天守",
+    "nearby": [
+     "錦帶橋",
+     "吉香公園"
+    ]
+   }
+  },
+  "taichoro": {
+   "_of": "da233ff8",
+   "name": "Taichoro at Fukuzenji temple, Tomonoura (福禅寺 対潮楼)",
+   "short": "Taichoro",
+   "area": "Tomonoura",
+   "near": "5 min walk from the Tomoko (鞆港) bus stop",
+   "desc": "The guest hall of Fukuzenji temple in Tomonoura. From its tatami room you look out over the Seto Inland Sea and the islands of Sensuijima and Bentenjima; in 1711 an envoy of the Korean mission to Japan called this view the finest scenery in Japan.",
+   "floor": "A tatami room in the temple's guest hall (height not stated)",
+   "hours": "Weekdays 9:00–17:00; weekends and holidays 8:00–17:00",
+   "last": "Not stated",
+   "closed": "No regular closing day",
+   "price_detail": "Adults ¥300, junior and senior high school students ¥150, elementary school children ¥100",
+   "book": "The official site doesn't say whether you need to book",
+   "station": "From the south exit of JR Fukuyama Station take the Tomotetsu bus Tomo line, get off at Tomoko (鞆港) and walk 5 min",
+   "_zh": {
+    "name": "福禪寺 對潮樓（鞆の浦）",
+    "short": "對潮樓",
+    "area": "鞆の浦",
+    "near": "鞆港巴士站走 5 分",
+    "desc": "鞆の浦福禪寺的客殿，從和室往外看是瀨戶內海和海上的仙醉島、弁天島；1711 年朝鮮通信使稱這裡的景色是「日東第一形勝」。",
+    "floor": "寺院客殿的和室（官網沒寫高度）",
+    "hours": "平日 9:00～17:00；週六日與假日 8:00～17:00",
+    "last": "官網沒寫",
+    "closed": "沒有定休日",
+    "price_detail": "大人 300 円、國高中生 150 円、小學生 100 円",
+    "book": "官網沒寫要不要預約",
+    "station": "JR 福山站南口搭鞆鐵巴士鞆線，「鞆港」下車走 5 分"
+   }
+  },
+  "peak": {
+   "_of": "3e454fb8",
+   "name": "Senkoji Park summit observatory PEAK (千光寺公園頂上展望台)",
+   "short": "PEAK observatory",
+   "area": "Senkoji Park",
+   "near": "Next to the Senkojiyama Ropeway's summit station; up the stairs from the ropeway",
+   "desc": "The observatory at the top of Senkoji Park, right next to the ropeway's summit station. It stays open while the ropeway is suspended for maintenance (Dec 7 to Dec 25). The official site has a 24-hour 4K live camera filming the Onomichi Channel from the summit station.",
+   "floor": "Not stated",
+   "hours": "Open 24 hours (the lift closes when the ropeway stops for the day)",
+   "closed": "No closing days",
+   "station": "Take the Senkojiyama Ropeway to the summit station (see the entry above) and go up the stairs; it's right there. When the ropeway isn't running, it's about 30 min on foot up from town. There's also a bus from JR Onomichi Station toward Senkoji Park, about 15 min, then about 10 min on foot to the summit station",
+   "cond": "Open 24 hours; the official site doesn't mention a charge. The lift only runs during ropeway hours, and on New Year's Day it can't be used before 8:30",
+   "nearby": {
+    "千光寺山纜車山頂站": [
+     "Senkojiyama Ropeway summit station (千光寺山ロープウェイ 山頂駅)",
+     "just below the observatory"
+    ],
+    "千光寺": [
+     "Senkoji temple (千光寺)",
+     "about 10 min walk from around the summit"
+    ]
+   },
+   "_zh": {
+    "name": "千光寺公園頂上展望台 PEAK",
+    "short": "展望台 PEAK",
+    "area": "千光寺公園",
+    "near": "千光寺山纜車山頂站旁，下了纜車上樓梯就到",
+    "desc": "千光寺公園山頂的展望台，緊鄰纜車山頂站。纜車檢修停駛（12/7～12/25）時展望台照常開放。官網有從山頂站拍尾道水道的 24 小時 4K 直播鏡頭。",
+    "floor": "官網沒寫",
+    "hours": "24 小時開放（電梯在纜車營業結束後關閉）",
+    "closed": "沒有休息日",
+    "station": "搭千光寺山纜車到山頂站（見上一筆），出站上樓梯就到；纜車停駛時從市區走路上山單程約 30 分。JR 尾道站也有往千光寺公園的巴士約 15 分，下車走約 10 分到山頂站",
+    "cond": "24 小時開放、官網沒寫收費；電梯只在纜車營業時間內使用，元旦早上 8:30 以前不能用",
+    "nearby": [
+     "千光寺山纜車山頂站",
+     "千光寺"
+    ]
+   }
+  },
+  "misen": {
+   "_of": "60aaba5a",
+   "name": "Mt. Misen observatory, Miyajima (弥山展望台)",
+   "short": "Mt. Misen observatory",
+   "area": "summit of Mt. Misen, Miyajima",
+   "near": "About 30 min walk from Shishiiwa Station on the Miyajima Ropeway",
+   "desc": "The observatory at the 535 m summit of Mt. Misen was rebuilt in 2013 by the Hiroshima-born architect Hiroshi Sambuichi around the theme of sitting: you sit and look out over the Seto Inland Sea. The roof has a 360-degree view, and on clear days you can see the mountains of Shikoku. The view was given three stars by the Michelin Green Guide in 2015.",
+   "floor": "Rooftop observatory (summit of Mt. Misen, 535 m above sea level)",
+   "hours": "10:00–16:00",
+   "closed": "No closing days stated; when the ropeway isn't running, the only way up is the hiking trail",
+   "station": "Take the Miyajima Ropeway to Shishiiwa Station (see the Miyajima Ropeway entry), then walk about 30 min on the mountain path to the summit. Without the ropeway, the trail from Miyajima Pier takes about 2 hours (wear hiking shoes)",
+   "cond": "The official site doesn't mention a charge for the observatory itself. You first ride the Miyajima Ropeway (adults ¥2,000 return) and then walk about 30 min uphill; the last ropeway down is at 16:30, so time your return",
+   "nearby": {
+    "宮島纜車獅子岩站": [
+     "Miyajima Ropeway Shishiiwa Station (宮島ロープウエー 獅子岩駅)",
+     "about 30 min walk down to the ropeway station"
+    ]
+   },
+   "_zh": {
+    "name": "彌山展望台（宮島展望休憩所）",
+    "short": "彌山展望台",
+    "area": "宮島彌山山頂",
+    "near": "宮島纜車獅子岩站下車走約 30 分",
+    "desc": "標高 535 公尺彌山山頂的展望台，2013 年由廣島出身的建築師三分一博志改建，主題是「坐」，讓人坐著看瀨戶內海。屋頂可以 360 度環景，天氣好看得到四國的山。這裡的眺望在 2015 年被米其林綠色指南評為三星。",
+    "floor": "屋頂展望台（彌山山頂，標高 535 公尺）",
+    "hours": "10:00～16:00",
+    "closed": "官網沒寫休息日；纜車停駛時只能走登山道",
+    "station": "搭宮島纜車到獅子岩站（見宮島纜車那一筆），下車走約 30 分山路到山頂；不搭纜車從宮島棧橋走登山道約 2 小時（要穿登山鞋）",
+    "cond": "展望台本身官網沒寫收費；要先搭宮島纜車（往返大人 2,000 円）再走約 30 分山路，下山纜車末班 16:30，回程時間要抓好",
+    "nearby": [
+     "宮島纜車獅子岩站"
+    ]
+   }
+  },
+  "cityhall": {
+   "_of": "96dc303d",
+   "name": "Hiroshima City Hall rooftop observatory (広島市役所)",
+   "short": "Hiroshima City Hall",
+   "area": "Naka Ward",
+   "near": "At Shiyakusho-mae (市役所前) tram stop (Hiroden)",
+   "desc": "An observatory on the roof of the city hall's main building; the north side of the roof is planted with greenery.",
+   "floor": "Rooftop (take the lift to the 16th floor, then the stairs)",
+   "hours": "8:30–17:15 (weekdays only)",
+   "closed": "Weekends, national holidays and Dec 29 to Jan 3; also Aug 6, when the office is closed",
+   "station": "From Hiroshima Station take Hiroden tram line 1 (via Kamiyacho, for Hiroshima Port) to Shiyakusho-mae (市役所前); or from Hiroshima Station take a Hiroden bus for Kan-on Marina Hop or Kan-on Shinmachi 3-chome, or a Hiroshima Bus for Hiroshima Port or the Prince Hotel, to Shiyakusho-mae (¥240). In the building take the lift to the 16th floor, then the stairs to the roof",
+   "cond": "The rooftop observatory only opens on weekdays; it's closed on weekends, national holidays, over New Year (Dec 29 to Jan 3) and on Aug 6",
+   "_zh": {
+    "name": "廣島市役所本廳舍 屋頂展望台",
+    "short": "廣島市役所",
+    "area": "中區",
+    "near": "廣電「市役所前」站下車",
+    "desc": "市政府大樓屋頂的展望台，北側屋頂有屋頂綠化。",
+    "floor": "屋頂（16 樓搭電梯上去後走樓梯）",
+    "hours": "8:30～17:15（只開平日）",
+    "closed": "週六日、國定假日、12/29～1/3；8/6 也是閉廳日",
+    "station": "從廣島站搭廣島電鐵 1 號線（經紙屋町往廣島港）在「市役所前」下車；或在廣島站搭往観音マリーナホップ、観音新町三丁目的廣電巴士，或往廣島港、王子飯店的廣島巴士，在「市役所前」下車（240 円）。進大樓搭電梯到 16 樓，再走樓梯上屋頂",
+    "cond": "屋頂展望台只有平日開放；週六日、國定假日與年末年始（12/29～1/3）不開，8/6 也不開"
+   }
+  },
+  "hijiyama": {
+   "_of": "e3e6e347",
+   "name": "Peace Message Plaza, Hijiyama Park (ピースメッセージ広場)",
+   "short": "Hijiyama",
+   "area": "Hijiyama",
+   "near": "5 min walk from Hijiyama-shita (比治山下) tram stop (Hiroden)",
+   "desc": "A viewing plaza completed in June 2023, on the line extending from the east end of Peace Boulevard. You look down on the tree-lined Peace Boulevard and the delta city rebuilt after the atomic bomb. The plaza has nine stone monuments carved with the peace messages that the G7 Hiroshima Summit leaders wrote when they visited the Peace Memorial Museum.",
+   "floor": "Viewpoint in Hijiyama Park",
+   "hours": "5:00–23:00 (opening hours of Hijiyama Park as a whole)",
+   "closed": "No closing days. The city has announced that paths around the park's entrance plaza will be closed in stages for works, with dates to be announced",
+   "station": "From Hiroshima Station take the Hiroden tram for Hiroshima Port (via Hijiyama-shita), get off at Hijiyama-shita (比治山下) and walk 5 min; or from Hiroshima Station take the Meipuru-pu (めいぷる～ぷ) city loop bus to Gendai Bijutsukan-mae (現代美術館前), then ride the Hijiyama Skywalk escalators up from beside the Danbara shopping centre",
+   "cond": "Free; the hours are those of Hijiyama Park as a whole",
+   "nearby": {
+    "廣島市現代美術館": [
+     "Hiroshima City Museum of Contemporary Art (広島市現代美術館)",
+     "the entrance plaza where the viewing plaza is leads on to the museum"
+    ],
+    "富士見台展望台": [
+     "Fujimidai observatory (富士見台展望台)",
+     "another viewpoint in Hijiyama Park, also with a peace message monument"
+    ]
+   },
+   "_zh": {
+    "name": "比治山公園 和平訊息廣場（ピースメッセージ広場）",
+    "short": "比治山",
+    "area": "比治山",
+    "near": "廣電「比治山下」站走 5 分",
+    "desc": "2023 年 6 月完成的展望廣場，位在和平大通東端的延長線上，可以近看綠樹成蔭的和平大通與原爆後重建的三角洲市街。廣場上有 9 座石碑，刻著 G7 廣島峰會各國領袖參觀和平紀念資料館時留下的和平訊息。",
+    "floor": "比治山公園內的展望台",
+    "hours": "5:00～23:00（比治山公園整體的開放時間）",
+    "closed": "沒有休息日；市府預告公園入口廣場一帶的園路會分段施工封閉，日期另行公告",
+    "station": "從廣島站搭廣島電鐵往廣島港（經比治山下）的路面電車，在「比治山下」下車走 5 分；或從廣島站搭市內循環巴士「めいぷる～ぷ」在「現代美術館前（まんが図書館）」下車，從段原購物中心旁搭「比治山スカイウォーク」手扶梯上山就到",
+    "cond": "免費；時間是整座比治山公園的開放時間",
+    "nearby": [
+     "廣島市現代美術館",
+     "富士見台展望台"
+    ]
+   }
+  },
+  "ogonzan": {
+   "_of": "15c33124",
+   "name": "Mt. Ogon summit observatory (黄金山)",
+   "short": "Mt. Ogon",
+   "area": "Minami Ward",
+   "near": "About 1 hour 10 min on foot (uphill) from the Higashi-Honura (東本浦) Hiroden bus stop",
+   "desc": "Once an island in Hiroshima Bay (Nihojima), with a mountain castle in the Warring States period. The summit observatory looks over Hiroshima Bay and the city and is one of the best views in Hiroshima; on parts of the way up you glimpse the city and the bay through the trees.",
+   "floor": "Summit observatory",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Hiroshima Station take Hiroden bus route 4 (for Niho Shako) to Higashi-Honura (東本浦), turn right following the signs for the Ogonzan trail entrance (黄金山登山道路入口), walk about 30 min to the three-way roundabout, then about 40 min more to the summit; there are also buses from the Kamiyacho and Yokogawa areas",
+   "cond": "About 1 hour 10 min uphill on foot (the city recommends walking up); there's also a road to the top",
+   "_zh": {
+    "name": "黃金山山頂展望台",
+    "short": "黃金山",
+    "area": "南區",
+    "near": "廣電巴士「東本浦」下車走約 1 小時 10 分（登山）",
+    "desc": "從前是廣島灣上的島（仁保島），戰國時代有山城。山頂展望台看得到廣島灣與市區，稱得上廣島市內數一數二的絕景；登山路上有些段落從樹縫間看得到市區與廣島灣。",
+    "floor": "山頂展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "從廣島站搭廣電巴士 4 號線（往仁保車庫）在「東本浦」下車，跟著「黃金山登山道路入口」指標右轉，走約 30 分到三叉路圓環，再走約 40 分到山頂；紙屋町、橫川方向也有巴士",
+    "cond": "要爬約 1 小時 10 分的上坡路（市府推薦走路上山）；山頂也有車道"
+   }
+  },
+  "rekishioka": {
+   "_of": "69b9fb83",
+   "name": "Rekishi no Mieru Oka, the hill with a view of history (歴史の見える丘)",
+   "short": "Rekishi no Mieru Oka",
+   "area": "central Kure",
+   "near": "1 min walk from the Shiki Kuhi-mae (子規句碑前) stop on the Kure-Kurahashijima line bus from Kure Station",
+   "desc": "The best place to feel Kure's history since the naval district was set up here in 1889. You see former navy buildings such as the Japan Maritime Self-Defense Force Kure District headquarters (the former Kure Naval District office, built in 1906), and the remains of the former naval arsenal around the docks where giant warships such as the battleship Yamato were built. On the hill stands a monument shaped like the Yamato's bridge.",
+   "floor": "Outdoor hill",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Hiroshima Station take the JR Kure Line to Kure Station (the official site doesn't give the journey time), then take the Kure-Kurahashijima line bus from in front of the station to Shiki Kuhi-mae (子規句碑前) and walk 1 min",
+   "cond": "An outdoor hilltop park; the official site gives neither hours nor prices",
+   "_zh": {
+    "name": "歷史の見える丘（看得見歷史的山丘）",
+    "short": "歷史の見える丘",
+    "area": "吳市中心",
+    "near": "吳站前搭「吳倉橋島線」巴士在「子規句碑前」下車走 1 分",
+    "desc": "這裡最能感受 1889 年吳鎮守府開設以來的歷史：看得到 1906 年建的海上自衛隊吳地方總監部（舊吳鎮守府廳舍）等舊海軍設施，以及建造戰艦大和等巨艦的船塢一帶舊海軍工廠遺跡。山丘上有以大和艦橋為造型的「噫戰艦大和塔」。",
+    "floor": "戶外山丘",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "從廣島站搭 JR 吳線到吳站（官網沒寫車程），站前搭「吳倉橋島線」巴士在「子規句碑前」下車走 1 分",
+    "cond": "戶外山丘公園，官網沒寫開放時間與收費"
+   }
+  },
+  "alley": {
+   "_of": "9ada54d2",
+   "name": "Alley Karasukojima (アレイからすこじま)",
+   "short": "Alley Karasukojima",
+   "area": "Showa-cho, Kure",
+   "near": "About 1 min walk from the Sensuitai-mae (潜水隊前) stop on the Kure-Kurahashijima line bus from Kure Station",
+   "desc": "A seaside park on Kure Bay, right in front of the submarines and escort ships of the Japan Maritime Self-Defense Force's Kure base, with an old torpedo-loading crane close by and the red-brick buildings of the former naval arsenal around it. Go at sunrise or sunset and you can see the ships raise and lower the national flag and the Self-Defense Force ensign.",
+   "floor": "Seaside promenade (not a high observatory)",
+   "hours": "Not stated (free car park 8:00–20:00)",
+   "closed": "Not stated",
+   "station": "From Hiroshima Station take the JR Kure Line to Kure Station (the official site doesn't give the journey time), then take the Kure-Kurahashijima line bus from the station bus stop to Sensuitai-mae (潜水隊前) and walk about 1 min",
+   "cond": "A seaside promenade park; the official site gives neither hours nor prices",
+   "_zh": {
+    "name": "アレイからすこじま（Alley Karasukojima）",
+    "short": "アレイからすこじま",
+    "area": "吳市昭和町",
+    "near": "吳站前搭「吳倉橋島線」巴士在「潜水隊前」下車走約 1 分",
+    "desc": "面向吳灣的海邊公園，眼前停著海上自衛隊吳基地的潛水艇與護衛艦，舊魚雷吊卸起重機也近在眼前；四周是舊海軍工廠的紅磚建築。日出、日落時去，可以看到各艦升降國旗與自衛隊旗。",
+    "floor": "海邊步道（不是高處展望台）",
+    "hours": "官網沒寫（附設免費停車場 8:00～20:00）",
+    "closed": "官網沒寫",
+    "station": "從廣島站搭 JR 吳線到吳站（官網沒寫車程），站前巴士站搭「吳倉橋島線」在「潜水隊前」下車走約 1 分",
+    "cond": "海邊步道公園，官網沒寫開放時間與收費"
+   }
+  },
+  "hijairport": {
+   "_of": "14e24184",
+   "name": "Hiroshima Airport observation deck",
+   "short": "Hiroshima Airport",
+   "area": "Hiroshima Airport",
+   "near": "3rd floor of the airport terminal",
+   "desc": "You can see all kinds of aircraft up close, and take-offs and landings at night are especially pretty; the same floor is the restaurant floor. Some shops are currently trading from temporary premises.",
+   "floor": "3rd floor of the terminal",
+   "hours": "7:00–21:30",
+   "closed": "No closing days stated",
+   "station": "From the Shinkansen exit of Hiroshima Station take the direct airport limousine bus (the airport's site doesn't give the journey time); from Hiroshima Bus Center the limousine bus takes about 60 min. You can also take the JR to Shiraichi Station and change to a bus",
+   "cond": "The observation deck on the terminal's 3rd floor; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "廣島機場 展望台",
+    "short": "廣島機場",
+    "area": "廣島機場",
+    "near": "機場航廈 3 樓",
+    "desc": "可以近看各種機型，晚上看飛機起降特別漂亮；同層是餐廳樓層。部分店家設施目前在臨時店面營業。",
+    "floor": "航廈 3 樓",
+    "hours": "7:00～21:30",
+    "closed": "官網沒寫休息日",
+    "station": "從廣島站新幹線口搭機場利木津巴士直達（機場官網沒寫車程）；從廣島巴士中心搭利木津巴士約 60 分。也可以搭 JR 到白市站再轉巴士",
+    "cond": "航廈 3 樓的展望台，官網沒寫收費"
+   }
+  },
+  "ioji": {
+   "_of": "9bbd26ed",
+   "name": "Taishiden observatory at Iouji temple, Tomonoura (医王寺 太子殿)",
+   "short": "Iouji Taishiden",
+   "area": "Tomonoura",
+   "near": "15 min walk from the Tomonoura bus stop to Iouji, then 583 stone steps",
+   "desc": "There's an observatory in front of the Taishiden hall, halfway up the hill behind Iouji temple, looking over the streets of Tomonoura and the Seto Inland Sea.",
+   "floor": "Not stated",
+   "hours": "Always open",
+   "closed": "No closing days",
+   "station": "From the south exit of JR Fukuyama Station take the Tomotetsu bus Tomo line, get off at Tomonoura (鞆の浦) and walk 15 min to Iouji; the Taishiden is another 583 stone steps up from the temple (about 30 min on foot from the Joyato stone lantern)",
+   "cond": "The city's page says there's no charge; there are no toilets",
+   "_zh": {
+    "name": "醫王寺 太子殿展望台（鞆の浦）",
+    "short": "醫王寺太子殿",
+    "area": "鞆の浦",
+    "near": "鞆の浦巴士站走 15 分到醫王寺，再爬 583 段石階",
+    "desc": "醫王寺後山半山腰的太子殿前設有展望台，看得到鞆の浦的街道和瀨戶內海。",
+    "floor": "官網沒寫",
+    "hours": "常時開放",
+    "closed": "沒有休息日",
+    "station": "JR 福山站南口搭鞆鐵巴士鞆線，「鞆の浦」下車走 15 分到醫王寺；太子殿要從醫王寺再爬 583 段石階（從常夜燈走約 30 分）",
+    "cond": "市府頁寫利用料金なし；沒有廁所"
+   }
+  },
+  "rihgatop": {
+   "_of": "bf9815d9",
+   "name": "Rihga Top, 33rd floor of RIHGA Royal Hotel Hiroshima",
+   "short": "RIHGA Royal 33rd floor",
+   "area": "Kamiyacho",
+   "near": "Right by Kencho-mae Station (Astram Line)",
+   "desc": "A restaurant on the 33rd, top floor of a hotel in Kamiyacho, with a panoramic view while you eat.",
+   "floor": "33rd floor (top floor)",
+   "hours": "Café 10:00–17:30; dinner 17:30–23:00",
+   "closed": "No closing days stated",
+   "station": "Right by Kencho-mae Station on the Astram Line; 3 min walk from the Kamiyacho-higashi and Kamiyacho-nishi tram stops (Hiroden)",
+   "cond": "You don't need to be staying at the hotel. During café hours, items from ¥759; lunch ¥4,500, dinner from ¥7,500",
+   "_zh": {
+    "name": "RIHGA Royal 飯店廣島 33 樓 Rihga Top",
+    "short": "RIHGA Royal 33 樓",
+    "area": "紙屋町",
+    "near": "Astram 縣廳前站走就到",
+    "desc": "紙屋町飯店最上層 33 樓的餐廳，全景陪你用餐。",
+    "floor": "33 樓（最上層）",
+    "hours": "咖啡 10:00～17:30；晚餐 17:30～23:00",
+    "closed": "官網沒寫休日",
+    "station": "Astram Line 縣廳前站走就到；廣電紙屋町東、紙屋町西電停走 3 分",
+    "cond": "不用住宿。咖啡時段單點 759 円起；午餐 4,500 円、晚餐 7,500 円起"
+   }
+  },
+  "grandprince": {
+   "_of": "d5cb13c2",
+   "name": "Top of Hiroshima, 23rd floor of Grand Prince Hotel Hiroshima",
+   "short": "Grand Prince 23rd floor",
+   "area": "Ujina",
+   "near": "Free shuttle bus from Hiroshima Station",
+   "desc": "The 23rd floor of a hotel by Ujina port, where you have a buffet while looking at the Seto Inland Sea and Hiroshima city.",
+   "floor": "23rd floor",
+   "hours": "Lunch 12:00–15:00 (from 11:30 on weekends); lounge 17:30–22:30; dinner 17:30–21:30",
+   "closed": "No closing days stated",
+   "station": "From Hiroshima Station take the hotel's free shuttle bus or a regular bus (the official site doesn't give the journey time); high-speed boats to Miyajima leave from the pier in front of the hotel, 26 min",
+   "cond": "You don't need to be staying at the hotel: have the lunch or dinner buffet, or order something in the lounge. Lunch from ¥4,500",
+   "_zh": {
+    "name": "廣島格蘭王子大飯店 23 樓 Top of Hiroshima",
+    "short": "格蘭王子 23 樓",
+    "area": "宇品",
+    "near": "廣島站搭免費接駁巴士",
+    "desc": "宇品港邊飯店 23 樓，邊看瀨戶內海與廣島市區邊吃自助餐。",
+    "floor": "23 樓",
+    "hours": "午餐 12:00～15:00（週六日 11:30 起）；酒廊 17:30～22:30；晚餐 17:30～21:30",
+    "closed": "官網沒寫休日",
+    "station": "廣島站搭飯店免費接駁巴士或路線巴士（官網沒寫車程）；飯店前棧橋有往宮島的高速船，26 分",
+    "cond": "不用住宿，要吃午餐或晚餐自助餐，或在酒廊點東西；午餐 4,500 円起"
+   }
+  }
+ },
+ "pages": {
+  "/hiroshima/observation-decks/": {
+   "_of": "8ae30fa2",
+   "title": "Hiroshima Observation Decks: Hours, Prices and Closing Days for {n} Decks, plus Miyajima, Onomichi and Iwakuni (Pick a Date)",
+   "desc": "Observation decks and viewpoints in and around Hiroshima: opening hours, adult prices, nearest stations and closing days for Orizuru Tower, the Miyajima Ropeway and Mt. Misen, the Senkojiyama Ropeway in Onomichi, Fukuyama Castle and Iwakuni Castle. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Hiroshima observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "Places in central Hiroshima where you can go up for a view: Orizuru Tower next to the Atomic Bomb Dome needs a ticket; the Peace Message Plaza on Hijiyama, the roof of Hiroshima City Hall (weekdays only) and Mt. Ogon don't; and at the 33rd floor of the RIHGA Royal Hotel and the 23rd floor of the Grand Prince in Ujina you order something to go up. Then there are the places you can reach on a day trip by train or ferry: the Miyajima Ropeway and the Mt. Misen observatory, the Senkojiyama Ropeway and the PEAK observatory in Onomichi, Fukuyama Castle, Taichoro and the Taishiden at Iouji in Tomonoura, Iwakuni Castle, Rekishi no Mieru Oka and Alley Karasukojima in Kure, and the Hiroshima Airport observation deck. That makes {n} in all. Hiroshima Castle's keep has been closed since Mar 22, 2026 and can only be seen from outside, so it isn't listed."
+   ],
+   "picks": [
+    "<b>Two World Heritage sites at once</b>: from the roof of Orizuru Tower you see the Peace Memorial Park and the Atomic Bomb Dome, and on clear days Mt. Misen on Miyajima in the distance; adults ¥2,200, 10:00–18:00, and you can go in and out as often as you like on the day.",
+    "<b>Up the mountain on Miyajima</b>: the Miyajima Ropeway costs ¥2,000 return for adults, and from Shishiiwa Station it's about 30 min on a mountain path to the Mt. Misen observatory. The last ride up is at 16:00 and the last ride down at 16:30; Shishiiwa Station is cash only.",
+    "<b>Onomichi</b>: the Senkojiyama Ropeway costs ¥700 return and takes about 3 min to the top; the PEAK observatory next to the summit station is open 24 hours. Walking down, you pass Senkoji temple, the Path of Literature and Cat Alley.",
+    "<b>Castle views</b>: the 5th-floor Tenku no Ma of Fukuyama Castle has a 360-degree view, 5 min on foot from the north exit of Fukuyama Station, closed Mondays. At Iwakuni Castle the ropeway is ¥900 return plus ¥350 for the keep, or ¥1,550 for a combined ticket covering Kintaikyo Bridge, the ropeway and the keep.",
+    "<b>Free</b>: the Peace Message Plaza on Hijiyama is free, 5:00–23:00; the Hiroshima City Hall roof only opens on weekdays, 8:30–17:15.",
+    {
+     "dated": [
+      [
+       "2026-11-29",
+       "The Miyajima Ropeway requires booking on Nov 21, 22, 23, 28 and 29: book a time slot on the official site first"
+      ],
+      [
+       "2026-11-26",
+       "Fukuyama Castle is temporarily closed Nov 25 to Nov 26 to change exhibitions"
+      ],
+      [
+       "2026-12-25",
+       "The Senkojiyama Ropeway is suspended Dec 7 to Dec 25 for maintenance; you can walk up (about 30 min each way), and the PEAK observatory stays open"
+      ],
+      [
+       "2027-02-19",
+       "The Iwakuni Castle ropeway is suspended Jan 12 to Feb 19 for annual maintenance and the keep closes at the same time; on Dec 23 and Dec 31 both stop from 14:00"
+      ]
+     ],
+     "lead": "<b>Winter notes</b>: ",
+     "join": ". ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Can you go up Hiroshima Castle's keep?",
+     "No. The keep has been closed since Mar 22, 2026 over safety concerns about the ageing building; you can only see it from outside."
+    ],
+    [
+     "Do I need to book the Miyajima Ropeway?",
+     "Not on ordinary days. On busy designated days you must book online first (bookings open 3 months ahead). In November 2026 these were the 21st, 22nd, 23rd, 28th and 29th; the official site says there are none in December or January."
+    ],
+    [
+     "Should I buy Orizuru Tower tickets online?",
+     "Not necessarily. Online tickets cost the same as at the door (adults ¥2,200), aren't tied to a date, are valid for a year from purchase and are scanned as a QR code at the entrance; they can't be refunded."
+    ],
+    [
+     "Does the Senkojiyama Ropeway run in winter?",
+     "It's suspended Dec 7 to Dec 25 for annual maintenance; you can walk up and down (about 30 min each way), and the PEAK observatory stays open. On New Year's Day it runs early, from 6:30, for the sunrise."
+    ],
+    [
+     "Can I visit Iwakuni Castle in winter?",
+     "From Jan 12 to Feb 19, 2027 the ropeway is suspended for annual maintenance and the keep is closed; on Dec 23 and Dec 31 both stop from 14:00. On other days the ropeway runs 9:00–17:00 and the keep is open 9:00–16:45."
+    ],
+    [
+     "Are there free observation decks in Hiroshima?",
+     "The Peace Message Plaza in Hijiyama Park is stated as free. The Hiroshima City Hall roof only opens on weekdays, and its official site doesn't mention a charge. For Mt. Ogon, the Mt. Misen observatory, PEAK in Onomichi, the two places in Kure and the Hiroshima Airport observation deck, the official sites say neither that they charge nor that they're free."
+    ]
+   ],
+   "related": [
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Tokyo, Nagoya, Hiroshima, Kansai, Kyushu, Hokkaido"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "For night views"
+    ],
+    [
+     "/kansai/observation-decks/",
+     "🌆 Kansai observation decks",
+     "Osaka, Kyoto, Kobe, Nara"
+    ],
+    [
+     "/kyushu/observation-decks/",
+     "🗼 Kyushu observation decks",
+     "Fukuoka, Kitakyushu, Nagasaki, Kumamoto"
+    ]
+   ],
+   "_zh": {
+    "lede": "廣島市區能上去看景的 6 個地方：原爆圓頂旁的折鶴塔要買票，比治山的和平訊息廣場、廣島市役所屋頂（只開平日）、黃金山不用門票，RIHGA Royal 飯店 33 樓與宇品的格蘭王子 23 樓要在店裡消費。再加上電車、渡輪一日遊到得了的近郊 11 處：宮島纜車與彌山展望台、尾道的千光寺山纜車與展望台 PEAK、福山城、鞆の浦的對潮樓與醫王寺太子殿、岩國城、吳的歷史の見える丘與アレイからすこじま、廣島機場展望台。廣島城天守 2026/3/22 起閉館，只能看外觀，所以沒列。",
+    "picks": [
+     "<b>一次看兩處世界遺產</b>：折鶴塔屋頂看得到平和記念公園與原爆圓頂，晴天遠方看得到宮島的彌山；大人 2,200 円、10:00～18:00，當天可以重複進出。",
+     "<b>上宮島的山</b>：宮島纜車往返大人 2,000 円，獅子岩站再走約 30 分山路到彌山展望台；上山末班 16:00、下山末班 16:30，獅子岩站只收現金。",
+     "<b>尾道</b>：千光寺山纜車往返 700 円、約 3 分到山頂，旁邊的展望台 PEAK 24 小時開放；走路下山會經過千光寺、文學小徑、貓之細道。",
+     "<b>上城看景</b>：福山城 5 樓天空之間 360 度展望，福山站北口走 5 分、週一休；岩國城纜車往返 900 円加天守 350 円，錦帶橋＋纜車＋天守三合一套票 1,550 円。",
+     "<b>不想花錢</b>：比治山和平訊息廣場免費、5:00～23:00；廣島市役所屋頂只開平日 8:30～17:15。",
+     "<b>冬天要注意</b>：千光寺山纜車 12/7～12/25 檢修停駛，可以走路上山（單程約 30 分），展望台 PEAK 照常；岩國城纜車 1/12～2/19 年度檢修全停、天守同時休館；12/23、12/31 下午 2 點起停。"
+    ],
+    "faq": [
+     [
+      "廣島城天守可以上去嗎？",
+      "不行。廣島城天守 2026/3/22 起因老舊安全疑慮閉館，只能看外觀。"
+     ],
+     [
+      "宮島纜車要預約嗎？",
+      "平日不用。人多的「特定日」一定要先網路預約（3 個月前開放），2026 年 11 月是 21、22、23、28、29 日，官網寫 12 月、1 月沒有特定日。"
+     ],
+     [
+      "折鶴塔要買網路票嗎？",
+      "不一定。網路票和現場同價（大人 2,200 円），不指定日期、購買後一年內有效，入口直接掃 QR code；不能退票。"
+     ],
+     [
+      "千光寺山纜車冬天有開嗎？",
+      "12/7～12/25 年度檢修停駛，可以走路上下山（單程約 30 分），展望台 PEAK 照常開放；元旦 6:30 起臨時運行看日出。"
+     ],
+     [
+      "岩國城冬天能去嗎？",
+      "2027/1/12～2/19 纜車年度檢修全停，天守同時休館；12/23、12/31 下午 2 點起停。其他日子纜車 9:00～17:00、天守 9:00～16:45。"
+     ],
+     [
+      "廣島有免費的觀景台嗎？",
+      "寫明免費的是比治山公園的和平訊息廣場。廣島市役所屋頂只開平日、官網沒寫收費；黃金山、彌山展望台、尾道 PEAK、吳的兩處、廣島機場展望台官網沒寫收費也沒寫免費。"
+     ]
+    ],
+    "related": [
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "東京、名古屋、廣島、關西、九州、北海道"
+     ],
+     [
+      "/japan-night-observation-decks/",
+      "🌃 晚上開到 21 點以後的觀景台",
+      "看夜景用"
+     ],
+     [
+      "/kansai/observation-decks/",
+      "🌆 關西觀景台懶人包",
+      "大阪、京都、神戶、奈良"
+     ],
+     [
+      "/kyushu/observation-decks/",
+      "🗼 九州觀景台懶人包",
+      "福岡、北九州、長崎、熊本"
+     ]
+    ]
+   }
+  }
+ }
+}

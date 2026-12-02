@@ -1,0 +1,719 @@
+{
+ "_of": "cbd7b3ed",
+ "zh_json": "koshin-decks.json",
+ "region": "富士五湖・甲信",
+ "places": {
+  "河口湖": "Kawaguchiko",
+  "甲府": "Kofu",
+  "松本": "Matsumoto",
+  "長野": "Nagano",
+  "富士吉田": "Fujiyoshida",
+  "白馬": "Hakuba",
+  "諏訪": "Suwa",
+  "山中湖": "Yamanakako"
+ },
+ "cells": {
+  "24 小時開放（點燈 16:00～21:50）": "Open 24 hours (lit up 16:00–21:50)",
+  "8:15～16:00（冬季，貢多拉的時間官網沒寫）": "8:15–16:00 (winter; gondola hours not stated)",
+  "8:30～15:20（月檢縮短營業，上山末班 15:00）": "8:30–15:20 (shorter hours for monthly inspection, last ride up 15:00)",
+  "9:00～12:30（館內清掃，12:30 起休館）": "9:00–12:30 (closes at 12:30 for cleaning)",
+  "9:00～16:30（上山末班 16:10）": "9:00–16:30 (last ride up 16:10)",
+  "冬季準備休業，12/18 起冬季營業（預定）": "Closed to prepare for winter; winter season from Dec 18 (planned)",
+  "官網沒寫公園開放時間": "Park hours not stated",
+  "官網沒寫展望台的營業時間（富士急樂園每天的營業時間不同）": "Deck hours not stated (Fuji-Q Highland's hours vary by day)",
+  "官網沒寫開放時間": "Hours not stated",
+  "年度總檢停駛（預定）": "Suspended for annual inspection (planned)",
+  "首班時間官網沒寫～16:40（上山末班 16:20）": "First ride time not stated, until 16:40 (last ride up 16:20)",
+  "24 小時開放": "Open 24 hours",
+  "24 小時開放（點燈 17:00～21:50）": "Open 24 hours (lit up 17:00–21:50)",
+  "24 小時開放（點燈 18:00～21:50）": "Open 24 hours (lit up 18:00–21:50)",
+  "24 小時開放（點燈 19:00～21:50）": "Open 24 hours (lit up 19:00–21:50)",
+  "首班時間官網沒寫～17:20（上山末班 17:00）": "First ride time not stated, until 17:20 (last ride up 17:00)",
+  "9:00～17:30（上山末班 17:10）": "9:00–17:30 (last ride up 17:10)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. For viewpoints in parks, city halls and castle ruins, the official sites often give only the opening hours or how to get there and say neither that they charge nor that they're free; the table says \"Not stated\" for those. Paths in the mountain parks freeze in winter, so wear non-slip shoes if you walk up.",
+ "unverified": {
+  "長野縣廳：縣府的廳舍樓層介紹沒有展望大廳，只寫 10 樓食堂（平日 11:30～13:30）和 2 樓喫茶室一般人可以用，沒寫看得到什麼景色，不收": "Nagano Prefectural Office: the prefecture's floor guide has no observation lobby; it only says the public can use the 10th-floor cafeteria (weekdays 11:30 to 13:30) and the 2nd-floor coffee shop, and doesn't mention a view, so it isn't listed",
+  "山梨縣廳防災新館：縣府的廳舍介紹（防災新館 1～9 樓）沒有展望設施，1 樓是やまなしプラザ和珠寶博物館，不收": "Yamanashi Prefectural Office disaster-prevention annex: the prefecture's building guide (floors 1 to 9 of the annex) shows no viewing facility; the 1st floor has the Yamanashi Plaza and a jewelry museum, so it isn't listed",
+  "舊碓氷峠見晴台（輕井澤）：輕井澤町官網只介紹看得到淺間山、八岳等山景，沒寫大眾運輸怎麼去；開車路線另有交通管制公告，先不收": "Old Usui Pass viewpoint (旧碓氷峠見晴台, Karuizawa): Karuizawa Town's site only says you can see mountains such as Mt. Asama and the Yatsugatake range, without saying how to get there by public transport, and there's a separate traffic-control notice for the road, so it isn't listed for now",
+  "輕井澤其他：雲場池是池畔散步道不算觀景台；輕井澤町與觀光協會網站沒找到一般遊客能搭的展望纜車或展望台": "Elsewhere in Karuizawa: Kumoba Pond is a pondside walk, not an observation deck, and neither Karuizawa Town's site nor the tourism association's has a viewing ropeway or observation deck open to ordinary visitors",
+  "白馬八方尾根：夏季營業 11/3 已結束，冬天是滑雪季；官網只有滑雪用吊椅票，沒找到給不滑雪遊客的觀光往返票和時間，不收": "Hakuba Happo-one: the summer season ended on Nov 3, and winter is the ski season; the official site only has lift tickets for skiers, with no sightseeing round-trip ticket or hours for non-skiers, so it isn't listed",
+  "白馬跳台競技場：一般人可以付費搭吊椅到起跳點（大人 370 円，12/1～3/31 是 9:00～15:30，12 月上旬停駛），但縣府頁面沒寫大眾運輸怎麼去，也沒寫看得到什麼景色，先不收": "Hakuba Ski Jumping Stadium: anyone can pay to ride the chairlift up to the top of the jump (adults ¥370, 9:00 to 15:30 from Dec 1 to Mar 31, not running in early December), but the prefecture's page doesn't say how to get there by public transport or what you can see, so it isn't listed for now",
+  "Hotel Buena Vista 14 樓 ソルプレーサ（松本）：最上層看得到北阿爾卑斯和松本夜景，但 2026/4/17 起改成以宴會為主的空間，餐廳是法國菜、鐵板燒套餐，屬於正式用餐，不收": "Sorpresa, 14th floor of Hotel Buena Vista (Matsumoto): the top floor looks out on the Northern Alps and Matsumoto at night, but from Apr 17, 2026 it became mainly a banquet space, and the restaurant serves French and teppanyaki set courses, which is formal dining, so it isn't listed",
+  "和田峠みはらし広場（甲府）：縣觀光網只寫甲府站搭計程車約 15 分或開車，停車位約 2 格，只能開車或計程車，不收": "Wada Pass viewing plaza (和田峠みはらし広場, Kofu): the prefecture's tourism site only says about 15 minutes by taxi from Kofu Station, or by car, with about 2 parking spaces; you can only get there by car or taxi, so it isn't listed",
+  "山梨縣立科學館展望台（甲府）：縣觀光網寫甲府站北口往科學館的巴士只有週六日與假日開，展望台的開放時間和收費沒查到，先不收": "Yamanashi Prefectural Science Center observatory (Kofu): the prefecture's tourism site says the bus from the Kofu Station north exit to the science center runs only on weekends and holidays, and the observatory's hours and price couldn't be found, so it isn't listed for now"
+ },
+ "decks": {
+  "kskawaguchirw": {
+   "_of": "eb125a0b",
+   "_zh": {
+    "name": "河口湖富士山全景纜車（～河口湖～富士山パノラマロープウェイ）",
+    "short": "河口湖纜車",
+    "area": "河口湖畔",
+    "near": "富士急行線河口湖站走約 15 分",
+    "desc": "太宰治《喀嚓喀嚓山》故事舞台天上山的纜車，約 3 分到山頂。標高 1,075 公尺的展望台 360 度看得到富士山和整個河口湖，天氣好時遠到南阿爾卑斯的赤石岳、荒川岳。山頂另有面對富士山的「天上の鐘」、從崖邊伸出去的一本橋展望台和絕景盪鞦韆。冬天降水少，看到富士山的機率比較高；下雪結冰時會延後營業或全天停駛，強風時也會停。",
+    "floor": "山頂展望台（標高 1,075 公尺）",
+    "hours": "首班時間官網沒寫～17:20（上山末班 17:00）",
+    "last": "上山末班 17:00、下山末班 17:20；12/1～2/28 上山末班 16:20、下山末班 16:40。天候差時末班會提早",
+    "closed": "基本上全年無休（年末年始照常營業）；2026/12/7～12/18 年度總檢停駛（預定）；強風、打雷、降雪時停駛",
+    "price_detail": "往返大人（國中以上）1,200 円、小孩（小學生）600 円；單程大人 800 円、小孩 400 円（2026/11/1 起的價格）。未上小學的孩子每位大人可帶 1 位免費。另有加遊覽船的套票大人 1,700 円",
+    "book": "不用預約，排隊依序搭乘（官網另有指定搭乘時間的票）",
+    "station": "富士急行線河口湖站走路或搭周遊巴士約 15 分；周遊巴士紅線在「遊覧船・ロープウェイ入口」下車走約 3 分。從湖畔站搭纜車約 3 分到山頂"
+   },
+   "name": "Mt. Fuji Panoramic Ropeway, Lake Kawaguchi (～河口湖～富士山パノラマロープウェイ)",
+   "short": "Kawaguchiko Ropeway",
+   "area": "Lakeshore",
+   "near": "About 15 min walk from Kawaguchiko Station (Fujikyu Line)",
+   "desc": "The ropeway up Mt. Tenjo, the setting of Dazai Osamu's story \"Kachi-kachi Yama\", reaching the top in about 3 minutes. The observation deck at 1,075 m has a 360-degree view of Mt. Fuji and the whole of Lake Kawaguchi, and on clear days reaches as far as Mt. Akaishi and Mt. Arakawa in the Southern Alps. At the top there's also the \"Bell of Heaven\" facing Mt. Fuji, a plank-bridge viewpoint jutting out from the cliff and a swing with a view. Winter has little rain or snow, so you're more likely to see Mt. Fuji; when there's snow or ice it may open late or not run all day, and it also stops in strong winds.",
+   "floor": "Summit observation deck (1,075 m above sea level)",
+   "hours": "First ride time not stated, until 17:20 (last ride up 17:00)",
+   "last": "Last ride up 17:00, last ride down 17:20; from Dec 1 to Feb 28, last ride up 16:20 and last ride down 16:40. The last rides are earlier in bad weather",
+   "closed": "Basically open all year (including New Year); suspended for annual inspection Dec 7 to Dec 18, 2026 (planned); stops in strong wind, thunder and snow",
+   "price_detail": "Round trip: adults (junior high and older) ¥1,200, children (elementary school) ¥600; one way: adults ¥800, children ¥400 (prices from Nov 1, 2026). Each adult can bring 1 preschool child free. There is also a combined ticket with a lake cruise, ¥1,700 for adults",
+   "book": "No booking needed; you queue and ride in turn (the official site also sells tickets with a set boarding time)",
+   "station": "About 15 min from Kawaguchiko Station (Fujikyu Line) on foot or by sightseeing bus; on the Red Line sightseeing bus, get off at Yuransen Ropeway Iriguchi (遊覧船・ロープウェイ入口) and walk about 3 min. The ropeway takes about 3 min from the lakeside station to the top"
+  },
+  "ksshosenkyorw": {
+   "_of": "0c385653",
+   "_zh": {
+    "name": "昇仙峽纜車 Panorama 台（昇仙峡ロープウェイ パノラマ台）",
+    "short": "昇仙峽纜車",
+    "area": "昇仙峽",
+    "near": "甲府站搭巴士約 50 分到「昇仙峡滝上」",
+    "desc": "1964 年開始營運的纜車，從山麓的仙娥滝站到山頂パノラマ台站，全長 1,015 公尺。山頂看得到日本最高的三座山：富士山、北岳、間ノ岳；浮富士廣場看得到像浮在空中的「浮富士」。從鈴投廣場走約 5 分、經過白砂岩地，就到掛著福仙人標誌的展望台，往下看甲府盆地和白砂山。",
+    "floor": "山頂パノラマ台的展望台",
+    "hours": "9:00～17:30（上山末班 17:10）",
+    "last": "4/1～11/30 上山末班 17:10、下山末班 17:30；12/1～3/31 上山末班 16:10、下山末班 16:30",
+    "closed": "官網沒寫定休日；每年一次整備檢修停駛，日期官網沒寫；強風、降雪等天候差時停駛",
+    "price_detail": "往返大人（國中以上）1,500 円、小孩（4 歲到小學生）750 円；單程大人 800 円、小孩 400 円；3 歲以下免費。狗狗往返 300 円（小型、中型犬抱著搭）",
+    "book": "不用預約",
+    "station": "JR 甲府站南口巴士總站 4 號乘車處，搭往終點「昇仙峡滝上」的巴士，約 50 分；9 月中旬到 11 月的週六與假日另有經過昇仙峽綠線的季節快速巴士。從巴士站走到纜車山麓仙娥滝站要多久官網沒寫。纜車約 5 分到山頂パノラマ台站，每 20 分一班，山頂展望台再走約 5 分"
+   },
+   "name": "Shosenkyo Ropeway, Panorama-dai (昇仙峡ロープウェイ パノラマ台)",
+   "short": "Shosenkyo Ropeway",
+   "area": "Shosenkyo Gorge",
+   "near": "About 50 min by bus from Kofu Station to Shosenkyo Takiue (昇仙峡滝上)",
+   "desc": "A ropeway running since 1964, from Sengataki Station at the foot to Panorama-dai Station at the top, 1,015 m long. From the top you can see Japan's three highest mountains: Mt. Fuji, Mt. Kita and Mt. Ainodake. From the Ukifuji plaza you can see Mt. Fuji seeming to float in the sky (\"Ukifuji\"). About 5 minutes' walk from the Suzunage plaza, across an area of white sandy rock, is a lookout with the Fukusennin sign, looking down on the Kofu Basin and Mt. Shirasuna.",
+   "floor": "Observation deck at Panorama-dai, the summit",
+   "hours": "9:00–17:30 (last ride up 17:10)",
+   "last": "Apr 1 to Nov 30: last ride up 17:10, last ride down 17:30; Dec 1 to Mar 31: last ride up 16:10, last ride down 16:30",
+   "closed": "No regular closing day given on the official site; it stops once a year for maintenance, on dates the official site doesn't give; stops in strong wind, snow and other bad weather",
+   "price_detail": "Round trip: adults (junior high and older) ¥1,500, children (age 4 to elementary school) ¥750; one way: adults ¥800, children ¥400; age 3 and under free. Dogs ¥300 round trip (small and medium dogs must be carried)",
+   "book": "No booking needed",
+   "station": "From stop 4 at the JR Kofu Station south exit bus terminal, take the bus to the last stop, Shosenkyo Takiue (昇仙峡滝上), about 50 min; from mid-September to November there's also a seasonal rapid bus via the Shosenkyo Green Line on Saturdays and holidays. The official site doesn't say how long it takes on foot from the bus stop to Sengataki Station at the foot of the ropeway. The ropeway takes about 5 min to Panorama-dai Station, every 20 minutes, and the observation deck is about 5 min further on foot"
+  },
+  "ksmatsumotojo": {
+   "_of": "5ae79e8c",
+   "_zh": {
+    "name": "國寶松本城天守（国宝 松本城）",
+    "short": "松本城",
+    "area": "松本城",
+    "near": "JR 松本站走約 20 分",
+    "desc": "現存 12 座天守裡，五重六階的天守中日本最古老的一座，大天守、乾小天守、渡櫓、辰巳附櫓、月見櫓五棟都是國寶。大天守五樓是作戰會議室，從武者窗看得到四面八方。天守內只能走樓梯，約 140 階、最陡的地方約 61 度，要脫鞋，參觀約 45～60 分。旺季會限制入場人數。",
+    "floor": "大天守五樓（五重六階的天守）",
+    "hours": "8:30～17:00（最後入場 16:30）",
+    "last": "16:30；1/1～1/3 是 15:00",
+    "closed": "年末 12/29～12/31 休；1/1～1/3 是 10:00～15:30；其他日子無休",
+    "price_detail": "含天守的收費區：大人 1,300 円（現場紙本當日券）、電子票（指定日期時段）1,200 円；小學生、國中生 400 円；未上學的孩子免費。另有加舊開智學校等設施的共通票（只有電子票）",
+    "book": "不用預約；電子票可以先指定日期時段",
+    "station": "JR 松本站走約 20 分；或從松本站お城口搭周遊巴士「タウンスニーカー」北線約 10 分，在「松本城・市役所前」下車。也可以從松本巴士總站搭美ヶ原溫泉線、岡田線、アルプス公園線，或從松本站お城口搭淺間線，約 10 分到同一站"
+   },
+   "name": "Matsumoto Castle keep (国宝 松本城)",
+   "short": "Matsumoto Castle",
+   "area": "",
+   "near": "About 20 min walk from JR Matsumoto Station",
+   "desc": "Of the 12 original castle keeps still standing, it's the oldest in Japan of those with five tiers and six floors inside, and all five buildings (the main keep, the Inui small keep, the Watari turret, the Tatsumi annex turret and the Tsukimi moon-viewing turret) are National Treasures. The 5th floor of the main keep was the war-council room, and its windows look out in every direction. Inside the keep there are only stairs, about 140 steps and as steep as about 61 degrees; you take your shoes off, and a visit takes about 45 to 60 minutes. Entry numbers are limited at busy times.",
+   "floor": "5th floor of the main keep (five tiers, six floors inside)",
+   "hours": "8:30–17:00 (last entry 16:30)",
+   "last": "16:30; 15:00 on Jan 1 to Jan 3",
+   "closed": "Dec 29 to Dec 31 (year end); open 10:00–15:30 on Jan 1 to Jan 3 and every other day",
+   "price_detail": "Paid area including the keep: adults ¥1,300 (paper same-day ticket on site), or ¥1,200 for an e-ticket with a set date and time slot; elementary and junior high students ¥400; preschoolers free. There is also a combined ticket with the Former Kaichi School and other sites (e-ticket only)",
+   "book": "No booking needed; with an e-ticket you can choose a date and time slot in advance",
+   "station": "About 20 min on foot from JR Matsumoto Station; or from the Oshiro (castle) exit of Matsumoto Station, take the Town Sneaker (タウンスニーカー) loop bus, north route, about 10 min to Matsumotojo/Shiyakusho-mae (松本城・市役所前). Buses on the Utsukushigahara Onsen, Okada and Alps Koen lines from Matsumoto Bus Terminal, or on the Asama line from the Oshiro exit of Matsumoto Station, also reach the same stop in about 10 min"
+  },
+  "kszenkojisanmon": {
+   "_of": "31529359",
+   "_zh": {
+    "name": "善光寺山門登樓（善光寺 山門）",
+    "short": "善光寺山門",
+    "area": "善光寺",
+    "near": "長野站搭巴士約 15 分到「善光寺大門」",
+    "desc": "1750 年建的重要文化財二層樓門，屋頂是國內現存最大的栩葺建築。2002～2007 年大修後，從 2008 年起重新開放登上二樓參拜。走到迴廊可以近看藏著五隻鴿子的「善光寺」匾額，北邊是本堂，南邊往下看得到善光寺參道和長野市區。",
+    "floor": "山門二樓迴廊",
+    "hours": "9:00～16:00",
+    "last": "官網沒寫最後入場時間",
+    "closed": "官網沒寫休日；12/31 開到 13:00；1/1～1/3 的時間官網沒寫",
+    "price_detail": "山門參拜券：一般 800 円、國高中生 300 円、小學生 100 円，未上學的孩子免費；小學生以下要有家長陪同才能登樓。含本堂內陣、山門、經藏、史料館的共通券一般 1,500 円",
+    "book": "不用預約",
+    "station": "JR 長野站善光寺口巴士圓環 1 號乘車處，搭往善光寺方向的路線巴士約 15 分（190 円）到「善光寺大門」，走約 5 分到本堂，山門在本堂前面"
+   },
+   "name": "Zenkoji Sanmon gate, upper floor (善光寺 山門)",
+   "short": "Zenkoji Sanmon gate",
+   "area": "Zenkoji",
+   "near": "About 15 min by bus from Nagano Station to Zenkoji Daimon (善光寺大門)",
+   "desc": "A two-story gate built in 1750, an Important Cultural Property; its roof is the largest surviving roof in Japan made of thick wooden shingles (tochibuki). After major repairs from 2002 to 2007, visitors have been able to go up to the 2nd floor again since 2008. From the gallery you can see up close the \"Zenkoji\" plaque with five pigeons hidden in it; to the north is the main hall, and to the south you look down on the approach to Zenkoji and Nagano city.",
+   "floor": "2nd-floor gallery of the Sanmon gate",
+   "hours": "9:00–16:00",
+   "last": "The official site doesn't give a last entry time",
+   "closed": "No closing days given on the official site; open until 13:00 on Dec 31; hours for Jan 1 to Jan 3 not stated",
+   "price_detail": "Sanmon ticket: general ¥800, junior high and high school students ¥300, elementary school students ¥100, preschoolers free; children of elementary school age and under must be with a parent to go up. A combined ticket for the inner sanctuary of the main hall, the Sanmon gate, the sutra hall and the history museum is ¥1,500 (general)",
+   "book": "No booking needed",
+   "station": "From stop 1 at the bus circle on the Zenkoji side of JR Nagano Station, take a local bus toward Zenkoji, about 15 min (¥190), to Zenkoji Daimon (善光寺大門); the main hall is about 5 min on foot, and the Sanmon gate is in front of it"
+  },
+  "ksradardome": {
+   "_of": "32dd8db6",
+   "_zh": {
+    "name": "富士山雷達巨蛋館（富士山レーダードーム館）",
+    "short": "雷達巨蛋館",
+    "area": "道の駅富士吉田",
+    "near": "富士山站搭巴士約 15 分",
+    "desc": "展示 1964 年裝在富士山頂、用到 1999 年的富士山雷達巨蛋實物，介紹氣象觀測與防災。館外看得到左右對稱的富士山全景，3 樓展望台看得到從樹林裡聳起的富士山。另有用風、影像和聲音體驗富士山頂寒冷的展區。",
+    "floor": "3 樓展望台",
+    "hours": "9:00～17:00（最後入館 16:30）",
+    "last": "16:30",
+    "closed": "週二休（遇假日照開，8 月無休）；12/29～1/1 休",
+    "price_detail": "大人 630 円、小學到高中生 420 円，未上學的孩子免費；和ふじさんミュージアム的共通券大人 800 円、小學到高中生 450 円",
+    "book": "不用預約（團體要預約）",
+    "station": "富士急行線富士山站搭路線巴士約 15 分，在「ふじさんミュージアムパーク前」下車走約 5～6 分；周遊巴士ふじっ湖號也停這一站"
+   },
+   "name": "Mt. Fuji Radar Dome Museum (富士山レーダードーム館)",
+   "short": "Radar Dome Museum",
+   "area": "Michi-no-Eki Fujiyoshida",
+   "near": "About 15 min by bus from Fujisan Station",
+   "desc": "Displays the actual Mt. Fuji radar dome, installed on the summit of Mt. Fuji in 1964 and used until 1999, and explains weather observation and disaster prevention. Outside you can see the whole symmetrical Mt. Fuji, and from the 3rd-floor observation deck you see it rising above the forest. There's also a zone where wind, images and sound let you feel the cold at the summit.",
+   "floor": "3rd-floor observation deck",
+   "hours": "9:00–17:00 (last entry 16:30)",
+   "last": "16:30",
+   "closed": "Tuesdays (open when Tuesday is a holiday, and every day in August); Dec 29 to Jan 1",
+   "price_detail": "Adults ¥630, elementary to high school students ¥420, preschoolers free; combined ticket with the Fujisan Museum ¥800 for adults, ¥450 for elementary to high school students",
+   "book": "No booking needed (groups must book)",
+   "station": "From Fujisan Station (Fujikyu Line), take a local bus about 15 min to Fujisan Museum Park-mae (ふじさんミュージアムパーク前), then walk about 5 to 6 min; the Fujikko-go (ふじっ湖号) sightseeing bus also stops there"
+  },
+  "ksfujisanmuseum": {
+   "_of": "f813571b",
+   "_zh": {
+    "name": "富士山博物館 屋頂（ふじさんミュージアム）",
+    "short": "富士山博物館",
+    "area": "道の駅富士吉田",
+    "near": "富士山站搭巴士到「ふじさんミュージアムパーク前」",
+    "desc": "介紹富士山信仰與富士吉田歷史的博物館，有 1/2,000 富士山模型的投影秀和 VR 劇場。4 樓屋頂正對富士山，可以一覽富士山和富士吉田街景，屋頂有 2 台免費望遠鏡。",
+    "floor": "4 樓屋頂",
+    "hours": "9:30～17:00（最後入館 16:30）",
+    "last": "16:30",
+    "closed": "週二休（遇假日照開，7、8 月無休）；年末年始 12/28～1/3 休",
+    "price_detail": "大人 400 円、小學到高中生 200 円，未上學的孩子免費；和雷達巨蛋館的共通券大人 800 円。屋頂要不要買票才能上去官網沒寫",
+    "book": "不用預約",
+    "station": "富士急行線富士山站搭路線巴士或周遊巴士ふじっ湖號，在「ふじさんミュージアムパーク前」下車走約 1～5 分"
+   },
+   "name": "Fujisan Museum rooftop (ふじさんミュージアム)",
+   "short": "Fujisan Museum",
+   "area": "Michi-no-Eki Fujiyoshida",
+   "near": "Bus from Fujisan Station to Fujisan Museum Park-mae (ふじさんミュージアムパーク前)",
+   "desc": "A museum about Mt. Fuji worship and the history of Fujiyoshida, with a projection show on a 1:2,000 model of Mt. Fuji and a VR theater. The 4th-floor rooftop faces Mt. Fuji directly, looking over the mountain and the streets of Fujiyoshida, and has 2 free telescopes.",
+   "floor": "4th-floor rooftop",
+   "hours": "9:30–17:00 (last entry 16:30)",
+   "last": "16:30",
+   "closed": "Tuesdays (open when Tuesday is a holiday, and every day in July and August); New Year, Dec 28 to Jan 3",
+   "price_detail": "Adults ¥400, elementary to high school students ¥200, preschoolers free; combined ticket with the Radar Dome Museum ¥800 for adults. The official site doesn't say whether you need a ticket to go up to the rooftop",
+   "book": "No booking needed",
+   "station": "From Fujisan Station (Fujikyu Line), take a local bus or the Fujikko-go (ふじっ湖号) sightseeing bus to Fujisan Museum Park-mae (ふじさんミュージアムパーク前), then walk about 1 to 5 min"
+  },
+  "ksfujiyamatower": {
+   "_of": "0d266dc4",
+   "_zh": {
+    "name": "FUJIYAMA 塔 展望台（FUJIYAMAタワー FUJIYAMAスカイデッキ）",
+    "short": "FUJIYAMA 塔",
+    "area": "富士急樂園",
+    "near": "富士急行線富士急ハイランド站",
+    "desc": "原本是為了每天檢查雲霄飛車「FUJIYAMA」蓋的檢修塔，2021 年夏天把高 55 公尺的最上層開放成展望台。晴天時富士山就在正前方，左右稜線一路延伸到山腳，往下是一片樹海；雲霄飛車 FUJIYAMA 從展望台前面通過。展望台只能帶手機、掛頸帶的相機和放得進口袋的東西，強風或天候變化時會臨時停止營業。",
+    "floor": "最上層 FUJIYAMA SKYDECK（高 55 公尺）",
+    "hours": "官網沒寫展望台的營業時間（富士急樂園每天的營業時間不同）",
+    "last": "官網沒寫",
+    "closed": "官網沒寫；富士急樂園 12/10、1/13、1/14、1/20、1/21、1/27、1/28、2/4 休園，這幾天展望台開不開官網沒寫；強風時停止營業",
+    "price_detail": "SKYDECK 利用券：大人 1,000 円起、國高中生 800 円起、小孩 600 円起、幼兒 500 円起、長者 1,000 円起，依期間變動；有樂園一日券或午後券也能用。富士急樂園入園免費，但要先拿線上免費入園券（有一日券的人不用）。未上學的孩子要國中以上的人陪同",
+    "book": "官網買票時要選入場時段，買了不能改、不能退",
+    "station": "富士急行線在「富士急ハイランド」站下車；從新宿、東京等地的高速巴士停在隔壁 Highland Resort 飯店的巴士站。從車站走到塔要多久官網沒寫"
+   },
+   "name": "FUJIYAMA Tower, FUJIYAMA SKYDECK (FUJIYAMAタワー FUJIYAMAスカイデッキ)",
+   "short": "FUJIYAMA Tower",
+   "area": "Fuji-Q Highland",
+   "near": "Fujikyu-Highland Station (Fujikyu Line)",
+   "desc": "Originally an inspection tower built for the daily checks on the FUJIYAMA roller coaster; in summer 2021 its top level, 55 m up, opened as an observation deck. On clear days Mt. Fuji is straight ahead, its ridges running down to the foot on both sides, with a sea of trees below, and the FUJIYAMA coaster passes right in front of the deck. You can only take a phone, a camera on a neck strap and things that fit in your pockets onto the deck, and it may close at short notice in strong winds or changing weather.",
+   "floor": "Top level, FUJIYAMA SKYDECK (55 m up)",
+   "hours": "The official site doesn't give the deck's hours (Fuji-Q Highland's hours vary by day)",
+   "last": "Not stated on the official site",
+   "closed": "Not stated on the official site; Fuji-Q Highland is closed Dec 10, Jan 13, Jan 14, Jan 20, Jan 21, Jan 27, Jan 28 and Feb 4, and the official site doesn't say whether the deck opens on those days; closes in strong winds",
+   "price_detail": "SKYDECK ticket: adults from ¥1,000, junior high and high school students from ¥800, children from ¥600, infants from ¥500, seniors from ¥1,000, varying by period; a park one-day pass or afternoon pass also works. Entry to Fuji-Q Highland is free, but you first need a free online admission ticket (not needed with a one-day pass). Preschool children must be with someone of junior high age or older",
+   "book": "When buying on the official site you choose an entry time slot; tickets can't be changed or refunded",
+   "station": "Get off at Fujikyu-Highland (富士急ハイランド) Station on the Fujikyu Line; highway buses from Shinjuku, Tokyo and elsewhere stop at the bus stop of the Highland Resort hotel next door. The official site doesn't say how long the walk from the station to the tower is"
+  },
+  "kshakubaharbor": {
+   "_of": "6a01207f",
+   "_zh": {
+    "name": "白馬岩岳 HAKUBA MOUNTAIN HARBOR（白馬岩岳マウンテンリゾート）",
+    "short": "白馬岩岳山頂露台",
+    "area": "白馬岩岳",
+    "near": "JR 白馬站搭免費接駁巴士（期間限定）",
+    "desc": "標高 1,289 公尺的山頂露台，正對白馬三山（白馬岳、杓子岳、白馬鑓ヶ岳），白馬岩岳是村裡看白馬三山最美的地方；也看得到 2019 年認定為冰河的唐松澤雪溪。冬天可以在有暖氣的室內座位看雪白的北阿爾卑斯，往下看得到滑雪的人。露台附設紐約來的 THE CITY BAKERY（冬季 9:00～15:30），寵物可以上露台。",
+    "floor": "山頂露台（標高 1,289 公尺）",
+    "hours": "8:15～16:00（冬季，貢多拉的時間官網沒寫）",
+    "last": "官網沒寫貢多拉末班時間",
+    "closed": "2026/11/16～12/17 冬季準備，貢多拉和全部設施休業；12/18 起冬季營業（預定），營業到 3 月下旬（預定）；期間內無休，天候差時可能關閉",
+    "price_detail": "觀光用貢多拉往返（含 5 線南吊椅）：大人 2,900 円、小孩 1,600 円、寵物 800 円。這是官網上 2025-2026 冬季的價格，2026-2027 季還沒更新。山頂的 THE CITY BAKERY 另外消費，咖啡 600 円起",
+    "book": "不用預約",
+    "station": "JR 白馬站或「白馬八方バスターミナル」搭往岩岳的免費接駁巴士（期間限定）；長野站可搭特急巴士（長野－白馬線）到白馬。從貢多拉山麓站算起約 8 分到山頂露台，一定要搭貢多拉"
+   },
+   "name": "HAKUBA MOUNTAIN HARBOR, Hakuba Iwatake (白馬岩岳マウンテンリゾート)",
+   "short": "Hakuba Iwatake summit terrace",
+   "area": "Hakuba Iwatake",
+   "near": "Free shuttle bus from JR Hakuba Station (limited periods)",
+   "desc": "A summit terrace at 1,289 m facing the Hakuba Sanzan (Mt. Shirouma, Mt. Shakushi and Mt. Hakuba-yari); Hakuba Iwatake is the best place in the village to see the three peaks. You can also see the Karamatsuzawa snow gorge, recognized as a glacier in 2019. In winter you can sit in heated indoor seats looking at the snowy Northern Alps, with skiers below. The terrace has a branch of THE CITY BAKERY from New York (winter 9:00–15:30), and pets are allowed on the terrace.",
+   "floor": "Summit terrace (1,289 m above sea level)",
+   "hours": "8:15–16:00 (winter; the official site doesn't give the gondola hours)",
+   "last": "The official site doesn't give the last gondola time",
+   "closed": "Nov 16 to Dec 17, 2026: the gondola and all facilities are closed to prepare for winter; winter season from Dec 18 (planned) until late March (planned), open every day in that period but may close in bad weather",
+   "price_detail": "Sightseeing gondola round trip (including the No. 5 south chairlift): adults ¥2,900, children ¥1,600, pets ¥800. These are the 2025-2026 winter prices on the official site; the 2026-2027 prices haven't been posted yet. THE CITY BAKERY at the top is extra, coffee from ¥600",
+   "book": "No booking needed",
+   "station": "Free shuttle bus to Iwatake from JR Hakuba Station or Hakuba Happo Bus Terminal (limited periods); from Nagano Station there's the limited-express bus (Nagano–Hakuba line) to Hakuba. From the gondola base station it's about 8 min to the summit terrace, and the gondola is the only way up"
+  },
+  "kstakashimajo": {
+   "_of": "126a459a",
+   "_zh": {
+    "name": "諏訪高島城天守（諏訪高島城）",
+    "short": "高島城",
+    "area": "高島公園",
+    "near": "JR 上諏訪站走 10 分",
+    "desc": "1598 年築城，城周圍是湖水和濕地，像浮在諏訪湖上，別名「諏訪の浮城」。現在的天守是 1970 年重建，1 樓是企畫展與觀光資訊、2 樓展示高島城相關史料，最上層 3 樓是展望室，看得到從前當護城河的諏訪湖和諏訪平，天氣好時遠遠看得到富士山。天守所在的高島公園是賞櫻名所，被選為續日本 100 名城。",
+    "floor": "天守 3 樓展望室（最上層）",
+    "hours": "9:00～16:30",
+    "last": "官網沒寫最後入館時間",
+    "closed": "12/26～12/31 休館（1/1 照開）；館內清掃另有臨時休館，2027/3/11 是 12:30 起休館",
+    "price_detail": "大人 310 円、小孩（小學生到國中生）150 円；20 人以上團體大人 200 円、小孩 100 円；家長陪同的未上學孩子免費",
+    "book": "不用預約",
+    "station": "JR 中央線上諏訪站下車走約 10 分"
+   },
+   "name": "Suwa Takashima Castle keep (諏訪高島城)",
+   "short": "Takashima Castle",
+   "area": "Takashima Park",
+   "near": "10 min walk from JR Kami-Suwa Station",
+   "desc": "Built in 1598 and surrounded by lake water and wetland, the castle seemed to float on Lake Suwa, which earned it the nickname \"the floating castle of Suwa\". The present keep was rebuilt in 1970: the 1st floor has special exhibitions and tourist information, the 2nd floor shows historical material about the castle, and the 3rd (top) floor is an observation room overlooking Lake Suwa, which once served as the moat, and the Suwa basin; on clear days you can see Mt. Fuji far away. Takashima Park, where the keep stands, is a cherry-blossom spot and was chosen as one of the Continued Top 100 Japanese Castles.",
+   "floor": "3rd-floor observation room of the keep (top floor)",
+   "hours": "9:00–16:30",
+   "last": "The official site doesn't give a last entry time",
+   "closed": "Dec 26 to Dec 31 (open Jan 1); temporary closures for cleaning, and on Mar 11, 2027 it closes from 12:30",
+   "price_detail": "Adults ¥310, children (elementary to junior high) ¥150; groups of 20 or more ¥200 for adults and ¥100 for children; preschool children with a parent free",
+   "book": "No booking needed",
+   "station": "About 10 min on foot from Kami-Suwa Station on the JR Chuo Line"
+  },
+  "ksarakurayama": {
+   "_of": "6cd4ec61",
+   "_zh": {
+    "name": "新倉山淺間公園 忠靈塔展望台（新倉山浅間公園・忠霊塔）",
+    "short": "新倉山淺間公園",
+    "area": "下吉田",
+    "near": "富士急行線下吉田站走約 10～25 分",
+    "desc": "富士山、五重塔（忠靈塔）和櫻花同框的知名展望點，2022 年 2 月展望台重新開放。展望台在新倉山半山腰，往下是富士吉田街景，再過去是左右對稱的富士山；春天約 650 棵櫻花，秋天有楓紅，冬天有雪景，也入選新日本三大夜景・夜景 100 選。上午順光，富士山顏色最清楚。",
+    "floor": "新倉山半山腰的展望台",
+    "hours": "24 小時開放",
+    "closed": "無休；點燈時間可能變動",
+    "station": "富士急行線下吉田站走約 10 分到公園入口（新倉富士淺間神社），走到忠靈塔約 25 分。從神社爬 398 段「咲くや姫階段」，或走緩坡約 15～20 分到展望台",
+    "cond": "公園 24 小時免費進入，展望台隨時可以看；附近停車場要收費。巴士不能開到公園停車場"
+   },
+   "name": "Arakurayama Sengen Park, Chureito Pagoda viewpoint (新倉山浅間公園・忠霊塔)",
+   "short": "Arakurayama Sengen Park",
+   "area": "Shimoyoshida",
+   "near": "10 to 25 min walk from Shimoyoshida Station (Fujikyu Line)",
+   "desc": "A famous viewpoint where Mt. Fuji, a five-story pagoda (the Chureito) and cherry blossoms fit in one frame; the observation deck reopened in February 2022. It's halfway up Mt. Arakura: below are the streets of Fujiyoshida, and beyond them the symmetrical Mt. Fuji. There are about 650 cherry trees in spring, autumn leaves in autumn and snow scenes in winter, and it's listed among the New Three Major Night Views of Japan and the Top 100 Night Views. In the morning the sun is behind you, so Mt. Fuji's colors are clearest.",
+   "floor": "Observation deck halfway up Mt. Arakura",
+   "hours": "Open 24 hours",
+   "closed": "Open every day; lighting times may change",
+   "station": "About 10 min on foot from Shimoyoshida Station (Fujikyu Line) to the park entrance (Arakura Fuji Sengen Shrine), and about 25 min to the Chureito pagoda. From the shrine, climb the 398 Sakuya-hime steps or take the gentle slope, about 15 to 20 min to the observation deck",
+   "cond": "The park is free to enter 24 hours a day, and you can use the observation deck at any time; the nearby car parks charge. Buses can't drive up to the park's car park"
+  },
+  "ksfujisanrooftop": {
+   "_of": "84928d8d",
+   "_zh": {
+    "name": "富士山站頂樓露台（FUJISAN ROOFTOP TERRACE）",
+    "short": "富士山站頂樓",
+    "area": "富士山站",
+    "near": "富士急行線富士山站走 1 分",
+    "desc": "富士山站大樓 Q-STA 的頂樓露台，2025 年 4 月 29 日重新開放。正對富士山，沒有東西擋，往下看得到進出車站的電車；夕陽、雪富士都很好拍，等車時也能上來坐。",
+    "floor": "Q-STA 6 樓頂樓",
+    "hours": "8:30～19:45",
+    "closed": "沒有休業日；Q-STA 商場 2027/1/1 休業、12/31 與 1/2～1/3 開到 18:00，頂樓這幾天的時間官網沒寫",
+    "station": "富士急行線富士山站直通，站體大樓 Q-STA 的 6 樓",
+    "cond": "免費進入；附設咖啡店"
+   },
+   "name": "Fujisan Station rooftop terrace (FUJISAN ROOFTOP TERRACE)",
+   "short": "Fujisan Station rooftop",
+   "area": "Fujisan Station",
+   "near": "1 min walk from Fujisan Station (Fujikyu Line)",
+   "desc": "The rooftop terrace of Q-STA, the Fujisan Station building, reopened on Apr 29, 2025. It faces Mt. Fuji with nothing in the way, and you can look down on trains coming in and out of the station. It's good for photos of the sunset and snow-capped Fuji, and you can come up and sit while you wait for your train.",
+   "floor": "6th-floor rooftop of Q-STA",
+   "hours": "8:30–19:45",
+   "closed": "No closing days; the Q-STA mall is closed on Jan 1, 2027 and open until 18:00 on Dec 31 and Jan 2 to Jan 3, and the official site doesn't give the rooftop's hours on those days",
+   "station": "Directly connected to Fujisan Station (Fujikyu Line), on the 6th floor of the station building, Q-STA",
+   "cond": "Free; there's a café"
+  },
+  "ksoishipark": {
+   "_of": "bc859af1",
+   "_zh": {
+    "name": "大石公園（河口湖 大石公園）",
+    "short": "大石公園",
+    "area": "河口湖北岸",
+    "near": "河口湖站搭周遊巴士約 30 分",
+    "desc": "河口湖北岸的公園，隔著湖看富士山的人氣地點。全長 350 公尺的花街道沿湖延伸，一年四季有 90 種以上的花，6 月下旬到 7 月中旬薰衣草、秋天地膚草變紅；園內有長椅可以坐著看富士山。",
+    "floor": "湖畔公園",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "富士急行線河口湖站搭周遊巴士紅線約 30 分，在「大石公園」下車",
+    "cond": "公園收不收費官網沒寫"
+   },
+   "name": "Oishi Park, Lake Kawaguchi (河口湖 大石公園)",
+   "short": "Oishi Park",
+   "area": "North shore",
+   "near": "About 30 min by sightseeing bus from Kawaguchiko Station",
+   "desc": "A park on the north shore of Lake Kawaguchi and a popular spot for seeing Mt. Fuji across the lake. A 350 m flower path runs along the lake, with more than 90 kinds of flowers through the year: lavender from late June to mid-July, and kochia turning red in autumn. There are benches where you can sit and look at Mt. Fuji.",
+   "floor": "Lakeside park",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "From Kawaguchiko Station (Fujikyu Line), take the Red Line sightseeing bus about 30 min to Oishi Koen (大石公園)",
+   "cond": "The official site doesn't say whether the park charges"
+  },
+  "ksnagaike": {
+   "_of": "eb5a9a21",
+   "_zh": {
+    "name": "長池親水公園（山中湖 長池親水公園）",
+    "short": "長池親水公園",
+    "area": "山中湖北岸",
+    "near": "富士山站搭周遊巴士ふじっ湖號",
+    "desc": "山中湖北岸、前面沒有東西擋的湖畔公園，隔著湖看很近的富士山。11 月中旬或 2 月初可以看到富士山和湖面倒影同時被夕陽對準的「雙鑽石富士」，2/1～2/7 前後日落時太陽會落在富士山頂，很多攝影師來拍。",
+    "floor": "湖畔公園",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "富士急行線富士山站搭周遊巴士ふじっ湖號，在「長池親水公園前」下車，約 40 分；從高速巴士「富士山山中湖」站走約 30 分或搭計程車 3 分",
+    "cond": "公園收不收費官網沒寫；馬路對面有公共廁所",
+    "notes": {
+     "2027-02-01": "這幾天前後日落時看得到鑽石富士（2/1～2/7 前後）"
+    }
+   },
+   "name": "Nagaike Shinsui Park, Lake Yamanaka (山中湖 長池親水公園)",
+   "short": "Nagaike Shinsui Park",
+   "area": "North shore",
+   "near": "Fujikko-go sightseeing bus from Fujisan Station",
+   "desc": "A lakeside park on the north shore of Lake Yamanaka with nothing in front, looking across the lake at Mt. Fuji close up. In mid-November or early February you can see \"Double Diamond Fuji\", when the setting sun lines up with both Mt. Fuji and its reflection in the lake; around Feb 1 to Feb 7 the sun sets on the summit of Mt. Fuji, and many photographers come.",
+   "floor": "Lakeside park",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "From Fujisan Station (Fujikyu Line), take the Fujikko-go (ふじっ湖号) sightseeing bus to Nagaike Shinsui Koen-mae (長池親水公園前), about 40 min; from the Fujisan Yamanakako (富士山山中湖) highway bus stop it's about 30 min on foot or 3 min by taxi",
+   "cond": "The official site doesn't say whether the park charges; there are public toilets across the road",
+   "notes": {
+    "2027-02-01": "Around these days (about Feb 1 to Feb 7) you can see Diamond Fuji at sunset"
+   }
+  },
+  "kspanoramadai": {
+   "_of": "605b8f89",
+   "_zh": {
+    "name": "山中湖明神山 Panorama 台（山中湖明神山パノラマ台）",
+    "short": "山中湖 Panorama 台",
+    "area": "山中湖平野",
+    "near": "ふじっ湖號「三国山ハイキングコース入口」走約 30 分",
+    "desc": "山中湖往三國峠的縣道途中的展望點，往下是山中湖，對面是富士山，天氣好時看得到南阿爾卑斯。黃昏時一片通紅；秋天是整片芒草原。12～2 月天晴的日出前，富士山右側看得到粉紅色的「維納斯帶」和地球影。冬天道路結冰。",
+    "floor": "縣道旁的展望點",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫；冬天道路結冰",
+    "station": "富士急行線富士山站搭周遊巴士ふじっ湖號，在「三国山ハイキングコース入口」下車再走約 30 分；從高速巴士「平野」站走約 1 小時。巴士停這站的班次少，出發前看時刻表。展望點在往三國峠的縣道旁，也在三國山・Panorama 台步道上",
+    "cond": "收不收費官網沒寫；停車場只有 7 格"
+   },
+   "name": "Lake Yamanaka Myojinyama Panorama-dai (山中湖明神山パノラマ台)",
+   "short": "Yamanakako Panorama-dai",
+   "area": "Hirano",
+   "near": "About 30 min walk from the Mikuniyama Hiking Course Iriguchi (三国山ハイキングコース入口) stop of the Fujikko-go bus",
+   "desc": "A viewpoint on the prefectural road from Lake Yamanaka to Mikuni Pass, looking down on Lake Yamanaka with Mt. Fuji opposite, and on clear days the Southern Alps. At dusk everything turns red, and in autumn it's a field of silver grass. On clear mornings from December to February, before sunrise, you can see the pink \"Belt of Venus\" and the Earth's shadow to the right of Mt. Fuji. The road freezes in winter.",
+   "floor": "Viewpoint beside the prefectural road",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site; the road freezes in winter",
+   "station": "From Fujisan Station (Fujikyu Line), take the Fujikko-go (ふじっ湖号) sightseeing bus to Mikuniyama Hiking Course Iriguchi (三国山ハイキングコース入口), then walk about 30 min; from the Hirano (平野) highway bus stop it's about 1 hour on foot. Few buses stop there, so check the timetable before you go. The viewpoint is beside the road to Mikuni Pass, and also on the Mikuniyama and Panorama-dai hiking trail",
+   "cond": "The official site doesn't say whether it charges; the car park has only 7 spaces"
+  },
+  "kskofucityhall": {
+   "_of": "9cd9f51f",
+   "_zh": {
+    "name": "甲府市役所 10 樓展望大廳（甲府市役所 展望ロビー）",
+    "short": "甲府市役所",
+    "area": "甲府站南",
+    "near": "JR 甲府站走約 6～10 分",
+    "desc": "10 樓西側和南側（議場四周）是迴廊式展望大廳，晴天看得到富士山、南阿爾卑斯等周圍的山和甲府街景。開到 21:30，可以看市區夜景。大廳有用市有林木材做的長椅，也有標出山名的看板。",
+    "floor": "10 樓（地上 10 層的市役所最上層）",
+    "hours": "8:30～21:30",
+    "closed": "12/31～1/3 不開放",
+    "station": "JR 甲府站走約 6～10 分，搭電梯到 10 樓",
+    "cond": "收不收費官網沒寫"
+   },
+   "name": "Kofu City Hall 10th-floor observation lobby (甲府市役所 展望ロビー)",
+   "short": "Kofu City Hall",
+   "area": "South of Kofu Station",
+   "near": "6 to 10 min walk from JR Kofu Station",
+   "desc": "On the 10th floor, the west and south sides (around the council chamber) form a corridor-style observation lobby; on clear days you can see Mt. Fuji, the Southern Alps and the other surrounding mountains, and the streets of Kofu. It's open until 21:30, so you can see the city at night. There are benches made from city-forest timber and boards naming the mountains.",
+   "floor": "10th floor (the top floor of the 10-story city hall)",
+   "hours": "8:30–21:30",
+   "closed": "Dec 31 to Jan 3",
+   "station": "6 to 10 min on foot from JR Kofu Station; take the elevator to the 10th floor",
+   "cond": "The official site doesn't say whether it charges"
+  },
+  "ksmaizuru": {
+   "_of": "5d447235",
+   "_zh": {
+    "name": "舞鶴城公園 天守台（甲府城跡）",
+    "short": "甲府城天守台",
+    "area": "甲府站南",
+    "near": "JR 甲府站走 5 分",
+    "desc": "甲府城跡的一部分開放成舞鶴城公園，天守台保留築城時的石垣。從天守台 360 度看得到甲府盆地，也看得到富士山和南阿爾卑斯，公園看出去的富士山入選關東富士見百景。復原的鐵門開館時間內可以上二樓，看得到富士山。櫻花 3 月中旬到 4 月上旬。",
+    "floor": "天守台（城跡石垣上）",
+    "hours": "官網沒寫公園開放時間",
+    "closed": "公園休日官網沒寫；稻荷櫓週一、假日隔天、12/29～1/3 休",
+    "station": "JR 中央本線甲府站走約 5 分",
+    "cond": "公園收不收費官網沒寫；園內的稻荷櫓免費（9:00～16:30，最後入館 16:00）"
+   },
+   "name": "Maizuru Castle Park, keep foundation (甲府城跡)",
+   "short": "Kofu Castle keep foundation",
+   "area": "South of Kofu Station",
+   "near": "5 min walk from JR Kofu Station",
+   "desc": "Part of the Kofu Castle ruins is open as Maizuru Castle Park, and the keep foundation keeps the stone walls from when the castle was built. From the keep foundation you get a 360-degree view of the Kofu Basin, including Mt. Fuji and the Southern Alps, and the view of Mt. Fuji from the park is one of the Kanto 100 Fuji views. You can go up to the 2nd floor of the restored iron gate (Kurogane-mon) during its opening hours, with a view of Mt. Fuji. Cherry blossoms from mid-March to early April.",
+   "floor": "Keep foundation (on the castle's stone walls)",
+   "hours": "Park hours not stated on the official site",
+   "closed": "Park closing days not stated on the official site; the Inari turret is closed Mondays, the day after a holiday, and Dec 29 to Jan 3",
+   "station": "About 5 min on foot from Kofu Station on the JR Chuo Main Line",
+   "cond": "The official site doesn't say whether the park charges; the Inari turret inside the park is free (9:00–16:30, last entry 16:00)"
+  },
+  "ksyamatoshizen": {
+   "_of": "19f4b2e0",
+   "_zh": {
+    "name": "松本市山與自然博物館 展望台（松本市山と自然博物館）",
+    "short": "山與自然博物館",
+    "area": "アルプス公園",
+    "near": "松本巴士總站搭巴士約 20 分",
+    "desc": "在アルプス公園裡、以松本的山岳和自然為主題的博物館。5 樓展望台 360 度看得到北阿爾卑斯群山和松本平。1 樓是四季動植物展區，2 樓有昆蟲標本和登山用具。",
+    "floor": "5 樓展望台",
+    "hours": "9:00～17:00（最後入館 16:30）",
+    "closed": "週二休（遇假日改隔天休）；12/29～1/3 休",
+    "station": "松本站或松本巴士總站搭アルピコ交通アルプス公園線到終點約 20 分（大人 350 円），走約 5 分。去程只有 10:00、14:00 兩班，回程 10:25、14:25",
+    "cond": "2025 年 4 月起觀覽免費"
+   },
+   "name": "Matsumoto City Museum of Mountains and Nature, observation deck (松本市山と自然博物館)",
+   "short": "Museum of Mountains and Nature",
+   "area": "Alps Park",
+   "near": "About 20 min by bus from Matsumoto Bus Terminal",
+   "desc": "A museum about Matsumoto's mountains and nature, inside Alps Park. The 5th-floor observation deck has a 360-degree view of the Northern Alps and the Matsumoto basin. The 1st floor has an exhibit on plants and animals through the seasons, and the 2nd floor has insect specimens and climbing gear.",
+   "floor": "5th-floor observation deck",
+   "hours": "9:00–17:00 (last entry 16:30)",
+   "closed": "Tuesdays (the next day when Tuesday is a holiday); Dec 29 to Jan 3",
+   "station": "From Matsumoto Station or Matsumoto Bus Terminal, take the Alpico Kotsu Alps Koen line to the last stop, about 20 min (¥350 for adults), then walk about 5 min. There are only two buses there, at 10:00 and 14:00, and back at 10:25 and 14:25",
+   "cond": "Free admission since April 2025"
+  },
+  "ksfujimikotoku": {
+   "_of": "1512ff53",
+   "_zh": {
+    "name": "富士見孝德公園（富士見孝徳公園）",
+    "short": "富士見孝德公園",
+    "area": "下吉田",
+    "near": "富士急行線葭池溫泉前站走約 10 分",
+    "desc": "入選關東富士見百景的公園，攝影的人很喜歡。春天櫻花配積雪的富士山，初夏新綠，秋天紅葉和戴雪的富士山對比很美；有長椅可以坐著看。",
+    "floor": "公園",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "富士急行線葭池溫泉前站走約 10 分",
+    "cond": "收不收費官網沒寫；停車場 5 格免費"
+   },
+   "name": "Fujimi Kotoku Park (富士見孝徳公園)",
+   "short": "Fujimi Kotoku Park",
+   "area": "Shimoyoshida",
+   "near": "About 10 min walk from Yoshiike-Onsen-mae Station (Fujikyu Line)",
+   "desc": "A park chosen as one of the Kanto 100 Fuji views, and a favorite with photographers: cherry blossoms with snow-capped Mt. Fuji in spring, fresh green in early summer, and autumn leaves against snow-topped Fuji in autumn. There are benches to sit and look.",
+   "floor": "Park",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "About 10 min on foot from Yoshiike-Onsen-mae Station on the Fujikyu Line",
+   "cond": "The official site doesn't say whether it charges; free car park with 5 spaces"
+  },
+  "kstateishi": {
+   "_of": "ed66f30a",
+   "_zh": {
+    "name": "立石公園（諏訪 立石公園）",
+    "short": "立石公園",
+    "area": "上諏訪",
+    "near": "JR 上諏訪站走約 30 分",
+    "desc": "標高 934 公尺的山腰公園，往下是諏訪市區和諏訪湖，岡谷市、下諏訪町也一覽無遺，天氣好時看得到北阿爾卑斯。夕陽和夜景特別有名，入選信州日落點 100 選、新日本三大夜景・夜景百選。有可坐 300 人的展望露台和兼展望台的時鐘塔。",
+    "floor": "展望露台、時鐘塔展望台（標高 934 公尺）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "JR 中央本線上諏訪站走約 30 分；或搭 AI 隨選交通「チョイソコかりんちゃん」到「立石町」站走約 10 分；計程車約 15 分（諏訪市觀光案內所有立石公園計程車方案）。週末和平日 16:00 以後常塞車，開車上去可能要 1 小時以上",
+    "cond": "收不收費官網沒寫；停車場約 23 格，沒有大型巴士停車場",
+    "notes": {
+     "2026-11-21": "停車場封閉，改從諏訪湖イベント広場搭免費接駁車（10:00～18:30，單程約 20 分）",
+     "2026-11-22": "停車場封閉，改從諏訪湖イベント広場搭免費接駁車（10:00～18:30，單程約 20 分）"
+    }
+   },
+   "name": "Tateishi Park, Suwa (諏訪 立石公園)",
+   "short": "Tateishi Park",
+   "area": "Kami-Suwa",
+   "near": "About 30 min walk from JR Kami-Suwa Station",
+   "desc": "A hillside park at 934 m, looking down on Suwa city and Lake Suwa, with Okaya and Shimosuwa in view too, and the Northern Alps on clear days. It's especially known for sunsets and night views, and is listed among the 100 sunset spots of Shinshu and the New Three Major Night Views of Japan and Top 100 Night Views. There's a viewing terrace for 300 people and a clock tower that doubles as an observatory.",
+   "floor": "Viewing terrace and clock-tower observatory (934 m above sea level)",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "About 30 min on foot from Kami-Suwa Station on the JR Chuo Main Line; or take the on-demand AI transit service Choisoko Karin-chan (チョイソコかりんちゃん) to the Tateishi-machi (立石町) stop and walk about 10 min; about 15 min by taxi (the Suwa City tourist information center has a Tateishi Park taxi plan). Traffic is often heavy on weekends and after 16:00 on weekdays, and driving up can take an hour or more",
+   "cond": "The official site doesn't say whether it charges; the car park has about 23 spaces, with none for large buses",
+   "notes": {
+    "2026-11-21": "The car park is closed; take the free shuttle from Suwako Event Hiroba (諏訪湖イベント広場), 10:00–18:30, about 20 min each way",
+    "2026-11-22": "The car park is closed; take the free shuttle from Suwako Event Hiroba (諏訪湖イベント広場), 10:00–18:30, about 20 min each way"
+   }
+  }
+ },
+ "pages": {
+  "/koshin/observation-decks/": {
+   "_of": "6eb8c676",
+   "_zh": {
+    "lede": "山梨的富士五湖、甲府，加上長野的松本、諏訪、長野市與白馬，能上去看景的地方共 19 處：富士五湖 10 處（河口湖纜車、新倉山淺間公園、大石公園、富士山站頂樓、富士見孝德公園、雷達巨蛋館、富士山博物館、FUJIYAMA 塔、山中湖兩處）、甲府 3 處（昇仙峽纜車、甲府市役所 10 樓、甲府城天守台）、松本與諏訪 4 處（松本城、山與自然博物館、高島城、立石公園）、長野與白馬 2 處（善光寺山門、白馬岩岳）。湖邊與山上的公園官網常常只寫怎麼去，沒寫時間或收不收，表上照實寫。",
+    "picks": [
+     "<b>看富士山配五重塔</b>：新倉山淺間公園 24 小時開放、免費，富士急行線下吉田站走到忠靈塔約 25 分，398 段階梯要爬一下；冬天傍晚有點燈。",
+     "<b>河口湖</b>：纜車往返大人 1,200 円，山頂展望台看得到富士山和河口湖；湖北岸的大石公園搭周遊巴士約 30 分。",
+     "<b>不出站就能看</b>：富士山站 6 樓頂樓露台免費，8:30～19:45，富士急行線富士山站走 1 分。",
+     "<b>看城</b>：松本城大天守五樓，大人 1,300 円（電子票 1,200 円）；諏訪高島城最上層看得到諏訪湖。",
+     "<b>不想花錢</b>：新倉山淺間公園、富士山站頂樓、山與自然博物館寫明免費；甲府市役所 10 樓開到 21:30，官網沒寫收費。",
+     "<b>這陣子要注意</b>：白馬岩岳 11/16～12/17 冬季準備全部休業，12/18 起冬季營業（預定）；河口湖纜車 12/7～12/18 年度總檢停駛（預定）；諏訪高島城 12/26～12/31 休館，松本城 12/29～12/31 休。"
+    ],
+    "faq": [
+     [
+      "河口湖纜車多少錢？",
+      "往返大人（國中以上）1,200 円、小孩（小學生）600 円；單程大人 800 円、小孩 400 円（2026/11/1 起的價格）。未上小學的孩子每位大人可帶 1 位免費。另有加遊覽船的套票大人 1,700 円。富士急行線河口湖站走路或搭周遊巴士約 15 分；周遊巴士紅線在「遊覧船・ロープウェイ入口」下車走約 3 分。從湖畔站搭纜車約 3 分到山頂。"
+     ],
+     [
+      "新倉山淺間公園要錢嗎？幾點可以去？",
+      "公園 24 小時免費進入，展望台隨時可以看；附近停車場要收費。巴士不能開到公園停車場。富士急行線下吉田站走約 10 分到公園入口（新倉富士淺間神社），走到忠靈塔約 25 分。從神社爬 398 段「咲くや姫階段」，或走緩坡約 15～20 分到展望台。"
+     ],
+     [
+      "富士五湖一帶有免費的觀景台嗎？",
+      "寫明免費的有：新倉山淺間公園、富士山站頂樓。大石公園、山中湖的長池親水公園與 Panorama 台官網沒寫收費也沒寫免費。"
+     ],
+     [
+      "松本城天守多少錢？",
+      "含天守的收費區：大人 1,300 円（現場紙本當日券）、電子票（指定日期時段）1,200 円；小學生、國中生 400 円；未上學的孩子免費。另有加舊開智學校等設施的共通票（只有電子票）。8:30～17:00（最後入場 16:30），年末 12/29～12/31 休；1/1～1/3 是 10:00～15:30；其他日子無休。"
+     ],
+     [
+      "善光寺山門可以上去嗎？",
+      "可以。山門參拜券：一般 800 円、國高中生 300 円、小學生 100 円，未上學的孩子免費；小學生以下要有家長陪同才能登樓。含本堂內陣、山門、經藏、史料館的共通券一般 1,500 円。9:00～16:00，官網沒寫休日；12/31 開到 13:00；1/1～1/3 的時間官網沒寫。"
+     ]
+    ],
+    "related": [
+     [
+      "/japan-fuji-q/",
+      "🎢 富士急樂園門票",
+      "入園免費、FUJIYAMA 塔"
+     ],
+     [
+      "/tokyo/observation-decks/fuji-view/",
+      "🗻 東京看得到富士山的觀景台",
+      "官網寫明看得到的才收"
+     ],
+     [
+      "/shizuoka/observation-decks/",
+      "🗻 靜岡觀景台",
+      "從靜岡這一側看富士山"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   },
+   "title": "Fuji Five Lakes, Kofu, Matsumoto and Nagano Observation Decks: Hours and Prices for {n} Decks (Pick a Date)",
+   "h1": "Fuji Five Lakes, Kofu, Matsumoto and Nagano observation decks: opening hours and prices for all {n}",
+   "desc": "Observation decks and viewpoints around the Fuji Five Lakes, Kofu, Matsumoto, Suwa, Nagano and Hakuba: hours, prices and closing days for the Lake Kawaguchi ropeway, Arakurayama Sengen Park, Matsumoto Castle, Zenkoji's Sanmon gate and more. Pick any date in the next 90 days to see that day's hours.",
+   "intro": [
+    "{n} places in Yamanashi (the Fuji Five Lakes and Kofu) and Nagano (Matsumoto, Suwa, Nagano city and Hakuba) where you can go up for a view. Around the Fuji Five Lakes there are 10: the Kawaguchiko Ropeway, Arakurayama Sengen Park, Oishi Park, the Fujisan Station rooftop, Fujimi Kotoku Park, the Radar Dome Museum, the Fujisan Museum, FUJIYAMA Tower and two spots at Lake Yamanaka. Kofu has 3: the Shosenkyo Ropeway, the 10th floor of Kofu City Hall and the Kofu Castle keep foundation. Matsumoto and Suwa have 4: Matsumoto Castle, the Museum of Mountains and Nature, Takashima Castle and Tateishi Park. Nagano and Hakuba have 2: Zenkoji's Sanmon gate and Hakuba Iwatake. For lakeside and mountain parks, the official sites often say only how to get there, not the hours or whether they charge, and the table says so."
+   ],
+   "picks": [
+    "<b>Mt. Fuji with the five-story pagoda</b>: Arakurayama Sengen Park is open 24 hours and free; from Shimoyoshida Station (Fujikyu Line) it's about 25 min on foot to the Chureito pagoda, including a climb of 398 steps. It's lit up on winter evenings.",
+    "<b>Lake Kawaguchi</b>: the ropeway costs ¥1,200 round trip for adults, and the observation deck at the top looks over Mt. Fuji and Lake Kawaguchi; Oishi Park on the north shore is about 30 min by sightseeing bus.",
+    "<b>Without leaving the station</b>: the 6th-floor rooftop terrace at Fujisan Station is free, open 8:30–19:45, 1 min on foot from Fujisan Station (Fujikyu Line).",
+    "<b>Castles</b>: the 5th floor of Matsumoto Castle's main keep, ¥1,300 for adults (¥1,200 as an e-ticket); from the top floor of Takashima Castle in Suwa you can see Lake Suwa.",
+    {
+     "text": "<b>Spending nothing</b>: the official sites of {names_free} say they're free; Kofu City Hall's 10th floor is open until 21:30, and its official site doesn't say whether it charges.",
+     "alt": "<b>Spending nothing</b>: Kofu City Hall's 10th floor is open until 21:30, and its official site doesn't say whether it charges."
+    },
+    {
+     "dated": [
+      [
+       "2026-11-26",
+       "the Kawaguchiko Ropeway runs shorter hours on Nov 25 and Nov 26 for its monthly inspection, with the last ride up at 15:00"
+      ],
+      [
+       "2026-12-17",
+       "Hakuba Iwatake is completely closed Nov 16 to Dec 17 to prepare for winter, and the winter season starts Dec 18 (planned)"
+      ],
+      [
+       "2026-12-18",
+       "the Kawaguchiko Ropeway is suspended Dec 7 to Dec 18 for its annual inspection (planned)"
+      ],
+      [
+       "2026-12-31",
+       "Takashima Castle in Suwa is closed Dec 26 to Dec 31, and Matsumoto Castle Dec 29 to Dec 31"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": "; ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "How much is the Kawaguchiko Ropeway?",
+     "{field:kskawaguchirw:price_detail}. {field:kskawaguchirw:station}."
+    ],
+    [
+     "Does Arakurayama Sengen Park cost anything? What time can I go?",
+     "{field:ksarakurayama:cond}. {field:ksarakurayama:station}."
+    ],
+    [
+     "Are there free observation decks around the Fuji Five Lakes?",
+     "The ones whose official sites say they're free: Arakurayama Sengen Park and the Fujisan Station rooftop. For Oishi Park, and for Nagaike Shinsui Park and Panorama-dai at Lake Yamanaka, the official sites say neither that they charge nor that they're free."
+    ],
+    [
+     "How much is Matsumoto Castle's keep?",
+     "{field:ksmatsumotojo:price_detail}. Open {field:ksmatsumotojo:hours}. Closed {field:ksmatsumotojo:closed}."
+    ],
+    [
+     "Can you go up Zenkoji's Sanmon gate?",
+     "Yes. {field:kszenkojisanmon:price_detail}. Open {field:kszenkojisanmon:hours}. {field:kszenkojisanmon:closed}."
+    ]
+   ],
+   "related": [
+    [
+     "/japan-fuji-q/",
+     "🎢 Fuji-Q Highland tickets",
+     "Free entry, FUJIYAMA Tower"
+    ],
+    [
+     "/tokyo/observation-decks/fuji-view/",
+     "🗻 Tokyo observation decks with a view of Mt. Fuji",
+     "Only where the official site says you can see it"
+    ],
+    [
+     "/shizuoka/observation-decks/",
+     "🗻 Shizuoka observation decks",
+     "Mt. Fuji from the Shizuoka side"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Decks whose official sites say they're free"
+    ]
+   ]
+  }
+ }
+}

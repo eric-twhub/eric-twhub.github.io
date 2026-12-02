@@ -2029,9 +2029,19 @@ def topnav(cur=''):
             + link('/japan-ginzan-onsen/', '♨️ 銀山溫泉冬季怎麼預約')
             + link('/japan-ryuhyo-monogatari/', '🧊 流冰物語號怎麼訂')
             + link('/sapporo/snow-festival/', '❄️ 札幌雪祭 2027')
+            + link('/sapporo/otaru-snow-light-path/', '🕯️ 小樽雪燈之路 2027')
             + link('/japan-asahiyama-zoo/', '🐧 旭山動物園企鵝散步時間')
             + link('/nagoya/nabana-no-sato/', '🌸 名花之里燈海門票')
             + link('/japan-zao-juhyo/', '🌲 藏王樹冰點燈與雪怪車')
+            + link('/japan-tomamu-ice-village/', '🧊 TOMAMU 愛絲冰城（冰之村）')
+            + link('/japan-snow-monkey/', '🐒 地獄谷雪猴泡溫泉')
+            + link('/japan-drift-ice-icebreaker/', '🚢 流冰破冰船：網走 Aurora 號、紋別 Garinko 號')
+            + link('/japan-sounkyo-ice-fall-festival/', '🧊 層雲峽溫泉冰瀑祭')
+            + link('/japan-shikotsu-ice-festival/', '💎 支笏湖冰濤祭')
+            + link('/japan-hirosaki-yokote-snow-festival/', '🏮 弘前城雪燈籠祭、橫手雪屋')
+            + link('/japan-winter-illumination/', '✨ 1 月以後還看得到的冬季點燈')
+            + link('/japan-new-year-hours/', '🎍 跨年 12/31～1/3 店家電車營業時間')
+            + link('/japan-snow-day-trip/', '⛄ 當天來回去哪裡看雪')
             + link('/miyazaki/takachiho-gorge/', '🚣 高千穗峽划船怎麼預約')
             + link('/ishigaki/ferry/', '⛴️ 石垣島離島船票怎麼買')
             + link('/japan-tsurunoyu/', '♨️ 鶴之湯訂房與交通')
@@ -2042,6 +2052,31 @@ def topnav(cur=''):
             + '<hr><b>訂房與交通</b>'
             + link('/hotel-price-check/', '🏨 訂房比價')
             + link('/japan-airport-last-train/', '🚉 機場末班車')
+            + link('/tokyo/narita-airport-to-city/', '🚆 成田機場到市區怎麼選')
+            + link('/tokyo/haneda-airport-to-city/', '🚆 羽田機場到市區怎麼選')
+            + link('/osaka/kansai-airport-to-city/', '🚆 關西機場到大阪、京都怎麼選')
+            + link('/sapporo/new-chitose-airport-to-city/', '🚆 新千歲機場到札幌怎麼選')
+            + link('/nagoya/chubu-airport-to-city/', '🚆 中部機場到名古屋怎麼選')
+            + link('/fukuoka/fukuoka-airport-to-city/', '🚆 福岡機場到博多、天神怎麼選')
+            + link('/okinawa/naha-airport-to-city/', '🚝 那霸機場到市區怎麼選')
+            + link('/sendai/sendai-airport-to-city/', '🚆 仙台機場到仙台站怎麼選')
+            + link('/hiroshima/hiroshima-airport-to-city/', '🚌 廣島機場到廣島站怎麼選')
+            + link('/hakodate/hakodate-airport-to-city/', '🚌 函館機場到函館站怎麼選')
+            + link('/kagoshima/kagoshima-airport-to-city/', '🚌 鹿兒島機場到市區怎麼選')
+            + link('/osaka/osaka-to-kyoto/', '🚃 大阪到京都怎麼去')
+            + link('/osaka/kyoto-osaka-to-nara/', '🦌 京都、大阪到奈良怎麼去')
+            + link('/tokyo/tokyo-to-kawaguchiko/', '🗻 東京到河口湖怎麼去')
+            + link('/tokyo/tokyo-to-nikko/', '⛩️ 東京到日光怎麼去')
+            + link('/tokyo/tokyo-to-karuizawa/', '🌲 東京到輕井澤怎麼去')
+            + link('/tokyo/tokyo-to-kamakura/', '🌊 東京到鎌倉、江之島怎麼去')
+            + link('/sapporo/sapporo-to-asahikawa/', '🐧 札幌到旭川、旭山動物園怎麼去')
+            + link('/fukuoka/fukuoka-to-dazaifu/', '⛩️ 福岡到太宰府怎麼去')
+            + link('/fukuoka/fukuoka-to-yufuin/', '♨️ 福岡到由布院怎麼去')
+            + link('/nagoya/nagoya-to-takayama/', '🏔️ 名古屋到高山怎麼去')
+            + link('/sapporo/sapporo-to-otaru/', '🚃 札幌到小樽怎麼去')
+            + link('/hiroshima/hiroshima-to-miyajima/', '⛩️ 廣島到宮島怎麼去')
+            + link('/osaka/osaka-to-kobe/', '🚆 大阪到神戶怎麼去')
+            + link('/kyoto/kyoto-to-arashiyama/', '🎋 京都到嵐山怎麼去')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2179,6 +2214,21 @@ _AD_KIND = {
 _AD_MAP = [
     ('japan-driving', 'car'), ('japan-rentacar', 'car'),
     ('japan-airport-last-train', 'transfer'),
+    ('tokyo/narita-airport-to-city', 'transfer'), ('tokyo/haneda-airport-to-city', 'transfer'),
+    ('osaka/kansai-airport-to-city', 'transfer'),
+    ('sapporo/new-chitose-airport-to-city', 'transfer'), ('nagoya/chubu-airport-to-city', 'transfer'),
+    ('sendai/sendai-airport-to-city', 'transfer'), ('hiroshima/hiroshima-airport-to-city', 'transfer'),
+    ('hakodate/hakodate-airport-to-city', 'transfer'), ('kagoshima/kagoshima-airport-to-city', 'transfer'),
+    ('fukuoka/fukuoka-airport-to-city', 'transfer'), ('okinawa/naha-airport-to-city', 'transfer'),
+    ('osaka/osaka-to-kyoto', 'activity2'), ('osaka/kyoto-osaka-to-nara', 'activity2'),
+    ('tokyo/tokyo-to-kawaguchiko', 'activity2'), ('tokyo/tokyo-to-nikko', 'activity2'),
+    ('tokyo/tokyo-to-karuizawa', 'activity2'), ('tokyo/tokyo-to-kamakura', 'activity2'),
+    ('sapporo/sapporo-to-asahikawa', 'activity2'), ('fukuoka/fukuoka-to-dazaifu', 'activity2'),
+    ('fukuoka/fukuoka-to-yufuin', 'activity2'), ('nagoya/nagoya-to-takayama', 'activity2'),
+    ('sapporo/sapporo-to-otaru', 'activity2'), ('hiroshima/hiroshima-to-miyajima', 'activity2'),
+    ('osaka/osaka-to-kobe', 'activity2'), ('kyoto/kyoto-to-arashiyama', 'activity2'),
+    ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
+    ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
     ('japan-pokemon-cafe', 'esim'),
     ('japan-fujiko-museum', 'esim'),
@@ -2215,10 +2265,13 @@ _AD_MAP = [
     ('japan-airline-card', 'transport'),
     ('japan-autumn-leaves', 'activity2'),
     ('kyoto/autumn-leaves', 'esim'),
-    ('sapporo/snow-festival', 'esim'),
+    ('sapporo/snow-festival', 'esim'), ('sapporo/otaru-snow-light-path', 'activity2'),
     ('japan-asahiyama-zoo', 'esim'),
     ('nagoya/nabana-no-sato', 'activity2'),
     ('japan-zao-juhyo', 'esim'),
+    ('japan-tomamu-ice-village', 'activity2'), ('japan-snow-monkey', 'activity2'),
+    ('japan-drift-ice-icebreaker', 'activity2'), ('japan-sounkyo-ice-fall-festival', 'activity2'),
+    ('japan-shikotsu-ice-festival', 'activity2'), ('japan-hirosaki-yokote-snow-festival', 'activity2'),
     ('miyazaki/takachiho-gorge', 'car'),
     ('ishigaki/ferry', 'car'),
     ('japan-tsurunoyu', 'transport'),
@@ -2607,18 +2660,24 @@ if os.path.exists('splash.json') and json.load(open('splash.json', encoding='utf
 
 # 其他英文頁：en_pages/*.py 一個主題一個檔，在站內搜尋之前用 exec 跑（共用 gen.py 的全域變數）。
 # 檔頭用註解登記：# page: /中文網址/ | 總覽頁上的英文短名 | 分類
+# 沒有中文版、只有英文的頁：# page-en: /en/英文網址/ | 英文短名 | 分類（不進 EN_PAGES，所以不會補 hreflang 與切換鈕）
 # 中文頁要在寫檔前就知道有沒有英文版（hreflang 與切換鈕在 write() 補），所以這裡先只讀檔頭。
 EN_MODS = []
 EN_HUB = []   # (分類, 英文網址, 短名)
 for _f in sorted(glob.glob('en_pages/*.py')):
-    _hdr = [l[len('# page:'):].strip() for l in open(_f, encoding='utf-8') if l.startswith('# page:')]
-    if not _hdr:
+    _lines = open(_f, encoding='utf-8').read().splitlines()
+    _hdr = [l[len('# page:'):].strip() for l in _lines if l.startswith('# page:')]
+    _hdr_en = [l[len('# page-en:'):].strip() for l in _lines if l.startswith('# page-en:')]
+    if not (_hdr or _hdr_en):
         continue
     EN_MODS.append(_f)
     for _h in _hdr:
         _zu, _lab, _grp = [x.strip() for x in _h.split('|')]
         EN_PAGES[_zu] = '/en' + _zu
         EN_HUB.append((_grp, '/en' + _zu, _lab))
+    for _h in _hdr_en:
+        _eu, _lab, _grp = [x.strip() for x in _h.split('|')]
+        EN_HUB.append((_grp, _eu, _lab))
 
 def en_alt(zh_url):
     """中英兩版互加的 hreflang；x-default 指中文版"""
@@ -3489,8 +3548,21 @@ _STK_PREFIX = sorted({
     '/nagasaki/huis-ten-bosch/': 'st/windmill', '/okinawa/churaumi/': 'st/whaleshark', '/osaka/kaiyukan/': 'st/whaleshark',
     '/japan-asahiyama-zoo/': 'st/penguin', '/japan-shirakawago-lightup/': 'st/gassho',
     '/japan-ginzan-onsen/': 'st/ginzan', '/japan-tsurunoyu/': 'st/rotenburo',
-    '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman',
-    '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
+    '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/japan-drift-ice-icebreaker/': 'st/icebreaker', '/japan-sounkyo-ice-fall-festival/': 'st/snowman', '/japan-shikotsu-ice-festival/': 'st/snowman', '/japan-hirosaki-yokote-snow-festival/': 'st/lights', '/sapporo/snow-festival/': 'st/snowman', '/sapporo/otaru-snow-light-path/': 'st/snowman',
+    '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
+    '/japan-new-year-hours/': 'st/calendar',
+    '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
+    '/sapporo/new-chitose-airport-to-city/': 'st/luggage', '/nagoya/chubu-airport-to-city/': 'st/luggage',
+    '/sendai/sendai-airport-to-city/': 'st/luggage', '/hiroshima/hiroshima-airport-to-city/': 'st/luggage',
+    '/hakodate/hakodate-airport-to-city/': 'st/luggage', '/kagoshima/kagoshima-airport-to-city/': 'st/luggage',
+    '/fukuoka/fukuoka-airport-to-city/': 'st/luggage', '/okinawa/naha-airport-to-city/': 'st/luggage',
+    '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
+    '/tokyo/tokyo-to-karuizawa/': 'st/shinkansen', '/tokyo/tokyo-to-kamakura/': 'st/shinkansen',
+    '/sapporo/sapporo-to-asahikawa/': 'st/shinkansen', '/fukuoka/fukuoka-to-dazaifu/': 'st/shinkansen',
+    '/fukuoka/fukuoka-to-yufuin/': 'st/shinkansen', '/nagoya/nagoya-to-takayama/': 'st/shinkansen',
+    '/sapporo/sapporo-to-otaru/': 'st/shinkansen', '/hiroshima/hiroshima-to-miyajima/': 'st/shinkansen',
+    '/osaka/osaka-to-kobe/': 'st/shinkansen', '/kyoto/kyoto-to-arashiyama/': 'st/shinkansen',
+    '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
     '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk',
@@ -3613,7 +3685,7 @@ def _spots(path, content):
                    + f'<div class="gal">{figs}</div>')
             m = _h2_at(content, b['before'])
             content = content[:m.start()] + sec + content[m.start():]
-        if 'remind' in b:
+        if 'remind' in b and any(live(it, 3) for it in b['remind']):  # 全部過期就整塊跳過（對應的 h2 可能已經不存在）
             cards = ''.join(f'<div class="rem">{img(it[0], 120, 120)}<div><b>{html.escape(it[1])}</b>'
                             f'<p>{html.escape(it[2])}</p></div></div>' for it in b['remind'] if live(it, 3))
             m = _h2_at(content, b['end_of'])
@@ -7751,7 +7823,7 @@ if os.path.exists('lasttrain.json'):
         f'查證於 {LT["checked"]}</div>'
         f'<div class="tans">會害到你的不是末班車，是<b>末班車只開到中途站</b></div>'
         f'<div class="tsub">成田的 Access 特急末班 23:11，聽起來很晚，'
-        f'但那班只開到京成高砂，還在千葉縣。最後一班真正進得了市區的是 23:03 的 Skyliner，'
+        f'但那班只開到京成高砂（東京都葛飾區的轉乘站），離上野還有一段。最後一班真正進得了市區的是 23:03 的 Skyliner，'
         f'要 2,470 円。羽田京急的全線末班 00:13 也一樣，只到京急蒲田。</div>'
         f'<div class="tbuf">另一個反直覺的地方是：<b>加價的快車不一定划算</b>。'
         f'成田土休日晚上 20:38 之後就沒有不加價又直達市區的班次；關西剛好相反，'
@@ -14797,7 +14869,7 @@ if INS:
     pages.append(('/japan-travel-insurance/', 0.7))
 
 # ---------- 去日本的新制度 ----------
-# 做成計算機而不是條文整理：住宿稅四個城市四套算法，
+# 做成計算機而不是條文整理：住宿稅四個城市各一套算法，
 # 同一個房價在不同城市差好幾倍，用表格講不清楚，輸入數字才看得出來。
 if os.path.exists('japan-rules.json'):
     JR = json.load(open('japan-rules.json', encoding='utf-8'))
@@ -14807,8 +14879,75 @@ if os.path.exists('japan-rules.json'):
     _qr = JR.get('quarantine') or {}
     _jr_rate = JPY          # 站上其他頁一律用這個匯率，這裡不要另外算一套
 
+    # 狀態與時態一律依建置當天（日本日期）從 json 的日期算，不寫死「尚未實施」：
+    # 有 from 且在未來＝已公告；已過＝已實施；同 key 開頭的下一套制度（tokyo → tokyo2027）
+    # 上路後舊制不列。英文版 en_pages/japan-travel-rules.py 用同一套規則。
+    _jr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+    def _jr_day(x):
+        return datetime.date.fromisoformat(x) if isinstance(x, str) else x
+
+    def _jr_md(x):
+        x = _jr_day(x)
+        return f'{x.year}/{x.month}/{x.day}'
+
+    _JR_NUM = dict(enumerate('零一二三四五六七八九十', 0))
+
+    def _jr_n(n):
+        return _JR_NUM.get(n, str(n))
+
+    def _jr_next(c):
+        return next((x for x in _lt['cities'] if x['key'] != c['key']
+                     and x['key'].startswith(c['key']) and x.get('from')), None)
+
+    def _jr_prev(c):
+        return next((x for x in _lt['cities'] if x['key'] != c['key']
+                     and c['key'].startswith(x['key'])), None)
+
+    _jr_cities = []         # 今天還要列的制度，各自帶 disp（顯示名）與 st（狀態）
+    for _c in _lt['cities']:
+        _nx = _jr_next(_c)
+        if _nx and _jr_today >= _jr_day(_nx['from']):
+            continue
+        _c = dict(_c)
+        if _c.get('from') and _jr_today < _jr_day(_c['from']):
+            _c['disp'] = f'{_c["name"]}（{_jr_md(_c["from"])} 起）'
+            _c['st'] = f'已公告，{_jr_md(_c["from"])} 起實施'
+        elif _c.get('from'):
+            _c['disp'] = _c['name']
+            _c['st'] = f'已實施（{_jr_md(_c["from"])} 起）'
+        elif _nx:
+            _until = _jr_md(_jr_day(_nx['from']) - datetime.timedelta(days=1))
+            _c['disp'] = f'{_c["name"]}（現行，到 {_until}）'
+            _c['st'] = f'現行制度，到 {_until}'
+        else:
+            _c['disp'] = _c['name']
+            _c['st'] = '現行制度'
+        _jr_cities.append(_c)
+    _jr_areas = list(dict.fromkeys(c['name'] for c in _jr_cities))
+    _jr_short = '、'.join(a[:-1] if a[-1] in '都府縣市' else a for a in _jr_areas)
+    _jr_pending = [c for c in _jr_cities if c.get('from') and _jr_today < _jr_day(c['from'])]
+    _jr_pending_txt = '、'.join(
+        f'{c["name"]}{"的新制" if _jr_prev(c) else ""}（{_jr_md(c["from"])} 起）'
+        for c in sorted(_jr_pending, key=lambda c: c['from']))
+    _jr_by = {c['key']: c for c in _lt['cities']}
+    _jr_t27 = _jr_by.get('tokyo2027')
+    _jr_t27_on = bool(_jr_t27) and _jr_today >= _jr_day(_jr_t27['from'])
+    _jr_osa, _jr_kyo = _jr_by.get('osaka'), _jr_by.get('kyoto')
+    _jr_two_tokyo = sum(1 for c in _jr_cities if c['key'].startswith('tokyo')) > 1
+
+    # 出境稅：漲幅的台幣用全站匯率當場算
+    _jr_dt_on = _jr_today >= _jr_day(_dt['from'])
+    _jr_up = int(_dt['new']) - int(_dt['old'])
+    _jr_up_twd = int(round(_jr_up * _jr_rate / 10) * 10)
+
+    def _jr_fill(t):
+        return (t.replace('{up}', f'¥{_jr_up:,}')
+                 .replace('{up_twd}', f'NT${_jr_up_twd:,}')
+                 .replace('{up_twd4}', f'NT${_jr_up_twd * 4:,}'))
+
     _dt_pts = ''.join(
-        f'<div class="pp"><b>{html.escape(p["t"])}</b><p>{html.escape(p["d"])}</p></div>'
+        f'<div class="pp"><b>{html.escape(p["t"])}</b><p>{html.escape(_jr_fill(p["d"]))}</p></div>'
         for p in _dt['points'])
 
     def _jr_city_row(c):
@@ -14820,8 +14959,8 @@ if os.path.exists('japan-rules.json'):
             r = '定額分級'
         ex = ('無門檻，再便宜都收' if not c.get('exempt_below')
               else f'未達 ¥{c["exempt_below"]:,} 免稅')
-        st = c['status'] + (f'（{c["from"]} 起）' if c.get('from') else '')
-        return (f'<tr><td class="nm"><b>{html.escape(c["name"])}</b><br>'
+        st = c['st']
+        return (f'<tr><td class="nm"><b>{html.escape(c["disp"])}</b><br>'
                 f'<small>{html.escape(st)}</small></td>'
                 f'<td class="nm">{html.escape(r)}</td>'
                 f'<td class="nm">{html.escape(ex)}</td>'
@@ -14829,14 +14968,14 @@ if os.path.exists('japan-rules.json'):
 
     _jr_tbl = ('<div class="tw"><table><tr><th>地區</th><th>稅率</th>'
                '<th>免稅門檻</th><th>適用設施</th></tr>'
-               + ''.join(_jr_city_row(c) for c in _lt['cities']) + '</table></div>')
+               + ''.join(_jr_city_row(c) for c in _jr_cities) + '</table></div>')
 
     _jr_notes = ''.join(
-        f'<details class="faq"><summary>{html.escape(c["name"])}</summary><div>'
+        f'<details class="faq"><summary>{html.escape(c["disp"])}</summary><div>'
         f'{html.escape(c["note"])}　'
         f'<a href="{c["src"]}" target="_blank" rel="nofollow noopener">'
         f'{html.escape(c["src_name"])} →</a></div></details>'
-        for c in _lt['cities'])
+        for c in _jr_cities)
 
     _pb_rows = ''.join(
         f'<tr><td class="nm"><b>{r["n"]}. {html.escape(r["t"])}</b>'
@@ -14879,7 +15018,7 @@ if os.path.exists('japan-rules.json'):
                 f'<td class="{cls}"><b>{mark}</b></td>'
                 f'<td><small>{html.escape(note)}</small></td></tr>')
 
-    _qr_items = (('<div class="tw"><table><tr><th>伴手禮</th><th>帶得了嗎</th>'
+    _qr_items = (('<div class="tw"><table><tr><th>伴手禮</th><th>帶進日本</th>'
                   '<th>依據</th></tr>'
                   + ''.join(_qr_item(r) for r in _qr['tw_items']) + '</table></div>')
                  if _qr else '')
@@ -14924,7 +15063,11 @@ if os.path.exists('japan-rules.json'):
  run();
 })();
 """
-    _JRJS = ('<script>var JRC=' + json.dumps(_lt['cities'], ensure_ascii=False)
+    _JRJS = ('<script>var JRC=' + json.dumps(
+                 [{'name': c['disp'], 'mode': c['mode'], 'rate': c.get('rate'), 'cap': c.get('cap'),
+                   'base_floor': c.get('base_floor'), 'base_cap': c.get('base_cap'),
+                   'exempt_below': c.get('exempt_below'), 'tiers': c.get('tiers')}
+                  for c in _jr_cities], ensure_ascii=False)
              + ';var JRATE=' + str(round(_jr_rate, 6)) + ';'
              + _JR_FN + '</script>')
 
@@ -14943,10 +15086,16 @@ if os.path.exists('japan-rules.json'):
       '每人每晚，而且用的是「純住宿費」，不含餐費與消費稅。所以含早餐的方案要先把早餐價格扣掉再看級距。'
       '沖繩另外規定課稅基礎要把千位以下捨去，例如純住宿 8,500 日圓先算成 8,000 再乘 2%。'),
      ('住青年旅館也要繳住宿稅嗎？',
-      '要看地區與時點。東京現行制度只對旅館與飯店課稅，簡易宿所與民泊不課；'
-      '但 2027 年 4 月 1 日起會把簡易宿所與民泊納入，同時免稅門檻提高到未達 13,000 日圓，'
-      '所以一晚幾千日圓的床位實際上仍然免稅。大阪的免稅門檻是未達 5,000 日圓，'
-      '京都則完全沒有門檻，再便宜都要收 200 日圓起。'),
+      '要看地區與時點。'
+      + ((f'東京現行制度只對旅館與飯店課稅，簡易宿所與民泊不課；'
+          f'但 {_jr_md(_jr_t27["from"])} 起會把簡易宿所與民泊納入，同時免稅門檻提高到未達 '
+          f'{_jr_t27["exempt_below"]:,} 日圓，所以一晚幾千日圓的床位實際上仍然免稅。')
+         if _jr_t27 and not _jr_t27_on else
+         (f'東京從 {_jr_md(_jr_t27["from"])} 起把簡易宿所與民泊也納入課稅，但未達 '
+          f'{_jr_t27["exempt_below"]:,} 日圓免稅，所以一晚幾千日圓的床位實際上仍然免稅。')
+         if _jr_t27 else '')
+      + (f'大阪的免稅門檻是未達 {_jr_osa["exempt_below"]:,} 日圓，' if _jr_osa else '')
+      + (f'京都則完全沒有門檻，再便宜都要收 {_jr_kyo["tiers"][0][2]:,} 日圓起。' if _jr_kyo else '')),
      ('行動電源真的不能在飛機上充電嗎？',
       '2026 年 4 月 24 日起不行，而且兩個方向都禁止：不能對行動電源充電，也不能用行動電源對其他裝置充電。'
       '要充手機請用機上的電源。這條在官方文件裡標示為可能依航空法處罰的項目之一。'),
@@ -14987,12 +15136,12 @@ if os.path.exists('japan-rules.json'):
     _RL_CARD = [
      ('01', '四條新制，都會動到你的錢包', '出境稅、住宿稅、電源、檢疫'),
      ('02', '出境稅 ¥1,000 → ¥3,000', '看的是發券日不是出發日'),
-     ('03', '住宿稅怎麼算', '四個地區五套算法'),
+     ('03', '住宿稅怎麼算', f'{_jr_n(len(_jr_areas))}個地區{_jr_n(len(_jr_cities))}套算法'),
      ('04', '住宿稅實算', '同樣房價各地差很多'),
      ('05', '行動電源的七條新規', '哪幾條違反有罰則'),
-     ('06', '肉製品：流傳的數字是錯的', '100 萬是六年前的舊數字'),
+     ('06', '肉製品：流傳的數字是錯的', '100 萬是 2020 年修法前的數字'),
      ('07', '這些帶不帶得了', '肉鬆、肉乾、泡麵肉包'),
-     ('08', '還沒查的三件', '這頁的範圍'),
+     ('08', f'還沒查的 {len(JR["unverified"])} 件', '這頁的範圍'),
     ]
     _rl_cards = (
       '<h2>整理成圖片</h2>'
@@ -15029,14 +15178,18 @@ if os.path.exists('japan-rules.json'):
       + f'<p class="lede">{html.escape(JR["_起因"])}</p>'
       + '<div class="today">'
         f'<div class="tday">官方文件原文，查證於 {JR["checked"]}</div>'
-        '<div class="tans">出境稅<b>已經</b>是 ¥3,000</div>'
-        '<div class="tsub">2026 年 7 月 1 日起實施，不是研議中。'
-        '¥2,000 的漲幅換算約 NT$400 一個人，一家四口一千六，'
+      + ((f'<div class="tans">出境稅<b>已經</b>是 ¥{_dt["new"]:,}</div>'
+          f'<div class="tsub">{_jr_md(_dt["from"])} 起實施，不是研議中。')
+         if _jr_dt_on else
+         (f'<div class="tans">出境稅 {_jr_md(_dt["from"])} 起漲到 ¥{_dt["new"]:,}</div>'
+          f'<div class="tsub">已經公告，不是研議中。'))
+      + f'¥{_jr_up:,} 的漲幅換算約 NT${_jr_up_twd:,} 一個人，一家四口約 NT${_jr_up_twd * 4:,}，'
         '剛好是很多人覺得「怎麼比印象中貴」的那個差額。'
         '不過它由航空公司加在票價裡代收，本站的含稅票價早就包含了。</div>'
         '<div class="tbuf">真正要自己準備錢的是<b>住宿稅</b>。'
-        '東京、大阪、京都、沖繩四個地方四套算法，門檻與級距都不一樣，'
-        '而且東京與沖繩的新制還沒上路。下面輸入房價直接比。</div></div>'
+      + f'{_jr_short}{_jr_n(len(_jr_areas))}個地方{_jr_n(len(_jr_cities))}套算法，門檻與級距都不一樣'
+      + (f'，而且{_jr_pending_txt}還沒上路' if _jr_pending else '')
+      + '。下面輸入房價直接比。</div></div>'
       + '<h2>住宿稅：輸入你的房價</h2>'
       + '<p class="lede">填「每人每晚的純住宿費」，也就是扣掉早餐與消費稅之後的金額。'
         '稅是按人按晚算的，不是按房間。</p>'
@@ -15049,9 +15202,9 @@ if os.path.exists('japan-rules.json'):
       + f'<p class="disc">台幣以中間匯率 {_jr_rate} 換算，不含刷卡手續費。'
         '住宿稅多數情況在現場收，但訂房網站已代收時不必重複付，'
         '要看你訂房明細有沒有列出來。</p>'
-      + '<h2>四個地區、五套算法</h2>'
-      + '<p class="lede">東京同時列了現行與 2027 新制，因為那是同一個地方的兩套算法，'
-        '你出發的時間決定適用哪一套。</p>' + _jr_tbl
+      + f'<h2>{_jr_n(len(_jr_areas))}個地區、{_jr_n(len(_jr_cities))}套算法</h2>'
+      + (f'<p class="lede">東京同時列了現行與 {_jr_day(_jr_t27["from"]).year} 新制，因為那是同一個地方的兩套算法，'
+         '你住宿的日期決定適用哪一套。</p>' if _jr_two_tokyo and _jr_t27 else '') + _jr_tbl
       + '<h2>各地的細節與出處</h2>' + _jr_notes
       + _rl_cards
       + '<h2>出境稅：看的是發券日，不是出發日</h2>'
@@ -15066,7 +15219,8 @@ if os.path.exists('japan-rules.json'):
          if _dt.get('src2') else '')
       + f'<h2>行動電源：{_pb["from"]} 起的新規</h2>'
       + f'<p class="lede">{html.escape(_pb["_背景"])}'
-        f'官方給旅客的七點說明如下，其中五點違反時可能依航空法處罰。</p>'
+        f'官方給旅客的{_jr_n(len(_pb["rules"]))}點說明如下，其中'
+        f'{_jr_n(sum(1 for r in _pb["rules"] if r["penalty"]))}點違反時可能依航空法處罰。</p>'
       + '<div class="tw narrow"><table><tr><th>規定</th><th>性質</th></tr>'
       + _pb_rows + '</table></div>'
       + f'<p class="disc">{html.escape(_pb["penalty_note"])}　'
@@ -15091,8 +15245,13 @@ if os.path.exists('japan-rules.json'):
           + f'<p class="disc">{html.escape(_qi["asf"])}　'
             f'<a href="{_qi["src"]}" target="_blank" rel="nofollow noopener">'
             f'{html.escape(_qi["src_name"])} →</a></p>'
-          + '<h3>常見伴手禮對照</h3>' + _qr_items
-          + f'<p class="disc">{html.escape(_qo["exempt_note"])}</p>'
+          + '<h3>常見伴手禮對照</h3>'
+          + '<p class="lede">第二欄是帶進日本的結論；說明裡寫「回台灣」的，是從日本帶回台灣那一側。</p>'
+          + _qr_items
+          + f'<p class="disc">{html.escape(_qo["exempt_note"])}'
+          + (f'　<a href="{_qo["exempt_src"]}" target="_blank" rel="nofollow noopener">'
+             f'{html.escape(_qo["exempt_src_name"])} →</a>' if _qo.get('exempt_src') else '')
+          + '</p>'
           + f'<p class="disc">乳製品：{html.escape(_qo["dairy"])}　'
             f'<a href="{_qo["dairy_src"]}" target="_blank" rel="nofollow noopener">'
             f'{html.escape(_qo["dairy_src_name"])} →</a></p>')
@@ -32169,6 +32328,3255 @@ for _xk, _xr in XNY['regions'].items():
             _xny_page(_xk, _xr, _xkind)
 
 
+# ---------- 冬季點燈（1 月以後還在辦的）與當天來回看雪 ----------
+# 資料在 winter.json（2026-12-02 查，每一筆引主辦或場地官網）。點燈頁只收 2027-01-05 以後還在辦的；
+# 12 月就結束的聖誕燈飾歸各地聖誕跨年頁（xmas-ny.json 有的時候才連過去）。結束日過了的項目建置時自動拿掉。
+if os.path.exists('winter.json'):
+    WIN = json.load(open('winter.json', encoding='utf-8'))
+    _wn_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _wn_iso = _wn_today.isoformat()
+
+    def _wn_md(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}'
+
+    def _wn_ymd(iso):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.year}/{d.month}/{d.day}'
+
+    def _wn_rng(a, b):
+        if not a and not b:
+            return ''
+        if a and b and a[:4] == b[:4]:
+            return f'{_wn_ymd(a)}～{_wn_md(b)}'
+        return f'{_wn_ymd(a) if a else "？"}～{_wn_ymd(b) if b else "官網沒寫"}'
+
+    _WN_REG = [('hokkaido', '北海道'), ('tohoku', '東北'), ('kanto', '東京與關東'), ('chubu', '中部（名古屋、靜岡、岐阜）'),
+               ('kansai', '關西'), ('kyushu', '九州')]
+    _wn_lights = [x for x in WIN['lights'] if x['to'] >= _wn_iso]
+    _wn_lights.sort(key=lambda x: (x['from'], x['to']))
+    _wn_n = len(_wn_lights)
+    _wn_now = [x for x in _wn_lights if x['from'] <= _wn_iso]
+    _wn_late = sorted(_wn_lights, key=lambda x: x['to'])[-3:][::-1]
+
+    def _wn_lk(x):
+        out = f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+        if x.get('page'):
+            out += f'<a href="{U(x["page"])}">站上整理</a>'
+        return f'<p class="lk">{out}</p>'
+
+    # 只在指定日點燈的：日期清單用站上既有的資料（藏王 zao.json、白川鄉 shirakawago.json），不另抄一份
+    _wn_days = {}
+    if os.path.exists('zao.json'):
+        _wn_days['/japan-zao-juhyo/'] = json.load(open('zao.json', encoding='utf-8'))['lightup']['dates']
+    if os.path.exists('shirakawago.json'):
+        _wn_days['/japan-shirakawago-lightup/'] = json.load(open('shirakawago.json', encoding='utf-8'))['dates']
+
+    def _wn_card(x):
+        _dd = _wn_days.get(x.get('page') or '')
+        _attr = (f' data-d="{",".join(_dd)}"' if _dd else '') + (f' data-w="{",".join(map(str, x["wd"]))}"' if x.get('wd') else '')
+        rows = [('期間', _wn_rng(x['from'], x['to']))]
+        if x.get('time'):
+            rows.append(('點燈', html.escape(x['time'])))
+        if x.get('closed'):
+            rows.append(('休息', html.escape(x['closed'])))
+        rows.append(('費用', html.escape(x['fee']) if x.get('fee') else '官網沒寫要收費'))
+        if x.get('access'):
+            rows.append(('交通', html.escape(x['access'])))
+        return (f'<div class="memo wnc" data-f="{x["from"]}" data-t="{x["to"]}"{_attr}>'
+                f'<b class="mt">{html.escape(x["name"])} <span class="wnon" hidden>這天有亮</span></b>'
+                f'<p class="wnjp">{html.escape(x["jp"])}・{html.escape(x["city"])}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows) + '</dl>'
+                + (f'<p class="wnn">{html.escape(x["note"])}</p>' if x.get('note') else '')
+                + _wn_lk(x) + '</div>')
+
+    _wn_secs = ''
+    for _k, _lab in _WN_REG:
+        _xs = [x for x in _wn_lights if x['region'] == _k]
+        if _xs:
+            _wn_secs += f'<h2 id="r-{_k}">{_lab}（{len(_xs)} 處）</h2><div class="memos">' + ''.join(_wn_card(x) for x in _xs) + '</div>'
+
+    _wn_pend = [p for p in WIN['pending'] if 'スキー' not in p['jp']]
+    _wn_pend_h = ''.join(
+        f'<li><b>{html.escape(p["name"])}</b>（{html.escape(p["jp"])}，{html.escape(p["city"])}）：{html.escape(p["why"])}'
+        + (f'去年是 {_wn_rng(p["last_year"].get("from"), p["last_year"].get("to"))}（{html.escape(p["last_year"].get("edition", ""))}），'
+           '今年的日期以官網公布為準。' if p.get('last_year') and p['last_year'].get('from') else '')
+        + f' <a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for p in _wn_pend)
+
+    # 12 月就結束的聖誕燈飾：連到各地聖誕跨年頁（那幾頁有在建置才連），否則連既有的聖誕頁
+    _wn_xm = []
+    if os.path.exists('xmas-ny.json'):
+        _wn_xm = [(u, n) for u, n in (('/tokyo/christmas/', '東京'), ('/yokohama/christmas/', '橫濱'), ('/osaka/christmas/', '大阪'),
+                                       ('/kyoto/christmas/', '京都'), ('/kobe/christmas/', '神戶'), ('/nagoya/christmas/', '名古屋'),
+                                       ('/hokkaido/christmas/', '北海道'), ('/fukuoka/christmas/', '福岡'),
+                                       ('/okinawa/christmas/', '沖繩'))]
+    _wn_xm_h = ('、'.join(f'<a href="{U(u)}">{n}</a>' for u, n in _wn_xm) if _wn_xm else
+                f'<a href="{U("/japan-seasonal-event/")}">日本聖誕節活動</a>、<a href="{U("/tokyo/christmas-market/")}">東京聖誕市集</a>')
+
+    # 選日期：每張卡有 data-f／data-t，選了日期就標出「這天有亮」並算數量
+    _wn_max = max(x['to'] for x in _wn_lights) if _wn_lights else _wn_iso
+    _wn_pk = ('<div class="tdpk" id="wnpk" hidden><b>你哪天在日本？</b>'
+              '<label class="tdmore">選日期<input type="date" id="wndt"></label>'
+              '<p class="disc" id="wnsum"></p>'
+              '<p class="disc">白川鄉、藏王照官網公布的點燈日，湯西川河川敷只算週五六日；其他是看期間，個別休息日請看各項的「休息」。</p></div>')
+    _wn_js = ('<script>(function(){var pk=document.getElementById("wnpk");if(!pk)return;'
+              'var t=new Date(Date.now()+324e5).toISOString().slice(0,10),inp=document.getElementById("wndt"),'
+              's=document.getElementById("wnsum"),cs=document.querySelectorAll(".wnc");'
+              'function show(k){var n=0,w=new Date(k+"T00:00:00Z").getUTCDay();cs.forEach(function(c){var on=c.getAttribute("data-f")<=k&&k<=c.getAttribute("data-t"),'
+              'dd=c.getAttribute("data-d"),dw=c.getAttribute("data-w");if(on&&dd)on=dd.split(",").indexOf(k)>=0;'
+              'if(on&&dw)on=dw.split(",").indexOf(String(w))>=0;'
+              'c.querySelector(".wnon").hidden=!on;c.classList.toggle("wnoff",!on);if(on)n++;});'
+              'var p=k.split("-");s.textContent=(k===t?"今天（日本時間 ":"")+(+p[1])+"/"+(+p[2])+(k===t?"）":"")+" 期間內的有 "+n+" 處，下面標「這天有亮」的就是。";}'
+              f'inp.min=t;inp.max="{_wn_max}";inp.value=t;inp.onchange=function(){{if(inp.value)show(inp.value)}};'
+              'pk.hidden=false;show(t);})();</script>')
+    _wn_css = ('<style>'
+      '.tdpk{border:2px dashed var(--edge);border-radius:14px;padding:12px 14px;margin:10px 0 14px;background:var(--paper)}'
+      '.tdpk>b{color:var(--ink);font-size:1.02rem;display:block;margin-bottom:6px}'
+      '.tdmore{display:flex;align-items:center;gap:8px;font-size:.9rem;flex-wrap:wrap}'
+      '.tdmore input{font:inherit;font-size:16px;padding:5px 8px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card)}'
+      '.tdpk .disc{margin:8px 0 0}'
+      '.wnjp{margin:-4px 0 8px;font-size:.86rem;color:#8a6d55}'
+      '.wnn{margin:8px 0 0;font-size:.92rem}'
+      '.wnon{display:inline-block;font-size:.78rem;background:#16a34a;color:#fff;border-radius:999px;padding:1px 8px;vertical-align:middle}'
+      '.wnon[hidden]{display:none}.wnc.wnoff{opacity:.55}'
+      '</style>')
+
+    _wn_free = [x for x in _wn_lights if not x.get('fee') or x['fee'].startswith(('街上燈飾免費', '東遊園地'))]
+    _sp = next((x for x in _wn_lights if x['name'].startswith('札幌白色燈樹節')), None)
+    _kb = next((x for x in _wn_lights if x['name'].startswith('神戶光之祭典')), None)
+    _otaru = next((p for p in _wn_pend if p['name'] == '小樽雪燈之路'), None)
+    _wn_faq = [
+        ('聖誕節過後，日本還有燈飾可以看嗎？',
+         f'有。本頁收的 {_wn_n} 處都在 1/5 以後還亮著，例如'
+         + '、'.join(f'{x["name"]}（到 {_wn_md(x["to"])}）' for x in _wn_late)
+         + '。12/25 就收的聖誕燈飾（御堂筋、大阪光之文藝復興、東京迪士尼聖誕等）沒有收在這頁。'),
+        ('哪些燈飾不用買票？',
+         '官網寫明免費、或只有部分區域收費的有：' + '、'.join(x['name'] for x in _wn_free if x.get('fee'))
+         + '。另外，' + '、'.join(x['name'] for x in _wn_free if not x.get('fee'))
+         + ' 的官網沒寫要收費，本頁照實寫「官網沒寫要收費」。白川鄉與藏王的點燈本身不收費，但要處理停車、跟團或付纜車費。'),
+    ]
+    if _sp:
+        _wn_faq.append(('札幌白色燈樹節 12/25 以後還有嗎？',
+                        '大通主會場 12/25 就收，但其他會場還亮著：' + _sp['note'].split('：', 1)[-1]))
+    if _kb:
+        _wn_faq.append(('神戶光之祭典是幾月？要門票嗎？',
+                        f'{_wn_rng(_kb["from"], _kb["to"])}，{_kb["note"].split("。")[0]}。{_kb["fee"]}。'))
+    if _otaru:
+        _wn_faq.append(('小樽雪燈之路 2027 是哪幾天？',
+                        '官網 12/2 還沒公布第 29 回（2027 年）的日期，只有去年第 28 回的貼文，寫 2/14 結束。'
+                        '本頁不拿去年的日期當今年寫，公布後會補上。'))
+    _wn_faq.append(('白川鄉點燈和藏王樹冰點燈是每天嗎？',
+                    '都不是。白川鄉只有 1/11、1/17、1/24、1/31 四個晚上，還要先處理停車或跟團；'
+                    '藏王樹冰點燈只在指定日，1 月多半是週末與三連休。兩個站上都有單獨一頁講怎麼去。'))
+    _wn_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _wn_faq]}, ensure_ascii=False)
+    _wn_conf = ''.join(f'<li>{html.escape(c["item"])}：{html.escape(c["a"])}；{html.escape(c["b"])}。{html.escape(c.get("note", ""))}</li>'
+                       for c in WIN['conflicts'] if c['item'] != '箱館山從大阪過去要多久')
+
+    write('japan-winter-illumination/index.html',
+      head(f'日本冬季點燈 2026～27：1 月、2 月去還看得到的 {_wn_n} 個燈飾（期間、點燈時間、門票）',
+           f'聖誕節過後還在亮的日本燈飾 {_wn_n} 處：丸之內、東京巨蛋城、相模湖、足利花卉公園、名花之里、伊豆高原、'
+           '神戶光之祭典、札幌白色燈樹節、函館、層雲峽冰瀑祭、弘前雪燈籠祭、豪斯登堡、長崎燈會。'
+           '每一處的期間、點燈時間、門票與交通都引官網，選日期就能看那天哪些有亮。',
+           'japan-winter-illumination/',
+           '<script type="application/ld+json">' + _wn_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本冬季點燈', None)])
+      + _wn_css
+      + '<article class="art">'
+      + f'<h1>日本冬季點燈 2026～27：1 月以後去還看得到的 {_wn_n} 個燈飾</h1>'
+      + f'<p class="by">更新於 {WIN["checked"]}・資料來自各主辦與場地官網</p>'
+      + '<p class="ap">很多燈飾 12/25 一過就收，1、2 月去日本的人常常撲空。這一頁只收<mark>1/5 以後還在亮的</mark>，'
+        '期間、點燈時間、要不要買票，每一處都回去翻官網查。</p>'
+      + f'<p class="ap">現在（日本時間 {_wn_md(_wn_iso)}）已經開始的有 {len(_wn_now)} 處；'
+        f'期間最長的是{_wn_late[0]["name"]}，做到 {_wn_ymd(_wn_late[0]["to"])}。</p>'
+      + _wn_pk
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#r-{k}">{lab}</a></li>' for k, lab in _WN_REG if any(x['region'] == k for x in _wn_lights))
+      + '<li><a href="#pending">日期還沒公布的</a></li><li><a href="#faq">常見問題</a></li></ol></nav>'
+      + _wn_secs
+      + '<h2 id="pending">2027 日期還沒公布的</h2>'
+      + '<p class="ap">這幾個每年都有，但官網 12/2 還沒放今年的日期，本頁不拿去年的日期當今年寫。</p>'
+      + f'<ul>{_wn_pend_h}</ul>'
+      + f'<p class="ap">12 月就結束的聖誕燈飾（各大商場的聖誕樹、御堂筋、大阪光之文藝復興等）請看：{_wn_xm_h}。</p>'
+      + f'<p class="ap">想在冬天摸到雪、玩雪橇：<a href="{U("/japan-snow-day-trip/")}">東京、大阪、名古屋當天來回去哪裡看雪</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_wn_faq)
+      + ('<details class="more"><summary>官方寫法不一致的地方</summary><ul>' + _wn_conf + '</ul></details>' if _wn_conf else '')
+      + '<details class="more"><summary>資料來源</summary><ul>'
+      + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
+                f'{html.escape(x.get("src_name") or x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _wn_lights)
+      + '</ul></details>'
+      + f'<p class="disc">期間與時間以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + '</article>' + _wn_js
+      + foot())
+    pages.append(('/japan-winter-illumination/', 0.7))
+
+    # ---- 當天來回看雪 ----
+    _WS_FROM = [('tokyo', '東京出發'), ('osaka', '大阪出發'), ('nagoya', '名古屋出發')]
+    _WS_SNOW = {'artificial': '人造雪（官網寫明）', 'natural': '自然雪', 'both': '自然雪＋人造雪'}
+
+    def _ws_season(x):
+        if x.get('season_text'):
+            return html.escape(x['season_text'])
+        if x.get('season_from') or x.get('season_to'):
+            return _wn_rng(x.get('season_from'), x.get('season_to')) + ('（予定）' if x.get('est') else '')
+        return '不是雪場，沒有營業期間'
+
+    def _ws_card(x):
+        rows = [('怎麼去', html.escape(x['how'])), ('期間', _ws_season(x))]
+        if x.get('season_note'):
+            rows.append(('注意', html.escape(x['season_note'])))
+        if x.get('snow'):
+            rows.append(('雪', _WS_SNOW.get(x['snow'], '')))
+        rows.append(('玩什麼', html.escape(x['what'])))
+        rows.append(('費用', html.escape(x['fee'])))
+        if x.get('rental'):
+            rows.append(('租借', html.escape(x['rental'])))
+        lk = f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+        if x.get('page'):
+            lk += f'<a href="{U(x["page"])}">站上整理</a>'
+        return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b>'
+                f'<p class="wnjp">{html.escape(x["jp"])}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows) + '</dl>'
+                + (f'<p class="wnn">{html.escape(x["note"])}</p>' if x.get('note') else '')
+                + f'<p class="lk">{lk}</p></div>')
+
+    _ws = [x for x in WIN['snow'] if not x.get('season_to') or x['season_to'] >= _wn_iso]
+    _ws_n = len(_ws)
+    _ws_secs = ''
+    for _k, _lab in _WS_FROM:
+        _xs = [x for x in _ws if x['from'] == _k]
+        if _xs:
+            _ws_secs += f'<h2 id="f-{_k}">{_lab}（{len(_xs)} 處）</h2><div class="memos">' + ''.join(_ws_card(x) for x in _xs) + '</div>'
+    _ws_free = [x for x in _ws if '免費' in x['fee'] and '玩雪' in x['fee'] or 'キッズピア免費' in x['fee']]
+    _ws_pend = [p for p in WIN['pending'] if 'スキー' in p['jp']]
+    _ws_faq = [
+        ('從東京出發，最快能摸到雪的地方是哪裡？',
+         '最近的是所澤的狹山滑雪場，室內、人造雪，西武球場前站出剪票口就到，入場大人 1,200 円。'
+         '想看真的雪山，GALA 湯澤是上越新幹線直達，JR 東日本旅遊寫東京站最快 71 分，車站就是雪場。'),
+        ('不會滑雪也能去嗎？',
+         f'本頁 {_ws_n} 處都有不滑雪也能玩的區域（雪橇、玩雪區或看雪景），除了白川鄉，各處官網都寫有雪衣或雪橇可以租。'),
+        ('哪裡可以免費玩雪？',
+         '官網寫玩雪區免費的有：' + '、'.join(x['name'] for x in _ws_free)
+         + '。箱館山只要付纜車往返，White Pia 高鷲的兒童雪地區免費但要自己到得了（官網列了名古屋發的巴士團）。'),
+        ('大阪出發要多久？官網寫的時間能信嗎？',
+         '要小心看。六甲山雪地公園官網寫「大阪市內約 60 分」是開車時間；箱館山同一個官網寫了 80、70、78 分三種，'
+         '78 分看起來只是到近江今津站的電車。本頁只寫官網的搭車路線，不替你加總時間。'),
+        ('雪場的人造雪和真的雪差在哪？',
+         '狹山是室內場，輕井澤王子官網寫雪道靠人工造雪機與降雪機、不怕雪不夠，兩處都不是下雪的山景。'
+         'GALA 湯澤、箱館山、琵琶湖 Valley 在山上，開幕日官網寫要看積雪。'),
+    ]
+    _ws_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _ws_faq]}, ensure_ascii=False)
+    write('japan-snow-day-trip/index.html',
+      head(f'日本哪裡看得到雪？東京、大阪、名古屋當天來回的 {_ws_n} 個玩雪地點（2026～27）',
+           f'不會滑雪也能玩雪：東京出發的 GALA 湯澤、狹山室內雪場、輕井澤王子、富士天、Yeti，大阪出發的六甲山、'
+           '琵琶湖 Valley、箱館山，名古屋出發的 White Pia 高鷲與白川鄉。每一處的營業期間、怎麼搭車、玩雪區費用與雪衣租借都引官網。',
+           'japan-snow-day-trip/',
+           '<script type="application/ld+json">' + _ws_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('當天來回看雪', None)])
+      + _wn_css
+      + '<article class="art">'
+      + f'<h1>東京、大阪、名古屋當天來回去哪裡看雪：{_ws_n} 個不會滑雪也能玩的地方</h1>'
+      + f'<p class="by">更新於 {WIN["checked"]}・資料來自各雪場與觀光官網</p>'
+      + '<p class="ap">住在大城市、只排得出一天，又想讓家人摸到雪，就看這一頁。只收搭大眾運輸當天來回得了、'
+        '有<mark>不滑雪也能玩的玩雪區</mark>的地方；營業期間、玩雪區費用、雪衣租借都照官網寫。</p>'
+      + '<p class="ap">開幕日大多寫「予定」，要看積雪；出發前一天再上官網確認一次。</p>'
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#f-{k}">{lab}</a></li>' for k, lab in _WS_FROM if any(x['from'] == k for x in _ws))
+      + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+      + _ws_secs
+      + (('<h2>還沒公布開放日的</h2><ul>' + ''.join(
+            f'<li><b>{html.escape(p["name"])}</b>（{html.escape(p["city"])}）：{html.escape(p["why"])} '
+            f'<a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for p in _ws_pend) + '</ul>')
+         if _ws_pend else '')
+      + f'<p class="ap">晚上想看燈飾：<a href="{U("/japan-winter-illumination/")}">日本冬季點燈 2026～27</a>（只收 1 月以後還在亮的）。'
+        f'要滑雪的話：<a href="{U("/japan-ski-resort/")}">日本滑雪場怎麼選</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_ws_faq)
+      + '<details class="more"><summary>資料來源</summary><ul>'
+      + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
+                f'{html.escape(x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _ws)
+      + '</ul></details>'
+      + f'<p class="disc">營業期間與票價以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + '</article>'
+      + foot())
+    pages.append(('/japan-snow-day-trip/', 0.7))
+
+# ---------- 冬季限定景點：星野 TOMAMU 愛絲冰城、地獄谷野猿公苑（雪猴泡湯） ----------
+# 資料在 tomamu-icevillage.json、jigokudani.json（2026-12-02 查，設施官網、JR 北海道、長野電鐵、長電巴士官網）。
+# 兩頁欄位相同，共用一個產生函式；結論句與 FAQ 的日期、價格、車資、末班都從資料當場拿，抓不到那句就不放。
+# upcoming 的 kind：on＝那天、from＝那天起、until＝到那天為止；季節結束後頁面會標「這一季已經結束」。
+_WS_TODAY = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+_WS_WD = '一二三四五六日'
+
+
+def _ws_t(s):
+    s = re.sub(r'（https?://[^）]*）', '', s or '')
+    s = re.sub(r'(\d) ?日圓', r'\1 円', s)
+    return html.escape(s, quote=False)
+
+
+def _ws_d(s, wd=True):
+    d = datetime.date.fromisoformat(s)
+    return f'{d.month}/{d.day}' + (f'（{_WS_WD[d.weekday()]}）' if wd else '')
+
+
+def _ws_hm(s):
+    return re.sub(r'^0(\d)', r'\1', s or '')
+
+
+def _ws_who(w):
+    w = w or ''
+    if '非日本' in w or '外國旅客' in w and '沒有限定' not in w:
+        return '拿台灣護照來觀光的可以買'
+    if '沒有限定' in w or '不限' in w:
+        return '不限國籍'
+    return ''
+
+
+def _ws_page(D, cfg):
+    # 一頁一個地點用最上層欄位；一頁比兩個以上地點（破冰船、東北雪祭）用 D['sites']，每個地點自己一段
+    url = cfg['url']
+    multi = bool(D.get('sites'))
+    sites = D['sites'] if multi else [D]
+    _st = [datetime.date.fromisoformat(s['season']['start']) for s in sites if s['season'].get('start')]
+    _en = [datetime.date.fromisoformat(s['season']['end']) for s in sites if s['season'].get('end')]
+    s_to = max(_en) if len(_en) == len(sites) else None
+    past = bool(s_to and _WS_TODAY > s_to)
+    picks, faq = cfg['picks'](D), cfg['faq'](D)
+    hr_last = cfg.get('hr_last', True)
+
+    def _src_host(u):
+        return u.split('//')[1].split('/')[0] if '//' in u else u
+
+    def _srcs_of(x):
+        out = [x.get('src')] if isinstance(x.get('src'), str) else list(x.get('src') or [])
+        return [u for u in out + list(x.get('src_also') or []) if u]
+
+    srcs, hosts = [], set()
+    for S in sites:
+        for x in ([S['season']] + S['hours'] + S['fees'] + [S['reservation']] + S['highlights'] + S['passes'] + S['access']):
+            for u in _srcs_of(x):
+                if u not in srcs:
+                    srcs.append(u)
+
+    ups = sorted([u for S in sites for u in (S.get('upcoming') or [])], key=lambda u: u['date'])
+    up_rows = []
+    for u in ups:
+        d = datetime.date.fromisoformat(u['date'])
+        if d < _WS_TODAY:
+            continue
+        lab = {'on': '', 'from': ' 起', 'until': ' 為止'}.get(u.get('kind'), '')
+        up_rows.append(f'<li><b>{_ws_d(u["date"])}{lab}</b>：{_ws_t(u["what"])}</li>')
+
+    def _hr(h):
+        t = f'{_ws_hm(h["open"])}～{_ws_hm(h["close"])}' if h.get('open') else '還沒公布'
+        if h.get('open') and h['open'] == h.get('close'):
+            t = _ws_hm(h['open'])
+        return (f'<div class="apr{"" if hr_last else " wsf"}"><div class="apm"><b>{_ws_t(h["period"])}</b>'
+                + (f'<small>{_ws_t(h["note"])}</small>' if h.get('note') else '') + '</div>'
+                f'<div class="apv" data-l="{cfg.get("hr_label", "時間")}">{t}</div>'
+                + (f'<div class="apv" data-l="最後入場">{_ws_hm(h["last_entry"]) if h.get("last_entry") else "官網沒寫"}</div>' if hr_last else '')
+                + '</div>')
+
+    def _fee(f):
+        return (f'<div class="apr wsf"><div class="apm"><b>{_ws_t(f["who"])}</b>'
+                + (f'<small>{_ws_t(f["note"])}</small>' if f.get('note') else '') + '</div>'
+                f'<div class="apv" data-l="費用">{_ws_t(f.get("price_text") or (str(f["price"]) + " 円" if f.get("price") is not None else "官網沒寫"))}</div></div>')
+
+    def _hl(h):
+        rows = [('什麼時候', h.get('hours')), ('費用', h.get('price'))]
+        return (f'<div class="memo"><b class="mt">{_ws_t(h["name"])}</b>'
+                + f'<p class="wnn" style="margin:.2em 0 .4em;color:inherit">{_ws_t(h.get("what"))}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl></div>')
+
+    def _ac(a):
+        if not (a.get('fare') is not None or a.get('fare_note') or a.get('mins') or a.get('last_back')):
+            return ''
+        fare = (f'{a["fare"]:,} 円' if a.get('fare') else ('免費' if a.get('fare') == 0 else ''))
+        fn = a.get('fare_note') or ''
+        rows = [('怎麼搭', a.get('steps')), ('行駛期間', a.get('operating')),
+                ('車資', (fare + ('：' + fn if fn and fn != fare else '')) if fare else fn),
+                ('時間', a.get('mins')), ('換車', ('直達' if not a.get('transfers') else f'換 {a["transfers"]} 次') if a.get('fare') else None),
+                ('最後一班回程', a.get('last_back'))]
+        return (f'<div class="memo"><b class="mt">從{_ws_t(a["from"])}</b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl></div>')
+
+    def _ps(p, tag=''):
+        lab = _ws_who(p.get('who'))
+        rows = [('價格', p.get('price_text') or (f'{p["price"]:,} 円' if p.get('price') else None)),
+                ('誰能買', (lab + '。' if lab else '') + (p.get('who') or '')),
+                ('含什麼', p.get('covers')), ('哪裡買', p.get('where'))]
+        return (f'<div class="memo"><b class="mt">{_ws_t(p["name"])}{tag}</b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl>'
+                + (f'<p class="lk"><a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if p.get('src') else '')
+                + '</div>')
+
+    def _status(S):
+        a = datetime.date.fromisoformat(S['season']['start']) if S['season'].get('start') else None
+        b = datetime.date.fromisoformat(S['season']['end']) if S['season'].get('end') else None
+        if a and _WS_TODAY < a:
+            return f'今年 {_ws_d(S["season"]["start"])}開始，還有 {(a - _WS_TODAY).days} 天。'
+        if a and b and a <= _WS_TODAY <= b:
+            return cfg.get('in_season', '現在是開放期間，到 {end}為止。').format(end=_ws_d(S['season']['end']))
+        return ''
+
+    def _sec(S, H, p):
+        st = _status(S)
+        ref = S.get('refund') or {}
+        out = (f'<{H} id="{p}when">什麼時候開、幾點開</{H}>'
+               + f'<p class="ap">{(html.escape(st) + " ") if st and not past else ""}{_ws_t(S["season"]["text"])}</p>'
+               + f'<div class="aprs">{"".join(_hr(h) for h in S["hours"])}</div>'
+               + (f'<p class="wnn">{_ws_t(S["hours_note"])}</p>' if S.get('hours_note') else '')
+               + f'<p class="ap"><b>公休</b>：{_ws_t(S["closed_days"]["text"])}</p>'
+               + f'<{H} id="{p}fee">費用與預約</{H}>'
+               + f'<div class="aprs">{"".join(_fee(f) for f in S["fees"])}</div>'
+               + (f'<p class="ap"><b>付款方式</b>：{_ws_t(S["payment"]["text"])}</p>' if (S.get('payment') or {}).get('text') else '')
+               + f'<p class="ap"><b>要不要預約</b>：{_ws_t(S["reservation"]["text"])}</p>'
+               + (f'<p class="ap"><b>取消與退費</b>：{_ws_t(ref["text"])}</p>' if ref.get('text') else '')
+               + (f'<p class="ap"><b>沒有流冰的時候</b>：{_ws_t(ref["no_ice"])}</p>' if ref.get('no_ice') else '')
+               + f'<{H} id="{p}see">{html.escape(cfg["see_h"])}</{H}>'
+               + (f'<p class="ap"><b>會場</b>：{_ws_t(S["venues"]["text"])}</p>' if (S.get('venues') or {}).get('text') else '')
+               + '<div class="memos">' + ''.join(_hl(h) for h in S['highlights']) + '</div>'
+               + f'<{H} id="{p}access">怎麼去</{H}>'
+               + (f'<p class="ap">{cfg["access_lede"]}</p>' if cfg.get('access_lede') and not multi else '')
+               + '<div class="memos">' + ''.join(_ac(a) for a in S['access']) + '</div>')
+        if not multi and S['passes']:
+            out += '<h2 id="pass">優惠票</h2><div class="memos">' + ''.join(_ps(x) for x in S['passes']) + '</div>'
+        out += (f'<{H} id="{p}rule">規定與冬天要注意的事</{H}>'
+                + (('<h4>現場規定</h4>' if multi else '<h3>現場規定</h3>') + '<ul>' + ''.join(f'<li>{_ws_t(r["text"])}</li>' for r in S['rules']) + '</ul>'
+                   if S['rules'] else '')
+                + (('<h4>冬天要注意</h4>' if multi else '<h3>冬天要注意</h3>') + '<ul>' + ''.join(f'<li>{_ws_t(r["text"])}</li>' for r in S['winter_tips']) + '</ul>'
+                   if S['winter_tips'] else ''))
+        return out
+
+    # 多地點的優惠票放一起：同名同內容只列一次，同名不同內容在標題後面標地點
+    pass_html = ''
+    if multi:
+        seen, names = [], {}
+        for i, S in enumerate(sites):
+            for x in S['passes']:
+                k = (x['name'], x.get('covers'))
+                if k in seen:
+                    continue
+                seen.append(k)
+                names.setdefault(x['name'], []).append((x, cfg['site_short'][i]))
+        pass_html = ''.join(_ps(x, f'（{sn}）' if len(v) > 1 else '') for v in names.values() for x, sn in v)
+
+    ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                     "mainEntity": [{"@type": "Question", "name": q,
+                                     "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a)}}
+                                    for q, a in faq]}, ensure_ascii=False)
+    evs = cfg.get('events') or ([(cfg['event'], cfg['locality'], cfg['region'])] if cfg.get('event') else [])
+    ev = ''
+    for S, e in zip(sites, evs):
+        if not (e and S['season'].get('start') and S['season'].get('end')):
+            continue
+        ev += '<script type="application/ld+json">' + json.dumps(
+            {"@context": "https://schema.org", "@type": "Event", "name": e[0],
+             "startDate": S['season']['start'], "endDate": S['season']['end'],
+             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+             "eventStatus": "https://schema.org/EventScheduled",
+             "location": {"@type": "Place", "name": S['name_ja'],
+                          "address": {"@type": "PostalAddress", "addressLocality": e[1],
+                                      "addressRegion": e[2], "addressCountry": "JP"}}},
+            ensure_ascii=False) + '</script>'
+    extra = cfg['extra'](D) if cfg.get('extra') else None
+    if multi:
+        toc = ([extra[0]] if extra else []) + [(f's{i}', cfg['site_short'][i]) for i in range(len(sites))]
+        if pass_html:
+            toc.append(('pass', '優惠票'))
+    else:
+        toc = [('when', '什麼時候開'), ('fee', '費用與預約'), ('see', cfg['see_h']), ('access', '怎麼去')]
+        if D['passes']:
+            toc.append(('pass', '優惠票'))
+        toc += [('rule', '規定與冬天要注意的事')]
+    toc += ([('next', '接下來的日期')] if up_rows else []) + [('faq', '常見問題')]
+    if multi:
+        main = (''.join(f'<h2 id="s{i}">{html.escape(S["name"])}</h2>' + _sec(S, 'h3', f's{i}-') for i, S in enumerate(sites))
+                + (f'<h2 id="pass">優惠票</h2><div class="memos">{pass_html}</div>' if pass_html else ''))
+    else:
+        main = _sec(D, 'h2', '')
+    confs = [c for c in (D.get('conflicts') or [])] + ([c for S in sites for c in (S.get('conflicts') or [])] if multi else [])
+    unv = list(D.get('unverified') or []) + ([u for S in sites for u in (S.get('unverified') or [])] if multi else [])
+    body = (
+        f'<h1>{html.escape(cfg["h1"])}</h1>'
+        f'<p class="by">更新於 {D["checked"]}・{html.escape(cfg["by"])}</p>'
+        + (f'<p class="warn">{html.escape(cfg["past"])}</p>' if past else '')
+        + f'<p class="ap">{cfg["lede"]}</p>'
+        + '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks if p) + '</ul></div>'
+        + '<nav class="atoc"><b>這篇有</b><ol>' + ''.join(f'<li><a href="#{k}">{html.escape(v)}</a></li>' for k, v in toc) + '</ol></nav>'
+        + (extra[1] if extra else '')
+        + main
+        + (('<h2 id="next">接下來的日期</h2><ul>' + ''.join(up_rows) + '</ul>') if up_rows else '')
+        + '<p class="ap">' + re.sub(r'href="(/[^"]*)"', lambda m: 'href="' + U(m.group(1)) + '"', cfg['see_also']) + '</p>'
+        + '<div id="faq"></div>' + faq_visible(faq)
+        + (('<details class="more"><summary>官方寫法不一致</summary><ul>'
+            + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_ws_t(c["text"])}</li>' for c in confs)
+            + '</ul></details>') if confs else '')
+        + (('<details class="more"><summary>還沒確認的</summary><ul>'
+            + ''.join(f'<li>{_ws_t(u)}</li>' for u in unv) + '</ul></details>') if unv else '')
+        + '<details class="more"><summary>資料來源</summary><ul>'
+        + ''.join(f'<li><a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">{html.escape(_src_host(u))}</a></li>'
+                  for u in srcs if not (_src_host(u) in hosts or hosts.add(_src_host(u))))
+        + '</ul></details>'
+        + f'<p class="disc">日期、價格與車資以設施與各業者官方公告為準，整理可能有疏漏。查證於 {D["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+    )
+    css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+           '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+           '.apr.wsf{grid-template-columns:minmax(0,1fr) 13em}'
+           '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+           '@media(max-width:600px){.apr,.apr.wsf{grid-template-columns:repeat(2,minmax(0,1fr))}.apm{grid-column:1/-1}'
+           '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+           '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}'
+           '.art h4{font-size:.95rem;margin:1em 0 .3em}'
+           '.wsn{width:100%;border-collapse:collapse;font-size:.9rem;margin:.4em 0 1em}.wsn td:first-child{white-space:nowrap}.wsn th,.wsn td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}</style>')
+    write(url.strip('/') + '/index.html',
+          head(cfg['title'], cfg['desc'](D), url.strip('/') + '/',
+               '<script type="application/ld+json">' + ld + '</script>' + ev)
+          + topnav() + crumbs([('首頁', '/'), cfg['crumb'], (cfg['short'], None)])
+          + css + '<article class="art">' + body + '</article>' + foot())
+    pages.append((url, 0.7))
+    print(f'   {cfg["short"]}頁：' + '、'.join(f'{S["season"].get("start") or "日期未公布"}～{S["season"].get("end") or ""}' for S in sites)
+          + f'{"（已結束）" if past else ""}、看點 {sum(len(S["highlights"]) for S in sites)}、交通 {sum(len(S["access"]) for S in sites)}')
+
+
+def _ws_get(D, key, kw):
+    if key == 'access':
+        return next((x for x in D[key] if x['from'].startswith(kw)), None)
+    return next((x for x in D[key] if kw in (x.get('name') or x.get('who') or '')), None)
+
+
+def _ws_rx(pat, s, g=1):
+    m = re.search(pat, s or '')
+    return m.group(g) if m else None
+
+
+# --- TOMAMU 愛絲冰城 ---
+def _tm_picks(D):
+    h = D['hours'][0]
+    fee = next((f for f in D['fees'] if f.get('price')), None)
+    jr = next((a for a in D['access'] if a['from'] == '札幌'), None)
+    bus = _ws_get(D, 'access', '札幌（巴士')
+    bus_last = _ws_rx(r'([\d:]+) Resort Center 發', (bus or {}).get('last_back'))
+    ch = _ws_get(D, 'highlights', '冰之教堂')
+    ht = next((x for x in D['highlights'] if x['name'] == '冰之酒店'), None)
+    fr = _ws_get(D, 'highlights', '霧冰平台')
+    fr_p = _ws_rx(r'大人（12 歲以上）([\d,]+)', (fr or {}).get('price'))
+    hp = _ws_get(D, 'passes', '北海道鐵路')
+    sf = _ws_get(D, 'passes', '富良野')
+    out = []
+    if D['season'].get('start'):
+        out.append(f'<b>開放期間</b>：{_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}（官方寫預定），'
+                   f'每天 {_ws_hm(h["open"])}～{_ws_hm(h["close"])}'
+                   + (f'，最後入場 {_ws_hm(h["last_entry"])}' if h.get('last_entry') else '') + '，<mark>只在晚上開</mark>。')
+    if fee:
+        out.append(f'<b>不住 TOMAMU 也能進</b>：入場費 7 歲以上 {fee["price"]:,} 円，住客免費（部分住宿方案除外）。')
+    if jr and jr.get('fare'):
+        out.append(f'<b>從札幌當天來回只能搭 JR</b>：特急直達 TOMAMU 站 {jr["fare"]:,} 円、{_ws_t(jr["mins"])}，全車指定席；'
+                   + (f'回札幌末班 {_ws_t(jr["last_back"])}。' if jr.get('last_back') else '')
+                   + (f'Bus Liner 回札幌的末班 {bus_last} 就開走了，比冰城 {_ws_hm(h["open"])} 開門還早。' if bus_last else ''))
+    if ch and ht:
+        ht_p = _ws_rx(r'住宿每人每晚 ([\d,]+) 日圓', ht['price']) or ''
+        out.append(f'<b>冰之教堂、冰之酒店比較晚開</b>：教堂 {_ws_t(ch["hours"].split("，")[0])}，'
+                   f'冰之酒店 {_ws_t(ht["hours"].split("；")[0])}' + (f'，住一晚每人 {ht_p} 円，要預約。' if ht_p else '。'))
+    if fr and fr_p:
+        out.append(f'<b>白天可以上霧冰平台</b>：雲海纜車來回大人 {fr_p} 円，霧冰不是每天都有。')
+    if hp and sf:
+        out.append(f'<b>周遊券</b>：{html.escape(hp["name"])}可以坐到 TOMAMU 站；{html.escape(sf["name"])}<mark>不含 TOMAMU</mark>。')
+    return out
+
+
+def _tm_faq(D):
+    h = D['hours'][0]
+    fee = next((f for f in D['fees'] if f.get('price')), None)
+    jr = next((a for a in D['access'] if a['from'] == '札幌'), None)
+    cj = _ws_get(D, 'access', '新千歲機場（JR')
+    ch = _ws_get(D, 'highlights', '冰之教堂')
+    ht = next((x for x in D['highlights'] if x['name'] == '冰之酒店'), None)
+    fr = _ws_get(D, 'highlights', '霧冰平台')
+    sf = _ws_get(D, 'passes', '富良野')
+    q = []
+    if fee:
+        q.append(('不住 TOMAMU 可以去冰之村嗎？',
+                  f'可以。非住客 7 歲以上入場費 {fee["price"]:,} 円，當日來回的旅客也能進；'
+                  'Tomamu The Tower、RISONARE Tomamu 的住客免費（部分住宿方案除外）。'))
+    if jr and jr.get('fare'):
+        q.append(('從札幌當天來回冰之村可以嗎？',
+                  f'可以，但回程要搭 JR。冰城 {_ws_hm(h["open"])} 才開，札幌到 TOMAMU 站特急 {jr["fare"]:,} 円、{_ws_t(jr["mins"])}，'
+                  + (f'回札幌末班 {_ws_t(jr["last_back"])}。' if jr.get('last_back') else '')
+                  + 'TOMAMU 站沒有售票處，回程車票要先買好。'))
+    if cj and cj.get('fare'):
+        q.append(('從新千歲機場怎麼去 TOMAMU？', _ws_t(cj['steps']) + f' 車資 {cj["fare"]:,} 円，{_ws_t(cj["mins"])}。'))
+    if ch and ht:
+        q.append(('冰之教堂、冰之酒店什麼時候開？',
+                  f'冰之教堂 {_ws_t(ch["hours"])}；冰之酒店 {_ws_t(ht["hours"])}，{_ws_t(ht["price"])}。'))
+    if fr:
+        q.append(('霧冰平台怎麼上去、多少錢？', f'{_ws_t(fr["what"])} 費用：{_ws_t(fr["price"])}'))
+    if sf:
+        q.append(('外國旅客周遊券能坐到 TOMAMU 嗎？',
+                  '北海道鐵路周遊券可以；' + html.escape(sf['name']) + '不行：' + _ws_t(sf['covers'])))
+    if D['winter_tips']:
+        q.append(('晚上多冷、要穿什麼？', _ws_t(D['winter_tips'][0]['text'])))
+    return q
+
+
+# --- 地獄谷野猿公苑 ---
+def _jg_picks(D):
+    h = D['hours'][0]
+    on = next((f for f in D['fees'] if '網路' in f['who'] and '大人' in f['who']), None)
+    walk = next((f for f in D['fees'] if '現場' in f['who'] and '大人' in f['who']), None)
+    ex = _ws_get(D, 'access', '長野站（急行巴士')
+    rl = _ws_get(D, 'access', '長野站（長野電鐵')
+    pr = _ws_get(D, 'passes', 'SNOW MONKEY PASS')
+    pb = _ws_get(D, 'passes', 'for Bus')
+    jr = _ws_get(D, 'passes', 'JR 東日本')
+    out = [f'<b>冬季開園</b> {_ws_hm(h["open"])}～{_ws_hm(h["close"])}，全年無休，但會因天候或猴子的行動臨時休園。'
+           '官方說猴子泡溫泉多在天冷的 12～3 月左右，<mark>不是全天都在泡</mark>，也可能整天都沒出現。']
+    if on and walk:
+        out.append(f'<b>先買網路票</b>：大人 {on["price"]:,} 円（現場 {walk["price"]:,} 円）。冬季入園網路票優先，沒票可能要等，人多時進不去。')
+    if ex and ex.get('fare'):
+        _exs = _ws_rx(r'(\d{4})/(\d+)/(\d+)～', ex.get('steps'), 0)
+        _exd = datetime.date(*map(int, _exs.rstrip('～').split('/'))) if _exs else None
+        out.append(f'<b>從長野站最省事</b>：急行巴士 Ex24 直達スノーモンキーパーク站'
+                   + (f'（{_exd.month}/{_exd.day} 起）' if _exd and _exd > _WS_TODAY else '')
+                   + f'，{ex["fare"]:,} 円、{_ws_t(_ws_rx(r"^([^，]+)", ex["mins"]))}'
+                   + (f'；回長野末班 {_ws_t(_ws_rx(r"^([^（]+)", ex["last_back"]))}' if ex.get('last_back') else '')
+                   + (f'。巴士來回加入園的套票 {pb["price"]:,} 円' if pb and pb.get('price') else '') + '。')
+    if rl and rl.get('fare') and pr and pr.get('price') and on:
+        sep = rl['fare'] * 2 + on['price']
+        diff = sep - pr['price']
+        out.append(f'<b>最省錢</b>：長野電鐵加路線巴士單程 {rl["fare"]:,} 円；'
+                   + (f'雪猴通票 {pr["price"]:,} 円含電車一日、巴士來回和入園，比分開買（車資來回加網路入園票 {sep:,} 円）便宜 {diff:,} 円。'
+                      if diff > 0 else f'雪猴通票 {pr["price"]:,} 円含電車一日、巴士來回和入園。'))
+    out.append('<b>下車還要走 30～35 分鐘</b>未鋪裝的山路，冬天積雪結冰，穿雪靴、帶簡易冰爪。')
+    if jr:
+        out.append(f'<b>JR 東日本鐵路周遊券</b>可以坐新幹線到長野，但<mark>長野電鐵不能用</mark>，要另外買票。')
+    return out
+
+
+def _jg_faq(D):
+    on = next((f for f in D['fees'] if '網路' in f['who'] and '大人' in f['who']), None)
+    ex = _ws_get(D, 'access', '長野站（急行巴士')
+    rl = _ws_get(D, 'access', '長野站（長野電鐵')
+    tk = _ws_get(D, 'access', '東京')
+    pr = _ws_get(D, 'passes', 'SNOW MONKEY PASS')
+    q = [('猴子什麼時候會泡溫泉？', _ws_t(D['highlights'][0]['what']) + ' 公苑每週會發布猴子大約幾點到、幾點走的預報，官網也有即時影像，出發前可以先看。'),
+         ('要先買票嗎？', _ws_t(D['reservation']['text']))]
+    if on:
+        q[1] = (q[1][0], q[1][1] + f' 網路票大人 {on["price"]:,} 円。')
+    if ex and ex.get('fare'):
+        q.append(('從長野站怎麼去？',
+                  f'最直接是長野站東口的急行巴士 Ex24，{ex["fare"]:,} 円、{_ws_t(ex["mins"])}。'
+                  + (f'或搭長野電鐵到湯田中再轉路線巴士，單程 {rl["fare"]:,} 円。' if rl and rl.get('fare') else '')))
+    if tk and tk.get('fare'):
+        q.append(('從東京當天來回可以嗎？',
+                  f'{_ws_t(tk["steps"])} 車資合計約 {tk["fare"]:,} 円（{_ws_t(tk["fare_note"])}），{_ws_t(tk["mins"])}。'
+                  '公苑 16:00 閉園，官方請遊客在閉園前 30 分鐘抵達，早上出發比較從容。'))
+    if pr:
+        q.append(('雪猴通票（SNOW MONKEY PASS）划算嗎？',
+                  f'{pr["price"]:,} 円：{_ws_t(pr["covers"])} {_ws_t(pr["who"])}'))
+    if len(D['winter_tips']) > 1:
+        q.append(('要走多遠、要穿什麼？', _ws_t(D['winter_tips'][0]['text']) + ' ' + _ws_t(D['winter_tips'][1]['text'])))
+    selfie = next((r for r in D['rules'] if '自拍棒' in r['text']), None)
+    if selfie:
+        q.append(('可以用自拍棒、空拍機嗎？', '不行。' + _ws_t(selfie['text'])))
+    return q
+
+
+def _ws_md(s):
+    # 'MM-DD' → 'M/D'
+    return f'{int(s[:2])}/{int(s[3:])}'
+
+
+def _ws_fee(S, *kws):
+    return next((f for f in S['fees'] if all(k in f['who'] for k in kws)), None)
+
+
+def _ws_up(S, kw):
+    return next((u for u in (S.get('upcoming') or []) if kw in u['what']), None)
+
+
+# --- 流冰破冰船（網走 Aurora 號、紋別 Garinko 號）---
+def _ib_ext(D):
+    di = D.get('drift_ice') or {}
+    rg = lambda r: '～'.join(_ws_md(x) for x in r.split('～'))
+    rows = ''.join(f'<tr><td>{html.escape(n["place"])}</td><td>{_ws_md(n["first_ice"])}<br><small>{rg(n["first_ice_range"])}</small></td>'
+                   f'<td>{_ws_md(n["fast_ice"])}<br><small>{rg(n["fast_ice_range"])}</small></td>'
+                   f'<td>{_ws_md(n["last_ice"])}<br><small>{_ws_t(n.get("note"))}</small></td></tr>' for n in di.get('normals') or [])
+    if not rows:
+        return None
+    return (('ice', '流冰什麼時候來'),
+            '<h2 id="ice">流冰什麼時候來</h2>'
+            + '<p class="ap">' + _ws_t('。'.join(x for x in (di.get('text') or '').split('。')[1:] if x) + '。') + '</p>'
+            + '<p class="wnn">氣象廳 1991～2020 年平年值（平年並的範圍寫在日期下面）</p>'
+            + '<table class="wsn"><tr><th>地點</th><th>流冰初日</th><th>靠岸初日</th><th>流冰終日</th></tr>' + rows + '</table>'
+            + (('<ul>' + ''.join(f'<li><b>{_ws_t(h["season"])}</b>：{_ws_t(h["text"])}</li>' for h in di.get('history') or []) + '</ul>')
+               if di.get('history') else '')
+            + (f'<p class="wnn">{_ws_t(di.get("this_season"))}</p>' if di.get('this_season') else ''))
+
+
+def _ib_ag(D):
+    A = next((s for s in D['sites'] if 'Aurora' in s['name']), None)
+    G = next((s for s in D['sites'] if 'Garinko' in s['name']), None)
+    return A, G
+
+
+def _ib_picks(D):
+    A, G = _ib_ag(D)
+    out = []
+    ab = _ws_fee(A, '大人', '大型船')
+    am = _ws_rx(r'一趟約 (\d+) 小時', next((h['what'] for h in A['highlights'] if h['name'] == '大型船 Aurora'), ''))
+    g1, g2 = _ws_fee(G, '大人', '1 月與 3 月'), _ws_fee(G, '大人', '2 月')
+    if ab:
+        out.append(f'<b>網走 Aurora 號</b>：{_ws_d(A["season"]["start"])}～{_ws_d(A["season"]["end"])}，大型船大人 {ab["price"]:,} 円'
+                   + (f'、一趟約 {am} 小時' if am else '') + '，用船身重量壓碎流冰。')
+    if g1 and g2:
+        out.append(f'<b>紋別 Garinko 號</b>：{_ws_d(G["season"]["start"])}～{_ws_d(G["season"]["end"])}，大人 1、3 月 {g1["price"]:,} 円、'
+                   f'2 月 {g2["price"]:,} 円，船頭的螺旋鑽一邊鑽一邊破冰。')
+    nm = {n['place']: n for n in (D.get('drift_ice') or {}).get('normals') or []}
+    if '網走' in nm:
+        n = nm['網走']
+        h = ((D.get('drift_ice') or {}).get('history') or [None])[0]
+        out.append(f'<b>流冰不保證</b>：網走平年流冰初日 {_ws_md(n["first_ice"])}、靠岸 {_ws_md(n["fast_ice"])}'
+                   + (f'；{_ws_t(h["season"])}{_ws_t(h["text"]).split("；")[0]}' if h else '') + '。')
+    if (A.get('refund') or {}).get('no_ice'):
+        out.append('<b>沒有流冰的時候</b>：Aurora 號' + _ws_t(re.sub(r'^沒有流冰時，', '', A['refund']['no_ice'].split('；')[0])) + '；Garinko 號官方沒寫，但因為看不到流冰自己取消要收取消費。')
+    if A['reservation'].get('needed') == 'partial' and G['reservation'].get('needed') == 'partial':
+        out.append('<b>兩艘都不是完全預約制</b>，當天有空位就能上船；客滿會被拒，官方都建議先預約。')
+    aj = _ws_get(A, 'access', '札幌')
+    gb = _ws_get(G, 'access', '札幌')
+    if aj and aj.get('fare') and gb and gb.get('fare'):
+        lb = _ws_rx(r'直達札幌最晚 ([\d:]+) 網走站發', aj.get('last_back'))
+        gm = _ws_rx(r'約 [\d 小時分]+', gb['mins'], 0) or gb['mins']
+        out.append(f'<b>從札幌</b>：去網走搭 JR 特急直達 {aj["fare"]:,} 円、{_ws_t(_ws_rx(r"^([^，]+)", aj["mins"]))}'
+                   + (f'，直達回札幌最晚 {lb} 網走發' if lb else '')
+                   + f'；去紋別搭高速巴士 {gb["fare"]:,} 円、{_ws_t(gm.strip())}，紋別沒有 JR。')
+    xb = _ws_get(G, 'access', '網走')
+    xs = next((u for u in G.get('upcoming') or [] if 'Express Bus' in u['what'] and u['kind'] == 'from'), None)
+    xe = next((u for u in G.get('upcoming') or [] if 'Express Bus' in u['what'] and u['kind'] == 'until'), None)
+    if xb and xb.get('fare') and xs and xe:
+        out.append(f'<b>網走和紋別之間</b>：{_ws_d(xs["date"], False)}～{_ws_d(xe["date"], False)} 有冬季 Express Bus 連接 Aurora 號乘船處和 Garinko 號乘船處，'
+                   f'{xb["fare"]:,} 円，要在 3 天前預約。')
+    return out
+
+
+def _ib_faq(D):
+    A, G = _ib_ag(D)
+    q = []
+    ab = _ws_fee(A, '大人', '大型船')
+    g1, g2 = _ws_fee(G, '大人', '1 月與 3 月'), _ws_fee(G, '大人', '2 月')
+    ah = next((h for h in A['highlights'] if h['name'] == '大型船 Aurora'), None)
+    gh = next((h for h in G['highlights'] if '螺旋' in h['name']), None)
+    if ah and gh and ab and g1:
+        q.append(('網走 Aurora 號和紋別 Garinko 號差在哪？',
+                  f'Aurora 號在網走，{_ws_t(ah["what"].split("；")[0])}，大人 {ab["price"]:,} 円。'
+                  f'Garinko 號在紋別，{_ws_t(gh["what"].split("；")[0])}，大人 {g1["price"]:,} 円起。'))
+    tip = next((t['text'] for t in A['winter_tips'] if '不保證' in t['text']), None)
+    if tip:
+        q.append(('一定看得到流冰嗎？', _ws_t(tip)))
+    if (A.get('refund') or {}).get('no_ice') and (G.get('refund') or {}).get('no_ice'):
+        q.append(('沒有流冰還會開船嗎？可以退費嗎？',
+                  'Aurora 號：' + _ws_t(A['refund']['no_ice']) + ' Garinko 號：' + _ws_t(G['refund']['no_ice'])))
+    st = _ws_rx(r'因天候、海況停航：([^。]+)。', (A.get('refund') or {}).get('text'))
+    if st:
+        q.append(('天氣不好停航會退錢嗎？', f'Aurora 號：{_ws_t(st)}。Garinko 號一般冬季航班的退費方式官方沒寫。'))
+    q.append(('要先預約嗎？', 'Aurora 號：' + _ws_t(A['reservation']['text'].split('。')[0]) + '。Garinko 號：'
+              + _ws_t(G['reservation']['text'].split('。')[0]) + '。'))
+    if g1 and g2 and g2['price'] > g1['price']:
+        q.append(('2 月比較貴嗎？', f'Garinko 號 2 月大人 {g2["price"]:,} 円，1 月和 3 月 {g1["price"]:,} 円。'
+                  + (f'Aurora 號大型船不分月份 {ab["price"]:,} 円。' if ab else '')))
+    aj, gb = _ws_get(A, 'access', '札幌'), _ws_get(G, 'access', '札幌')
+    if aj and gb:
+        q.append(('從札幌怎麼去？', 'Aurora 號：' + _ws_t(aj['steps']) + ' Garinko 號：' + _ws_t(gb['steps'])))
+    ps = next((p for p in G['passes'] if '紋別沒有 JR' in (p.get('covers') or '')), None)
+    if ps:
+        q.append(('北海道鐵路周遊券能用嗎？', '可以坐 JR 到網走；' + _ws_t(ps['covers'].split('；', 1)[1]) if '；' in ps['covers'] else _ws_t(ps['covers'])))
+    return q
+
+
+# --- 層雲峽溫泉冰瀑祭 ---
+def _sk_picks(D):
+    out = []
+    wd = next((h for h in D['hours'] if h['period'] == '平日'), None)
+    we = next((h for h in D['hours'] if '週六' in h['period']), None)
+    if wd and we:
+        out.append(f'<b>{_ws_t(D.get("edition") or "")}</b> {_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}，'
+                   f'平日 {_ws_hm(wd["open"])}～{_ws_hm(wd["close"])}、週末假日 {_ws_hm(we["open"])}～{_ws_hm(we["close"])}'
+                   + (f'，最後入場 {_ws_hm(wd["last_entry"])}' if wd.get('last_entry') else '') + '。')
+    f = D['fees'][0] if D['fees'] else None
+    if f and f.get('price'):
+        out.append(f'<b>協力金</b> {f["price"]:,} 円；兒童是否同價官方沒寫。')
+    ak = _ws_get(D, 'access', '旭川')
+    if ak and ak.get('fare'):
+        dl = _ws_rx(r'直達旭川最晚 ([\d:]+) 層雲峽發', ak.get('last_back'))
+        kk = _ws_rx(r'看完平日晚場：([\d:]+) 層雲峽發往上川', ak.get('last_back'))
+        out.append(f'<b>從旭川</b>：道北巴士直達 {ak["fare"]:,} 円、{_ws_t(_ws_rx(r"^約 [^（]+", ak["mins"], 0) or ak["mins"])}。'
+                   + (f'直達旭川的末班 {dl} 就從層雲峽開走，<mark>平日 {_ws_hm(wd["open"])} 才開場</mark>，晚上看完要搭 {kk} 往上川的巴士再轉 JR，或住在層雲峽溫泉。'
+                      if dl and kk and wd and dl <= wd['open'] else ''))
+    sp = _ws_get(D, 'access', '札幌')
+    if sp and sp.get('fare'):
+        ar = _ws_rx(r'([\d:]+) 到札幌', sp.get('last_back'))
+        dp = _ws_rx(r'^當天回札幌：([\d:]+) 層雲峽發', sp.get('last_back'))
+        out.append(f'<b>從札幌</b>：JR 特急到旭川再轉巴士，單程 {sp["fare"]:,} 円、{_ws_t(sp["mins"])}'
+                   + (f'；當天回札幌最晚 {dp} 層雲峽發，{ar} 到札幌' if ar and dp else '') + '。')
+    if D['passes']:
+        out.append('<b>' + '、'.join(html.escape(p['name']) for p in D['passes']) + '</b>可以坐 JR 到旭川，道北巴士要另外付。')
+    return out
+
+
+def _sk_faq(D):
+    q = []
+    wd = next((h for h in D['hours'] if h['period'] == '平日'), None)
+    we = next((h for h in D['hours'] if '週六' in h['period']), None)
+    if wd and we:
+        q.append(('層雲峽冰瀑祭 2027 是什麼時候？',
+                  f'{_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}。平日 {_ws_hm(wd["open"])}～{_ws_hm(wd["close"])}，'
+                  f'週六日與國定假日 {_ws_hm(we["open"])}～{_ws_hm(we["close"])}' + (f'，最後入場 {_ws_hm(wd["last_entry"])}。' if wd.get('last_entry') else '。')))
+    f = D['fees'][0] if D['fees'] else None
+    if f:
+        q.append(('要門票嗎？', f'收協力金 {_ws_t(f["price_text"])}' + (f'；{_ws_t(f["note"])}' if f.get('note') else '。')))
+    ak = _ws_get(D, 'access', '旭川')
+    if ak:
+        q.append(('從旭川怎麼去？', _ws_t(ak['steps']) + (f' 車資 {ak["fare"]:,} 円，{_ws_t(ak["mins"])}。' if ak.get('fare') else '')))
+        if ak.get('last_back'):
+            q.append(('平日晚上看完怎麼回旭川？', _ws_t(ak['last_back'])))
+    sp = _ws_get(D, 'access', '札幌')
+    if sp and sp.get('last_back'):
+        q.append(('從札幌可以當天來回嗎？', _ws_t(sp['last_back'])))
+    if D['winter_tips']:
+        q.append(('要穿什麼？', _ws_t(D['winter_tips'][0]['text'])))
+    return q
+
+
+# --- 千歲・支笏湖冰濤祭 ---
+def _sh_picks(D):
+    out = []
+    lt = _ws_rx(r'點燈從 ([\d:]+) 開始', (D['hours'][0] if D['hours'] else {}).get('note'))
+    out.append(f'<b>會期</b> {_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}'
+               + ('' if D['hours'] and D['hours'][0].get('open') else '，2027 年的開放時間還沒公布')
+               + (f'，點燈 {lt} 起' if lt else '') + '。')
+    wd, we = _ws_fee(D, '平日'), _ws_fee(D, '週六日')
+    kid = _ws_fee(D, '小學生')
+    if wd and we:
+        out.append(f'<b>入場費</b>：國中生以上平日 {wd["price"]:,} 円、週末假日 {we["price"]:,} 円'
+                   + ('，小學生以下免費' if kid and kid.get('price') == 0 else '')
+                   + ('（主辦單位還沒公布 2027 年票價，週末假日的價錢是北海道中央巴士頁面寫的' + (f'；{_ws_t(we["note"]).rstrip("。")}' if we.get('note') else '') + '）') + '。')
+    ev = _ws_get(D, 'access', '札幌（北海道中央巴士定期觀光巴士，傍晚')
+    if ev and ev.get('fare'):
+        dep = _ws_rx(r'([\d:]+) 札幌站北口發', ev.get('steps'))
+        back = _ws_rx(r'([\d:]+) 回到札幌站北口', ev.get('last_back'))
+        out.append(f'<b>從札幌最省事</b>：中央巴士定期觀光巴士點燈場 {ev["fare"]:,} 円'
+                   + (f'，{dep} 札幌發、{back} 回到札幌' if dep and back else '') + '，入場費另付。')
+    tx = _ws_get(D, 'access', '新千歲機場')
+    if tx and tx.get('fare') and tx['from'] == '新千歲機場':
+        out.append(f'<b>從新千歲機場</b>：計程車約 {tx["fare"]:,} 円、{_ws_t(tx["mins"])}。')
+    tip = next((t['text'] for t in D['winter_tips'] if '休息室' in t['text']), None)
+    if tip:
+        out.append('<b>會場沒有休息室和商店</b>：' + _ws_t(tip.split('；', 1)[1] if '；' in tip else tip))
+    return out
+
+
+def _sh_faq(D):
+    q = []
+    lt = _ws_rx(r'點燈從 ([\d:]+) 開始', (D['hours'][0] if D['hours'] else {}).get('note'))
+    q.append(('支笏湖冰濤祭 2027 是什麼時候？', f'{_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}。'
+              + _ws_t((D['hours'][0] if D['hours'] else {}).get('note') or '')))
+    wd, we = _ws_fee(D, '平日'), _ws_fee(D, '週六日')
+    if wd and we:
+        q.append(('入場費多少？', f'國中生以上平日 {wd["price"]:,} 円、週六日與國定假日 {we["price"]:,} 円，小學生以下免費。'
+                  '主辦單位還沒公布 2027 年票價，週末假日的價錢是北海道中央巴士頁面寫的。'
+                  + (_ws_t(we['note']) if we.get('note') else '')))
+    ev = _ws_get(D, 'access', '札幌（北海道中央巴士定期觀光巴士，傍晚')
+    if ev:
+        q.append(('從札幌怎麼去？', _ws_t(ev['steps']) + (f' 大人 {ev["fare"]:,} 円，入場費另付。' if ev.get('fare') else '')))
+    bl = _ws_get(D, 'access', '新千歲機場、千歲站（會期限定')
+    if bl:
+        q.append(('有接駁巴士嗎？', _ws_t(bl['steps']) + ' ' + _ws_t(bl.get('fare_note'))))
+    if D['winter_tips']:
+        q.append(('要注意什麼？', ' '.join(_ws_t(t['text']) for t in D['winter_tips'][:2])))
+    return q
+
+
+# --- 弘前城雪燈籠祭、橫手雪屋 ---
+def _th_hy(D):
+    H = next((s for s in D['sites'] if '弘前' in s['name']), None)
+    Y = next((s for s in D['sites'] if '橫手' in s['name']), None)
+    return H, Y
+
+
+def _th_overlap(H, Y):
+    a = max(H['season']['start'], Y['season']['start'])
+    b = min(H['season']['end'], Y['season']['end'])
+    return (a, b) if a <= b else None
+
+
+def _th_picks(D):
+    H, Y = _th_hy(D)
+    out = []
+    ov = _th_overlap(H, Y)
+    out.append(f'<b>弘前城雪燈籠祭</b> {_ws_d(H["season"]["start"])}～{_ws_d(H["season"]["end"])}；'
+               f'<b>橫手雪屋</b> {_ws_d(Y["season"]["start"])}～{_ws_d(Y["season"]["end"])}'
+               + (f'，{_ws_d(ov[0], False)}～{_ws_d(ov[1], False)} 兩邊同時舉行' if ov else '') + '。')
+    lt = _ws_rx(r'點燈 ([\d:]+)', H['hours'][0].get('note'))
+    nl = _ws_rx(r'全園約 (\d+) 座', next((h['what'] for h in H['highlights'] if h['name'] == '雪燈籠與雪像'), ''))
+    nk = _ws_rx(r'約 (\d+) 座迷你雪屋', next((h['what'] for h in H['highlights'] if '迷你雪屋' in h['name']), ''))
+    hn = (H['fees'][0].get('note') or '') if H['fees'] else ''
+    out.append('<b>弘前</b>：' + ('免費入園，' if H['fees'] and H['fees'][0].get('price') == 0 else '')
+               + (f'雪燈籠與雪像約 {nl} 座、蓮池旁迷你雪屋約 {nk} 座，' if nl and nk else '')
+               + (f'點燈 {lt} 起' if lt else '') + ('；弘前城天守冬天休館' if '天守' in hn and '休館' in hn else '') + '。')
+    ny = _ws_rx(r'市內約有? ?(\d+) 座雪屋', next((h['what'] for h in Y['highlights'] if h['name'].startswith('雪屋（')), ''))
+    yh = Y['hours'][0]
+    out.append(f'<b>橫手</b>：只有兩個晚上，{_ws_hm(yh["open"])}～{_ws_hm(yh["close"])}'
+               + (f'，市內約 {ny} 座雪屋' if ny else '') + '，孩子會請你進雪屋喝甜酒；參觀要不要錢官方沒寫。')
+    th, ty = _ws_get(H, 'access', '東京'), _ws_get(Y, 'access', '東京')
+    if th and ty and th.get('fare') and ty.get('fare'):
+        out.append(f'<b>從東京</b>：新幹線轉 JR 到弘前 {th["fare"]:,} 円、到橫手 {ty["fare"]:,} 円（えきねっと標示的 1 月參考價格，2 月可能不同）。')
+    jp = next((p for p in H['passes'] if p.get('price')), None)
+    if jp:
+        nd = _ws_rx(r'連續 (\d+) 天：大人', jp.get('price_text'))
+        out.append(f'<b>{html.escape(jp["name"])}</b>' + (f'連續 {nd} 天 ' if nd else '') + f'{jp["price"]:,} 円，東北新幹線、秋田新幹線都能坐；{_ws_t(_ws_who(jp.get("who")))}。')
+    return out
+
+
+def _th_faq(D):
+    H, Y = _th_hy(D)
+    q = []
+    hf = H['fees'][0] if H['fees'] else None
+    if hf:
+        q.append(('弘前城雪燈籠祭要門票嗎？', f'{_ws_t(hf["price_text"])}。{_ws_t(hf.get("note"))}'))
+    q.append(('弘前城雪燈籠祭幾點點燈？', '；'.join(f'{_ws_t(h["period"])} {_ws_hm(h["open"])}～{_ws_hm(h["close"])}，{_ws_t(h.get("note")).rstrip("。")}' for h in H['hours']) + '。'))
+    yk = next((h for h in Y['highlights'] if h['name'].startswith('雪屋（')), None)
+    if yk:
+        q.append(('橫手雪屋是什麼？可以進去嗎？', _ws_t(yk['what']) + ' 參觀與甜酒要不要付費，官方沒寫。'))
+    q.append(('橫手雪屋 2027 是哪天？', _ws_t(Y['season']['text'])))
+    ov = _th_overlap(H, Y)
+    if ov:
+        q.append(('弘前和橫手可以排同一趟嗎？', f'{_ws_d(ov[0])}～{_ws_d(ov[1])}兩個祭典同時舉行；弘前在青森縣、橫手在秋田縣，兩地之間怎麼走要另外查 JR 時刻。'))
+    th, ty = _ws_get(H, 'access', '東京'), _ws_get(Y, 'access', '東京')
+    if th and ty:
+        q.append(('從東京怎麼去？', '弘前：' + _ws_t(th['steps']) + f' {th["fare"]:,} 円，{_ws_t(th["mins"])}。'
+                  + '橫手：' + _ws_t(ty['steps']) + f' {ty["fare"]:,} 円，{_ws_t(ty["mins"])}。'))
+    jp = next((p for p in H['passes'] if p.get('price')), None)
+    if jp:
+        q.append((f'{jp["name"]}誰能買？', _ws_t(jp['who'])))
+    return q
+
+
+_WS_PAGES = [
+    ('tomamu-icevillage.json', {
+        'url': '/japan-tomamu-ice-village/', 'crumb': ('北海道', '/hokkaido/'), 'short': 'TOMAMU 愛絲冰城',
+        'title': '星野 TOMAMU 愛絲冰城（冰之村）2026～27：開放日期、入場費、冰之教堂與冰之酒店、從札幌怎麼去',
+        'h1': '星野 TOMAMU 愛絲冰城（冰之村）2026～27：幾號開、要不要錢、從札幌當天來回怎麼搭',
+        'by': '資料來自星野 TOMAMU 與 JR 北海道官網',
+        'past': '2026～27 這一季的愛絲冰城已經結束，下面是這一季的資料；下一季日期公布後會更新。',
+        'lede': '北海道 TOMAMU 度假村每年冬天用冰蓋出一座小鎮，有冰做的教堂、酒吧、旅館和溜滑梯，只在晚上點燈開放。'
+                '不住度假村也能買票進去，但回札幌的巴士比冰城開門還早收班，當天來回要算好 JR 末班。',
+        'see_h': '裡面有什麼',
+        'access_lede': 'TOMAMU 站只停特急，全車指定席，站內沒有售票處；到站後轉度假村的免費接駁巴士（官方沒寫費用，住客和當日來回都能搭）。',
+        'see_also': '北海道冬天其他活動：<a href="/sapporo/snow-festival/">札幌雪祭 2027</a>、'
+                    '<a href="/sapporo/otaru-snow-light-path/">小樽雪燈之路 2027</a>、<a href="/japan-ryuhyo-monogatari/">流冰物語號</a>；'
+                    '從新千歲機場進札幌，看<a href="/sapporo/new-chitose-airport-to-city/">新千歲機場到札幌</a>。',
+        'event': '星野 TOMAMU 愛絲冰城 2026～27', 'locality': '勇払郡占冠村', 'region': '北海道',
+        'picks': _tm_picks, 'faq': _tm_faq,
+        'desc': lambda D: (f'星野 TOMAMU 愛絲冰城 2026～27 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
+                           f'每天 {_ws_hm(D["hours"][0]["open"])}～{_ws_hm(D["hours"][0]["close"])}，非住客入場費、'
+                           '冰之教堂與冰之酒店開放日、霧冰平台纜車、從札幌與新千歲機場怎麼去、回程末班。'),
+    }),
+    ('jigokudani.json', {
+        'url': '/japan-snow-monkey/', 'crumb': ('中部・北陸', '/chubu/'), 'short': '地獄谷野猿公苑',
+        'in_season': '現在是冬季開園時間，到 {end}為止。',
+        'title': '地獄谷野猿公苑（雪猴泡溫泉）2026～27：冬季開園時間、門票、網路票、從長野和東京怎麼去',
+        'h1': '地獄谷野猿公苑：看雪猴泡溫泉要幾點去、門票、從長野和東京怎麼去',
+        'by': '資料來自地獄谷野猿公苑、長野電鐵與長電巴士官網',
+        'past': '這一季的冬季資料已經過期，下面是 2026～27 冬季的內容；新一季公布後會更新。',
+        'lede': '長野縣山之內町的地獄谷野猿公苑，冬天可以看到野生日本獼猴泡在溫泉裡取暖。'
+                '猴子是野生的，不保證會出現；從巴士站還要在雪地走 30 分鐘以上。',
+        'see_h': '看什麼',
+        'access_lede': '最近的車站是長野電鐵的湯田中站，從長野站搭急行巴士可以直達公苑前的スノーモンキーパーク站。',
+        'see_also': '冬天其他看雪的地方：<a href="/japan-snow-day-trip/">當天來回看雪</a>、<a href="/japan-zao-juhyo/">藏王樹冰</a>、'
+                    '<a href="/japan-ginzan-onsen/">銀山溫泉</a>；JR 周遊券怎麼用，看<a href="/japan-jr-pass/">JR Pass 劃位</a>。',
+        'picks': _jg_picks, 'faq': _jg_faq,
+        'desc': lambda D: (f'地獄谷野猿公苑冬季 {_ws_hm(D["hours"][0]["open"])}～{_ws_hm(D["hours"][0]["close"])}，'
+                           '猴子什麼時候泡溫泉、網路票與現場票價、冬季網路票優先入園、長野站急行巴士、雪猴通票、要走多遠穿什麼。'),
+    }),
+    ('drift-icebreaker.json', {
+        'url': '/japan-drift-ice-icebreaker/', 'crumb': ('北海道', '/hokkaido/'), 'short': '流冰破冰船',
+        'site_short': ['網走 Aurora 號', '紋別 Garinko 號'], 'hr_last': False, 'hr_label': '首班～末班出航',
+        'in_season': '現在是冬季航期，到 {end}為止。',
+        'title': '北海道流冰破冰船 2027：網走 Aurora 號、紋別 Garinko 號的航期、班次、票價、預約與怎麼去',
+        'h1': '流冰破冰船 2027：網走 Aurora 號還是紋別 Garinko 號',
+        'by': '資料來自 Aurora 號、Garinko 號官網、JR 北海道與氣象廳',
+        'past': '2027 年冬季航期已經結束，下面是這一季的資料；下一季公布後會更新。',
+        'lede': '鄂霍次克海沿岸冬天有兩艘觀光破冰船：網走的 Aurora 號靠船身重量壓碎流冰，紋別的 Garinko 號用船頭螺旋鑽破冰。'
+                '流冰是自然現象，每年來得早晚差很多，不保證看得到。',
+        'see_h': '船上看什麼',
+        'see_also': '網走還可以搭<a href="/japan-ryuhyo-monogatari/">流冰物語號</a>沿著海岸看流冰；'
+                    '北海道冬天其他活動：<a href="/japan-sounkyo-ice-fall-festival/">層雲峽冰瀑祭</a>、'
+                    '<a href="/japan-tomamu-ice-village/">TOMAMU 愛絲冰城</a>、<a href="/sapporo/snow-festival/">札幌雪祭</a>。',
+        'events': [None, None],
+        'picks': _ib_picks, 'faq': _ib_faq, 'extra': _ib_ext,
+        'desc': lambda D: ('網走 Aurora 號 ' + '、紋別 Garinko 號 '.join(
+            f'{_ws_d(s["season"]["start"], False)}～{_ws_d(s["season"]["end"], False)}' for s in D['sites'])
+            + ' 冬季航期，班次、大人票價、要不要預約、沒有流冰會不會開、從札幌怎麼去，流冰初日平年值。'),
+    }),
+    ('sounkyo-icefall.json', {
+        'url': '/japan-sounkyo-ice-fall-festival/', 'crumb': ('北海道', '/hokkaido/'), 'short': '層雲峽冰瀑祭',
+        'in_season': '現在是會期中，到 {end}為止。',
+        'title': '層雲峽溫泉冰瀑祭 2027：日期、開放時間、協力金、從旭川和札幌怎麼去、平日晚上怎麼回',
+        'h1': '層雲峽溫泉冰瀑祭 2027：幾號開、幾點開、平日晚上看完怎麼回旭川',
+        'by': '資料來自層雲峽觀光協會、道北巴士與 JR 北海道',
+        'past': '這一屆冰瀑祭已經結束，下面是這一屆的資料；下一屆公布後會更新。',
+        'lede': '大雪山腳下的層雲峽溫泉每年冬天用冰柱、冰牆蓋出一座冰之會場，晚上打上彩色燈光。'
+                '會場在溫泉街旁邊，平日傍晚才開，回旭川的直達巴士收班很早，要先算好回程或住一晚。',
+        'see_h': '會場有什麼',
+        'see_also': '北海道冬天其他活動：<a href="/japan-shikotsu-ice-festival/">支笏湖冰濤祭</a>、'
+                    '<a href="/japan-drift-ice-icebreaker/">流冰破冰船</a>、<a href="/japan-tomamu-ice-village/">TOMAMU 愛絲冰城</a>；'
+                    '去旭川看<a href="/sapporo/sapporo-to-asahikawa/">札幌到旭川怎麼去</a>。',
+        'event': '層雲峽溫泉冰瀑祭 2027', 'locality': '上川郡上川町', 'region': '北海道',
+        'picks': _sk_picks, 'faq': _sk_faq,
+        'desc': lambda D: (f'層雲峽溫泉冰瀑祭 2027 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
+                           '平日與週末開放時間、協力金、從旭川搭道北巴士、從札幌當天來回、平日晚上看完怎麼回旭川。'),
+    }),
+    ('shikotsu-icefest.json', {
+        'url': '/japan-shikotsu-ice-festival/', 'crumb': ('北海道', '/hokkaido/'), 'short': '支笏湖冰濤祭',
+        'hr_last': False, 'in_season': '現在是會期中，到 {end}為止。',
+        'title': '千歲・支笏湖冰濤祭 2027：日期、入場費、點燈時間、從札幌和新千歲機場怎麼去',
+        'h1': '支笏湖冰濤祭 2027：幾號開、入場費、從札幌和新千歲機場怎麼去',
+        'by': '資料來自北海道觀光機構、札幌觀光協會與北海道中央巴士',
+        'past': '2027 年的冰濤祭已經結束，下面是這一季的資料；下一屆公布後會更新。',
+        'lede': '支笏湖冰濤祭把湖水噴在骨架上凍成大大小小的冰雕，白天透出湖水的藍色，晚上點燈。'
+                '會場在支笏湖溫泉，離新千歲機場不遠，但沒有鐵路，要搭巴士、計程車或開車。',
+        'see_h': '會場有什麼',
+        'see_also': '北海道冬天其他活動：<a href="/japan-sounkyo-ice-fall-festival/">層雲峽冰瀑祭</a>、'
+                    '<a href="/sapporo/snow-festival/">札幌雪祭</a>、<a href="/sapporo/otaru-snow-light-path/">小樽雪燈之路</a>；'
+                    '從機場進札幌看<a href="/sapporo/new-chitose-airport-to-city/">新千歲機場到札幌</a>。',
+        'event': '千歲・支笏湖冰濤祭 2027', 'locality': '千歲市', 'region': '北海道',
+        'picks': _sh_picks, 'faq': _sh_faq,
+        'desc': lambda D: (f'千歲・支笏湖冰濤祭 2027 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
+                           '平日與週末入場費、點燈時間、札幌出發的定期觀光巴士、新千歲機場計程車、會場要注意什麼。'),
+    }),
+    ('tohoku-snow.json', {
+        'url': '/japan-hirosaki-yokote-snow-festival/', 'crumb': ('東北', '/tohoku/'), 'short': '弘前雪燈籠祭、橫手雪屋',
+        'site_short': ['弘前城雪燈籠祭', '橫手雪屋'], 'hr_last': False, 'in_season': '現在是會期中，到 {end}為止。',
+        'title': '弘前城雪燈籠祭、橫手雪屋 2027：日期、點燈時間、要不要錢、從東京怎麼去',
+        'h1': '弘前城雪燈籠祭、橫手雪屋 2027：日期、點燈時間、從東京怎麼去',
+        'by': '資料來自弘前觀光會議協會、橫手市與 JR 東日本',
+        'past': '2027 年的兩個雪祭都已經結束，下面是這一季的資料；下一屆公布後會更新。',
+        'lede': '2 月中旬東北有兩個雪的祭典：青森縣弘前城的雪燈籠祭，和秋田縣橫手市的雪屋（かまくら）。'
+                '弘前在城跡公園裡擺滿雪燈籠，橫手只有兩個晚上，孩子在雪屋裡請路過的人喝甜酒。',
+        'see_h': '看什麼',
+        'see_also': '東北冬天其他地方：<a href="/japan-zao-juhyo/">藏王樹冰</a>、<a href="/japan-ginzan-onsen/">銀山溫泉</a>；'
+                    'JR 周遊券怎麼劃位看<a href="/japan-jr-pass/">JR Pass 劃位</a>。',
+        'events': [('弘前城雪燈籠祭 2027', '弘前市', '青森縣'), ('橫手雪祭「雪屋」2027', '橫手市', '秋田縣')],
+        'picks': _th_picks, 'faq': _th_faq,
+        'desc': lambda D: ('弘前城雪燈籠祭 ' + '、橫手雪屋 '.join(
+            f'{_ws_d(s["season"]["start"], False)}～{_ws_d(s["season"]["end"], False)}' for s in D['sites'])
+            + '，點燈時間、要不要錢、雪屋是什麼、從東京搭新幹線怎麼去、JR 東日本鐵路周遊券。'),
+    }),
+]
+for _wf, _wc in _WS_PAGES:
+    if os.path.exists(_wf):
+        _ws_page(json.load(open(_wf, encoding='utf-8')), _wc)
+
+
+# ---------- 機場進市區怎麼選：成田、羽田、關西 ----------
+# 資料在 airport-city.json（2026-12-02 查，每個數字引業者或機場官網）。三頁共用一個產生函式，
+# 結論句裡的車資與時間都從資料當場拿，資料改了句子跟著變。upcoming 的日期過了而資料還沒重查，建置時會提醒。
+if os.path.exists('airport-city.json'):
+    APC = json.load(open('airport-city.json', encoding='utf-8'))
+    _apc_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _APC_PAGE = {'NRT': '/tokyo/narita-airport-to-city/', 'HND': '/tokyo/haneda-airport-to-city/',
+                 'KIX': '/osaka/kansai-airport-to-city/', 'CTS': '/sapporo/new-chitose-airport-to-city/',
+                 'NGO': '/nagoya/chubu-airport-to-city/', 'FUK': '/fukuoka/fukuoka-airport-to-city/',
+                 'OKA': '/okinawa/naha-airport-to-city/', 'SDJ': '/sendai/sendai-airport-to-city/',
+                 'HIJ': '/hiroshima/hiroshima-airport-to-city/', 'HKD': '/hakodate/hakodate-airport-to-city/',
+                 'KOJ': '/kagoshima/kagoshima-airport-to-city/'}
+    _APC_NAME = {'NRT': '成田機場到市區', 'HND': '羽田機場到市區', 'KIX': '關西機場到大阪、京都',
+                 'CTS': '新千歲機場到札幌', 'NGO': '中部機場到名古屋', 'FUK': '福岡機場到博多、天神',
+                 'OKA': '那霸機場到市區', 'SDJ': '仙台機場到仙台站', 'HIJ': '廣島機場到廣島站',
+                 'HKD': '函館機場到函館站', 'KOJ': '鹿兒島機場到市區'}
+    _APC_CITY = {'NRT': ('東京', '/tokyo/'), 'HND': ('東京', '/tokyo/'), 'KIX': ('大阪', '/osaka/'),
+                 'CTS': ('札幌', '/sapporo/'), 'NGO': ('名古屋', '/nagoya/'), 'FUK': ('福岡', '/fukuoka/'),
+                 'OKA': ('沖繩', '/okinawa/'), 'SDJ': ('仙台', '/sendai/'), 'HIJ': ('廣島', '/hiroshima/'),
+                 'HKD': ('函館', '/hakodate/'), 'KOJ': ('鹿兒島', '/kagoshima/')}
+    _APC_HAVE = {a['code'] for a in APC['airports']}
+    _APC_ICON = {'train': '🚆', 'bus': '🚌', 'ferry': '⛴️', 'taxi': '🚕'}
+    _APC_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
+    _apc_url_re = re.compile(r'（https?://[^）]*）')
+
+    def _apc_t(s):
+        return html.escape(_apc_url_re.sub('', s or ''))
+
+    def _apc_min(r):
+        m = r.get('mins')
+        if m is None:
+            return None
+        if isinstance(m, int):
+            return m
+        n = re.search(r'\d+', str(m))
+        return int(n.group()) if n else None
+
+    def _apc_mins(r):
+        m = r.get('mins')
+        if m is None:
+            return '官網沒寫' if '沒寫' in (r.get('transfer_note') or '') else '還沒確認'
+        k = r.get('mins_kind') or ''
+        s = str(m).replace('約 ', '約')
+        if s.startswith('約'):
+            return '約 ' + s[1:] + ' 分'
+        if '最短' in k or '最快' in k:
+            return '最快 ' + s + ' 分'
+        if k.startswith('約'):
+            return '約 ' + s + ' 分'
+        return s + ' 分'
+
+    def _apc_mk(r):
+        # mins_kind 括號裡的補充（從哪個航廈出發、一天幾班），日期與「路線檢索」這類字拿掉
+        m = re.search(r'（(.*)）', r.get('mins_kind') or '')
+        if not m:
+            return ''
+        s = re.sub(r'\d{4}-\d{2}(-\d{2})?( ?起| ?時刻表| ?改正)?[，、]?', '', m.group(1)).strip('，、 ')
+        return '' if s in ('', '自由席', '京急路線檢索', '機場官網') else s
+
+    def _apc_fare(r, short=False):
+        f = r.get('fare')
+        if f is None:
+            return '還沒確認'
+        s = f'{f:,} 円'
+        if r.get('fare_ic') and r['fare_ic'] != f and not short:
+            s += f'<small>（IC {r["fare_ic"]:,}）</small>'
+        return s
+
+    def _apc_who(x):
+        w = x.get('who') or ''
+        if '沒寫' in w:
+            return ''
+        if '任何人' in w or '不限外國人' in w:
+            return '任何人都能買'
+        if '不限外國' in w:
+            return '不限外國旅客'
+        if '日本以外' in w or '外國' in w or '非日本' in w:
+            return '拿台灣護照來觀光的可以買'
+        return '購買條件官網沒寫清楚'
+
+    def _apc_page(a):
+        code = a['code']
+        url = _APC_PAGE[code]
+        opts = {o['key']: o for o in a['options']}
+        routes = a['routes']
+
+        def R(to, opt):
+            return next((r for r in routes if r['to_name'] == to and r['opt'] == opt), None)
+
+        def oname(k):
+            return opts[k]['name'] if k in opts else k
+
+        def fare(to, opt):
+            r = R(to, opt)
+            return _apc_fare(r, True) if r else '還沒確認'
+
+        def mins(to, opt):
+            r = R(to, opt)
+            return _apc_mins(r) if r else '還沒確認'
+
+        dests = []
+        for r in routes:
+            if r['to_name'] not in dests:
+                dests.append(r['to_name'])
+
+        def _dest_sec(i, to):
+            rs = [r for r in routes if r['to_name'] == to]
+            priced = [r for r in rs if r.get('fare')]
+            timed = [r for r in rs if _apc_min(r) is not None and not r.get('mins_partial')]  # 只算一段的（高速船不含 Port Liner）不比
+            cheap = min(priced, key=lambda r: r['fare']) if priced else None
+            fast = min(timed, key=lambda r: _apc_min(r)) if timed else None
+            sm = []
+            if cheap and fast and cheap is fast and len(priced) > 1 and len(timed) > 1:
+                sm.append(f'最便宜也最快：{html.escape(oname(cheap["opt"]))}（{cheap["fare"]:,} 円、{_apc_mins(fast)}）')
+                cheap = fast = None
+            if cheap and len(priced) > 1:
+                sm.append(f'最便宜：{html.escape(oname(cheap["opt"]))}（{cheap["fare"]:,} 円）')
+            if fast and len(timed) > 1:
+                sm.append(f'最快：{html.escape(oname(fast["opt"]))}（{_apc_mins(fast)}）')
+            rows = ''
+            for r in sorted(rs, key=lambda r: (r.get('fare') is None, r.get('fare') or 0)):
+                o = opts.get(r['opt'], {})
+                tn = r.get('transfer_note') or ''
+                sub = html.escape(r['dest_station']) + (f'・{_apc_t(tn)}' if tn else '')
+                ic = (f'<small>IC {r["fare_ic"]:,} 円</small>' if r.get('fare') and r.get('fare_ic') and r['fare_ic'] != r['fare'] else '')
+                rows += (f'<div class="apr"><div class="apm">{_APC_ICON.get(o.get("kind"), "")} <b>{html.escape(oname(r["opt"]))}</b>'
+                         f'<small>到 {sub}</small></div>'
+                         f'<div class="apv" data-l="車資"><b>{_apc_fare(r, True)}</b>{ic}</div>'
+                         f'<div class="apv" data-l="時間">{_apc_mins(r)}{"<small>" + html.escape(_apc_mk(r)) + "</small>" if _apc_mk(r) else ""}</div>'
+                         f'<div class="apv" data-l="換車">{"直達" if not r.get("transfers") else "換 " + str(r["transfers"]) + " 次"}</div></div>')
+            return (f'<h3 id="to-{i}">到{" " if to[:1].isascii() else ""}{html.escape(to)}{"站" if to == "東京" else ""}</h3>'
+                    + (f'<p class="apsm">{"；".join(sm)}</p>' if sm else '')
+                    + f'<div class="aprs">{rows}</div>')
+
+        def _opt_card(o):
+            rows = [('座位', o.get('seat')), ('班次', re.sub(r'^照官方(?:時刻表|檢索)數：', '', o.get('freq') or '') or None),
+                    ('IC 卡', ((_APC_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else ''))
+                     if o.get('ic_ok') or o.get('ic_note') else None),
+                    ('哪裡買', o.get('buy')), ('行李', o.get('luggage'))]
+            return (f'<div class="memo"><b class="mt">{_APC_ICON.get(o.get("kind"), "")} {html.escape(o["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_apc_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_apc_t(o["notes"])}</p>' if o.get('notes') else '')
+                    + (f'<p class="lk"><a href="{html.escape(o["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if o.get('src') else '')
+                    + '</div>')
+
+        def _disc_card(x):
+            rows = [('價格', html.escape(x['price_text']) if x.get('price_text') else f'{x["price"]:,} 円' if x.get('price') else '官網沒寫'),
+                    ('誰能買', (_apc_who(x) + '。' if _apc_who(x) and _apc_who(x) not in (x.get('who') or '') else '')
+                     + ('' if (x.get('who') or '').strip('。 ') in ('任何人', '任何人都能買') else (x.get('who') or ''))),
+                    ('內容', x.get('valid')), ('哪裡買', x.get('where'))]
+            return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{v if k == "價格" else _apc_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_apc_t(x["note"])}</p>' if x.get('note') else '')
+                    + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p></div>')
+
+        ups = [u for u in APC['upcoming'] if code in u.get('airports', [])]
+        up_next = [u for u in ups if u['date'] >= _apc_today[:len(u['date'])]]
+        up_past = [u for u in ups if u['date'] < _apc_today[:len(u['date'])] and u['date'] > APC['checked'][:len(u['date'])]]
+        for u in up_past:
+            print(f'  ⚠ {url} 的「{u["what"][:20]}…」{u["date"]} 已生效，airport-city.json 要重查')
+
+        def _ud(u):
+            d = u['date']
+            return (f'{int(d[:4])}/{int(d[5:7])}/{int(d[8:])}' if len(d) == 10 else f'{int(d[:4])} 年 {int(d[5:7])} 月')
+
+        def dprice(opt, kw):
+            x = next((x for x in a['discounts'] if x['opt'] == opt and kw in x['name']), None)
+            return f'{x["price"]:,}' if x and x.get('price') else '？'
+        _sk1, _nx, _kt = dprice('skyliner', '單程'), dprice('nex', '去回'), dprice('rapit', 'トク割')
+        _hkx = next((x for x in a['discounts'] if x['opt'] == 'haruka'), None)
+        _hkm = re.search(r'京都 ([\d,]+)', _hkx['valid']) if _hkx else None
+        _hk = _hkm.group(1) if _hkm else '？'
+
+        # 每個機場的標題、開場、結論、FAQ
+        def _ox(k, pat, field='freq'):
+            m = re.search(pat, opts.get(k, {}).get(field) or '')
+            return m.group(1) if m else None
+
+        def _rv(to, opt, k='fare'):
+            return (R(to, opt) or {}).get(k)
+        _txn = opts.get('taxi', {}).get('notes') or ''
+        _txq = ('計程車有定額嗎？', _apc_t(_txn) if _txn else '還沒確認。')
+
+        if code == 'NRT':
+            title = '成田機場到市區怎麼選：Skyliner、N\'EX、Access 特急、巴士的車資與時間（2026）'
+            h1 = '成田機場到上野、東京站、新宿、淺草怎麼去：Skyliner、N\'EX 還是巴士'
+            desc = (f'成田機場進東京市區的每一種方法：Skyliner 到上野 {fare("上野", "skyliner")}、N\'EX 到東京站 {fare("東京", "nex")}、'
+                    f'京成本線 {fare("上野", "keisei_main")}、TYO-NRT 巴士 {fare("東京", "tyo_nrt")}，依目的地比車資、時間、要不要換車，外國旅客優惠票誰能買。')
+            lede = ('成田離東京市區遠，同樣到上野，最快和最慢的電車差了 40 分鐘以上。先看你住哪一站附近，再看下面的表；'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>上野、日暮里</b>：Skyliner 最快，到上野 {mins("上野", "skyliner")}、{fare("上野", "skyliner")}；'
+                f'外國旅客買優惠票單程 {_sk1} 円。只想省錢就搭京成本線，{fare("上野", "keisei_main")}，但要 {mins("上野", "keisei_main")}。',
+                f'住<b>淺草</b>：Access 特急直達淺草不用換車，{fare("淺草", "access_express")}、{mins("淺草", "access_express")}。',
+                f'住<b>東京站、銀座</b>：最便宜是 TYO-NRT 巴士 {fare("東京", "tyo_nrt")}（{mins("東京", "tyo_nrt")}）；'
+                f'不想塞車就搭 N\'EX，{fare("東京", "nex")}、{mins("東京", "nex")}。',
+                f'住<b>新宿、澀谷、池袋</b>：N\'EX 到新宿、澀谷 {fare("新宿", "nex")}，不用換車；'
+                f'Skyliner 到日暮里轉 JR 到新宿 {fare("新宿", "skyliner")}、{mins("新宿", "skyliner")}；利木津巴士到新宿站西口 {fare("新宿", "limousine")}。',
+                '搭<b>第3航廈</b>（台灣廉航多半在這）：第3航廈沒有車站，要走到第2航廈的「空港第2ビル駅」，約 10 分鐘。',
+            ]
+            faq = [
+                ('Skyliner 和 N\'EX 怎麼選？',
+                 f'看你住哪。Skyliner 走京成線到日暮里、上野，到上野 {mins("上野", "skyliner")}、{fare("上野", "skyliner")}；'
+                 f'N\'EX 是 JR，到東京站 {fare("東京", "nex")}、{mins("東京", "nex")}，到新宿、澀谷、品川 {fare("新宿", "nex")}，都不用換車。'
+                 f'外國旅客 Skyliner 單程優惠票 {_sk1} 円；N\'EX 東京去回車票 {_nx} 円（14 天內來回）。'),
+                ('成田到上野最便宜怎麼搭？',
+                 f'京成本線，{fare("上野", "keisei_main")}，但要 {mins("上野", "keisei_main")}。'
+                 f'趕時間就搭 Skyliner（{mins("上野", "skyliner")}）。'),
+                ('第3航廈怎麼去搭電車？', _apc_url_re.sub('', a['terminal_note'])),
+                ('可以直接刷 Suica、PASMO 進站嗎？',
+                 'Access 特急、京成本線、JR 總武線快速可以直接刷 IC 卡進站。Skyliner 的車資可以用 IC 卡付，但要另外買 Skyliner 特急券，'
+                 '沒買特急券就上車要多付 300 円。N\'EX 可以用 Suica 搭配特急券搭。巴士各家規定不一樣，看下面每一種方式的說明。'),
+                ('利木津巴士要先預約嗎？',
+                 '利木津是對號座，網路預約一個月前開放，機場售票櫃台也能買當天的票。'
+                 'TYO-NRT 巴士在航廈內的櫃台買指定時段的車票，目前不接受事前預約。'),
+            ]
+        elif code == 'HND':
+            title = '羽田機場到市區怎麼選：京急、單軌電車、利木津巴士的車資與時間（2026）'
+            h1 = '羽田機場到品川、新宿、澀谷、淺草怎麼去：京急、單軌電車還是巴士'
+            desc = (f'羽田機場第3航廈進東京市區：京急到品川 {fare("品川", "keikyu")}、單軌電車到濱松町 {fare("濱松町", "monorail")}、'
+                    f'利木津巴士到新宿 {fare("新宿", "limousine")}，依目的地比車資、時間、要不要換車，還有深夜班次與優惠票。')
+            lede = ('羽田離市區近，搭哪一種都不貴，差別在要不要換車、行李多不多。'
+                    '先看你住哪一站附近，再看下面的表；每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>品川、淺草、橫濱</b>：京急最方便，到品川 {fare("品川", "keikyu")}、{mins("品川", "keikyu")}；'
+                f'直通都營淺草線到淺草 {fare("淺草", "keikyu")}、不用換車；到橫濱 {fare("橫濱", "keikyu")}。',
+                f'住<b>新宿、澀谷、池袋</b>：電車是京急到品川轉 JR，到新宿 {fare("新宿", "keikyu")}、{mins("新宿", "keikyu")}；'
+                f'行李多就搭利木津巴士，到新宿站西口 {fare("新宿", "limousine")}、{mins("新宿", "limousine")}，不用換車。',
+                f'住<b>濱松町、大門一帶</b>：單軌電車到濱松町 {fare("濱松町", "monorail")}、機場快速 {mins("濱松町", "monorail")}。',
+                f'住<b>東京站、上野</b>：京急到品川轉 JR，到東京站 {fare("東京", "keikyu")}、到上野 {fare("上野", "keikyu")}。',
+            ]
+            faq = [
+                ('京急和單軌電車怎麼選？',
+                 f'京急到品川 {fare("品川", "keikyu")}、{mins("品川", "keikyu")}，還直通都營淺草線到淺草、押上、新橋不用換車；'
+                 f'往東京、新宿、澀谷、池袋、上野要在品川轉 JR。單軌電車只到濱松町（{fare("濱松町", "monorail")}，機場快速 {mins("濱松町", "monorail")}），'
+                 '再轉 JR 山手線。'),
+                ('到新宿搭電車還是巴士？',
+                 f'京急到品川轉 JR，{fare("新宿", "keikyu")}、{mins("新宿", "keikyu")}；利木津巴士到新宿站西口 {fare("新宿", "limousine")}、'
+                 f'{mins("新宿", "limousine")}，不用換車，第3航廈出發班次很多。行李多、不想在品川拖著行李換車就搭巴士。'),
+                ('半夜到羽田還有車嗎？',
+                 '利木津巴士有深夜早朝班次，第3航廈 0:20、1:00、1:40、2:20 開往新宿駅西口、Busta 新宿、東新宿、池袋駅東口，2,800 円。'
+                 '電車的末班時間另外整理在本站的機場末班車頁。'),
+                ('有優惠票嗎？',
+                 '本頁整理的兩種都不限外國人。京急羽得＆東京地鐵券 1,600 円起（羽田⇔泉岳寺來回加地鐵 24 小時），只能透過 ANA、JAL 的 App 或晴空塔套票買，機場現場不賣；'
+                 '單軌電車週末與假日有到山手線各站 590 円的優惠車票，售票機就買得到。'),
+                ('可以直接刷 Suica、PASMO 嗎？',
+                 '京急、單軌電車都可以直接刷 IC 卡進站，京急還能用信用卡感應搭車。利木津巴士在機場的自動售票機可以用 IC 卡付款。'),
+            ]
+        elif code == 'CTS':
+            def _rx(to, opt, pat, field='transfer_note'):
+                r = R(to, opt)
+                m = re.search(pat, (r or {}).get(field) or '') if r else None
+                return m.group(1) if m else None
+            _ot = _rx('小樽', 'airport_rapid', r'直通小樽每天 (\d+) 班')
+            _us = _rx('札幌', 'airport_rapid', r'uシート 加 ([\d,]+)')
+            _usx = _rx('札幌', 'airport_rapid', r'えきねっと ([\d,]+)')
+            _sn = next((x for x in a['discounts'] if '登別' in x['name']), None)
+            _tx = opts.get('taxi', {}).get('notes') or ''
+            title = '新千歲機場到札幌怎麼去：JR 快速エアポート、機場巴士的車資、時間與時刻表（2026～27 冬季）'
+            h1 = '新千歲機場到札幌站、大通、薄野、小樽怎麼去：JR 還是機場巴士'
+            desc = (f'新千歲機場進札幌市區的每一種方法：JR 快速エアポート到札幌 {fare("札幌", "airport_rapid")}、{mins("札幌", "airport_rapid")}，'
+                    f'機場巴士到札幌站前、大通、薄野 {fare("薄野", "airport_bus")}，直通小樽的 JR {fare("小樽", "airport_rapid")}，'
+                    '國際線航廈怎麼走、能不能刷 Suica、計程車有沒有定額、12/11 巴士改版。')
+            lede = ('從台灣飛新千歲都降落在國際線航廈。往札幌站搭 JR 最快也最便宜，往大通、薄野、中島公園的飯店，機場巴士可以直接坐到附近。'
+                    '先看你住哪一帶，再看下面的表；每個數字都引業者自己的官網或時刻表。')
+            picks = [
+                f'住<b>札幌站一帶</b>：JR 快速エアポート最便宜也最快，{fare("札幌", "airport_rapid")}、{mins("札幌", "airport_rapid")}。'
+                + (f'想確定有座位，4 號車 uシート 加 {_us} 円' + (f'（えきねっと 買 {_usx} 円）' if _usx else '') + '。' if _us else ''),
+                f'住<b>大通、薄野、中島公園</b>：機場巴士坐到飯店附近，到大通 {mins("大通", "airport_bus")}、到薄野 {mins("薄野", "airport_bus")}，'
+                f'都是 {fare("薄野", "airport_bus")}，不用拖著行李換地鐵。',
+                f'<b>直接去小樽</b>：JR 直通小樽 {fare("小樽", "airport_rapid")}、{mins("小樽", "airport_rapid")}'
+                + (f'，每天 {_ot} 班直通' if _ot else '') + '，要坐終點寫「小樽」的車，「手稲」「ほしみ」行的到不了小樽。',
+                '搭<b>國際線</b>：JR 新千歲機場站在國內線航廈地下 1 樓，從國際線要經連絡設施（有電動步道）走過去；'
+                '往札幌市區的巴士在國際線 84 號乘車處。',
+            ]
+            if _sn:
+                picks.append(f'打算<b>札幌、小樽、登別一起玩</b>：外國旅客的「{html.escape(_sn["name"])}」{_sn["price"]:,} 円起，連續 4 天，'
+                             '機場到札幌、小樽的 JR 都能坐。')
+            faq = [
+                ('新千歲機場到札幌搭 JR 還是巴士？',
+                 f'到札幌站搭 JR，{fare("札幌", "airport_rapid")}、{mins("札幌", "airport_rapid")}，比巴士便宜也比較快。'
+                 f'住大通、薄野、中島公園一帶就搭機場巴士，{fare("薄野", "airport_bus")}，到薄野 {mins("薄野", "airport_bus")}，下車就在飯店區。'),
+                ('可以直接刷 Suica 嗎？',
+                 _apc_t(opts['airport_rapid'].get('ic_note')) + ' 機場巴士：' + _apc_t(opts['airport_bus'].get('ic_note'))),
+                ('新千歲機場到小樽要換車嗎？',
+                 f'不一定。JR 每天有 {_ot or "部分"} 班直通小樽，{fare("小樽", "airport_rapid")}、{mins("小樽", "airport_rapid")}；'
+                 '其他時段在札幌換車。上車前看終點站寫的是不是小樽。'),
+                ('計程車有定額嗎？', _apc_t(_tx) if _tx else '還沒確認。'),
+                ('冬天下大雪 JR 停駛怎麼辦？',
+                 'JR 北海道停駛時會建議改搭機場巴士或計程車；巴士遇到高速公路封閉也可能停駛或大幅延誤。'
+                 '下雪天出發前先看 JR 北海道與巴士公司官網的運行資訊。'),
+            ]
+            if _sn:
+                faq.append(('有外國旅客的優惠票嗎？',
+                            '有，JR 北海道的周遊券都含新千歲機場站：'
+                            + '；'.join(f'{html.escape(x["name"])} {html.escape(x.get("price_text") or "")}' for x in a['discounts'] if x['opt'] == 'airport_rapid')
+                            + '。' + _apc_t(_sn['who']) + '。'))
+        elif code == 'NGO':
+            _lm = opts.get('centrair_limousine', {})
+            _lmn = re.search(r'每天 (\d+) 班', _lm.get('freq') or '')
+            _mt = re.search(r'μチケット（特別車両券）([\d,]+)', opts.get('musky', {}).get('ic_note') or '')
+            _mt = _mt.group(1) if _mt else '？'
+            _bl = opts.get('nagoya_bus_liner', {})
+            _tx = opts.get('taxi', {}).get('notes') or ''
+            title = '中部機場到名古屋怎麼去：名鐵 μSKY、特急、機場巴士的車資與時間（2026）'
+            h1 = '中部國際機場（セントレア）到名古屋站、金山、栄怎麼去：μSKY、名鐵特急還是巴士'
+            desc = (f'中部國際機場進名古屋市區：名鐵 μSKY 到名鐵名古屋 {fare("名古屋", "musky")}、{mins("名古屋", "musky")}，'
+                    f'名鐵特急一般車 {fare("名古屋", "meitetsu_ltd_exp")}，往栄的機場巴士 {fare("栄", "centrair_limousine")}，'
+                    '台灣虎航第2航廈怎麼走、計程車多少錢、深夜巴士。')
+            lede = ('中部機場進名古屋幾乎都搭名鐵，差別在要不要多付 μチケット 坐對號座。'
+                    '先看你住哪一站附近，再看下面的表；每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>名古屋站</b>：名鐵特急的一般車最便宜，{fare("名古屋", "meitetsu_ltd_exp")}、{mins("名古屋", "meitetsu_ltd_exp")}；'
+                f'μSKY 全車對號座 {fare("名古屋", "musky")}、{mins("名古屋", "musky")}，多的是 μチケット {_mt} 円。',
+                f'住<b>金山</b>：名鐵特急 {fare("金山", "meitetsu_ltd_exp")}、μSKY {fare("金山", "musky")}，金山也有停。',
+                f'住<b>栄、伏見</b>：セントレアリムジン 直達栄，{fare("栄", "centrair_limousine")}、{mins("栄", "centrair_limousine")}'
+                + (f'，但每天只有 {_lmn.group(1)} 班' if _lmn else '') + '，第2航廈不能上車。',
+                '搭<b>台灣虎航</b>（第2航廈）：第2航廈沒有車站，走到名鐵中部國際機場站約 7 分鐘，或搭免費航廈接駁巴士。',
+            ]
+            if R('名古屋', 'nagoya_bus_liner'):
+                picks.append(f'<b>半夜才落地</b>：名古屋巴士 エアポートライナー 0:30 發往名古屋站西口，{fare("名古屋", "nagoya_bus_liner")}，只收現金。')
+            faq = [
+                ('μSKY 和名鐵特急怎麼選？',
+                 f'μSKY 全車對號座，到名鐵名古屋 {mins("名古屋", "musky")}，{fare("名古屋", "musky")}（車資加 μチケット {_mt} 円）；'
+                 f'名鐵特急的一般車不劃位，{fare("名古屋", "meitetsu_ltd_exp")}、{mins("名古屋", "meitetsu_ltd_exp")}，'
+                 f'坐 1、2 號車特別車一樣要加 μチケット。想省錢搭特急一般車，想確定有座位搭 μSKY。'),
+                ('可以刷 IC 卡或信用卡搭名鐵嗎？', _apc_t(opts['musky'].get('ic_note'))),
+                ('台灣虎航在第2航廈，怎麼去搭電車？', _apc_url_re.sub('', a['terminal_note'])),
+                ('中部機場搭計程車到名古屋多少錢？', _apc_t(_tx) if _tx else '還沒確認。'),
+                ('有外國旅客的優惠票嗎？',
+                 '名鐵官網的優惠票頁沒有外國旅客限定的機場車票。旅行社平台有在賣標示「限持外國護照」的名鐵機場車票，價格與條件以平台上寫的為準。'),
+            ]
+        elif code == 'FUK':
+            def _ic(to, opt):
+                r = R(to, opt)
+                return f'（IC {r["fare_ic"]:,} 円）' if r and r.get('fare_ic') and r['fare_ic'] != r.get('fare') else ''
+            _tb = R('太宰府', 'tabito')
+            _tbl = re.search(r'末班 ([\d:]+)', (_tb or {}).get('transfer_note') or '')
+            _tcp = next((x for x in a['discounts'] if 'TOURIST CITY' in x['name']), None)
+            _tx = opts.get('taxi', {}).get('notes') or ''
+            title = '福岡機場到博多、天神怎麼去：國際線直達巴士、地鐵、Airport Express 的車資與時間（2026）'
+            h1 = '福岡機場國際線到博多站、天神、太宰府、由布院怎麼去：巴士還是地鐵'
+            desc = (f'福岡機場國際線航廈沒有地鐵站。到博多站搭西鐵直達巴士 {fare("博多", "nishitetsu_direct")}、{mins("博多", "nishitetsu_direct")}，'
+                    f'到天神搭 Airport Express {fare("天神", "airport_express")}，或先搭免費接駁巴士轉地鐵 {fare("博多", "subway")}；'
+                    '直達太宰府、由布院的巴士，計程車與優惠票。')
+            lede = ('從台灣飛福岡都降落在國際線航廈，而地鐵站在國內線航廈那一頭。'
+                    '要搭地鐵得先坐免費接駁巴士過去；不想換車，國際線門口就有直達博多、天神、太宰府、由布院的巴士。'
+                    '每個數字都引業者自己的官網或時刻表。')
+            picks = [
+                f'住<b>博多站一帶</b>：國際線 6、7 號站牌的西鐵直達巴士，{fare("博多", "nishitetsu_direct")}{_ic("博多", "nishitetsu_direct")}、'
+                f'{mins("博多", "nishitetsu_direct")}，不用換車。搭地鐵要先坐免費接駁巴士到國內線航廈（約 10 分鐘），地鐵再 {mins("博多", "subway")}、{fare("博多", "subway")}。',
+                f'住<b>天神</b>：國際線 8 號站牌的 Airport Express 直達天神，{fare("天神", "airport_express")}{_ic("天神", "airport_express")}、'
+                f'{mins("天神", "airport_express")}，<mark>只收 IC 卡和現金</mark>；接駁巴士轉地鐵到天神 {fare("天神", "subway")}。',
+                f'<b>落地直接去太宰府</b>：直達巴士「旅人」{fare("太宰府", "tabito")}、{mins("太宰府", "tabito")}'
+                + (f'，國際線末班 {_tbl.group(1)} 左右，下午晚一點就沒車了' if _tbl else '') + '。',
+                f'<b>落地直接去由布院</b>：高速巴士ゆふいん號 {fare("由布院", "yufuin_go")}、{mins("由布院", "yufuin_go")}，全車指定席要先預約。',
+            ]
+            if _tcp:
+                picks.append(f'<b>一天內在市區跑很多地方</b>：外國旅客的 FUKUOKA TOURIST CITY PASS {_tcp["price"]:,} 円起，地鐵、市區巴士一天不限次數。')
+            faq = [
+                ('福岡機場國際線怎麼搭地鐵？', _apc_url_re.sub('', a['terminal_note'])),
+                ('國際線到博多站搭巴士還是地鐵？',
+                 f'西鐵直達巴士從國際線直接到博多站筑紫口，{fare("博多", "nishitetsu_direct")}、{mins("博多", "nishitetsu_direct")}，不用換車；'
+                 f'地鐵本身到博多只要 {mins("博多", "subway")}、{fare("博多", "subway")}，但要先坐免費接駁巴士到國內線航廈（約 10 分鐘）。'
+                 '行李多就搭直達巴士。'),
+                ('可以刷 Suica 嗎？',
+                 '地鐵：' + _apc_t(opts['subway'].get('ic_note')) + ' 西鐵直達巴士：' + _apc_t(opts['nishitetsu_direct'].get('ic_note'))
+                 + ' Airport Express：' + _apc_t(opts['airport_express'].get('ic_note'))),
+                ('福岡機場可以直接搭巴士去太宰府、由布院嗎？',
+                 f'可以，都從國際線出發。太宰府搭「旅人」{fare("太宰府", "tabito")}、{mins("太宰府", "tabito")}，只有上午到下午早些的班次；'
+                 f'由布院搭ゆふいん號 {fare("由布院", "yufuin_go")}、{mins("由布院", "yufuin_go")}，全車指定席要先預約。'),
+                ('計程車有定額嗎？', _apc_t(_tx) if _tx else '還沒確認。'),
+            ]
+        elif code == 'OKA':
+            _t5 = re.search(r'每天 (\d+) 班', opts.get('tk05', {}).get('freq') or '')
+            _lma = re.search(r'A 區[^；，]*?每天只有 (\d+) 班', opts.get('limousine', {}).get('freq') or '')
+            _yb = re.search(r'每天 (\d+) 班', opts.get('yanbaru_express', {}).get('freq') or '')
+            _d1 = next((x for x in a['discounts'] if '1 日乘車券' in x['name']), None)
+            _d2 = next((x for x in a['discounts'] if '2 日乘車券' in x['name']), None)
+            _bp = next((x for x in a['discounts'] if '周遊券' in x['name']), None)
+            _tx = opts.get('taxi', {}).get('notes') or ''
+            title = '那霸機場到國際通、美國村、瀨長島怎麼去：ゆいレール、機場巴士的車資與時間（2026）'
+            h1 = '那霸機場到國際通、美國村、瀨長島、美麗海水族館、Outlet 怎麼去：單軌電車還是巴士'
+            desc = (f'那霸機場出發：ゆいレール 到國際通的縣廳前 {fare("國際通", "yui_rail")}、{mins("國際通", "yui_rail")}，'
+                    f'北谷美國村直達巴士 {fare("北谷（美國村）", "tk05")}，瀨長島 {fare("瀨長島", "tk02")}，'
+                    f'美麗海水族館 {fare("美麗海水族館", "yanbaru_express")}，能不能刷 Suica、一日券、計程車。')
+            lede = ('那霸市區搭ゆいレール（沖繩單軌電車）就到，北谷、瀨長島、Outlet、美麗海水族館則有從機場直達的巴士。'
+                    '先看你第一站要去哪，再看下面的表；每個數字都引業者自己的官網或時刻表。')
+            picks = [
+                f'住<b>國際通</b>：ゆいレール 到西端的縣廳前站 {fare("國際通", "yui_rail")}、{mins("國際通", "yui_rail")}，'
+                f'到東端的牧志站 {fare("牧志", "yui_rail")}、{mins("牧志", "yui_rail")}，中間的美榮橋站 {fare("美榮橋", "yui_rail")}。'
+                'Suica 等交通 IC 卡可以直接刷。',
+                f'去<b>北谷美國村</b>：TK05 直達北谷 Gateway，{fare("北谷（美國村）", "tk05")}、{mins("北谷（美國村）", "tk05")}'
+                + (f'，每天只有 {_t5.group(1)} 班' if _t5 else '') + '。',
+                f'去<b>瀨長島、Outlet Ashibinaa</b>：TK02 ウミカジライナー，瀨長島 {fare("瀨長島", "tk02")}、{mins("瀨長島", "tk02")}，'
+                f'Outlet {fare("Outlet Ashibinaa", "tk02")}、{mins("Outlet Ashibinaa", "tk02")}；不能刷交通 IC 卡，晚上最後兩班不停 Outlet。',
+                f'<b>落地直接去美麗海水族館</b>：やんばる急行巴士到記念公園前 {fare("美麗海水族館", "yanbaru_express")}、{mins("美麗海水族館", "yanbaru_express")}'
+                + (f'，每天 {_yb.group(1)} 班' if _yb else '') + '。',
+            ]
+            faq = [
+                ('那霸機場到國際通怎麼去？',
+                 f'搭ゆいレール。國際通西端是縣廳前站（{fare("國際通", "yui_rail")}、{mins("國際通", "yui_rail")}），'
+                 f'東端是牧志站（{fare("牧志", "yui_rail")}、{mins("牧志", "yui_rail")}），看飯店靠哪一頭再決定在哪站下車。'),
+                ('ゆいレール 可以刷 Suica 嗎？', _apc_t(opts['yui_rail'].get('ic_note'))),
+                ('ゆいレール 有一日券嗎？',
+                 ('有，不限外國旅客：' + '；'.join(f'{html.escape(x["name"])} {x["price"]:,} 円，{_apc_t(x.get("valid"))}' for x in (_d1, _d2) if x)
+                  + '。') if _d1 else '還沒確認。'),
+                ('那霸機場到美國村搭什麼？',
+                 f'TK05 北谷直行接駁到北谷 Gateway，{fare("北谷（美國村）", "tk05")}、{mins("北谷（美國村）", "tk05")}'
+                 + (f'，每天 {_t5.group(1)} 班' if _t5 else '') + (f'；機場利木津巴士 A 區也到北谷 Gateway，但目前每天只有 {_lma.group(1)} 班。' if _lma else '。')),
+                ('計程車有定額嗎？', _apc_t(_tx) if _tx else '還沒確認。'),
+            ]
+            if _bp:
+                faq.append(('沖繩路線巴士周遊券能坐機場巴士嗎？',
+                            f'{html.escape(_bp["name"])} {html.escape(_bp.get("price_text") or "")}：{_apc_t(_bp.get("valid"))}。誰能買：{_apc_t(_bp["who"])}。'))
+        elif code == 'SDJ':
+            _n = _ox('access_line', r'每天 (\d+) 班')
+            _iv = _ox('access_line', r'白天每 (\d+) 分鐘一班')
+            _ss = _ox('access_line', r'往松島海岸的末班車 (\d+:\d+) 從仙台發車', 'notes') or \
+                re.search(r'往松島海岸的末班車 (\d+:\d+)', (R('松島海岸', 'access_line') or {}).get('transfer_note') or '')
+            if _ss and not isinstance(_ss, str):
+                _ss = _ss.group(1)
+            _yn = _ox('yamagata_bus', r'每天 (\d+) 班')
+            _zp = re.search(r'(\d{4})-(\d{2})-(\d{2})～(\d{4})-(\d{2})-(\d{2})', opts.get('zao_bus', {}).get('freq') or '')
+            _sap = next((x for x in a['discounts'] if 'Sendai Area' in x['name']), None)
+            _jep = next((x for x in a['discounts'] if 'JR EAST PASS' in x['name']), None)
+            title = '仙台機場到仙台站怎麼去：仙台機場線的車資、時間與班次，往松島、山形、藏王溫泉（2026～27 冬季）'
+            h1 = '仙台機場到仙台站、松島、山形怎麼去'
+            desc = (f'仙台機場進仙台市區：仙台機場線直通 JR 仙台站 {fare("仙台站", "access_line")}、{mins("仙台站", "access_line")}，'
+                    '往松島海岸怎麼轉車，往山形、藏王溫泉的巴士，能不能刷 Suica，JR EAST PASS 與 Sendai Area Pass。')
+            lede = ('仙台機場進市區搭仙台機場線，直通 JR 仙台站、不用換車。機場官網列的巴士只往山形、名取、岩沼與冬季滑雪場。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'往<b>仙台站</b>：仙台機場線 {fare("仙台站", "access_line")}' + (f'（IC {_rv("仙台站", "access_line", "fare_ic"):,} 円）' if _rv("仙台站", "access_line", "fare_ic") else '')
+                + f'、{mins("仙台站", "access_line")}' + (f'，每天 {_n} 班' if _n else '') + (f'，白天每 {_iv} 分鐘一班' if _iv else '') + '，Suica 直接刷。',
+                f'去<b>松島海岸</b>：仙台站轉 JR 仙石線，兩段車程合計 {mins("松島海岸", "access_line")}，不含換車時間'
+                + (f'；仙台往松島海岸末班 {_ss} 發' if _ss else '') + '。',
+            ]
+            if R('山形', 'yamagata_bus'):
+                picks.append(f'往<b>山形</b>：山交巴士直達 {fare("山形", "yamagata_bus")}、{mins("山形", "yamagata_bus")}' + (f'，每天只有 {_yn} 班' if _yn else '') + '。')
+            if R('藏王溫泉', 'zao_bus') and _zp:
+                picks.append(f'冬天去<b>藏王溫泉</b>：{int(_zp.group(2))}/{int(_zp.group(3))}～{int(_zp.group(5))}/{int(_zp.group(6))} 有直達巴士，'
+                             f'{fare("藏王溫泉", "zao_bus")}、{mins("藏王溫泉", "zao_bus")}，要預約。')
+            if _sap and _sap.get('price') and _rv('仙台站', 'access_line'):
+                picks.append(f'<b>外國旅客</b>：Sendai Area Pass {_sap["price"]:,} 円一天，含仙台機場線；機場到仙台站來回 {_rv("仙台站", "access_line") * 2:,} 円。'
+                             + (f'買的地方：{_apc_t(_sap["where"])}。' if _sap.get('where') else ''))
+            faq = [
+                ('仙台機場到仙台站多久、多少錢？',
+                 f'搭仙台機場線 {fare("仙台站", "access_line")}、{mins("仙台站", "access_line")}，全部列車直通仙台站，中途不用換車。'),
+                ('仙台機場線可以刷 Suica 嗎？', _apc_t(opts['access_line'].get('ic_note')) or '還沒確認。'),
+                ('仙台機場有巴士到仙台站嗎？', '機場官網列的路線巴士只往山形、名取、岩沼與冬季滑雪場，進仙台市區搭仙台機場線。'),
+                ('仙台機場到松島怎麼去？',
+                 f'搭仙台機場線到仙台站，轉 JR 仙石線到松島海岸，兩段車程合計 {mins("松島海岸", "access_line")}，另加換車時間。'),
+                _txq,
+            ]
+            if _jep and _jep.get('price'):
+                faq.append(('JR EAST PASS 能坐仙台機場線嗎？', f'{html.escape(_jep["name"])}：{_apc_t(_jep.get("valid"))}。{_apc_t(_jep.get("who"))}。'))
+        elif code == 'HIJ':
+            _n1 = _ox('limo_station', r'每天 (\d+) 班')
+            _sx = re.search(r'每人 ([\d,]+～[\d,]+) 円', (R('宮島口', 'miyajima_taxi') or {}).get('transfer_note') or opts.get('miyajima_taxi', {}).get('notes') or '')
+            _ls, _hk = _rv('廣島站', 'limo_station'), _rv('廣島站', 'hakuichi_bus')
+            title = '廣島機場到廣島站怎麼去：利木津巴士、白市站轉 JR、往宮島口的車資與時間（2026）'
+            h1 = '廣島機場到廣島站、紙屋町、宮島口怎麼去'
+            desc = (f'廣島機場進市區：利木津巴士到廣島站 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}，'
+                    f'到廣島巴士中心（紙屋町）{fare("紙屋町（廣島巴士中心）", "limo_bc")}，白市站轉 JR、往宮島口的乘合計程車，能不能刷 Suica。')
+            lede = ('廣島機場沒有鐵路，進市區主要搭利木津巴士，分成往廣島站和往廣島巴士中心（紙屋町）兩條。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>廣島站一帶</b>：利木津巴士 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}' + (f'，每天 {_n1} 班' if _n1 else '') + '。',
+                f'住<b>紙屋町、和平公園、八丁堀</b>：搭往廣島巴士中心的班次，{fare("紙屋町（廣島巴士中心）", "limo_bc")}、{mins("紙屋町（廣島巴士中心）", "limo_bc")}。',
+            ]
+            if _ls and _hk and _hk < _ls:
+                picks.append(f'<b>省一點</b>：白市站連絡巴士轉 JR 山陽本線到廣島站 {fare("廣島站", "hakuichi_bus")}，比利木津少 {_ls - _hk:,} 円，'
+                             f'但要換車，{mins("廣島站", "hakuichi_bus")}。')
+            if R('宮島口', 'miyajima_taxi'):
+                picks.append(f'<b>直接去宮島</b>：宮島口乘合計程車' + (f'每人 {_sx.group(1)} 円' if _sx else f' {fare("宮島口", "miyajima_taxi")}')
+                             + f'、{mins("宮島口", "miyajima_taxi")}，要預約。')
+            if opts.get('limo_station', {}).get('ic_ok') == 'yes':
+                picks.append('利木津巴士可刷 Suica 等交通 IC 卡，也能刷信用卡感應。')
+            faq = [
+                ('廣島機場到廣島站多久、多少錢？',
+                 f'利木津巴士 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}，不用換車。'),
+                ('到和平公園要搭哪一班？',
+                 f'搭往廣島巴士中心的利木津，{fare("紙屋町（廣島巴士中心）", "limo_bc")}、{mins("紙屋町（廣島巴士中心）", "limo_bc")}；巴士中心在紙屋町，離和平公園最近。'),
+                ('利木津巴士可以刷 Suica 嗎？', _apc_t(opts['limo_station'].get('ic_note')) or '還沒確認。'),
+                ('廣島機場怎麼去宮島？',
+                 '宮島口乘合計程車直達' + (f'，每人 {_sx.group(1)} 円' if _sx else '') + f'、{mins("宮島口", "miyajima_taxi")}，要預約；'
+                 f'或搭白市站連絡巴士轉 JR 山陽本線，{mins("宮島口", "hakuichi_bus")}，部分班次要在廣島站再換車。'),
+                _txq,
+            ]
+        elif code == 'HKD':
+            _tn = _ox('teisan', r'每天 (\d+) 班')
+            _n96 = _ox('hakobus_96', r'每天 (\d+) 班')
+            _nop = '函館市電、函館巴士的 1 日券不能搭' in (opts.get('teisan', {}).get('ic_note') or '')
+            title = '函館機場到函館站怎麼去：機場連絡巴士、函館巴士的車資與時間，往湯之川溫泉、五稜郭（2026～27 冬季）'
+            h1 = '函館機場到函館站、湯之川溫泉、五稜郭怎麼去'
+            desc = (f'函館機場進市區：機場連絡巴士到函館站 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}，'
+                    f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}，往湯之川溫泉、五稜郭搭哪一條，能不能刷 Suica。')
+            _t, _b = R('函館站', 'teisan') or {}, R('函館站', 'hakobus_96') or {}
+            _cmp = (_t.get('fare') and _b.get('fare') and _apc_min(_t) and _apc_min(_b)
+                    and _apc_min(_t) < _apc_min(_b) and _b['fare'] < _t['fare'])
+            lede = ('函館機場沒有鐵路，進市區搭巴士'
+                    + ('：函館帝產巴士的機場連絡巴士比較快，函館巴士的路線巴士比較便宜。' if _cmp else '，有機場連絡巴士和函館巴士的路線巴士兩種。')
+                    + '湯之川溫泉就在機場往市區的路上。每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'到<b>函館站</b>：機場連絡巴士 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}' + (f'，每天 {_tn} 班' if _tn else '') + '；'
+                f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}、{mins("函館站", "hakobus_96")}' + (f'，每天 {_n96} 班' if _n96 else '')
+                + ('，可刷 Suica 等交通 IC 卡' if opts.get('hakobus_96', {}).get('ic_ok') == 'yes' else '') + '。',
+                f'住<b>湯之川溫泉</b>：函館巴士 {fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；機場連絡巴士 {fare("湯の川溫泉", "teisan")}。',
+                f'去<b>五稜郭</b>：函館巴士 5 系統到五稜郭塔 {fare("五稜郭", "hakobus_5")}、{mins("五稜郭", "hakobus_5")}。',
+            ]
+            if _nop:
+                picks.append('機場連絡巴士不能用函館市電、函館巴士的 1 日券，可刷信用卡感應。')
+            faq = [
+                ('函館機場到函館站多少錢？',
+                 f'機場連絡巴士 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}；函館巴士 96 系統 {fare("函館站", "hakobus_96")}、{mins("函館站", "hakobus_96")}。'),
+                ('函館機場的巴士可以刷 Suica 嗎？',
+                 '函館巴士：' + _apc_t(opts.get('hakobus_96', {}).get('ic_note') or '還沒確認') + ' 機場連絡巴士：' + _apc_t(opts.get('teisan', {}).get('ic_note') or '還沒確認')),
+                ('函館機場到湯之川溫泉怎麼去？',
+                 f'函館巴士 96 系統到湯の川溫泉 {fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；'
+                 f'7 系統到湯の川溫泉電停 {fare("湯の川溫泉", "hakobus_7")}、{mins("湯の川溫泉", "hakobus_7")}；機場連絡巴士也停，{fare("湯の川溫泉", "teisan")}。'),
+                ('函館機場到五稜郭怎麼去？',
+                 f'函館巴士 5 系統到五稜郭塔 {fare("五稜郭", "hakobus_5")}、{mins("五稜郭", "hakobus_5")}；7 系統到五稜郭公園入口 {fare("五稜郭", "hakobus_7")}。'),
+                _txq,
+            ]
+        elif code == 'KOJ':
+            _n = _ox('limousine', r'每天 (\d+) 班')
+            _iv = _ox('limousine', r'大約每 (\d+) 分鐘一班')
+            _fl = re.search(r'(\d+:\d+)～(\d+:\d+)', opts.get('limousine', {}).get('freq') or '')
+            title = '鹿兒島機場到鹿兒島中央站、天文館怎麼去：機場巴士的車資與時間，往霧島溫泉、霧島神宮（2026）'
+            h1 = '鹿兒島機場到鹿兒島中央站、天文館、霧島溫泉怎麼去'
+            desc = (f'鹿兒島機場進市區：機場巴士到鹿兒島中央站 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，'
+                    f'到天文館 {mins("天文館", "limousine")}；往霧島溫泉鄉、霧島神宮的巴士與 1 日券，怎麼付款。')
+            _mr = min([_apc_min(r) for r in routes if r['to_name'] == '霧島溫泉鄉（丸尾）' and _apc_min(r)] or [0])
+            _mc = _apc_min(R('鹿兒島中央站', 'limousine') or {})
+            lede = ('鹿兒島機場沒有鐵路，往市區搭機場巴士，先停鹿兒島中央站再到天文館。往霧島溫泉鄉、霧島神宮另有巴士'
+                    + ('，到霧島溫泉鄉的車程比進市區短' if _mr and _mc and _mr < _mc else '') + '。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>鹿兒島中央站</b>：機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}'
+                + (f'，每天 {_n} 班' if _n else '') + (f'，大約每 {_iv} 分鐘一班' if _iv else '') + '。',
+                f'住<b>天文館</b>：同一班車坐到天文館，{fare("天文館", "limousine")}、{mins("天文館", "limousine")}。',
+                f'去<b>霧島溫泉鄉</b>：霧島線 {fare("霧島溫泉鄉（丸尾）", "kirishima_line")}、{mins("霧島溫泉鄉（丸尾）", "kirishima_line")}；'
+                f'霧島神宮接駁巴士要用 1 日券 {fare("霧島神宮", "kirishima_jingu_bus")}，到霧島神宮 {mins("霧島神宮", "kirishima_jingu_bus")}。',
+            ]
+            if _fl:
+                picks.append(f'<b>首末班</b>：往市區的機場巴士 {_fl.group(1)}～{_fl.group(2)} 發。')
+            faq = [
+                ('鹿兒島機場到鹿兒島中央站多久、多少錢？',
+                 f'機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，不用換車。'),
+                ('機場巴士可以刷 IC 卡嗎？',
+                 ('Suica 等交通 IC 卡能不能用，業者官網沒寫。' if opts['limousine'].get('ic_ok') == 'unknown' else '')
+                 + (_apc_t(opts['limousine'].get('ic_note')) or '')),
+                ('鹿兒島機場到霧島溫泉怎麼去？',
+                 f'搭霧島線 {fare("霧島溫泉鄉（丸尾）", "kirishima_line")}、到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_line")}；'
+                 f'或霧島神宮接駁巴士（1 日券 {fare("霧島神宮", "kirishima_jingu_bus")}），到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_jingu_bus")}。'),
+                _txq,
+            ]
+        elif code == 'KIX':
+            title = '關西機場到大阪、京都怎麼選：HARUKA、rapi:t、南海、利木津巴士的車資與時間（2026）'
+            h1 = '關西機場到難波、梅田、京都、神戶、奈良怎麼去：HARUKA、rapi:t 還是巴士'
+            desc = (f'關西機場進市區的每一種方法：南海空港急行到難波 {fare("難波", "nankai_airport_exp")}、rapi:t {fare("難波", "rapit")}、'
+                    f'HARUKA 到京都 {fare("京都", "haruka")}、利木津巴士到京都 {fare("京都", "kate_bus")}，依目的地比車資、時間、要不要換車，'
+                    'HARUKA 外國旅客單程票 11/1 漲價後的價格。')
+            lede = ('往難波搭南海最直接，往梅田、京都是 JR，往神戶、奈良有直達巴士。'
+                    '先看你住哪一站附近，再看下面的表；每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>難波、心齋橋</b>：南海空港急行 {fare("難波", "nankai_airport_exp")}、{mins("難波", "nankai_airport_exp")}；'
+                f'rapi:t 全車對號座 {fare("難波", "rapit")}（關空トク割 {_kt} 円），{mins("難波", "rapit")}。',
+                f'住<b>梅田（大阪站）</b>：JR 關空快速不用換車，{fare("大阪（梅田）", "kanku_rapid")}、{mins("大阪（梅田）", "kanku_rapid")}；'
+                f'HARUKA 自由席 {fare("大阪（梅田）", "haruka")}、{mins("大阪（梅田）", "haruka")}；巴士 {fare("大阪（梅田）", "kate_bus")}。',
+                f'住<b>京都</b>：HARUKA 自由席 {fare("京都", "haruka")}、{mins("京都", "haruka")}；外國旅客單程優惠票到京都 {_hk} 円，'
+                f'但<mark>日本國內買不到</mark>，要出發前在網路上買。巴士到京都站八條口 {fare("京都", "kate_bus")}。',
+                f'住<b>神戶三宮、奈良</b>：利木津巴士直達，神戶三宮 {fare("神戶三宮", "kate_bus")}、JR 奈良站 {fare("奈良", "kate_bus")}。',
+                '搭 <b>Peach</b>（第2航廈）：第2航廈沒有車站，要先搭免費聯絡巴士到 Aeroplaza（約 7～9 分鐘）。',
+            ]
+            faq = [
+                ('到難波搭 rapi:t 還是空港急行？',
+                 f'空港急行 {fare("難波", "nankai_airport_exp")}、{mins("難波", "nankai_airport_exp")}，不用買特急券；'
+                 f'rapi:t {fare("難波", "rapit")}、{mins("難波", "rapit")}，全車對號座，買「關空トク割」是 {_kt} 円。'
+                 '想確定有座位再選 rapi:t。'),
+                ('到京都搭 HARUKA 還是巴士？',
+                 f'HARUKA 自由席 {fare("京都", "haruka")}、{mins("京都", "haruka")}；利木津巴士到京都站八條口 {fare("京都", "kate_bus")}、'
+                 f'{mins("京都", "kate_bus")}，不用換車。外國旅客的 HARUKA 單程優惠票到京都 {_hk} 円（2026/11/1 起的價格），'
+                 '日本國內買不到，要在 JR-WEST 網站或海外旅行社先買。'),
+                ('HARUKA 外國旅客單程票在機場買得到嗎？',
+                 '買不到。官網寫只能在日本以外透過旅行社 E-TICKET，或 JR-WEST ONLINE TRAIN RESERVATION 信用卡預付，'
+                 '有 IC 晶片的護照可以在售票機取票。2026/11/1 起購買的價格調漲：天王寺 1,600、大阪與新大阪 1,900、京都 2,700、神戶 2,300、奈良 2,200 円。'),
+                ('ICOCA & HARUKA 還有賣嗎？',
+                 'JR 西日本官網的介紹頁目前打不開，選單上還留著名稱，有沒有在賣、多少錢本頁還沒確認。'
+                 '官網目前寫明的外國旅客票是上面的 HARUKA 單程優惠票。'),
+                ('搭 Peach 在第2航廈，怎麼去搭電車？', _apc_url_re.sub('', a['terminal_note'])),
+                ('到梅田不想換車怎麼搭？',
+                 f'JR 關空快速經天王寺繞大阪環狀線到大阪站，{fare("大阪（梅田）", "kanku_rapid")}、{mins("大阪（梅田）", "kanku_rapid")}，不用換車；'
+                 f'利木津巴士到大阪站前 {fare("大阪（梅田）", "kate_bus")}、{mins("大阪（梅田）", "kate_bus")}。'),
+            ]
+
+        _confs = [c for c in APC['conflicts']
+                  if ((code in c['airports']) if c.get('airports') else
+                      ((code == 'NRT' and '京成' in c['what']) or (code == 'HND' and '京急' in c['what'])
+                       or (code == 'KIX' and '關西' in c['what'])))]
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q,
+                                         "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a_)}}
+                                        for q, a_ in faq]}, ensure_ascii=False)
+        city_crumb = _APC_CITY[code]
+        others = [(c, u) for c, u in _APC_PAGE.items() if c != code and c in _APC_HAVE]
+        other_names = _APC_NAME
+        body = (
+            f'<h1>{html.escape(h1)}</h1>'
+            f'<p class="by">更新於 {APC["checked"]}・資料來自各業者與機場官網</p>'
+            f'<p class="ap">{lede}</p>'
+            '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul></div>'
+            '<nav class="atoc"><b>這篇有</b><ol>'
+            '<li><a href="#dest">依目的地比</a></li><li><a href="#opts">每一種方式怎麼搭</a></li>'
+            + ('<li><a href="#disc">優惠票</a></li>' if a['discounts'] else '')
+            + ('<li><a href="#next">接下來會變的</a></li>' if up_next or up_past or a.get('suspended') else '')
+            + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+            '<h2 id="dest">依目的地比：車資、時間、要不要換車</h2>'
+            '<p class="ap">車資是大人單程；IC 卡比車票便宜一點的，另外用小字寫。時間是官網或時刻表寫的，'
+            '「最快」是最快的班次，範圍是不同班次的差距。</p>'
+            + '<p class="lk apj">' + ''.join(f'<a href="#to-{i}">{html.escape(to)}{"站" if to == "東京" else ""}</a>' for i, to in enumerate(dests)) + '</p>'
+            + ''.join(_dest_sec(i, to) for i, to in enumerate(dests))
+            + '<h2 id="opts">每一種方式怎麼搭</h2>'
+            f'<p class="ap">{_apc_t(a["terminal_note"])}</p>'
+            '<div class="memos">' + ''.join(_opt_card(o) for o in a['options']) + '</div>'
+            + (('<h3>在機場哪裡買票</h3><ul>' + ''.join(
+                f'<li><b>{html.escape(t["name"])}</b>：{_apc_t(t.get("place") or "")}</li>' for t in a['ticket_counters']) + '</ul>')
+               if a.get('ticket_counters') else '')
+            + (('<h2 id="disc">優惠票</h2><div class="memos">' + ''.join(_disc_card(x) for x in a['discounts']) + '</div>')
+               if a['discounts'] else '')
+            + (('<h2 id="next">接下來會變的</h2><ul>'
+                + ''.join(f'<li><b>{_ud(u)} 起</b>：{_apc_t(u["what"])}</li>' for u in up_next)
+                + ''.join(f'<li><b>{_ud(u)} 起已生效</b>：{_apc_t(u["what"])}。上面表格的數字是調整前的。</li>' for u in up_past)
+                + ''.join(f'<li><b>停駛中</b>：{_apc_t(s["what"])}</li>' for s in a.get('suspended') or [])
+                + '</ul>') if up_next or up_past or a.get('suspended') else '')
+            + f'<p class="ap">晚上才落地，先看<a href="{U("/japan-airport-last-train/")}">機場末班車</a>。其他機場：'
+            + '、'.join(f'<a href="{U(u)}">{other_names[c]}</a>' for c, u in others) + '。</p>'
+            + '<div id="faq"></div>' + faq_visible(faq)
+            + (('<details class="more"><summary>兩個官方頁面寫的不一樣</summary><ul>'
+                + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_apc_t(c["text"])}</li>' for c in _confs)
+                + '</ul></details>') if _confs else '')
+            + (('<details class="more"><summary>還沒確認的</summary><ul>'
+                + ''.join(f'<li>{_apc_t(u)}</li>' for u in a['unverified']) + '</ul></details>') if a['unverified'] else '')
+            + '<details class="more"><summary>資料來源</summary><ul>'
+            + ''.join(f'<li>{html.escape(o["name"])}：<a href="{html.escape(o["src"])}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(o["src"].split("//")[1].split("/")[0])}</a></li>' for o in a['options'] if o.get('src'))
+            + '</ul></details>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {APC["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        )
+        write(url.strip('/') + '/index.html',
+              head(title, desc, url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
+              + topnav() + crumbs([('首頁', '/'), city_crumb, (a['name'] + '到市區', None)])
+              + _apc_css + '<article class="art">' + body + '</article>' + foot())
+        pages.append((url, 0.7))
+
+    _apc_css = ('<style>.lk.apj{display:flex;flex-wrap:wrap;row-gap:4px}.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+                '.apr{display:grid;grid-template-columns:minmax(0,1fr) 8.5em 6.5em 4.5em;gap:2px 12px;'
+                'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+                '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+                '.apv{font-size:.95rem}'
+                '@media(max-width:600px){.apr{grid-template-columns:repeat(3,minmax(0,1fr))}.apm{grid-column:1/-1}'
+                '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+                '.apsm{margin:.2em 0 .5em;font-size:.9rem;color:var(--dim)}'
+                '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+    for _a in APC['airports']:
+        _apc_page(_a)
+
+
+# ---------- 城市之間怎麼去：東京到河口湖、東京到日光、大阪到京都、京都與大阪到奈良 ----------
+# 資料在 corridors.json（2026-12-02 查，每個數字引業者官網或官方時刻表）。四頁共用一個產生函式，
+# 結論句與 FAQ 裡的車資、時間、首末班都從資料當場拿，資料改了句子跟著變。
+# upcoming 的 kind：on＝只有那天、from＝那天起、until＝到那天為止；from 的日期過了而資料沒重查，建置時會提醒。
+if os.path.exists('corridors.json'):
+    CRD = json.load(open('corridors.json', encoding='utf-8'))
+    _CR = {c['id']: c for c in CRD['corridors']}
+    _cr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _CR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗', 'ferry': '⛴️'}
+    _CR_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
+
+    def _cr_t(s):
+        s = re.sub(r'（https?://[^）]*）', '', s or '')
+        s = re.sub(r'(\d) ?日圓', r'\1 円', s).replace('只需車資', '不用另買特急券')
+        return html.escape(s)
+
+    def _cr_min(r):
+        n = re.search(r'\d+', str(r.get('mins') or ''))
+        return int(n.group()) if n else None
+
+    def _cr_mins(r):
+        m = r.get('mins')
+        if m is None:
+            return '還沒確認'
+        k = r.get('mins_kind') or ''
+        s = str(m).replace('約 ', '約')
+        if s.startswith('約'):
+            return '約 ' + s[1:] + ' 分'
+        if '最短' in k or '最快' in k:
+            return '最快 ' + s + ' 分'
+        if k.startswith('官方寫約'):
+            return '約 ' + s + ' 分'
+        return s + ' 分'
+
+    def _cr_mk(r):
+        # mins_kind 括號裡的補充（哪一種車、哪一班），日期、時段與「路線檢索」這類字拿掉
+        m = re.search(r'（(.*)）', r.get('mins_kind') or '')
+        if not m:
+            return ''
+        s = re.sub(r'\d{4}-\d{2}-\d{2}( \d+ 時台)?[，、；]?', '', m.group(1)).strip('，、； ')
+        return s
+
+    def _cr_fare(r):
+        f = r.get('fare')
+        return f'{f:,} 円' if f is not None else '還沒確認'
+
+    def _cr_who(x):
+        w = x.get('who') or ''
+        if '不限' in w or '任何人' in w:
+            return '任何人都能買'
+        if '外國' in w or '非日本' in w or '短期' in w or 'visitors' in w or '訪日' in w:
+            return '拿台灣護照來觀光的可以買'
+        return ''
+
+    def _cr_hm(t):
+        return re.sub(r'^0(\d):', r'\1:', t) if t else t
+
+    def _cr_ud(d):
+        return f'{int(d[:4])}/{int(d[5:7])}/{int(d[8:])}'
+
+    def _cr_page(P):
+        url = P['url']
+        cs = [_CR[i] for i in P['corridors']]
+        opts = {}
+        for c in cs:
+            for o in c['options']:
+                opts.setdefault(o['key'], o)
+
+        def R(cid, opt, frm=None, to=None):
+            return next((r for r in _CR[cid]['routes'] if r['opt'] == opt and (frm is None or r['from'] == frm)
+                         and (to is None or r['to'] == to)), None)
+
+        def fare(cid, opt, frm=None, to=None):
+            r = R(cid, opt, frm, to)
+            return _cr_fare(r) if r else '還沒確認'
+
+        def mins(cid, opt, frm=None, to=None):
+            r = R(cid, opt, frm, to)
+            return _cr_mins(r) if r else '還沒確認'
+
+        def FL(cid, opt, frm_kw, day='平日'):
+            return next((x for x in _CR[cid]['first_last'] if x['opt'] == opt and frm_kw in x['from_station']
+                         and x['day'] in (day, '每天')), None)
+
+        def disc(cid, kw):
+            return next((x for x in _CR[cid]['discounts'] if kw in x['name']), None)
+
+        ctx = dict(R=R, fare=fare, mins=mins, FL=FL, disc=disc, C=_CR)
+
+        def _grp(i, label, cid, keys):
+            rs = [r for r in _CR[cid]['routes'] if r['from'] in keys]
+            if not rs:
+                return ''
+            # 最便宜、最快只在主要目的地之間比（中途站如稻荷、富士山站不算），而且要有兩種以上的方式
+            main = [r for r in rs if not P.get('main_to') or r['to'] in P['main_to']]
+            priced = [r for r in main if r.get('fare') is not None]
+            timed = [r for r in main if _cr_min(r) is not None]
+            sm = []
+            ch = min(priced, key=lambda r: r['fare']) if len({r['opt'] for r in priced}) > 1 else None
+            fa = min(timed, key=_cr_min) if len({r['opt'] for r in timed}) > 1 else None
+            # 兩種方式同價或同時間就不說誰最便宜、最快
+            if ch and any(r['opt'] != ch['opt'] and r['fare'] == ch['fare'] for r in priced):
+                ch = None
+            if fa and any(r['opt'] != fa['opt'] and _cr_min(r) == _cr_min(fa) for r in timed):
+                fa = None
+            bus_note = '；巴士是照時刻表的時間，塞車會更久' if fa and opts.get(fa['opt'], {}).get('kind') == 'bus' else ''
+            if ch and fa and ch is fa:
+                sm.append(f'最便宜也最快：{html.escape(opts[ch["opt"]]["name"])}（{ch["fare"]:,} 円、{_cr_mins(ch)}{bus_note}）')
+            else:
+                if ch:
+                    sm.append(f'最便宜：{html.escape(opts[ch["opt"]]["name"])}（{ch["fare"]:,} 円，到{html.escape(ch["dest_station"])}）')
+                if fa:
+                    sm.append(f'最快：{html.escape(opts[fa["opt"]]["name"])}（{_cr_mins(fa)}，到{html.escape(fa["dest_station"])}{bus_note}）')
+            rows = ''
+            for r in sorted(rs, key=lambda r: (r.get('fare') is None, r.get('fare') or 0)):
+                o = opts.get(r['opt'], {})
+                sub = html.escape(r['from_station']) + ' → ' + html.escape(r['dest_station'])
+                fn = r.get('fare_note') or ''
+                if fn in ('只需車資', '只付運賃，不用特急券'):
+                    fn = '不用另買特急券'
+                elif fn == '同上':
+                    fn = ''
+                tn = r.get('transfer_note') or ''
+                ic = (f'<small>IC {r["fare_ic"]:,} 円</small>' if r.get('fare') and r.get('fare_ic') and r['fare_ic'] != r['fare'] else '')
+                tr = r.get('transfers')
+                trs = '還沒確認' if tr is None else ('直達' if not tr else f'換 {tr} 次')
+                mk = _cr_mk(r)
+                rows += (f'<div class="apr"><div class="apm">{_CR_ICON.get(o.get("kind"), "")} <b>{html.escape(o.get("name", r["opt"]))}</b>'
+                         f'<small>{sub}</small>' + (f'<small>{_cr_t(fn)}</small>' if fn else '') + '</div>'
+                         f'<div class="apv" data-l="車資"><b>{_cr_fare(r)}</b>{ic}</div>'
+                         f'<div class="apv" data-l="時間">{_cr_mins(r)}' + (f'<small>{html.escape(mk)}</small>' if mk else '') + '</div>'
+                         f'<div class="apv" data-l="換車">{trs}' + (f'<small>{_cr_t(tn)}</small>' if tn and tn != '不用換車' else '') + '</div></div>')
+            return (f'<h3 id="g-{i}">{html.escape(label)}</h3>'
+                    + (f'<p class="apsm">{"；".join(sm)}</p>' if sm else '')
+                    + f'<div class="aprs">{rows}</div>')
+
+        def _fl_sec(c):
+            byk = {}
+            for x in c['first_last']:
+                byk.setdefault((x['opt'], x['from_station'], x['to_station']), []).append(x)
+            rows = ''
+            for (opt, f, t), xs in byk.items():
+                wd = next((x for x in xs if x['day'] in ('平日', '每天')), None)
+                we = next((x for x in xs if x['day'] == '土休日'), None)
+
+                def cell(x):
+                    if not x:
+                        return '—'
+                    a, b = _cr_hm(x.get('first')), _cr_hm(x.get('last'))
+                    if a and b and a == b:
+                        return a
+                    return f'{a or "還沒確認"}～{b or "還沒確認"}'
+                same = (wd and we and cell(wd) == cell(we)) or (wd and wd['day'] == '每天' and not we)
+                notes = []
+                nw = (wd or {}).get('last_note') or ''
+                ne = (we or {}).get('last_note') or ''
+                if nw and ne and nw != ne and wd['day'] != '每天':
+                    notes = ['平日：' + nw, '週末假日：' + ne]
+                else:
+                    notes = [n for n in (nw or ne,) if n]
+                o = opts.get(opt, {})
+                rows += (f'<div class="apr flr"><div class="apm">{_CR_ICON.get(o.get("kind"), "")} <b>{html.escape(o.get("name", opt))}</b>'
+                         f'<small>{html.escape(f)} → {html.escape(t)}</small>'
+                         + ''.join(f'<small>{_cr_t(n)}</small>' for n in notes) + '</div>'
+                         + (f'<div class="apv fl2" data-l="平日、假日都是">{cell(wd)}</div>' if same else
+                            f'<div class="apv" data-l="平日">{cell(wd)}</div><div class="apv" data-l="週末、假日">{cell(we)}</div>')
+                         + '</div>')
+            return rows
+
+        def _opt_card(o):
+            rows = [('座位', o.get('seat')), ('班次', re.sub(r'^照官方(?:時刻表|檢索)數：', '', o.get('freq') or '') or None),
+                    ('IC 卡', (_CR_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else '')
+                     if o.get('kind') != 'car' else None),
+                    ('預約', o.get('reserve')), ('哪裡買', o.get('buy'))]
+            return (f'<div class="memo"><b class="mt">{_CR_ICON.get(o.get("kind"), "")} {html.escape(o["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_cr_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_cr_t(o["notes"])}</p>' if o.get('notes') else '')
+                    + (f'<p class="lk"><a href="{html.escape(o["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if o.get('src') else '')
+                    + '</div>')
+
+        def _disc_card(x):
+            w = _cr_who(x)
+            rows = [('價格', html.escape(x['price_text']) if x.get('price_text') else (f'{x["price"]:,} 円' if x.get('price') else '官網沒寫')),
+                    ('誰能買', _cr_t((w + '。' if w else '') + (x.get('who') or ''))),
+                    ('有效', _cr_t(x.get('valid'))), ('哪裡買', _cr_t(x.get('where')))]
+            return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_cr_t(x["note"])}</p>' if x.get('note') else '')
+                    + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p></div>')
+
+        ups = []
+        for c in cs:
+            for u in c.get('upcoming') or []:
+                d, k = u['date'], u.get('kind', 'from')
+                if k in ('on', 'until') and d < _cr_today:
+                    continue
+                if k == 'from' and CRD['checked'] < d <= _cr_today:
+                    print(f'  ⚠ {url} 的「{u["what"][:20]}…」{d} 已生效，corridors.json 要重查')
+                ups.append(u)
+        ups.sort(key=lambda u: u['date'])
+
+        def _up(u):
+            d, k = _cr_ud(u['date']), u.get('kind', 'from')
+            lab = {'on': d, 'until': f'到 {d}', 'from': f'{d} 起'}[k]
+            return f'<li><b>{lab}</b>：{_cr_t(u["what"])}</li>'
+
+        discs = [x for c in cs for x in c['discounts']]
+        seen = set()
+        discs = [x for x in discs if not (x['name'] in seen or seen.add(x['name']))]
+        discs = [x for x in discs if not x.get('until') or x['until'] >= _cr_today]  # 期間限定票過了停售日就不列
+        picks = P['picks'](ctx)
+        faq = P['faq'](ctx)
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q,
+                                         "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in faq]},
+                        ensure_ascii=False)
+        gi = 0
+        dest_html = ''
+        for cid, label, keys in P['groups']:
+            dest_html += _grp(gi, label, cid, keys)
+            gi += 1
+        links = ''.join(f'<a href="#g-{i}">{html.escape(g[1])}</a>' for i, g in enumerate(P['groups']))
+        conf = [x for c in cs for x in c.get('conflicts') or []]
+        unv = []
+        for c in cs:
+            for u in c.get('unverified') or []:
+                if u not in unv:
+                    unv.append(u)
+        srcs = []
+        for o in opts.values():
+            if o.get('src') and o['src'] not in [s for _, s in srcs]:
+                srcs.append((o['name'], o['src']))
+        body = (
+            f'<h1>{html.escape(P["h1"])}</h1>'
+            f'<p class="by">更新於 {CRD["checked"]}・資料來自各業者官網與官方時刻表</p>'
+            f'<p class="ap">{P["lede"]}</p>'
+            '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul></div>'
+            '<nav class="atoc"><b>這篇有</b><ol>'
+            '<li><a href="#dest">依出發地比</a></li><li><a href="#firstlast">首班、末班</a></li>'
+            '<li><a href="#opts">每一種方式怎麼搭</a></li>'
+            + (f'<li><a href="#extra">{html.escape(P["extra_title"])}</a></li>' if P.get('extra') else '')
+            + ('<li><a href="#disc">優惠票</a></li>' if discs else '')
+            + ('<li><a href="#next">接下來會變的</a></li>' if ups else '')
+            + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+            '<h2 id="dest">依出發地比：車資、時間、要不要換車</h2>'
+            '<p class="ap">車資是大人單程，要另買特急券或付費座位的已經加進去，下面小字拆開寫。'
+            '時間是官網寫的或照官方時刻表算的，範圍是不同班次的差距。</p>'
+            + f'<p class="lk apj">{links}</p>' + dest_html
+            + '<h2 id="firstlast">首班、末班</h2>'
+            '<p class="ap">一般平日與週末假日的時刻；12/31～1/3 各家多半另有臨時時刻，請看各業者公告。</p>'
+            + ''.join((f'<h3>{html.escape(c["from"])} ↔ {html.escape(c["to"])}</h3>' if len(cs) > 1 else '')
+                      + f'<div class="aprs">{_fl_sec(c)}</div>' for c in cs)
+            + '<h2 id="opts">每一種方式怎麼搭</h2>'
+            '<div class="memos">' + ''.join(_opt_card(o) for o in opts.values()) + '</div>'
+            + (f'<h2 id="extra">{html.escape(P["extra_title"])}</h2>' + P['extra'](ctx) if P.get('extra') else '')
+            + (('<h2 id="disc">優惠票</h2><div class="memos">' + ''.join(_disc_card(x) for x in discs) + '</div>') if discs else '')
+            + (('<h2 id="next">接下來會變的</h2><ul>' + ''.join(_up(u) for u in ups) + '</ul>') if ups else '')
+            + f'<p class="ap">{P["see_also"]}</p>'
+            + '<div id="faq"></div>' + faq_visible(faq)
+            + (('<details class="more"><summary>兩個官方頁面寫的不一樣</summary><ul>'
+                + ''.join(f'<li><b>{html.escape(x["what"])}</b>：{_cr_t(x["text"])}</li>' for x in conf)
+                + '</ul></details>') if conf else '')
+            + (('<details class="more"><summary>還沒確認的</summary><ul>'
+                + ''.join(f'<li>{_cr_t(u)}</li>' for u in unv) + '</ul></details>') if unv else '')
+            + '<details class="more"><summary>資料來源</summary><ul>'
+            + ''.join(f'<li>{html.escape(n)}：<a href="{html.escape(s)}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(s.split("//")[1].split("/")[0])}</a></li>' for n, s in srcs)
+            + '</ul></details>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {CRD["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        )
+        write(url.strip('/') + '/index.html',
+              head(P['title'], P['desc'](ctx), url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
+              + topnav() + crumbs([('首頁', '/'), P['crumb'], (P['crumb_name'], None)])
+              + _cr_css + '<article class="art">' + body + '</article>' + foot())
+        pages.append((url, 0.7))
+
+    _cr_css = ('<style>.lk.apj{display:flex;flex-wrap:wrap;row-gap:4px}.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+               '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 7em 7.5em;gap:2px 12px;'
+               'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+               '.apr.flr{grid-template-columns:minmax(0,1fr) 9em 9em}.apr .fl2{grid-column:2/-1}'
+               '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+               '.apv{font-size:.95rem}'
+               '@media(max-width:600px){.apr{grid-template-columns:repeat(3,minmax(0,1fr))}.apr.flr{grid-template-columns:repeat(2,minmax(0,1fr))}'
+               '.apr .fl2{grid-column:1/-1}.apm{grid-column:1/-1}'
+               '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+               '.apsm{margin:.2em 0 .5em;font-size:.9rem;color:var(--dim)}'
+               '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+
+    def _crf(x, k='last'):
+        return _cr_hm((x or {}).get(k)) or '還沒確認'
+
+    # ---- 東京到河口湖 ----
+    def _cr_kw_picks(c):
+        K = 'tokyo-kawaguchiko'
+        bs = c['R'](K, 'bus_shinjuku')
+        tw = c['disc'](K, 'TOKYO Wide')
+        fl_up = c['FL'](K, 'fuji_excursion', '河口湖')
+        fl_bus = c['FL'](K, 'bus_shinjuku', '河口湖')
+        return [
+            f'<b>最便宜、班次最多</b>：Busta 新宿的高速巴士到河口湖站 {c["fare"](K, "bus_shinjuku")}（網路付款 2,000 円），'
+            f'{c["mins"](K, "bus_shinjuku")}，每天 55 班；週末、連假會塞車。',
+            f'<b>不想塞車</b>：JR 特急「富士回遊」從新宿直達河口湖，{c["fare"](K, "fuji_excursion", to="kawaguchiko")}、'
+            f'{c["mins"](K, "fuji_excursion", to="kawaguchiko")}，但每天只有 4 班定期車（新宿 7:30～10:30 發），'
+            '<mark>乘車日 1 個月前上午 10 點開賣</mark>，假日早點訂。',
+            f'<b>富士回遊客滿</b>：搭「あずさ」「かいじ」到大月轉富士急，{c["fare"](K, "chuo_ltd_transfer")}起。',
+            f'<b>東京站、澀谷、羽田出發</b>：都有直達巴士，東京站 {c["fare"](K, "bus_tokyo")}、澀谷 {c["fare"](K, "bus_shibuya")}、'
+            f'羽田機場 {c["fare"](K, "bus_haneda")}，成田機場 6,000 円起、每天只有 2 班。',
+            f'<b>回程末班</b>：富士回遊河口湖 {_crf(fl_up)} 發；Busta 新宿方向巴士河口湖站 {_crf(fl_bus)} 發。',
+            f'<b>拿台灣護照</b>：JR TOKYO Wide Pass（{tw["price"]:,} 円，3 天）富士回遊的 JR 段和富士急段都能搭，不用另付。'
+            if tw else '',
+        ]
+
+    def _cr_kw_faq(c):
+        K = 'tokyo-kawaguchiko'
+        fl_up = c['FL'](K, 'fuji_excursion', '河口湖')
+        fl_bus = c['FL'](K, 'bus_shinjuku', '河口湖')
+        tw = c['disc'](K, 'TOKYO Wide')
+        return [
+            ('東京到河口湖搭富士回遊還是高速巴士？',
+             f'巴士比較便宜、班次多：Busta 新宿到河口湖站 {c["fare"](K, "bus_shinjuku")}、{c["mins"](K, "bus_shinjuku")}，每天 55 班，但會塞車。'
+             f'富士回遊 {c["fare"](K, "fuji_excursion", to="kawaguchiko")}、{c["mins"](K, "fuji_excursion", to="kawaguchiko")}，不塞車，'
+             '只是每天定期車只有 4 班，要早點訂。'),
+            ('富士回遊怎麼訂？什麼時候開賣？',
+             '指定席特急券在乘車日 1 個月前上午 10 點開賣，可以在 JR 東日本的綠色窗口、指定席售票機、えきねっと、'
+             '外國旅客用的 JR-EAST Train Reservation 買；富士急的河口湖、富士山等站窗口也有賣。'
+             '全車對號座，沒有自由座；客滿時可以買同價的座席未指定券坐空位。'),
+            ('富士回遊可以刷 Suica 嗎？',
+             '車資可以用 Suica、PASMO 等交通 IC 卡付，但特急券一定要另外買。'
+             '只用 IC 卡直通大月不出站時，JR 和富士急兩段怎麼扣款官方沒有寫清楚，最保險是買好車票。'),
+            ('東京到河口湖要多久？',
+             f'富士回遊新宿到河口湖 {c["mins"](K, "fuji_excursion", to="kawaguchiko")}；高速巴士 Busta 新宿 {c["mins"](K, "bus_shinjuku")}、'
+             f'東京站 {c["mins"](K, "bus_tokyo")}，塞車會更久。'),
+            ('從河口湖回東京最晚幾點？',
+             f'富士回遊回新宿的末班是河口湖 {_crf(fl_up)} 發（{(fl_up or {}).get("last_note") or ""}）。'
+             f'高速巴士往 Busta 新宿的末班是河口湖站 {_crf(fl_bus)} 發。'),
+            ('JR Pass 可以搭富士回遊嗎？',
+             (f'JR TOKYO Wide Pass（{tw["price"]:,} 円，3 天，只賣持非日本護照的旅客）可以搭富士回遊普通車指定席，JR 段和富士急段都不用另付。' if tw else '')
+             + '全國版 JR Pass 能搭到哪裡、富士急段要不要補錢，本頁還沒確認。'),
+        ]
+
+    # ---- 東京到日光 ----
+    def _cr_nk_picks(c):
+        K = 'tokyo-nikko'
+        wh = c['disc'](K, 'world heritage')
+        fk = c['FL'](K, 'kegon', '東武日光')
+        return [
+            f'<b>最簡單</b>：淺草搭東武特急直達東武日光，けごん、リバティけごん {c["fare"](K, "kegon", "asakusa", "tobu_nikko")}、'
+            f'SPACIA X 標準座 {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}，{c["mins"](K, "kegon", "asakusa", "tobu_nikko")}，不用換車。',
+            f'<b>最省錢</b>：搭東武普通車轉乘，只付車資 {c["fare"](K, "tobu_local")}，不用特急券，但要換車。',
+            '<b>住新宿、池袋</b>：JR 直通特急「スペーシア日光」每天 1 班，JR 新宿 9:34 發、東武日光 11:31 到；<mark>不能刷 IC 卡</mark>，要先買票。',
+            (f'<b>拿台灣護照</b>：NIKKO PASS world heritage area {wh["price"]:,} 円（2 天），含淺草～下今市來回一次和日光市區的東武巴士，'
+             '特急券另外買。' if wh else ''),
+            f'<b>回程</b>：東武特急每天都開的末班是東武日光 {_crf(fk)} 發、淺草 20:35 到；更晚可以搭 JR 日光線到宇都宮轉新幹線。',
+            '<b>12 月底到新年</b>：東武特急券繁忙期每張加 200 円，日期見下面「接下來會變的」。',
+        ]
+
+    def _cr_nk_faq(c):
+        K = 'tokyo-nikko'
+        wh, al = c['disc'](K, 'world heritage'), c['disc'](K, 'all area')
+        fk = c['FL'](K, 'kegon', '東武日光')
+        ts = _CR[K].get('to_shrine') or {}
+        omote = next((f['fare'] for f in ts.get('fares', []) if f['stop'] == '表參道'), None)
+        return [
+            ('東京到日光怎麼去最方便？',
+             f'從淺草或北千住搭東武特急直達東武日光，けごん {c["fare"](K, "kegon", "asakusa", "tobu_nikko")}、'
+             f'SPACIA X 標準座 {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}，淺草出發 {c["mins"](K, "kegon", "asakusa", "tobu_nikko")}。'
+             '住新宿、池袋的可以搭 JR 直通特急，每天 1 班。'),
+            ('SPACIA X 和けごん差在哪？',
+             f'車資一樣都是 1,400 円，差在特急券：けごん、リバティけごん 1,650 円，SPACIA X 標準座 1,940 円、Premium Seat 2,520 円，'
+             '另有包廂等特別座位。SPACIA X 往東武日光每天定期 4 班，班次比けごん少。特急券都是乘車日 1 個月前上午 9 點開賣。'),
+            ('JR Pass 可以去日光嗎？',
+             'JR TOKYO Wide Pass 可以搭 JR 直通東武的特急（スペーシア日光、きぬがわ），也能搭東北新幹線到宇都宮轉 JR 日光線；'
+             '起訖都在東武站的東武特急（SPACIA X、けごん）不能用。全國版 JR Pass 能不能搭直通特急，本頁還沒確認。'),
+            ('NIKKO PASS 要買哪一種？',
+             (f'只去東照宮、輪王寺這些世界遺產：world heritage area {wh["price"]:,} 円，2 天；' if wh else '')
+             + (f'要去中禪寺湖、華嚴瀑布、湯元：all area {al["price"]:,} 円，4 天。' if al else '')
+             + '兩種都只賣外國旅客，搭特急要另買特急券，神社寺廟門票不含。'),
+            ('從車站到東照宮怎麼去？',
+             '東武日光站和 JR 日光站前都有東武巴士的世界遺產巡迴巴士，'
+             + (f'到表參道 {omote} 円，' if omote else '')
+             + '當天一日券 600 円。'),
+            ('從日光回東京最晚幾點？',
+             f'東武特急每天都開的末班是東武日光 {_crf(fk)} 發，淺草 20:35 到。'
+             'JR 日光線日光 21:52 發，到宇都宮轉 22:54 的やまびこ 72 號，東京 23:44 到。'),
+        ]
+
+    def _cr_nk_extra(c):
+        ts = _CR['tokyo-nikko'].get('to_shrine')
+        if not ts:
+            return ''
+        return ('<p class="ap">東武日光站和 JR 日光站前都可以搭' + html.escape(ts['name']) + '，車資從車站算：</p><ul>'
+                + ''.join(f'<li>{html.escape(f["stop"])}：{f["fare"]:,} 円</li>' for f in ts['fares'])
+                + '</ul>' + (f'<p class="wnn">{_cr_t(ts["notes"])}</p>' if ts.get('notes') else '')
+                + f'<p class="lk"><a href="{html.escape(ts["src"])}" target="_blank" rel="nofollow noopener">東武巴士官網</a></p>')
+
+    # ---- 大阪到京都 ----
+    def _cr_ok_picks(c):
+        K = 'osaka-kyoto'
+        mp = c['disc'](K, '迷你')
+        return [
+            f'<b>到京都站</b>：JR 新快速從大阪站直達，{c["fare"](K, "jr_special_rapid")}、{c["mins"](K, "jr_special_rapid")}，不用另買特急券。',
+            f'<b>到河原町、祇園</b>：阪急從大阪梅田到京都河原町 {c["fare"](K, "hankyu_kyoto", to="kawaramachi_gion")}、'
+            f'{c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}；京阪從淀屋橋到祇園四條 {c["fare"](K, "keihan_main", "yodoyabashi", "kawaramachi_gion")}，'
+            '到祇園、清水寺一帶最方便。',
+            f'<b>從新大阪</b>：新幹線到京都 {c["fare"](K, "jr_shinkansen")}（自由席）、{c["mins"](K, "jr_shinkansen")}，'
+            '要先到新大阪。',
+            '<b>週末</b>：阪急的觀光列車「京とれいん 雅洛」只在週末、假日開，每天 4 個來回，只收一般車資。',
+            f'<b>末班</b>：JR 大阪往京都 {_crf(c["FL"](K, "jr_special_rapid", "大阪"))} 發、阪急大阪梅田 {_crf(c["FL"](K, "hankyu_kyoto", "大阪梅田"))} 發、'
+            f'京阪淀屋橋 {_crf(c["FL"](K, "keihan_main", "淀屋橋"))} 發。',
+            (f'<b>拿台灣護照</b>：JR 關西迷你周遊券 {mp["price"]:,} 円（3 天），大阪、京都、奈良、神戶之間的 JR 都能搭，不含新幹線。' if mp else ''),
+        ]
+
+    def _cr_ok_faq(c):
+        K = 'osaka-kyoto'
+        jr_l, hk_l, kh_l = c['FL'](K, 'jr_special_rapid', '大阪'), c['FL'](K, 'hankyu_kyoto', '大阪梅田'), c['FL'](K, 'keihan_main', '淀屋橋')
+        jr_b, hk_b, kh_b = c['FL'](K, 'jr_special_rapid', '京都'), c['FL'](K, 'hankyu_kyoto', '京都河原町'), c['FL'](K, 'keihan_main', '祇園')
+        return [
+            ('大阪到京都最便宜怎麼搭？',
+             f'阪急大阪梅田到京都河原町 {c["fare"](K, "hankyu_kyoto", to="kawaramachi_gion")} 最便宜；'
+             f'京阪淀屋橋到祇園四條 {c["fare"](K, "keihan_main", "yodoyabashi", "kawaramachi_gion")}；'
+             f'JR 大阪到京都 {c["fare"](K, "jr_special_rapid")}。三種都不用另買特急券。'),
+            ('大阪到京都要多久？',
+             f'JR 新快速大阪到京都 {c["mins"](K, "jr_special_rapid")}；阪急特急大阪梅田到京都河原町 {c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}；'
+             f'新幹線新大阪到京都 {c["mins"](K, "jr_shinkansen")}。'),
+            ('大阪到京都最晚的班次幾點？',
+             f'平日 JR 大阪往京都末班 {_crf(jr_l)}；阪急大阪梅田往京都河原町末班 {_crf(hk_l)}；京阪淀屋橋末班 {_crf(kh_l)}。'
+             f'反方向：JR 京都往大阪末班 {_crf(jr_b)}、阪急京都河原町往大阪梅田 {_crf(hk_b)}、京阪祇園四條往淀屋橋 {_crf(kh_b)}。'),
+            ('大阪到京都最早的班次幾點？',
+             f'平日 JR 大阪往京都首班 {_crf(jr_l, "first")}、阪急大阪梅田 {_crf(hk_l, "first")}、京阪淀屋橋 {_crf(kh_l, "first")}。'),
+            ('雅洛號什麼時候開？要加錢嗎？',
+             '阪急的「京とれいん 雅洛」只在週末、假日行駛，每天 4 個來回，大阪梅田到京都河原町，只收一般車資不用加錢。'),
+            ('京阪プレミアムカー、阪急 PRiVACE 要多少？',
+             '京阪プレミアムカー淀屋橋到京都段 500 円；阪急 PRiVACE 500 円，14 天前 0 點開放網路訂位。都是車資以外另付。'),
+        ]
+
+    # ---- 京都、大阪到奈良 ----
+    def _cr_na_picks(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        return [
+            '<b>先決定到哪一站</b>：去奈良公園、東大寺、春日大社，近鐵奈良站比 JR 奈良站近。',
+            f'<b>京都出發</b>：近鐵急行到近鐵奈良 {c["fare"](KN, "kintetsu_express")}、{c["mins"](KN, "kintetsu_express")}；'
+            f'近鐵特急 {c["fare"](KN, "kintetsu_ltd")}、{c["mins"](KN, "kintetsu_ltd")}。很多急行開往天理、橿原神宮前，要在大和西大寺換車，上車前看終點。',
+            f'<b>順路逛伏見稻荷</b>：搭 JR 奈良線，京都到稻荷 {c["fare"](KN, "jr_nara_line", "kyoto_st", "inari")}、{c["mins"](KN, "jr_nara_line", "kyoto_st", "inari")}，'
+            f'逛完再從稻荷到 JR 奈良 {c["fare"](KN, "jr_nara_line", "inari", "jr_nara")}。',
+            f'<b>大阪難波出發</b>：近鐵快速急行到近鐵奈良 {c["fare"](ON, "kintetsu_nara_line")}、{c["mins"](ON, "kintetsu_nara_line")}，不用換車。',
+            f'<b>大阪站（梅田）出發</b>：JR 大和路快速到 JR 奈良 {c["fare"](ON, "jr_yamatoji", "osaka_jr")}、{c["mins"](ON, "jr_yamatoji", "osaka_jr")}；'
+            f'回程奈良直達大阪站的末班是 {_crf(c["FL"](ON, "jr_yamatoji", "奈良"))}，之後要在天王寺等站換車。',
+            f'<b>觀光特急「あをによし」</b>：京都到近鐵奈良 {c["fare"](KN, "aoniyoshi")}，原則上週四以外每天開，要先訂位。',
+        ]
+
+    def _cr_na_faq(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        kn_l = c['FL'](KN, 'kintetsu_express', '近鐵奈良')
+        jn_l = c['FL'](KN, 'jr_nara_line', '奈良')
+        on_l = c['FL'](ON, 'kintetsu_nara_line', '近鐵奈良')
+        kp = c['disc'](KN, '近鐵')
+        return [
+            ('京都到奈良搭近鐵還是 JR？',
+             f'要去奈良公園、東大寺選近鐵，近鐵奈良站比較近：急行 {c["fare"](KN, "kintetsu_express")}、{c["mins"](KN, "kintetsu_express")}。'
+             f'想順路逛伏見稻荷選 JR 奈良線，到 JR 奈良 {c["fare"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}、{c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}，中途停稻荷站。'),
+            ('京都到奈良要多久？',
+             f'近鐵特急 {c["mins"](KN, "kintetsu_ltd")}、近鐵急行 {c["mins"](KN, "kintetsu_express")}、JR みやこ路快速 {c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}。'),
+            ('觀光特急あをによし要多少錢？',
+             f'京都到近鐵奈良 {c["fare"](KN, "aoniyoshi")}（車資 760＋特急券 520＋特別車両券 210），'
+             f'大阪難波到近鐵奈良 {c["fare"](ON, "aoniyoshi")}。原則上週四以外每天行駛，停駛日看近鐵的行駛日曆。'),
+            ('大阪到奈良最便宜怎麼搭？',
+             f'近鐵大阪難波到近鐵奈良 {c["fare"](ON, "kintetsu_nara_line")}，不用特急券；JR 大阪站到奈良 {c["fare"](ON, "jr_yamatoji", "osaka_jr")}、'
+             f'天王寺到奈良 {c["fare"](ON, "jr_yamatoji", "tennoji")}。'),
+            ('從奈良回京都、大阪最晚幾點？',
+             f'平日近鐵奈良直達京都的末班 {_crf(kn_l)}（之後要在大和西大寺換車）；JR 奈良往京都末班 {_crf(jn_l)}。'
+             f'近鐵奈良往大阪難波末班 {_crf(on_l)}；JR 奈良直達大阪站末班 {_crf(c["FL"](ON, "jr_yamatoji", "奈良"))}，之後的車多開往 JR 難波。'),
+            ('有什麼優惠票？',
+             (f'近鐵周遊券 1 日 {kp["price"]:,} 円，只賣短期入境的觀光旅客。' if kp else '')
+             + 'JR 關西迷你周遊券 3,000 円（3 天）可搭 JR 奈良線、大和路線，也只賣短期滯在的外國旅客。'),
+        ]
+
+    # ---- 東京到輕井澤 ----
+    def _cr_kz_busfare(c):
+        # 千曲線依乘車日三種票價，從 fare_note 抓最低到最高
+        r = c['R']('tokyo-karuizawa', 'seibu_chikuma', 'ikebukuro') or {}
+        m = re.search(r'依乘車日 ([\d,／]+)', r.get('fare_note') or '')
+        if not m:
+            return ''
+        v = sorted(int(x.replace(',', '')) for x in m.group(1).split('／') if x.strip(','))
+        return f'{v[0]:,}～{v[-1]:,} 円（依乘車日不同）' if len(v) > 1 else ''
+
+    def _cr_kz_picks(c):
+        K = 'tokyo-karuizawa'
+        n_wd = re.search(r'平日 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'hokuriku_shinkansen'), ''))
+        tw = c['disc'](K, 'TOKYO Wide')
+        _bf = _cr_kz_busfare(c)
+        _sb = re.search(r'每天 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'shibuya_kusatsu_bus'), ''))
+        _twd = re.search(r'連續 (\d+) 天', (tw or {}).get('valid') or '')
+        return [
+            f'<b>東京站出發</b>：北陸新幹線直達，{c["fare"](K, "hokuriku_shinkansen", "tokyo")}（えきねっと 指定席）、'
+            f'{c["mins"](K, "hokuriku_shinkansen", "tokyo")}' + (f'，平日 {n_wd.group(1)} 班' if n_wd else '') + '，不用換車。',
+            f'<b>從上野、大宮上車</b>比較便宜：上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、大宮 {c["fare"](K, "hokuriku_shinkansen", "omiya")}。',
+            f'<b>想省錢</b>：池袋、Busta 新宿的高速巴士千曲線 {_bf or c["fare"](K, "seibu_chikuma", "ikebukuro")}，'
+            f'池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，要預約；澀谷出發的巴士'
+            + (f'每天只有 {_sb.group(1)} 班，' if _sb else '') + f'{c["fare"](K, "shibuya_kusatsu_bus", "shibuya")}。',
+            f'<b>末班</b>：東京往輕井澤新幹線末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "東京"))} 發；'
+            f'輕井澤回東京末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "輕井澤"))} 發。',
+            ((f'<b>拿台灣護照</b>：JR TOKYO Wide Pass {tw["price"]:,} 円' + (f'（連續 {_twd.group(1)} 天）' if _twd else '') + '，輕井澤在範圍內。') if tw and tw.get('price') else ''),
+        ]
+
+    def _cr_kz_faq(c):
+        K = 'tokyo-karuizawa'
+        tk_l, kz_l = c['FL'](K, 'hokuriku_shinkansen', '東京'), c['FL'](K, 'hokuriku_shinkansen', '輕井澤')
+        bs_l = c['FL'](K, 'seibu_chikuma', '輕井澤')
+        tw = c['disc'](K, 'TOKYO Wide')
+        rt = (c['R'](K, 'hokuriku_shinkansen', 'tokyo') or {}).get('fare')
+        _twd = re.search(r'連續 (\d+) 天', (tw or {}).get('valid') or '')
+        q = [
+            ('東京到輕井澤新幹線多少錢？',
+             f'東京到輕井澤 {c["fare"](K, "hokuriku_shinkansen", "tokyo")}、上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、'
+             f'大宮 {c["fare"](K, "hokuriku_shinkansen", "omiya")}，都是えきねっと 新幹線eチケット 指定席的通常期價格（車資加特急券）。'
+             '在車站窗口買紙本車票的價格不一樣，自由席也另有價格。'),
+            ('東京到輕井澤要多久？',
+             f'新幹線東京出發 {c["mins"](K, "hokuriku_shinkansen", "tokyo")}、大宮出發 {c["mins"](K, "hokuriku_shinkansen", "omiya")}；'
+             f'高速巴士池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，塞車會更久。'),
+            ('從輕井澤回東京最晚幾點？',
+             f'平日新幹線輕井澤往東京末班 {_crf(kz_l)} 發；高速巴士千曲線回程末班 {_crf(bs_l)} 發，要先預約。'),
+            ('東京到輕井澤最早幾點有車？', f'新幹線東京站首班 {_crf(tk_l, "first")} 發。'),
+        ]
+        if tw and tw.get('price') and rt:
+            q.append(('JR TOKYO Wide Pass 去輕井澤划算嗎？',
+                      f'JR TOKYO Wide Pass {tw["price"]:,} 円' + (f'，連續 {_twd.group(1)} 天' if _twd else '') + f'，輕井澤在範圍內；東京到輕井澤新幹線單程 {rt:,} 円，'
+                      f'來回 {rt * 2:,} 円' + ('，一趟來回就超過周遊券的價格。' if rt * 2 > tw['price'] else '。')
+                      + '只限持非日本護照的旅客。'))
+        return q
+
+    # ---- 東京到鎌倉、江之島 ----
+    def _cr_km_picks(c):
+        K = 'tokyo-kamakura'
+        rc_n = re.search(r'平日 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'odakyu_romancecar'), ''))
+        fp = c['disc'](K, 'Free Pass')
+        nr = c['disc'](K, 'のりおりくん')
+        return [
+            f'<b>東京站、品川出發</b>：JR 橫須賀線直達鎌倉，東京 {c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}；'
+            f'品川 {c["fare"](K, "jr_yokosuka", "shinagawa")}。Suica 直接刷。',
+            f'<b>新宿、澀谷出發</b>：湘南新宿ライン 開往逗子的班次直達鎌倉，新宿 {c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}、'
+            f'{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}；其他班次要在大船換車。',
+            f'<b>先去江之島</b>：小田急新宿到片瀨江之島 {c["fare"](K, "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，不用特急券（大多在藤澤換車）；'
+            f'浪漫特快直達 {c["fare"](K, "odakyu_romancecar", "shinjuku_odakyu", "katase_enoshima")}、{c["mins"](K, "odakyu_romancecar", "shinjuku_odakyu", "katase_enoshima")}'
+            + (f'，但平日只有 {rc_n.group(1)} 班' if rc_n else '') + '。',
+            (f'<b>鎌倉、江之島一起玩</b>：小田急「江之島・鎌倉 Free Pass」新宿出發 {fp["price"]:,} 円，含新宿到藤澤來回和江之電一天無限搭'
+             + (f'；只坐江之電就買「のりおりくん」{nr["price"]:,} 円' if nr and nr.get('price') else '') + '。') if fp and fp.get('price') else '',
+            f'<b>末班</b>：鎌倉回東京的橫須賀線末班 {_crf(c["FL"](K, "jr_yokosuka", "鎌倉"))} 發；'
+            f'回新宿的湘南新宿ライン直達末班 {_crf(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))} 發。',
+        ]
+
+    def _cr_km_faq(c):
+        K = 'tokyo-kamakura'
+        fp = c['disc'](K, 'Free Pass')
+        nr = c['disc'](K, 'のりおりくん')
+        _opt = {o['key']: o for o in c['C'][K]['options']}
+        _yf = re.search(r'白天大約每 (\d+) 分鐘一班', _opt.get('jr_yokosuka', {}).get('freq') or '')
+        _en = re.search(r'鎌倉～江之島 ([\d,]+) 日圓[^，；]*，約 (\d+) 分鐘', _opt.get('enoden', {}).get('notes') or '')
+        _gn = {}
+        for _f, _nm in (('tokyo', '東京'), ('shinjuku', '新宿'), ('shibuya', '澀谷'), ('shinagawa', '品川')):
+            _r = c['R'](K, 'jr_yokosuka', _f) or c['R'](K, 'jr_shonan_shinjuku', _f) or {}
+            _m = re.search(r'Suica ([\d,]+)／紙本 ([\d,]+)（(\d+ 公里以內)）', _r.get('fare_note') or '')
+            if _m:
+                _gn.setdefault(_m.groups(), []).append(_nm)
+        q = [
+            ('東京到鎌倉怎麼搭最方便？',
+             f'東京站搭 JR 橫須賀線直達鎌倉，{c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}，'
+             + (f'白天大約每 {_yf.group(1)} 分鐘一班，' if _yf else '') + 'Suica 直接刷進站。'),
+            ('新宿到鎌倉要換車嗎？',
+             f'搭湘南新宿ライン 開往逗子的班次不用換車，{c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}、{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}；'
+             '開往小田原、平塚的班次要在大船換橫須賀線。'),
+            ('鎌倉到江之島怎麼去？',
+             '搭江之電' + (f'，鎌倉到江之島站約 {_en.group(2)} 分鐘、{_en.group(1)} 円' if _en else '') + f'。從東京直接去江之島，JR 到鎌倉再轉江之電合計 {c["fare"](K, "enoden", "tokyo", "enoshima_enoden")}；'
+             f'或 JR 到大船轉湘南單軌到湘南江之島，合計 {c["fare"](K, "shonan_monorail", "tokyo", "shonan_enoshima")}。'),
+        ]
+        if _gn:
+            q.append(('鎌倉的綠色車廂要多少？',
+                      '橫須賀線、湘南新宿ライン都有綠色車廂（自由席），車資以外另付：'
+                      + '；'.join(f'{"、".join(n)}到鎌倉是 {k[2]}，Suica {k[0]} 円、紙本 {k[1]} 円' for k, n in _gn.items()) + '。'))
+        if fp and fp.get('price'):
+            q.append(('江之島・鎌倉 Free Pass 划算嗎？',
+                      f'新宿出發 {fp["price"]:,} 円：{_cr_t(fp["valid"])}。小田急新宿到片瀨江之島單程 '
+                      f'{c["fare"](K, "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，划不划算看當天要在江之電搭幾段；坐浪漫特快要另買特急券。'
+                      + (f'只在鎌倉、江之島之間移動，江之電一日券「のりおりくん」{nr["price"]:,} 円。' if nr and nr.get('price') else '')))
+        q.append(('從鎌倉回東京最晚幾點？',
+                  f'平日橫須賀線鎌倉往東京末班 {_crf(c["FL"](K, "jr_yokosuka", "鎌倉"))} 發；湘南新宿ライン 直達新宿末班 {_crf(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))} 發。'))
+        return q
+
+    # ---- 第三批共用 ----
+    def _crx(pat, s, g=1):
+        m = re.search(pat, s or '')
+        return m.group(g) if m else None
+
+    def _cr_p(s):
+        # 句尾補句號
+        s = s or ''
+        return s if not s or s[-1] in '。！？」' else s + '。'
+
+    def _cr_o(c, K, key):
+        return next((o for o in c['C'][K]['options'] if o['key'] == key), {})
+
+    # ---- 札幌到旭川（旭山動物園） ----
+    def _cr_as_picks(c):
+        K = 'sapporo-asahikawa'
+        jr, bs = c['R'](K, 'jr_ltd', 'sapporo', 'asahikawa'), c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'asahikawa_bus')
+        n_jr = _crx(r'每天 (\d+) 班', _cr_o(c, K, 'jr_ltd').get('freq'))
+        n_bs = _crx(r'每天 ([\d～]+) 班', _cr_o(c, K, 'bus_asahikawa').get('freq'))
+        zb = _crx(r'動物園線巴士 ([\d,]+) 日圓', (c['R'](K, 'jr_ltd', 'sapporo', 'zoo') or {}).get('fare_note'))
+        zf = c['FL'](K, 'zoo_bus', '旭川')
+        zback = _crx(r'回程動物園末班 (\d+:\d+)', (zf or {}).get('last_note'))
+        ap = c['disc'](K, 'Furano')
+        out = [
+            f'<b>最快</b>：JR 特急ライラック、カムイ {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")}（車資加指定席特急券）、'
+            f'{c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}' + (f'，每天 {n_jr} 班' if n_jr else '') + '，全車對號座。',
+            f'<b>最便宜</b>：高速あさひかわ号 {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}、'
+            f'{c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}' + (f'，每天 {n_bs} 班' if n_bs else '') + '，札幌站前上車，不劃位。',
+            f'<b>普通列車</b>只付車資 {c["fare"](K, "jr_local", "sapporo", "asahikawa")}，要 {c["mins"](K, "jr_local", "sapporo", "asahikawa")}，'
+            '在岩見沢換車；' + (f'比巴士貴 {(c["R"](K, "jr_local", "sapporo", "asahikawa") or {}).get("fare", 0) - (bs or {}).get("fare", 0):,} 円，又比較慢。'
+                                if bs and bs.get('fare') and (c['R'](K, 'jr_local', 'sapporo', 'asahikawa') or {}).get('fare', 0) > bs['fare'] else '時間多很多。'),
+        ]
+        if zb:
+            out.append(f'<b>去旭山動物園</b>：到旭川站前 6 號站牌轉旭川電氣軌道巴士，{zb} 円'
+                       + (f'；冬季旭川站前出發 {_crf(zf, "first")}～{_crf(zf)}' if zf else '')
+                       + (f'，回程動物園末班 {zback}' if zback else '') + '。這條巴士 Suica、Kitaca 不能刷。')
+        out.append(f'<b>末班</b>：JR 特急札幌往旭川 {_crf(c["FL"](K, "jr_ltd", "札幌"))} 發，旭川回札幌 {_crf(c["FL"](K, "jr_ltd", "旭川"))} 發；'
+                   f'高速巴士旭川回札幌 {_crf(c["FL"](K, "bus_asahikawa", "旭川"))} 發。')
+        if ap and ap.get('price') and jr and jr.get('fare'):
+            out.append(f'<b>外國旅客</b>：Sapporo-Furano Area Pass {ap["price"]:,} 円（事先購買價），JR 特急來回 {jr["fare"] * 2:,} 円'
+                       + ('，一趟來回就回本。' if jr['fare'] * 2 >= ap['price'] else '，只跑一趟來回不夠回本，要再搭別段（例如去富良野）才划算。'))
+        return out
+
+    def _cr_as_faq(c):
+        K = 'sapporo-asahikawa'
+        z1, z2 = c['R'](K, 'jr_ltd', 'sapporo', 'zoo'), c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'zoo')
+        q = [
+            ('札幌到旭川多久？',
+             f'JR 特急 {c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}；高速あさひかわ号 {c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}，'
+             f'雪天塞車會更久；普通列車 {c["mins"](K, "jr_local", "sapporo", "asahikawa")}。'),
+            ('札幌到旭川最便宜怎麼去？',
+             f'高速あさひかわ号 {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}；JR 特急 {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")}、'
+             f'普通列車 {c["fare"](K, "jr_local", "sapporo", "asahikawa")}。'),
+        ]
+        if z1 and z2 and z1.get('fare') and z2.get('fare'):
+            q.append(('札幌怎麼去旭山動物園？',
+                      f'先到旭川，再在旭川站前轉動物園線巴士。JR 特急加巴士合計 {z1["fare"]:,} 円，高速巴士加動物園巴士合計 {z2["fare"]:,} 円；'
+                      '總時間要看在旭川站等動物園巴士多久。'))
+        zo = _cr_o(c, K, 'zoo_bus')
+        if zo.get('ic_note'):
+            q.append(('旭山動物園的巴士可以刷 Suica 嗎？', _cr_p(_cr_t(zo['ic_note']))))
+        bo = _cr_o(c, K, 'bus_asahikawa')
+        if bo.get('ic_note'):
+            q.append(('高速あさひかわ号 可以刷 IC 卡嗎？', _cr_p(_cr_t(bo['ic_note']))))
+        q.append(('旭川回札幌最晚幾點？',
+                  f'JR 特急末班 {_crf(c["FL"](K, "jr_ltd", "旭川"))} 發；高速巴士末班 {_crf(c["FL"](K, "bus_asahikawa", "旭川"))} 發。'))
+        return q
+
+    # ---- 福岡到太宰府 ----
+    def _cr_dz_picks(c):
+        K = 'fukuoka-dazaifu'
+        nt = c['R'](K, 'nishitetsu', 'tenjin')
+        tb = c['R'](K, 'tabito', 'hakata_bt')
+        jb = _crx(r'太宰府段 ([\d,]+) 日圓', (c['R'](K, 'jr_bus', 'hakata_jr') or {}).get('fare_note'))
+        sk = c['disc'](K, '散策')
+        tbw, tbe = c['FL'](K, 'tabito', '博多'), c['FL'](K, 'tabito', '博多', '土休日')
+        out = [
+            f'<b>天神出發</b>：西鐵電車 {c["fare"](K, "nishitetsu", "tenjin")}、{c["mins"](K, "nishitetsu", "tenjin")}，大多數班次在西鐵二日市換太宰府線；可刷 Suica 等交通 IC 卡。',
+            f'<b>博多出發</b>：直達巴士「旅人」{c["fare"](K, "tabito", "hakata_bt")}'
+            + (f'（刷 IC 卡或信用卡 {tb["fare_ic"]:,} 円）' if tb and tb.get('fare_ic') else '')
+            + f'、{c["mins"](K, "tabito", "hakata_bt")}，博多巴士總站 1 樓上車，不用換車；'
+            + (f'但只開白天，平日 {_crf(tbw, "first")}～{_crf(tbw)}、週末假日到 {_crf(tbe)}。' if tbw else '只開白天。'),
+        ]
+        if jb:
+            out.append(f'<b>拿 JR Pass</b>：JR 鹿兒島本線到二日市，再轉西鐵巴士（巴士段 {jb} 円）。')
+        out.append(f'<b>回程末班</b>：西鐵電車太宰府回天神平日 {_crf(c["FL"](K, "nishitetsu", "太宰府"))} 發；'
+                   f'「旅人」回博多平日 {_crf(c["FL"](K, "tabito", "太宰府"))}、週末假日 {_crf(c["FL"](K, "tabito", "太宰府", "土休日"))} 發。')
+        if sk and sk.get('price') and nt and nt.get('fare'):
+            d = sk['price'] - nt['fare'] * 2
+            out.append(f'<b>太宰府散策きっぷ</b> {sk["price"]:,} 円：天神～太宰府來回電車票加梅枝餅兌換券，'
+                       + (f'比單買來回 {nt["fare"] * 2:,} 円多 {d:,} 円。' if d > 0 else f'比單買來回 {nt["fare"] * 2:,} 円還便宜。'))
+        return out
+
+    def _cr_dz_faq(c):
+        K = 'fukuoka-dazaifu'
+        sk, dp = c['disc'](K, '散策'), c['disc'](K, '1DAY')
+        nt = c['R'](K, 'nishitetsu', 'tenjin')
+        q = [
+            ('博多到太宰府怎麼去？',
+             f'博多巴士總站搭直達巴士「旅人」，{c["fare"](K, "tabito", "hakata_bt")}、{c["mins"](K, "tabito", "hakata_bt")}，不用換車。'
+             f'或先到天神搭西鐵電車，{c["fare"](K, "nishitetsu", "tenjin")}、{c["mins"](K, "nishitetsu", "tenjin")}。'),
+            ('天神到太宰府要換車嗎？', _cr_t(_cr_o(c, K, 'nishitetsu').get('freq') or '') or '大多數班次要在西鐵二日市換車。'),
+            ('太宰府回福岡最晚幾點？',
+             f'西鐵電車平日末班 {_crf(c["FL"](K, "nishitetsu", "太宰府"))} 發（在二日市換車）；'
+             f'「旅人」巴士平日末班 {_crf(c["FL"](K, "tabito", "太宰府"))} 發，晚上只能搭電車。'),
+            ('西鐵電車可以刷 Suica 嗎？', _cr_t(_cr_o(c, K, 'nishitetsu').get('ic_note') or '') or '還沒確認。'),
+        ]
+        if sk and sk.get('price') and nt and nt.get('fare'):
+            q.append(('太宰府散策きっぷ划算嗎？',
+                      f'{sk["price"]:,} 円，含天神～太宰府來回車票、梅枝餅兌換券 1 個與周邊折扣券；單買來回車資 {nt["fare"] * 2:,} 円，'
+                      + (f'差 {sk["price"] - nt["fare"] * 2:,} 円。' if sk['price'] > nt['fare'] * 2 else '散策きっぷ比較便宜。')))
+        if dp and dp.get('price'):
+            q.append(('FUKUOKA 1DAY PASS 能去太宰府嗎？', f'可以，{dp["price"]:,} 円：{_cr_t(dp.get("note") or "")}'))
+        return q
+
+    # ---- 福岡到由布院 ----
+    def _cr_yf_picks(c):
+        K = 'fukuoka-yufuin'
+        yn = _crx(r'每天 (\d+) 往返', _cr_o(c, K, 'yufuinnomori').get('freq'))
+        yfs = _crx(r'坐指定席是 ([\d,]+) 日圓', (c['R'](K, 'yufu', 'hakata') or {}).get('fare_note'))
+        bn = _crx(r'每天 (\d+) 往返', _cr_o(c, K, 'bus_yufuin').get('freq'))
+        bw = _crx(r'WEB 早割 7 是 ([\d,]+) 日圓', (c['R'](K, 'bus_yufuin', 'hakata_bt') or {}).get('fare_note'))
+        rp = c['disc'](K, 'KYUSHU') or c['disc'](K, '九州鐵路')
+        ym = c['R'](K, 'yufuinnomori', 'hakata')
+        out = [
+            f'<b>想坐觀光列車</b>：特急ゆふいんの森 {c["fare"](K, "yufuinnomori", "hakata")}、{c["mins"](K, "yufuinnomori", "hakata")}'
+            + (f'，每天 {yn} 往返' if yn else '') + '，全車對號座，要先訂位。',
+            f'<b>一般特急</b>ゆふ：自由席 {c["fare"](K, "yufu", "hakata")}' + (f'、指定席 {yfs} 円' if yfs else '')
+            + f'，{c["mins"](K, "yufu", "hakata")}。',
+            f'<b>最便宜</b>：高速巴士ゆふいん号 {c["fare"](K, "bus_yufuin", "hakata_bt")}' + (f'（網路早鳥 {bw} 円）' if bw else '')
+            + f'、{c["mins"](K, "bus_yufuin", "hakata_bt")}' + (f'，每天 {bn} 往返' if bn else '') + '，要預約。',
+            f'<b>回程末班</b>：ゆふいんの森 由布院 {_crf(c["FL"](K, "yufuinnomori", "由布院"))} 發、ゆふ {_crf(c["FL"](K, "yufu", "由布院"))} 發、'
+            f'高速巴士 {_crf(c["FL"](K, "bus_yufuin", "由布院"))} 發。',
+        ]
+        if rp and rp.get('price') and ym and ym.get('fare'):
+            out.append(f'<b>外國旅客</b>：JR 九州鐵路周遊券（北九州）3 天 {rp["price"]:,} 円，ゆふいんの森來回 {ym["fare"] * 2:,} 円'
+                       + ('，一趟來回就回本' if ym['fare'] * 2 >= rp['price'] else '') + '；事先在網路訂ゆふいんの森每段另收手續費，看下面優惠票。')
+        return out
+
+    def _cr_yf_faq(c):
+        K = 'fukuoka-yufuin'
+        mo, bo = _cr_o(c, K, 'yufuinnomori'), _cr_o(c, K, 'bus_yufuin')
+        q = [
+            ('博多到由布院搭什麼？',
+             f'JR 特急ゆふいんの森 {c["fare"](K, "yufuinnomori", "hakata")}、ゆふ自由席 {c["fare"](K, "yufu", "hakata")}，'
+             f'或高速巴士ゆふいん号 {c["fare"](K, "bus_yufuin", "hakata_bt")}。'),
+            ('ゆふいんの森怎麼訂？', _cr_p(_cr_t((mo.get('buy') or '') + ('。' + mo['seat'] if mo.get('seat') else ''))) or '還沒確認。'),
+            ('由布院回博多最晚幾點？',
+             f'JR 特急ゆふ末班 {_crf(c["FL"](K, "yufu", "由布院"))} 發；ゆふいんの森 {_crf(c["FL"](K, "yufuinnomori", "由布院"))} 發；'
+             f'高速巴士 {_crf(c["FL"](K, "bus_yufuin", "由布院"))} 發。'),
+            ('高速巴士ゆふいん号要預約嗎？', _cr_p(_cr_t((bo.get('seat') or '') + ('。' + bo['buy'] if bo.get('buy') else ''))) or '還沒確認。'),
+        ]
+        return q
+
+    # ---- 名古屋到高山 ----
+    def _cr_ny_resv():
+        # ひだ過年全車對號座的期間從 seat 欄抓，過了結束日就不在 desc 提
+        o = next((o for o in _CR['nagoya-takayama']['options'] if o['key'] == 'hida'), {})
+        m = re.search(r'～(\d{4})/(\d+)/(\d+) 全車對號座', o.get('seat') or '')
+        return bool(m) and _cr_today <= f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}'
+
+    def _cr_ty_picks(c):
+        K = 'nagoya-takayama'
+        hx = _crx(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note'))
+        hn = _crx(r'名古屋往高山每天 (\d+) 班', _cr_o(c, K, 'hida').get('freq'))
+        bn = _crx(r'往高山每天 (\d+) 班', _cr_o(c, K, 'bus_takayama').get('freq'))
+        bw = _crx(r'網路價 ([\d,]+) 日圓', (c['R'](K, 'bus_takayama', 'meitetsu_bc') or {}).get('fare_note'))
+        tp = c['disc'](K, '高山・北陸')
+        out = [
+            f'<b>火車</b>：JR 特急ひだ {c["mins"](K, "hida", "nagoya")}' + (f'，每天 {hn} 班' if hn else '')
+            + (f'；指定席特急券 {hx} 円，車資另外算' if hx else '') + '。',
+            f'<b>巴士</b>：高速巴士高山～名古屋線 {c["fare"](K, "bus_takayama", "meitetsu_bc")}' + (f'（網路價 {bw} 円）' if bw else '')
+            + f'，名鐵巴士中心出發 {c["mins"](K, "bus_takayama", "meitetsu_bc")}' + (f'，每天 {bn} 班' if bn else '') + '，全車對號座要預約。',
+            f'<b>回程末班</b>：ひだ高山往名古屋 {_crf(c["FL"](K, "hida", "高山"))} 發；高速巴士 {_crf(c["FL"](K, "bus_takayama", "高山"))} 發。',
+        ]
+        if tp and tp.get('price'):
+            out.append(f'<b>外國旅客</b>：高山・北陸エリア周遊きっぷ {tp["price"]:,} 円（{_cr_t(tp.get("valid") or "")}）'
+                       + ('，也含濃飛巴士白川鄉路線' if '白川鄉' in (tp.get('note') or '') else '') + '；要接著去白川鄉、金澤的話看下面優惠票。')
+        return out
+
+    def _cr_ty_faq(c):
+        K = 'nagoya-takayama'
+        ho, bo = _cr_o(c, K, 'hida'), _cr_o(c, K, 'bus_takayama')
+        hx = _crx(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note'))
+        q = [
+            ('名古屋到高山要多久？',
+             f'JR 特急ひだ {c["mins"](K, "hida", "nagoya")}；高速巴士名鐵巴士中心出發 {c["mins"](K, "bus_takayama", "meitetsu_bc")}、'
+             f'JR 名古屋站出發 {c["mins"](K, "bus_takayama", "nagoya_bus")}，雪天可能更久。'),
+            ('名古屋到高山多少錢？',
+             f'高速巴士 {c["fare"](K, "bus_takayama", "meitetsu_bc")}。ひだ' + (f'指定席特急券 {hx} 円，' if hx else '') + '另外要付乘車券車資。'),
+            ('從高山回名古屋最晚幾點？',
+             f'ひだ末班 {_crf(c["FL"](K, "hida", "高山"))} 發；高速巴士末班 {_crf(c["FL"](K, "bus_takayama", "高山"))} 發。'),
+            ('高速巴士要預約嗎？', _cr_p(_cr_t((bo.get('seat') or '') + ('。' + bo['buy'] if bo.get('buy') else ''))) or '還沒確認。'),
+        ]
+        if ho.get('seat'):
+            q.append(('ひだ有自由席嗎？', _cr_p(_cr_t(ho['seat']))))
+        return q
+
+
+    def _cr_fle(c, K, opt, st):
+        return next((x for x in c['C'][K]['first_last'] if x['opt'] == opt and x['from_station'] == st and x['day'] in ('平日', '每天')), None)
+
+    # ---- 札幌到小樽 ----
+    def _cr_ot_picks(c):
+        K = 'sapporo-otaru'
+        ap, lo, bs = _cr_o(c, K, 'jr_airport'), _cr_o(c, K, 'jr_local'), _cr_o(c, K, 'bus_otaru')
+        dn = re.search(r'札幌往小樽方向以快速身分直通的有 (\d+) 班（札幌 ([\d:]+)～([\d:]+) 發）', ap.get('freq') or '')
+        us = _crx(r'uシート 另加 ([\d,]+) 円', (c['R'](K, 'jr_airport', 'sapporo', 'otaru') or {}).get('fare_note'))
+        cn = _crx(r'新千歲機場直達小樽一天 (\d+) 班', ap.get('freq'))
+        ln = _crx(r'札幌往小樽方向每天 (\d+) 班', lo.get('freq'))
+        rt = _crx(r'往返 ([\d,]+) 円', bs.get('notes'))
+        return [
+            f'<b>最快</b>：JR 快速エアポート直通小樽 {c["fare"](K, "jr_airport", "sapporo", "otaru")}、{c["mins"](K, "jr_airport", "sapporo", "otaru")}'
+            + (f'，札幌出發直通的每天 {dn.group(1)} 班（{dn.group(2)}～{dn.group(3)}）' if dn else '')
+            + (f'；想坐對號座加 uシート {us} 円' if us else '') + '。',
+            f'<b>普通車同價</b>：{c["fare"](K, "jr_local", "sapporo", "otaru")}、{c["mins"](K, "jr_local", "sapporo", "otaru")}'
+            + (f'，每天 {ln} 班（含直通的エアポート）' if ln else '') + '，Suica 等交通 IC 卡直接刷。',
+            f'<b>最便宜</b>：高速おたる号 {c["fare"](K, "bus_otaru", "sapporo", "otaru")}' + (f'（來回 {rt} 円）' if rt else '')
+            + f'、{c["mins"](K, "bus_otaru", "sapporo", "otaru")}，札幌駅前上車。',
+            f'<b>從新千歲機場直接去</b>：JR 直通小樽 {c["fare"](K, "jr_airport", "new_chitose", "otaru")}、{c["mins"](K, "jr_airport", "new_chitose", "otaru")}'
+            + (f'，每天 {cn} 班' if cn else '') + '。',
+            f'<b>末班</b>：札幌往小樽 {_crf(c["FL"](K, "jr_local", "札幌"))} 發；小樽回札幌 JR {_crf(c["FL"](K, "jr_local", "小樽"))} 發、'
+            f'高速巴士 {_crf(c["FL"](K, "bus_otaru", "小樽"))} 發。',
+        ]
+
+    def _cr_ot_faq(c):
+        K = 'sapporo-otaru'
+        mo = next((d for d in c['C'][K]['destinations'] if d['key'] == 'minami_otaru'), {})
+        area = _crx(r'（(.+)）', mo.get('name'))
+        aq = c['disc'](K, '水族館')
+        q = [
+            ('札幌到小樽搭 JR 還是巴士？',
+             f'JR {c["fare"](K, "jr_local", "sapporo", "otaru")}，快速エアポート {c["mins"](K, "jr_airport", "sapporo", "otaru")}、普通車 {c["mins"](K, "jr_local", "sapporo", "otaru")}；'
+             f'高速おたる号 {c["fare"](K, "bus_otaru", "sapporo", "otaru")}、{c["mins"](K, "bus_otaru", "sapporo", "otaru")}，便宜但比較慢；巴士是照時刻表的時間，路況不好會更久。'),
+            ('小樽站和南小樽站要在哪站下？',
+             (f'南小樽站靠近{area}；' if area else '') + f'札幌到南小樽 JR {c["fare"](K, "jr_local", "sapporo", "minami_otaru")}、'
+             f'快速エアポート {c["mins"](K, "jr_airport", "sapporo", "minami_otaru")}，車資和到小樽站一樣。'),
+            ('新千歲機場可以直接到小樽嗎？',
+             f'可以，JR 快速エアポート有直通小樽的班次，{c["fare"](K, "jr_airport", "new_chitose", "otaru")}、{c["mins"](K, "jr_airport", "new_chitose", "otaru")}；'
+             '上車前看終點站是不是小樽。'),
+            ('小樽回札幌最晚幾點？',
+             f'JR 末班 {_crf(c["FL"](K, "jr_local", "小樽"))} 發；高速おたる号末班 {_crf(c["FL"](K, "bus_otaru", "小樽"))} 發。'),
+        ]
+        if aq and aq.get('price'):
+            # 冬季價只在使用期間內：期間外講平常價，另註冬季價從哪天起
+            wm = re.search(r'冬季（(\d{4})/(\d+)/(\d+)～(\d{4})/(\d+)/(\d+) 使用）大人 ([\d,]+) 円.*其他期間大人 ([\d,]+) 円', aq.get('price_text') or '')
+            if wm:
+                w0 = f'{int(wm.group(1)):04d}-{int(wm.group(2)):02d}-{int(wm.group(3)):02d}'
+                w1 = f'{int(wm.group(4)):04d}-{int(wm.group(5)):02d}-{int(wm.group(6)):02d}'
+                pr = (f'冬季價大人 {wm.group(7)} 円（使用到 {int(wm.group(5))}/{int(wm.group(6))}，之後 {wm.group(8)} 円）' if w0 <= _cr_today <= w1 else
+                      f'大人 {wm.group(8)} 円（{int(wm.group(2))}/{int(wm.group(3))}～{int(wm.group(5))}/{int(wm.group(6))} 使用的冬季價 {wm.group(7)} 円）' if _cr_today < w0 else
+                      f'大人 {wm.group(8)} 円')
+            else:
+                pr = f'{aq["price"]:,} 円'
+            q.append(('有含交通的套票嗎？', f'{html.escape(aq["name"])} {pr}，{_cr_t(aq.get("valid") or "")}。'))
+        return q
+
+    # ---- 廣島到宮島 ----
+    def _cr_mj_picks(c):
+        K = 'hiroshima-miyajima'
+        tax = _crx(r'宮島訪問稅 (\d+) 円', (c['R'](K, 'jr_ferry', 'miyajimaguchi') or {}).get('fare_note'))
+        jq = _crx(r'土休日快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sanyo', 'hiroshima_st') or {}).get('transfer_note'))
+        jl, ml = _cr_fle(c, K, 'jr_ferry', '宮島'), _cr_fle(c, K, 'matsudai', '宮島')
+        jlast, mlast = (jl or {}).get('last'), (ml or {}).get('last')
+        hd = c['disc'](K, '一日乘車乘船')
+        hr, fr = c['R'](K, 'hiroden', 'hiroshima_st'), c['R'](K, 'matsudai', 'miyajimaguchi')
+        out = [
+            f'<b>從廣島站</b>：JR 山陽本線到宮島口 {c["fare"](K, "jr_sanyo", "hiroshima_st")}、{c["mins"](K, "jr_sanyo", "hiroshima_st")}'
+            + (f'（土休日快速 {jq} 分）' if jq else '') + f'，再轉渡輪 {c["fare"](K, "jr_ferry", "miyajimaguchi")}、{c["mins"](K, "jr_ferry", "miyajimaguchi")}'
+            + (f'，上島另付宮島訪問稅 {tax} 円' if tax else '') + '。',
+            f'<b>從原爆圓頂館一帶</b>：廣電 2 號線到廣電宮島口 {c["fare"](K, "hiroden", "genbaku_dome")}、{c["mins"](K, "hiroden", "genbaku_dome")}，'
+            f'碼頭就在旁邊；或從元安橋搭世界遺產航路直達宮島 {c["fare"](K, "aqua_heritage", "peace_park")}、{c["mins"](K, "aqua_heritage", "peace_park")}。',
+            f'<b>渡輪有兩家</b>：JR 西日本宮島渡輪和宮島松大汽船都是 {c["fare"](K, "jr_ferry", "miyajimaguchi")}；'
+            + ('JR Pass 可以直接搭 JR 渡輪；' if 'JR Pass' in (_cr_o(c, K, 'jr_ferry').get('notes') or '') else '')
+            + (f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}，晚上回程搭 JR。' if jlast and mlast and jlast > mlast else f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}。'),
+            f'<b>回廣島末班</b>：JR 宮島口 {_crf(c["FL"](K, "jr_sanyo", "宮島口"))} 發；廣電宮島口 {_crf(c["FL"](K, "hiroden", "廣電宮島口"))} 發。',
+        ]
+        if hd and hd.get('price') and hr and hr.get('fare') and fr and fr.get('fare'):
+            single = hr['fare'] * 2 + fr['fare'] * 2 + int(tax or 0)
+            df = hd['price'] - single
+            out.append(f'<b>廣電一日乘車乘船券</b> {hd["price"]:,} 円，含廣電全線與松大汽船來回、宮島訪問稅；'
+                       f'只搭廣電、松大汽船來回宮島，分開買是 {single:,} 円'
+                       + (f'，一日券貴 {df:,} 円，當天在市區再搭一趟廣電就划算。' if 0 < df < hr['fare'] else
+                          f'，一日券便宜 {-df:,} 円。' if df < 0 else f'，一日券貴 {df:,} 円。' if df > 0 else '，價錢一樣。'))
+        return out
+
+    def _cr_mj_faq(c):
+        K = 'hiroshima-miyajima'
+        jn = _cr_o(c, K, 'jr_ferry').get('notes') or ''
+        taxs = _crx(r'(上島要另付宮島訪問稅[^。]*。)', jn)
+        rt = _crx(r'往返 ([\d,]+) 円', _cr_o(c, K, 'aqua_heritage').get('notes'))
+        q = [
+            ('廣島到宮島最快怎麼去？',
+             f'廣島站搭 JR 山陽本線到宮島口 {c["mins"](K, "jr_sanyo", "hiroshima_st")}，轉渡輪{c["mins"](K, "jr_ferry", "miyajimaguchi")}。'
+             f'從和平公園出發就搭世界遺產航路直達，{c["mins"](K, "aqua_heritage", "peace_park")}。'),
+            ('宮島訪問稅怎麼付？', _cr_p(_cr_t(taxs)) if taxs else '上島時每人另付宮島訪問稅，買船票時一起付。'),
+            ('JR Pass 能搭宮島渡輪嗎？',
+             '可以直接搭 JR 西日本宮島渡輪，宮島訪問稅另付。' if 'JR Pass' in jn else '還沒確認。'),
+            ('世界遺產航路多少錢？',
+             f'單程 {c["fare"](K, "aqua_heritage", "peace_park")}' + (f'、來回 {rt} 円' if rt else '') + f'，{c["mins"](K, "aqua_heritage", "peace_park")}，宮島訪問稅另付。'),
+            ('宮島回廣島最晚幾點？',
+             f'JR 渡輪宮島末班 {_crf(_cr_fle(c, K, "jr_ferry", "宮島"))}、松大汽船 {_crf(_cr_fle(c, K, "matsudai", "宮島"))}；'
+             f'JR 宮島口回廣島末班 {_crf(c["FL"](K, "jr_sanyo", "宮島口"))} 發。'),
+        ]
+        return q
+
+    # ---- 大阪到神戶 ----
+    def _cr_kb_picks(c):
+        K = 'osaka-kobe'
+        mp = c['disc'](K, '關西迷你')
+        return [
+            f'<b>最快</b>：JR 新快速大阪到三ノ宮 {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}、{c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}。',
+            f'<b>最便宜</b>：阪急、阪神大阪梅田到神戶三宮都是 {c["fare"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}，'
+            f'阪急特急 {c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}、阪神 {c["mins"](K, "hanshin_main", "osaka_umeda", "sannomiya")}；兩家梅田站不是同一個站。',
+            f'<b>去元町、南京町</b>：阪神直達元町 {c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}、{c["mins"](K, "hanshin_main", "osaka_umeda", "motomachi")}；'
+            f'JR 新快速不停元町，要在三ノ宮換車。',
+            f'<b>住難波</b>：阪神なんば線快速急行直達神戶三宮 {c["fare"](K, "hanshin_namba", "namba", "sannomiya")}、{c["mins"](K, "hanshin_namba", "namba", "sannomiya")}。',
+            f'<b>新幹線</b>新大阪到新神戶 {c["fare"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}、{c["mins"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}；新神戶站和三ノ宮站不是同一個站。',
+            f'<b>回大阪末班</b>：JR 三ノ宮 {_crf(c["FL"](K, "jr_kobe", "三ノ宮"))}、阪急神戶三宮 {_crf(c["FL"](K, "hankyu_kobe", "神戸三宮"))}、'
+            f'阪神神戶三宮 {_crf(c["FL"](K, "hanshin_main", "神戸三宮"))} 發。',
+            (f'<b>JR 關西迷你周遊券</b> {mp["price"]:,} 円：{_cr_t(mp.get("valid") or "")}' + (f'，{_cr_who(mp)}' if _cr_who(mp) else '') + '。'
+             if mp and mp.get('price') else ''),
+        ]
+
+    def _cr_kb_faq(c):
+        K = 'osaka-kobe'
+        return [
+            ('大阪到神戶最便宜怎麼去？',
+             f'阪急或阪神，大阪梅田到神戶三宮 {c["fare"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}；JR 是 {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}。'),
+            ('大阪到神戶最快多久？',
+             f'JR 新快速大阪到三ノ宮 {c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}；阪急特急 {c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}。'),
+            ('去南京町要在哪站下？',
+             f'元町站。阪神直達元町 {c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}；JR 新快速不停元町，要在三ノ宮換車，{c["mins"](K, "jr_kobe", "osaka_umeda", "motomachi")}。'),
+            ('新神戶站和三宮一樣嗎？', '不一樣。新幹線停新神戶站，和三ノ宮站是不同車站。'),
+            ('從難波去神戶怎麼搭？',
+             f'阪神なんば線快速急行直達神戶三宮，{c["fare"](K, "hanshin_namba", "namba", "sannomiya")}、{c["mins"](K, "hanshin_namba", "namba", "sannomiya")}；其他班次在尼崎換車。'),
+            ('神戶回大阪最晚幾點？',
+             f'JR 三ノ宮末班 {_crf(c["FL"](K, "jr_kobe", "三ノ宮"))} 發；阪急 {_crf(c["FL"](K, "hankyu_kobe", "神戸三宮"))}、阪神 {_crf(c["FL"](K, "hanshin_main", "神戸三宮"))} 發。'),
+        ]
+
+    # ---- 京都到嵐山 ----
+    def _cr_ar_picks(c):
+        K = 'kyoto-arashiyama'
+        jq = _crx(r'快速、Ｅ快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sagano', 'kyoto_st') or {}).get('transfer_note'))
+        rd, rr = c['disc'](K, '嵐電 1 日'), c['R'](K, 'randen', 'shijo_omiya')
+        out = [
+            f'<b>從京都站</b>：JR 嵯峨野線到嵯峨嵐山 {c["fare"](K, "jr_sagano", "kyoto_st")}、{c["mins"](K, "jr_sagano", "kyoto_st")}'
+            + (f'（快速 {jq} 分）' if jq else '') + '。',
+            f'<b>從河原町、烏丸</b>：阪急京都線到桂換嵐山線，{c["fare"](K, "hankyu_arashiyama", "kawaramachi")}、{c["mins"](K, "hankyu_arashiyama", "kawaramachi")}，到阪急嵐山站。',
+            f'<b>從四條大宮</b>：嵐電直達嵐電嵐山站（天龍寺前），{c["fare"](K, "randen", "shijo_omiya")}、{c["mins"](K, "randen", "shijo_omiya")}。',
+            f'<b>市巴士 28 號</b>：京都駅前直達嵐山 {c["fare"](K, "city_bus_28", "kyoto_st")}、{c["mins"](K, "city_bus_28", "kyoto_st")}，比電車慢'
+            + ('；週末假日回程不停嵐山天龍寺前站牌' if '土曜與休日' in (_cr_o(c, K, 'city_bus_28').get('notes') or '') else '') + '。',
+            f'<b>回京都末班</b>：JR 嵯峨嵐山 {_crf(c["FL"](K, "jr_sagano", "嵯峨嵐山"))}、嵐電嵐山往四條大宮 {_crf(c["FL"](K, "randen", "嵐山"))}、'
+            f'阪急嵐山線往桂 {_crf(c["FL"](K, "hankyu_arashiyama", "嵐山"))} 發（只到桂）。',
+        ]
+        if rd and rd.get('price') and rr and rr.get('fare'):
+            n = -(-rd['price'] // rr['fare'])
+            out.append(f'<b>嵐電 1 日券</b> {rd["price"]:,} 円，單程 {rr["fare"]:,} 円，一天搭 {n} 次以上比較便宜。')
+        return out
+
+    def _cr_ar_faq(c):
+        K = 'kyoto-arashiyama'
+        rd, rr = c['disc'](K, '嵐電 1 日'), c['R'](K, 'randen', 'shijo_omiya')
+        q = [
+            ('京都站到嵐山怎麼去？',
+             f'JR 嵯峨野線到嵯峨嵐山 {c["fare"](K, "jr_sagano", "kyoto_st")}、{c["mins"](K, "jr_sagano", "kyoto_st")}；'
+             f'或市巴士 28 號直達嵐山 {c["fare"](K, "city_bus_28", "kyoto_st")}、{c["mins"](K, "city_bus_28", "kyoto_st")}。'),
+            ('河原町到嵐山怎麼去？',
+             f'阪急京都線到桂換嵐山線，{c["fare"](K, "hankyu_arashiyama", "kawaramachi")}、{c["mins"](K, "hankyu_arashiyama", "kawaramachi")}。'),
+            ('嵐山有三個車站，差在哪？',
+             'JR 嵯峨嵐山站、嵐電嵐山站（天龍寺前）、阪急嵐山站是三個不同的站，看從哪裡出發搭哪一條線。'),
+            ('嵐山回京都最晚幾點？',
+             f'JR 嵯峨嵐山末班 {_crf(c["FL"](K, "jr_sagano", "嵯峨嵐山"))} 發；嵐電往四條大宮 {_crf(c["FL"](K, "randen", "嵐山"))} 發；'
+             f'阪急嵐山線往桂 {_crf(c["FL"](K, "hankyu_arashiyama", "嵐山"))} 發（只到桂）。'),
+        ]
+        if rd and rd.get('price') and rr and rr.get('fare'):
+            q.append(('嵐電 1 日券划算嗎？',
+                      f'{rd["price"]:,} 円，單程 {rr["fare"]:,} 円，一天搭 {-(-rd["price"] // rr["fare"])} 次以上比較便宜。'))
+        return q
+
+    _CR_PAGES = [
+        dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
+             title='東京到河口湖怎麼去：富士回遊、高速巴士的車資、時間、末班與訂票（2026）',
+             h1='東京到河口湖怎麼去：富士回遊還是高速巴士',
+             desc=lambda c: (f'東京到河口湖每一種方法：Busta 新宿高速巴士 {c["fare"]("tokyo-kawaguchiko", "bus_shinjuku")}、'
+                             f'富士回遊 {c["fare"]("tokyo-kawaguchiko", "fuji_excursion", to="kawaguchiko")}，比車資、時間、班次，'
+                             '富士回遊怎麼訂、什麼時候開賣，回程末班與外國旅客周遊券。'),
+             lede='去河口湖只有兩條路：搭巴士直達，或搭電車走中央線再進富士急行線。巴士便宜班次多但會塞車，富士回遊不塞車但一天只有 4 班。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kawaguchiko'},
+             groups=[('tokyo-kawaguchiko', '新宿出發', {'shinjuku_jr', 'busta'}),
+                     ('tokyo-kawaguchiko', '東京站出發', {'tokyo'}),
+                     ('tokyo-kawaguchiko', '澀谷出發', {'shibuya'}),
+                     ('tokyo-kawaguchiko', '羽田、成田機場出發', {'hnd', 'nrt'})],
+             picks=_cr_kw_picks, faq=_cr_kw_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到河口湖',
+             see_also=(f'住河口湖哪裡，看<a href="{U("/kawaguchiko-hotel-case/")}">河口湖住宿</a>；'
+                       f'還沒決定從哪個機場進來，看<a href="{U("/tokyo/narita-airport-to-city/")}">成田</a>、'
+                       f'<a href="{U("/tokyo/haneda-airport-to-city/")}">羽田</a>到市區怎麼搭。東京近郊另一條：'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>。')),
+        dict(url='/tokyo/tokyo-to-nikko/', corridors=['tokyo-nikko'],
+             title='東京到日光怎麼去：SPACIA X、けごん、JR 的車資、時間、末班與 NIKKO PASS（2026）',
+             h1='東京到日光怎麼去：東武特急、JR 直通特急還是新幹線',
+             desc=lambda c: (f'東京到日光每一種方法：淺草搭東武特急けごん {c["fare"]("tokyo-nikko", "kegon", "asakusa", "tobu_nikko")}、'
+                             f'SPACIA X {c["fare"]("tokyo-nikko", "spacia_x", "asakusa", "tobu_nikko")}，JR 直通特急、新幹線轉乘，'
+                             '比車資、時間、首末班，NIKKO PASS 與 JR 周遊券能不能用，從車站到東照宮。'),
+             lede='去日光主要搭東武，從淺草、北千住直達；住新宿、池袋可以搭 JR 直通特急，拿 JR 周遊券的可以走新幹線轉 JR 日光線。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'tobu_nikko', 'jr_nikko'},
+             groups=[('tokyo-nikko', '淺草出發（東武）', {'asakusa'}),
+                     ('tokyo-nikko', '北千住出發（東武）', {'kitasenju'}),
+                     ('tokyo-nikko', '新宿、池袋出發（JR 直通特急）', {'shinjuku', 'ikebukuro'}),
+                     ('tokyo-nikko', '東京站出發（新幹線）', {'tokyo'})],
+             picks=_cr_nk_picks, faq=_cr_nk_faq, extra=_cr_nk_extra, extra_title='從車站到東照宮',
+             crumb=('東京', '/tokyo/'), crumb_name='東京到日光',
+             see_also=(f'東京近郊另一條：<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。'
+                       f'1 月還想看燈飾，看<a href="{U("/japan-winter-illumination/")}">冬季點燈</a>。')),
+        dict(url='/osaka/osaka-to-kyoto/', corridors=['osaka-kyoto'],
+             title='大阪到京都怎麼去：JR 新快速、阪急、京阪、新幹線的車資、時間、首末班（2026）',
+             h1='大阪到京都怎麼去：JR、阪急、京阪還是新幹線',
+             desc=lambda c: (f'大阪到京都每一種方法：JR 新快速 {c["fare"]("osaka-kyoto", "jr_special_rapid")}、'
+                             f'阪急到京都河原町 {c["fare"]("osaka-kyoto", "hankyu_kyoto", to="kawaramachi_gion")}、'
+                             f'京阪到祇園四條 {c["fare"]("osaka-kyoto", "keihan_main", "yodoyabashi", "kawaramachi_gion")}，'
+                             '依出發地比車資、時間，最早與最晚班次，雅洛號與付費座位。'),
+             lede='大阪到京都有三家鐵路，差別在終點：JR 到京都站，阪急到四條河原町，京阪到祇園、三條、出町柳。'
+                  '先看你要去京都哪一帶，再看下面的表；每個數字都引業者自己的官網或官方時刻表。',
+             groups=[('osaka-kyoto', '從梅田（大阪站）', {'osaka_umeda'}),
+                     ('osaka-kyoto', '從新大阪', {'shin_osaka'}),
+                     ('osaka-kyoto', '從淀屋橋、京橋（京阪）', {'yodoyabashi', 'kyobashi'})],
+             picks=_cr_ok_picks, faq=_cr_ok_faq, crumb=('大阪', '/osaka/'), crumb_name='大阪到京都',
+             see_also=(f'接著去奈良，看<a href="{U("/osaka/kyoto-osaka-to-nara/")}">京都、大阪到奈良</a>；'
+                       f'從關西機場直接去京都，看<a href="{U("/osaka/kansai-airport-to-city/")}">關西機場到市區</a>。')),
+        dict(url='/osaka/kyoto-osaka-to-nara/', corridors=['kyoto-nara', 'osaka-nara'],
+             title='京都、大阪到奈良怎麼去：近鐵、JR 的車資、時間、末班與あをによし（2026）',
+             h1='京都、大阪到奈良怎麼去：近鐵還是 JR',
+             desc=lambda c: (f'京都到奈良：近鐵急行 {c["fare"]("kyoto-nara", "kintetsu_express")}、JR 奈良線 {c["fare"]("kyoto-nara", "jr_nara_line", "kyoto_st", "jr_nara")}；'
+                             f'大阪難波到奈良 {c["fare"]("osaka-nara", "kintetsu_nara_line")}，比車資、時間、首末班，順路伏見稻荷，觀光特急あをによし。'),
+             lede='去奈良有近鐵和 JR 兩條路，近鐵奈良站離奈良公園、東大寺比較近，JR 奈良線可以順路停伏見稻荷。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kintetsu_nara', 'jr_nara'},
+             groups=[('kyoto-nara', '京都出發', {'kyoto_st'}),
+                     ('kyoto-nara', '伏見稻荷（稻荷站）出發', {'inari'}),
+                     ('osaka-nara', '大阪難波出發（近鐵）', {'namba'}),
+                     ('osaka-nara', '大阪站、天王寺出發（JR）', {'osaka_jr', 'tennoji'})],
+             picks=_cr_na_picks, faq=_cr_na_faq, crumb=('大阪', '/osaka/'), crumb_name='京都、大阪到奈良',
+             see_also=f'大阪和京都之間怎麼搭，看<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>。'),
+        dict(url='/tokyo/tokyo-to-karuizawa/', corridors=['tokyo-karuizawa'],
+             title='東京到輕井澤怎麼去：北陸新幹線、高速巴士的車資、時間、首末班與周遊券（2026）',
+             h1='東京到輕井澤怎麼去：新幹線還是高速巴士',
+             desc=lambda c: (f'東京到輕井澤：北陸新幹線 {c["fare"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}、'
+                             f'{c["mins"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}，上野、大宮上車更便宜；'
+                             f'池袋、新宿高速巴士 {_cr_kz_busfare(c) or c["fare"]("tokyo-karuizawa", "seibu_chikuma", "ikebukuro")}，首末班與 JR 周遊券。'),
+             lede='去輕井澤最快是北陸新幹線，東京站直達不用換車；想省錢可以搭池袋、新宿出發的高速巴士，要預約。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'karuizawa'},
+             groups=[('tokyo-karuizawa', '東京站出發', {'tokyo'}),
+                     ('tokyo-karuizawa', '上野、大宮出發', {'ueno', 'omiya'}),
+                     ('tokyo-karuizawa', '池袋、新宿出發（高速巴士）', {'ikebukuro', 'busta'}),
+                     ('tokyo-karuizawa', '澀谷出發（高速巴士）', {'shibuya'})],
+             picks=_cr_kz_picks, faq=_cr_kz_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到輕井澤',
+             see_also=(f'東京近郊其他地方：<a href="{U("/tokyo/tokyo-to-kamakura/")}">東京到鎌倉、江之島</a>、'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>、<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。')),
+        dict(url='/tokyo/tokyo-to-kamakura/', corridors=['tokyo-kamakura'],
+             title='東京到鎌倉、江之島怎麼去：JR、小田急、江之電的車資、時間、末班與一日券（2026）',
+             h1='東京到鎌倉、江之島怎麼去：JR 橫須賀線、湘南新宿ライン還是小田急',
+             desc=lambda c: (f'東京到鎌倉：JR 橫須賀線 {c["fare"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}、{c["mins"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}；'
+                             f'新宿湘南新宿ライン {c["fare"]("tokyo-kamakura", "jr_shonan_shinjuku", "shinjuku")}；'
+                             f'小田急到片瀨江之島 {c["fare"]("tokyo-kamakura", "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，'
+                             '江之電、江之島・鎌倉 Free Pass、末班與綠色車廂。'),
+             lede='去鎌倉搭 JR 最直接，東京站、品川坐橫須賀線，新宿、澀谷坐湘南新宿ライン；先去江之島可以走小田急，鎌倉和江之島之間搭江之電。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kamakura'},
+             groups=[('tokyo-kamakura', '東京站、品川出發', {'tokyo', 'shinagawa'}),
+                     ('tokyo-kamakura', '新宿、澀谷出發（JR）', {'shinjuku', 'shibuya'}),
+                     ('tokyo-kamakura', '小田急新宿出發', {'shinjuku_odakyu'})],
+             picks=_cr_km_picks, faq=_cr_km_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到鎌倉、江之島',
+             see_also=(f'東京近郊其他地方：<a href="{U("/tokyo/tokyo-to-karuizawa/")}">東京到輕井澤</a>、'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>、<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。')),
+        dict(url='/sapporo/sapporo-to-asahikawa/', corridors=['sapporo-asahikawa'],
+             title='札幌到旭川怎麼去：JR 特急、高速巴士的車資、時間、末班，轉車去旭山動物園（2026）',
+             h1='札幌到旭川、旭山動物園怎麼去：JR 特急還是高速巴士',
+             desc=lambda c: (f'札幌到旭川：JR 特急ライラック、カムイ {c["fare"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}、'
+                             f'{c["mins"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}；高速あさひかわ号 '
+                             f'{c["fare"]("sapporo-asahikawa", "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}。旭川站轉旭山動物園巴士、首末班與周遊券。'),
+             lede='札幌到旭川有 JR 特急、高速巴士、普通列車三種走法。去旭山動物園要先到旭川，再在旭川站前轉動物園巴士。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'asahikawa', 'asahikawa_bus'},
+             groups=[('sapporo-asahikawa', '札幌出發', {'sapporo', 'sapporo_bus'})],
+             picks=_cr_as_picks, faq=_cr_as_faq, crumb=('札幌', '/sapporo/'), crumb_name='札幌到旭川',
+             see_also=(f'動物園本身的開園時間、企鵝散步看<a href="{U("/japan-asahiyama-zoo/")}">旭山動物園企鵝散步</a>；'
+                       f'從機場進札幌看<a href="{U("/sapporo/new-chitose-airport-to-city/")}">新千歲機場到札幌</a>。')),
+        dict(url='/fukuoka/fukuoka-to-dazaifu/', corridors=['fukuoka-dazaifu'],
+             title='福岡到太宰府怎麼去：西鐵電車、直達巴士「旅人」的車資、時間、末班與散策きっぷ（2026）',
+             h1='福岡到太宰府怎麼去：天神搭西鐵、博多搭直達巴士',
+             desc=lambda c: (f'福岡到太宰府：天神西鐵電車 {c["fare"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}、'
+                             f'{c["mins"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}；博多巴士總站直達巴士「旅人」'
+                             f'{c["fare"]("fukuoka-dazaifu", "tabito", "hakata_bt")}。首末班、太宰府散策きっぷ、FUKUOKA 1DAY PASS。'),
+             lede='去太宰府看住在哪：天神附近搭西鐵電車，博多附近搭直達巴士「旅人」；巴士只開白天，晚上回程只能搭電車。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'dazaifu', 'dazaifu_bus'},
+             groups=[('fukuoka-dazaifu', '天神出發', {'tenjin'}),
+                     ('fukuoka-dazaifu', '博多出發', {'hakata_bt', 'hakata_jr'})],
+             picks=_cr_dz_picks, faq=_cr_dz_faq, crumb=('福岡', '/fukuoka/'), crumb_name='福岡到太宰府',
+             see_also=(f'福岡出發的另一條熱門路線：<a href="{U("/fukuoka/fukuoka-to-yufuin/")}">福岡到由布院</a>；'
+                       f'從機場進市區看<a href="{U("/fukuoka/fukuoka-airport-to-city/")}">福岡機場到博多、天神</a>。')),
+        dict(url='/fukuoka/fukuoka-to-yufuin/', corridors=['fukuoka-yufuin'],
+             title='福岡到由布院怎麼去：ゆふいんの森、特急ゆふ、高速巴士的車資、時間與末班（2026）',
+             h1='福岡到由布院怎麼去：ゆふいんの森、特急ゆふ還是高速巴士',
+             desc=lambda c: (f'博多到由布院：ゆふいんの森 {c["fare"]("fukuoka-yufuin", "yufuinnomori", "hakata")}、'
+                             f'特急ゆふ自由席 {c["fare"]("fukuoka-yufuin", "yufu", "hakata")}、高速巴士 '
+                             f'{c["fare"]("fukuoka-yufuin", "bus_yufuin", "hakata_bt")}，比時間、班次、末班與 JR 九州周遊券。'),
+             lede='博多到由布院有觀光列車ゆふいんの森、一般特急ゆふ、高速巴士三種。ゆふいんの森和巴士都要先訂位。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'yufuin', 'yufuin_bc'},
+             groups=[('fukuoka-yufuin', '博多出發', {'hakata', 'hakata_bt'}),
+                     ('fukuoka-yufuin', '天神出發（高速巴士）', {'tenjin_bt'})],
+             picks=_cr_yf_picks, faq=_cr_yf_faq, crumb=('福岡', '/fukuoka/'), crumb_name='福岡到由布院',
+             see_also=(f'福岡出發的另一條熱門路線：<a href="{U("/fukuoka/fukuoka-to-dazaifu/")}">福岡到太宰府</a>；'
+                       f'從機場進市區看<a href="{U("/fukuoka/fukuoka-airport-to-city/")}">福岡機場到博多、天神</a>。')),
+        dict(url='/nagoya/nagoya-to-takayama/', corridors=['nagoya-takayama'],
+             title='名古屋到高山怎麼去：特急ひだ、高速巴士的時間、車資、末班與周遊券（2026）',
+             h1='名古屋到高山怎麼去：特急ひだ還是高速巴士',
+             desc=lambda c: (f'名古屋到高山：JR 特急ひだ {c["mins"]("nagoya-takayama", "hida", "nagoya")}；高速巴士 '
+                             f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}、{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}。'
+                             '首末班、' + ('過年全車對號座、' if _cr_ny_resv() else '') + '高山・北陸周遊券。'),
+             lede='名古屋到高山有 JR 特急ひだ和高速巴士兩種，都不用換車。巴士便宜但要預約，ひだ比較快。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'takayama', 'takayama_bc'},
+             groups=[('nagoya-takayama', '名古屋出發', {'nagoya', 'meitetsu_bc', 'nagoya_bus'})],
+             picks=_cr_ty_picks, faq=_cr_ty_faq, crumb=('名古屋', '/nagoya/'), crumb_name='名古屋到高山',
+             see_also=(f'接著去白川鄉看<a href="{U("/japan-takayama-shirakawago-bus/")}">高山到白川鄉巴士</a>；'
+                       f'從機場進名古屋看<a href="{U("/nagoya/chubu-airport-to-city/")}">中部機場到名古屋</a>。')),
+        dict(url='/sapporo/sapporo-to-otaru/', corridors=['sapporo-otaru'],
+             title='札幌到小樽怎麼去：JR 快速エアポート、普通車、高速巴士的車資、時間與末班（2026）',
+             h1='札幌到小樽怎麼去：JR 還是高速おたる号',
+             desc=lambda c: (f'札幌到小樽：JR {c["fare"]("sapporo-otaru", "jr_local", "sapporo", "otaru")}（快速エアポート '
+                             f'{c["mins"]("sapporo-otaru", "jr_airport", "sapporo", "otaru")}）；高速おたる号 '
+                             f'{c["fare"]("sapporo-otaru", "bus_otaru", "sapporo", "otaru")}。新千歲機場直通小樽、南小樽站、末班與周遊券。'),
+             lede='札幌到小樽有 JR 和高速巴士兩種。JR 的快速エアポート和普通車同價，只差時間；巴士便宜一點但比較慢。'
+                  '去堺町通、音樂盒堂在南小樽站下比較近。每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'otaru'},
+             groups=[('sapporo-otaru', '札幌出發', {'sapporo'}),
+                     ('sapporo-otaru', '新千歲機場出發', {'new_chitose'})],
+             picks=_cr_ot_picks, faq=_cr_ot_faq, crumb=('札幌', '/sapporo/'), crumb_name='札幌到小樽',
+             see_also=(f'冬天去小樽看<a href="{U("/sapporo/otaru-snow-light-path/")}">小樽雪燈之路</a>；'
+                       f'從機場進札幌看<a href="{U("/sapporo/new-chitose-airport-to-city/")}">新千歲機場到札幌</a>。')),
+        dict(url='/hiroshima/hiroshima-to-miyajima/', corridors=['hiroshima-miyajima'],
+             title='廣島到宮島怎麼去：JR＋渡輪、廣電、世界遺產航路的車資、時間、末班與宮島訪問稅（2026）',
+             h1='廣島到宮島（嚴島神社）怎麼去：JR、廣電還是直達船',
+             desc=lambda c: (f'廣島到宮島：JR 到宮島口 {c["fare"]("hiroshima-miyajima", "jr_sanyo", "hiroshima_st")}＋渡輪 '
+                             f'{c["fare"]("hiroshima-miyajima", "jr_ferry", "miyajimaguchi")}；廣電 {c["fare"]("hiroshima-miyajima", "hiroden", "hiroshima_st")}；'
+                             f'和平公園直達船 {c["fare"]("hiroshima-miyajima", "aqua_heritage", "peace_park")}。宮島訪問稅、兩家渡輪末班、一日券。'),
+             lede='去宮島要先到宮島口再坐渡輪，或從和平公園搭直達船。廣島站出發搭 JR 最快，原爆圓頂館一帶出發搭廣電不用先回廣島站。'
+                  '上島每人要付宮島訪問稅。每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'miyajimaguchi', 'miyajima'},
+             groups=[('hiroshima-miyajima', '廣島站出發', {'hiroshima_st'}),
+                     ('hiroshima-miyajima', '原爆圓頂館、和平公園出發', {'genbaku_dome', 'peace_park'}),
+                     ('hiroshima-miyajima', '宮島口到宮島（渡輪）', {'miyajimaguchi'})],
+             picks=_cr_mj_picks, faq=_cr_mj_faq, crumb=('廣島', '/hiroshima/'), crumb_name='廣島到宮島',
+             see_also=(f'從機場進廣島市區看<a href="{U("/hiroshima/hiroshima-airport-to-city/")}">廣島機場到市區</a>。')),
+        dict(url='/osaka/osaka-to-kobe/', corridors=['osaka-kobe'],
+             title='大阪到神戶怎麼去：JR 新快速、阪急、阪神、新幹線的車資、時間與末班（2026）',
+             h1='大阪到神戶怎麼去：JR、阪急、阪神還是新幹線',
+             desc=lambda c: (f'大阪到神戶三宮：JR 新快速 {c["fare"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}、'
+                             f'{c["mins"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}；阪急、阪神 '
+                             f'{c["fare"]("osaka-kobe", "hankyu_kobe", "osaka_umeda", "sannomiya")}。元町南京町、神戶站、難波出發、新幹線與末班。'),
+             lede='大阪到神戶有 JR、阪急、阪神三家，加上新幹線。JR 最快、阪急阪神便宜；去元町南京町搭阪神可以直達，住難波搭阪神なんば線。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'sannomiya'},
+             groups=[('osaka-kobe', '梅田（大阪站）出發', {'osaka_umeda'}),
+                     ('osaka-kobe', '難波出發', {'namba'}),
+                     ('osaka-kobe', '新大阪出發（新幹線）', {'shin_osaka'})],
+             picks=_cr_kb_picks, faq=_cr_kb_faq, crumb=('大阪', '/osaka/'), crumb_name='大阪到神戶',
+             see_also=(f'到了神戶看<a href="{U("/kobe/")}">神戶</a>；大阪出發的其他路線：'
+                       f'<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>、<a href="{U("/osaka/kyoto-osaka-to-nara/")}">京都、大阪到奈良</a>。')),
+        dict(url='/kyoto/kyoto-to-arashiyama/', corridors=['kyoto-arashiyama'],
+             title='京都到嵐山怎麼去：JR 嵯峨野線、阪急、嵐電、市巴士 28 號的車資、時間與末班（2026）',
+             h1='京都到嵐山怎麼去：JR、阪急、嵐電還是巴士',
+             desc=lambda c: (f'京都到嵐山：京都站 JR {c["fare"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}、'
+                             f'{c["mins"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}；河原町阪急 {c["fare"]("kyoto-arashiyama", "hankyu_arashiyama", "kawaramachi")}；'
+                             f'四條大宮嵐電 {c["fare"]("kyoto-arashiyama", "randen", "shijo_omiya")}。嵐山三個車站差在哪、末班與一日券。'),
+             lede='嵐山有三個車站：JR 嵯峨嵐山、嵐電嵐山、阪急嵐山。京都站出發搭 JR，河原町、烏丸搭阪急，四條大宮、北野天滿宮一帶搭嵐電。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             groups=[('kyoto-arashiyama', '京都站出發', {'kyoto_st'}),
+                     ('kyoto-arashiyama', '河原町、烏丸出發', {'kawaramachi'}),
+                     ('kyoto-arashiyama', '四條大宮、北野白梅町出發（嵐電）', {'shijo_omiya', 'kitano'})],
+             picks=_cr_ar_picks, faq=_cr_ar_faq, crumb=('關西', '/kansai/'), crumb_name='京都到嵐山',
+             see_also=(f'到了嵐山吃什麼看<a href="{U("/kyoto/arashiyama-food/")}">嵐山美食</a>；'
+                       f'大阪出發先看<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>。')),
+    ]
+    for _P in _CR_PAGES:
+        _P['picks'] = (lambda f: (lambda c: [p for p in f(c) if p]))(_P['picks'])
+        _cr_page(_P)
+
+
+# ---------- 小樽雪燈之路 2027（第 29 回）：日期、會場、點燈時間、志工、從札幌怎麼去 ----------
+# 資料在 otaru.json（2026-12-02 查，實行委員會、小樽觀光協會、小樽市、JR 北海道、中央巴士官網）。
+# 點燈時間、志工招募公布前 hours／volunteer 是去年的，頁面會標年份；1/5 後點燈時間還是 null，建置會提醒。
+if os.path.exists('otaru.json'):
+    OTR = json.load(open('otaru.json', encoding='utf-8'))
+    _ot_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _ot_e = OTR['edition_2027']
+    _ot_sf = OTR['snowfes']
+    _ot_url = '/sapporo/otaru-snow-light-path/'
+    _ot_wd = '一二三四五六日'
+
+    def _ot_d(s, wd=True):
+        d = datetime.date.fromisoformat(s)
+        return f'{d.month}/{d.day}' + (f'（{_ot_wd[d.weekday()]}）' if wd else '')
+
+    def _ot_t(s):
+        s = re.sub(r'(\d) ?日圓', r'\1 円', s or '')
+        return html.escape(s)
+
+    _ot_from = datetime.date.fromisoformat(_ot_e['from']) if _ot_e.get('from') else None
+    _ot_to = datetime.date.fromisoformat(_ot_e['to']) if _ot_e.get('to') else None
+    _ot_over = None
+    if _ot_from and _ot_sf.get('from'):
+        _a = max(_ot_from, datetime.date.fromisoformat(_ot_sf['from']))
+        _b = min(_ot_to, datetime.date.fromisoformat(_ot_sf['to']))
+        if _a <= _b:
+            _ot_over = (_a, _b, (_b - _a).days + 1)
+    if not _ot_e.get('hours') and _ot_today >= datetime.date(2027, 1, 5):
+        print('  ⚠ 小樽雪燈之路 2027 點燈時間還沒補（otaru.json edition_2027.hours），看小樽觀光協會與實行委員會官網')
+    _ot_past = _ot_to and _ot_today > _ot_to
+    _ot_hist = OTR['history']
+    _ot_hh = sorted({h['hours'] for h in _ot_hist if h.get('hours')})
+    _ot_hours = (html.escape(_ot_e['hours']) if _ot_e.get('hours') else
+                 '還沒公布' + (f'（{_ot_hist[0]["year"]}～{_ot_hist[-1]["year"]} 年都是 {_ot_hh[0]}）' if len(_ot_hh) == 1 else ''))
+    _ot_vol = OTR['volunteer']
+    _ot_acc = OTR['access']
+    _ot_jr = next((a for a in _ot_acc if a['from'] == '札幌' and '快速' in a['mode']), None)
+    _ot_bus = next((a for a in _ot_acc if a['from'] == '札幌站前'), None)
+    _ot_cts = next((a for a in _ot_acc if a['from'] == '新千歲機場' and 'JR' in a['mode']), None)
+    _ot_walk = next((a for a in _ot_acc if a['to'] == '運河會場'), None)
+    _ot_days = (_ot_from - _ot_today).days if _ot_from else None
+
+    _ot_picks = [
+        (f'<b>2027 年第 29 回</b>：{_ot_d(_ot_e["from"])}～{_ot_d(_ot_e["to"])}，共 {(_ot_to - _ot_from).days + 1} 天'
+         + (f'，<mark>還有 {_ot_days} 天</mark>' if _ot_days and _ot_days > 0 else '') + '。'
+         if _ot_from else '<b>2027 年日期</b>：還沒公布。'),
+        f'<b>點燈時間</b>：{_ot_hours}。',
+        '<b>主會場</b>：' + '、'.join(html.escape(v['name']) for v in OTR['venues'] if '2027' in (v.get('note') or '') and '沒有列' not in (v.get('note') or '')) + '。',
+        (f'<b>和札幌雪祭同一趟</b>：雪祭 {_ot_d(_ot_sf["from"])}～{_ot_d(_ot_sf["to"])}，{_ot_d(_ot_over[0].isoformat())}～{_ot_d(_ot_over[1].isoformat())}'
+         f'這 {_ot_over[2]} 天兩邊同時辦，白天看雪祭、傍晚到小樽看點燈。' if _ot_over else ''),
+        (f'<b>從札幌去</b>：JR 快速エアポート {_ot_jr["fare"]:,} 円、{_ot_jr["mins"]} 分；'
+         f'高速おたる號 {_ot_bus["fare"]:,} 円、約 60 分。小樽站走到運河會場約 {_ot_walk["mins"]} 分。' if _ot_jr and _ot_bus and _ot_walk else ''),
+        f'<b>想當志工</b>：{"2027 年的招募還沒公告。" if _ot_vol["year_of_info"] < 2027 else ""}{_ot_vol["year_of_info"]} 年是官網線上表單報名，'
+        '每天 13:00～17:00，公告沒提報名費，也沒提交通住宿補助；做滿 4 小時發 1,000 円餐券。',
+    ]
+    _ot_picks = [p for p in _ot_picks if p]
+
+    def _ot_venue(v):
+        rows = [('在哪', v.get('where')), ('怎麼走', v.get('walk')), ('時間', v.get('hours'))]
+        return (f'<div class="memo"><b class="mt">🕯️ {html.escape(v["name"])}<small>（{html.escape(v["ja"])}）</small></b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ot_t(x)}</dd>' for k, x in rows if x)
+                + '</dl>' + (f'<p class="wnn">{_ot_t(v["note"])}</p>' if v.get('note') else '')
+                + f'<p class="lk"><a href="{html.escape(v["src"])}" target="_blank" rel="nofollow noopener">官方資料</a></p></div>')
+
+    _ot_vrows = [('怎麼報名', _ot_vol['how']), ('海外志工', _ot_vol['overseas']), ('費用', _ot_vol['cost']),
+                 ('時段', _ot_vol['period']), ('條件與工作', _ot_vol['conditions'])]
+    _ot_arows = ''.join(
+        f'<div class="apr"><div class="apm"><b>{html.escape(a["from"])} → {html.escape(a["to"])}</b><small>{_ot_t(a["mode"])}</small>'
+        + (f'<small>{_ot_t(a["note"])}</small>' if a.get('note') else '') + '</div>'
+        f'<div class="apv" data-l="車資">{"免費" if a["fare"] == 0 else format(a["fare"], ",") + " 円"}</div>'
+        f'<div class="apv" data-l="時間">{html.escape(str(a["mins"]))} 分</div></div>' for a in _ot_acc)
+
+    _ot_faq = [
+        ('小樽雪燈之路 2027 是哪幾天？',
+         (f'第 29 回是 2027 年 {_ot_d(_ot_e["from"])}到 {_ot_d(_ot_e["to"])}，小樽觀光協會已公布。' if _ot_from else '2027 年的日期還沒公布。')
+         + '往年都在 2 月上旬到中旬，' + '、'.join(f'{h["year"]} 年 {_ot_d(h["from"], False)}～{_ot_d(h["to"], False)}' for h in _ot_hist) + '。'),
+        ('點燈時間是幾點到幾點？',
+         (f'2027 年是 {_ot_e["hours"]}。' if _ot_e.get('hours') else
+          '2027 年的點燈時間官方寫細節決定後公布。' + '、'.join(f'{h["year"]} 年 {h["hours"]}' for h in _ot_hist) + '。')
+         + '天狗山會場往年時間比較短（2026 年點燈到 19:30）。'),
+        ('可以和札幌雪祭排同一趟嗎？',
+         (f'可以。札幌雪祭 2027 是 {_ot_d(_ot_sf["from"])}～{_ot_d(_ot_sf["to"])}，'
+          f'{_ot_d(_ot_over[0].isoformat())}～{_ot_d(_ot_over[1].isoformat())}兩邊同時舉辦。札幌到小樽 JR 快速エアポート {_ot_jr["mins"]} 分。'
+          if _ot_over and _ot_jr else '日期還沒對上。')),
+        ('志工怎麼報名？要錢嗎？',
+         f'{"2027 年的招募還沒公告。" if _ot_vol["year_of_info"] < 2027 else ""}{_ot_vol["year_of_info"]} 年是從官網線上表單報名（有日文與英文），活動當天到志工報到處報到；'
+         '招募公告沒提報名費，也沒提到交通住宿補助，單日做滿 4 小時發 1,000 円餐券，工具由主辦出借。'),
+        ('台灣人可以當志工嗎？',
+         '可以。官方日文介紹寫有韓國、台灣等許多海外志工參加，官網也有台灣志工團體交流的紀錄。官方沒有寫年齡或語言門檻。'),
+        ('從札幌怎麼去小樽？',
+         (f'JR 快速エアポート札幌到小樽 {_ot_jr["fare"]:,} 円、{_ot_jr["mins"]} 分；' if _ot_jr else '')
+         + (f'高速おたる號札幌站前到小樽站前 {_ot_bus["fare"]:,} 円、約 60 分，不用預約、可以刷交通 IC 卡。' if _ot_bus else '')
+         + (f'從新千歲機場搭 JR 直通班次 {_ot_cts["fare"]:,} 円、{_ot_cts["mins"]} 分。' if _ot_cts else '')),
+        ('可以帶三腳架、空拍機嗎？',
+         '實行委員會和小樽觀光協會都沒有寫三腳架與空拍機的規定。小樽市規定市內都市公園禁止個人操作空拍機，'
+         '但各會場是不是都市公園，官方沒有說明。人多的運河會場架腳架容易擋路，現場以工作人員指示為準。'),
+    ]
+    _ot_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                        for q, a in _ot_faq]}, ensure_ascii=False)
+    _ot_ev = json.dumps({"@context": "https://schema.org", "@type": "Event", "name": "小樽雪燈之路 2027（第 29 回）",
+                         "startDate": _ot_e['from'], "endDate": _ot_e['to'],
+                         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                         "eventStatus": "https://schema.org/EventScheduled",
+                         "location": {"@type": "Place", "name": "小樽運河、舊國鐵手宮線ほか",
+                                      "address": {"@type": "PostalAddress", "addressLocality": "小樽市", "addressRegion": "北海道", "addressCountry": "JP"}},
+                         "isAccessibleForFree": True}, ensure_ascii=False) if _ot_from else ''
+    _ot_body = (
+        '<h1>小樽雪燈之路 2027：日期、點燈時間、會場、志工與從札幌怎麼去</h1>'
+        f'<p class="by">更新於 {OTR["checked"]}・資料來自實行委員會、小樽觀光協會、小樽市與交通業者官網</p>'
+        + ('<p class="warn">2027 年的小樽雪燈之路已經結束，下面是這一屆的資料；下一屆日期公布後會更新。</p>' if _ot_past else '')
+        + '<p class="ap">每年 2 月，小樽運河和舊手宮線鐵道沿路擺滿雪做的燈籠和運河上的浮球蠟燭，點燈靠的是志工和市民一盞一盞點。'
+        '日期跟札幌雪祭部分重疊，很多人排在同一趟。</p>'
+        '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in _ot_picks) + '</ul></div>'
+        '<nav class="atoc"><b>這篇有</b><ol><li><a href="#date">日期與歷年</a></li><li><a href="#venue">會場</a></li>'
+        '<li><a href="#access">從札幌、新千歲機場怎麼去</a></li><li><a href="#vol">當志工</a></li>'
+        '<li><a href="#rule">注意事項</a></li><li><a href="#faq">常見問題</a></li></ol></nav>'
+        '<h2 id="date">日期與歷年</h2>'
+        + (f'<p class="ap"><b>2027 年第 29 回：{_ot_d(_ot_e["from"])}～{_ot_d(_ot_e["to"])}</b>，點燈時間{"：" + html.escape(_ot_e["hours"]) if _ot_e.get("hours") else "還沒公布"}。'
+           '實行委員會官網與小樽市網頁更新前，日期以小樽觀光協會的冬季活動行事曆為準。</p>' if _ot_from else '')
+        + '<div class="aprs">' + ''.join(
+            f'<div class="apr ohr"><div class="apm"><b>第 {h["no"]} 回（{h["year"]} 年）</b></div>'
+            f'<div class="apv" data-l="期間">{_ot_d(h["from"])}～{_ot_d(h["to"])}</div>'
+            f'<div class="apv" data-l="點燈">{html.escape(h.get("hours") or "官網沒寫")}</div></div>' for h in reversed(_ot_hist)) + '</div>'
+        '<h2 id="venue">會場</h2>'
+        '<p class="ap">主會場之外，市內的町內會、商店街、學校也會各自布置「市民會場」，日期各自不同。</p>'
+        '<div class="memos">' + ''.join(_ot_venue(v) for v in OTR['venues']) + '</div>'
+        '<h2 id="access">從札幌、新千歲機場怎麼去</h2>'
+        f'<div class="aprs">{_ot_arows}</div>'
+        + (f'<h2>和札幌雪祭排同一趟</h2><p class="ap">{_ot_t(_ot_sf["note"])}</p>'
+           f'<p class="ap">札幌雪祭怎麼逛、住哪裡，看<a href="{U("/sapporo/snow-festival/")}">札幌雪祭 2027</a>。</p>' if _ot_over else '')
+        + '<h2 id="vol">當志工</h2>'
+        f'<p class="ap">下面是 {_ot_vol["year_of_info"]} 年的招募內容' + ('；2027 年的招募公告出來後會更新。' if _ot_vol['year_of_info'] < 2027 else '。') + '</p>'
+        '<div class="memo"><dl>' + ''.join(f'<dt>{k}</dt><dd>{_ot_t(x)}</dd>' for k, x in _ot_vrows if x) + '</dl>'
+        f'<p class="lk"><a href="{html.escape(_ot_vol["src"])}" target="_blank" rel="nofollow noopener">實行委員會志工招募</a></p></div>'
+        '<h2 id="rule">注意事項</h2><ul>' + ''.join(f'<li>{_ot_t(r["text"])}</li>' for r in OTR['rules']) + '</ul>'
+        + f'<p class="ap">2 月的北海道還看得到哪些燈飾，看<a href="{U("/japan-winter-illumination/")}">冬季點燈 2026～27</a>；'
+        f'想當天來回看雪，看<a href="{U("/japan-snow-day-trip/")}">當天來回看雪</a>。</p>'
+        + '<div id="faq"></div>' + faq_visible(_ot_faq)
+        + ('<details class="more"><summary>官方寫法不一致</summary><ul>'
+           + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_ot_t(c["text"])}</li>' for c in OTR['conflicts']) + '</ul></details>')
+        + ('<details class="more"><summary>還沒確認的</summary><ul>'
+           + ''.join(f'<li>{_ot_t(u)}</li>' for u in OTR['unverified']) + '</ul></details>')
+        + f'<p class="disc">日期、時間與車資以主辦單位與各業者官方公告為準，整理可能有疏漏。查證於 {OTR["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+    )
+    _ot_css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+               '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+               '.apr.ohr{grid-template-columns:minmax(0,1fr) 11em 8em}'
+               '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+               '.mt small{font-weight:400;color:var(--dim);font-size:.8rem}'
+               '@media(max-width:600px){.apr,.apr.ohr{grid-template-columns:repeat(2,minmax(0,1fr))}.apm{grid-column:1/-1}'
+               '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+               '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+    _ot_desc = ((f'小樽雪燈之路 2027（第 29 回）{_ot_d(_ot_e["from"], False)}～{_ot_d(_ot_e["to"], False)}，' if _ot_from else '小樽雪燈之路 2027，')
+                + '點燈時間、運河與手宮線等會場、志工怎麼報名與費用、從札幌與新千歲機場怎麼去、和札幌雪祭排同一趟。')
+    write(_ot_url.strip('/') + '/index.html',
+          head('小樽雪燈之路 2027：日期、點燈時間、會場、志工報名與交通', _ot_desc, _ot_url.strip('/') + '/',
+               '<script type="application/ld+json">' + _ot_ld + '</script>'
+               + ('<script type="application/ld+json">' + _ot_ev + '</script>' if _ot_ev else ''))
+          + topnav() + crumbs([('首頁', '/'), ('札幌', '/sapporo/'), ('小樽雪燈之路 2027', None)])
+          + _ot_css + '<article class="art">' + _ot_body + '</article>' + foot())
+    pages.append((_ot_url, 0.7))
+    print(f'   小樽雪燈之路頁：{"2027 " + _ot_d(_ot_e["from"], False) + "～" + _ot_d(_ot_e["to"], False) if _ot_from else "日期未公布"}、會場 {len(OTR["venues"])}、交通 {len(_ot_acc)}')
+
+
+# ---------- 跨年 2026～27 營業時間：百貨、電車跨夜、銀行 ATM、景點 ----------
+# 資料在 newyear.json（2026-12-02 查，只收業者自己的 2026-27 公告或官網常設規定）。只做營業時間與班次；
+# 倒數、初詣、除夜之鐘、初日出、燈飾歸主線的各地聖誕跨年頁（xmas-ny.json）。#rail 錨點主線那幾頁會連過來，不要改名。
+# kind：announced 公告、rule 常設規定、unverified 還沒公布（days 留空，不拿去年的時間填）。recheck 過了建置會提醒。
+if os.path.exists('newyear.json'):
+    NYH = json.load(open('newyear.json', encoding='utf-8'))
+    _nyh_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _nyh_iso = _nyh_today.isoformat()
+    _nyh_it = NYH['items']
+    _nyh_due = [x['name'] for x in _nyh_it if x.get('recheck') and x['recheck'] <= _nyh_iso]
+    if _nyh_due and _nyh_iso <= '2027-01-04':
+        print(f'  ⚠ 跨年營業時間頁有 {len(_nyh_due)} 筆到了回查日（newyear.json 的 recheck）：' + '、'.join(_nyh_due[:6]) + ('…' if len(_nyh_due) > 6 else ''))
+    _NYH_WD = '一二三四五六日'
+    _NYH_CITY = [('tokyo', '東京'), ('yokohama', '橫濱'), ('osaka', '大阪'), ('kyoto', '京都'), ('kobe', '神戶'), ('nara', '奈良'),
+                 ('nagoya', '名古屋'), ('sapporo', '札幌'), ('fukuoka', '福岡'), ('all', '全國')]
+    _nyh_cn = dict(_NYH_CITY)
+    _NYH_SEC = [('dept', '百貨公司與 Outlet', ['dept', 'outlet']),
+                ('shops', '電器行、唐吉訶德、藥妝、超商', ['electronics', 'discount', 'drug', 'cvs']),
+                ('rail', '電車：跨年夜有沒有通宵、假日班表', ['rail', 'subway', 'airport']),
+                ('bank', '銀行、ATM、郵局', ['bank', 'post']),
+                ('sight', '景點、觀景台、樂園', ['sight', 'deck', 'theme'])]
+
+    def _nyh_md(iso, wd=True):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}' + (f'（{_NYH_WD[d.weekday()]}）' if wd else '')
+
+    def _nyh_day(v):
+        s = html.escape(v)
+        if v.startswith('休') or v.startswith('全館休') or v.startswith('一般休業'):
+            return f'<b class="nyx">{s}</b>'
+        return s
+
+    def _nyh_card(x):
+        rows = ''.join(f'<dt>{_nyh_md(k)}</dt><dd>{_nyh_day(v)}</dd>' for k, v in sorted(x['days'].items()))
+        tag = '常設規定' if x['kind'] == 'rule' else (f'{_nyh_md(x["announced"], False)} 公布' if x.get('announced') else '官方公告')
+        jp = x['jp'] if x['jp'] != x['name'] else ''
+        return (f'<div class="memo nyc" data-c="{x["city"]}"><b class="mt">{html.escape(x["name"])}</b>'
+                f'<p class="wnjp">{html.escape(jp + ("・" if jp else "") + _nyh_cn.get(x["city"], ""))}</p>'
+                + (f'<dl>{rows}</dl>' if rows else '')
+                + (f'<p class="wnn">{html.escape(x["summary"])}</p>' if x.get('summary') else '')
+                + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+                f'<span class="nytag">{tag}</span></p></div>')
+
+    def _nyh_pend(x):
+        note = x.get('note') or ('還沒公布' + (f'；去年 {_nyh_md(x["last_year_announced"], False)} 公布' if x.get('last_year_announced') else ''))
+        lk = (x.get('src') or x.get('last_year_src') or '').split(' ; ')[0]  # 有的欄位放兩個網址，用「 ; 」隔開
+        return (f'<li data-c="{x["city"]}"><b>{html.escape(x["name"])}</b>（{_nyh_cn.get(x["city"], "")}）：{html.escape(note)}'
+                + (f' <a href="{html.escape(lk)}" target="_blank" rel="nofollow noopener">官網</a>' if lk else '') + '</li>')
+
+    def _nyh_d(x, iso):
+        return x['days'].get(iso, '')
+
+    # 結論與 FAQ 用的清單：從資料算，不手寫店名
+    _nyh_dept = [x for x in _nyh_it if x['cat'] == 'dept' and x['kind'] != 'unverified']
+    _nyh_open2 = [x['name'] for x in _nyh_dept if _nyh_d(x, '2027-01-02') and not _nyh_d(x, '2027-01-02').startswith('休')]
+    _nyh_shut2 = [x['name'] for x in _nyh_dept if _nyh_d(x, '2027-01-02').startswith('休')]
+    _nyh_open1 = [x['name'] for x in _nyh_it if x['cat'] in ('dept', 'outlet') and _nyh_d(x, '2027-01-01')
+                  and not _nyh_d(x, '2027-01-01').startswith('休')]
+    _nyh_rails = [x for x in _nyh_it if x['cat'] in ('rail', 'subway') and x['kind'] == 'announced']
+    # 「末班後有臨時車」的（JR 東西）另列一行，不算有通宵也不算不通宵；名稱裡有「、」的用 short 短名
+    def _nyh_sn(x):
+        return x.get('short') or x['name']
+    _nyh_extra = [x for x in _nyh_rails if '臨時車' in _nyh_d(x, '2026-12-31') + (x.get('summary') or '') and 'JR' in x['name']]
+    _nyh_allnight = [_nyh_sn(x) for x in _nyh_rails if x not in _nyh_extra and '通宵' in _nyh_d(x, '2026-12-31')
+                     and not any(w in _nyh_d(x, '2026-12-31') for w in ('無通宵', '不通宵', '不是通宵'))]
+    _nyh_nonight = [_nyh_sn(x) for x in _nyh_rails if x not in _nyh_extra
+                    and ('無通宵' in _nyh_d(x, '2026-12-31') or '不通宵' in (x.get('summary') or ''))]
+    _nyh_pending_rail = [_nyh_sn(x) for x in _nyh_it if x['cat'] in ('rail', 'subway') and x['kind'] == 'unverified' and '新幹線' not in x['name']]
+    _nyh_past = _nyh_iso > '2027-01-04'
+    _nyh_n_ann = sum(1 for x in _nyh_it if x['kind'] != 'unverified')
+
+    _nyh_faq = [
+        ('元旦日本的百貨公司有開嗎？',
+         ('本頁收的百貨元旦全部休。' if not [n for n in _nyh_open1 if n in [x['name'] for x in _nyh_dept]] else '')
+         + ('只休元旦、1/2 就開的有：' + '、'.join(_nyh_open2) + '。' if _nyh_open2 else '')
+         + ('1/1、1/2 都休的有：' + '、'.join(_nyh_shut2) + '。' if _nyh_shut2 else '')
+         + ('元旦照開的是 ' + '、'.join(n for n in _nyh_open1 if n not in [x['name'] for x in _nyh_dept]) + '。'
+            if [n for n in _nyh_open1 if n not in [x['name'] for x in _nyh_dept]] else '')),
+        ('跨年夜（12/31）日本的電車有通宵嗎？',
+         ('已經公告會通宵的只有：' + '、'.join(_nyh_allnight) + '。' if _nyh_allnight else '')
+         + '已經公告不通宵的有：' + '、'.join(_nyh_nonight) + '。'
+         + 'JR 東日本首都圈與 JR 西日本大阪環狀線末班車後有臨時車，但不是整晚通宵。'
+         + ('還沒公布的：' + '、'.join(_nyh_pending_rail) + '。' if _nyh_pending_rail else '')),
+        ('跨年夜可以去 ATM 領錢嗎？',
+         '郵儲銀行（ゆうちょ）的 ATM 12/31 21:00 到 1/1 7:00 暫停，超商裡的小型 ATM 除外；1/1～1/3 車站、商場與超商裡的郵儲 ATM 整天收手續費。'
+         'Seven 銀行 ATM 年末年始有沒有暫停還沒確認。要領現金，12/31 晚上 9 點前先領好比較保險。'),
+        ('年末年始可以去銀行換日幣嗎？',
+         '銀行窗口 12/31～1/3 依法休息，換外幣的窗口也一樣；機場的兌換所不在這個規定裡，各家自己公告。'),
+        ('唐吉訶德、Bic Camera 元旦有開嗎？',
+         '兩家的 2026～27 公告都還沒出。唐吉訶德去年 12/24 才公布，當時約 660 家元旦營業；Bic Camera 去年 12/19 公布。'),
+        ('元旦去景點會不會白跑？',
+         '有幾個要注意：SHIBUYA SKY 元旦一般票不開放（只有日出活動票），札幌電視塔元旦全館休，'
+         '大阪城天守閣與京都國立博物館 1/2 才開。東京國立博物館元旦中午就開，晴空塔、海遊館反而提早開門。'),
+    ]
+    _nyh_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                         for q, a in _nyh_faq]}, ensure_ascii=False)
+
+    _nyh_secs = ''
+    for _k, _lab, _cats in _NYH_SEC:
+        _xs = [x for x in _nyh_it if x['cat'] in _cats]
+        _ok = [x for x in _xs if x['kind'] != 'unverified']
+        _pd = [x for x in _xs if x['kind'] == 'unverified']
+        _intro = ''
+        if _k == 'rail':
+            _intro = ('<div class="pick"><b>跨年夜通宵一覽</b><ul>'
+                      + (f'<li><b>有通宵</b>：{"、".join(_nyh_allnight)}</li>' if _nyh_allnight else '')
+                      + f'<li><b>不通宵</b>：{"、".join(_nyh_nonight)}</li>'
+                      + '<li><b>末班後有臨時車（不是通宵）</b>：JR 東日本首都圈 6 條路線；JR 西日本大阪環狀線、夢咲線到 3 點左右</li>'
+                      + (f'<li><b>還沒公布</b>：{"、".join(_nyh_pending_rail)}</li>' if _nyh_pending_rail else '')
+                      + '</ul></div>'
+                      '<p class="ap">「土休日ダイヤ」是假日班表：平日上班時段的班次會少一些，搭車前用業者的時刻查詢看當天。</p>')
+        if _k == 'dept':
+            _intro = ('<p class="ap">12/31 大多 17:00～18:00 就關，要辦免稅的早點去，免稅櫃台有最後受理時間（例如橫濱高島屋 12/31 是 17:30）。'
+                      f'初賣當天的福袋整理在 <a href="{U("/japan-fukubukuro/")}">2027 福袋怎麼買</a>。</p>')
+        _nyh_secs += (f'<h2 id="{_k}">{_lab}</h2>' + _intro
+                      + (f'<div class="memos">{"".join(_nyh_card(x) for x in _ok)}</div>' if _ok else '')
+                      + (f'<h3>還沒公布的</h3><ul class="nyp">{"".join(_nyh_pend(x) for x in _pd)}</ul>' if _pd else ''))
+
+    _nyh_css = ('<style>.nyx{color:var(--acc)}.nytag{font-size:.76rem;color:var(--dim);margin-left:.6em}'
+                '.nyc dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:.4em 0}.nyc dt{color:var(--dim);font-size:.86rem;white-space:nowrap}'
+                '.nyc dd{margin:0}.wnjp{font-size:.8rem;color:var(--dim);margin:.1em 0 .3em}'
+                '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}'
+                '.nyf{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 1em}.nyf button{border:1px solid var(--line);background:var(--card);'
+                'border-radius:999px;padding:4px 12px;font:inherit;font-size:.88rem;cursor:pointer;color:inherit}'
+                '.nyf button[aria-pressed="true"]{background:var(--acc);color:#fff;border-color:var(--acc)}'
+                '.nyhide{display:none!important}</style>')
+    _nyh_js = ('<script>(function(){var f=document.querySelector(".nyf");if(!f)return;'
+               'f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var c=b.dataset.c;'
+               'f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});'
+               'document.querySelectorAll(".nyc,.nyp li").forEach(function(el){var k=el.dataset.c;'
+               'el.classList.toggle("nyhide",!(c==="all"||k===c||k==="all"))});});})();</script>')
+    _nyh_used = {x['city'] for x in _nyh_it}
+
+    write('japan-new-year-hours/index.html',
+      head('日本跨年 2026～27 營業時間：百貨、電車跨夜通宵、銀行 ATM、景點 12/31～1/3 開不開',
+           '日本年末年始 12/29～1/4 哪些店休、哪些照開：高島屋、大丸、三越伊勢丹等百貨元旦與 1/2 的營業時間，'
+           '跨年夜哪些電車通宵（京成、近鐵、名古屋地下鐵）、哪些不通宵，銀行窗口與郵儲 ATM 暫停時段，'
+           '晴空塔、SHIBUYA SKY、海遊館、大阪城等景點年末年始時間，全部引官方公告；還沒公布的列出去年公布日。',
+           'japan-new-year-hours/',
+           '<script type="application/ld+json">' + _nyh_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('跨年營業時間', None)])
+      + _nyh_css
+      + '<article class="art">'
+      + '<h1>日本跨年 2026～27：百貨、電車、銀行、景點 12/31～1/3 開不開</h1>'
+      + f'<p class="by">更新於 {NYH["checked"]}・資料來自各店家、鐵道與景點官方公告</p>'
+      + ('<p class="ap"><mark>2026～27 年末年始已經過了</mark>，以下是當時的公告。</p>' if _nyh_past else '')
+      + '<p class="ap">日本的年末年始（12/29～1/3）很多店會休，元旦休最多。這頁只整理<mark>營業時間與班次</mark>：'
+        f'百貨、電器行、電車、銀行 ATM、付費景點，目前收了 {_nyh_n_ann} 筆官方公告或常設規定；還沒公布的列在各段最後，附去年公布的日期。</p>'
+      + '<div class="pick"><b>先講結論</b><ul>'
+      + (f'<li><b>百貨</b>：元旦幾乎都休。{"、".join(_nyh_open2)} 1/2 就開；{"、".join(_nyh_shut2[:5])}{"等" if len(_nyh_shut2) > 5 else ""} 1/1、1/2 都休。12/31 多半 17:00～18:00 就關。</li>'
+         if _nyh_open2 or _nyh_shut2 else '')
+      + (f'<li><b>電車</b>：跨年夜整晚通宵的只有 {"、".join(_nyh_allnight)}（京成只到京成成田站，不到成田機場）。東京 Metro、都營、JR 都沒有通宵。12/30～1/3 多數業者跑假日班表。</li>'
+         if _nyh_allnight else '')
+      + '<li><b>錢</b>：銀行窗口 12/31～1/3 休；郵儲 ATM 12/31 21:00～1/1 7:00 暫停。</li>'
+      + '<li><b>景點</b>：SHIBUYA SKY 元旦一般票不開、札幌電視塔元旦全休、大阪城與京都國立博物館 1/2 才開。</li>'
+      + '</ul></div>'
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#{k}">{lab}</a></li>' for k, lab, _ in _NYH_SEC)
+      + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+      + '<div class="nyf" role="group" aria-label="只看某個城市"><button type="button" data-c="all" aria-pressed="true">全部</button>'
+      + ''.join(f'<button type="button" data-c="{k}" aria-pressed="false">{v}</button>' for k, v in _NYH_CITY if k != 'all' and k in _nyh_used)
+      + '</div>'
+      + _nyh_secs
+      + f'<p class="ap">年末年始晚上落地：<a href="{U("/japan-airport-last-train/")}">機場末班車</a>、'
+        f'<a href="{U("/tokyo/narita-airport-to-city/")}">成田</a>、<a href="{U("/tokyo/haneda-airport-to-city/")}">羽田</a>、'
+        f'<a href="{U("/osaka/kansai-airport-to-city/")}">關西機場</a>到市區怎麼搭。1 月還看得到的燈飾：'
+        f'<a href="{U("/japan-winter-illumination/")}">冬季點燈</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_nyh_faq)
+      + (('<details class="more"><summary>官方頁面要注意的地方</summary><ul>'
+          + ''.join(f'<li><b>{html.escape(c["item"])}</b>：{html.escape(c["text"])} '
+                    f'<a href="{html.escape(c["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for c in NYH['conflicts'])
+          + '</ul></details>') if NYH.get('conflicts') else '')
+      + '<p class="disc">營業時間以各店家、業者官方公告為準，分店可能不同，整理可能有疏漏。'
+        f'查證於 {NYH["checked"]}，還沒公布的項目公布後會補上，但不一定即時。</p>'
+      + '</article>' + _nyh_js
+      + foot())
+    pages.append(('/japan-new-year-hours/', 0.7))
+
+
 # 觀景台登記表：東京、關西、九州三個區塊各自把每一處登記進來，城市頁與用途頁（在九州區塊後面）從這裡挑。
 OBS = []
 # 觀景台「附近順便去」：資料在 deck-nearby.json（{地區: {段落 id: [{name, ja, how, src, page?}]}}），只收官網或觀光局寫到的鄰近關係。
@@ -32952,7 +36360,7 @@ if os.path.exists('kansai-decks.json') and os.path.exists('harukas.json') and os
         k = e['key']
         tm = _kd_hours(e, _kd_today)
         if k == 'rokko':
-            tm = '2026/3/20～11/29 是 10:00～21:00；11/30 以後的冬季時間官網還沒公布'
+            tm = '冬季 2026/11/30～2027/1/11 平日 10:00～18:00、週六日與假日 10:00～20:00；1/12 以後官網還沒公布'
         elif k == 'nunobiki':
             tm = ('聖誕季 11/7～12/10 平日 9:30～17:15、週五到週日與假日 9:30～21:00；12/11～12/28 每天 9:30～21:00；'
                   '12/29～3/12 每天 9:30～17:15（時間是纜車；上山末班比下山早 30～45 分）')
@@ -33379,8 +36787,7 @@ if os.path.exists('kyushu-decks.json'):
       f'JR 博多 City 屋頂開 10:00～22:00、西公園展望設施開到 21:30，官網沒寫收費也沒寫免費。'),
      ('長崎看夜景要錢嗎？',
       f'稻佐山山頂展望台本身免費，屋頂露台 24 小時開放，但上山的長崎纜車來回 1,900 円；'
-      f'長崎市役所 19 樓展望樓層免費，開到 21:30（12/29～1/3 不開）。'
-      '稻佐山纜車 2026/11/24、11/25 全天停駛，斜坡車照開。'),
+      f'長崎市役所 19 樓展望樓層免費，開到 21:30（12/29～1/3 不開）。'),
      ('皿倉山哪天不能去？',
       '纜車每週二休（遇假日照開），展望台跟著休；2027/2/15～2/26 纜車檢修，展望台也休。'
       '12/31 開到 17:00，元旦 4:30 開始營業。'),
@@ -33415,7 +36822,7 @@ if os.path.exists('kyushu-decks.json'):
       + f'<p class="ap">福岡、北九州、長崎、佐賀、熊本、大分、鹿兒島、宮崎，加上奄美大島與屋久島能上去看景的地方，我整理成一篇：要買票的 {_ky_n_paid} 個、'
         f'不用門票（或官網沒寫要收費）的 {_ky_n_free} 個' + (f'、要在店裡消費才能上去的 {len(KY["cafe"])} 個' if KY.get('cafe') else '') + '。開放時間、大人票價、要不要預約和離哪個車站多近，都是回去翻官網和縣市政府網站查的。</p>'
       + '<p class="ap">先講結論：九州的<mark>縣廳、市役所展望樓層</mark>很多開到晚上，長崎市役所 19 樓、熊本市役所 14 樓、佐賀縣廳 SAGA360 都看得到夜景；'
-        '皿倉山纜車週二休；稻佐山的長崎纜車 11/24、11/25 停駛。</p>'
+        '皿倉山纜車週二休。</p>'
       + f'<p class="sticky" id="tdnote">{html.escape(_ky_note0)}</p>'
       + '<nav class="atoc"><b>這篇有</b><ol>'
         '<li><a href="#all">先看總表（可以選日期）</a></li>'
@@ -33766,7 +37173,7 @@ if OBS:
                 '以及三宮阪急大樓 29 樓要在店裡消費的咖啡餐廳。摩耶山纜車和布引香草園纜車冬天都有停駛檢修的期間，選日期前先看下面的總表。'),
           picks=['<b>晚上去</b>：神戶港塔開到 23:00（最後入場 22:30），一定要先買指定時段的票；馬賽克大摩天輪、市役所 24 樓到 22:00。',
                  '<b>不想花錢</b>：維納斯橋全天可以去（神戶觀光局寫入場無料）；市役所 24 樓開到 22:00，官網沒寫「免費」兩個字。',
-                 '<b>上山看夜景</b>：摩耶山纜車週二休，2027/1/12～3/19 全線停駛；布引香草園纜車 2027/1/23～2/19 停駛；六甲枝垂れ 11/30 以後的冬季時間官網還沒公布。',
+                 '<b>上山看夜景</b>：摩耶山纜車週二休，2027/1/12～3/19 全線停駛；布引香草園纜車 2027/1/23～2/19 停駛；六甲枝垂れ冬季 2027/1/11 前平日 10:00～18:00、週六日與假日 10:00～20:00，1/12 以後官網還沒公布。',
                  '<b>年末年始</b>：市役所 24 樓 12/29～1/3 不開。'],
           faq=[('神戶看夜景哪裡免費？', '維納斯橋全天可以去（神戶觀光局寫入場無料）；神戶市役所 24 樓開到 22:00（12/29～1/3 休），官網沒寫「免費」兩個字。'),
                ('神戶港塔要預約嗎？', '要。一定要買指定日期時段的票，時段賣完當天就沒票；網路和窗口同價，展望樓層大人 1,000 円。'),
@@ -33794,11 +37201,11 @@ if OBS:
           slug='nagasaki', hero='kyushu', city='長崎', recs=_ngs, region_page='/kyushu/observation-decks/', region_name='九州',
           lede=('長崎市區看夜景的 4 個地方：稻佐山山頂展望台本身免費，上山的纜車另外買；長崎市役所 19 樓免費開到 21:30；'
                 '長崎縣廳 8 樓開到 20:50；鍋冠山就在哥拉巴園後面。'),
-          picks=['<b>夜景首選</b>：稻佐山屋頂露台 24 小時開放，長崎纜車來回 1,900 円，斜坡車來回 1,000 円。2026/11/24、11/25 纜車停駛（斜坡車照開）。',
+          picks=['<b>夜景首選</b>：稻佐山屋頂露台 24 小時開放，長崎纜車來回 1,900 円，斜坡車來回 1,000 円。',
                  '<b>不想搭纜車</b>：長崎市役所 19 樓（地上 80 公尺，開到 21:30，12/29～1/3 不開），電車「市役所」站下車即到。',
                  '<b>逛完哥拉巴園</b>：鍋冠山從第 2 門走約 10 分，官網沒寫開放時間，晚上有步道照明。'],
           faq=[('長崎看夜景要錢嗎？', '稻佐山山頂展望台本身免費，屋頂露台 24 小時開放，但上山的長崎纜車來回 1,900 円；長崎市役所 19 樓展望樓層免費，開到 21:30（12/29～1/3 不開）。'),
-               ('稻佐山纜車哪天停駛？', '2026/11/24、11/25 全天停駛（斜坡車照開）；每年 6 月中旬檢修停駛，強風也會停。'),
+               ('稻佐山纜車哪天停駛？', '每年 6 月中旬檢修停駛，強風也會停。'),
                ('長崎縣廳展望室幾點開？', '展望室平日 7:00～20:50、週六日與假日 9:00～20:50，展望露台每天 9:00～20:50；官網沒寫收費也沒寫免費。')],
           related=[('/fukuoka/observation-decks/', '🗼 福岡觀景台', '福岡塔、ACROS、博多 City 屋頂'),
                    ('/nagasaki/huis-ten-bosch/', '🌷 豪斯登堡門票', '哪天去比較便宜')]))
@@ -33808,7 +37215,6 @@ if OBS:
           slug='kitakyushu', hero='kyushu', city='北九州', recs=_kkj, region_page='/kyushu/observation-decks/', region_name='九州',
           lede=('北九州的 3 個觀景台：八幡的皿倉山搭纜車再轉斜坡車上山，小倉城天守閣 5 樓看城下町和關門海峽，門司港懷舊展望室在門司港懷舊地區。三個都要買票。'),
           picks=['<b>皿倉山避開週二</b>：纜車每週二休（遇假日照開），2027/2/15～2/26 檢修停駛，展望台也跟著休。',
-                 '<b>小倉城晚上</b>：11/20～11/29 配合聖誕市集延長，週五、週日到 21:00，週六到 22:00（週六晚上去之前先看官網公告）。',
                  '<b>門司港</b>：每天開到 22:00；2026/4/1 起大人 600 円（北九州市民 400 円）。'],
           faq=[('皿倉山哪天不能去？', '纜車每週二休（遇假日照開），展望台跟著休；2027/2/15～2/26 纜車檢修，展望台也休。12/31 開到 17:00，元旦 4:30 開始營業。'),
                ('皿倉山怎麼上去？', 'JR 八幡站有免費接駁巴士到山麓站（約 10 分），再搭纜車轉斜坡車到山頂；來回通票大人 1,230 円。車子開不上山頂。'),
@@ -33864,7 +37270,7 @@ if OBS:
           faq=[('京都有免費的觀景台嗎？', '寫明免費的有將軍塚旁的東山山頂公園展望台（林野廳寫入園料無料，京都市的資料寫全天開園）和天王山的青木葉谷展望廣場（府觀光聯盟寫料金無料、沒有定休日）。京都車站大樓大階梯、嵐山公園龜山地區、伏見稻荷荒神峰、宇治大吉山、甘南備山都沒寫收費，也沒寫免費。'),
                ('京都哪個觀景台開最晚？', '京都車站大樓大階梯與 7 樓東廣場到 23:00，10 樓空中徑路到 22:00；付費的京都塔到 21:00（最後入場 20:30）。'),
                ('京都車站大樓的大空廣場還能上去嗎？', '2026/11/27 起封閉到 2031 年冬季前後。大階梯和 10 樓空中徑路照常開放。'),
-               ('比叡山的 Garden Museum 比叡冬天有開嗎？', '2026 年營業到 12/6，12/7 起冬季休園到 4 月中旬；11/24～12/6 大人入園費 600 円，之前是 1,200 円，每週三休。叡山纜車另外付，只收現金。'),
+               ('比叡山的 Garden Museum 比叡冬天有開嗎？', '2026 年營業到 12/6，12/7 起冬季休園到 4 月中旬；' + ('11/24～12/6 大人入園費 600 円，之前是 1,200 円，' if _ob_today.isoformat() <= '2026-12-06' else '') + '每週三休。叡山纜車另外付，只收現金。'),
                ('天橋立要去 View Land 還是傘松公園？', 'View Land 在天橋立站那一側，入園費含吊椅或單軌車來回大人 1,000 円；傘松公園在對岸府中，纜車或吊椅來回大人 800 円，官網建議從天橋立站搭觀光船約 12 分過去。兩邊都沒有定休日，但有檢修休業日，選日期可以看。')],
           related=[('/kyoto/autumn-leaves/', '🍁 京都賞楓要預約的地方', '東福寺、圓光寺、嵐山小火車'),
                    ('/osaka/observation-decks/', '🌆 大阪觀景台', '梅田空中庭園、HARUKAS 300、通天閣'),
@@ -34135,7 +37541,7 @@ if OBS:
                  '<b>晚上去</b>：夢テラス週六到 21:00；沼津港 Byuo、清水 Dream Sky 摩天輪到 20:00（Byuo 週四只到 14:00）；靜岡機場展望台到 21:30。',
                  ('<b>十國峠點燈</b>：' + _sz_md(_sz_jk) + ' 晚上 17:15～19:30 纜車加開，大人 2,000 円（含纜車來回與一杯飲料）。') if _sz_jk else '',
                  '<b>伊豆搭纜車上山</b>：大室山吊椅、小室山、伊豆全景公園、寢姿山都是來回 1,000 円以上，強風會停駛，去之前先看官網當天運行狀況。',
-                 '<b>不想花錢</b>：' + '、'.join(_sz_free) + '寫明免費；日本平夢テラスの戶外回廊也免費。',
+                 '<b>不想花錢</b>：' + '、'.join(_sz_free) + '寫明免費；日本平夢テラス的戶外回廊也免費。',
                  ('<b>這陣子要注意</b>：' + '；'.join(_sz_winter) + '。') if _sz_winter else ''],
           faq=[('靜岡哪裡可以免費看富士山？', '縣廳別館 21 樓的富士山展望大廳免費，不用預約（8:30～18:00，每月第 3 個週六與隔天週日休、12/29～1/3 休）；三保松原 24 小時都能去；日本平夢テラス的戶外展望回廊免費、24 小時開放。'),
                ('日本平夢テラス要錢嗎？', '2026/10/1 起室內展望設施大人 100 円、國中小學生 50 円；戶外展望回廊免費、24 小時都能進去。9:00～17:00，週六到 21:00，每月第 2 個週二休館（遇假日改隔天），年末 12/26～12/31 休館。'),
@@ -34229,7 +37635,7 @@ if OBS:
           suns=['松江'], jma=[('310000', '鳥取'), ('320000', '島根')],
           unver=SN['unverified'],
           lede=(f'鳥取、米子、境港、松江、出雲能上去看景的地方，共 {len(_sno)} 處：'
-                f'鳥取 {_sn_n["鳥取"]} 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 {_sn_n["米子與境港"]} 處（夢みなとタワー、米子城跡、米子鬼太郎機場）、'
+                f'鳥取 {_sn_n["鳥取"]} 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 {_sn_n["米子與境港"]} 處（夢みなとタワー、夢みなとタワー 4 樓咖啡、米子城跡、米子鬼太郎機場）、'
                 f'松江 {_sn_n["松江"]} 處（松江城天守）、出雲 {_sn_n["出雲"]} 處（出雲日御碕燈台、出雲緣結機場）。'
                 '城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收，表上照實寫。'),
           picks=['<b>看鳥取砂丘</b>：砂の美術館館外的展望廣場一次看得到砂丘和日本海，大人 800 円；砂丘センター屋頂的眺望露台也看得到整片砂丘。',
@@ -34377,13 +37783,13 @@ if OBS:
                  '<b>屋島</b>：やしまーる入館免費，週二休；部分週五、週六與假日前一天開到 21:00，會加開夜間接駁巴士。',
                  '<b>看城</b>：松山城天守大人 520 円、高知城 500 円、岡山城 500 円，三座城的天守都看得到整個市區。',
                  '<b>看漩渦</b>：鳴門的渦之道走在大鳴門橋橋桁裡，大人 510 円；JR 德島站前搭巴士約 80 分。',
-                 '<b>小豆島寒霞溪</b>：纜車往返大人 11 月 2,700 円、12/1～12/10 2,340 円、12/11 起 2,160 円，11 月是紅葉季。',
+                 '<b>小豆島寒霞溪</b>：纜車往返大人 12/1～12/10 2,340 円、12/11 起 2,160 円。',
                  ('<b>這陣子要注意</b>：' + '；'.join(_sh_winter) + '。') if _sh_winter else ''],
           faq=[('四國有免費的觀景台嗎？', '寫明免費的有：' + '、'.join(_sh_free) + '。香川縣廳 21 樓、高松機場、五台山、鷲羽山沒寫收費也沒寫免費。'),
                ('高松 Symbol Tower 展望空間要錢嗎？', '29 樓展望空間誰都能進、免費，10:00～20:00；20:00 以後只有同層咖啡酒吧的客人能進。展望空間禁止飲食。JR 高松站走約 3 分。'),
-               ('寒霞溪纜車多少錢？', '往返大人 11/1～11/30 是 2,700 円，12/1～12/10 是 2,340 円，12/11～3/20 是 2,160 円。11/30 前 8:00～17:00，12/21～3/20 到 16:30。最後一班上去就不能搭往返。'),
-               ('瀨戶大橋塔哪天休？', '週一休，遇假日改隔天休（11/24、1/12 休），9:00～17:00，大人 800 円。JR 坂出站搭巴士或計程車約 20 分。'),
-               ('岡山城開到幾點？', '平常 9:00～17:30，大人 500 円；11/20～11/29 秋季點燈開到 20:30，天守入場到 20:00。')],
+               ('寒霞溪纜車多少錢？', '往返大人 12/1～12/10 是 2,340 円，12/11～3/20 是 2,160 円。12/1～12/20 8:30～17:00，12/21～3/20 8:30～16:30。最後一班上去就不能搭往返。'),
+               ('瀨戶大橋塔哪天休？', '週一休，遇假日改隔天休（例如 1/12 休），9:00～17:00，大人 800 円。JR 坂出站搭巴士或計程車約 20 分。'),
+               ('岡山城開到幾點？', '平常 9:00～17:30，大人 500 円。')],
           related=[('/hiroshima/observation-decks/', '🗼 廣島觀景台', '宮島、尾道、福山'),
                    ('/kansai/observation-decks/', '🌆 關西觀景台懶人包', '梅田、通天閣、神戶'),
                    ('/japan-free-observation-decks/', '🆓 日本免費觀景台', '各地官網寫明免費的展望台')]))
@@ -34566,8 +37972,8 @@ if OBS:
           _hk_recs, ['札幌', '函館'], [_OB_JMA['札幌'], _OB_JMA['函館']],
           ['<b>在札幌</b>：晚上札幌電視塔、JR Tower T38、藻岩山開到 22:00；nORIA 摩天輪週五、週六和假日前一天開到半夜 1 點。',
            '<b>在函館</b>：函館山登山道路 2026/11/9～2027/4/12 冬季封閉，車子不能上山；五稜郭塔 9:00～18:00。',
-           '<b>在小樽</b>：天狗山纜車 11/27 前秋季整備停駛，11/28 起營業到 20:00。',
-           '<b>大雪山</b>：旭岳纜車 12/10 前、黑岳纜車 11/30 前整備停駛；兩邊 2027 年 1 月以後的營業日曆官網還沒公布。',
+           '<b>在小樽</b>：天狗山纜車冬季營業到 20:00。',
+           '<b>大雪山</b>：旭岳纜車 12/10 前整備停駛，黑岳纜車 8:00～16:00；兩邊 2027 年 1 月以後的營業日曆官網還沒公布。',
            '<b>不想花錢</b>：官網寫明免費的有' + '、'.join(r['name'] for r in _hk_ff) + '；函館山山頂展望台屋頂也免費，但纜車要買票。',
            '<b>年末年始</b>：札幌電視塔 1/1 全館休業；藻岩山 12/31、1/1 休；鄂霍次克塔 12/29～1/3 休；釧路濕原展望台 12/31～1/3 休。'],
           '<h2 id="paid">要買票的觀景台</h2>'
@@ -34581,12 +37987,12 @@ if OBS:
           + (f'<h2 id="cafe">要在店裡消費才能上去的</h2><p class="ap">{html.escape(_OB_CAFE_INTRO)}</p>'
              + ''.join(r['sec']() for r in _hk_cafe) if _hk_cafe else ''),
           [('北海道有免費的觀景台嗎？', '官網寫明免費的有：' + '、'.join(r['name'] for r in _hk_ff)
-            + '。有開放時間但官網沒寫收不收的有：' + '、'.join(r['name'] for r in _hk_free if r not in _hk_ff)
+            + '。有開放時間但官網沒寫收不收的有：' + '、'.join(r['name'] for r in _hk_free if r not in _hk_ff and not _ob_h(r).startswith('官網沒寫'))
             + '。函館山山頂展望台屋頂免費，但上山的纜車往返大人 1,800 円。'),
            ('函館山冬天怎麼上去？', '登山道路 2026/11/9 11:00～2027/4/12 11:00 冬季封閉，所有車輛都不能上山，只能搭函館山纜車（往返大人 1,800 円）或走步道。山頂展望台屋頂免費。'),
            ('札幌哪個觀景台開最晚？', 'nORIA 摩天輪週五、週六和假日前一天開到 25:00（隔天 1:00），其他日子到 23:00；札幌電視塔、JR Tower T38、藻岩山纜車開到 22:00。'),
-           ('小樽天狗山纜車現在有開嗎？', '2026/11/4～11/27 秋季整備停駛，11/28 起冬季營業 9:00～20:00（上山末班 19:48），往返大人 2,000 円；12/31、1/1～1/3 提早關。'),
-           ('旭岳、黑岳纜車冬天有開嗎？', '旭岳纜車 2026/11/16～12/10 整備停駛，12/11 起 9:00 發車、下山末班 15:40；黑岳纜車 11/9～11/30 整備停駛，12/1 起 8:00～16:00。兩邊 2027 年 1 月以後的營業日曆官網還沒公布。'),
+           ('小樽天狗山纜車現在有開嗎？', '冬季營業 9:00～20:00（上山末班 19:48），往返大人 2,000 円；12/31、1/1～1/3 提早關。'),
+           ('旭岳、黑岳纜車冬天有開嗎？', '旭岳纜車 2026/11/16～12/10 整備停駛，12/11 起 9:00 發車、下山末班 15:40；黑岳纜車 8:00～16:00（12:20 那班停駛）。兩邊 2027 年 1 月以後的營業日曆官網還沒公布。'),
            ('札幌巨蛋展望台每天都開嗎？', '不是。營業日照官網每月的行事曆，有活動的日子不開或只開給活動入場者，12/28～1/3 和 2 月以後還沒公布。')],
           HK['unverified'],
           [('/sapporo/observation-decks/', '🗼 札幌觀景台', '電視塔、T38、藻岩山、nORIA'),
@@ -38686,14 +42092,92 @@ SEARCH_SYN = [
     ['名花之里', 'なばなの里', 'nabana'],
     ['旭山動物園', 'asahiyama'],
     ['藏王', 'zao'],
+    ['冰之村', '冰村', '冰之城', '愛絲冰城', 'アイスヴィレッジ', 'ice village', 'icevillage'],
+    ['tomamu', 'トマム', '星野tomamu', '星野トマム', '占冠'],
+    ['霧冰平台', '霧氷テラス', '霧冰', '雲海纜車'],
+    ['地獄谷', '野猿公苑', '地獄谷野猿公苑', 'jigokudani'],
+    ['雪猴', '猴子泡湯', '猴子泡溫泉', 'snow monkey', 'スノーモンキー', '泡湯猴子'],
+    ['湯田中', '長野電鐵', '長野電鉄', '長電'],
     ['樹冰', '雪怪'],
+    ['點燈', '燈飾', '燈海', '光雕', 'illumination', 'イルミネーション', 'イルミ', 'light up', 'lightup'],
+    ['看雪', '玩雪', '雪地', '雪橇', '堆雪人', '打雪仗', 'snow'],
+    ['成田', '成田機場', '成田空港', 'narita', 'nrt'],
+    ['羽田', '羽田機場', '羽田空港', 'haneda', 'hnd'],
+    ['關西機場', '關西空港', '関西空港', '關空', '関空', 'kix', 'kansai airport'],
+    ['新千歲', '新千歳', '新千歲機場', '新千歳空港', '千歲機場', '千歳空港', 'new chitose', 'chitose', 'cts'],
+    ['仙台機場', '仙台空港', 'sendai airport', 'sdj', '仙台機場線', '仙台空港アクセス線'],
+    ['廣島機場', '広島空港', '廣島空港', 'hiroshima airport', 'hij'],
+    ['函館機場', '函館空港', 'hakodate airport', 'hkd'],
+    ['鹿兒島機場', '鹿児島空港', '鹿兒島空港', 'kagoshima airport', 'koj'],
+    ['湯之川', '湯の川', '湯之川溫泉', '湯の川温泉', 'yunokawa'],
+    ['霧島', '霧島溫泉', '霧島温泉', '霧島神宮', 'kirishima'],
+    ['天文館', 'tenmonkan'],
+    ['五稜郭', 'goryokaku', '五稜郭塔'],
+    ['松島', 'matsushima', '松島海岸'],
+    ['中部機場', '中部國際機場', '中部国際空港', 'セントレア', '名古屋機場', 'centrair', 'chubu airport', 'ngo'],
+    ['福岡機場', '福岡空港', 'fukuoka airport'],
+    ['那霸機場', '那覇空港', '那霸空港', '沖繩機場', 'naha airport'],
+    ['エアポート', '快速エアポート', '機場快速', 'rapid airport'],
+    ['μsky', 'ミュースカイ', 'musky', '名鐵特急', '名鉄特急'],
+    ['ゆいレール', '沖繩單軌', '沖繩單軌電車', 'yui rail', 'yuirail'],
+    ['skyliner', 'スカイライナー', 'sky liner', '京成skyliner'],
+    ["n'ex", 'nex', '成田特快', '成田エクスプレス', 'narita express'],
+    ['haruka', 'はるか', '關空特急', '関空特急'],
+    ['利木津', '利木津巴士', 'リムジンバス', 'limousine', '機場巴士', '機場大巴'],
+    ['rapi:t', 'rapit', 'ラピート', '南海特急'],
+    ['單軌電車', '東京單軌', 'モノレール', 'monorail'],
+    ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
+    ['河口湖', 'kawaguchiko', '富士五湖', 'fuji five lakes'],
+    ['輕井澤', '軽井沢', '輕井沢', 'karuizawa', '中輕井澤', '中軽井沢'],
+    ['旭川', 'asahikawa', '旭山動物園', '旭山', 'asahiyama'],
+    ['ライラック', 'カムイ', '萊拉克', 'lilac', 'kamui'],
+    ['太宰府', '太宰府天滿宮', '太宰府天満宮', 'dazaifu'],
+    ['西鐵', '西鉄', 'nishitetsu', '旅人巴士'],
+    ['由布院', '湯布院', '由布院溫泉', 'yufuin', 'yufuin no mori', 'ゆふいんの森', '由布院之森'],
+    ['高山', '飛驒高山', '飛騨高山', 'takayama', 'hida takayama'],
+    ['ひだ', '特急ひだ', '飛驒號', 'wide view hida', 'hida limited express'],
+    ['北陸新幹線', 'あさま', '淺間號', 'はくたか', 'hokuriku shinkansen'],
+    ['鎌倉', 'kamakura', '鐮倉'],
+    ['江之島', '江ノ島', '江の島', 'enoshima', '片瀨江之島', '片瀬江ノ島'],
+    ['江之電', '江ノ電', '江電', 'enoden', 'のりおりくん'],
+    ['宮島', '嚴島', '厳島', '嚴島神社', '厳島神社', 'miyajima', 'itsukushima'],
+    ['宮島訪問稅', '宮島訪問税', '訪問稅'],
+    ['廣電', '広電', '廣島電鐵', '広島電鉄', 'hiroden'],
+    ['三宮', '三ノ宮', '三之宮', '神戸三宮', '神戶三宮', 'sannomiya'],
+    ['南京町', '元町', 'motomachi', 'nankinmachi'],
+    ['嵐山', 'arashiyama', '嵯峨嵐山', '渡月橋', '嵯峨野'],
+    ['嵐電', '京福電鐵', '京福電鉄', '京福', 'randen'],
+    ['湘南新宿ライン', '湘南新宿線', 'shonan shinjuku line'],
+    ['橫須賀線', '横須賀線', 'yokosuka line'],
+    ['浪漫特快', 'ロマンスカー', 'romancecar', '小田急特急'],
+    ['富士回遊', '富士回遊號', 'fuji excursion', 'ふじかいゆう'],
+    ['日光', 'nikko', '東照宮', 'toshogu'],
+    ['spacia x', 'spaciax', 'スペーシアx', 'スペーシア x', 'spacia'],
+    ['けごん', 'kegon', '華嚴號', 'リバティけごん'],
+    ['近鐵', '近鉄', 'kintetsu'],
+    ['阪急', 'hankyu'],
+    ['京阪', 'keihan'],
+    ['新快速', 'special rapid'],
+    ['あをによし', 'aoniyoshi', '青丹吉'],
+    ['雅洛', '京とれいん', 'kyo-train', '京trains'],
+    ['怎麼去', '交通', '怎麼搭', '要多久', 'how to get'],
+    ['小樽', 'otaru'],
+    ['雪燈之路', '雪あかりの路', '雪燈', '雪明之路', 'yukiakari', 'snow light path'],
+    ['跨年', '年末年始', '元旦', '新年', '正月', '過年', 'new year', 'newyear'],
+    ['通宵', '終夜運転', '跨夜', '末班車延長'],
     ['銀山溫泉', 'ginzan'],
     ['溫泉', 'onsen'],
     ['鶴之湯', '鶴の湯', 'tsurunoyu'],
     ['白川鄉', '合掌村', 'shirakawago', 'shirakawa-go'],
     ['高千穗', 'takachiho'],
     ['纜車', 'ropeway', 'ロープウェイ'],
-    ['流冰', 'ryuhyo'],
+    ['流冰', '流氷', 'ryuhyo', 'drift ice'],
+    ['破冰船', '砕氷船', '碎冰船', 'icebreaker', 'aurora號', 'おーろら', 'ガリンコ', 'garinko', '卡林克號'],
+    ['網走', 'abashiri'], ['紋別', 'mombetsu', 'monbetsu'],
+    ['層雲峽', '層雲峡', 'sounkyo', '冰瀑祭', '氷瀑まつり', '冰瀑'],
+    ['支笏湖', 'shikotsu', '冰濤祭', '氷濤まつり', '冰濤'],
+    ['弘前', 'hirosaki', '弘前城', '雪燈籠', '雪灯籠', '雪燈籠祭'],
+    ['橫手', '横手', 'yokote', '雪屋', 'かまくら', '雪洞'],
     ['雪祭', '雪まつり', 'snow festival'],
     ['大相撲', '相撲', 'sumo'],
     ['富士山', 'mt fuji', 'mount fuji', 'fujisan'],

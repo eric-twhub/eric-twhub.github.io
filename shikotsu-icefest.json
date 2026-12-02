@@ -1,0 +1,219 @@
+{
+ "checked": "2026-12-02",
+ "name": "千歲・支笏湖冰濤祭（冰之美術館）",
+ "name_ja": "千歳・支笏湖氷濤まつり〜氷の美術館〜",
+ "name_en": "Chitose-Lake Shikotsu Ice Festival",
+ "season": {
+  "start": "2027-01-30",
+  "end": "2027-02-23",
+  "text": "2027 年 1 月 30 日（六）到 2 月 23 日（二，國定假日），會場在千歲市支笏湖溫泉。",
+  "src": "https://www.visit-hokkaido.jp/event/detail_11029.html",
+  "src_also": [
+   "https://www.sapporo.travel/event/event-list/%e5%8d%83%e6%ad%b3%e3%83%bb%e6%94%af%e7%ac%8f%e6%b9%96%e6%b0%b7%e6%bf%a4%e3%81%be%e3%81%a4%e3%82%8a%e3%80%9c%e6%b0%b7%e3%81%ae%e7%be%8e%e8%a1%93%e9%a4%a8%e3%80%9c2027%e5%b9%b41%e6%9c%8830%e6%97%a5/",
+   "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  ]
+ },
+ "hours": [
+  {
+   "period": "2027 會期",
+   "open": null,
+   "close": null,
+   "last_entry": null,
+   "note": "點燈從 16:30 開始。2027 年的開放時間主辦單位還沒公布；2026 年是 10:00～20:00、點燈 16:30～20:00。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  }
+ ],
+ "closed_days": {
+  "text": "會期內沒有公休日的公告；2026 年會期每天開放。",
+  "src": "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+ },
+ "fees": [
+  {
+   "who": "國中生以上，平日",
+   "price": 1000,
+   "price_text": "1,000 日圓",
+   "note": "",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  },
+  {
+   "who": "國中生以上，週六日與國定假日",
+   "price": 3000,
+   "price_text": "3,000 日圓",
+   "note": "2026 年不分平日假日都是 1,000 日圓。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  },
+  {
+   "who": "小學生以下",
+   "price": 0,
+   "price_text": "免費",
+   "note": "",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  }
+ ],
+ "payment": {
+  "text": "2026 年可用現金、各種信用卡、PayPay；2027 年官方還沒公布。",
+  "src": "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+ },
+ "reservation": {
+  "needed": "no",
+  "text": "當天在現場付入場費，官方沒有要求預約。",
+  "src": "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+ },
+ "highlights": [
+  {
+   "name": "支笏湖藍的冰雕",
+   "name_ja": "支笏湖ブルー",
+   "en": "Shikotsu Blue ice sculptures",
+   "what": "用灑水器把透明度很高的支笏湖湖水噴在骨架上慢慢凍成大大小小的冰雕；白天透出叫做「支笏湖藍」的天然藍色，晚上打上彩色燈光。",
+   "hours": "點燈 16:30 起",
+   "price": "含在入場費",
+   "src": "https://www.visit-hokkaido.jp/event/detail_11029.html"
+  },
+  {
+   "name": "支笏湖溫泉",
+   "name_ja": "支笏湖温泉",
+   "en": "Lake Shikotsu Onsen",
+   "what": "會場就在支笏湖溫泉街，旁邊的溫泉旅館可以純泡湯，看完冰雕可以去暖身。",
+   "hours": "",
+   "price": "",
+   "src": "https://www.visit-hokkaido.jp/event/detail_11029.html"
+  }
+ ],
+ "access": [
+  {
+   "from": "新千歲機場",
+   "steps": "搭計程車約 40 分鐘，車資約 7,000 日圓；也有包車的大型計程車。",
+   "fare": 7000,
+   "fare_note": "計程車約 7,000 日圓（2026 年官方寫的約略金額）。",
+   "mins": "約 40 分鐘",
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+   ]
+  },
+  {
+   "from": "新千歲機場、千歲站（會期限定接駁巴士，2026 年資料）",
+   "steps": "2026 年會期只在祭典期間行駛「冰濤 BLUE LINER」，新千歲機場、JR 千歲站、支笏湖溫泉（冰濤祭）之間來回，要事先預約，45 個座位、沒有站位，由札幌觀光巴士營運。2027 年是否行駛、時刻與票價官方還沒公布。",
+   "fare": null,
+   "fare_note": "2026 年國中生以上 2,000 日圓、小學生 1,000 日圓；2027 年未公布。",
+   "mins": null,
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+   ]
+  },
+  {
+   "from": "札幌（北海道中央巴士定期觀光巴士，傍晚點燈場）",
+   "steps": "「點燈支笏湖冰濤祭路線」2027/1/30～2/23 每天：13:20 札幌站北口發，途中在輪厚 PA、道之驛 Salmon Park 千歲休息，16:00～17:45 在支笏湖看冰濤祭（點燈 16:30 起），19:35 薩坡羅工廠、19:40 札幌鐘樓、19:51 札幌站北口下車。不經過新千歲機場與南千歲。",
+   "fare": 5500,
+   "fare_note": "大人 5,500 日圓、兒童 2,800 日圓；冰濤祭入場費另付。",
+   "mins": "全程約 6 小時 31 分",
+   "transfers": 0,
+   "last_back": "17:45 從支笏湖出發（觀光巴士行程），19:51 回到札幌站北口。",
+   "src": [
+    "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+   ]
+  },
+  {
+   "from": "札幌（北海道中央巴士定期觀光巴士，白天場）",
+   "steps": "「支笏湖冰濤祭＆Northern Horse Park 路線」2027/1/30～2/23：8:40 札幌站北口發，10:50～12:30 看冰濤祭與自由午餐，13:30～15:00 Northern Horse Park，15:20 可在新千歲機場下車，16:56 回到札幌站北口。",
+   "fare": 5900,
+   "fare_note": "大人 5,900 日圓、兒童 3,000 日圓，含 Northern Horse Park 入園費；冰濤祭入場費另付。",
+   "mins": "全程約 8 小時 16 分（新千歲機場下車約 6 小時 30 分）",
+   "transfers": 0,
+   "last_back": "12:30 從支笏湖出發（觀光巴士行程）。",
+   "src": [
+    "https://teikan.chuo-bus.co.jp/course/shikotsu-lake-and-horsepark-tour/"
+   ]
+  },
+  {
+   "from": "新千歲機場、千歲（路線巴士）",
+   "steps": "北海道中央巴士有往支笏湖的路線巴士，車資與班次以北海道中央巴士官網時刻表為準；冬季班表出發前再確認。",
+   "fare": null,
+   "fare_note": "",
+   "mins": null,
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "https://www.chuo-bus.co.jp/city_route/timetable/"
+   ]
+  },
+  {
+   "from": "開車",
+   "steps": "用導航時搜尋「支笏湖温泉」。札幌開車約 40 分鐘可到支笏洞爺國立公園的支笏湖溫泉。",
+   "fare": null,
+   "fare_note": "",
+   "mins": "札幌約 40 分鐘",
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/",
+    "https://www.sapporo.travel/event/event-list/%e5%8d%83%e6%ad%b3%e3%83%bb%e6%94%af%e7%ac%8f%e6%b9%96%e6%b0%b7%e6%bf%a4%e3%81%be%e3%81%a4%e3%82%8a%e3%80%9c%e6%b0%b7%e3%81%ae%e7%be%8e%e8%a1%93%e9%a4%a8%e3%80%9c2027%e5%b9%b41%e6%9c%8830%e6%97%a5/"
+   ]
+  }
+ ],
+ "passes": [],
+ "rules": [
+  {
+   "text": "在會場拍婚紗照等有另外的規定，要先看主辦單位公告（2026 年資料）。",
+   "src": "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+  }
+ ],
+ "winter_tips": [
+  {
+   "text": "會場非常冷、地面非常滑，要穿保暖衣物、走路小心。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  },
+  {
+   "text": "會場內沒有休息室和商店；支笏湖溫泉的店家大多 17:00 左右就打烊，傍晚去最好先買好輕食。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  },
+  {
+   "text": "塞車可能讓觀光巴士在會場的時間變短，甚至趕不上看冰濤祭。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  }
+ ],
+ "history": [
+  {
+   "season": "2026 年",
+   "text": "2026/1/31～2/23，10:00～20:00，點燈 16:30～20:00；國中生以上 1,000 日圓、小學生以下免費；現金、信用卡、PayPay。另有冰濤 BLUE LINER 接駁（新千歲機場、千歲站、支笏湖溫泉，國中生以上 2,000 日圓、小學生 1,000 日圓，要預約）、冰之美術館導覽團、支笏湖溫泉住客限定的 Premium Time 門票、首次舉辦的 Cosplay 活動「氷コス」；合作會場是 North Snow Land in Chitose。",
+   "src": "http://web.archive.org/web/20260515131318/https://hyoutou-special.asia/"
+  },
+  {
+   "season": "2025 年",
+   "text": "2025/2/1～2/24，10:00～20:00，點燈 16:30～20:00；國中生以上 1,000 日圓、小學生以下免費。",
+   "src": "https://www.sapporo.travel/?p=101190"
+  }
+ ],
+ "unverified": [
+  "2027 年的開放時間（2026 年是 10:00～20:00），主辦單位還沒公布；點燈 16:30 起。",
+  "2027 年入場費平日 1,000 日圓、週末假日 3,000 日圓，是北海道中央巴士觀光巴士頁面寫的金額，主辦單位的 2027 年公告還沒看到。",
+  "2027 年是否行駛冰濤 BLUE LINER 接駁巴士、時刻、票價與預約方式，還沒公布。",
+  "新千歲機場、千歲往支笏湖的北海道中央巴士路線巴士，車資、班次、回程末班都還沒確認。",
+  "2027 年的冰雕內容與活動（煙火、導覽團、Cosplay 等）還沒公布。",
+  "英文名稱各官方網站寫法不一，這裡用北海道觀光機構英文版的寫法。"
+ ],
+ "conflicts": [
+  {
+   "what": "2027 年入場費",
+   "text": "2026 年主辦單位官網寫國中生以上一律 1,000 日圓；北海道中央巴士的 2027 年觀光巴士頁寫平日大人 1,000 日圓、週六日與國定假日大人 3,000 日圓。本季照北海道中央巴士的 2027 年寫法。",
+   "src": "https://teikan.chuo-bus.co.jp/course/lake-shikotsu-ice-festival-tour/"
+  }
+ ],
+ "upcoming": [
+  {
+   "what": "千歲・支笏湖冰濤祭開幕",
+   "date": "2027-01-30",
+   "kind": "on",
+   "src": "https://www.visit-hokkaido.jp/event/detail_11029.html"
+  },
+  {
+   "what": "千歲・支笏湖冰濤祭最後一天",
+   "date": "2027-02-23",
+   "kind": "until",
+   "src": "https://www.visit-hokkaido.jp/event/detail_11029.html"
+  }
+ ]
+}

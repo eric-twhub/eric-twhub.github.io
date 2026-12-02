@@ -1,0 +1,59 @@
+{
+ "page": "/en/japan-tsurunoyu/",
+ "dir": "japan-tsurunoyu",
+ "_說明": "英文版鶴之湯頁的插圖牆，圖與中文版共用，說明文字是 japan-tsurunoyu.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Room types and prices",
+   "h2": "What Tsurunoyu has",
+   "intro": "Named after an injured crane, Tsurunoyu's highlights on its own official site are the thatched-roof Honjin, four hot springs and dinner by the irori hearth.",
+   "gallery": [
+    [
+     "crane",
+     "It was first called Tazawa no Yu; the story goes that a hunter named Kansuke saw a crane healing its wounds in the spring here, which gave Tsurunoyu (crane's hot spring) its name"
+    ],
+    [
+     "honjin",
+     "The Honjin's thatched roof is redone every few decades: the pampas grass is cut and left through a winter, then laid the traditional way by local thatchers"
+    ],
+    [
+     "rotenburo",
+     "The famous mixed outdoor bath uses the Shiro-yu spring, its milky water steaming in the snow"
+    ],
+    [
+     "springs",
+     "Four springs, Shiro-yu, Kuro-yu, Naka-no-yu and Taki-no-yu, rise on the same plot; the official site says they look much the same but differ completely in water type and feel"
+    ],
+    [
+     "irori",
+     "Dinner includes salt-grilled char on skewers; the Honjin rooms open straight onto the outside, so in rain or snow the staff bring meals to the rooms wearing straw hats"
+    ]
+   ]
+  },
+  {
+   "end_of": "Day bathing without staying",
+   "remind": [
+    [
+     "r-bridge",
+     "The baths are across the wooden bridge",
+     "The hot springs aren't in the first building you reach: walk past the Tsurunoyu office and over the wooden bridge to the bath building on the other side."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-phone",
+     "Phone from Tazawako Station with your bus time",
+     "The official site asks you to phone as soon as you reach Tazawako Station and say which bus you're taking; the shuttle meets the bus you name. The Nyuto line runs about once an hour, with longer gaps at some times."
+    ],
+    [
+     "r-sign",
+     "Driving? Look for the wooden sign",
+     "Where the Tsurunoyu forest road leaves the prefectural road there's a wooden Tsurunoyu sign. The forest road is about 3 km, and you pass the Yama no Yado annex on the way."
+    ]
+   ]
+  }
+ ]
+}

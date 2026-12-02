@@ -1,0 +1,58 @@
+{
+ "page": "/en/japan-pokepark-kanto/",
+ "dir": "japan-pokepark-kanto",
+ "_說明": "英文版寶可夢公園頁的插圖牆，圖與中文版共用（illust/sp/japan-pokepark-kanto/），說明文字是 japan-pokepark-kanto.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "The three passes and prices",
+   "h2": "What's in the park",
+   "intro": "PokéPark KANTO is inside Yomiuriland, in two areas: the Pokémon Forest and the Town. Your pass decides which areas you can enter.",
+   "gallery": [
+    [
+     "gondola",
+     "The official site suggests the Sky Shuttle gondola up from Keio-Yomiuri-Land Station, about 10 minutes; children under 12 must ride with someone"
+    ],
+    [
+     "gate",
+     "PokéPark KANTO is inside Yomiuriland: go in through Yomiuriland's main gate first, then follow the signs"
+    ],
+    [
+     "forest",
+     "The Pokémon Forest is a trail about 500 m long that rises and falls, past long grass, tunnels and winding paths"
+    ],
+    [
+     "stairs",
+     "A loop of the forest takes about 60 minutes and includes 110 steps; there are no toilets inside, so go before you enter"
+    ],
+    [
+     "town",
+     "The Town has a market for goods, shops and a gym with a stage show every day; the Town Pass covers only this area"
+    ],
+    [
+     "app",
+     "Entry is by the QR code on your ticket, and some shows and shops need a numbered ticket from the official app after you enter"
+    ]
+   ]
+  },
+  {
+   "end_of": "On the day",
+   "remind": [
+    [
+     "r-stroller",
+     "Rent strollers and wheelchairs at the Yomiuriland entrance",
+     "Yomiuriland's Sky Gate entrance rents strollers and wheelchairs, in limited numbers; the Town has its own nursing room and changing table."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-nav",
+     "Driving? Enter a different address in your navigation",
+     "PokéPark KANTO's address is in Inagi, Tokyo, but the official site says that for car navigation you should enter Yomiuriland's address: 4-1-1 Sugesengoku, Tama-ku, Kawasaki (〒214-0006)."
+    ]
+   ]
+  }
+ ]
+}

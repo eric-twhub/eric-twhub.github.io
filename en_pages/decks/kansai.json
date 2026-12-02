@@ -1,0 +1,1867 @@
+{
+ "_說明": "English text for the /en/ observation-deck pages built from kansai-decks.json (en_pages/observation-decks-regions.py). _zh holds the zh source text each entry was translated from.",
+ "_of": "3c4b9b75",
+ "zh_json": "kansai-decks.json",
+ "region": "關西",
+ "places": {
+  "大阪": "Osaka",
+  "京都": "Kyoto",
+  "神戶": "Kobe",
+  "奈良": "Nara",
+  "姬路": "Himeji",
+  "和歌山": "Wakayama",
+  "東大阪": "Higashiosaka",
+  "泉佐野": "Izumisano",
+  "豐中": "Toyonaka",
+  "白濱": "Shirahama"
+ },
+ "cells": {
+  "10:00～17:30（往山頂最後一班 17:20）": "10:00–17:30 (last car to the summit 17:20)",
+  "10:00～19:50（年初夜間加開）": "10:00–19:50 (extra evening runs at New Year)",
+  "10:00～19:50（年末夜間加開）": "10:00–19:50 (extra evening runs at the end of the year)",
+  "10:00～19:50（往山頂最後一班 19:40）": "10:00–19:50 (last car to the summit 19:40)",
+  "10:00～21:00（這天大樓電氣檢修，官網只寫飯店停業，展望室沒寫）": "10:00–21:00 (electrical maintenance in the building this day; the official site only says the hotel is closed, nothing about the observation deck)",
+  "11:00～14:00（最後點餐 13:30，只有自助餐）": "11:00–14:00 (last order 13:30, buffet only)",
+  "5:30～8:15 初日出早朝運行，8:30～17:00 照常；人多時可能提早停止上行": "5:30–8:15 early runs for the first sunrise, then 8:30–17:00 as usual; rides up may stop early when it's crowded",
+  "6:00～17:30（元旦看日出）": "6:00–17:30 (New Year's Day sunrise)",
+  "6:00～9:00 天守閣免費開放看初日出；9:00 以後的時間官網沒寫": "6:00–9:00 the keep opens free for the first sunrise; hours after 9:00 not stated",
+  "7:00～23:00（分時段）": "7:00–23:00 (separate meal periods)",
+  "8:30～17:00（最後上行 16:45）": "8:30–17:00 (last ride up 16:45)",
+  "8:30～17:00；21:00 起跨年夜間運行，上行到 1/1 0:00、下行到 1/1 2:00": "8:30–17:00; New Year's Eve night service from 21:00, rides up until 0:00 and down until 2:00 on Jan 1",
+  "8:30～18:00（最後上行 17:45）": "8:30–18:00 (last ride up 17:45)",
+  "9:00～17:00（最後入城 16:00）": "9:00–17:00 (last entry 16:00)",
+  "9:30～17:15（上山末班 16:45）": "9:30–17:15 (last ride up 16:45)",
+  "9:30～18:00（設施點檢）": "9:30–18:00 (facility inspection)",
+  "9:30～21:00（上山末班 20:15）": "9:30–21:00 (last ride up 20:15)",
+  "不是免費，出示周遊卡入場費打 9 折（不能和其他折扣併用）": "Not free; showing the pass gets 10% off admission (can't be combined with other discounts)",
+  "免費（同一天還可進豐臣石垣館），12/28～1/1 休": "Free (you can also visit the Toyotomi Ishigaki-kan the same day); closed Dec 28 to Jan 1",
+  "免費，但要在 15:00 前入場；15:00 以後出示周遊卡打 9 折": "Free if you enter before 15:00; after 15:00, showing the pass gets 10% off",
+  "免費，當天到現場窗口換入場時段券": "Free; exchange the pass for a timed entry ticket at the window on the day",
+  "全天": "All day",
+  "冬季 9:30～18:00（開始日官網沒寫）": "Winter 9:30–18:00 (start date not stated)",
+  "大空廣場封閉；空中徑路 10:00～22:00": "Sky Plaza closed; Skyway 10:00–22:00",
+  "大規模改修工事停駛（可以走登山道上山，單程約 30 分到 1 小時；山內接駁小巴也停）": "Suspended for major renovation (you can hike up the trail, about 30 min to 1 hour one way; the shuttle minibus on the mountain also stops)",
+  "官網沒寫屋頂的開放時間": "Rooftop hours not stated",
+  "官網沒寫屋頂的開放時間（年末年始以官網為準）": "Rooftop hours not stated (New Year: check the official site)",
+  "官網沒寫開放時間": "Hours not stated",
+  "官網沒寫開放時間（年末年始以官網為準）": "Hours not stated (New Year: check the official site)",
+  "屋頂 6:30～22:00": "Rooftop 6:30–22:00",
+  "纜車另計": "Cable car extra",
+  "要消費（下午茶 8,500 円）": "Order required (afternoon tea ¥8,500)",
+  "要消費（價格官網沒寫）": "Order required (prices not stated)",
+  "要消費（咖啡 660 円）": "Order required (coffee ¥660)",
+  "要消費（展望室電梯免費）": "Order required (free observation deck lift)",
+  "要消費（雞尾酒 2,500 円起）": "Order required (cocktails from ¥2,500)",
+  "要消費（飲料吧 440 円起）": "Order required (drink bar from ¥440)"
+ },
+ "phrases": [
+  [
+   "大人當天 ",
+   "Adults on the day "
+  ],
+  [
+   "、前一天以前網路買 ",
+   ", online by the day before "
+  ],
+  [
+   "6～14 歲當天 ",
+   "ages 6 to 14 on the day "
+  ]
+ ],
+ "table_notes": {
+  "porttower": "Kobe Port Tower is the price for the observation floors only",
+  "nunobiki": "the Nunobiki Herb Gardens price is the ropeway return plus the gardens",
+  "harukas": "HARUKAS 300 is the same-day price"
+ },
+ "kk": {
+  "22352": [
+   "Umeda Sky Building Kuchu Teien Observatory ticket",
+   "Osaka"
+  ],
+  "19513": [
+   "Abeno Harukas 300 observatory ticket",
+   "Osaka"
+  ],
+  "174504": [
+   "Tsutenkaku admission ticket",
+   "Osaka"
+  ],
+  "155057": [
+   "Osaka Castle Main Tower e-ticket",
+   "Osaka"
+  ],
+  "153786": [
+   "Sakishima Cosmo Tower observatory ticket",
+   "Osaka"
+  ],
+  "21147": [
+   "Kyoto Tower observation deck ticket",
+   "Kyoto"
+  ],
+  "183751": [
+   "Kobe Port Tower admission ticket",
+   "Kobe"
+  ]
+ },
+ "free_intro": "These don't need a ticket (or their official sites don't say they charge), though some of them need a cable car ride up. Where an official site doesn't actually say 'free', I say so for each one.",
+ "unverified": {
+  "HEP FIVE 摩天輪（梅田）：營運方官網查證時連不上（2026-11-19）；大阪觀光局頁寫 11:00～23:00（最後搭乘 22:45）、1,000 円、不定休，大阪樂遊護照可以免費搭": "HEP FIVE Ferris wheel (Umeda): the operator's site couldn't be reached when checking (Nov 19, 2026). An Osaka tourism bureau page gives 11:00–23:00 (last ride 22:45), ¥1,000 and irregular closing days; holders of a tourist pass called the Osaka Rakuyu Passport ride free",
+  "天保山大摩天輪：營運方官網查證時連不上；大阪觀光局兩頁的票價不一樣（900 円、800 円），時間寫 10:00～21:00 或到 22:00，大阪港站走 5 分。天保山大摩天輪是大阪周遊卡可以免費搭的設施之一": "Tempozan Giant Ferris Wheel: the operator's site couldn't be reached when checking. Two Osaka tourism bureau pages give different prices (¥900 and ¥800) and say 10:00–21:00 or until 22:00, 5 min on foot from Osakako Station. It's one of the places the Osaka Amazing Pass lets you ride free",
+  "Grand Front Osaka 屋頂庭園：官網只寫有超過 10,000 平方公尺的屋頂庭園，沒寫開放時間和要不要錢。": "Grand Front Osaka rooftop garden: the official site only says there's a rooftop garden of over 10,000 square meters, without opening hours or whether it costs anything.",
+  "阿倍野 HARUKAS 16 樓庭園：官網樓層頁只有圖片，時間與是否免費讀不到。": "Abeno Harukas 16th-floor garden: the official floor page only has images, so the hours and whether it's free can't be read.",
+  "梅田雙子塔北館 15 樓 Sky Lobby、OSAKA WHEEL（萬博紀念公園）、臨空門塔大樓展望台：官網查不到時間或連不上。": "Umeda Twin Towers North 15th-floor Sky Lobby, OSAKA WHEEL (Expo '70 Commemorative Park) and the Rinku Gate Tower Building observatory: no hours could be found on the official sites, or the sites couldn't be reached.",
+  "大阪市役所、大阪府廳：官網沒有對外開放的展望樓層。": "Osaka City Hall and the Osaka Prefectural Government: their official sites don't mention an observation floor open to the public.",
+  "若草山的開山日是照官網規則算的（3 月第 3 個週六到 12 月第 2 個週日），官網沒有寫出今年的確切日期。": "Mt. Wakakusa's open season is worked out from the official rule (third Saturday of March to second Sunday of December); the official site doesn't give this year's exact dates.",
+  "東大阪市役所 22 樓展望餐廳 Sky Lounge 22：時間與價格官網沒寫，要打電話問": "Sky Lounge 22, the observation restaurant on the 22nd floor of Higashiosaka City Hall: the official site gives neither hours nor prices; you have to phone",
+  "WowUs（大阪堂島濱 Tower 16 樓）：9:00～21:00（木甲板 8:00 起），看得到御堂筋，但官網沒寫一般人能不能免費自由進出；11/3～12/26 的 SKY TERRACE 活動附飲料 2,200 円，只查到轉載的新聞稿": "WowUs (16th floor of Osaka Dojimahama Tower): 9:00–21:00 (wooden deck from 8:00), with a view of Midosuji, but the official site doesn't say whether the public can come and go freely without paying. The SKY TERRACE event from Nov 3 to Dec 26, including a drink, costs ¥2,200; this was only found in a reposted press release",
+  "大阪站前第 3 大樓 32、33 樓：只有旅遊網站寫免費、7:00～23:00，管理公司官網找不到": "Osaka Ekimae Daisan Building, 32nd and 33rd floors: only travel sites say they're free and open 7:00–23:00; nothing on the management company's site",
+  "淀屋橋 Station One 30 樓 COVE DINING、Breeze Tower 33 樓 THE 33、APA 大阪難波站前 Tower 40 樓：沒找到官網資料": "COVE DINING on the 30th floor of Yodoyabashi Station One, THE 33 on the 33rd floor of Breeze Tower and the 40th floor of APA Hotel Namba-Ekimae Tower: no official information found",
+  "舞洲新夕陽之丘、五月山展望台（池田）：沒查到官網資料": "Maishima Shin-Yuhi-no-Oka and the Satsukiyama observatory (Ikeda): no official information found",
+  "神戶大倉飯店 35 樓鐵板燒、ANA 皇冠假日神戶 36 樓 Level 36、神戶 Portopia 30 樓 GOCOCU：要正式用餐的餐廳，沒收": "The teppanyaki restaurant on the 35th floor of Hotel Okura Kobe, Level 36 on the 36th floor of ANA Crowne Plaza Kobe and GOCOCU on the 30th floor of Kobe Portopia Hotel: formal restaurants, not included",
+  "須磨浦山上遊園 迴轉展望閣：纜車＋Car-later＋展望閣套票大人 1,500 円，冬天 12/2～2/5 只開週六日與假日、另有休園日，逐日規則還沒做，先不放": "Sumaura Sanjo Yuen revolving observation pavilion: the combined ticket for the ropeway, the Car-later and the pavilion is ¥1,500 for adults. In winter (Dec 2 to Feb 5) it's only open on weekends and holidays and has other closing days too; the day-by-day rules aren't built yet, so it's left out for now",
+  "北野異人館 魚鱗之家 展望藝廊：大人 1,100 円、10:00～17:00，是異人館參觀的一部分，沒收": "Observation gallery at Uroko House, Kitano Ijinkan: adults ¥1,100, 10:00–17:00; it's part of visiting the foreign residences, so not included",
+  "Port Island 北公園、潮騷公園：神戶市寫看得到港塔與市區，但開放時間沒寫；TOTTEI PARK：神戶觀光局寫免費、全天可去，營運方官網沒查": "Port Island North Park and Shiosai Park: Kobe city says you can see the Port Tower and the city, but gives no opening hours. TOTTEI PARK: the Kobe tourism bureau says it's free and open all day, but the operator's site wasn't checked",
+  "東大寺二月堂：24 小時可以參拜，收費名單裡沒有二月堂，但官網沒寫景色": "Nigatsu-do at Todai-ji: open 24 hours for worship and not on the list of paid areas, but the official site doesn't describe the view",
+  "甘樫丘展望台（明日香）：標高 148 公尺、看得到藤原京跡與大和三山，巴士「甘樫丘」走 15 分，開放時間與收費官網沒寫": "Amakashi Hill observation deck (Asuka): 148 m high, looking over the Fujiwara Palace site and the Three Mountains of Yamato, 15 min on foot from the Amakashinooka bus stop; the official site gives neither opening hours nor fees",
+  "生駒山上遊園地：入園免費，2026/12/7 起冬季休園": "Ikoma Sanjo Amusement Park: free entry; closed for winter from Dec 7, 2026",
+  "奈良縣廳屋頂廣場：2026/10/1～2027/6 底（預定）關閉": "Nara Prefectural Office rooftop plaza: closed from Oct 1, 2026 to the end of June 2027 (planned)",
+  "吉野山 花矢倉：吉野觀光單位寫是一覽吉野街景的好地點，費用與時間沒寫": "Hanayagura on Mt. Yoshino: Yoshino's tourism body says it's a good spot to look over the town of Yoshino, but gives no fees or hours",
+  "希爾頓大阪 Windows on the World：官網餐廳頁讀不到樓層、時間與費用": "Windows on the World, Hilton Osaka: the restaurant page on the official site doesn't give the floor, hours or prices",
+  "大阪日航酒店：餐廳與酒吧都在 1～3 樓，不是高樓": "Hotel Nikko Osaka: its restaurants and bars are all on the 1st to 3rd floors, not high up",
+  "大阪站酒店、四季酒店大阪：查證時官網連不上或拒絕讀取，沒查到": "Osaka Station Hotel and Four Seasons Hotel Osaka: the official sites couldn't be reached or refused access when checking, so they weren't checked",
+  "三段壁洞窟：地下約 36 公尺的海蝕洞，大人 1,500 円、8:00～17:00（最後入場 16:50），洞窟內展望台看得到十像岩，浪大時會關；只算洞窟不算觀景台，地上的三段壁展望台另外收": "Sandanbeki cave: a sea cave about 36 m underground, adults ¥1,500, 8:00–17:00 (last entry 16:50). The viewing platform inside the cave looks at the Juzo rock and closes when the waves are high. It counts as a cave, not an observation deck; the Sandanbeki observation point above ground is listed separately",
+  "平草原公園展望台（白濱）：只查到旅遊網站的資料，白濱町官網的景點頁與和歌山縣觀光網都沒有它的專頁，時間、交通沒有官方出處，先不放": "Hiragusa Park observation deck (Shirahama): only travel sites have information; neither the Shirahama town site nor the Wakayama tourism site has a page for it, so there's no official source for its hours or access, and it's left out for now",
+  "白良浜、円月島（白濱）：海灘和從岸邊看的小島，不是觀景台": "Shirarahama beach and Engetsu Island (Shirahama): a beach and a small island seen from the shore, not observation decks",
+  "Castle View（姬路站北站前廣場展望甲板）：姬路觀光局介紹可以正面看大天守，但開放時間沒找到官方資料": "Castle View (the deck on the north plaza of Himeji Station): the Himeji tourism bureau says you can see the main keep straight on, but no official opening hours were found",
+  "Piole 姬路 屋上廣場：營運方官網的樓層與資訊頁拒絕自動讀取（403），首頁只有各館營業時間，屋頂的開放時間沒查到": "Piole Himeji rooftop plaza: the operator's floor and information pages refuse automated reading (403), and the home page only gives each building's hours, so the roof's hours couldn't be found",
+  "男山配水池公園等「世界遺產姬路城十景」：是公園與街道，觀光局只當看姬路城的地點介紹；市府的介紹頁查證時讀不到內容，先不放": "Otokoyama Haisuichi Park and the other 'ten views of World Heritage Himeji Castle': these are parks and streets that the tourism bureau only presents as places to see the castle from; the city's page couldn't be read when checking, so they're left out for now",
+  "和歌山市役所 14 樓展望・展示大廳：市府樓層圖有這一區，但沒寫開放時間，也沒寫一般人能不能進；同層的食堂收在要消費": "Wakayama City Hall 14th-floor observation and exhibition lobby: the city's floor plan shows this area, but doesn't give opening hours or say whether the public can go in; the cafeteria on the same floor is in the 'order something' section",
+  "和歌山縣廳：沒找到官方介紹一般人可以上去看景的展望處": "Wakayama Prefectural Office: no official information found on a viewpoint the public can go up to"
+ },
+ "decks": {
+  "umeda": {
+   "_of": "670e2e0d",
+   "_zh": {
+    "name": "梅田藍天大廈 空中庭園展望台",
+    "short": "梅田空中庭園",
+    "area": "梅田",
+    "near": "JR 大阪站走 7 分",
+    "desc": "兩棟大樓頂上用一圈露天迴廊連起來，可以走一圈看大阪夜景。開到 22:30，是大阪市區關得晚的一個。",
+    "floor": "39、40 樓與最上面的屋頂樓層",
+    "hours": "9:30～22:30",
+    "last": "22:00",
+    "price_detail": "大人 2,000 円、4 歲到小學生 500 円，未滿 4 歲免費；網路價官網頁面沒寫",
+    "book": "官網有網路票，也可以現場買",
+    "station": "JR 大阪站（3 樓連絡橋口）走 7 分；阪急大阪梅田站（茶屋町口）、地鐵梅田站（御堂筋線北改札）走 9 分",
+    "nearby": [
+     "昭和懷舊商店街 瀧見小路",
+     "絹谷幸二 天空美術館",
+     "花野～新・里山～"
+    ]
+   },
+   "name": "Umeda Sky Building Kuchu Teien Observatory (梅田スカイビル 空中庭園展望台)",
+   "short": "Umeda Sky Building",
+   "area": "Umeda",
+   "near": "7 min walk from JR Osaka Station",
+   "desc": "Two towers joined at the top by an open-air ring corridor that you can walk all the way round for a view of Osaka at night. Open until 22:30, it's one of the latest-closing decks in central Osaka.",
+   "floor": "39th and 40th floors and the rooftop level above them",
+   "hours": "9:30–22:30",
+   "last": "22:00",
+   "price_detail": "Adults ¥2,000, age 4 to elementary school ¥500, under 4 free; the official page doesn't give an online price",
+   "book": "Online tickets on the official site, or buy on site",
+   "station": "7 min walk from JR Osaka Station (3rd-floor Renrakubashi exit); 9 min from Hankyu Osaka-umeda Station (Chayamachi exit) and subway Umeda Station (Midosuji Line north gate)",
+   "nearby": {
+    "昭和懷舊商店街 瀧見小路": [
+     "Takimi Koji (Showa-retro food street)",
+     "B1 and 1st floor of the same building"
+    ],
+    "絹谷幸二 天空美術館": [
+     "Koji Kinutani Tenku Art Museum",
+     "There's a same-day combo ticket with the observatory"
+    ],
+    "花野～新・里山～": [
+     "Hanano: Shin-Satoyama garden",
+     "Garden on the north side of the building"
+    ]
+   }
+  },
+  "harukas": {
+   "_of": "72b0b148",
+   "_zh": {
+    "name": "阿倍野 HARUKAS 300 展望台",
+    "short": "HARUKAS 300",
+    "area": "天王寺",
+    "near": "天王寺站、大阪阿部野橋站走得到（官網沒寫分鐘）",
+    "desc": "天王寺的阿倍野 HARUKAS 頂樓展望台。前一天以前在官網買票比當天便宜一成。",
+    "hours": "9:00～22:00",
+    "last": "21:30",
+    "price_detail": "大人當天 2,200 円、前一天以前網路買 1,980 円；6～14 歲當天 900 円",
+    "book": "可以現場買，前一天以前網路買比較便宜",
+    "station": "從 JR 天王寺站中央口、地鐵天王寺站、近鐵大阪阿部野橋站西口都能走到；在大樓地下 1 樓或 2 樓搭 HARUKAS 接駁電梯到 16 樓的售票櫃台與入場閘門",
+    "nearby": [
+     "阿倍野 HARUKAS 美術館",
+     "天王寺動物園"
+    ]
+   },
+   "name": "Abeno Harukas 300 observatory (あべのハルカス ハルカス300)",
+   "short": "HARUKAS 300",
+   "area": "Tennoji",
+   "near": "Walkable from Tennoji and Osaka-Abenobashi stations (minutes not stated)",
+   "desc": "The rooftop observatory of Abeno Harukas in Tennoji. Tickets bought on the official site by the day before are about 10% cheaper than on the day.",
+   "hours": "@live",
+   "last": "@live",
+   "price_detail": "@live",
+   "book": "You can buy on site; buying online by the day before is cheaper",
+   "station": "Walk from JR Tennoji Station (central exit), subway Tennoji Station or Kintetsu Osaka-Abenobashi Station (west exit); take the HARUKAS shuttle lift from B1 or 2F of the building to the ticket counter and entry gates on the 16th floor",
+   "more": "For EDGE, the heliport tour and how to use the Osaka Amazing Pass here, see {link:/osaka/abeno-harukas/|our Abeno Harukas tickets guide}.",
+   "nearby": {
+    "阿倍野 HARUKAS 美術館": [
+     "Abeno Harukas Art Museum",
+     "16th floor of the same building"
+    ],
+    "天王寺動物園": [
+     "Tennoji Zoo",
+     "15 min walk to the HARUKAS observatory"
+    ]
+   }
+  },
+  "tsutenkaku": {
+   "_of": "3fea68a6",
+   "_zh": {
+    "name": "通天閣",
+    "short": "通天閣",
+    "area": "新世界",
+    "near": "惠美須町站 3 號出口走 3 分",
+    "desc": "新世界的地標，4、5 樓是一般展望台，再往上還有特別屋外展望台。另外有溜滑梯 TOWER SLIDER，官網寫從 3 樓（地上 22 公尺）繞著塔滑到地下 1 樓，約 10 秒。",
+    "floor": "4 樓光之展望台、5 樓黃金展望台，加上特別屋外展望台",
+    "hours": "9:00～21:45",
+    "last": "21:15",
+    "price_detail": "一般展望台大人（15 歲以上）1,500 円、5～14 歲 800 円；12/30～1/3 是 1,800 円／900 円。溜滑梯 TOWER SLIDER 大人 1,100 円另計",
+    "book": "買票時要指定入場時段，現場窗口也一樣",
+    "station": "地鐵堺筋線惠美須町站 3 號出口走 3 分；御堂筋線動物園前站 1 號出口、JR 新今宮站通天閣口走 6 分",
+    "nearby": [
+     "天王寺動物園",
+     "JanJan 橫丁",
+     "SPA WORLD 世界大溫泉"
+    ]
+   },
+   "name": "Tsutenkaku (通天閣)",
+   "short": "Tsutenkaku",
+   "area": "Shinsekai",
+   "near": "3 min walk from exit 3 of Ebisucho Station",
+   "desc": "The landmark of Shinsekai. The 4th and 5th floors are the main observation decks, and above them there's a special open-air deck. There's also a slide, the TOWER SLIDER: the official site says it spirals round the tower from the 3rd floor (22 m up) down to the basement in about 10 seconds.",
+   "floor": "The 4th-floor 'Light' observation deck and the 5th-floor 'Golden' observation deck, plus the special open-air deck",
+   "hours": "9:00–21:45",
+   "last": "21:15",
+   "price_detail": "Main observation decks: adults (15 and over) ¥1,500, ages 5 to 14 ¥800; from Dec 30 to Jan 3, ¥1,800 / ¥900. The TOWER SLIDER is ¥1,100 extra for adults",
+   "book": "You choose an entry time slot when you buy, including at the window on site",
+   "station": "3 min walk from exit 3 of Ebisucho Station (Sakaisuji subway line); 6 min from exit 1 of Dobutsuen-mae Station (Midosuji Line) and from the Tsutenkaku exit of JR Shin-Imamiya Station",
+   "nearby": {
+    "天王寺動物園": [
+     "Tennoji Zoo",
+     "5 min walk to Tsutenkaku"
+    ],
+    "JanJan 橫丁": [
+     "Jan Jan Yokocho",
+     "3 min walk from Tsutenkaku"
+    ],
+    "SPA WORLD 世界大溫泉": [
+     "Spa World",
+     "Hot-spring theme park in the Shinsekai area"
+    ]
+   }
+  },
+  "castle": {
+   "_of": "4c82fee3",
+   "_zh": {
+    "name": "大阪城天守閣",
+    "short": "大阪城天守閣",
+    "area": "大阪城公園",
+    "near": "谷町四丁目站 1-B、9 號出口（官網沒寫走幾分）",
+    "desc": "天守閣 8 樓是展望台，官網寫從地上 50 公尺看大阪城和整個大阪市區。5 樓到 8 樓要走樓梯。",
+    "floor": "8 樓展望台（地上 50 公尺）",
+    "hours": "9:00～18:00",
+    "last": "17:30",
+    "price_detail": "大人 1,200 円；大學生、高中生 600 円，國中以下免費（都要出示證件）",
+    "book": "個人不用預約，官網也有預約網站可以先買票",
+    "station": "地鐵谷町四丁目站 1-B、9 號出口，天滿橋站 3 號出口，森之宮站 1、3-B 號出口，JR 大阪城公園站；官網只寫出口，沒寫要走幾分",
+    "nearby": [
+     "西之丸庭園",
+     "大阪歷史博物館"
+    ]
+   },
+   "name": "Osaka Castle Main Tower (大阪城天守閣)",
+   "short": "Osaka Castle Main Tower",
+   "area": "Osaka Castle Park",
+   "near": "Exits 1-B and 9 of Tanimachi 4-chome Station (walking time not stated)",
+   "desc": "The observation deck is on the 8th floor of the main tower; the official site says you look over Osaka Castle and the whole city from 50 m up. From the 5th to the 8th floor you have to take the stairs.",
+   "floor": "8th-floor observation deck (50 m above the ground)",
+   "hours": "9:00–18:00",
+   "last": "17:30",
+   "closed": "Closed Dec 28 to Jan 1",
+   "price_detail": "Adults ¥1,200; university and high school students ¥600; junior high school age and under free (ID required for all)",
+   "book": "Individuals don't need to book; you can also buy in advance on the official booking site",
+   "station": "Subway Tanimachi 4-chome Station exits 1-B and 9, Temmabashi Station exit 3, Morinomiya Station exits 1 and 3-B, or JR Osakajokoen Station; the official site only gives exits, not walking times",
+   "nearby": {
+    "西之丸庭園": [
+     "Nishinomaru Garden",
+     "Also in Osaka Castle Park; you look at the main tower across the moat"
+    ],
+    "大阪歷史博物館": [
+     "Osaka Museum of History",
+     "Next to Osaka Castle"
+    ]
+   }
+  },
+  "cosmo": {
+   "_of": "288692b7",
+   "_zh": {
+    "name": "咲洲宇宙塔展望台（大阪府咲洲廳舍）",
+    "short": "咲洲宇宙塔",
+    "area": "南港",
+    "near": "Trade Center 前站走 3 分",
+    "desc": "大阪灣邊的高樓，官網寫是地上 252 公尺、360 度沒有遮擋的展望台，搭透明電梯從 1 樓上到 52 樓。",
+    "floor": "地上 252 公尺",
+    "hours": "11:00～22:00",
+    "last": "21:30",
+    "price_detail": "大人 1,200 円、國中小學生 600 円、70 歲以上 1,000 円",
+    "book": "現場買就可以",
+    "station": "南港 Port Town 線 Trade Center 前站走 3 分、中埠頭站走 5 分、Cosmo Square 站走 7 分（官網沒寫出口）",
+    "nearby": [
+     "ATC"
+    ]
+   },
+   "name": "Sakishima Cosmo Tower observatory (さきしまコスモタワー展望台)",
+   "short": "Sakishima Cosmo Tower",
+   "area": "Nanko",
+   "near": "3 min walk from Trade Center-mae Station",
+   "desc": "A high-rise on Osaka Bay (it houses the Osaka Prefectural Government Sakishima Building). The official site says the observatory is 252 m up with an unobstructed 360-degree view; a glass lift takes you from the 1st floor to the 52nd.",
+   "floor": "252 m above the ground",
+   "hours": "11:00–22:00",
+   "last": "21:30",
+   "closed": "Closed Mondays (the next day if Monday is a holiday)",
+   "price_detail": "Adults ¥1,200, elementary and junior high students ¥600, 70 and over ¥1,000",
+   "book": "Just buy on site",
+   "station": "3 min walk from Trade Center-mae Station, 5 min from Nakafuto Station, 7 min from Cosmosquare Station, all on the Nanko Port Town Line (exits not stated)",
+   "nearby": {
+    "ATC": [
+     "ATC",
+     "Connected to the Sakishima building on the 2nd floor"
+    ]
+   }
+  },
+  "kyototower": {
+   "_of": "16d3551f",
+   "_zh": {
+    "name": "京都塔展望室",
+    "short": "京都塔",
+    "area": "京都站前",
+    "near": "JR 京都站中央口走 2 分",
+    "desc": "就在京都車站正對面，官網寫是京都市區最高的展望室。全年無休，元旦另有清晨的抽籤場次（要另外報名、另外付費）。",
+    "floor": "地上 100 公尺展望室",
+    "hours": "10:00～21:00",
+    "last": "20:30",
+    "price_detail": "大人 1,000 円、高中生 800 円、國中小學生 700 円、3 歲以上幼兒 300 円",
+    "book": "個人不用預約",
+    "station": "JR 京都站中央口走 2 分，地下街 Porta 直通",
+    "nearby": [
+     "KYOTO TOWER SANDO"
+    ]
+   },
+   "name": "Kyoto Tower observation deck (京都タワー)",
+   "short": "Kyoto Tower",
+   "area": "Kyoto Station",
+   "near": "2 min walk from the JR Kyoto Station central exit",
+   "desc": "Right across from Kyoto Station; the official site says it's the highest observation deck in central Kyoto. It's open every day of the year, and on New Year's Day there are early-morning sessions decided by lottery (you apply and pay separately).",
+   "floor": "Observation deck 100 m above the ground",
+   "hours": "10:00–21:00",
+   "last": "20:30",
+   "closed": "Open every day of the year",
+   "price_detail": "Adults ¥1,000, high school students ¥800, elementary and junior high students ¥700, children 3 and over ¥300",
+   "book": "Individuals don't need to book",
+   "station": "2 min walk from the JR Kyoto Station central exit; connected to the Porta underground mall",
+   "nearby": {
+    "KYOTO TOWER SANDO": [
+     "KYOTO TOWER SANDO",
+     "Food and shopping floors at the base of the tower"
+    ]
+   }
+  },
+  "shogunzuka": {
+   "_of": "757a68ac",
+   "_zh": {
+    "name": "將軍塚青龍殿 大舞台",
+    "short": "將軍塚青龍殿",
+    "area": "東山",
+    "near": "蹴上站搭計程車 5 分（官網沒寫步行路線）",
+    "desc": "山上寺院的木造大平台，官網寫面積是清水寺舞台的 4.6 倍，從西邊展望台可以看京都市區，遠到大阪的大樓。",
+    "floor": "山上的大舞台（戶外）",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "price_detail": "大人 600 円、高中生與國中生 400 円、小學生 200 円（家長陪同的小學生免費）",
+    "book": "現場參拜，不用預約；夜間點燈期間官網要人詢問",
+    "station": "地鐵東西線蹴上站搭計程車 5 分、京都站搭計程車 20 分；從青蓮院走東山步道上山約 30 分（山路）",
+    "nearby": [
+     "青蓮院門跡"
+    ]
+   },
+   "name": "Shogunzuka Seiryuden, the Grand Stage (将軍塚青龍殿 大舞台)",
+   "short": "Shogunzuka Seiryuden",
+   "area": "Higashiyama",
+   "near": "5 min by taxi from Keage Station (no walking route given)",
+   "desc": "A large wooden platform at a mountaintop temple; the official site says it's 4.6 times the size of the Kiyomizu-dera stage. From the west observation deck you see central Kyoto, as far as the high-rises of Osaka.",
+   "floor": "The Grand Stage on the mountain (outdoors)",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "price_detail": "Adults ¥600, high school and junior high students ¥400, elementary students ¥200 (free with a parent)",
+   "book": "Just visit, no booking needed; during evening illuminations the official site asks you to enquire",
+   "station": "5 min by taxi from Keage Station (Tozai subway line) or 20 min from Kyoto Station; or about 30 min on foot up the Higashiyama trail from Shoren-in (a mountain path)",
+   "nearby": {
+    "青蓮院門跡": [
+     "Shoren-in Temple",
+     "About 30 min up the Higashiyama trail from Shoren-in (mountain path); about 10 min by taxi"
+    ]
+   }
+  },
+  "porttower": {
+   "_of": "4b6da70f",
+   "_zh": {
+    "name": "神戶港塔",
+    "short": "神戶港塔",
+    "area": "美利堅公園",
+    "near": "Minato 元町站 2 號出口走 5 分",
+    "desc": "紅色沙漏形的港塔，2024 年整修後多了露天的屋頂甲板，可以看港口和神戶市區。",
+    "floor": "展望樓層＋屋頂甲板",
+    "hours": "9:00～23:00",
+    "last": "22:30",
+    "price_detail": "展望樓層大人 1,000 円，加屋頂甲板 1,200 円；小孩 400 円／500 円。網路和窗口同價",
+    "book": "一定要買指定日期時段的票，時段賣完當天就沒票",
+    "station": "地鐵海岸線 Minato 元町站 2 號出口走 5 分；JR、阪神元町站西口走 15 分",
+    "nearby": [
+     "BE KOBE 紀念碑",
+     "神戶港遊覽船",
+     "CONCERTO 遊覽船"
+    ]
+   },
+   "name": "Kobe Port Tower (神戸ポートタワー)",
+   "short": "Kobe Port Tower",
+   "area": "Meriken Park",
+   "near": "5 min walk from exit 2 of Minato Motomachi Station",
+   "desc": "The red, hourglass-shaped port tower. Since its 2024 renovation it has an open-air rooftop deck looking over the port and the city.",
+   "floor": "Observation floors plus the rooftop deck",
+   "hours": "9:00–23:00",
+   "last": "22:30",
+   "price_detail": "Observation floors: adults ¥1,000, or ¥1,200 with the rooftop deck; children ¥400 / ¥500. Same price online and at the window",
+   "book": "You must buy a ticket for a set date and time slot; once the slots sell out, there are no tickets that day",
+   "station": "5 min walk from exit 2 of Minato Motomachi Station (Kaigan subway line); 15 min from the west exits of JR and Hanshin Motomachi stations",
+   "nearby": {
+    "BE KOBE 紀念碑": [
+     "BE KOBE monument",
+     "3 min walk from the tower"
+    ],
+    "神戶港遊覽船": [
+     "Kobe harbor cruises",
+     "2 min walk from the tower to Kamome-ria on Naka Pier; cruises of about 1 hour"
+    ],
+    "CONCERTO 遊覽船": [
+     "Concerto cruise ship",
+     "5 min walk from the tower"
+    ]
+   }
+  },
+  "rokko": {
+   "_of": "34ef7c0f",
+   "_zh": {
+    "name": "六甲枝垂れ（六甲山頂展望台）",
+    "short": "六甲枝垂れ",
+    "area": "六甲山",
+    "near": "六甲山上巴士「六甲 Garden Terrace」站下車",
+    "desc": "六甲 Garden Terrace 裡的展望台。上山要搭纜車再轉山上巴士。冬季（2026/11/30～2027/1/11）平日 10:00～18:00、週六日與假日 10:00～20:00，1/12 以後的時間官網還沒公布。",
+    "last": "關門前 30 分鐘",
+    "price_detail": "大人（國中以上）1,000 円、4 歲到小學生 500 円；六甲纜車另計，單程 800 円、來回 1,550 円",
+    "book": "現場買",
+    "station": "六甲纜車到山頂站約 10 分，再搭山上巴士約 13 分到「六甲 Garden Terrace」下車",
+    "nearby": [
+     "六甲花園露台",
+     "六甲成吉思汗烤肉館",
+     "六甲有馬纜車 六甲山頂站",
+     "六甲山運動公園 GREENIA"
+    ]
+   },
+   "name": "Rokko Shidare (六甲枝垂れ), the Mt. Rokko summit observatory",
+   "short": "Rokko Shidare",
+   "area": "Mt. Rokko",
+   "near": "At the Rokko Garden Terrace stop of the Rokko Sanjo bus",
+   "desc": "The observatory at Rokko Garden Terrace. You get up by cable car and then the mountaintop bus. Winter hours (Nov 30, 2026 to Jan 11, 2027): weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 aren't on the official site yet.",
+   "hours": "Winter (Nov 30, 2026 to Jan 11, 2027): weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 not announced yet",
+   "last": "30 minutes before closing",
+   "price_detail": "Adults (junior high and older) ¥1,000, age 4 to elementary school ¥500; the Rokko Cable Car is extra, ¥800 one way, ¥1,550 return",
+   "book": "Buy on site",
+   "station": "Rokko Cable Car to the summit station (about 10 min), then the mountaintop bus about 13 min to Rokko Garden Terrace",
+   "nearby": {
+    "六甲花園露台": [
+     "Rokko Garden Terrace",
+     "Rokko Shidare is in this area"
+    ],
+    "六甲成吉思汗烤肉館": [
+     "Rokko Jingisukan Palace (grilled lamb)",
+     "1 min walk from Rokko Shidare"
+    ],
+    "六甲有馬纜車 六甲山頂站": [
+     "Rokko Arima Ropeway, Rokko Sancho Station",
+     "6 min walk from Rokko Shidare; a 12-minute ropeway ride down to Arima Onsen"
+    ],
+    "六甲山運動公園 GREENIA": [
+     "Rokkosan Athletic Park GREENIA",
+     "7 min walk to Rokko Shidare"
+    ]
+   }
+  },
+  "nunobiki": {
+   "_of": "7e413246",
+   "_zh": {
+    "name": "神戶布引香草園／纜車",
+    "short": "布引香草園",
+    "area": "新神戶",
+    "near": "新神戶站走約 5 分到纜車站",
+    "desc": "從新神戶搭纜車上山，山頂是香草園和展望區，可以看神戶市區和港口。聖誕季週五到週日、12/11 起每天開到晚上。",
+    "floor": "山頂站展望區",
+    "price_detail": "纜車來回加香草園大人 2,500 円、國中小學生 1,250 円；聖誕季（2026/11/7～12/28）大人 3,300 円、小孩 1,650 円",
+    "book": "現場買",
+    "station": "新神戶站走約 5 分到纜車山麓站（官網沒寫出口）",
+    "nearby": [
+     "北野異人館街",
+     "布引瀑布"
+    ]
+   },
+   "name": "Kobe Nunobiki Herb Gardens and Ropeway (神戸布引ハーブ園)",
+   "short": "Nunobiki Herb Gardens",
+   "area": "Shin-Kobe",
+   "near": "About 5 min walk from Shin-Kobe Station to the ropeway",
+   "desc": "Take the ropeway up from Shin-Kobe; at the top are the herb gardens and a viewing area looking over Kobe and the port. In the Christmas season it's open into the evening on Fridays to Sundays, and every evening from Dec 11.",
+   "floor": "Viewing area at the summit station",
+   "hours": "Christmas season: Nov 7 to Dec 10, weekdays 9:30–17:15, Fridays to Sundays and holidays 9:30–21:00; Dec 11 to Dec 28, 9:30–21:00 daily; Dec 29 to Mar 12, 9:30–17:15 daily (these are ropeway hours; the last ride up is 30 to 45 minutes before the last ride down)",
+   "closed": "Jan 23 to Feb 19, 2027: the ropeway is under maintenance and the gardens close too; it stops in strong wind or thunder",
+   "price_detail": "Ropeway return plus the herb gardens: adults ¥2,500, elementary and junior high students ¥1,250; in the Christmas season (Nov 7 to Dec 28, 2026) adults ¥3,300, children ¥1,650",
+   "book": "Buy on site",
+   "station": "About 5 min walk from Shin-Kobe Station to the ropeway base station (exit not stated)",
+   "nearby": {
+    "北野異人館街": [
+     "Kitano Ijinkan district",
+     "Ride the ropeway down to the herb gardens base station, then a 10 min walk"
+    ],
+    "布引瀑布": [
+     "Nunobiki Falls",
+     "10 min walk from the summit station to Kaze no Oka midway station, 15 min more to Ontaki Chaya, then 5 min to the falls"
+    ]
+   }
+  },
+  "umie": {
+   "_of": "e06f0869",
+   "_zh": {
+    "name": "umie 馬賽克大摩天輪",
+    "short": "馬賽克大摩天輪",
+    "area": "神戶港",
+    "near": "JR 神戶站中央口走約 5 分（umie 商場）",
+    "desc": "神戶港邊的摩天輪，官網寫可以看神戶街景、六甲山和神戶大橋。",
+    "floor": "摩天輪",
+    "hours": "10:00～22:00",
+    "price_detail": "一般車廂 800 円，3 歲以上要買票；最後搭乘時間官網沒寫",
+    "book": "現場買",
+    "station": "JR 神戶站中央口走約 5 分、地鐵 Harborland 站走約 5 分（官網寫的是到 umie 商場）",
+    "nearby": [
+     "神戶紅磚倉庫",
+     "神戶港遊覽船",
+     "美利堅公園"
+    ]
+   },
+   "name": "umie Mosaic Ferris wheel (umie モザイク大観覧車)",
+   "short": "Mosaic Ferris wheel",
+   "area": "Kobe Port",
+   "near": "About 5 min walk from the JR Kobe Station central exit (to the umie mall)",
+   "desc": "A Ferris wheel by Kobe harbor; the official site says you can see the Kobe cityscape, Mt. Rokko and the Kobe Bridge.",
+   "floor": "Ferris wheel",
+   "hours": "10:00–22:00",
+   "price_detail": "Standard gondola ¥800; everyone 3 and over needs a ticket. The official site doesn't give the last ride time",
+   "book": "Buy on site",
+   "station": "About 5 min walk from the JR Kobe Station central exit or Harborland subway station (the official site gives the time to the umie mall)",
+   "nearby": {
+    "神戶紅磚倉庫": [
+     "Kobe brick warehouses (Kobe Renga Soko)",
+     "5 min walk to the Ferris wheel"
+    ],
+    "神戶港遊覽船": [
+     "Kobe harbor cruises",
+     "5 min walk from Naka Pier Central Terminal to umie MOSAIC"
+    ],
+    "美利堅公園": [
+     "Meriken Park",
+     "10 min walk to umie MOSAIC"
+    ]
+   }
+  },
+  "wakakusa": {
+   "_of": "4bba6811",
+   "_zh": {
+    "name": "若草山",
+    "short": "若草山",
+    "area": "奈良公園",
+    "near": "近鐵奈良站走約 30 分",
+    "desc": "奈良公園東邊一整片草坡的小山，官網寫山頂可以看整個奈良盆地。冬天封山，1 月第 4 個週六是燒山。",
+    "floor": "山頂（戶外步行）",
+    "hours": "9:00～17:00",
+    "price_detail": "入山費大人（國中以上）150 円、3 歲以上小孩 80 円",
+    "book": "現場付",
+    "station": "近鐵奈良站走約 30 分到山腳；從山腳門口爬到山頂約 30～40 分",
+    "nearby": [
+     "春日大社",
+     "東大寺"
+    ]
+   },
+   "name": "Mt. Wakakusa (若草山)",
+   "short": "Mt. Wakakusa",
+   "area": "Nara Park",
+   "near": "About 30 min walk from Kintetsu Nara Station",
+   "desc": "A grassy hill on the east side of Nara Park; the official site says you can see the whole Nara Basin from the top. It's closed in winter, and the hillside is set alight on the fourth Saturday of January.",
+   "floor": "Summit (outdoors, on foot)",
+   "hours": "9:00–17:00; the open season is from the third Saturday of March to the second Sunday of December",
+   "price_detail": "Entry fee: adults (junior high and older) ¥150, children 3 and over ¥80",
+   "book": "Pay on site",
+   "station": "About 30 min walk from Kintetsu Nara Station to the foot of the hill; about 30 to 40 min from the gate at the foot up to the summit",
+   "nearby": {
+    "春日大社": [
+     "Kasuga Taisha",
+     "1.8 km (about 15 min) on foot to Mt. Wakakusa"
+    ],
+    "東大寺": [
+     "Todai-ji",
+     "1.8 km (about 20 min) on foot from Mt. Wakakusa"
+    ]
+   }
+  },
+  "maiko": {
+   "_of": "b2114b65",
+   "_zh": {
+    "name": "舞子海上步道（舞子海上プロムナード）",
+    "short": "舞子海上步道",
+    "area": "舞子",
+    "near": "JR 舞子站、山陽舞子公園站往南走約 5 分",
+    "desc": "明石海峽大橋裡離海面約 47 公尺的步道，8 樓有展望休息室，還有海上 47 公尺的獨木橋與玻璃地板；天氣好時看得到淡路島、大阪灣與瀨戶內海。",
+    "floor": "海面上約 47 公尺",
+    "hours": "9:00～18:00（黃金週與暑假到 19:00）",
+    "last": "閉館前 30 分",
+    "closed": "10～3 月每月第 2 個週一休（遇假日改隔天）；12/29～12/31 休。12/14、1/12、2/8 是照規則推算",
+    "price_detail": "大人平日 250 円、週六日與假日 300 円；70 歲以上平日 100 円、假日 150 円；高中生以下免費",
+    "book": "官網沒寫要預約",
+    "station": "JR 舞子站、山陽電車舞子公園站往南走約 5 分到舞子公園"
+   },
+   "name": "Maiko Marine Promenade (舞子海上プロムナード)",
+   "short": "Maiko Marine Promenade",
+   "area": "Maiko",
+   "near": "About 5 min walk south from JR Maiko Station or Sanyo Maiko Koen Station",
+   "desc": "A walkway inside the Akashi Kaikyo Bridge about 47 m above the sea. There's an observation lounge on the 8th floor, plus a narrow 'log bridge' walkway and a glass floor 47 m above the water; on clear days you can see Awaji Island, Osaka Bay and the Seto Inland Sea.",
+   "floor": "About 47 m above the sea",
+   "hours": "9:00–18:00 (until 19:00 in Golden Week and the summer holidays)",
+   "last": "30 minutes before closing",
+   "closed": "Closed the second Monday of each month from October to March (the next day if it's a holiday), and Dec 29 to Dec 31. Dec 14, Jan 12 and Feb 8 are worked out from that rule",
+   "price_detail": "Adults ¥250 on weekdays, ¥300 on weekends and holidays; 70 and over ¥100 on weekdays, ¥150 on holidays; high school age and under free",
+   "book": "The official site doesn't mention booking",
+   "station": "About 5 min walk south from JR Maiko Station or Sanyo Railway Maiko Koen Station to Maiko Park"
+  },
+  "khhimejijo": {
+   "_of": "32a1cad7",
+   "_zh": {
+    "name": "姬路城 大天守（世界遺産・国宝 姫路城）",
+    "short": "姬路城",
+    "area": "姬路城",
+    "near": "姬路站北口搭神姬巴士到「大手門前」走約 5 分；走路約 20 分",
+    "desc": "1993 年和法隆寺一起成為日本第一個世界文化遺產的國寶城。大天守外觀 5 重、內部地下 1 層地上 6 層，蓋在標高 45.6 公尺的姬山上，到建物頂端合計海拔 92 公尺。天守沒有電梯，樓梯又陡又窄；為了保護文化財，大天守每小時最多讓 1,000 人上去，人多時要在入口排隊。官網沒有描述從大天守上面看出去的景色。",
+    "floor": "大天守最上層（地上 6 樓），建物頂端海拔 92 公尺",
+    "hours": "9:00～17:00（最後入城 16:00）",
+    "last": "16:00；16:30 起大天守、西之丸、百間廊下會依序關窗",
+    "closed": "12/29、12/30 休；2026/7 上旬～2027/7 下旬大天守周邊有保存修理工程，部分參觀路線變窄",
+    "price_detail": "一般（18 歲以上）2,500 円，姬路市民 1,000 円（要出示證件），未滿 18 歲免費；姬路城＋好古園共通券 2,600 円。2026/3/1 起的價格，之前是大人 1,000 円。可以刷卡、交通 IC 卡、電子錢包、PayPay、支付寶等",
+    "book": "不用預約；官網推數位票「しらさぎチケット」可以先買指定日期，但不保證城內人多時優先參觀",
+    "station": "JR 姬路站北口搭神姬巴士在「大手門前」下車，走約 5 分到姬路城售票口；從 JR 姬路站、山陽姬路站走路約 20 分"
+   },
+   "name": "Himeji Castle main keep (姫路城 大天守)",
+   "short": "Himeji Castle",
+   "area": "Himeji Castle",
+   "near": "Shinki bus from the Himeji Station north exit to Otemon-mae, then about 5 min walk; or about 20 min on foot",
+   "desc": "A national treasure castle that in 1993, together with Horyu-ji, became Japan's first World Cultural Heritage site. The main keep has five roofs on the outside and six floors plus a basement inside; it stands on Himeyama hill (45.6 m), so the top of the building is 92 m above sea level. There's no lift and the stairs are steep and narrow. To protect the building, at most 1,000 people an hour may go up the main keep, so you may have to queue at the entrance when it's busy. The official site doesn't describe the view from the keep.",
+   "floor": "Top floor of the main keep (6th floor); the top of the building is 92 m above sea level",
+   "hours": "9:00–17:00",
+   "last": "16:00 (last entry to the castle); from 16:30 the windows in the main keep, Nishi-no-maru and the Hyakken Roka corridor are closed one after another",
+   "closed": "Closed Dec 29 and Dec 30. From early July 2026 to late July 2027 there is conservation work around the main keep, and parts of the visitor route are narrower",
+   "price_detail": "General (18 and over) ¥2,500, Himeji residents ¥1,000 (ID required), under 18 free; combined ticket with Koko-en garden ¥2,600. These prices apply from Mar 1, 2026 (before that, adults paid ¥1,000). Cards, transport IC cards, e-money, PayPay and Alipay are accepted",
+   "book": "No booking needed. The official site offers a digital ticket, the Shirasagi Ticket (しらさぎチケット), that you can buy in advance for a set date, but it doesn't guarantee priority entry when the castle is crowded",
+   "station": "From the north exit of JR Himeji Station, take a Shinki bus to Otemon-mae (大手門前) and walk about 5 min to the ticket office; or walk about 20 min from JR Himeji or Sanyo Himeji Station"
+  },
+  "khshosha": {
+   "_of": "72d6b262",
+   "_zh": {
+    "name": "書寫山纜車 山上展望甲板（書写山ロープウェイ ミオロッソ書写）",
+    "short": "書寫山纜車",
+    "area": "書寫山",
+    "near": "姬路站搭神姬巴士約 29 分到纜車山麓站",
+    "desc": "連接山麓和書寫山圓教寺的纜車，全長 781 公尺、高低差 211 公尺，約 4 分。山上站旁的展望甲板「ミオロッソ書写」2022 年 3 月完成，看得到姬路市區、瀨戶內海一直到明石海峽大橋；纜車上看得到淡路島、明石海峽大橋、家島諸島、小豆島等瀨戶內海的景色，元旦早上可以在展望甲板看初日出。從山上站走約 15～20 分到圓教寺摩尼殿。",
+    "floor": "山上站旁的展望甲板「ミオロッソ書写」，書寫山標高 371 公尺",
+    "hours": "8:30～17:00（最後上行 16:45）",
+    "last": "最後上行 16:45",
+    "closed": "年中無休；2027/2/5～10/28 大規模改修停駛",
+    "price_detail": "纜車來回大人 1,200 円、單程 700 円；小孩來回 600 円、單程 350 円。進圓教寺另收志納金：國中以上 800 円、小學生 500 円；山上到摩尼殿下的接駁小巴特別志納金 500 円（來回）",
+    "book": "不用預約",
+    "station": "JR／山陽姬路站的神姬巴士總站 10 號乘車處搭 10 系統「書写山ロープウェイ」行約 29 分（310 円）到終點，纜車約 4 分到山上站。姬路城的「姫路城大手門前」站也有同一班車（約 26 分）"
+   },
+   "name": "Mt. Shosha Ropeway and the Mio Rosso Shosha deck (書写山ロープウェイ, ミオロッソ書写)",
+   "short": "Mt. Shosha Ropeway",
+   "area": "Mt. Shosha",
+   "near": "About 29 min by Shinki bus from Himeji Station to the ropeway base station",
+   "desc": "The ropeway links the foot of the mountain with Engyo-ji temple on Mt. Shosha: 781 m long, rising 211 m, about 4 minutes. Next to the summit station is the observation deck Mio Rosso Shosha, completed in March 2022, with views over Himeji city and the Seto Inland Sea as far as the Akashi Kaikyo Bridge. From the ropeway you see Awaji Island, the Akashi Kaikyo Bridge, the Ieshima Islands, Shodoshima and more of the Inland Sea, and on New Year's morning you can watch the first sunrise from the deck. Engyo-ji's Maniden hall is about 15 to 20 min on foot from the summit station.",
+   "floor": "The Mio Rosso Shosha deck next to the summit station; Mt. Shosha is 371 m high",
+   "hours": "8:30–17:00",
+   "last": "Last ride up 16:45",
+   "closed": "Open all year; suspended for major renovation from Feb 5 to Oct 28, 2027",
+   "price_detail": "Ropeway: adults ¥1,200 return, ¥700 one way; children ¥600 return, ¥350 one way. Entering Engyo-ji costs an extra donation: ¥800 for junior high and older, ¥500 for elementary students; the minibus from the summit to below Maniden is a special ¥500 donation (return)",
+   "book": "No booking needed",
+   "station": "From stop 10 at the Shinki bus terminal at JR/Sanyo Himeji Station, take route 10 for Shoshazan Ropeway (書写山ロープウェイ), about 29 min (¥310) to the last stop, then about 4 min by ropeway to the summit station. The same bus also stops at Himejijo Otemon-mae (about 26 min)"
+  },
+  "khwakayamajo": {
+   "_of": "b7134b88",
+   "_zh": {
+    "name": "和歌山城 天守閣",
+    "short": "和歌山城",
+    "area": "和歌山城公園",
+    "near": "JR 和歌山站搭巴士約 10 分到「和歌山城前」",
+    "desc": "紀州德川家的居城，出過 8 代將軍吉宗與 14 代將軍家茂，白色的三層大天守是 1958 年重建的。從天守閣可以 360 度看和歌山市區、周圍的山，一直到紀伊水道。城內還有免費的西之丸庭園（紅葉溪庭園）和和歌山城公園動物園。",
+    "floor": "天守閣最上層（官網沒寫高度）",
+    "hours": "9:00～17:30（最後入場 17:00）",
+    "last": "17:00",
+    "closed": "12/29～12/31 休；2026/12/9 館內大掃除臨時休館（動物園、紅松庵照常）",
+    "price_detail": "大人 410 円、小孩（國中小學生）200 円；每週六小孩免費。30 人以上團體打折",
+    "book": "不用預約",
+    "station": "JR 和歌山站中央口搭和歌山巴士（0 系統、25 系統等往和歌山城方向）約 10 分到「和歌山城前」；南海和歌山市站走約 15 分，或搭和歌山巴士約 5 分到「市役所前」。從一之橋走到天守閣約 15 分，有表坂、裏坂、新裏坂三條坡道"
+   },
+   "name": "Wakayama Castle keep (和歌山城 天守閣)",
+   "short": "Wakayama Castle",
+   "area": "Wakayama Castle Park",
+   "near": "About 10 min by bus from JR Wakayama Station to Wakayamajo-mae",
+   "desc": "The seat of the Kishu Tokugawa family, which produced the 8th shogun Yoshimune and the 14th shogun Iemochi; the white three-story main keep was rebuilt in 1958. From the keep you get a 360-degree view of Wakayama city, the surrounding mountains and the Kii Channel. The grounds also have the free Nishinomaru Garden (Momijidani Garden) and the Wakayama Castle Park zoo.",
+   "floor": "Top floor of the keep (height not stated)",
+   "hours": "9:00–17:30",
+   "last": "17:00",
+   "closed": "Closed Dec 29 to Dec 31; closed on Dec 9, 2026 for cleaning (the zoo and the Koshoan tea house stay open)",
+   "price_detail": "Adults ¥410, children (elementary and junior high) ¥200; children free on Saturdays. Group discounts for 30 or more",
+   "book": "No booking needed",
+   "station": "From the JR Wakayama Station central exit, Wakayama Bus (routes 0, 25 and others towards the castle) about 10 min to Wakayamajo-mae (和歌山城前); from Nankai Wakayamashi Station, about 15 min on foot or about 5 min by Wakayama Bus to Shiyakusho-mae. From Ichinohashi bridge it's about 15 min on foot up to the keep, on one of three slopes (Omotezaka, Urazaka and Shin-Urazaka)"
+  },
+  "osakastation": {
+   "_of": "05189df3",
+   "_zh": {
+    "name": "大阪站 時空廣場與天空農園",
+    "short": "大阪站 時空廣場",
+    "area": "梅田",
+    "near": "JR 大阪站直通",
+    "desc": "5 樓的時空廣場在月台正上方，官網寫可以看列車進出和整個車站大屋頂。14 樓還有天空農園。",
+    "hours": "時空廣場（5 樓）8:00～23:30；天空農園（14 樓）7:00～18:00",
+    "station": "JR 大阪站直通；天空農園在北門大樓 14 樓，要從 11 樓走樓梯上去",
+    "cond": "官網沒寫收費，也沒寫免費；是車站大樓的開放廣場",
+    "nearby": [
+     "梅田藍天大廈 空中庭園"
+    ]
+   },
+   "name": "Osaka Station: Toki no Hiroba plaza and Tenku no Noen farm (時空の広場, 天空の農園)",
+   "short": "Osaka Station Toki no Hiroba",
+   "area": "Umeda",
+   "near": "Directly connected to JR Osaka Station",
+   "desc": "The 5th-floor Toki no Hiroba plaza sits right above the platforms; the official site says you can watch trains coming and going and see the whole of the station's big roof. There's also the Tenku no Noen farm on the 14th floor.",
+   "hours": "Toki no Hiroba (5th floor) 8:00–23:30; Tenku no Noen (14th floor) 7:00–18:00",
+   "station": "Directly connected to JR Osaka Station; Tenku no Noen is on the 14th floor of the North Gate Building, up the stairs from the 11th floor",
+   "cond": "The official site says neither that it charges nor that it's free; it's an open plaza in the station building",
+   "nearby": {
+    "梅田藍天大廈 空中庭園": [
+     "Umeda Sky Building Kuchu Teien Observatory",
+     "7 min walk from JR Osaka Station"
+    ]
+   }
+  },
+  "nambaparks": {
+   "_of": "224f94b6",
+   "_zh": {
+    "name": "難波公園 PARKS GARDEN",
+    "short": "難波公園屋頂花園",
+    "area": "難波",
+    "near": "南海難波站直通",
+    "desc": "難波公園商場一層層往上的屋頂花園，官網寫入場免費，開到半夜 12 點。",
+    "hours": "10:00～24:00",
+    "station": "南海難波站中央口、南口直通；地鐵御堂筋線難波站走 3 分",
+    "cond": "免費（官網寫入場無料，休館日跟著難波公園）",
+    "nearby": [
+     "難波豪華花月劇場（NGK）"
+    ]
+   },
+   "name": "Namba Parks: Parks Garden (なんばパークス パークスガーデン)",
+   "short": "Namba Parks rooftop garden",
+   "area": "Namba",
+   "near": "Directly connected to Nankai Namba Station",
+   "desc": "Terraced rooftop gardens climbing up the Namba Parks mall; the official site says entry is free and it's open until midnight.",
+   "hours": "10:00–24:00",
+   "station": "Directly connected to the central and south exits of Nankai Namba Station; 3 min walk from Namba Station on the Midosuji subway line",
+   "cond": "Free (the official site says entry is free; closed when Namba Parks is closed)",
+   "nearby": {
+    "難波豪華花月劇場（NGK）": [
+     "Namba Grand Kagetsu (NGK)",
+     "10 min walk to Namba Parks"
+    ]
+   }
+  },
+  "kyotostation": {
+   "_of": "73906a85",
+   "_zh": {
+    "name": "京都車站大樓 大階梯與空中徑路",
+    "short": "京都車站大樓",
+    "area": "京都站",
+    "near": "JR 京都站就在大樓裡",
+    "desc": "171 階的大階梯往上爬到頂。最高處的大空廣場（59.8 公尺）從 2026/11/27 起封閉到 2031 年冬季前後；10 樓的空中徑路可以看京都北邊街景，4 樓烏丸小路廣場是官網說看京都塔的好位置。",
+    "hours": "大階梯 6:00～23:00；10 樓空中徑路 10:00～22:00；7 樓東廣場 10:00～23:00",
+    "station": "JR 京都站中央口所在的車站大樓",
+    "cond": "官網沒寫收費，也沒寫免費；是車站大樓的公共空間",
+    "nearby": [
+     "京都塔",
+     "美術館「えき」KYOTO"
+    ]
+   },
+   "name": "Kyoto Station Building: Grand Staircase and Skyway (京都駅ビル 大階段, 空中径路)",
+   "short": "Kyoto Station Building",
+   "area": "Kyoto Station",
+   "near": "Inside the JR Kyoto Station building",
+   "desc": "Climb the 171 steps of the Grand Staircase to the top. The highest point, the Sky Plaza (59.8 m), is closed from Nov 27, 2026 until around winter 2031. The 10th-floor Skyway looks over northern Kyoto, and the official site says the 4th-floor Karasuma Koji plaza is a good spot to see Kyoto Tower.",
+   "hours": "Grand Staircase 6:00–23:00; 10th-floor Skyway 10:00–22:00; 7th-floor East Plaza 10:00–23:00",
+   "station": "The station building with the JR Kyoto Station central exit",
+   "cond": "The official site says neither that it charges nor that it's free; it's a public space in the station building",
+   "nearby": {
+    "京都塔": [
+     "Kyoto Tower",
+     "The official site says the 4th-floor Karasuma Koji plaza is one of the good spots to see Kyoto Tower"
+    ],
+    "美術館「えき」KYOTO": [
+     "Museum Eki Kyoto",
+     "In the station building, next to the 7th floor of JR Kyoto Isetan"
+    ]
+   }
+  },
+  "kobecity": {
+   "_of": "054a3795",
+   "_zh": {
+    "name": "神戶市役所 1 號館 24 樓展望大廳",
+    "short": "神戶市役所 24F",
+    "area": "三宮",
+    "near": "三宮・花時計前站走約 3 分",
+    "desc": "神戶市政府大樓 24 樓開放給一般人的展望大廳，晚上開到 22:00。",
+    "hours": "平日 9:00～22:00，週末假日 10:00～22:00",
+    "closed": "12/29～1/3 與設備點檢日休；2026/12/20 全館停電不開放",
+    "station": "地鐵海岸線三宮・花時計前站往南走約 3 分；JR 三之宮站、阪急與阪神神戶三宮站往南走約 6 分",
+    "cond": "市政府對市民開放的樓層，官網沒寫「免費」兩個字",
+    "nearby": [
+     "東遊園地"
+    ]
+   },
+   "name": "Kobe City Hall Building 1, 24th-floor observation lobby (神戸市役所 1号館)",
+   "short": "Kobe City Hall 24F",
+   "area": "Sannomiya",
+   "near": "About 3 min walk from Sannomiya-Hanadokeimae Station",
+   "desc": "The observation lobby on the 24th floor of the Kobe city government building is open to the public, until 22:00 in the evening.",
+   "hours": "Weekdays 9:00–22:00, weekends and holidays 10:00–22:00",
+   "closed": "Closed Dec 29 to Jan 3 and on equipment inspection days; not open on Dec 20, 2026 because of a building-wide power cut",
+   "station": "About 3 min walk south from Sannomiya-Hanadokeimae Station (Kaigan subway line); about 6 min walk south from JR Sannomiya Station or Hankyu and Hanshin Kobe-Sannomiya stations",
+   "cond": "A floor the city opens to the public; the official site doesn't actually say 'free'",
+   "nearby": {
+    "東遊園地": [
+     "Higashi Yuenchi park",
+     "Just across the road on the south side of City Hall Building 1"
+    ]
+   }
+  },
+  "sakai": {
+   "_of": "095c2082",
+   "_zh": {
+    "name": "堺市役所 21 樓展望大廳",
+    "short": "堺市役所 21F",
+    "area": "堺",
+    "near": "南海堺東站約 260 公尺（官網沒寫分鐘）",
+    "desc": "地上 80 公尺、360 度的展望大廳，官網寫看得到仁德天皇陵古墳，遠到六甲山、HARUKAS 和生駒山、金剛山。",
+    "hours": "9:00～21:00",
+    "closed": "沒有休館日，市役所全館停電日除外",
+    "station": "南海高野線堺東站約 260 公尺",
+    "cond": "免費（官網寫費用無料）"
+   },
+   "name": "Sakai City Hall 21st-floor observation lobby (堺市役所 21階展望ロビー)",
+   "short": "Sakai City Hall 21F",
+   "area": "Sakai",
+   "near": "About 260 m from Nankai Sakaihigashi Station (minutes not stated)",
+   "desc": "A 360-degree observation lobby 80 m up; the official site says you can see the tomb of Emperor Nintoku and as far as Mt. Rokko, HARUKAS, Mt. Ikoma and Mt. Kongo.",
+   "hours": "9:00–21:00",
+   "closed": "No closing days, except days when the whole city hall has a power cut",
+   "station": "About 260 m from Sakaihigashi Station on the Nankai Koya Line",
+   "cond": "Free (the official site says there's no charge)"
+  },
+  "maya": {
+   "_of": "13e29321",
+   "_zh": {
+    "name": "摩耶山 掬星台",
+    "short": "摩耶山 掬星台",
+    "area": "摩耶山",
+    "near": "三宮搭市巴士 18 號約 10 分，再轉纜車",
+    "desc": "標高約 700 公尺的山頂廣場，官網寫可以從神戶看到遠方的紀伊半島。看夜景要注意纜車末班，官網提醒錯過末班只能叫計程車或走山路下山，晚上很危險。",
+    "hours": "跟著纜車：週一、三、四到 17:30，週五到週日與假日到 19:50（冬季時刻，到 3/19）",
+    "closed": "週二纜車公休（週二是假日就隔天休）；2027/1/12～3/19 纜車全線停駛檢修",
+    "station": "三宮搭神戶市巴士 18 號約 10 分到「摩耶ケーブル下」，摩耶纜車約 5 分＋空中纜車約 5 分到星の駅",
+    "cond": "官網沒寫掬星台要不要錢；上山的纜車要買票，來回大人 1,560 円",
+    "nearby": [
+     "摩耶山天上寺",
+     "摩耶山頂",
+     "摩耶 View Terrace 702"
+    ]
+   },
+   "name": "Mt. Maya Kikuseidai (摩耶山 掬星台)",
+   "short": "Mt. Maya Kikuseidai",
+   "area": "Mt. Maya",
+   "near": "City bus 18 from Sannomiya, about 10 min, then the cable car",
+   "desc": "A summit plaza about 700 m up; the official site says that from Kobe you can see as far as the Kii Peninsula. If you go for the night view, watch the last cable car: the official site warns that if you miss it you can only call a taxi or walk down the mountain, which is dangerous at night.",
+   "hours": "Follows the cable car: until 17:30 on Mondays, Wednesdays and Thursdays, until 19:50 on Fridays to Sundays and holidays (winter timetable, until Mar 19)",
+   "closed": "The cable car is closed on Tuesdays (the next day if Tuesday is a holiday); the whole line is suspended for maintenance from Jan 12 to Mar 19, 2027",
+   "station": "From Sannomiya, Kobe City Bus 18 to Maya Cable-shita (摩耶ケーブル下), about 10 min; then the Maya Cable Car (about 5 min) and the Maya Ropeway (about 5 min) to Hoshi-no-eki",
+   "cond": "The official site doesn't say whether Kikuseidai itself costs anything; the cable car up needs a ticket, ¥1,560 return for adults",
+   "nearby": {
+    "摩耶山天上寺": [
+     "Mt. Maya Tenjo-ji",
+     "5 min walk from Kikuseidai"
+    ],
+    "摩耶山頂": [
+     "Mt. Maya summit",
+     "5 min walk from Kikuseidai"
+    ],
+    "摩耶 View Terrace 702": [
+     "Maya View Terrace 702",
+     "Café and outdoor-gear space along the cable car line"
+    ]
+   }
+  },
+  "venus": {
+   "_of": "23663165",
+   "_zh": {
+    "name": "維納斯橋（Venus Bridge）",
+    "short": "維納斯橋",
+    "area": "諏訪山",
+    "near": "縣廳前站走約 30 分",
+    "desc": "諏訪山上的步道橋，神戶觀光局列為看夜景的地方，全天都能去。",
+    "hours": "全天可以去",
+    "station": "地鐵西神山手線縣廳前站走約 30 分；或三宮搭市巴士 7 號到「諏訪山公園下」再走約 20 分",
+    "cond": "免費（神戶觀光局寫入場無料）",
+    "nearby": [
+     "金星台"
+    ]
+   },
+   "name": "Venus Bridge (ビーナスブリッジ)",
+   "short": "Venus Bridge",
+   "area": "Mt. Suwa",
+   "near": "About 30 min walk from Kenchomae Station",
+   "desc": "A footbridge on Mt. Suwa that the Kobe tourism bureau lists as a night-view spot; you can go at any time of day.",
+   "hours": "Open all day",
+   "station": "About 30 min walk from Kenchomae Station (Seishin-Yamate subway line); or city bus 7 from Sannomiya to Suwayama Koen-shita, then about 20 min on foot",
+   "cond": "Free (the Kobe tourism bureau says entry is free)",
+   "nearby": {
+    "金星台": [
+     "Kinseidai",
+     "One end of Venus Bridge joins Kinseidai"
+    ]
+   }
+  },
+  "tenrandai": {
+   "_of": "cb758bb4",
+   "_zh": {
+    "name": "六甲山 天覽台",
+    "short": "六甲山 天覽台",
+    "area": "六甲山",
+    "near": "六甲纜車山上站下車就到",
+    "desc": "六甲纜車山頂站旁的展望台，標高 737 公尺，官網寫可以看大阪平原到和歌山方向。",
+    "hours": "官網兩頁寫法不同（展望台頁 10:00～20:45，營運總表 7:10～21:00）",
+    "station": "六甲纜車山上站下車就到（纜車單程 800 円、來回 1,550 円）",
+    "cond": "要不要錢官網沒寫明；六甲山藝術祭期間收費（2026 年到 11/29，大人 500 円、小孩 200 円）",
+    "nearby": [
+     "六甲山運動公園 GREENIA",
+     "ROKKO 森之音博物館"
+    ]
+   },
+   "name": "Mt. Rokko Tenrandai (六甲山 天覧台)",
+   "short": "Rokko Tenrandai",
+   "area": "Mt. Rokko",
+   "near": "Right by the summit station of the Rokko Cable Car",
+   "desc": "The observation deck next to the Rokko Cable Car's summit station, 737 m up; the official site says you can see from the Osaka Plain towards Wakayama.",
+   "hours": "The official site gives different times on two pages (10:00–20:45 on the observation deck page, 7:10–21:00 in the operating overview)",
+   "station": "Right by the summit station of the Rokko Cable Car (cable car ¥800 one way, ¥1,550 return)",
+   "cond": "The official site doesn't make clear whether there's a charge; there is one during the Rokko-san art festival (in 2026 until Nov 29: adults ¥500, children ¥200)",
+   "nearby": {
+    "六甲山運動公園 GREENIA": [
+     "Rokkosan Athletic Park GREENIA",
+     "8 min on the Rokko Sanjo bus"
+    ],
+    "ROKKO 森之音博物館": [
+     "Rokko Mori no Ne Museum",
+     "8 min on the Rokko Sanjo bus"
+    ]
+   }
+  },
+  "higashiosaka": {
+   "_of": "09fea799",
+   "_zh": {
+    "name": "東大阪市役所 22 樓展望大廳（22階展望ロビー）",
+    "short": "東大阪市役所 22 樓",
+    "area": "荒本",
+    "near": "近鐵荒本站走約 5 分",
+    "desc": "登錄日本夜景遺產的展望大廳，地上約 100 公尺，可以一覽大阪夜景；同層有展望餐廳 Sky Lounge 22，時間與價格要打電話問。",
+    "hours": "9:00～23:00",
+    "closed": "12/29～1/3 不開",
+    "station": "近鐵けいはんな線荒本站 1 號出口往西走約 5 分；平日 19:00 以後與週六日、假日要搭廳舍東北側的 8 號電梯",
+    "cond": "免費。為了附近住戶的隱私，拍照只能從南側展望大廳拍東大阪 JCT 方向"
+   },
+   "name": "Higashiosaka City Hall 22nd-floor observation lobby (東大阪市役所 22階展望ロビー)",
+   "short": "Higashiosaka City Hall 22F",
+   "area": "Aramoto",
+   "near": "About 5 min walk from Kintetsu Aramoto Station",
+   "desc": "An observation lobby listed as a Japan Night View Heritage site, about 100 m up, looking over Osaka at night. On the same floor is the Sky Lounge 22 restaurant; you have to phone to ask about its hours and prices.",
+   "hours": "9:00–23:00",
+   "closed": "Not open Dec 29 to Jan 3",
+   "station": "About 5 min walk west from exit 1 of Aramoto Station (Kintetsu Keihanna Line); after 19:00 on weekdays and on weekends and holidays, use lift 8 on the northeast side of the building",
+   "cond": "Free. To protect the privacy of nearby residents, you may only take photos from the south lobby, towards the Higashiosaka junction"
+  },
+  "kixskyview": {
+   "_of": "9a41ceb1",
+   "_zh": {
+    "name": "關西機場展望大廳 Sky View 5 樓 Sky Deck",
+    "short": "關西機場 Sky View",
+    "area": "關西機場",
+    "near": "第 1 航廈前搭免費巴士約 6 分",
+    "desc": "5 樓 Sky Deck 可以 360 度眺望，跑道就在眼下，起降的飛機像從頭上掠過。",
+    "hours": "10:00～17:00",
+    "closed": "全年無休；營業日與時間可能依狀況變更",
+    "station": "第 1 航廈前 1 號巴士站搭往展望大廳的免費巴士約 6 分（第 1 航廈發車 8:00～18:30，回程末班 18:40）；不能走路過去",
+    "cond": "免費入場"
+   },
+   "name": "Kansai Airport Sky View, 5th-floor Sky Deck (関空展望ホール スカイビュー)",
+   "short": "Kansai Airport Sky View",
+   "area": "Kansai Airport",
+   "near": "About 6 min by free bus from Terminal 1",
+   "desc": "The 5th-floor Sky Deck gives a 360-degree view with the runway right below; planes taking off and landing seem to pass right over your head.",
+   "hours": "10:00–17:00",
+   "closed": "Open all year; opening days and hours may change",
+   "station": "Free bus to the observation hall from bus stop 1 in front of Terminal 1, about 6 min (buses from Terminal 1 run 8:00–18:30, last bus back 18:40); you can't walk there",
+   "cond": "Free entry"
+  },
+  "itami": {
+   "_of": "91d889dc",
+   "_zh": {
+    "name": "大阪國際機場（伊丹）屋頂展望甲板 La Roof",
+    "short": "伊丹機場 La Roof",
+    "area": "伊丹機場",
+    "near": "大阪國際機場航廈 4 樓屋頂",
+    "desc": "全長 400 公尺的屋頂甲板，飛機起降就在眼前；晚上甲板點燈，看燈光滿滿的跑道。噴水池停到 2027 年 4 月下旬前後。",
+    "hours": "6:00～21:30（最後入場 21:00）",
+    "closed": "全年無休",
+    "station": "在大阪國際機場航廈 4 樓屋頂（到機場的交通看機場官網）",
+    "cond": "免費入場"
+   },
+   "name": "Osaka International (Itami) Airport rooftop deck La Roof (大阪国際空港 ラ・ルーフ)",
+   "short": "Itami Airport La Roof",
+   "area": "Itami Airport",
+   "near": "4th-floor rooftop of the Osaka International Airport terminal",
+   "desc": "A 400 m rooftop deck with planes taking off and landing right in front of you; at night the deck is lit and you look out over the runway full of lights. The fountain is off until around late April 2027.",
+   "hours": "6:00–21:30 (last entry 21:00)",
+   "closed": "Open all year",
+   "station": "On the 4th-floor roof of the Osaka International Airport terminal (see the airport's site for getting to the airport)",
+   "cond": "Free entry"
+  },
+  "kobeairport": {
+   "_of": "d150ad42",
+   "_zh": {
+    "name": "神戶機場展望甲板",
+    "short": "神戶機場展望台",
+    "area": "神戶機場",
+    "near": "Port Liner 神戶機場站",
+    "desc": "朝北看得到神戶市區，朝南是近距離起降的飛機。",
+    "hours": "屋頂 6:30～22:00；3 樓 Sky Court（室內）6:00～24:00",
+    "closed": "官網沒寫休日",
+    "station": "在第 1、第 2 航廈屋頂；Port Liner 神戶機場站",
+    "cond": "收費與休日官網沒寫"
+   },
+   "name": "Kobe Airport observation deck (神戸空港 展望デッキ)",
+   "short": "Kobe Airport deck",
+   "area": "Kobe Airport",
+   "near": "Kobe Airport Station (Port Liner)",
+   "desc": "Facing north you see Kobe city; facing south, planes taking off and landing close by.",
+   "hours": "Rooftop 6:30–22:00; 3rd-floor Sky Court (indoors) 6:00–24:00",
+   "closed": "Closing days not stated",
+   "station": "On the roof of Terminals 1 and 2; Kobe Airport Station on the Port Liner",
+   "cond": "The official site gives neither prices nor closing days"
+  },
+  "rokkogt": {
+   "_of": "a5d3823b",
+   "_zh": {
+    "name": "六甲花園露台（六甲ガーデンテラス）",
+    "short": "六甲花園露台",
+    "area": "六甲山",
+    "near": "六甲山上巴士「六甲ガーデンテラス」下車就到",
+    "desc": "有見晴之塔（塔高 11 公尺）、見晴露台、見晴甲板，看得到六甲山脈、瀨戶內海與市區，甲板主要朝大阪方向。",
+    "hours": "春～秋 9:30～21:00；冬季 9:30～18:00（冬季從哪天開始官網沒寫）",
+    "closed": "全年無休，各店有自己的定休日；冬季沒有點燈",
+    "station": "六甲山上巴士「六甲ガーデンテラス」下車就到",
+    "cond": "免費入場；各店另計，園區裡的六甲枝垂れ另收費"
+   },
+   "name": "Rokko Garden Terrace (六甲ガーデンテラス)",
+   "short": "Rokko Garden Terrace",
+   "area": "Mt. Rokko",
+   "near": "Right by the Rokko Garden Terrace stop of the Rokko Sanjo bus",
+   "desc": "Has the Miharashi Tower (11 m tall), the Miharashi Terrace and the Miharashi Deck, with views of the Rokko range, the Seto Inland Sea and the city; the deck mainly faces Osaka.",
+   "hours": "Spring to autumn 9:30–21:00; winter 9:30–18:00 (the official site doesn't say when winter hours start)",
+   "closed": "Open all year; each shop has its own closing days; no illuminations in winter",
+   "station": "Right by the Rokko Garden Terrace stop (六甲ガーデンテラス) of the Rokko Sanjo bus",
+   "cond": "Free entry; shops charge separately, and Rokko Shidare in the same area has its own fee"
+  },
+  "naraparkbt": {
+   "_of": "997c0ce3",
+   "_zh": {
+    "name": "奈良公園巴士總站 屋頂庭園",
+    "short": "奈良公園巴士總站屋頂",
+    "area": "奈良公園",
+    "near": "近鐵奈良站走約 10 分",
+    "desc": "從 3 樓屋頂可以一覽春日山原始林到東大寺、興福寺，是奈良公園數一數二的看景點。",
+    "hours": "7:30～20:00（設施的開館時間，屋頂沒有另外寫）",
+    "closed": "官網沒寫休日",
+    "station": "近鐵奈良站走約 10 分，在奈良縣廳東邊",
+    "cond": "免費"
+   },
+   "name": "Nara Park Bus Terminal rooftop garden (奈良公園バスターミナル)",
+   "short": "Nara Park Bus Terminal rooftop",
+   "area": "Nara Park",
+   "near": "About 10 min walk from Kintetsu Nara Station",
+   "desc": "From the 3rd-floor roof you look over everything from the Kasugayama Primeval Forest to Todai-ji and Kofuku-ji; it's one of the best viewpoints in Nara Park.",
+   "hours": "7:30–20:00 (the building's opening hours; nothing separate for the roof)",
+   "closed": "Closing days not stated",
+   "station": "About 10 min walk from Kintetsu Nara Station, east of the Nara Prefectural Office",
+   "cond": "Free"
+  },
+  "khegret": {
+   "_of": "984064f1",
+   "_zh": {
+    "name": "イーグレひめじ 5 樓屋頂展望台（イーグレひめじ 屋上展望台）",
+    "short": "イーグレひめじ屋頂",
+    "area": "姬路城",
+    "near": "姬路城旁，官網沒寫從車站走幾分",
+    "desc": "姬路城旁的公共設施（國際交流中心、市民藝廊等），5 樓屋頂是展望台，可以看整座姬路城一直到西之丸，櫻花季特別漂亮。",
+    "floor": "5 樓屋頂",
+    "hours": "官網沒寫屋頂的開放時間",
+    "closed": "官網沒寫休日",
+    "station": "地址是姫路市本町68番290，在姬路城旁；官網沒寫從車站怎麼走、走幾分",
+    "cond": "屋頂一般開放，官網沒寫要不要錢"
+   },
+   "name": "Egret Himeji 5th-floor rooftop deck (イーグレひめじ 屋上展望台)",
+   "short": "Egret Himeji rooftop",
+   "area": "Himeji Castle",
+   "near": "Next to Himeji Castle; walking time from the station not stated",
+   "desc": "A public building next to Himeji Castle (international exchange center, citizens' gallery and more). The 5th-floor roof is an observation deck with a view of the whole castle as far as Nishi-no-maru; it's especially pretty in cherry blossom season.",
+   "floor": "5th-floor roof",
+   "hours": "Rooftop hours not stated",
+   "closed": "Closing days not stated",
+   "station": "The address is 68-290 Honmachi, Himeji, next to Himeji Castle; the official site doesn't say how to walk there from the station or how long it takes",
+   "cond": "The roof is open to the public; the official site doesn't say whether there's a charge"
+  },
+  "khsandanbeki": {
+   "_of": "28aee2fa",
+   "_zh": {
+    "name": "三段壁 展望台",
+    "short": "三段壁",
+    "area": "三段壁",
+    "near": "JR 白濱站搭巴士約 20 分，「三段壁」站走約 5 分",
+    "desc": "千疊敷南邊高約 50 公尺、南北綿延約 2 公里的斷崖，展望台看出去是太平洋，黑潮打在岩壁上的景象很有魄力。展望台周邊是「戀人聖地」，有可以掛鎖的心形紀念碑和粉紅色郵筒。",
+    "floor": "斷崖上方（斷崖高約 50 公尺）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫休日",
+    "station": "JR 紀勢本線白濱站搭巴士約 20 分到「三段壁」，走約 5 分；從千疊敷走約 15 分",
+    "cond": "地上的三段壁展望台免費；地下的三段壁洞窟要另外買票（大人 1,500 円，8:00～17:00），洞窟不算觀景台"
+   },
+   "name": "Sandanbeki observation point (三段壁展望台)",
+   "short": "Sandanbeki",
+   "area": "Sandanbeki",
+   "near": "About 20 min by bus from JR Shirahama Station, then about 5 min walk from the Sandanbeki stop",
+   "desc": "Cliffs about 50 m high stretching about 2 km from north to south, south of Senjojiki. The observation point looks out over the Pacific, and the Kuroshio current crashing against the rock is impressive. The area around it is a 'lovers' sanctuary', with a heart-shaped monument where you can hang a padlock and a pink postbox.",
+   "floor": "Top of the cliffs (about 50 m high)",
+   "hours": "Hours not stated",
+   "closed": "Closing days not stated",
+   "station": "About 20 min by bus from Shirahama Station (JR Kisei Line) to Sandanbeki (三段壁), then about 5 min on foot; about 15 min on foot from Senjojiki",
+   "cond": "The observation point above ground is free; the Sandanbeki cave underground needs a separate ticket (adults ¥1,500, 8:00–17:00) and doesn't count as an observation deck"
+  },
+  "khsenjojiki": {
+   "_of": "3436c43f",
+   "_zh": {
+    "name": "千疊敷（千畳敷）",
+    "short": "千疊敷",
+    "area": "千疊敷",
+    "near": "JR 白濱站搭巴士約 25 分，「千畳口」站走約 5 分",
+    "desc": "大約 1800 萬到 1500 萬年前堆積的砂岩被海浪侵蝕成的大片白色岩盤，像能鋪上千張榻榻米而得名，面向太平洋，是看水平線夕陽的有名地點。不是蓋起來的展望台，是直接站在海邊岩盤上看。",
+    "floor": "海邊的岩盤（不是建物）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫休日",
+    "station": "JR 紀勢本線白濱站搭巴士約 25 分到「千畳口」，走約 5 分；走到三段壁約 15 分",
+    "cond": "免費；千疊敷停車場 70 台免費"
+   },
+   "name": "Senjojiki (千畳敷)",
+   "short": "Senjojiki",
+   "area": "Senjojiki",
+   "near": "About 25 min by bus from JR Shirahama Station, then about 5 min walk from the Senjoguchi stop",
+   "desc": "A wide shelf of white sandstone laid down roughly 18 to 15 million years ago and worn away by the waves; the name comes from it looking big enough to lay a thousand tatami mats. It faces the Pacific and is a well-known spot to watch the sun set over the horizon. It isn't a built observation deck; you stand right on the rock by the sea.",
+   "floor": "Rock shelf by the sea (not a building)",
+   "hours": "Hours not stated",
+   "closed": "Closing days not stated",
+   "station": "About 25 min by bus from Shirahama Station (JR Kisei Line) to Senjoguchi (千畳口), then about 5 min on foot; about 15 min on foot to Sandanbeki",
+   "cond": "Free; the Senjojiki car park (70 spaces) is free"
+  },
+  "kuu": {
+   "_of": "58614136",
+   "_zh": {
+    "name": "京都塔展望室 3 樓 Sky Lounge 空-KUU-",
+    "short": "京都塔 Sky Lounge KUU",
+    "area": "京都站前",
+    "near": "JR 京都站中央口走 2 分",
+    "desc": "京都塔展望室 3 樓的酒吧，邊喝東西邊看京都夜景；在這裡消費就能免費搭展望室電梯。",
+    "floor": "京都塔展望室 3 樓",
+    "hours": "平日 17:00～23:00；週六日與假日 14:00～23:00（最後點餐 22:30）",
+    "closed": "官網沒寫休日",
+    "station": "JR 京都站中央口走 2 分，地下街 Porta 直通",
+    "cond": "在 Sky Lounge 消費的客人可以免費搭展望室電梯上去，不用另買展望室門票；低消官網沒寫"
+   },
+   "name": "Sky Lounge KUU, 3rd floor of the Kyoto Tower observation deck (京都タワー スカイラウンジ空)",
+   "short": "Kyoto Tower Sky Lounge KUU",
+   "area": "Kyoto Station",
+   "near": "2 min walk from the JR Kyoto Station central exit",
+   "desc": "A bar on the 3rd floor of the Kyoto Tower observation deck where you can have a drink and look at Kyoto at night; ordering here gets you a free ride in the observation deck lift.",
+   "floor": "3rd floor of the Kyoto Tower observation deck",
+   "hours": "Weekdays 17:00–23:00; weekends and holidays 14:00–23:00 (last order 22:30)",
+   "closed": "Closing days not stated",
+   "station": "2 min walk from the JR Kyoto Station central exit; connected to the Porta underground mall",
+   "cond": "Sky Lounge customers can ride the observation deck lift up for free, without buying an observation deck ticket; the official site doesn't give a minimum spend"
+  },
+  "conrad": {
+   "_of": "87eb911a",
+   "_zh": {
+    "name": "康萊德大阪 40 樓 40 Sky Bar & Lounge",
+    "short": "康萊德大阪 40 樓",
+    "area": "中之島",
+    "near": "肥後橋站、渡邊橋站直通",
+    "desc": "中之島 Festival Tower West 最上層的酒吧酒廊，地上 200 公尺，看大阪隨時間變化的景色。",
+    "floor": "40 樓（地上 200 公尺）",
+    "hours": "週日～二 11:00～22:30；週三～六 11:00～24:00",
+    "closed": "官網沒寫休日",
+    "station": "地下鐵四つ橋線肥後橋站 4 號出口、京阪中之島線渡邊橋站 13 號出口直通；淀屋橋站 7 號出口走 6 分",
+    "cond": "不用住宿。現場演奏時段收座位費 1,650 円（週六日與假日 14:30～17:00 點下午茶免收）；下午茶 8,500 円起。同層另有自助餐、日本料理、燒烤餐廳"
+   },
+   "name": "40 Sky Bar & Lounge, 40th floor of Conrad Osaka (コンラッド大阪)",
+   "short": "Conrad Osaka 40F",
+   "area": "Nakanoshima",
+   "near": "Directly connected to Higobashi and Watanabebashi stations",
+   "desc": "The bar and lounge at the top of Nakanoshima Festival Tower West, 200 m up, looking at Osaka as it changes through the day.",
+   "floor": "40th floor (200 m above the ground)",
+   "hours": "Sunday to Tuesday 11:00–22:30; Wednesday to Saturday 11:00–24:00",
+   "closed": "Closing days not stated",
+   "station": "Directly connected to exit 4 of Higobashi Station (Yotsubashi subway line) and exit 13 of Watanabebashi Station (Keihan Nakanoshima Line); 6 min walk from exit 7 of Yodoyabashi Station",
+   "cond": "You don't need to stay at the hotel. During live music there's a ¥1,650 seat charge (waived if you order afternoon tea 14:30–17:00 on weekends and holidays); afternoon tea from ¥8,500. The same floor also has buffet, Japanese and grill restaurants"
+  },
+  "miyako": {
+   "_of": "350edb08",
+   "_zh": {
+    "name": "大阪萬豪都酒店 19 樓 Lounge Plus",
+    "short": "HARUKAS 19 樓萬豪酒廊",
+    "area": "天王寺",
+    "near": "天王寺站、大阪阿部野橋站走得到（官網沒寫分鐘）",
+    "desc": "HARUKAS 裡萬豪都酒店的大廳酒廊，高約 7 公尺的大片玻璃窗外是全景；同層 COOKA 看得到大阪街景，天氣好時看得到大阪灣與淡路島。",
+    "floor": "19 樓（約 100 公尺）",
+    "hours": "10:00～20:00",
+    "closed": "無休",
+    "station": "在阿倍野 HARUKAS 裡，天王寺站、大阪阿部野橋站走得到（官網沒寫分鐘）",
+    "cond": "不用住宿，在 19 樓大廳酒廊點東西；價格這頁沒寫。同層自助餐 COOKA 午餐 6,000 円起，57 樓（約 270 公尺）餐廳 ZK 午餐 6,800 円起"
+   },
+   "name": "Lounge Plus, 19th floor of Osaka Marriott Miyako Hotel (大阪マリオット都ホテル)",
+   "short": "Marriott Miyako 19F lounge",
+   "area": "Tennoji",
+   "near": "Walkable from Tennoji and Osaka-Abenobashi stations (minutes not stated)",
+   "desc": "The lobby lounge of the Marriott Miyako Hotel inside HARUKAS, with a panorama through windows about 7 m high. From COOKA on the same floor you see the Osaka cityscape, and on clear days Osaka Bay and Awaji Island.",
+   "floor": "19th floor (about 100 m)",
+   "hours": "10:00–20:00",
+   "closed": "Open every day",
+   "station": "Inside Abeno Harukas, walkable from Tennoji and Osaka-Abenobashi stations (minutes not stated)",
+   "cond": "You don't need to stay at the hotel; order something in the 19th-floor lobby lounge (this page doesn't give prices). The COOKA buffet on the same floor costs from ¥6,000 at lunch, and the ZK restaurant on the 57th floor (about 270 m) from ¥6,800 at lunch"
+  },
+  "nozomiyama": {
+   "_of": "fad8d5be",
+   "_zh": {
+    "name": "神戶三宮阪急大樓 29 樓 神戸望海山",
+    "short": "三宮阪急大樓 29 樓",
+    "area": "三宮",
+    "near": "阪急神戶三宮站、JR 三ノ宮站直通",
+    "desc": "從飯店最上層看得到神戶的海與山的咖啡餐廳。",
+    "floor": "29 樓（最上層）",
+    "hours": "早餐 7:00～10:30；午餐 11:30～15:00；咖啡 14:00～15:30；晚餐 17:00～23:00",
+    "closed": "沒有定休日，年末年始也營業",
+    "station": "阪急神戶三宮站東改札、JR 三ノ宮站西口直通",
+    "cond": "不用住宿。咖啡 660 円、午餐 3,300 円、下午茶 4,950 円（下午茶的窗邊座位每人加 300 円）"
+   },
+   "name": "Kobe Nozomiyama, 29th floor of the Kobe Sannomiya Hankyu Building (神戸望海山)",
+   "short": "Sannomiya Hankyu Building 29F",
+   "area": "Sannomiya",
+   "near": "Directly connected to Hankyu Kobe-Sannomiya and JR Sannomiya stations",
+   "desc": "A café-restaurant on the hotel's top floor with views of Kobe's sea and mountains.",
+   "floor": "29th floor (top floor)",
+   "hours": "Breakfast 7:00–10:30; lunch 11:30–15:00; café 14:00–15:30; dinner 17:00–23:00",
+   "closed": "No regular closing days; open over New Year",
+   "station": "Directly connected to the east gate of Hankyu Kobe-Sannomiya Station and the west exit of JR Sannomiya Station",
+   "cond": "You don't need to stay at the hotel. Coffee ¥660, lunch ¥3,300, afternoon tea ¥4,950 (window seats for afternoon tea are ¥300 extra per person)"
+  },
+  "adee": {
+   "_of": "af376490",
+   "_zh": {
+    "name": "InterContinental 大阪 20 樓 ADEE Lounge & Bar",
+    "short": "洲際大阪 20 樓",
+    "area": "梅田",
+    "near": "JR 大阪站走 5 分",
+    "desc": "Grand Front 大阪北館裡洲際酒店 20 樓的酒吧，晚上看大阪的夜景。",
+    "floor": "20 樓",
+    "hours": "週一～四 17:00～23:00；週五 17:00～23:30；週六 14:00～23:30；週日與假日 14:00～23:00",
+    "closed": "官網沒寫休日",
+    "station": "JR 大阪站直通，走 5 分（Grand Front 大阪北館）",
+    "cond": "官網沒寫座位費；雞尾酒 2,500～3,500 円，另加服務費 15%；17:00 以後未滿 20 歲不能進。同層另有 Lounge 3-60（9:00～21:00，2 小時制）"
+   },
+   "name": "ADEE Lounge & Bar, 20th floor of InterContinental Osaka",
+   "short": "InterContinental Osaka 20F",
+   "area": "Umeda",
+   "near": "5 min walk from JR Osaka Station",
+   "desc": "The bar on the 20th floor of the InterContinental in Grand Front Osaka North, for Osaka's night view.",
+   "floor": "20th floor",
+   "hours": "Monday to Thursday 17:00–23:00; Friday 17:00–23:30; Saturday 14:00–23:30; Sundays and holidays 14:00–23:00",
+   "closed": "Closing days not stated",
+   "station": "Directly connected to JR Osaka Station, 5 min walk (Grand Front Osaka North building)",
+   "cond": "The official site doesn't mention a seat charge; cocktails ¥2,500–3,500 plus a 15% service charge; under-20s not admitted after 17:00. The same floor also has Lounge 3-60 (9:00–21:00, 2-hour limit)"
+  },
+  "bar36": {
+   "_of": "0f07df3e",
+   "_zh": {
+    "name": "南海瑞士酒店大阪 36 樓 Bar 36",
+    "short": "南海瑞士 36 樓",
+    "area": "難波",
+    "near": "南海難波站正上方",
+    "desc": "難波車站正上方飯店 36 樓的酒吧，看得到大阪市區全景和夕陽，也是難波的夜景點。",
+    "floor": "36 樓（在餐廳 Table 36 裡面）",
+    "hours": "週日～四 15:00～23:30（最後點餐 22:45）；週五、六 15:00～24:30（最後點餐 23:45）",
+    "closed": "官網沒寫休日",
+    "station": "南海電鐵難波站正上方",
+    "cond": "官網沒寫價格、座位費、年齡限制，也沒寫非住客能不能進"
+   },
+   "name": "Bar 36, 36th floor of Swissotel Nankai Osaka (スイスホテル南海大阪)",
+   "short": "Swissotel Nankai 36F",
+   "area": "Namba",
+   "near": "Right above Nankai Namba Station",
+   "desc": "The 36th-floor bar of the hotel right above Namba Station, with a panorama of Osaka and the sunset; it's also a night-view spot in Namba.",
+   "floor": "36th floor (inside the Table 36 restaurant)",
+   "hours": "Sunday to Thursday 15:00–23:30 (last order 22:45); Friday and Saturday 15:00–24:30 (last order 23:45)",
+   "closed": "Closing days not stated",
+   "station": "Right above Nankai Namba Station",
+   "cond": "The official site gives no prices, seat charge or age limit, and doesn't say whether non-guests can go in"
+  },
+  "khwkcity14": {
+   "_of": "4057ba49",
+   "_zh": {
+    "name": "和歌山市役所 14 樓食堂 十四階農園",
+    "short": "和歌山市役所 14 樓食堂",
+    "area": "和歌山城",
+    "near": "南海和歌山市站搭和歌山巴士約 5 分到「市役所前」",
+    "desc": "和歌山市役所 14 樓的自助餐食堂，約 50 道以蔬菜為主的菜色自己挑，90 個座位，窗外就是和歌山城。",
+    "floor": "市役所本廳舍 14 樓",
+    "hours": "10:00～15:00（最後點餐 14:30；午餐自助餐 11:30～13:30，其他時間只有輕食）",
+    "closed": "12/29～1/3 休，其他日子每天營業",
+    "station": "南海和歌山市站搭和歌山巴士約 5 分到「市役所前」；官網沒寫從車站走幾分。食堂沒有專用停車場",
+    "cond": "不用住宿或洽公也能用；午餐是自助餐，大人（國中以上）1,650 円、小學生 1,100 円，平日加 220 円附麵包吧；平日午餐以外的時段只有輕食，飲料吧單點 440 円。週六日與假日從市役所西側入口搭電梯，酒類只在週末假日供應"
+   },
+   "name": "Juyonkai Noen, 14th-floor cafeteria of Wakayama City Hall (十四階農園)",
+   "short": "Wakayama City Hall 14F cafeteria",
+   "area": "Wakayama Castle",
+   "near": "About 5 min by Wakayama Bus from Nankai Wakayamashi Station to Shiyakusho-mae",
+   "desc": "A self-service cafeteria on the 14th floor of Wakayama City Hall: you choose from about 50 mostly vegetable dishes, there are 90 seats, and Wakayama Castle is right outside the window.",
+   "floor": "14th floor of the main city hall building",
+   "hours": "10:00–15:00 (last order 14:30; lunch buffet 11:30–13:30, light meals only at other times)",
+   "closed": "Closed Dec 29 to Jan 3; open every other day",
+   "station": "About 5 min by Wakayama Bus from Nankai Wakayamashi Station to Shiyakusho-mae (市役所前); the official site doesn't give a walking time from the station. No dedicated car park",
+   "cond": "Anyone can use it; you don't need to have business at the city hall. Lunch is a buffet: adults (junior high and older) ¥1,650, elementary students ¥1,100, and on weekdays ¥220 more adds the bread bar; outside weekday lunch there are only light meals, with the drink bar ¥440 on its own. On weekends and holidays take the lift from the west entrance of the city hall; alcohol is only served on weekends and holidays"
+  }
+ },
+ "pages": {
+  "/kansai/observation-decks/": {
+   "_of": "b3225fcb",
+   "title": "Kansai Observation Decks: Hours and Prices for {n} Decks in Osaka, Kyoto, Kobe, Nara, Himeji and Wakayama",
+   "desc": "{n} observation decks in Kansai: opening hours, adult prices, whether to book and the nearest station for the Umeda Sky Building, HARUKAS 300, Tsutenkaku, Osaka Castle, Kyoto Tower, Kobe Port Tower, Mt. Rokko, Himeji Castle and Wakayama Castle, plus free viewpoints such as Namba Parks, Sakai City Hall and Kobe City Hall. Pick a date to see that day's hours.",
+   "h1": "Kansai observation decks: opening hours and prices for all {n}",
+   "suns": [
+    "大阪"
+   ],
+   "jma": [
+    [
+     "270000",
+     "大阪"
+    ],
+    [
+     "260000",
+     "京都"
+    ],
+    [
+     "280000",
+     "兵庫"
+    ]
+   ],
+   "toc": true,
+   "unverified": true,
+   "sources": true,
+   "free_intro": true,
+   "section_city_order": [
+    "大阪",
+    "東大阪",
+    "泉佐野",
+    "豐中",
+    "京都",
+    "神戶",
+    "奈良",
+    "姬路",
+    "和歌山",
+    "白濱"
+   ],
+   "intro": [
+    {
+     "text": "I've put every place in Osaka, Kyoto, Kobe and Nara, plus Himeji, Wakayama and Shirahama, where you can go up for a view into one guide: {n_paid} that need a ticket, {n_free} with no ticket (or where the official site doesn't say it charges) and {n_cafe} where you have to order something to go up. Opening hours, adult prices, whether to book and how far each one is from a station all come from the official sites.",
+     "alt": "I've put every place in Osaka, Kyoto, Kobe and Nara, plus Himeji, Wakayama and Shirahama, where you can go up for a view into one guide: {n_paid} that need a ticket and {n_free} with no ticket (or where the official site doesn't say it charges). Opening hours, adult prices, whether to book and how far each one is from a station all come from the official sites."
+    },
+    "The short version: <mark>if you have the Osaka Amazing Pass</mark>, you can go up the Umeda Sky Building (before 15:00), Tsutenkaku and Osaka Castle Main Tower for free; Kobe Port Tower needs a timed ticket bought in advance; and the Sky Plaza at the top of Kyoto Station Building has been closed since Nov 27 and will stay closed for several years.",
+    "Kyoto Prefecture also has viewpoints on Mt. Hiei and in Arashiyama, Fushimi Inari, Uji, Amanohashidate and Maizuru; they're in {link:/kyoto/observation-decks/|our Kyoto observation decks guide}."
+   ],
+   "picks": [
+    "<b>With the Osaka Amazing Pass</b>: go to Osaka Castle Main Tower and Tsutenkaku by day; the Umeda Sky Building is only free if you enter before 15:00, and after that the pass gets you 10% off.",
+    "<b>For the night view</b>: Kobe Port Tower is open until 23:00 and the Umeda Sky Building until 22:30; for the night view from Mt. Maya or Mt. Rokko, check the last cable car.",
+    "<b>On a budget</b>: in Osaka, the Namba Parks rooftop garden (until 24:00) and the 21st floor of Sakai City Hall; in Kobe, the 24th floor of City Hall and Venus Bridge.",
+    "<b>In Kyoto</b>: Kyoto Tower is right across from the station and open every day of the year; the Grand Staircase in the station building costs nothing, but the Sky Plaza at the top has been closed since Nov 27.",
+    "<b>Watch the day of the week</b>: Sakishima Cosmo Tower is closed on Mondays; the Mt. Maya cable car is closed on Tuesdays."
+   ],
+   "paid_intro": [
+    "Hours and prices below are quoted from each official site."
+   ],
+   "day_notes": [
+    {
+     "md": [
+      "12-30",
+      "01-03"
+     ],
+     "text": "Tsutenkaku charges its New Year price of ¥1,800 this day."
+    },
+    {
+     "dates": [
+      "2026-11-27",
+      "2031-12-31"
+     ],
+     "text": "The Sky Plaza at the top of Kyoto Station Building is closed."
+    }
+   ],
+   "faq": [
+    [
+     "Are there free observation decks in Osaka?",
+     "Yes. The Namba Parks rooftop garden (10:00–24:00) and the 21st floor of Sakai City Hall (9:00–21:00) both say on their official sites that they're free. The Toki no Hiroba plaza on the 5th floor of Osaka Station (8:00–23:30) says neither that it charges nor that it's free; it's an open plaza in the station building."
+    ],
+    {
+     "q": "Which observation decks can you go up free with the Osaka Amazing Pass?",
+     "a": "Umeda Sky Building: {kd_pass:umeda}. Tsutenkaku: {kd_pass:tsutenkaku}. Osaka Castle Main Tower: {kd_pass:castle}. HARUKAS 300: {kd_pass:harukas}. Check the pass's official site for the latest.",
+     "alt": "Check the Osaka Amazing Pass official site for which observation decks it covers."
+    },
+    [
+     "Can you still go up to the Sky Plaza at Kyoto Station Building?",
+     "The official site announced that the Sky Plaza is closed from Nov 27, 2026, expected to stay closed until around winter 2031. The Grand Staircase (6:00–23:00) and the 10th-floor Skyway (10:00–22:00) are open at the hours the official site gives."
+    ],
+    [
+     "Where can you see Kobe's night view for free?",
+     "The 24th-floor observation lobby of Kobe City Hall (weekdays 9:00–22:00, weekends and holidays 10:00–22:00; closed Dec 29 to Jan 3) and Venus Bridge (all day). The official site doesn't say whether Mt. Maya Kikuseidai costs anything, but the cable car up needs a ticket; it's closed on Tuesdays and suspended from Jan 12 to Mar 19, 2027."
+    ],
+    [
+     "Which Kansai observation deck is open latest?",
+     "Kobe Port Tower is open until 23:00 (last entry 22:30), the Umeda Sky Building until 22:30 (last entry 22:00), HARUKAS 300 and Sakishima Cosmo Tower until 22:00, and Tsutenkaku until 21:45."
+    ],
+    [
+     "Do I need to book Tsutenkaku?",
+     "You have to pick an entry time slot, even when you buy at the window on site. Adults pay ¥1,800 from Dec 30 to Jan 3 and ¥1,500 the rest of the time."
+    ]
+   ],
+   "related": [
+    [
+     "/osaka/observation-decks/",
+     "🌆 Osaka observation decks",
+     "Umeda, HARUKAS, Tsutenkaku, Osaka Castle"
+    ],
+    [
+     "/kobe/observation-decks/",
+     "⚓ Kobe observation decks",
+     "Kobe Port Tower, Mt. Rokko, City Hall 24th floor"
+    ],
+    [
+     "/kyoto/observation-decks/",
+     "⛩️ Kyoto observation decks",
+     "Kyoto Tower, Shogunzuka, Amanohashidate"
+    ],
+    [
+     "/osaka/amazing-pass/",
+     "🏯 Osaka Amazing Pass",
+     "Which sights are free, 10% off HARUKAS"
+    ],
+    [
+     "/osaka/abeno-harukas/",
+     "🌇 Abeno Harukas tickets",
+     "Whether to buy ahead, how the pass works"
+    ],
+    [
+     "/tokyo/observation-decks/",
+     "🌃 Tokyo observation decks",
+     "Skytree, Tokyo Tower, SHIBUYA SKY"
+    ],
+    [
+     "/kyushu/observation-decks/",
+     "🗼 Kyushu observation decks",
+     "Fukuoka Tower, Mt. Sarakura, Mt. Inasa, Kumamoto Castle"
+    ]
+   ]
+  },
+  "/osaka/observation-decks/": {
+   "_of": "e1dc6c0f",
+   "_zh": {
+    "lede": "大阪市區加上堺市、東大阪和兩座機場，能上去看景的 15 個地方：梅田空中庭園、HARUKAS 300、通天閣、大阪城天守閣、咲洲宇宙塔要買票，難波公園屋頂花園、堺市役所 21 樓、東大阪市役所 22 樓、伊丹機場與關西機場的展望台官網寫免費，大阪站時空廣場官網沒寫收不收；中之島康萊德 40 樓、HARUKAS 裡萬豪都酒店 19 樓、梅田洲際 20 樓的酒吧、難波南海瑞士 36 樓的酒吧要在店裡消費。",
+    "picks": [
+     "<b>晚上去</b>：梅田空中庭園開到 22:30（最後入場 22:00），HARUKAS 300、咲洲宇宙塔到 22:00，通天閣到 21:45；免費的難波公園屋頂花園開到 24:00。",
+     "<b>不想花錢</b>：難波公園屋頂花園（10:00～24:00）、堺市役所 21 樓（9:00～21:00）、東大阪市役所 22 樓（9:00～23:00，登錄日本夜景遺產），官網都寫免費。",
+     "<b>有大阪周遊卡</b>：梅田空中庭園：免費，但要在 15:00 前入場；15:00 以後出示周遊卡打 9 折；通天閣：免費，當天到現場窗口換入場時段券；大阪城天守閣：免費（同一天還可進豐臣石垣館），12/28～1/1 休；HARUKAS 300：不是免費，出示周遊卡入場費打 9 折（不能和其他折扣併用）（<a href=\"/osaka/amazing-pass/\">周遊卡能用的景點</a>）",
+     "<b>週一要注意</b>：咲洲宇宙塔週一休（週一是假日就隔天休）。",
+     "<b>年末年始</b>：大阪城天守閣 12/28～1/1 休館；通天閣 12/30～1/3 大人漲到 1,800 円。"
+    ],
+    "faq": [
+     [
+      "大阪哪個觀景台開最晚？",
+      "免費的難波公園屋頂花園開到 24:00；付費的梅田空中庭園開到 22:30（最後入場 22:00），HARUKAS 300 和咲洲宇宙塔到 22:00，通天閣到 21:45。"
+     ],
+     [
+      "大阪有免費的觀景台嗎？",
+      "難波公園屋頂花園（10:00～24:00）、堺市役所 21 樓展望大廳（9:00～21:00）、東大阪市役所 22 樓展望大廳（9:00～23:00），官網都寫免費；伊丹機場屋頂 La Roof（6:00～21:30）、關西機場 Sky View（10:00～17:00）也是免費入場。大阪站 5 樓時空廣場官網沒寫收費也沒寫免費。"
+     ],
+     [
+      "大阪周遊卡可以免費上哪些觀景台？",
+      "梅田空中庭園：免費，但要在 15:00 前入場；15:00 以後出示周遊卡打 9 折；通天閣：免費，當天到現場窗口換入場時段券；大阪城天守閣：免費（同一天還可進豐臣石垣館），12/28～1/1 休；HARUKAS 300：不是免費，出示周遊卡入場費打 9 折（不能和其他折扣併用）。以周遊卡官網為準。"
+     ],
+     [
+      "通天閣要預約嗎？",
+      "要指定入場時段，現場窗口買票也一樣要選時段。12/30～1/3 大人 1,800 円，平常 1,500 円。"
+     ],
+     [
+      "大阪城天守閣年末年始有開嗎？",
+      "官網寫 12/28～1/1 休館，1/2 起開放；平常 9:00～18:00（最後入場 17:30）。"
+     ]
+    ],
+    "related": [
+     [
+      "/osaka/amazing-pass/",
+      "🏯 大阪周遊卡",
+      "哪些景點免費、HARUKAS 打 9 折"
+     ],
+     [
+      "/osaka/abeno-harukas/",
+      "🌇 阿倍野 HARUKAS 門票",
+      "要不要先買、周遊卡怎麼用"
+     ],
+     [
+      "/kobe/observation-decks/",
+      "⚓ 神戶觀景台",
+      "神戶港塔、六甲山、市役所 24 樓"
+     ]
+    ]
+   },
+   "title": "Osaka Observation Decks: Hours, Prices and Closing Days for {n} Decks (Pick a Date)",
+   "desc": "Observation decks in Osaka: hours, prices and closing days for the Umeda Sky Building, HARUKAS 300, Tsutenkaku, Osaka Castle Main Tower and Sakishima Cosmo Tower, plus free viewpoints such as the Namba Parks rooftop garden and the Sakai and Higashiosaka city halls. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Osaka observation decks: opening hours and prices for all {n}",
+   "region_label": "Kansai",
+   "intro": [
+    "{n} places in central Osaka, plus Sakai, Higashiosaka and the two airports, where you can go up for a view. The Umeda Sky Building, HARUKAS 300, Tsutenkaku, Osaka Castle Main Tower and Sakishima Cosmo Tower need a ticket. The Namba Parks rooftop garden, the 21st floor of Sakai City Hall, the 22nd floor of Higashiosaka City Hall and the decks at Itami and Kansai airports say on their official sites that they're free, while the Toki no Hiroba plaza at Osaka Station doesn't say either way. At the 40th floor of the Conrad in Nakanoshima, the 19th floor of the Marriott Miyako Hotel inside HARUKAS, the 20th-floor bar of the InterContinental in Umeda and the 36th-floor bar of the Swissotel Nankai in Namba, you have to order something."
+   ],
+   "picks": [
+    "<b>At night</b>: the Umeda Sky Building is open until 22:30 (last entry 22:00), HARUKAS 300 and Sakishima Cosmo Tower until 22:00, and Tsutenkaku until 21:45; the free Namba Parks rooftop garden is open until 24:00.",
+    "<b>On a budget</b>: the Namba Parks rooftop garden (10:00–24:00), the 21st floor of Sakai City Hall (9:00–21:00) and the 22nd floor of Higashiosaka City Hall (9:00–23:00, listed as a Japan Night View Heritage site) all say on their official sites that they're free.",
+    {
+     "text": "<b>With the Osaka Amazing Pass</b>: Umeda Sky Building: {kd_pass:umeda}. Tsutenkaku: {kd_pass:tsutenkaku}. Osaka Castle Main Tower: {kd_pass:castle}. HARUKAS 300: {kd_pass:harukas}. See {link:/osaka/amazing-pass/|what the pass covers}.",
+     "alt": "<b>With the Osaka Amazing Pass</b>: Umeda Sky Building: {kd_pass:umeda}. Tsutenkaku: {kd_pass:tsutenkaku}. Osaka Castle Main Tower: {kd_pass:castle}. HARUKAS 300: {kd_pass:harukas}."
+    },
+    "<b>Mondays</b>: Sakishima Cosmo Tower is closed on Mondays (on the Tuesday instead if Monday is a holiday).",
+    "<b>New Year</b>: Osaka Castle Main Tower is closed Dec 28 to Jan 1; Tsutenkaku's adult price goes up to ¥1,800 from Dec 30 to Jan 3."
+   ],
+   "faq": [
+    [
+     "Which Osaka observation deck is open latest?",
+     "The free Namba Parks rooftop garden is open until 24:00. Among the paid decks, the Umeda Sky Building is open until 22:30 (last entry 22:00), HARUKAS 300 and Sakishima Cosmo Tower until 22:00, and Tsutenkaku until 21:45."
+    ],
+    [
+     "Are there free observation decks in Osaka?",
+     "The Namba Parks rooftop garden (10:00–24:00), the 21st-floor observation lobby of Sakai City Hall (9:00–21:00) and the 22nd-floor observation lobby of Higashiosaka City Hall (9:00–23:00) all say on their official sites that they're free; the Itami Airport rooftop deck La Roof (6:00–21:30) and Kansai Airport Sky View (10:00–17:00) are also free to enter. The Toki no Hiroba plaza on the 5th floor of Osaka Station says neither that it charges nor that it's free."
+    ],
+    {
+     "q": "Which observation decks can you go up free with the Osaka Amazing Pass?",
+     "a": "Umeda Sky Building: {kd_pass:umeda}. Tsutenkaku: {kd_pass:tsutenkaku}. Osaka Castle Main Tower: {kd_pass:castle}. HARUKAS 300: {kd_pass:harukas}. Check the pass's official site for the latest.",
+     "alt": "Check the Osaka Amazing Pass official site for which observation decks it covers."
+    },
+    [
+     "Do I need to book Tsutenkaku?",
+     "You have to pick an entry time slot, even when you buy at the window on site. Adults pay ¥1,800 from Dec 30 to Jan 3 and ¥1,500 the rest of the time."
+    ],
+    [
+     "Is Osaka Castle Main Tower open over New Year?",
+     "The official site says it's closed Dec 28 to Jan 1 and open again from Jan 2; usual hours are 9:00–18:00 (last entry 17:30)."
+    ]
+   ],
+   "related": [
+    [
+     "/osaka/amazing-pass/",
+     "🏯 Osaka Amazing Pass",
+     "Which sights are free, 10% off HARUKAS"
+    ],
+    [
+     "/osaka/abeno-harukas/",
+     "🌇 Abeno Harukas tickets",
+     "Whether to buy ahead, how the pass works"
+    ],
+    [
+     "/kobe/observation-decks/",
+     "⚓ Kobe observation decks",
+     "Kobe Port Tower, Mt. Rokko, City Hall 24th floor"
+    ]
+   ]
+  },
+  "/kobe/observation-decks/": {
+   "_of": "e56f77fe",
+   "_zh": {
+    "lede": "神戶看港口和夜景的 12 個地方：市區有神戶港塔、馬賽克大摩天輪、市役所 24 樓、維納斯橋，山上有摩耶山掬星台、六甲枝垂れ、六甲花園露台、六甲山天覽台和布引香草園，另外還有明石海峽大橋的舞子海上步道、神戶機場展望甲板，以及三宮阪急大樓 29 樓要在店裡消費的咖啡餐廳。摩耶山纜車和布引香草園纜車冬天都有停駛檢修的期間，選日期前先看下面的總表。",
+    "picks": [
+     "<b>晚上去</b>：神戶港塔開到 23:00（最後入場 22:30），一定要先買指定時段的票；馬賽克大摩天輪、市役所 24 樓到 22:00。",
+     "<b>不想花錢</b>：維納斯橋全天可以去（神戶觀光局寫入場無料）；市役所 24 樓開到 22:00，官網沒寫「免費」兩個字。",
+     "<b>上山看夜景</b>：摩耶山纜車週二休，2027/1/12～3/19 全線停駛；布引香草園纜車 2027/1/23～2/19 停駛；六甲枝垂れ冬季 2027/1/11 前平日 10:00～18:00、週六日與假日 10:00～20:00，1/12 以後官網還沒公布。",
+     "<b>年末年始</b>：市役所 24 樓 12/29～1/3 不開。"
+    ],
+    "faq": [
+     [
+      "神戶看夜景哪裡免費？",
+      "維納斯橋全天可以去（神戶觀光局寫入場無料）；神戶市役所 24 樓開到 22:00（12/29～1/3 休），官網沒寫「免費」兩個字。"
+     ],
+     [
+      "神戶港塔要預約嗎？",
+      "要。一定要買指定日期時段的票，時段賣完當天就沒票；網路和窗口同價，展望樓層大人 1,000 円。"
+     ],
+     [
+      "冬天哪些山上的地方去不了？",
+      "摩耶山纜車 2027/1/12～3/19 全線停駛、平常週二公休；布引香草園纜車 2027/1/23～2/19 停駛，停駛也休園。"
+     ],
+     [
+      "神戶哪個觀景台開最晚？",
+      "神戶港塔開到 23:00（最後入場 22:30）；馬賽克大摩天輪和市役所 24 樓到 22:00；維納斯橋全天。"
+     ]
+    ],
+    "related": [
+     [
+      "/osaka/observation-decks/",
+      "🌆 大阪觀景台",
+      "梅田、HARUKAS、通天閣、大阪城"
+     ],
+     [
+      "/japan-night-observation-decks/",
+      "🌃 晚上開到 21 點以後的觀景台",
+      "東京、關西、九州"
+     ]
+    ]
+   },
+   "title": "Kobe Observation Decks: Hours, Prices and Closing Days for {n} Decks (Pick a Date)",
+   "desc": "Observation decks in Kobe: hours, prices and closing days for Kobe Port Tower, the Mosaic Ferris wheel, the 24th floor of Kobe City Hall, Venus Bridge, Mt. Maya, Mt. Rokko and the Nunobiki Herb Gardens, including winter cable car suspensions. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Kobe observation decks: opening hours and prices for all {n}",
+   "region_label": "Kansai",
+   "intro": [
+    "{n} places in Kobe to look over the port and the night view. In the city: Kobe Port Tower, the umie Mosaic Ferris wheel, the 24th floor of City Hall and Venus Bridge. On the mountains: Mt. Maya Kikuseidai, Rokko Shidare, Rokko Garden Terrace, Rokko Tenrandai and the Nunobiki Herb Gardens. There's also the Maiko Marine Promenade in the Akashi Kaikyo Bridge, the Kobe Airport observation deck, and a café-restaurant on the 29th floor of the Sannomiya Hankyu Building where you have to order something. Both the Mt. Maya cable car and the Nunobiki Herb Gardens ropeway stop for maintenance for a while in winter, so check the table below before you pick a date."
+   ],
+   "picks": [
+    "<b>At night</b>: Kobe Port Tower is open until 23:00 (last entry 22:30), and you must buy a ticket for a set time slot; the Mosaic Ferris wheel and the 24th floor of City Hall are open until 22:00.",
+    "<b>On a budget</b>: Venus Bridge is open all day (the Kobe tourism bureau says entry is free); the 24th floor of City Hall is open until 22:00, though its official site doesn't actually say 'free'.",
+    "<b>Night views from the mountains</b>: the Mt. Maya cable car is closed on Tuesdays and the whole line is suspended from Jan 12 to Mar 19, 2027; the Nunobiki Herb Gardens ropeway is suspended from Jan 23 to Feb 19, 2027; Rokko Shidare's winter hours until Jan 11, 2027 are weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 haven't been announced yet.",
+    "<b>New Year</b>: the 24th floor of City Hall is closed Dec 29 to Jan 3."
+   ],
+   "faq": [
+    [
+     "Where can you see Kobe's night view for free?",
+     "Venus Bridge is open all day (the Kobe tourism bureau says entry is free); the 24th floor of Kobe City Hall is open until 22:00 (closed Dec 29 to Jan 3), though its official site doesn't actually say 'free'."
+    ],
+    [
+     "Do I need to book Kobe Port Tower?",
+     "Yes. You must buy a ticket for a set date and time slot, and once the slots sell out there are no tickets that day. Online and window prices are the same: ¥1,000 for adults for the observation floors."
+    ],
+    [
+     "Which mountain spots can't you visit in winter?",
+     "The Mt. Maya cable car is suspended on the whole line from Jan 12 to Mar 19, 2027, and is normally closed on Tuesdays; the Nunobiki Herb Gardens ropeway is suspended from Jan 23 to Feb 19, 2027, and the gardens close too while it's stopped."
+    ],
+    [
+     "Which Kobe observation deck is open latest?",
+     "Kobe Port Tower is open until 23:00 (last entry 22:30); the Mosaic Ferris wheel and the 24th floor of City Hall until 22:00; Venus Bridge all day."
+    ]
+   ],
+   "related": [
+    [
+     "/osaka/observation-decks/",
+     "🌆 Osaka observation decks",
+     "Umeda, HARUKAS, Tsutenkaku, Osaka Castle"
+    ],
+    [
+     "/japan-night-observation-decks/",
+     "🌃 Observation decks open after 21:00",
+     "Tokyo, Kansai, Kyushu"
+    ]
+   ]
+  },
+  "/kyoto/observation-decks/": {
+   "_of": "a3d4ceae",
+   "_zh": {
+    "lede": "京都市區能上去看景的 9 個地方：京都塔、將軍塚青龍殿、比叡山的 Garden Museum 比叡、嵐山 Monkey Park 要買票，將軍塚旁的東山山頂公園展望台免費，京都車站大樓的大階梯、嵐山公園龜山地區、伏見稻荷的荒神峰官網沒寫收不收；京都塔展望室 3 樓的 Sky Lounge 空-KUU- 消費就能免費搭展望室電梯。再加上京都府其他地方的 6 處：天橋立兩邊的 View Land 和傘松公園、舞鶴的五老 Sky Tower、宇治的大吉山、大山崎的天王山、京田邊的甘南備山。",
+    "picks": [
+     "<b>晚上去</b>：京都塔開到 21:00（最後入場 20:30）；京都車站大樓大階梯 6:00～23:00。山上的展望點官網大多沒寫開放時間，天黑前下山。",
+     "<b>在嵐山</b>：Monkey Park 9:00～16:00、只收現金，入口到山頂要爬約 20 分；嵐山公園龜山地區官網寫西側看得到保津峽。",
+     "<b>伏見稻荷</b>：官網寫繞到荒神峰（田中社神蹟）後方，可以看到在四ツ辻看不到的京都市中心以北。",
+     "<b>天橋立兩邊看</b>：南邊的 View Land 彎腰倒看叫「飛龍觀」，北邊的傘松公園叫「昇龍觀」，兩邊各自搭吊椅或纜車上山。",
+     "<b>冬天要注意</b>：Garden Museum 比叡 12/6 是今年最後一天，12/7 起冬季休園到 4 月中旬；天橋立 View Land 12/15～12/17 工程休業；傘松公園 12/18 停電工程全天休業。"
+    ],
+    "faq": [
+     [
+      "京都有免費的觀景台嗎？",
+      "寫明免費的有將軍塚旁的東山山頂公園展望台（林野廳寫入園料無料，京都市的資料寫全天開園）和天王山的青木葉谷展望廣場（府觀光聯盟寫料金無料、沒有定休日）。京都車站大樓大階梯、嵐山公園龜山地區、伏見稻荷荒神峰、宇治大吉山、甘南備山都沒寫收費，也沒寫免費。"
+     ],
+     [
+      "京都哪個觀景台開最晚？",
+      "京都車站大樓大階梯與 7 樓東廣場到 23:00，10 樓空中徑路到 22:00；付費的京都塔到 21:00（最後入場 20:30）。"
+     ],
+     [
+      "京都車站大樓的大空廣場還能上去嗎？",
+      "2026/11/27 起封閉到 2031 年冬季前後。大階梯和 10 樓空中徑路照常開放。"
+     ],
+     [
+      "比叡山的 Garden Museum 比叡冬天有開嗎？",
+      "2026 年營業到 12/6，12/7 起冬季休園到 4 月中旬；11/24～12/6 大人入園費 600 円，之前是 1,200 円，每週三休。叡山纜車另外付，只收現金。"
+     ],
+     [
+      "天橋立要去 View Land 還是傘松公園？",
+      "View Land 在天橋立站那一側，入園費含吊椅或單軌車來回大人 1,000 円；傘松公園在對岸府中，纜車或吊椅來回大人 800 円，官網建議從天橋立站搭觀光船約 12 分過去。兩邊都沒有定休日，但有檢修休業日，選日期可以看。"
+     ]
+    ],
+    "related": [
+     [
+      "/kyoto/autumn-leaves/",
+      "🍁 京都賞楓要預約的地方",
+      "東福寺、圓光寺、嵐山小火車"
+     ],
+     [
+      "/osaka/observation-decks/",
+      "🌆 大阪觀景台",
+      "梅田空中庭園、HARUKAS 300、通天閣"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "東京、關西、九州、北海道"
+     ]
+    ]
+   },
+   "title": "Kyoto Observation Decks: Hours, Prices and Closing Days for {n} Viewpoints (Pick a Date)",
+   "desc": "Observation decks and viewpoints in Kyoto: hours, prices and closing days for Kyoto Tower, Shogunzuka Seiryuden, Garden Museum Hiei, Arashiyama Monkey Park, Kyoto Station Building and Kojin-mine at Fushimi Inari, plus Amanohashidate View Land and Kasamatsu Park. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Kyoto observation decks and viewpoints: opening hours and prices for all {n}",
+   "region_label": "Kansai",
+   "intro": [
+    "{n} places in Kyoto Prefecture where you can go up for a view. In Kyoto city, Kyoto Tower, Shogunzuka Seiryuden, Garden Museum Hiei on Mt. Hiei and the Arashiyama Monkey Park need a ticket; the Higashiyama Summit Park observation deck next to Shogunzuka is free; and the official sites for the Grand Staircase in Kyoto Station Building, the Kameyama area of Arashiyama Park and Kojin-mine at Fushimi Inari don't say whether they charge. At Sky Lounge KUU on the 3rd floor of the Kyoto Tower observation deck, ordering something gets you a free ride in the observation deck lift.",
+    "Elsewhere in the prefecture: View Land and Kasamatsu Park on either side of Amanohashidate, Goro Sky Tower in Maizuru, Mt. Daikichi in Uji, Mt. Tenno in Oyamazaki and Mt. Kannabi in Kyotanabe."
+   ],
+   "picks": [
+    "<b>At night</b>: Kyoto Tower is open until 21:00 (last entry 20:30), and the Grand Staircase in Kyoto Station Building 6:00–23:00. Most mountain viewpoints don't give opening hours on their official sites; come down before dark.",
+    "<b>In Arashiyama</b>: Monkey Park is open 9:00–16:00 and takes cash only, and it's about a 20-minute climb from the entrance to the top; the official site for the Kameyama area of Arashiyama Park says its west side looks over the Hozukyo Gorge.",
+    "<b>Fushimi Inari</b>: the official site says that if you go round behind Kojin-mine (the Tanaka-sha sacred site), you can see the part of Kyoto north of the center that you can't see from Yotsutsuji.",
+    "<b>Amanohashidate from both sides</b>: bending over to look at it upside down from View Land on the south side is called Hiryukan ('flying dragon view'), and the view from Kasamatsu Park on the north side is Shoryukan ('rising dragon view'). Each side has its own chairlift or cable car up.",
+    {
+     "lead": "<b>Winter</b>: ",
+     "join": "; ",
+     "tail": ".",
+     "dated": [
+      [
+       "2026-11-26",
+       "the Sky Plaza at the top of Kyoto Station Building is closed from Nov 27 until around winter 2031, while the Grand Staircase and the 10th-floor Skyway stay open as usual"
+      ],
+      [
+       "2026-12-06",
+       "Dec 6 is Garden Museum Hiei's last day this season, and it's closed for winter from Dec 7 to mid-April"
+      ],
+      [
+       "2026-12-17",
+       "Amanohashidate View Land is closed for construction work from Dec 15 to Dec 17"
+      ],
+      [
+       "2026-12-18",
+       "Kasamatsu Park is closed all day on Dec 18 for electrical work"
+      ]
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Are there free observation decks in Kyoto?",
+     "The ones stated to be free are the Higashiyama Summit Park observation deck next to Shogunzuka (the Forestry Agency says admission is free, and Kyoto city's information says it's open all day) and the Aokibadani viewing plaza on Mt. Tenno (the prefectural tourism federation says there's no charge and no closing day). The Kyoto Station Building Grand Staircase, the Kameyama area of Arashiyama Park, Kojin-mine at Fushimi Inari, Mt. Daikichi in Uji and Mt. Kannabi say neither that they charge nor that they're free."
+    ],
+    [
+     "Which Kyoto observation deck is open latest?",
+     "The Grand Staircase and 7th-floor East Plaza of Kyoto Station Building are open until 23:00, and the 10th-floor Skyway until 22:00; among the paid decks, Kyoto Tower is open until 21:00 (last entry 20:30)."
+    ],
+    [
+     "Can you still go up to the Sky Plaza at Kyoto Station Building?",
+     "It's closed from Nov 27, 2026 until around winter 2031. The Grand Staircase and the 10th-floor Skyway are open as usual."
+    ],
+    {
+     "q": "Is Garden Museum Hiei on Mt. Hiei open in winter?",
+     "a": "In 2026 it's open until Dec 6, then closed for winter from Dec 7 until mid-April. From Nov 24 to Dec 6 adult admission is ¥600 (it was ¥1,200 before that), and it's closed on Wednesdays. The Eizan cable car and ropeway are extra and take cash only.",
+     "until": "2026-12-06",
+     "alt": "In 2026 it's open until Dec 6, then closed for winter from Dec 7 until mid-April, and it's closed on Wednesdays. The Eizan cable car and ropeway are extra and take cash only."
+    },
+    [
+     "Should I go to View Land or Kasamatsu Park at Amanohashidate?",
+     "View Land is on the Amanohashidate Station side, and admission including the chairlift or monorail return is ¥1,000 for adults. Kasamatsu Park is across the water in Fuchu, with the cable car or chairlift return ¥800 for adults; the official site suggests getting there on the sightseeing boat from Amanohashidate Station, about 12 minutes. Neither has regular closing days, but both close on some days for maintenance, which you can see by picking a date."
+    ]
+   ],
+   "related": [
+    [
+     "/kyoto/autumn-leaves/",
+     "🍁 Kyoto autumn leaves that need booking",
+     "Tofuku-ji, Enko-ji, the Sagano Romantic Train"
+    ],
+    [
+     "/osaka/observation-decks/",
+     "🌆 Osaka observation decks",
+     "Umeda Sky Building, HARUKAS 300, Tsutenkaku"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Tokyo, Kansai, Kyushu, Hokkaido"
+    ]
+   ]
+  }
+ }
+}

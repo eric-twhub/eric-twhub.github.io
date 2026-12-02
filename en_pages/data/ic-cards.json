@@ -1,0 +1,498 @@
+{
+  "_note": "Facts for /en/japan-ic-cards-and-payments/ (English-only page, en_pages/japan-ic-cards-and-payments.py). Every fact was read on an official page on the date in 'checked'. 'src' items are [label, url, note]; note is shown after the link (e.g. language or page date). When you re-check, update 'checked'; the build warns when it is older than 90 days.",
+  "checked": "2026-12-02",
+  "cards": [
+    {
+      "key": "welcome_suica",
+      "name": "Welcome Suica",
+      "issuer": "JR East",
+      "who": "Visitors to Japan (JR East sells it as a card for temporary visitors). In principle one per person.",
+      "where": "Since 27 March 2025: Welcome Suica machines at Narita Airport Terminal 1 and Terminal 2/3 stations and Haneda Airport Terminal 3 station (Tokyo Monorail); JR EAST Travel Service Centers at those three airport stations and at Tokyo, Shibuya, Shinjuku, Ikebukuro, Ueno, Yokohama and Sendai; JAPAN RAIL CAFE TOKYO; TAKANAWA GATEWAY Travel Service Center.",
+      "deposit": "None. You pay ¥1,000, ¥2,000, ¥3,000, ¥4,000, ¥5,000 or ¥10,000 and all of it is stored value.",
+      "refund": "None, whatever the balance.",
+      "phone": "Card only. The phone version is a separate app (Welcome Suica Mobile).",
+      "valid": "28 days, counting the day you buy it. The GOOD THRU date on the back is not the expiry date.",
+      "notes": [
+        "Top up with cash only, up to a ¥20,000 balance, at ticket and fare adjustment machines showing the Welcome Suica mark, or at Seven Bank ATMs (7-Eleven). Credit cards can't be used to top up.",
+        "Keep the reference paper you get with the card: it shows the expiry date. Lost cards can't be reissued.",
+        "Child cards need the child's ID (such as a passport) and work until 31 March after the child's 12th birthday.",
+        "Works on trains, buses and in shops that accept Suica, PASMO, ICOCA and the other nationwide IC cards, but not in shops in PiTaPa areas. You can't ride from one IC area into another in one trip (for example, Tokyo area to Sendai area).",
+        "Limited express trains, express trains and Green Cars need a separate ticket.",
+        "JR East also has a 'Welcome Suica (long-term use)' valid for up to six months, but it is sold only in bulk and not at Travel Service Centers."
+      ],
+      "src": [
+        ["JR East: Welcome Suica", "https://www.jreast.co.jp/en/multi/welcomesuica/welcomesuica.html", ""],
+        ["JR East: Welcome Suica, purchasing and using", "https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html", ""],
+        ["JR East: FAQ", "https://www.jreast.co.jp/en/multi/faq/", ""],
+        ["JR East: Welcome Suica (long-term use)", "https://www.jreast.co.jp/en/multi/welcomesuica/welcomesuica_long.html", ""]
+      ]
+    },
+    {
+      "key": "welcome_suica_mobile",
+      "name": "Welcome Suica Mobile (iPhone app)",
+      "issuer": "JR East",
+      "who": "Aged 13 or over, with an iPhone XR/XS or later on iOS 17.2 or later (Apple Watch Series 3 or later also works). Only on Apple Pay devices; there is no Android version.",
+      "where": "The App Store. JR East says you can set it up before arriving only from a few countries listed in its FAQ (list as of 6 March 2025); from anywhere else, set it up after you arrive in Japan, with location services on.",
+      "deposit": "Not stated. You load money with Apple Pay.",
+      "refund": "The balance is not refunded.",
+      "phone": "Yes: it is the phone version (iPhone and Apple Watch).",
+      "valid": "180 days from the day it is issued.",
+      "notes": [
+        "Announced for 6 March 2025 in a joint notice of 18 February 2025.",
+        "You set a secret keyword instead of registering personal details; JR East can't help if you forget it.",
+        "The app also sells Green Car tickets for local trains and lets you book Shinkansen and other reserved seats with a credit card. JR East says this information is current as of March 2026."
+      ],
+      "src": [
+        ["JR East: Welcome Suica Mobile", "https://www.jreast.co.jp/en/multi/wsmlp/", "information as of March 2026"],
+        ["Welcome Suica Mobile FAQ: issuing and topping up", "https://apfaq.mobilesuica.com/faq/show/6963?site_domain=wsm", "updated 6 March 2025"],
+        ["Welcome Suica Mobile FAQ: countries", "https://apfaq.mobilesuica.com/faq/show/6945?site_domain=wsm", "list as of 6 March 2025"],
+        ["Welcome Suica Mobile FAQ: compatible devices", "https://apfaq.mobilesuica.com/faq/show/6983?site_domain=wsm", "updated 26 February 2025"],
+        ["Tokyo Metro: notice on Suica and PASMO card sales", "https://www.tokyometro.jp/news/2025/219936.html", "18 February 2025, in Japanese"]
+      ]
+    },
+    {
+      "key": "suica",
+      "name": "Suica (regular card)",
+      "issuer": "JR East",
+      "who": "Anyone.",
+      "where": "JR East stations. Sales of the unregistered card restarted on 1 March 2025 after a card shortage. JR East's English page doesn't say which machines sell it.",
+      "deposit": "¥500, included in the price (¥1,000 to ¥10,000).",
+      "refund": "Return it at a JR East station (for cards JR East issued): you get the ¥500 deposit back, plus the balance minus a ¥220 fee.",
+      "phone": "Yes, in Apple Wallet. You can also move a plastic Suica into Wallet.",
+      "valid": "No end date; it becomes invalid if unused for 10 years.",
+      "notes": [
+        "Top up with cash only (¥500 to ¥10,000 at a time) at machines with the nationwide IC mark; the balance can't go over ¥20,000.",
+        "Suica cards issued by other companies, such as Tokyo Monorail, must be returned to that company.",
+        "Lost cards can't be reissued."
+      ],
+      "src": [
+        ["JR East: Suica", "https://www.jreast.co.jp/en/multi/pass/suica.html", ""],
+        ["Tokyo Metro: notice on Suica and PASMO card sales", "https://www.tokyometro.jp/news/2025/219936.html", "18 February 2025, in Japanese"]
+      ]
+    },
+    {
+      "key": "tourist_pasmo",
+      "name": "TOURIST PASMO",
+      "issuer": "PASMO",
+      "who": "Mainly international visitors on short stays (PASMO's wording).",
+      "where": "Haneda Airport (Keikyu): ticket machines at Terminal 1/2 station and Terminal 3 station, and the Keikyu Tourist Information Center at Terminal 3; ¥1,000 to ¥10,000, and the machines take credit cards. Narita Airport (Keisei): SKYLINER & KEISEI INFORMATION CENTER at Terminal 1 and Terminal 2 stations; ¥2,000 only.",
+      "deposit": "None.",
+      "refund": "None.",
+      "phone": "Card only.",
+      "valid": "28 days from the day you buy it.",
+      "notes": [
+        "New in 2026: PASMO's notice of 17 April 2026 announced it for May 2026 and calls it the successor of PASMO PASSPORT.",
+        "Top up with cash at station machines, with ¥1,000 notes on buses, or at convenience stores; the balance can't go over ¥20,000.",
+        "Keep the reference paper with the expiry date. Lost cards can't be reissued. Child cards work until 31 March of the year the child turns 12."
+      ],
+      "src": [
+        ["PASMO: TOURIST PASMO", "https://www.pasmo.co.jp/en/tourist-pasmo/", ""],
+        ["PASMO: notice, 17 April 2026", "https://www.pasmo.co.jp/src/info/files/en_news_20260417.pdf", "PDF"]
+      ]
+    },
+    {
+      "key": "pasmo",
+      "name": "PASMO (regular card)",
+      "issuer": "PASMO",
+      "who": "Anyone (the unregistered 'blank' card).",
+      "where": "Ticket machines and ticket counters of PASMO railways. Credit cards are not accepted. Sales of the unregistered card restarted on 1 March 2025.",
+      "deposit": "¥500, on top of the stored value.",
+      "refund": "Return the card: you get the balance and the ¥500 deposit back. PASMO's English page doesn't mention a handling fee.",
+      "phone": "Yes, in Apple Wallet.",
+      "valid": "Not stated on PASMO's English page.",
+      "notes": [
+        "The blank card uses adult fares, so children can't use it; a Child PASMO needs ID.",
+        "PASMO PASSPORT, the old visitor card, is no longer sold: Tokyo Metro's notice of 18 February 2025 says it had sold out, and PASMO's April 2026 notice says it was available until 2024."
+      ],
+      "src": [
+        ["PASMO: using PASMO cards", "https://www.pasmo.co.jp/en/use/", ""],
+        ["Tokyo Metro: notice on Suica and PASMO card sales", "https://www.tokyometro.jp/news/2025/219936.html", "18 February 2025, in Japanese"],
+        ["PASMO: notice, 17 April 2026", "https://www.pasmo.co.jp/src/info/files/en_news_20260417.pdf", "PDF"]
+      ]
+    },
+    {
+      "key": "icoca",
+      "name": "ICOCA",
+      "issuer": "JR West",
+      "who": "Anyone. Special designs for visitors at the Kansai Airport Station ticket office need a non-Japanese passport and Temporary Visitor status, one per person.",
+      "where": "JR West ticket machines with the ICOCA mark and JR West ticket offices (Midori-no-madoguchi). Credit cards are not accepted.",
+      "deposit": "¥500, included in the ¥2,000 price (some machines also sell ¥1,000, ¥3,000, ¥5,000 and ¥10,000 cards).",
+      "refund": "At JR West stations in the ICOCA area: the ¥500 deposit back, plus the balance minus a ¥220 fee.",
+      "phone": "Yes, in Apple Wallet (iPhone 8 or later on iOS 16 or later). No refunds from Wallet.",
+      "valid": "Not stated on the pages we read.",
+      "notes": [
+        "Refunds aren't handled between 0:50 and 5:00.",
+        "Child ICOCA works until 31 March of the school year the child turns 12."
+      ],
+      "src": [
+        ["JR West: ICOCA", "https://www.westjr.co.jp/global/en/howto/icoca/", ""],
+        ["JR West: purchasing ICOCA", "https://www.westjr.co.jp/global/en/howto/guide/movie03.html", ""],
+        ["JR West: buying ICOCA", "https://www.jr-odekake.net/icoca/purchase/icoca.html", "in Japanese"],
+        ["JR West: ICOCA refunds", "https://www.jr-odekake.net/icoca/guide/refund.html", "in Japanese"]
+      ]
+    }
+  ],
+  "phone": [
+    {
+      "title": "iPhone: Suica, PASMO and ICOCA in Apple Wallet",
+      "text": "Open Wallet, tap Add, choose Transit Card, pick Suica, PASMO or ICOCA, then Add New Card and choose an amount. Apple lists an iPhone 8 or later (Suica: iPhone 7 or later) on the latest iOS for that model, an Apple Account with two-factor authentication, and an eligible payment card in Wallet. On Apple Watch, Series 3 or later (Suica: Series 2 or later bought in Japan). Your first transit card is set to Express Mode, so you can tap through gates without unlocking the phone.",
+      "src": [
+        ["Apple: Add a transit card to Apple Wallet in Japan", "https://support.apple.com/en-us/108772", "published 25 March 2026"],
+        ["Apple: Use transit cards on iPhone or Apple Watch in Japan", "https://support.apple.com/en-us/120474", "published 3 April 2026"]
+      ]
+    },
+    {
+      "title": "Which card pays for it",
+      "text": "JR West says money can be added to ICOCA in Wallet only with credit cards carrying the Visa, Mastercard, JCB or American Express logo; debit and prepaid cards can be linked but can't add money, and some cards aren't supported. It also asks for the phone's region to be set to a country where Apple Pay works and for the card to be issued in such a country. Apple's pages only say 'eligible payment card' and don't name brands for Suica or PASMO.",
+      "src": [
+        ["JR West: ICOCA on Apple Pay", "https://www.westjr.co.jp/global/en/howto/icoca/applepay/", ""],
+        ["Apple: Add a transit card to Apple Wallet in Japan", "https://support.apple.com/en-us/108772", "published 25 March 2026"]
+      ]
+    },
+    {
+      "title": "Moving a plastic card into your iPhone",
+      "text": "In Wallet choose Transfer Existing Card, enter the last four digits of the card number, and hold the top of the iPhone on the card until it says Card Added. After that the plastic card stops working; its balance moves to Wallet and the deposit is added to the balance. For ICOCA, only cards issued by JR West can be transferred.",
+      "src": [
+        ["Apple: Add a transit card to Apple Wallet in Japan", "https://support.apple.com/en-us/108772", "published 25 March 2026"]
+      ]
+    },
+    {
+      "title": "Getting money back from a phone card",
+      "text": "JR West says ICOCA in Apple Wallet can't be refunded through Wallet and suggests using up the balance; its refund page says ICOCA on Apple Pay isn't refunded at stations and has no deposit to return. Apple says transit card refunds are handled in each card's own app.",
+      "src": [
+        ["JR West: ICOCA on Apple Pay", "https://www.westjr.co.jp/global/en/howto/icoca/applepay/", ""],
+        ["JR West: ICOCA refunds", "https://www.jr-odekake.net/icoca/guide/refund.html", "in Japanese"],
+        ["Apple: Use transit cards on iPhone or Apple Watch in Japan", "https://support.apple.com/en-us/120474", "published 3 April 2026"]
+      ]
+    },
+    {
+      "title": "Welcome Suica Mobile, JR East's app for visitors",
+      "text": "An iPhone app that issues a Suica on your phone, paid with Apple Pay. It lasts 180 days and the balance isn't refunded. You need to be 13 or over and have an iPhone XR/XS or later on iOS 17.2 or later. It can also sell Green Car tickets for local trains and book Shinkansen seats.",
+      "src": [
+        ["JR East: Welcome Suica Mobile", "https://www.jreast.co.jp/en/multi/wsmlp/", "information as of March 2026"],
+        ["Welcome Suica Mobile FAQ: compatible devices", "https://apfaq.mobilesuica.com/faq/show/6983?site_domain=wsm", "updated 26 February 2025"]
+      ]
+    },
+    {
+      "title": "Android: usually not with a phone bought abroad",
+      "text": "PASMO says Android phones bought outside Japan generally can't use Mobile PASMO, and that its support is only in Japanese. Google says adding Suica or PASMO to Google Wallet needs an Osaifu-Keitai compatible phone. On Google's own Pixel phones, FeliCa (the chip these cards use) needs a Japanese model for Pixel 10 and earlier, and for Pixel 11 and later the first setup has to be done on a Japanese mobile network. With an Android phone from home, use a plastic IC card, or tap a contactless bank card where railways accept it.",
+      "src": [
+        ["PASMO: What is PASMO?", "https://www.pasmo.co.jp/en/", ""],
+        ["Google Wallet Help: e-money (Japan only)", "https://support.google.com/wallet/answer/13314575?hl=en", ""],
+        ["Pixel Phone Help: contactless payments", "https://support.google.com/pixelphone/answer/3470787?hl=en", ""]
+      ]
+    }
+  ],
+  "tap_rules": [
+    {
+      "title": "Eleven Kanto railways, one system, since 25 March 2026",
+      "text": "Tokyo Metro, Toei Subway, Keikyu, Keio, Odakyu, Odakyu Hakone, Sotetsu, Seibu, Tokyu, Tobu and the Minatomirai Line in Yokohama accept the same tap-to-ride service and you can ride through between them. Some of them cover only part of their network (details in the table).",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""],
+        ["Tokyo Metropolitan Government: joint notice of the 11 operators", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "January 2026, in Japanese"]
+      ]
+    },
+    {
+      "title": "No sign-up; card or phone",
+      "text": "Use a credit, debit or prepaid card with the contactless symbol, or a phone with such a card in it. There is nothing to register.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]
+      ]
+    },
+    {
+      "title": "Adult fare, one card per person",
+      "text": "The fare is the normal adult fare. Child fares aren't offered, and only the person named on the card may use it, so one card can't pay for a group.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]
+      ]
+    },
+    {
+      "title": "Same card in and out",
+      "text": "Exit with the same card or device you entered with. Tokyo Metro counts a phone holding the same card number as a different device.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]
+      ]
+    },
+    {
+      "title": "Don't ride onto other lines",
+      "text": "You can't ride from Tokyo Metro onto JR East, the Saitama Railway or the Toyo Rapid Railway with it. If you do, the tap becomes invalid from where you boarded and you pay both parts of the trip separately, in cash or another way that isn't a credit card. Use an IC card for those lines.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]
+      ]
+    },
+    {
+      "title": "Tokyo Metro and Toei transfers",
+      "text": "Changing between Tokyo Metro and Toei Subway takes ¥70 off the fare; there are no other discounts. Where you have to go out through the gates to change, more than 60 minutes outside starts a new fare.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]
+      ]
+    },
+    {
+      "title": "Not with passes or tickets",
+      "text": "It can't be combined with commuter passes, promotional tickets or other passes, and isn't covered by alternative routes when a line is disrupted. To see your trips, register on Q-move, the trip-history site the railways link to.",
+      "src": [
+        ["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""],
+        ["Q-move", "https://q-move.info/", "in Japanese"]
+      ]
+    }
+  ],
+  "tap_ops": [
+    {
+      "area": "Tokyo and around",
+      "name": "Tokyo Metro",
+      "where": "All lines. Not when boarding at Nakano.",
+      "brands": "Cards: Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay. Phones: Visa, Mastercard, JCB, American Express, Discover.",
+      "notes": "Part of the 11-operator system.",
+      "src": [["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Toei Subway",
+      "where": "All four lines, all stations.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "From the joint notice; Toei's own page couldn't be read.",
+      "src": [["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Keikyu (Haneda Airport)",
+      "where": "All stations, including the Airport Line. Not at the transfer gates at Shinagawa, Tenkubashi, Hacchobori and Yokohama.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "Extra fares (if you ride past your planned stop) can't be paid with the card. The joint notice gives Haneda Airport Terminal 3 to Asakusa (Toei) as an example of a through trip.",
+      "src": [
+        ["Keikyu: Tap to Ride", "https://www.keikyu.co.jp/ride/ticket/taptoride.html", "in Japanese"],
+        ["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]
+      ]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Odakyu, Keio, Tokyu, Minatomirai Line",
+      "where": "All stations (Keio: not at temporary gates).",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "Tokyu's Setagaya Line is outside the new fare system.",
+      "src": [["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Odakyu Hakone",
+      "where": "Hakone Tozan Line at Odawara, Hakone-Yumoto, Tonosawa, Ohiradai, Miyanoshita, Kowakudani, Chokoku-no-Mori and Gora; Hakone Tozan Cable Car at Gora and Soun-zan.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "",
+      "src": [["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Seibu, Sotetsu",
+      "where": "Seibu: listed stations only, with all stations planned by March 2027. Sotetsu: all stations, but at the start through staffed windows plus gates at some stations.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "",
+      "src": [["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Tobu",
+      "where": "Skytree Line (Asakusa, Tokyo Skytree, and Oshiage to Tobu-Dobutsu-Koen); Tojo Line Ikebukuro to Ogawamachi; listed stations on the Isesaki, Nikko and Kinugawa lines, including Tobu-Nikko and Kinugawa-Onsen. You must enter and exit at listed stations.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "Not on limited expresses that run through to JR, and not for transfers to JR.",
+      "src": [["Tobu: touch payment", "https://www.tobu.co.jp/campaign/touch-payment/", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "Keisei (Narita Airport, Skyliner)",
+      "where": "Not part of the 11-operator system, and we found no Keisei page offering it.",
+      "brands": "",
+      "notes": "Use an IC card or a ticket.",
+      "src": [["Tokyo Metropolitan Government: joint notice", "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260128_05_01", "in Japanese"]]
+    },
+    {
+      "area": "Tokyo and around",
+      "name": "JR East",
+      "where": "Not part of the 11-operator system. Tokyo Metro says you can't ride onto JR East lines with it.",
+      "brands": "",
+      "notes": "Use an IC card or a ticket.",
+      "src": [["Tokyo Metro: Tap to Ride Service", "https://www.tokyometro.jp/en/ticket/tap-to-ride/index.html", ""]]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "Osaka Metro",
+      "where": "All subway and New Tram stations; since 1 November 2025 also Osaka City Bus (except some routes) and the Imazato Liner.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay (Mastercard since 4 March 2025).",
+      "notes": "Adult fare only; no registration.",
+      "src": [
+        ["Osaka Metro: contactless payment", "https://subway.osakametro.co.jp/guide/page/contactless_payment.php", "in Japanese"],
+        ["Osaka Metro: Mastercard added", "https://subway.osakametro.co.jp/news/news/other/20250218_contactless_payment.php", "18 February 2025, in Japanese"]
+      ]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "Nankai (Kansai Airport)",
+      "where": "97 of its 105 stations since 1 December 2025. Q-move lists every station except the Koya Line towards Shiomibashi and the Tanagawa Line.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "Adult fare only. Nankai's station map is an image, so check your station there.",
+      "src": [
+        ["Nankai: contactless payment", "https://www.nankai.co.jp/contents/contactless/", "in Japanese"],
+        ["Nankai: release, 19 November 2025", "https://www.nankai.co.jp/news/251119.html", "in Japanese"],
+        ["Q-move", "https://q-move.info/", "in Japanese"]
+      ]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "Kintetsu",
+      "where": "All lines except the Ikoma Cable and the Katsuragisan Ropeway (its terms also exclude Kashiwara station).",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "No child fare; valid on the day you enter only. You can't ride through to JR West, JR Central, Kyoto Municipal Subway, Sangi Railway or Ise Railway.",
+      "src": [["Kintetsu: contactless payment", "https://www.kintetsu.co.jp/gyoumu/contactless/", "in Japanese"]]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "Hankyu",
+      "where": "All stations, including the Kobe Kosoku Line.",
+      "brands": "Hankyu's page shows Visa, JCB, American Express, Diners Club and UnionPay. Mastercard isn't shown there, but Q-move lists it.",
+      "notes": "Adult fare only. If you go in and come out at the same station within 20 minutes, there is no charge.",
+      "src": [
+        ["Hankyu: touch payment", "https://www.hankyu.co.jp/en/ticket/touch/index.html", "in Japanese"],
+        ["Hankyu FAQ", "https://faq.hankyu.co.jp/faq/show/2793", "updated 2 June 2026, in Japanese"]
+      ]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "Hanshin",
+      "where": "Main Line Osaka-Umeda to Motomachi, Hanshin Namba Line Osaka-Namba to Amagasaki, the Mukogawa Line, and the Kobe Kosoku Line Motomachi to Nishidai.",
+      "brands": "Hanshin's page shows Visa, JCB, American Express, Diners Club, Discover and UnionPay. Mastercard isn't shown there, but Q-move lists it.",
+      "notes": "Adult fare only; one card can't pay for several people.",
+      "src": [["Hanshin: tap to ride", "https://www.hanshin.co.jp/ticket/tap_to_ride/", "in Japanese"]]
+    },
+    {
+      "area": "Osaka, Kyoto, Kobe, Nara",
+      "name": "JR West",
+      "where": "We found no JR West announcement. Kintetsu says you can't ride through to JR West with it.",
+      "brands": "",
+      "notes": "Use ICOCA or another IC card.",
+      "src": [["Kintetsu: contactless payment", "https://www.kintetsu.co.jp/gyoumu/contactless/", "in Japanese"]]
+    },
+    {
+      "area": "Fukuoka and Kyushu",
+      "name": "Fukuoka City Subway",
+      "where": "All three lines, 36 stations. Not on the JR Chikuhi Line.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay (Mastercard since 17 October 2024).",
+      "notes": "Fares stop at ¥640 a day for adults (¥320 child) and ¥12,570 a month, on the same card and device. Child half fare if staff set it before you enter.",
+      "src": [["Fukuoka City Subway: touch payment", "https://subway.city.fukuoka.lg.jp/topics/detail.php?id=1895", "in Japanese"]]
+    },
+    {
+      "area": "Fukuoka and Kyushu",
+      "name": "JR Kyushu",
+      "where": "92 stations since 18 September 2026: Kagoshima Main Line Mojiko to Kurume, Fukuhoku Yutaka Line Orio to Hakata, Kashii Line, Wakamatsu Line.",
+      "brands": "Visa, Mastercard, JCB, American Express, Diners Club, Discover, UnionPay.",
+      "notes": "A full service since 1 April 2026, after a trial.",
+      "src": [["JR Kyushu: release, 8 September 2026", "https://www.jrkyushu.co.jp/railway/touch/pdf/news260908_1.pdf", "PDF, in Japanese"]]
+    }
+  ],
+  "tap_more": {
+    "text": "Visa Japan's list (as of May 2026) also names, among others, the Sapporo subway and trams, the Sendai Subway Tozai Line, the Yokohama Municipal Subway, Yurikamome, Tsukuba Express, the Kobe City Subway, Nishitetsu and the Yui Rail monorail in Naha. Sumitomo Mitsui Card's stera transit, the system most of these railways use, counted 238 announced projects in 46 prefectures at the end of November 2026, buses included.",
+    "src": [
+      ["Visa Japan: transit operators", "https://www.visa.co.jp/pay-with-visa/featured-technologies/contactless/merchants-transit.html", "as of May 2026, in Japanese"],
+      ["stera transit", "https://www.smbc-card.com/kamei/stera/transit/index.jsp", "end of November 2026, in Japanese"]
+    ]
+  },
+  "cash": [
+    {
+      "title": "Plastic IC cards top up with cash",
+      "text": "JR East says Suica and Welcome Suica can only be topped up with cash, not a credit card. PASMO and TOURIST PASMO top up with cash at station machines and buses. Only the phone versions are topped up by card.",
+      "src": [
+        ["JR East: Suica", "https://www.jreast.co.jp/en/multi/pass/suica.html", ""],
+        ["PASMO: TOURIST PASMO", "https://www.pasmo.co.jp/en/tourist-pasmo/", ""]
+      ]
+    },
+    {
+      "title": "Cards in shops, cash as backup",
+      "text": "Japan's national tourism organization (JNTO) says Visa, JCB and Mastercard are the most widely accepted cards and that international cards are generally accepted, but advises always carrying some cash because some rural hotels and shops take cash only.",
+      "src": [
+        ["JNTO: cashless payments", "https://www.japan.travel/en/plan/cashless-payments-in-japan/", ""],
+        ["JNTO: credit cards", "https://www.japan.travel/en/plan/credit-cards/", ""]
+      ]
+    },
+    {
+      "title": "American Express and Discover",
+      "text": "JCB says a shop with a JCB contract can also take American Express, Diners Club, Discover and UnionPay; that means a shop can, not that every shop does. JCB says Discover cardholders can use their cards across JCB's network in Japan (release of 14 May 2026), and that Discover has been accepted at ticket offices and ticket machines of all six JR companies since 1 April 2020, though not at every machine.",
+      "src": [
+        ["JCB: merchant contract", "https://www.jcb.co.jp/promotion/b2b/index.html", "in Japanese"],
+        ["JCB: release, 14 May 2026", "https://www.global.jcb/en/press/2026/202605142300_alliance.html", ""],
+        ["JCB: release, 31 March 2020", "https://www.global.jcb/en/press/2020/202003310001_alliance.html", ""]
+      ]
+    },
+    {
+      "title": "7-Eleven ATMs (Seven Bank)",
+      "text": "Take overseas Visa, Mastercard, UnionPay, American Express, JCB, Discover and Diners Club cards (Seven Bank warns some may still be refused). Up to ¥100,000 per withdrawal, or ¥30,000 with a magnetic stripe. Visa and Mastercard work around the clock; the other brands from just after midnight to just before midnight. Seven Bank says only that fees vary by card brand and doesn't give an amount, so read the ATM screen before you confirm.",
+      "src": [
+        ["Seven Bank: overseas cards", "https://www.sevenbank.co.jp/intlcard/card2.html", ""],
+        ["Seven Bank: services", "https://www.sevenbank.co.jp/intlcard/service2.html", ""]
+      ]
+    },
+    {
+      "title": "Post office ATMs (Japan Post Bank)",
+      "text": "Take Visa, PLUS, Mastercard, Maestro, Cirrus, JCB, UnionPay and Discover; American Express and Diners Club aren't listed. Up to ¥50,000 per withdrawal, and a ¥220 fee may apply to some overseas cards.",
+      "src": [["Japan Post Bank: overseas cards", "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html", ""]]
+    },
+    {
+      "title": "PayPay",
+      "text": "Opening a PayPay account needs a Japanese mobile number; PayPay says overseas numbers can't be used. Only Visa and Mastercard can be added, and overseas-issued cards may not work. Many foreign wallets can pay at PayPay shops through Alipay+, including Alipay, WeChat Pay and Kakao Pay (35 services from 17 countries and regions, release of 29 June 2026), but shops not signed up for Alipay+ have to apply separately, so not every PayPay shop takes them. JNTO's cashless page suggests downloading apps such as PayPay before your trip, which doesn't fit PayPay's own phone-number rule.",
+      "src": [
+        ["PayPay Help: phone numbers", "https://paypay.ne.jp/help/c0032/", "in Japanese"],
+        ["PayPay Help: cards", "https://paypay.ne.jp/help/c0063/", "in Japanese"],
+        ["PayPay: release, 29 June 2026", "https://about.paypay.ne.jp/en/pr/20260629/01/", ""],
+        ["JNTO: cashless payments", "https://www.japan.travel/en/plan/cashless-payments-in-japan/", ""]
+      ]
+    }
+  ],
+  "unconfirmed": [
+    "Whether JR East accepts contactless bank cards at its own gates. Its FAQ site wouldn't open for us, and none of the JR East pages we read mention it.",
+    "An official statement from Keisei (Narita, Skyliner) or JR West on tap-to-ride. They aren't in any list we checked, but neither says no.",
+    "Whether overseas-issued cards can add money to Suica or PASMO in Apple Wallet. Apple only says 'eligible payment card'.",
+    "Whether a plastic Welcome Suica or TOURIST PASMO can be moved into Apple Wallet.",
+    "Which machines sell the regular Suica card.",
+    "Whether PASMO charges a handling fee on refunds, and how long PASMO and ICOCA stay valid if unused.",
+    "Seven Bank's current ATM fee for overseas cards.",
+    "Whether Hankyu and Hanshin take Mastercard: their own pages don't show it, Q-move lists it.",
+    "Whether Nankai's daily fare cap trial (to 31 March 2026) was extended, and how limited express surcharges work with tap-to-ride on Nankai, Kintetsu, Tobu and Keikyu.",
+    "Whether any Tokyo day pass can be loaded onto a contactless bank card.",
+    "Fees and limits at Lawson Bank and AEON Bank ATMs.",
+    "Japan's latest national cashless payment ratio."
+  ],
+  "unreadable": [
+    ["JR East FAQ site", "https://jreastfaq.jreast.co.jp/", "would not open"],
+    ["JR East press releases (PDF)", "https://www.jreast.co.jp/press/", "blocked automated reading"],
+    ["Toei Subway: contactless payment", "https://www.kotsu.metro.tokyo.jp/subway/fare/contactless.html", "blocked automated reading"],
+    ["AEON Bank ATMs", "https://www.aeonbank.co.jp/atm/en/", "blocked automated reading"],
+    ["Lawson Bank: international", "https://www.lawsonbank.jp/international/", "blocked automated reading"],
+    ["Ministry of Economy, Trade and Industry: cashless", "https://www.meti.go.jp/policy/mono_info_service/cashless/index.html", "blocked automated reading"],
+    ["American Express Japan", "https://www.americanexpress.com/jp/services/coverage/", "page error"]
+  ],
+  "faq": [
+    ["Welcome Suica vs regular Suica: what's the difference?",
+     "Welcome Suica has no deposit, lasts 28 days and can't be refunded; it's sold at Narita and Haneda airport stations and at some big JR East stations. A regular Suica costs a ¥500 deposit, has no end date (it lapses after 10 years unused), and you get the deposit and the balance minus a ¥220 fee back at a JR East station. Both top up with cash only."],
+    ["Welcome Suica vs PASMO: which should a tourist get?",
+     "They work on the same trains, buses and shops. PASMO's visitor card, TOURIST PASMO, launched in 2026 and works like Welcome Suica: no deposit, no refund, 28 days. Buy whichever is sold where you land: TOURIST PASMO at Haneda (Keikyu) and Narita (Keisei) stations, Welcome Suica at Narita, Haneda Terminal 3 (Tokyo Monorail) and some JR East stations. PASMO PASSPORT is no longer sold."],
+    ["Can I add Welcome Suica to Apple Wallet?",
+     "JR East's phone option for visitors is a separate iPhone app, Welcome Suica Mobile, which issues a Suica valid for 180 days and is paid with Apple Pay. We found nothing official saying a plastic Welcome Suica can be moved into Wallet. A regular Suica, PASMO or ICOCA can be created in Wallet directly."],
+    ["How do I add Suica to my iPhone as a tourist?",
+     "In Wallet, tap Add, choose Transit Card, pick Suica and tap Add New Card, then choose an amount. Apple lists an iPhone 8 or later (Suica works from iPhone 7), an Apple Account with two-factor authentication and an eligible payment card. Apple doesn't say which card brands work for Suica; JR West says ICOCA in Wallet can be funded with Visa, Mastercard, JCB or American Express credit cards."],
+    ["Does Suica work on Android phones from outside Japan?",
+     "Generally no. Google Wallet needs an Osaifu-Keitai compatible phone for Suica and PASMO, PASMO says Android phones bought outside Japan generally can't use Mobile PASMO, and Google's Pixel phones need a Japanese model (Pixel 10 and earlier) for the chip these cards use. Use a plastic card or tap a contactless bank card instead."],
+    ["Suica vs PASMO vs ICOCA: which is best?",
+     "For getting around they're interchangeable: JR East says Suica works wherever the PASMO, ICOCA and other IC card logos are shown, and PASMO says it works on partner trains and buses in the same nationwide network. The differences are where you can buy and refund them. Suica and PASMO are from the Tokyo area, ICOCA from JR West (Osaka, Kyoto). You can't ride from one IC area into another in one trip."],
+    ["Where can I buy an ICOCA card?",
+     "At JR West ticket machines showing the ICOCA mark and at JR West ticket offices (Midori-no-madoguchi), for ¥2,000 including a ¥500 deposit. Credit cards aren't accepted. The Kansai Airport Station ticket office also sells special designs to visitors with a foreign passport."],
+    ["Can I tap my credit card at train gates in Japan?",
+     "On many lines, yes. Since 25 March 2026, Tokyo Metro, Toei Subway and nine other Kanto railways (including Keikyu to Haneda) accept Visa, Mastercard, JCB, American Express, Diners Club, Discover and UnionPay. Osaka Metro, Nankai, Kintetsu, Hankyu, Hanshin, Fukuoka City Subway and part of JR Kyushu accept it too. It's adult fare only, one card per person, and you can't ride onto JR East lines with it."],
+    ["Can I use Apple Pay on Japanese trains?",
+     "Two ways. Put Suica, PASMO or ICOCA in Apple Wallet, which works on JR and on other lines that take IC cards. Or, on lines that take contactless bank cards, tap your phone with a Visa, Mastercard, JCB, American Express or Discover card in it (the brands Tokyo Metro lists for phones). The second way doesn't work on JR East."],
+    ["Do I still need cash in Japan in 2026?",
+     "Some. JNTO advises carrying cash because some rural hotels and shops take cash only, and plastic IC cards can only be topped up with cash. Seven Bank ATMs at 7-Eleven take overseas Visa, Mastercard, UnionPay, American Express, JCB, Discover and Diners Club cards."],
+    ["Does Japan accept American Express and Discover?",
+     "Often, through JCB: JCB says a shop with a JCB contract can also take American Express and Discover, though not every shop does. JCB says Discover works across its network in Japan and at JR ticket offices and most JR ticket machines. On tap-to-ride lines, check the brands each railway lists; Hankyu, for example, doesn't show Discover."],
+    ["How much does a 7-Eleven ATM charge?",
+     "Seven Bank only says that fees for overseas cards vary by card brand; it doesn't publish an amount, so read the screen before confirming. The limit is ¥100,000 per withdrawal (¥30,000 with a magnetic stripe)."],
+    ["Can tourists use PayPay?",
+     "Not with a PayPay account of your own unless you have a Japanese mobile number: PayPay says overseas numbers can't be used. Many foreign wallets, such as Alipay, WeChat Pay and Kakao Pay, can pay at PayPay shops through Alipay+, but not every PayPay shop takes them."]
+  ]
+}

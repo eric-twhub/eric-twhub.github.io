@@ -1,0 +1,65 @@
+{
+ "page": "/en/yonago/conan-museum/",
+ "dir": "yonago-conan-museum",
+ "_說明": "英文版青山剛昌故鄉館頁的插圖牆，圖與中文版共用（illust/sp/yonago-conan-museum/），說明文字是 yonago-conan-museum.json 的英文版。中文版把網路票、提早閉館兩張提醒卡掛在「怎麼買網路票」「開館時間與休館日」，那兩段舊館結束後會整段消失（找不到 h2 會讓建置停下來），所以英文版改掛在一直都在的「How long the old museum stays open」，並加到期日自動拿掉",
+ "blocks": [
+  {
+   "before": "Inside the museum and around town",
+   "h2": "What you'll see in Conan Town",
+   "intro": "Walk from Conan Station (JR Yura Station) along Conan-dori to the old museum, then on to Conan House Beika Shopping Street to eat. The new museum, due to open in spring 2027, is being built next to the shopping street.",
+   "gallery": [
+    [
+     "station",
+     "Conan Station (JR Yura Station) is about 1.4 km from the old museum: about 20 minutes on foot, or about 5 minutes by taxi"
+    ],
+    [
+     "street",
+     "Conan-dori, from the station to the old museum, is lined with character statues and decorations"
+    ],
+    [
+     "museum",
+     "Allow 30 minutes to an hour for the old museum. Original artwork can't be photographed, in principle, but reproductions and the displays can"
+    ],
+    [
+     "cafe",
+     "There's no restaurant in the old museum; Conan House Beika Shopping Street, about 10 minutes' walk away, has shops such as Cafe Poirot"
+    ],
+    [
+     "newsite",
+     "The new museum is next to Conan House Beika Shopping Street, about 8 minutes from the station along Conan-dori. It's due to open in spring 2027; the date and prices haven't been announced"
+    ],
+    [
+     "luggage",
+     "Visitors can leave luggage free, with limited space at busy times such as long weekends and school holidays"
+    ]
+   ]
+  },
+  {
+   "end_of": "How long the old museum stays open",
+   "remind": [
+    [
+     "r-ticket",
+     "Online tickets close the day before",
+     "To get in now, buy an online ticket on the official ticket site by the day before. If online tickets sell out, there are no tickets at the door.",
+     "2027-01-11"
+    ],
+    [
+     "r-early",
+     "Early closing on Jan 2, 2027",
+     "On Jan 2, 2027, last entry is 16:00 and the museum closes at 16:30.",
+     "2027-01-02"
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-bus",
+     "The two bus companies' stops are in different places",
+     "Hinomaru Bus's 'Yura-eki-iriguchi' stop is in front of Yura Post Office, not the station; only Nikko Bus's 'Yura-eki' stop is in front of the station."
+    ]
+   ]
+  }
+ ]
+}

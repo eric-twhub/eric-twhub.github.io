@@ -1,0 +1,32 @@
+{
+ "page": "/en/japan-burton-rental/",
+ "dir": "japan-burton-rental",
+ "_說明": "英文版 Burton 租借頁的插圖牆，圖與中文版共用（illust/sp/japan-burton-rental/），說明文字是 japan-burton-rental.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What you get",
+   "intro": "A board, bindings and boots are delivered as a set to the address you give; when you're done, pack them back the way they came and send them back.",
+   "gallery": [
+    ["set", "The board, bindings and boots come together in one board bag, with a cash-on-delivery return slip already inside"],
+    ["stepon", "The bindings and boots are all STEP ON: step in to lock, and pull up the lever at the heel to release"],
+    ["hotel", "The delivery address can be a hotel, but convenience store pickup isn't available, and there's no delivery to Okinawa or remote islands"],
+    ["days", "Plans come in 7, 15 or 30 days only: 3 days on the snow still costs 7 days, and returning early gets no partial refund"],
+    ["kids", "Children's sets come in two sizes, about 5 to 8 and about 8 to 12 years old; children's boots go up to 23 cm, and bigger feet need a women's set"]
+   ]
+  },
+  {
+   "end_of": "How to rent",
+   "remind": [
+    ["r-day", "The delivery date is day one of the rental", "The delivery date is the first day of the rental. Burton recommends the day before you ski, because deliveries may arrive in the afternoon or later; to change the address, contact them at least a week before the start date."]
+   ]
+  },
+  {
+   "end_of": "Receiving and returning",
+   "remind": [
+    ["r-check", "Open and check it the day it arrives", "If you don't report a problem within 24 hours of receiving it, everything is treated as being in order, and later claims aren't accepted. Boots or a helmet that don't fit can be exchanged, paying shipping both ways."],
+    ["r-return", "Hand it over by the last day; it doesn't have to arrive", "It counts as returned once you hand it to the courier on the return slip by the last day of the rental. If you use another courier, you pay the shipping, and late returns are charged extra for each day."]
+   ]
+  }
+ ]
+}

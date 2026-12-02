@@ -1,0 +1,68 @@
+{
+ "page": "/en/ishigaki/ferry/",
+ "dir": "ishigaki-ferry",
+ "_說明": "英文版石垣島船票頁的插圖牆，圖與中文版共用，說明文字是 ishigaki-ferry.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Buy online or at the port",
+   "h2": "What the Yaeyama islands look like",
+   "intro": "Taketomi, Iriomote, Kohama, Kuroshima and Hateruma are all reached by boat from Ishigaki port; for Yubu Island you go to Iriomote first and cross by water buffalo cart.",
+   "gallery": [
+    [
+     "taketomi",
+     "10 to 15 minutes by boat from Ishigaki; an old village of red-tiled roofs, stone walls and white sand lanes, about 15 minutes on foot from the port"
+    ],
+    [
+     "iriomote",
+     "A World Natural Heritage site since 2021, about 90% forest; 40 to 45 minutes by boat to Ohara port, while Uehara port on the north side is the one more often cancelled in winter"
+    ],
+    [
+     "yubu",
+     "Cross the shallow sea from Iriomote by water buffalo cart in about 15 minutes (Yubu Island's official site gives ¥2,000 for adults for the round-trip cart plus admission)"
+    ],
+    [
+     "kohama",
+     "25 to 30 minutes by boat from Ishigaki"
+    ],
+    [
+     "kuroshima",
+     "25 to 30 minutes by boat from Ishigaki"
+    ],
+    [
+     "hateruma",
+     "Japan's southernmost inhabited island; only Anei runs boats, taking 60 to 90 minutes across open sea, so cancellations are more common"
+    ]
+   ]
+  },
+  {
+   "end_of": "Which company to choose",
+   "remind": [
+    [
+     "r-company",
+     "The two companies' tickets aren't interchangeable",
+     "You can't use one ferry company's ticket on the other's boats (the shared ticket ended in 2020), so come back with the same company you went out with."
+    ]
+   ]
+  },
+  {
+   "end_of": "When ferries are cancelled",
+   "remind": [
+    [
+     "r-uehara",
+     "When Uehara is cancelled, go to Ohara",
+     "In winter, when the north wind blows, Iriomote's Uehara port is often cancelled; take the boat to Ohara and change to the connecting bus. You need a ticket to Uehara to get the bus voucher."
+    ]
+   ]
+  },
+  {
+   "end_of": "On Taketomi and Iriomote",
+   "remind": [
+    [
+     "r-wet",
+     "No boarding in wet clothes",
+     "Both ferry companies refuse passengers in wet clothes, so after snorkelling or swimming, change before you board."
+    ]
+   ]
+  }
+ ]
+}

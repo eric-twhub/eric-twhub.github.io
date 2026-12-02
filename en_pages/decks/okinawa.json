@@ -1,0 +1,1042 @@
+{
+ "_of": "bace2fff",
+ "zh_json": "okinawa-decks.json",
+ "region": "沖繩",
+ "places": {
+  "那霸": "Naha",
+  "名護": "Nago",
+  "今歸仁": "Nakijin",
+  "宇流麻": "Uruma",
+  "中城": "Nakagusuku",
+  "讀谷": "Yomitan",
+  "恩納": "Onna",
+  "南城": "Nanjo",
+  "糸滿": "Itoman",
+  "宜野灣": "Ginowan",
+  "國頭": "Kunigami",
+  "座間味": "Zamami",
+  "渡嘉敷": "Tokashiki"
+ },
+ "cells": {
+  "8:00～20:00（斷崖步道開到日落）": "8:00–20:00 (the clifftop path is open until sunset)",
+  "11:15～19:30（上午正殿開幕典禮不開）": "11:15–19:30 (closed in the morning for the Seiden reopening ceremony)",
+  "12:00～19:00（上午正殿開幕典禮不開）": "12:00–19:00 (closed in the morning for the Seiden reopening ceremony)",
+  "6:00 起開放看初日出，8:30 前免費；之後照常收費": "Opens from 6:00 for the New Year's sunrise, free before 8:30; usual charges after that",
+  "6:30 起冬至看日出活動，8:30 前免費（雨天取消）；之後照常收費": "Winter solstice sunrise event from 6:30, free before 8:30 (cancelled if it rains); usual charges after that",
+  "8:00～19:00（斷崖步道開到日落）": "8:00–19:00 (the clifftop path is open until sunset)",
+  "8:00～19:00（斷崖步道開到日落；年末年始以官網為準）": "8:00–19:00 (the clifftop path is open until sunset; New Year: check the official site)",
+  "9:00～17:30（營業時間外不能進）": "9:00–17:30 (no entry outside these hours)",
+  "9:00～17:30（這個月的臨時休館日官網還沒公布）": "9:00–17:30 (this month's extra closing days aren't announced yet)",
+  "9:30～12:00、13:00～16:30（12:00～13:00 暫停參觀）": "9:30–12:00, 13:00–16:30 (closed to visitors 12:00–13:00)",
+  "官網沒寫開放時間": "Hours not stated",
+  "官網沒寫（沒有定休日）": "Not stated (no regular closing day)",
+  "要消費（價格官網沒寫）": "Order required (price not stated)",
+  "通行自由": "Open access",
+  "週一休": "Closed Mondays"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {
+  "139278": [
+   "Shurijo Castle Park admission ticket",
+   "Naha"
+  ],
+  "573416": [
+   "Kouri Ocean Tower ticket",
+   "Kouri Island"
+  ],
+  "172948": [
+   "Katsuren Castle ruins admission ticket",
+   "Uruma"
+  ]
+ },
+ "free_intro": "These don't need a ticket, or their official pages don't say they charge. For viewpoints on capes, in parks, on bridges and on outlying islands, official pages mostly describe only the scenery and give neither opening hours nor prices; the table says \"Not stated\" in those cases.",
+ "unverified": {
+  "識名園（勸耕台）：NAHANAVI 有開園時間與票價，但勸耕台看得到什麼官方沒寫，先不放": "Shikinaen garden (its Kankodai viewpoint): NAHANAVI gives the opening hours and prices, but nothing official says what you can see from the Kankodai, so it's left out for now",
+  "齋場御嶽：南城市觀光協會寫 11～2 月 9:00～17:30（最後售票 16:45）、農曆 5/1～3 與 10/1～3 休，但沒寫票價，官方網站 okinawa-nanjo.jp 連不上；官方也不是當展望處介紹，只列為知念岬的附近景點": "Sefa-utaki (斎場御嶽): the Nanjo City tourism association gives 9:00 to 17:30 from November to February (last tickets 16:45), closed on the 1st to 3rd of the 5th and 10th lunar months, but not the price, and the official site okinawa-nanjo.jp couldn't be reached. It isn't presented officially as a viewpoint either, only as a sight near Chinen Cape",
+  "大石林山：已改名 Asmui Hikes（アスムイハイクス），大人 2,500 円、9:30～17:30（最後受理 16:00），官網把它當森林步道介紹，沒寫展望台，先不放": "Daisekirinzan (大石林山): renamed Asmui Hikes (アスムイハイクス), adults ¥2,500, 9:30 to 17:30 (last admission 16:00); the official site presents it as a forest trail and doesn't mention an observatory, so it's left out for now",
+  "平和祈念公園：官網只寫公園在可眺望東南方海岸線的台地上、北側有展望廣場，沒寫展望廣場看得到什麼、開放時間，先不放": "Peace Memorial Park (平和祈念公園): the official site only says the park is on a plateau overlooking the south-east coastline and has a viewing plaza on its north side; it doesn't say what you can see from the plaza or when it's open, so it's left out for now",
+  "末吉公園、漫湖公園、波上宮：沒找到官方把展望處當景點介紹的頁面": "Sueyoshi Park, Manko Park and Naminoue Shrine: no official page found presenting a viewpoint there as a sight",
+  "那霸市役所、沖繩縣廳：沒找到官方介紹一般人可以上去看景的樓層": "Naha City Hall and the Okinawa Prefectural Office: no official information found on a floor the public can go up to for the view",
+  "海之驛 Ayahashi 館（海中道路）：宇流麻市觀光物產協會寫 360 度海景，但沒寫有展望台；市府頁面寫 2 樓每週一與 12/29～1/3 休，先不放": "Umi no Eki Ayahashi-kan (海の駅あやはし館, on the Kaichu Road): the Uruma City tourism association mentions 360-degree sea views but not an observatory, and the city's page says the 2nd floor is closed every Monday and Dec 29 to Jan 3, so it's left out for now",
+  "嘉津宇岳：名護市觀光協會寫山頂可一覽名護市區與海、免費、建議白天去，但大眾運輸怎麼到沒寫，先不放；八重岳：沒找到官方的展望處介紹": "Mt. Katsu (嘉津宇岳): the Nago City tourism association says the summit looks over Nago and the sea, it's free and best visited by day, but not how to get there by public transport, so it's left out for now. Mt. Yae (八重岳): no official description of a viewpoint found",
+  "玉泉洞（Okinawa World）周邊：沒有官方介紹的展望設施": "Around Gyokusendo (Okinawa World): no officially described viewing facility",
+  "宮城海岸、北谷：是海岸散步區，不是展望設施": "Miyagi Coast and Chatan: seaside walking areas, not viewing facilities",
+  "運天展望台、Warumi 大橋展望所、乙羽岳展望台（今歸仁）：觀光協會有介紹，但開放時間沒寫": "Unten observatory, Warumi Bridge viewpoint and Mt. Otoha observatory (Nakijin): the tourism association describes them but gives no opening hours",
+  "中城城跡、今歸仁城跡、部瀨名、古宇利海洋塔、萬座毛、喜屋武岬、嘉數高台、名護城公園：官網沒有寫到附近景點的步行分鐘，所以沒有附近順便去": "Nakagusuku Castle, Nakijin Castle, Busena, Kouri Ocean Tower, Manzamo, Cape Kyan, Kakazu Heights and Nago Castle Park: the official sites don't give walking times to nearby sights, so they have no nearby list",
+  "HOTEL STRATA NAHA 15 樓 Sky Salon：住客以外也能用，週四～日 18:00～23:00，桌費每人 500 円＋點一杯飲料，限 20 歲以上，美榮橋站走約 30 秒；樓層不高、官網沒描述景色，先不放": "HOTEL STRATA NAHA 15th-floor Sky Salon: open to non-guests, Thursday to Sunday 18:00 to 23:00, table charge ¥500 per person plus one drink, 20 and over only, about 30 seconds from Miebashi Station; it isn't very high and the official site doesn't describe the view, so it's left out for now",
+  "道之驛嘉手納 4 樓展望所：8:30～22:00 全年無休，可以看嘉手納基地；收費與巴士交通官網這頁沒寫，先不放": "Michi-no-Eki Kadena 4th-floor viewing area: 8:30 to 22:00, open all year, with a view of Kadena Air Base; the official page doesn't give prices or bus access, so it's left out for now",
+  "海洋博公園 美ら島植物園的遠見台（36 公尺）：大人 760 円、8:30～17:30，週三休；在美麗海水族館同一個公園，先不放": "The 36 m Toomidai lookout in the botanical garden (美ら島植物園) in Ocean Expo Park: adults ¥760, 8:30 to 17:30, closed Wednesdays; it's in the same park as the Churaumi Aquarium, so it's left out for now",
+  "名護嵐山展望台：免費，開放時間官網沒寫": "Nago Arashiyama observatory: free, but the official site doesn't give opening hours",
+  "慶良間 女瀨崎、Chishi、北濱等展望台：開放時間官網沒寫": "Other Kerama observatories, such as the sunset observatory (女瀬の崎), Chishi and Kitahama: the official sites don't give opening hours",
+  "茅打バンタ（國頭村）：觀光廳的多語解說資料寫是 80 公尺斷崖上的展望台，看得到國頭西海岸和東海的夕陽；但國頭村觀光協會官網沒有這個地點，開放時間、收不收費和大眾運輸都沒有官方資料": "Kayauchi Banta (茅打バンタ, Kunigami): the Japan Tourism Agency's multilingual explanatory text describes it as an observatory on an 80 m cliff with views of Kunigami's west coast and sunsets over the East China Sea, but the Kunigami Village tourism association's site doesn't list it, and there's no official information on hours, prices or public transport",
+  "Hotel Collective（那霸）：餐廳與酒吧在 3～4 樓，不是高樓": "Hotel Collective (Naha): its restaurant and bar are on the 3rd and 4th floors, not high up",
+  "La'gent Hotel 沖繩那霸 17 樓 ROOFTOP17、沖繩 Harbor View 飯店：查證時官網連不上": "La'gent Hotel Okinawa Naha 17th-floor ROOFTOP17 and Okinawa Harbor View Hotel: the official sites couldn't be reached when checked",
+  "凱悅那霸：官網餐廳頁打不開，沒查到": "Hyatt Regency Naha: the restaurant page of the official site wouldn't open, so it couldn't be checked"
+ },
+ "decks": {
+  "shurijo": {
+   "_of": "8a7a4411",
+   "name": "Shurijo Castle Park paid area and Agari-no-Azana (首里城公園 東のアザナ)",
+   "short": "Shurijo paid area",
+   "area": "Shuri",
+   "near": "About 15 min walk from Shuri monorail station to Shureimon gate; about 1 min from the Shurijo-mae (首里城前) bus stop",
+   "desc": "Agari-no-Azana, a lookout platform at the castle's eastern end, is inside the paid area, about 140 m above sea level. It looks over the town outside the castle and over the area behind the Seiden main hall (Ouchibara), and on clear days you can see Kudaka Island. The Seiden, which burned down in 2019, reopened to the public on Nov 23, 2026.",
+   "floor": "Agari-no-Azana: a lookout platform at the castle's eastern end, about 140 m above sea level",
+   "hours": "April to November 8:30–19:00; December to March 8:30–18:00",
+   "last": "April to November 18:30; December to March 17:30",
+   "closed": "No regular closing day stated",
+   "price_detail": "Adults ¥1,000, high school students ¥760, elementary and junior high school students ¥370, under 6 free. The price is the same whether or not you go into the Seiden. Show a monorail one-day or two-day pass at the window for the group price (adults ¥800). Holders of a disability certificate and one companion go free. Cards, transport IC cards and various QR-code payments are accepted",
+   "book": "No booking needed for the paid area outside the Seiden, including Agari-no-Azana. Going inside the Seiden needs a booking: buy an entry ticket with a timed slot for viewing the inside. Slots from Jan 1, 2027 go on sale at 13:00 on the 1st of the month two months before; if there are places left on the day, they're sold online and at the Kofukumon ticket office until 15 min before the slot starts",
+   "station": "Take the monorail (Yui Rail) from Naha Airport Station about 27 min to Shuri Station (adults ¥360), then walk about 15 min from the south exit to Shureimon gate; or from Shuri Station take Naha Bus 7 or 8 (Shurijo Shitamachi line) to Shurijo-mae (首里城前), about 1 min walk to Shureimon. Buses 1, 14, 17 and 346 go to Shurijo Koen Iriguchi (首里城公園入口), about 5 min on foot. By taxi about 40 to 60 min from Naha Airport, about 15 to 25 min from Kokusai-dori. The official site recommends public transport, as the car parks are often full in the morning. Agari-no-Azana is in the paid area (inside the Hoshinmon gate)",
+   "notes": {
+    "2026-11-23": "The Seiden at Shurijo reopens to the public from noon today, and adult admission rises to ¥1,000 from today; going inside the Seiden needs a booking for a 30-minute slot"
+   },
+   "nearby": {
+    "龍潭": [
+     "Ryutan pond (龍潭)",
+     "you pass it on the way from Shuri Station; once past Ryutan you're almost at Shurijo Castle Park"
+    ],
+    "圓鑑池與弁財天堂": [
+     "Enkanchi pond and Benzaitendo hall",
+     "right next to Ryutan"
+    ],
+    "首里杜館": [
+     "Suimui-kan (首里杜館)",
+     "the rest house at the park entrance, with toilets, a free rest area, a café and a restaurant"
+    ]
+   },
+   "_zh": {
+    "name": "首里城公園 有料區域・東のアザナ",
+    "short": "首里城有料區",
+    "area": "首里",
+    "near": "單軌首里站走約 15 分到守禮門；巴士「首里城前」走約 1 分",
+    "desc": "城郭東端的物見台「東のアザナ」在有料區域裡，標高約 140 公尺，可以眺望城外的街景，以及正殿後方、御內原一帶，天氣好時看得到久高島。2019 年燒毀的正殿，2026/11/23 重新公開。",
+    "floor": "東のアザナ：城郭東端的物見台，標高約 140 公尺",
+    "hours": "4～11 月 8:30～19:00；12～3 月 8:30～18:00",
+    "last": "4～11 月 18:30；12～3 月 17:30",
+    "closed": "官網沒寫定休日",
+    "price_detail": "大人 1,000 円、高中生 760 円、國中小學生 370 円、未滿 6 歲免費。有沒有進正殿都是同一個價。在窗口出示單軌一日券、二日券可算團體價（大人 800 円）。持身障手帳本人與 1 名陪同者免費。可刷卡、交通 IC 卡（含悠遊卡）、多種條碼支付",
+    "book": "東のアザナ等正殿以外的有料區域不用預約；正殿內部是預約制，要買附時段的「入場券（正殿內觀覽預約あり）」，2027/1/1 以後的場次在入場日兩個月前的 1 日 13:00 開賣，當天有空位才會在網路與廣福門售票處賣到時段開始前 15 分",
+    "station": "單軌電車（ゆいレール）從那霸機場站約 27 分到首里站（大人 360 円），從首里站南口走約 15 分到守禮門；或在首里站前轉那霸巴士 7、8 號首里城下町線到「首里城前」，走約 1 分到守禮門；1、14、17、346 號到「首里城公園入口」走約 5 分。計程車從那霸機場約 40～60 分、從國際通約 15～25 分。官網建議搭大眾運輸，上午停車場常客滿。東のアザナ在有料區域（奉神門以內）",
+    "notes": {
+     "2026-11-23": "正殿今天中午起重新公開，入場費從今天起改為大人 1,000 円；進正殿內部要預約 30 分一個的時段"
+    },
+    "nearby": [
+     "龍潭",
+     "圓鑑池與弁財天堂",
+     "首里杜館"
+    ]
+   }
+  },
+  "busena": {
+   "_of": "8ea9215d",
+   "name": "Busena Marine Park underwater observatory (ブセナ海中公園)",
+   "short": "Busena underwater observatory",
+   "area": "Busena",
+   "near": "Busena Resort-mae (ブセナリゾート前) bus stop, then about 15 min on foot through the park or the free shuttle",
+   "desc": "You walk along a pier from the shore to the observatory tower in the sea and go down a spiral staircase to an observation room below the surface, where 24 windows give a 360-degree view of coral reef and tropical fish; it works on rainy days too. The tower has only a steep spiral staircase (about 50 steps) and no lift; wheelchairs and pushchairs have to be left at the entrance.",
+   "floor": "Observation room below sea level (holds 24 people at a time)",
+   "hours": "November to March 9:00–17:30; April to October 9:00–18:00",
+   "last": "November to March 17:00; April to October 17:30",
+   "closed": "No regular closing day, but there are extra closing days every month: Dec 6, Dec 13, Dec 18, Dec 22, Dec 25 and Dec 29; those from January aren't announced yet. It also closes when the sea is rough",
+   "price_detail": "Underwater observatory: adults (high school and older) ¥1,050, children (4 to junior high) ¥530; combined ticket with the glass-bottom boat: adults ¥2,100, children ¥1,050. Group prices for 10 or more. Holders of a disability certificate and one companion pay half. Cards are only accepted at the ticket office (Beach House), until 16:30; no e-money",
+   "book": "No booking needed; individuals and small parties go in in order of arrival. Only groups of 10 or more can book",
+   "station": "By regular bus get off at Busena Resort-mae (ブセナリゾート前); by airport limousine bus at The Busena Terrace (ザ・ブセナテラス); the official site doesn't say how far it is on foot from there. By car about 5 min from Kyoda IC on the Okinawa Expressway, with a free car park for about 200 cars (tell the guard you're going to the marine park). From the ticket office (Beach House) next to the car park it's about 15 min on foot to the underwater observatory, or take the free shuttle inside the park (about every 20 min; from November to March the last one to the observatory leaves the ticket office at 16:40)",
+   "_zh": {
+    "name": "部瀨名海中公園 海中展望塔（ブセナ海中公園）",
+    "short": "海中展望塔",
+    "area": "部瀨名",
+    "near": "巴士「ブセナリゾート前」下車，園內走約 15 分或搭免費接駁車",
+    "desc": "從海岸走棧橋到海中的展望塔，下螺旋梯到海面下的展望室，360 度、24 面窗看珊瑚礁與熱帶魚，下雨天也能看。塔內只有很陡的螺旋梯（約 50 階），沒有電梯，輪椅與嬰兒車要寄放在入口。",
+    "floor": "海面下的展望室（一次可容納 24 人）",
+    "hours": "11～3 月 9:00～17:30；4～10 月 9:00～18:00",
+    "last": "11～3 月 17:00；4～10 月 17:30",
+    "closed": "沒有定休日，但每月有臨時休館日：12/6、12/13、12/18、12/22、12/25、12/29；1 月以後的臨時休館日官網還沒公布。海況不好時也會停止營業",
+    "price_detail": "海中展望塔：大人（高中以上）1,050 円、小孩（4 歲到國中）530 円；加玻璃船的套票大人 2,100 円、小孩 1,050 円。10 人以上有團體價。持身障手帳本人與 1 名陪同者半價。只有售票處（ビーチハウス）能刷卡，收到 16:30；不收電子錢包",
+    "book": "不用預約，個人與 10 人以下照到場順序入場；10 人以上團體才收預約",
+    "station": "路線巴士在「ブセナリゾート前」下車，機場利木津巴士在「ザ・ブセナテラス」下車，官網沒寫下車後走幾分。開車從沖繩自動車道許田 IC 約 5 分，免費停車場約 200 台（跟警衛說來海中公園）。停車場旁的售票處（ビーチハウス）走到海中展望塔約 15 分，也可以搭園內免費接駁車（約 20 分一班；11～3 月要去展望塔的末班 16:40 從售票處發車）"
+   }
+  },
+  "kouritower": {
+   "_of": "62498a34",
+   "name": "Kouri Ocean Tower (古宇利オーシャンタワー)",
+   "short": "Kouri Ocean Tower",
+   "area": "Kouri Island",
+   "near": "Mostly reached by car; regular buses only go as far as Yagaji Island, before the Kouri Bridge",
+   "desc": "A white observation tower 82 m above sea level, facing the Kouri Bridge. The 2nd and 3rd floors are indoor viewing floors, and the roof is an outdoor Ocean Deck where you can ring a bell of happiness. From the entrance a self-driving cart takes about 8 min through a subtropical garden to the foot of the tower, with views of the Kouri Bridge and the sea on the way.",
+   "floor": "Indoor viewing on the 2nd and 3rd floors and the rooftop Ocean Deck (82 m above sea level); the roof is stairs only and closes in bad weather",
+   "hours": "10:00–18:00",
+   "last": "17:30",
+   "closed": "Open all year; closes temporarily in typhoons and other bad weather",
+   "price_detail": "Admission covers the self-driving cart, the shell museum and the tower: adults (16 and over) ¥1,000, ages 6 to 15 ¥500, under school age free (the junior and senior high school ticket has been discontinued). Holders of a disability certificate and one companion pay half (adults ¥500). 15% off for groups of 20 or more. You don't need admission just for the restaurant and shops, but then you can't go into the tower",
+   "book": "No booking needed; the official site sells advance admission and combo tickets online",
+   "station": "Mostly by rental car: from Naha about 1 hour 30 min to 2 hours via the Okinawa Expressway, about 40 min from Kyoda IC, about 25 min from the Churaumi Aquarium; car park for 200 cars. Regular buses only go as far as Yagaji Island, before the Kouri Bridge: at Nago bus terminal change to bus 72 (Yagaji line), get off at Untenbaru Iriguchi (運天原入口), then take a taxi about 15 min or walk about 30 to 40 min",
+   "_zh": {
+    "name": "古宇利海洋塔（古宇利オーシャンタワー）",
+    "short": "古宇利海洋塔",
+    "area": "古宇利島",
+    "near": "主要靠開車；路線巴士只到古宇利大橋前的屋我地島",
+    "desc": "海拔 82 公尺的白色展望塔，正對古宇利大橋。2、3 樓是室內展望樓層，屋頂是戶外的 Ocean Deck，可以敲「幸福之鐘」。從入口搭約 8 分的自動駕駛園內車穿過亞熱帶庭園到塔下，沿途也看得到古宇利大橋與海。",
+    "floor": "2、3 樓室內展望、屋頂 Ocean Deck（海拔 82 公尺）；上屋頂只有樓梯，天候不好時不開",
+    "hours": "10:00～18:00",
+    "last": "17:30",
+    "closed": "年中無休；颱風等天候不好時臨時休園",
+    "price_detail": "入園費含自動駕駛園內車、貝殼博物館、展望塔：大人（16 歲以上）1,000 円、6～15 歲 500 円、未上小學免費（國高中生票已取消）。持身障手帳本人與 1 名陪同者半價（大人 500 円）。20 人以上 85 折。只去餐廳、商店不用入園費，但不能進塔",
+    "book": "不用預約；官網有網路預售入園券與套票",
+    "station": "交通主要是租車：那霸走沖繩自動車道約 1 小時 30 分～2 小時，許田 IC 約 40 分，美麗海水族館約 25 分；停車場 200 台。路線巴士只到古宇利大橋前的屋我地島：在名護巴士總站轉 72 號屋我地線，「運天原入口」下車，再搭計程車約 15 分或走約 30～40 分"
+   }
+  },
+  "nakijin": {
+   "_of": "7f386e43",
+   "name": "Nakijin Castle ruins (今帰仁城跡)",
+   "short": "Nakijin Castle",
+   "area": "Nakijin",
+   "near": "Right at the Nakijinjo-ato (今帰仁城跡) stop of the Yanbaru Express bus",
+   "desc": "A mountain castle about 100 m above sea level on the Motobu Peninsula, with long, winding walls. The highlights are the tall stone walls and the views; from the north side of the Ouchibara area inside the castle you look out over the sea. The Kanhizakura cherry trees bloom every year from mid-January to early February.",
+   "floor": "Main enclosure and Ouchibara on the high ground inside the castle (the site is about 100 m above sea level)",
+   "hours": "January to April and September to December 8:00–18:00; May to August 8:00–19:00",
+   "last": "January to April and September to December 17:30; May to August 18:30",
+   "closed": "Open all year; closes temporarily when there's a storm warning, thunderstorms or other danger. The history and culture center next door is closed Mondays and Dec 29 to Jan 3",
+   "price_detail": "Adults ¥1,000, junior and senior high school students ¥500, elementary school and younger free; groups of 10 or more: adults ¥800, junior and senior high ¥400, and individuals can also get the group price by buying at the ticket office outside the castle. Holders of a disability or rehabilitation certificate and one companion go free. The Nakijin Village History and Culture Center next door is free",
+   "book": "No booking needed; the official site sells e-tickets through Asoview",
+   "station": "The Yanbaru Express bus (the airport line from Naha Airport and central Naha) stops right at Nakijinjo-ato (今帰仁城跡). Okinawa Bus Motobu Peninsula lines 65 and 66 stop at Nakijinjo-ato Iriguchi (今帰仁城跡入口), about 15 min on foot. By car about 110 km from Naha Airport, about 2 hours 45 min; free car parks for about 320 cars (car park 1 has been closed since Sep 1, 2026 for nearby works; use car parks 2 to 4)",
+   "notes": {
+    "2027-01-30": "The 20th Nakijin Gusuku Cherry Blossom Festival runs Jan 30 to Feb 7; the official site hasn't yet announced the programme, or whether there are extended hours or evening light-ups"
+   },
+   "_zh": {
+    "name": "今歸仁城跡",
+    "short": "今歸仁城跡",
+    "area": "今歸仁",
+    "near": "やんばる急行巴士「今帰仁城跡」下車就到",
+    "desc": "建在本部半島標高約 100 公尺處的山城，城牆蜿蜒很長。看點是高高的石牆與好視野，城內「御內原」北側可以一覽大海。每年 1 月中旬到 2 月初寒緋櫻盛開。",
+    "floor": "城內高處的主郭、御內原一帶（城址標高約 100 公尺）",
+    "hours": "1～4 月、9～12 月 8:00～18:00；5～8 月 8:00～19:00",
+    "last": "1～4 月、9～12 月 17:30；5～8 月 18:30",
+    "closed": "年中無休；暴風警報或雷雨等危險時臨時關閉。旁邊的歷史文化中心每週一與 12/29～1/3 休館",
+    "price_detail": "大人 1,000 円、國高中生 500 円、小學生以下免費；10 人以上團體大人 800 円、國高中生 400 円，個人在城外售票處買也能用團體價。持身障手帳、療育手帳本人與 1 名陪同者免費。旁邊的今歸仁村歷史文化中心免費",
+    "book": "不用預約；官網有 Asoview 電子票",
+    "station": "やんばる急行巴士（從那霸機場、那霸市區發車的機場線）在「今帰仁城跡」下車就到；沖繩巴士本部半島線 65、66 號在「今帰仁城跡入口」下車走約 15 分。開車從那霸機場約 110 公里、約 2 小時 45 分；免費停車場約 320 台（第 1 停車場 2026/9/1 起因周邊工程暫時封閉，改停第 2～4 停車場）",
+    "notes": {
+     "2027-01-30": "第 20 屆今歸仁 Gusuku 櫻花祭 1/30～2/7；活動內容與有沒有延長開放、夜間點燈，官網還沒公布"
+    }
+   }
+  },
+  "katsuren": {
+   "_of": "121a083b",
+   "name": "Katsuren Castle ruins (勝連城跡)",
+   "short": "Katsuren Castle",
+   "area": "Katsuren",
+   "near": "Bus 52 (Yokatsu line) from Naha bus terminal (the official site doesn't give the stop name)",
+   "desc": "The 15th-century castle of Amawari, built using natural cliffs on a hill at the base of the Katsuren Peninsula, about 60 to 98 m above sea level. From the highest enclosure, the Ichi-no-kuruwa, you see the northern mountains around Kin Bay and Uruma's outlying islands to the north, and the Chinen Peninsula, Kudaka Island and Nakagusuku Castle to the south. The way up to the Yon-no-kuruwa is a steep slope (there's an electric cart), and above the San-no-kuruwa it's stone steps.",
+   "floor": "Ichi-no-kuruwa (the highest point of the castle, about 98 m above sea level)",
+   "hours": "9:00–18:00",
+   "last": "17:30",
+   "closed": "Open all year; closes temporarily in bad weather or for maintenance",
+   "price_detail": "Admission includes the permanent exhibition at Amawari Park at the foot of the hill: adults (high school and older) ¥850, children (junior high and younger) ¥550; groups of 20 or more ¥680 / ¥440; preschool children free; holders of a disability certificate and companions free. Permanent exhibition only: ¥600 / ¥300. Cash, credit cards, QR-code payments and e-money accepted",
+   "book": "No booking needed; the official site sells online tickets",
+   "station": "By regular bus: bus 52 (Yokatsu line) from Naha bus terminal, or bus 61 (Maehara line) from PARCO CITY, both toward Yakena bus terminal; the official site doesn't say which stop to get off at or how far to walk. By car about 80 min from Naha Airport; free car park for 148 cars (9:00–18:00)",
+   "nearby": {
+    "Amawari Park": [
+     "Amawari Park (あまわりパーク)",
+     "right at the foot of the castle hill; the castle ticket includes its permanent exhibition"
+    ]
+   },
+   "_zh": {
+    "name": "勝連城跡",
+    "short": "勝連城跡",
+    "area": "勝連",
+    "near": "那霸巴士總站搭 52 號與勝線（官網沒寫下車站名）",
+    "desc": "15 世紀阿麻和利的居城，利用天然斷崖建在勝連半島根部的丘陵上，標高約 60～98 公尺。從最高的一之曲輪往北看得到金武灣周圍的北部山地與宇流麻的離島，往南看得到知念半島、久高島與中城城跡。到四之曲輪是陡坡（有電動車接送），三之曲輪以上是石階。",
+    "floor": "一之曲輪（城跡最高處，標高約 98 公尺）",
+    "hours": "9:00～18:00",
+    "last": "17:30",
+    "closed": "年中無休；天候不好或設施檢修時會臨時休館",
+    "price_detail": "門票含山腳 Amawari Park（あまわりパーク）常設展：大人（高中以上）850 円、小孩（國中以下）550 円；20 人以上團體 680／440 円；未上學兒童免費；持身障手帳本人與陪同者免費。只看常設展 600／300 円。可付現金、信用卡、條碼支付、電子錢包",
+    "book": "不用預約；官網有網路票",
+    "station": "路線巴士：那霸巴士總站搭 52 號與勝線，或從 PARCO CITY 搭 61 號前原線，兩線都往屋慶名巴士總站；官網沒寫在哪一站下車、走幾分。開車從那霸機場約 80 分，免費停車場普通車 148 台（9:00～18:00）",
+    "nearby": [
+     "Amawari Park"
+    ]
+   }
+  },
+  "nakagusuku": {
+   "_of": "ff5740dc",
+   "name": "Nakagusuku Castle ruins (中城城跡)",
+   "short": "Nakagusuku Castle",
+   "area": "Nakagusuku",
+   "near": "No direct bus; the official site suggests changing and then calling a mobi shared ride",
+   "desc": "A mountain castle on a limestone hill 150 to 170 m above sea level, with well-preserved curving walls. From the castle you see Nakagusuku Bay and the Pacific to the east, Ginowan and the East China Sea to the west, the Katsuren Peninsula and Yomitan to the north, and Yonabaru and the Chinen Peninsula to the south. On New Year's Day it opens early for the first sunrise; it's still dark and cold on the heights, so bring a torch and warm clothes.",
+   "floor": "Highest point of the castle (the hill is 150 to 170 m above sea level)",
+   "hours": "October to April 8:30–17:30; May to September 8:30–18:30",
+   "last": "October to April 17:00; May to September 18:00 (the gates close 30 min after ticket sales end)",
+   "closed": "Open all year; visits may be restricted without notice for weather, repairs or events. From October 2026 to February 2027 the north wall of the Ichi-no-kuruwa is being repaired and parts are off limits",
+   "price_detail": "Adults ¥500, junior and senior high school students ¥300, elementary school children ¥200; groups of 20 or more ¥400 / ¥200 / ¥100; preschool children with a parent free; holders of a disability or rehabilitation certificate free",
+   "book": "No booking needed",
+   "station": "Public transport always involves a change: take a highway bus from Naha Airport to Kishaba (喜舎場), walk to the Kitanakagusuku Village Office, then call a mobi shared ride with the app; or take a bus from Naha bus terminal to Higa Nishihara (比嘉西原), walk to AEON MALL Okinawa Rycom, then call a mobi. By car, leave the Okinawa Expressway at Kitanakagusuku IC and go straight through the Daiichi-Adaniya and Adaniya junctions; free car park for about 50 cars",
+   "_zh": {
+    "name": "中城城跡",
+    "short": "中城城跡",
+    "area": "中城",
+    "near": "沒有直達巴士，官網建議轉乘後叫 mobi 共乘車",
+    "desc": "建在標高 150～170 公尺石灰岩丘陵上的山城，曲線城牆保存完整。從城跡往東看得到中城灣與太平洋，往西是宜野灣市與東シナ海，往北是勝連半島、讀谷方向，往南是與那原與知念半島。元旦會提早開門讓大家看初日出，天還很暗、高台很冷，要帶手電筒與保暖衣物。",
+    "floor": "城郭最高處（丘陵標高 150～170 公尺）",
+    "hours": "10～4 月 8:30～17:30；5～9 月 8:30～18:30",
+    "last": "10～4 月 17:00；5～9 月 18:00（關門是售票結束後 30 分）",
+    "closed": "年中無休；天候、整修、活動時可能不預告限制參觀。2026/10～2027/2 一之郭北側城牆整修，部分區域禁止進入",
+    "price_detail": "大人 500 円、國高中生 300 円、小學生 200 円；20 人以上團體 400／200／100 円；家長陪同的未上學兒童免費；持身障手帳、療育手帳免費",
+    "book": "不用預約",
+    "station": "大眾運輸都要轉乘：從那霸機場搭高速巴士到「喜舍場」下，走到北中城村役場前，再用 App 叫 mobi 共乘車；或從那霸巴士總站搭巴士到「比嘉西原」，走到 AEON MALL 沖繩來客夢，再叫 mobi。開車從沖繩自動車道北中城 IC 下，經第一安谷屋、安谷屋路口直走就到；免費停車場約 50 台"
+   }
+  },
+  "zanpa": {
+   "_of": "dd597118",
+   "name": "Cape Zanpa lighthouse (残波岬灯台)",
+   "short": "Cape Zanpa lighthouse",
+   "area": "Yomitan",
+   "near": "About 5 min by taxi from Yomitan bus terminal (about 30 min on foot)",
+   "desc": "Okinawa's tallest lighthouse, 31 m high. You can climb the stairs to the top and look out over the cobalt-blue East China Sea and the raised coral cliffs, 30 to 40 m high, that run for about 2 km. There's a small exhibition room next to the lighthouse.",
+   "floor": "Viewing platform at the top of the lighthouse (the light is 44 m above mean sea level)",
+   "hours": "9:30–12:00, 13:00–16:30 (closed to visitors 12:00–13:00)",
+   "last": "11:40 in the morning, 16:10 in the afternoon (20 min before each session ends)",
+   "closed": "No regular closing day stated, and it's open Dec 29 to Jan 3 too; closed to visitors 12:00–13:00 every day",
+   "price_detail": "Visitor donation: junior high school age and older ¥300; elementary school and younger, and holders of a disability certificate with one companion, pay nothing",
+   "book": "No booking needed",
+   "station": "From Naha bus terminal take an Okinawa Bus or Ryukyu Bus Yomitan line bus to Yomitan bus terminal (about 1 hour 30 min), then a taxi, about 5 min, or walk about 30 min; the official site recommends a sightseeing bus or a rental car. By car about 1 hour from Naha Airport via Routes 331 and 58 and prefectural road 6, then about 3 min on foot from the car park",
+   "nearby": {
+    "赤犬子宮": [
+     "Akainko shrine (赤犬子宮)",
+     "a little east of Cape Zanpa"
+    ]
+   },
+   "_zh": {
+    "name": "殘波岬燈塔",
+    "short": "殘波岬燈塔",
+    "area": "讀谷",
+    "near": "讀谷巴士總站轉計程車約 5 分（走約 30 分）",
+    "desc": "沖繩最高的燈塔，高 31 公尺，可以走樓梯上到燈塔上方，看鈷藍色的東シナ海，以及高 30～40 公尺、綿延約 2 公里的隆起珊瑚礁斷崖。燈塔旁有資料展示室。",
+    "floor": "燈塔上方參觀平台（燈火離平均海面 44 公尺）",
+    "hours": "9:30～12:00、13:00～16:30（12:00～13:00 暫停參觀）",
+    "last": "上午 11:40、下午 16:10（各時段結束前 20 分）",
+    "closed": "官網沒寫定休日，12/29～1/3 也有開；每天 12:00～13:00 暫停參觀",
+    "price_detail": "參觀捐款：國中以上 300 円；小學生以下、持身障手帳本人與 1 名陪同者不收",
+    "book": "不用預約",
+    "station": "那霸巴士總站搭沖繩巴士、琉球巴士的讀谷線到讀谷巴士總站（約 1 小時 30 分），再搭計程車約 5 分，走路約 30 分；官網建議搭觀光巴士或租車。開車從那霸機場經國道 331、58 號與縣道 6 號約 1 小時，停車後走約 3 分",
+    "nearby": [
+     "赤犬子宮"
+    ]
+   }
+  },
+  "manzamo": {
+   "_of": "7bf751e5",
+   "name": "Manzamo (万座毛)",
+   "short": "Manzamo",
+   "area": "Onna",
+   "near": "Nearest bus stop not stated; 800 m up the slope opposite the LAWSON on the main road",
+   "desc": "A Ryukyu limestone cliff about 20 m high, topped by grassland. Legend says King Sho Kei of Ryukyu praised it as a field big enough for ten thousand people to sit on, which gave it its name. On clear days you see the horizon, and sunsets are beautiful. The 3rd floor of the visitor facility at the entrance has a free observation deck, with Manzamo's sea and grassland on one side and Mt. Onna on the other.",
+   "floor": "Clifftop path; free observation deck on the 3rd floor of the entrance facility",
+   "hours": "November to February 8:00–19:00; March to October 8:00–20:00 (the clifftop path is open until sunset)",
+   "last": "Not stated; the clifftop path is open until sunset",
+   "closed": "Open all year; closes in typhoons and other natural disasters",
+   "price_detail": "Clifftop path: ¥100 per person (same for adults and children), free under school age. The observation deck on the 3rd floor of the entrance facility is free",
+   "book": "No booking needed",
+   "station": "The official site doesn't give the nearest bus stop or a walking time; from opposite LAWSON Onna Manzamo Iriguchi on the main road, go straight up the slope for 800 m. Free car parks if you drive (car parks 1 and 2, about 315 cars in all)",
+   "_zh": {
+    "name": "萬座毛",
+    "short": "萬座毛",
+    "area": "恩納",
+    "near": "官網沒寫最近的巴士站；國道旁 LAWSON 對面上坡走 800 公尺",
+    "desc": "高約 20 公尺的琉球石灰岩斷崖，上面是一片草原，相傳琉球國王尚敬稱讚這裡是「足以讓萬人坐下的原野」而得名。晴天看得到水平線，傍晚夕陽很美。入口的萬座毛周邊活性化設施 3 樓有免費展望台，一側看萬座毛的海與草原，另一側看恩納岳。",
+    "floor": "斷崖步道；入口設施 3 樓免費展望台",
+    "hours": "11～2 月 8:00～19:00；3～10 月 8:00～20:00（斷崖步道開到日落）",
+    "last": "官網沒寫；斷崖步道開到日落",
+    "closed": "年中無休；颱風等天災時會休館",
+    "price_detail": "斷崖步道觀覽費每人 100 円（大人小孩同價），未上小學免費。入口設施 3 樓的展望台免費",
+    "book": "不用預約",
+    "station": "官網沒寫最近的巴士站與步行分鐘；從國道旁「LAWSON 恩納萬座毛入口店」對面的上坡直走 800 公尺。開車有免費停車場（第一、第二停車場普通車共約 315 台）"
+   }
+  },
+  "shuriwest": {
+   "_of": "576ac4d3",
+   "name": "Iri-no-Azana, Shurijo Castle (首里城 西のアザナ)",
+   "short": "Iri-no-Azana (Shurijo)",
+   "area": "Shuri",
+   "near": "About 15 min walk from Shuri monorail station to Shureimon gate; about 1 min from the Shurijo-mae (首里城前) bus stop",
+   "desc": "A lookout platform on the west side of the castle, about 130 m above sea level, looking over the streets of Naha and Naha port, with the Kerama Islands on the horizon. It's the best place to look both outside and inside the castle at once.",
+   "floor": "About 130 m above sea level",
+   "hours": "April to November 8:00–19:30; December to March 8:00–18:30",
+   "closed": "No regular closing day stated",
+   "station": "Take the monorail (Yui Rail) from Naha Airport Station about 27 min to Shuri Station (adults ¥360), then walk about 15 min from the south exit to Shureimon gate; or from Shuri Station take Naha Bus 7 or 8 (Shurijo Shitamachi line) to Shurijo-mae (首里城前), about 1 min walk to Shureimon. Buses 1, 14, 17 and 346 go to Shurijo Koen Iriguchi (首里城公園入口), about 5 min on foot. By taxi about 40 to 60 min from Naha Airport, about 15 to 25 min from Kokusai-dori. The official site recommends public transport, as the car parks are often full in the morning. Iri-no-Azana is in the free area inside the castle walls; you don't need to enter the paid area",
+   "cond": "In the free area inside the castle walls (you're in it once you pass the Kankaimon or Kyukeimon gates); no ticket needed",
+   "nearby": {
+    "龍潭": [
+     "Ryutan pond (龍潭)",
+     "you pass it on the way from Shuri Station; once past Ryutan you're almost at Shurijo Castle Park"
+    ],
+    "圓鑑池與弁財天堂": [
+     "Enkanchi pond and Benzaitendo hall",
+     "right next to Ryutan"
+    ],
+    "首里杜館": [
+     "Suimui-kan (首里杜館)",
+     "the rest house at the park entrance, with toilets, a free rest area, a café and a restaurant"
+    ]
+   },
+   "_zh": {
+    "name": "首里城 西のアザナ",
+    "short": "西のアザナ",
+    "area": "首里",
+    "near": "單軌首里站走約 15 分到守禮門；巴士「首里城前」走約 1 分",
+    "desc": "城郭西側、標高約 130 公尺的物見台，看得到那霸市街與那霸港，遠方水平線上有慶良間諸島，是同時眺望城外與城內最好的地方。",
+    "floor": "標高約 130 公尺",
+    "hours": "4～11 月 8:00～19:30；12～3 月 8:00～18:30",
+    "closed": "官網沒寫定休日",
+    "station": "單軌電車（ゆいレール）從那霸機場站約 27 分到首里站（大人 360 円），從首里站南口走約 15 分到守禮門；或在首里站前轉那霸巴士 7、8 號首里城下町線到「首里城前」，走約 1 分到守禮門；1、14、17、346 號到「首里城公園入口」走約 5 分。計程車從那霸機場約 40～60 分、從國際通約 15～25 分。官網建議搭大眾運輸，上午停車場常客滿。西のアザナ在城郭內的免費區域，不用進有料區域",
+    "cond": "在城郭內的免費區域（歡會門、久慶門等進來就是），不用買票",
+    "nearby": [
+     "龍潭",
+     "圓鑑池與弁財天堂",
+     "首里杜館"
+    ]
+   }
+  },
+  "chinen": {
+   "_of": "492f8b87",
+   "name": "Chinen Cape Park (知念岬公園)",
+   "short": "Chinen Cape",
+   "area": "Chinen",
+   "near": "Public transport not stated; about 60 min by car from Naha Airport",
+   "desc": "A park on a cape jutting into the sea, looking over the Pacific, with Kudaka Island and Komaka Island close by. There's a red-tiled pavilion and a path, and a coral reef below the cape.",
+   "floor": "Park on the cape",
+   "hours": "Hours not stated",
+   "closed": "No regular closing day",
+   "station": "About 60 min by car from Naha Airport, with a car park; the official site doesn't say how to get there by bus",
+   "cond": "A park; the official site doesn't mention a charge. No regular closing day",
+   "nearby": {
+    "南城市地域物產館": [
+     "Nanjo City local products store (南城市地域物産館)",
+     "the park is right behind it"
+    ]
+   },
+   "_zh": {
+    "name": "知念岬公園",
+    "short": "知念岬",
+    "area": "知念",
+    "near": "官網沒寫大眾運輸；那霸機場開車約 60 分",
+    "desc": "伸向海面的岬角公園，可以一覽太平洋，近看久高島與 Komaka 島（コマカ島）。園內有紅瓦涼亭與步道，岬下是一片珊瑚礁。",
+    "floor": "岬角上的公園",
+    "hours": "官網沒寫開放時間",
+    "closed": "沒有定休日",
+    "station": "從那霸機場開車約 60 分，有停車場；巴士怎麼搭官網沒寫",
+    "cond": "公園，官網沒寫收費；沒有定休日",
+    "nearby": [
+     "南城市地域物產館"
+    ]
+   }
+  },
+  "niraikanai": {
+   "_of": "a1b0e056",
+   "name": "Nirai Bridge and Kanai Bridge (ニライ橋カナイ橋)",
+   "short": "Nirai Kanai Bridge",
+   "area": "Chinen",
+   "near": "No car park; public transport not stated",
+   "desc": "A bridge 660 m long and 80 m high that sweeps round in a big curve towards the sea, with Chinen Cape and, in the distance, the sacred island of Kudaka: a broad panorama of the Pacific.",
+   "floor": "Bridge deck (the bridge is 80 m high)",
+   "hours": "Open access",
+   "closed": "Closed in typhoons and bad weather",
+   "station": "The official site doesn't mention public transport. The bridge is on the road downhill from prefectural road 86 to Route 331, and there's no car park",
+   "cond": "A road bridge, open access; closed in typhoons and bad weather",
+   "_zh": {
+    "name": "Nirai 橋・Kanai 橋（ニライ橋カナイ橋）",
+    "short": "Nirai Kanai 橋",
+    "area": "知念",
+    "near": "沒有停車場；官網沒寫大眾運輸",
+    "desc": "全長 660 公尺、高 80 公尺，朝大海大轉彎的橋，看得到知念岬與遠方的神之島久高島，是面向太平洋的大全景。",
+    "floor": "橋面（橋高 80 公尺）",
+    "hours": "通行自由",
+    "closed": "颱風或天候不好時封閉",
+    "station": "官網沒寫大眾運輸。橋在縣道 86 號往國道 331 號下坡的路上，沒有停車場",
+    "cond": "道路橋，通行自由；颱風或天候不好時封閉"
+   }
+  },
+  "kyan": {
+   "_of": "f7dbc0e5",
+   "name": "Cape Kyan (喜屋武岬)",
+   "short": "Cape Kyan",
+   "area": "Kyan",
+   "near": "Stop M-16 Kyan-misaki of Itoman City's bookable minibus, Itochan mini (いとちゃんmini)",
+   "desc": "A cape at the southern tip of Okinawa's main island, with cliffs 10 to 20 m high, marking the line between the Pacific and the East China Sea. On the cliffs are a lighthouse and an observation deck, looking over the sea and the Kyan and Arasaki coasts, a nationally designated Place of Scenic Beauty. At the tip of the cape stands the Peace Tower, a memorial built in 1969.",
+   "floor": "Observation deck on the cliff",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Itoman City's bookable community minibus, Itochan mini (いとちゃんmini), has a stop at M-16 Kyan-misaki; book first by phone on 098-840-3210. Free car park if you drive",
+   "cond": "A cape with a free car park; the official site doesn't mention a charge. Some spots are dangerous, and watch out for habu snakes (ハブ) in the grass",
+   "_zh": {
+    "name": "喜屋武岬",
+    "short": "喜屋武岬",
+    "area": "喜屋武",
+    "near": "糸滿市預約制小巴「いとちゃんmini」M-16 喜屋武岬站",
+    "desc": "沖繩本島南端的岬角，高 10～20 公尺的斷崖，以這裡為界分成太平洋與東シナ海。斷崖上有燈塔與展望台，看得到國指定名勝「喜屋武海岸及荒崎海岸」與大海。岬端有 1969 年建的慰靈碑「平和之塔」。",
+    "floor": "斷崖上的展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "糸滿市的預約制社區小巴「いとちゃんmini」有「M-16 喜屋武岬」站，要先打 098-840-3210 預約；開車有免費停車場",
+    "cond": "岬角，有免費停車場；官網沒寫收費。有危險地段，草叢要小心飯匙倩（ハブ）"
+   }
+  },
+  "kakazu": {
+   "_of": "09b63352",
+   "name": "Kakazu Takadai Park (嘉数高台公園)",
+   "short": "Kakazu Heights",
+   "area": "Kakazu",
+   "near": "Access not stated",
+   "desc": "A park built around the natural woodland of a small hill, with an observation deck shaped like a globe; you can see Cape Zanpa to the north and the Kerama Islands to the west. It was the scene of fierce fighting in the Battle of Okinawa, and there's a memorial tower in the park. Cherry blossom season is late January to early February.",
+   "floor": "Globe-shaped observation deck",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "The official site doesn't say how to get there",
+   "cond": "A park; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "嘉數高台公園",
+    "short": "嘉數高台",
+    "area": "嘉數",
+    "near": "官網沒寫交通",
+    "desc": "利用小山丘自然林蓋的公園，園內有造型像地球儀的展望台，北邊看得到殘波岬，西邊看得到慶良間諸島。沖繩戰時是激戰地，園內有慰靈塔；1 月下旬到 2 月上旬是櫻花季。",
+    "floor": "地球儀造型的展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "官網沒寫交通方式",
+    "cond": "公園，官網沒寫收費"
+   }
+  },
+  "nangusuku": {
+   "_of": "502d4bcc",
+   "name": "Nago Castle Park (名護城公園)",
+   "short": "Nago Castle Park",
+   "area": "Nago",
+   "near": "Public transport not stated",
+   "desc": "A park covering the area around Mt. Nago; the observation deck near the top looks over Nago and the East China Sea. The Nago Castle site in the park hosts one of Okinawa's best-known cherry blossom festivals in January.",
+   "floor": "Observation deck near the summit",
+   "hours": "Not stated",
+   "closed": "Not stated; closes during typhoons. The park's visitor center, Subaco, is closed Dec 29 to Jan 3",
+   "station": "The official site doesn't mention public transport; there's a car park at the flower and tree viewing area at the top of the park (large buses can park too)",
+   "cond": "A park; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "名護城公園",
+    "short": "名護城公園",
+    "area": "名護",
+    "near": "官網沒寫大眾運輸",
+    "desc": "以名護岳一帶為園區，山頂附近的展望台看得到名護市街與東シナ海。園內的名護城跡 1 月有沖繩數一數二的櫻花祭。",
+    "floor": "山頂附近的展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫；颱風時會休園。園內遊客中心 Subaco 12/29～1/3 休",
+    "station": "官網沒寫大眾運輸；公園最高處的花木鑑賞區有停車場（大型巴士也能停）",
+    "cond": "公園，官網沒寫收費"
+   }
+  },
+  "kouribridge": {
+   "_of": "7a7f9def",
+   "name": "Kouri Bridge south-end viewpoint (古宇利大橋 南詰展望所)",
+   "short": "Kouri Bridge",
+   "area": "Yagaji Island",
+   "near": "No information on public transport to the viewpoint; mainly by car",
+   "desc": "The Kouri Bridge, 1,960 m long, links Yagaji Island and Kouri Island, and the water under it is very clear. You can park at the south-end viewpoint on the Yagaji side and walk onto the bridge to look down at the sea; walking to the far side takes over 20 min, so turning back after about 500 m is suggested.",
+   "floor": "Viewpoint at the end of the bridge, and the bridge deck",
+   "hours": "Not stated (no regular closing day)",
+   "closed": "No regular closing day",
+   "station": "The official site doesn't mention public transport; by car about 40 to 50 min from Kyoda IC, with a free car park for 40 cars (2 for disabled drivers) at the viewpoint",
+   "cond": "Free, with a free car park",
+   "_zh": {
+    "name": "古宇利大橋南詰展望所",
+    "short": "古宇利大橋",
+    "area": "屋我地島",
+    "near": "沒有大眾運輸到展望所的說明，以開車為主",
+    "desc": "古宇利大橋全長 1,960 公尺，連接屋我地島與古宇利島，橋下海水很清澈。可以把車停在屋我地島這頭的南詰展望所，走上橋看腳下的海面；走到對岸要 20 分以上，建議走約 500 公尺就折返。",
+    "floor": "橋頭展望所與橋面",
+    "hours": "官網沒寫（沒有定休日）",
+    "closed": "沒有定休日",
+    "station": "官網沒寫大眾運輸；開車從許田 IC 約 40～50 分，展望所有免費停車場 40 台（2 台身障用）",
+    "cond": "免費，停車場免費"
+   }
+  },
+  "hedo": {
+   "_of": "ed5578f2",
+   "name": "HEAD LINE observation deck at the Cape Hedo tourist information center (辺戸岬観光案内所)",
+   "short": "Cape Hedo",
+   "area": "Cape Hedo",
+   "near": "Kunigami village bus from Hentona bus terminal",
+   "desc": "The tourist information center at Cape Hedo, the northernmost point of Okinawa's main island. From the rooftop deck you see more than 180 degrees of sea to the north, from the East China Sea to the Pacific, and to the south the Asumui mountains, limestone peaks more than 200 million years old.",
+   "floor": "3rd-floor rooftop observation deck",
+   "hours": "10:00–16:45",
+   "closed": "Open all year",
+   "station": "From Naha Airport take highway bus 111 or 117 to Nago bus terminal (about 1 hour 40 min), change to bus 67 (Hentona line) to the last stop, Hentona bus terminal (about 1 hour), then change to the Kunigami village bus (4 a day; the 10:00 and 11:00 runs must be booked). By car, take the Okinawa Expressway from Naha IC to Kyoda IC, about 55 min, then about 1 hour north on Route 58; free car park for 70 cars",
+   "cond": "Free entry to both the observation deck and the information center",
+   "nearby": {
+    "Asmui Hikes（舊大石林山）": [
+     "Asmui Hikes (アスムイハイクス, formerly Daisekirinzan)",
+     "about 5 min by car; take in the whole of Asumui from Cape Hedo first, then go"
+    ],
+    "蔡溫松並木": [
+     "Sai On pine avenue (蔡温松並木)",
+     "near Cape Hedo"
+    ],
+    "義本王之墓": [
+     "Tomb of King Gihon (義本王の墓)",
+     "near Cape Hedo"
+    ]
+   },
+   "_zh": {
+    "name": "邊戶岬觀光案內所 HEAD LINE 展望台",
+    "short": "邊戶岬",
+    "area": "邊戶岬",
+    "near": "辺土名巴士總站轉國頭村營巴士",
+    "desc": "沖繩本島最北端邊戶岬的觀光案內所，屋頂展望台往北是東シナ海到太平洋超過 180 度的大海，往南是 2 億年以上的石灰岩山群安須森。",
+    "floor": "3 樓屋頂展望台",
+    "hours": "10:00～16:45",
+    "closed": "年中無休",
+    "station": "那霸機場搭高速巴士 111 或 117 號到名護巴士總站（約 1 小時 40 分），轉 67 號辺土名線到終點辺土名巴士總站（約 1 小時），再轉國頭村營巴士（一天 4 班，上午 10 點、11 點兩班要預約）。開車從那霸 IC 走沖繩自動車道到許田 IC 約 55 分，再沿國道 58 號北上約 1 小時；免費停車場 70 台",
+    "cond": "展望台與觀光案內所都免費入場",
+    "nearby": [
+     "Asmui Hikes（舊大石林山）",
+     "蔡溫松並木",
+     "義本王之墓"
+    ]
+   }
+  },
+  "kuina": {
+   "_of": "4b63e479",
+   "name": "Yanbaru Kuina observatory (ヤンバルクイナ展望台)",
+   "short": "Yanbaru Kuina observatory",
+   "area": "Cape Hedo",
+   "near": "Access not stated",
+   "desc": "An 11.5 m observatory shaped like the Okinawa rail (yanbaru kuina), Kunigami's village bird, with grand views that take in Cape Hedo.",
+   "floor": "11.5 m high",
+   "hours": "Not stated",
+   "closed": "Open all year",
+   "station": "The address is Hedo, Kunigami village; the official site doesn't say how to get there. There's a car park",
+   "cond": "Free, open all year, with a car park",
+   "_zh": {
+    "name": "山原秧雞展望台（ヤンバルクイナ展望台）",
+    "short": "山原秧雞展望台",
+    "area": "邊戶岬",
+    "near": "官網沒寫交通",
+    "desc": "以國頭村的村鳥山原秧雞為造型、高 11.5 公尺的展望台，看得到邊戶岬等雄偉景觀。",
+    "floor": "高 11.5 公尺",
+    "hours": "官網沒寫",
+    "closed": "年中無休",
+    "station": "地址在國頭村辺戶，官網沒寫交通方式；有停車場",
+    "cond": "免費，年中無休，有停車場"
+   }
+  },
+  "zakimi": {
+   "_of": "ca226050",
+   "name": "Zakimi Castle ruins (座喜味城跡)",
+   "short": "Zakimi Castle",
+   "area": "Yomitan",
+   "near": "About 15 min walk from the Zakimi (座喜味) bus stop",
+   "desc": "A castle built in the early 15th century by Gosamaru on a hill more than 120 m above sea level; from the highest point you get a 360-degree view over almost all of Yomitan village. The walls curve in arches, like a dam.",
+   "floor": "Highest point of the walls (the hill is over 120 m above sea level)",
+   "hours": "Not stated",
+   "closed": "Not stated; last New Year, while the museum next door was closed, the castle site could still be visited as usual",
+   "station": "From Naha bus terminal take bus 29 (Yomitan line), get off at Zakimi (座喜味) and walk about 15 min",
+   "cond": "A castle site; the official site gives neither prices nor opening hours",
+   "notes": {
+    "2027-01-01": "Lots of people come to Zakimi Castle for the first sunrise on New Year's Day; there are no railings on the walls, so don't climb the walls or go into closed-off areas"
+   },
+   "_zh": {
+    "name": "座喜味城跡",
+    "short": "座喜味城跡",
+    "area": "讀谷",
+    "near": "巴士「座喜味」站走約 15 分",
+    "desc": "15 世紀初護佐丸築的城，位在標高 120 多公尺的丘陵上，從最高處可以 360 度眺望讀谷村幾乎全區。城牆是像水壩一樣的拱形曲線。",
+    "floor": "城牆最高處（丘陵標高 120 多公尺）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫；去年年末年始旁邊的博物館休館時，城跡照常可以參觀",
+    "station": "那霸巴士總站搭 29 號讀谷線，「座喜味」站下車走約 15 分",
+    "cond": "城跡，官網沒寫收費與開放時間",
+    "notes": {
+     "2027-01-01": "元旦來看初日出的人很多，城牆上沒有柵欄，不要爬上城牆或進入禁止區"
+    }
+   }
+  },
+  "kafubanta": {
+   "_of": "8d349ef4",
+   "name": "Kafu Banta (果報バンタ)",
+   "short": "Kafu Banta",
+   "area": "Uruma",
+   "near": "Public transport not stated",
+   "desc": "Kafu Banta means cape of happiness in the Okinawan language. From the clifftop you see the sea in layers from blue and cobalt to emerald green. A walk around the grounds takes about 15 min.",
+   "floor": "On the cliff",
+   "hours": "9:00–17:30 (no entry outside these hours)",
+   "closed": "Not stated",
+   "station": "In the grounds of the Nuchimasu (ぬちまーす) salt factory; the official site doesn't mention public transport",
+   "cond": "In the salt factory grounds, free to walk around; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "果報 Banta（果報バンタ）",
+    "short": "果報 Banta",
+    "area": "宇流麻",
+    "near": "官網沒寫大眾運輸",
+    "desc": "「果報 Banta」是沖繩話「幸福岬角」的意思，從斷崖上看藍、鈷藍到翡翠綠層層相連的海。園區散步約 15 分。",
+    "floor": "斷崖上",
+    "hours": "9:00～17:30（營業時間外不能進）",
+    "closed": "官網沒寫",
+    "station": "在 Nuchima-su 觀光製鹽工廠（ぬちまーす）園區內；官網沒寫大眾運輸",
+    "cond": "在製鹽工廠園區內，可以自由散步；官網沒寫收費"
+   }
+  },
+  "takatsuki": {
+   "_of": "70e4e2c4",
+   "name": "Mt. Takatsuki observatory (高月山展望台)",
+   "short": "Mt. Takatsuki",
+   "area": "Zamami Island",
+   "near": "About 26 min walk from the tourism association by Zamami port",
+   "desc": "At 137 m above sea level, it looks over the Kerama blue sea and its small islands; to the east is Ago-no-ura bay, and the second deck looks down on Furuzamami Beach. Humpback whales are around from about late December to April, so bring binoculars to look for them.",
+   "floor": "137 m above sea level",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "From Tomari port in Naha (Tomarin) take the Zamami village boats: the Ferry Zamami takes about 2 hours, the high-speed Queen Zamami about 1 hour (the high-speed boat is in dry dock Oct 20 to Dec 3); buy tickets at the ticket office on the day. Entering Zamami village costs ¥100 per person (the Churashima tax; free for junior high and younger). From Zamami port it's about 5 min by car to the observatory, or about 26 min on foot from the Zamami tourism association by the port (1.5 km, very steep)",
+   "cond": "An observatory; the official site doesn't mention a charge",
+   "nearby": {
+    "座間味港、座間味聚落": [
+     "Zamami port and village (座間味港)",
+     "about 26 min walk (1.5 km) from the Zamami tourism association by the port"
+    ],
+    "稻崎展望台": [
+     "Inazaki observatory (稲崎展望台)",
+     "about 7 min by car"
+    ]
+   },
+   "_zh": {
+    "name": "高月山展望台",
+    "short": "高月山",
+    "area": "座間味島",
+    "near": "座間味港旁的觀光協會走約 26 分",
+    "desc": "標高 137 公尺，看得到慶良間藍的海與一座座小島；往東是安護之浦，第 2 展望台看得到古座間味海灘。12 月下旬到 4 月左右有座頭鯨，可以帶望遠鏡找。",
+    "floor": "標高 137 公尺",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "那霸泊港（とまりん）搭座間味村營船：渡輪 Ferry Zamami 約 2 小時、高速船 Queen Zamami 約 1 小時（高速船 10/20～12/3 進塢停駛）；船票當天在售票處買。進座間味村每人要付美ら島稅 100 円（國中以下免）。座間味港到展望台開車約 5 分；從港邊的座間味觀光協會走約 26 分（1.5 公里，坡很陡）",
+    "cond": "展望台，官網沒寫收費",
+    "nearby": [
+     "座間味港、座間味聚落",
+     "稻崎展望台"
+    ]
+   }
+  },
+  "inazaki": {
+   "_of": "5bf6cd84",
+   "name": "Inazaki observatory (稲崎展望台)",
+   "short": "Inazaki observatory",
+   "area": "Zamami Island",
+   "near": "About 7 min by car from the Mt. Takatsuki observatory",
+   "desc": "An observatory on the cliffs of northern Zamami Island, looking out to Tonaki Island and, in the distance, Kume Island, Aguni Island and Okinawa's main island. It's also called the whale observatory: from around late December to April you can look for humpback whales from here.",
+   "floor": "On the cliff",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Take a boat from Tomari port in Naha to Zamami port (ferry about 2 hours, high-speed boat about 1 hour; the high-speed boat is in dry dock until Dec 3). From Zamami port it's about 5 min by car to the Mt. Takatsuki observatory, then about 7 min more to here; on the island, the official site only gives directions by car",
+   "cond": "An observatory; the official site doesn't mention a charge",
+   "nearby": {
+    "女瀨之崎展望台": [
+     "Sunset observatory (女瀬の崎展望台)",
+     "about 7 min by car"
+    ],
+    "高月山展望台": [
+     "Mt. Takatsuki observatory (高月山展望台)",
+     "about 7 min by car"
+    ]
+   },
+   "_zh": {
+    "name": "稻崎展望台（稲崎展望台）",
+    "short": "稻崎展望台",
+    "area": "座間味島",
+    "near": "從高月山展望台開車約 7 分",
+    "desc": "座間味島北側斷崖上的展望台，看得到海上的渡名喜島，遠方的久米島、粟國島與沖繩本島。又叫鯨魚展望台，12 月下旬到 4 月左右可以從這裡找座頭鯨。",
+    "floor": "斷崖上",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "那霸泊港搭船到座間味港（渡輪約 2 小時、高速船約 1 小時，高速船 12/3 前進塢停駛）。座間味港開車到高月山展望台約 5 分，再開約 7 分到這裡；島上交通官網只寫開車",
+    "cond": "展望台，官網沒寫收費",
+    "nearby": [
+     "女瀨之崎展望台",
+     "高月山展望台"
+    ]
+   }
+  },
+  "teruyama": {
+   "_of": "152ec47f",
+   "name": "Teruyama observatory (照山展望台)",
+   "short": "Teruyama observatory",
+   "area": "Tokashiki Island",
+   "near": "About 20 min walk from the Teruyama trail car park",
+   "desc": "A tower-style observatory on the summit at the end of the Teruyama trail, with a 360-degree panorama: across the water the islands of Zamami, Aka and Geruma, and below, Tokashiku and Aharen beaches. In winter you may see humpback whales, and the sunsets are beautiful. The Kerama azaleas along the trail bloom from January to March.",
+   "floor": "Tower-style observatory on the summit",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Take a boat from Naha to Tokashiki port: high-speed boat about 40 min, ferry about 70 min (check the Tokashiki village notices for sailings). From Tokashiki port drive about 18 min to the Mihanabaru trail car park, then about 8 min more to the Teruyama trail car park, and walk about 20 min (1 km) up to the observatory",
+   "cond": "An observatory at the end of a trail; the official site doesn't mention a charge",
+   "nearby": {
+    "渡嘉志久海灘": [
+     "Tokashiku Beach (渡嘉志久ビーチ)",
+     "the trail runs between Tokashiku and Aharen beaches"
+    ],
+    "阿波連海灘": [
+     "Aharen Beach (阿波連ビーチ)",
+     "the trail runs between Tokashiku and Aharen beaches"
+    ],
+    "Kubandaki 展望台": [
+     "Kubandaki observatory (クバンダキ展望台)",
+     "about 5 min by car"
+    ]
+   },
+   "_zh": {
+    "name": "照山展望台",
+    "short": "照山展望台",
+    "area": "渡嘉敷島",
+    "near": "照山園地步道停車場走約 20 分",
+    "desc": "照山園地步道盡頭、立在山頂的高塔型展望台，360 度全景，看得到海對面座間味島、阿嘉島、慶留間島的多島景觀，也看得到渡嘉志久與阿波連兩座海灘；冬季有機會看到座頭鯨，夕陽也很美。1～3 月步道旁慶良間杜鵑盛開。",
+    "floor": "山頂高塔型展望台",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "那霸搭船到渡嘉敷港：高速船約 40 分、渡輪約 70 分（船班要看渡嘉敷村公告）。從渡嘉敷港開車約 18 分到見花原步道停車場，再開約 8 分到照山園地步道停車場，走約 20 分（1 公里）上展望台",
+    "cond": "步道盡頭的展望台，官網沒寫收費",
+    "nearby": [
+     "渡嘉志久海灘",
+     "阿波連海灘",
+     "Kubandaki 展望台"
+    ]
+   }
+  },
+  "minatooka": {
+   "_of": "922b62e4",
+   "name": "Minato no Mieru Oka observatory (港の見える丘展望台)",
+   "short": "Minato no Mieru Oka",
+   "area": "Tokashiki Island",
+   "near": "About 4 min by car from Tokashiki port",
+   "desc": "Climb the steps and you look down over Tokashiki port and village, with ferries and high-speed boats coming and going, the green cape opposite, and the Kerama blue sea beyond.",
+   "floor": "Wooden observation deck (up steps)",
+   "hours": "Not stated",
+   "closed": "Not stated",
+   "station": "Take a boat from Naha to Tokashiki port (high-speed boat about 40 min, ferry about 70 min); from the port it's about 4 min by car (1.3 km), near the end of the Tokashiki forest road",
+   "cond": "An observatory; the official site doesn't mention a charge",
+   "nearby": {
+    "渡嘉敷港": [
+     "Tokashiki port (渡嘉敷港)",
+     "about 4 min by car"
+    ],
+    "Aran 展望台": [
+     "Aran observatory (アラン展望台)",
+     "about 3 min by car"
+    ]
+   },
+   "_zh": {
+    "name": "港之見丘展望台（港の見える丘展望台）",
+    "short": "港之見丘",
+    "area": "渡嘉敷島",
+    "near": "渡嘉敷港開車約 4 分",
+    "desc": "爬上階梯就能俯瞰渡嘉敷港與渡嘉敷聚落，看得到進出港的渡輪與高速船、對岸綠色的岬角，以及更遠的慶良間藍。",
+    "floor": "木造展望台（要爬階梯）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "那霸搭船到渡嘉敷港（高速船約 40 分、渡輪約 70 分），從港開車約 4 分（1.3 公里），在渡嘉敷林道快到終點的地方",
+    "cond": "展望台，官網沒寫收費",
+    "nearby": [
+     "渡嘉敷港",
+     "Aran 展望台"
+    ]
+   }
+  },
+  "nahaairport": {
+   "_of": "02f856f9",
+   "name": "Naha Airport observation deck (見学者デッキ)",
+   "short": "Naha Airport",
+   "area": "Naha Airport",
+   "near": "Naha Airport monorail station",
+   "desc": "The airport terminal's observation deck, where you can watch planes take off and land.",
+   "floor": "3rd and 4th floors",
+   "hours": "8:00–19:00",
+   "closed": "No closing days stated",
+   "station": "Naha Airport Station on the monorail (Yui Rail)",
+   "cond": "Free entry",
+   "_zh": {
+    "name": "那霸機場見學者甲板（見学者デッキ）",
+    "short": "那霸機場展望台",
+    "area": "那霸機場",
+    "near": "單軌電車那霸機場站",
+    "desc": "機場航廈的見學者甲板，可以看飛機起降。",
+    "floor": "3 樓、4 樓",
+    "hours": "8:00～19:00",
+    "closed": "官網沒寫休日",
+    "station": "單軌電車（Yui Rail）那霸機場站",
+    "cond": "免費入場"
+   }
+  },
+  "planete": {
+   "_of": "62baa5bf",
+   "name": "Bar Planete, 12th floor of Loisir Hotel Naha main building",
+   "short": "Loisir Naha 12th floor",
+   "area": "Asahibashi",
+   "near": "About 15 min walk from Asahibashi Station",
+   "desc": "A bar on the top floor of the Loisir Hotel Naha's main building, looking over Naha's night view, planes taking off and landing, and ships going in and out of port.",
+   "floor": "12th floor of the main building (top floor)",
+   "hours": "18:00–24:00 (last order 23:00)",
+   "closed": "Closed Mondays",
+   "station": "About 15 min walk from Asahibashi monorail station",
+   "cond": "The official site gives neither prices nor a seat charge; there's an all-you-can-drink plan open to non-guests. No entry for minors, and you may not get in if it's booked out or full",
+   "_zh": {
+    "name": "Loisir Hotel 那霸 本館 12 樓 Bar Planete",
+    "short": "Loisir 那霸 12 樓",
+    "area": "旭橋",
+    "near": "旭橋站走約 15 分",
+    "desc": "那霸 Loisir 飯店本館最上層的酒吧，看得到那霸夜景、飛機起降和進出港的船。",
+    "floor": "本館 12 樓（最上層）",
+    "hours": "18:00～24:00（最後點餐 23:00）",
+    "closed": "週一休",
+    "station": "單軌電車旭橋站走約 15 分",
+    "cond": "官網沒寫價格與座位費，有對外的喝到飽方案；未成年不能進；包場或客滿時可能進不去"
+   }
+  }
+ },
+ "pages": {
+  "/okinawa/observation-decks/": {
+   "_of": "3428b8cd",
+   "title": "Okinawa Observation Decks: Hours, Prices and Closing Days for {n} Viewpoints, from Naha to the Kerama Islands (Pick a Date)",
+   "desc": "Observation decks and viewpoints on Okinawa's main island and the Kerama Islands: opening hours, adult prices and closing days for Shurijo Castle, the Busena underwater observatory, Kouri Ocean Tower, Nakijin and Katsuren castles, Manzamo, Cape Hedo and more. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Okinawa observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "{n} places on Okinawa's main island where you can go up for a view, plus the Kerama Islands, a day trip by boat from Naha. In Naha: Agari-no-Azana at Shurijo Castle needs a ticket, while Iri-no-Azana and the Naha Airport observation deck are free, and at the 12th-floor bar of the Loisir Hotel Naha you order something. In the south: Chinen Cape, the Nirai Kanai Bridge and Cape Kyan. In central Okinawa: Katsuren Castle, Nakagusuku Castle, Zakimi Castle, the Cape Zanpa lighthouse, Manzamo, Kafu Banta and Kakazu Heights. In the north: the Busena underwater observatory, Kouri Ocean Tower and the Kouri Bridge, Nakijin Castle, Nago Castle Park, Cape Hedo and the Yanbaru Kuina observatory. In the Kerama Islands: observatories on Zamami and Tokashiki. Many official sites only give directions by car, and the Getting there notes below say so as they are."
+   ],
+   "picks": [
+    {
+     "text": "<b>Under the sea</b>: the Busena underwater observatory costs ¥1,050 for adults, or ¥2,100 with the glass-bottom boat. Its upcoming extra closing days are {closed_dates:busena}, so pick your date in the table first.",
+     "alt": "<b>Under the sea</b>: the Busena underwater observatory costs ¥1,050 for adults, or ¥2,100 with the glass-bottom boat. The official site announces its extra closing days month by month, so pick your date in the table first."
+    },
+    "<b>Castles (World Heritage)</b>: Nakijin Castle ¥1,000, Katsuren Castle ¥850, Nakagusuku Castle ¥500; Shurijo's paid area is ¥1,000 for adults from Nov 23. The official site for Zakimi Castle doesn't mention a charge.",
+    {
+     "text": "<b>Sunrise</b>: Nakagusuku Castle opens from 6:30 for the winter solstice on Dec 19 and from 6:00 on New Year's Day, free before 8:30 (the solstice event is cancelled if it rains).",
+     "until": "2027-01-01"
+    },
+    "<b>Without a car</b>: Shurijo is about 15 min on foot from Shuri monorail station; for Nakijin Castle take the Yanbaru Express bus to Nakijinjo-ato; for Busena take a bus to Busena Resort-mae. For Chinen Cape, Kouri and the Nirai Kanai Bridge, the official sites only give directions by car.",
+    {
+     "text": "<b>Free</b>: {names_free} are stated as free; the observation deck on the 3rd floor of the Manzamo entrance facility is free too, and the clifftop path there is ¥100.",
+     "alt": "<b>Free</b>: the observation deck on the 3rd floor of the Manzamo entrance facility is free, and the clifftop path there is ¥100."
+    },
+    "<b>Kerama Islands</b>: from the Inazaki observatory on Zamami Island you can look for whales from late December to April; for most observatories on the islands, the official sites only give directions by car.",
+    {
+     "dated": [
+      [
+       "2026-11-22",
+       "Shurijo Castle is closed all day on Nov 22, Iri-no-Azana included"
+      ],
+      [
+       "2026-11-23",
+       "The Seiden at Shurijo reopens on Nov 23; that day the paid area only opens at 12:00, and adult admission rises to ¥1,000"
+      ],
+      [
+       "2026-12-03",
+       "The high-speed boat to Zamami is in dry dock until Dec 3; until then only the ferry runs (about 2 hours)"
+      ],
+      [
+       "2027-02-28",
+       "The north wall of Nakagusuku Castle's Ichi-no-kuruwa is under repair until February 2027, and some areas are off limits"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": ". ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Can you go into Shurijo Castle now?",
+     "Yes. The whole park was closed on Nov 22; on Nov 23 the Seiden reopened, the paid area opened only at 12:00 that day, and adult admission rose from ¥400 to ¥1,000. Going inside the Seiden needs a booking for a 30-minute slot; Agari-no-Azana needs no booking, and Iri-no-Azana is free."
+    ],
+    {
+     "q": "Are there free observation decks in Okinawa?",
+     "a": "These are stated as free: {names_free}; the observation deck on the 3rd floor of the Manzamo entrance facility is free too. For Chinen Cape, Cape Kyan, Kakazu Heights, Nago Castle Park, Zakimi Castle and the Kerama observatories, the official sites say neither that they charge nor that they're free.",
+     "alt": "The observation deck on the 3rd floor of the Manzamo entrance facility is free. For Chinen Cape, Cape Kyan, Kakazu Heights, Nago Castle Park, Zakimi Castle and the Kerama observatories, the official sites say neither that they charge nor that they're free."
+    },
+    {
+     "q": "When is the Busena underwater observatory closed?",
+     "a": "Extra closing days announced on the official site: {closed_dates:busena}. Later months aren't announced yet. From November to March it's open 9:00–17:30 (last entry 17:00).",
+     "alt": "The official site hasn't announced the coming months' extra closing days yet. From November to March it's open 9:00–17:30 (last entry 17:00)."
+    },
+    [
+     "Can you watch the sunrise from Nakagusuku Castle?",
+     "Yes. There's a sunrise event from 6:30 on the winter solstice, Dec 19 (cancelled if it rains), and on New Year's Day the gates open at 6:00; on both days entry is free before 8:30, after which the usual charge applies (adults ¥500). It's still dark and cold on the heights, so bring a torch and warm clothes."
+    ],
+    [
+     "How do you get to Kouri Ocean Tower?",
+     "Mostly by car: about 25 to 30 min from the Churaumi Aquarium. Regular buses only go as far as Yagaji Island, before the Kouri Bridge: at Nago bus terminal change to bus 72 (Yagaji line) to Untenbaru Iriguchi, then take a taxi about 15 min or walk about 30 to 40 min. Open 10:00–18:00, adults ¥1,000."
+    ]
+   ],
+   "related": [
+    [
+     "/okinawa/churaumi/",
+     "🐋 Churaumi Aquarium tickets",
+     "No booking needed; same price online"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Tokyo, Nagoya, Kansai, Kyushu, Okinawa, Hokkaido"
+    ],
+    [
+     "/kyushu/observation-decks/",
+     "🗼 Kyushu observation decks",
+     "Fukuoka, Kitakyushu, Nagasaki, Kumamoto"
+    ]
+   ],
+   "_zh": {
+    "lede": "沖繩本島能上去看景的地方，加上從那霸搭船當天來回的慶良間，共 25 處：那霸 4 處（首里城的東のアザナ要買票、西のアザナ免費，那霸機場見學者甲板免費，Loisir 那霸 12 樓的酒吧要在店裡消費）、南部 3 處（知念岬、Nirai Kanai 橋、喜屋武岬）、中部 7 處（勝連城跡、中城城跡、座喜味城跡、殘波岬燈塔、萬座毛、果報 Banta、嘉數高台）、北部 7 處（部瀨名海中展望塔、古宇利海洋塔與古宇利大橋、今歸仁城跡、名護城公園、邊戶岬、山原秧雞展望台）、慶良間 4 處（座間味島、渡嘉敷島的展望台）。很多地方官網只寫開車怎麼去，交通欄照實寫。",
+    "picks": [
+     "<b>看海裡</b>：部瀨名海中展望塔大人 1,050 円，加玻璃船套票 2,100 円；接下來的臨時休館日有 12/6（日）、12/13（日）、12/18（五）、12/22（二）、12/25（五）、12/29（二），先選日期看。",
+     "<b>城跡（世界遺產）</b>：今歸仁城跡 1,000 円、勝連城跡 850 円、中城城跡 500 円；首里城有料區域 11/23 起大人 1,000 円。座喜味城跡官網沒寫收費。",
+     "<b>看日出</b>：中城城跡 12/19 冬至 6:30 起、元旦 6:00 開門，8:30 前免費（冬至雨天取消）。",
+     "<b>沒有租車</b>：首里城從單軌首里站走約 15 分；今歸仁城跡搭やんばる急行在「今帰仁城跡」下車就到；部瀨名搭巴士到「ブセナリゾート前」。知念岬、古宇利、Nirai Kanai 橋官網只寫開車。",
+     "<b>不想花錢</b>：西のアザナ、古宇利大橋、邊戶岬、山原秧雞展望台、那霸機場展望台寫明免費；萬座毛入口設施 3 樓的展望台也免費，斷崖步道 100 円。",
+     "<b>慶良間</b>：座間味島的稻崎展望台 12 月下旬到 4 月可以看鯨魚；島上的展望台官網大多只寫開車路線。",
+     "<b>這陣子要注意</b>：座間味的高速船進塢停駛到 12/3，這段期間只有渡輪（約 2 小時）；中城城跡一之郭北側城牆整修到 2027 年 2 月，部分區域不能進。"
+    ],
+    "faq": [
+     [
+      "首里城現在能進去嗎？",
+      "可以。11/22 全園臨時休園；11/23 正殿重新公開，當天有料區域 12:00 才開，入場費大人從 400 円改為 1,000 円。進正殿內部要預約 30 分一個的時段，東のアザナ不用預約，西のアザナ免費。"
+     ],
+     [
+      "沖繩有免費的觀景台嗎？",
+      "寫明免費的有：西のアザナ、古宇利大橋、邊戶岬、山原秧雞展望台、那霸機場展望台；萬座毛入口設施 3 樓展望台也免費。知念岬、喜屋武岬、嘉數高台、名護城公園、座喜味城跡與慶良間的展望台官網沒寫收費也沒寫免費。"
+     ],
+     [
+      "部瀨名海中展望塔哪天休？",
+      "官網公布的臨時休館日：12/6（日）、12/13（日）、12/18（五）、12/22（二）、12/25（五）、12/29（二）；之後的月份官網還沒公布。11～3 月 9:00～17:30（最後入場 17:00）。"
+     ],
+     [
+      "中城城跡可以看日出嗎？",
+      "可以。12/19 冬至 6:30 起有看日出活動（雨天取消）、元旦 6:00 開門，兩天 8:30 前都免費，之後照常收費（大人 500 円）。天還很暗、高台很冷，要帶手電筒與保暖衣物。"
+     ],
+     [
+      "古宇利海洋塔怎麼去？",
+      "主要靠開車：從美麗海水族館約 25～30 分。路線巴士只到古宇利大橋前的屋我地島，在名護巴士總站轉 72 號屋我地線到「運天原入口」，再搭計程車約 15 分或走約 30～40 分。10:00～18:00，大人 1,000 円。"
+     ]
+    ],
+    "related": [
+     [
+      "/okinawa/churaumi/",
+      "🐋 美麗海水族館門票",
+      "不用預約、官網網路票同價"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "東京、名古屋、關西、九州、沖繩、北海道"
+     ],
+     [
+      "/kyushu/observation-decks/",
+      "🗼 九州觀景台懶人包",
+      "福岡、北九州、長崎、熊本"
+     ]
+    ]
+   }
+  }
+ }
+}

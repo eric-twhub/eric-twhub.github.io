@@ -1,0 +1,406 @@
+{
+ "checked": "2026-12-02",
+ "name": "東北冬季祭典（弘前城雪燈籠祭、橫手雪屋）",
+ "name_ja": "弘前城雪燈籠まつり／横手の雪まつり「かまくら」",
+ "name_en": "Tohoku winter festivals (Hirosaki Castle Snow Lantern Festival / Yokote Kamakura)",
+ "sites": [
+  {
+   "name": "弘前城雪燈籠祭",
+   "name_ja": "弘前城雪燈籠まつり",
+   "name_en": "Hirosaki Castle Snow Lantern Festival",
+   "edition": "第 51 屆（2027）",
+   "season": {
+    "start": "2027-02-10",
+    "end": "2027-02-14",
+    "text": "第 51 屆弘前城雪燈籠祭 2027 年 2 月 10 日（三）到 2 月 14 日（日），共 5 天，會場在弘前公園（國指定史跡「弘前城跡」）。2/10 10:00 在公園內開幕。",
+    "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+   },
+   "hours": [
+    {
+     "period": "2/10～2/13",
+     "open": "10:00",
+     "close": "21:00",
+     "last_entry": null,
+     "note": "雪燈籠、雪像夜間點燈 16:30（日落）到 21:00，迷你雪屋會點蠟燭。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "period": "2/14（最後一天）",
+     "open": "10:00",
+     "close": "20:00",
+     "last_entry": null,
+     "note": "點燈 16:30 到 20:00。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    }
+   ],
+   "closed_days": {
+    "text": "會期 5 天每天舉行。",
+    "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+   },
+   "fees": [
+    {
+     "who": "所有人",
+     "price": 0,
+     "price_text": "免費",
+     "note": "弘前公園的收費區（弘前城本丸、北之郭）11/24～3/31 免費入園；但弘前城天守 11/24～3/31 休館。",
+     "src": "https://www.hirosakipark.jp/price.html"
+    }
+   ],
+   "reservation": {
+    "needed": "no",
+    "text": "在公園內自由參觀，官方沒有要求預約。",
+    "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+   },
+   "highlights": [
+    {
+     "name": "雪燈籠與雪像",
+     "name_ja": "雪燈籠",
+     "en": "Snow lanterns",
+     "what": "市民一座一座做出的大小雪燈籠與雪像，全園約 150 座；晚上覆雪的天守與老松也會點燈。積雪狀況不好時作品可能變更或取消。",
+     "hours": "點燈 16:30～21:00（2/14 到 20:00）",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "蓮池旁的迷你雪屋",
+     "name_ja": "ミニかまくら",
+     "en": "Mini kamakura",
+     "what": "西之郭蓮池周圍約 300 座迷你雪屋，裡面點蠟燭。",
+     "hours": "夜間",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "大雪像",
+     "name_ja": "大雪像",
+     "en": "Large snow sculpture",
+     "what": "主會場四之丸以歷史建築為題材的大雪像；2027 年的題材官方還沒公布。",
+     "hours": "",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "津輕錦繪大迴廊",
+     "name_ja": "津軽錦絵大回廊",
+     "en": "Tsugaru Nishiki-e corridor",
+     "what": "把弘前睡魔祭用過的睡魔燈籠畫重新利用做成的迴廊，裡面放著睡魔囃子，冬天也能感受夏天祭典的氣氛；在二之丸遊園地前的通道，下乘橋另有市民作品的迷你迴廊。",
+     "hours": "",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "弘前雪明燈",
+     "name_ja": "弘前雪明かり",
+     "en": "Hirosaki Yuki-akari",
+     "what": "到北之郭會拿到一個蠟燭，可以放在自己喜歡的地方，大家放的燭光連成一片；也展示附近小學生畫的燭台。",
+     "hours": "17:00～21:00（2/14 到 20:00），18:00 起發蠟燭，發完為止",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "蘋果拍照點、錦之燈",
+     "name_ja": "りんごのフォトスポット／錦の灯り",
+     "en": "Apple photo spot",
+     "what": "四之丸有用大型蘋果睡魔燈籠做的拍照點；也有睡魔畫裝飾的行燈照亮腳下。",
+     "hours": "",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "雪地遊戲區",
+     "name_ja": "雪あそびエリア",
+     "en": "Snow play area",
+     "what": "Recreation 廣場北側出借兒童雪橇、有色水遊戲（2/11～2/14），南側出借雪地滑步車等（2/10～2/12）。",
+     "hours": "10:00～16:00（最後受理 15:00）",
+     "price": "",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "攤販與弘前公園物產館",
+     "name_ja": "出店／弘前公園物産館",
+     "en": "Food stalls",
+     "what": "四之丸約 20 家攤販，中間有用餐帳篷；物產館也賣友好城市群馬縣太田市、愛媛縣今治市的特產。",
+     "hours": "10:00～21:00（2/14 到 20:00）",
+     "price": "",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "name": "冬日櫻花點燈（周邊活動）",
+     "name_ja": "冬に咲くさくらライトアップ",
+     "en": "Winter cherry blossom light-up",
+     "what": "外濠櫻花樹枝上的積雪打燈，看起來像滿開的櫻花；在市民會館入口附近到青森縣弘前健康福祉廳舍附近的外濠。",
+     "hours": "2026/12/1～2027/2/28，日落到 21:30",
+     "price": "免費",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    }
+   ],
+   "access": [
+    {
+     "from": "東京",
+     "steps": "東京站搭東北新幹線 Hayabusa（はやぶさ）到新青森站，轉 JR 奧羽本線快速或普通車到弘前站；弘前站再走路或搭巴士、計程車到弘前公園。",
+     "fare": 18440,
+     "fare_note": "東京到弘前 18,440 日圓（JR 東日本えきねっと顯示的大人參考價格，車資加新幹線指定席特急券，2027/1/8 搭はやぶさ 5 號轉奧羽本線快速）。弘前站到公園的巴士另計。",
+     "mins": "東京到弘前約 3 小時 43 分起（8:18 發、12:01 到）",
+     "transfers": 1,
+     "last_back": "2027/1/8 的時刻：18:03 弘前站發（特急つがる 43 號轉はやぶさ 42 號）22:04 到東京，參考價格 19,490 日圓；同一天另有 18:58 弘前發的リゾートしらかみ 5 號接はやぶさ 44 號，23:04 到東京。2 月會期的時刻出發前再查。",
+     "src": [
+      "https://www.eki-net.com/Personal/reserve/wb/RouteSearchConditionInput/Index"
+     ]
+    },
+    {
+     "from": "弘前站",
+     "steps": "走路約 30 分鐘；計程車約 10 分鐘；或搭弘南巴士市內循環巴士約 15 分鐘到「市役所前」，下車走約 4 分鐘到弘前公園。",
+     "fare": null,
+     "fare_note": "巴士車資官方頁面沒寫。",
+     "mins": "巴士約 15 分鐘加步行 4 分鐘",
+     "transfers": 0,
+     "last_back": null,
+     "src": [
+      "https://www.hirosakipark.jp/access.html",
+      "https://www.hirosakipark.jp/images/ac_00.jpg",
+      "https://www.hirosakipark.jp/images/2012/04/ac_0003.jpg"
+     ]
+    },
+    {
+     "from": "大館能代機場",
+     "steps": "祭典期間行駛大館能代機場到弘前的直達機場接駁車，配合 ANA 羽田－大館能代航班，每天 2 往返，在「津輕藩睡魔村」上下車，離會場近；可單程搭乘。",
+     "fare": 3300,
+     "fare_note": "單程每人 3,300 日圓（含稅）。",
+     "mins": "約 80 分鐘",
+     "transfers": 0,
+     "last_back": null,
+     "operating": "2027/2/11～2/14",
+     "src": [
+      "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+     ]
+    }
+   ],
+   "passes": [
+    {
+     "name": "JR 東日本鐵路周遊券",
+     "en": "JR EAST PASS",
+     "price": 35000,
+     "price_text": "連續 5 天：大人（12 歲以上）35,000 日圓、兒童（6～11 歲）17,500 日圓；連續 10 天：50,000／25,000 日圓",
+     "who": "持非日本國籍護照的旅客（日本籍不能用）；這張周遊券不需要「短期滯在」身分。購買時要由使用者本人出示有效護照正本。",
+     "covers": "JR 東日本全線（含東北新幹線、秋田新幹線的普通車廂指定席），還有青森鐵道、IGR 岩手銀河鐵道等；不能搭東海道新幹線。搭綠色車廂、GranClass 要另外付費。",
+     "where": "JR 東日本網路訂票系統（JR-EAST Train Reservation）、日本境外旅行社、日本國內車站窗口",
+     "src": "https://www.jreast.co.jp/zh-CHT/multi/pass/eastpass.html",
+     "src_also": [
+      "https://www.jreast.co.jp/zh-CHT/multi/pass/purchase.html"
+     ]
+    }
+   ],
+   "rules": [
+    {
+     "text": "弘前公園內禁止未經許可飛行空拍機等無人機。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "text": "寵物不能在園內散步（輔助犬除外）；裝在籠子、寵物推車或抱著可以入園，但不能進建築物。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "text": "弘前公園沒有停車場。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    }
+   ],
+   "winter_tips": [
+    {
+     "text": "會場的雪結冰非常滑，要穿不易滑的鞋子，注意腳下。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "text": "雪燈籠、雪像等作品會依積雪狀況變更或取消。",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    }
+   ],
+   "history": [
+    {
+     "season": "2026 年（第 50 屆）",
+     "text": "2026/2/6～2/11。",
+     "src": "https://www.hirosakipark.jp/event.html"
+    }
+   ],
+   "unverified": [
+    "弘前站到弘前公園的弘南巴士循環巴士車資與班次，官方頁面沒寫。",
+    "2027 年大雪像的題材還沒公布。",
+    "官方沒有寫「入場免費」字樣；免費是依弘前公園收費區冬季免費入園的規定。",
+    "2 月會期的新幹線與奧羽本線時刻、價格（2027/1/8 以外的日期可能不同）。",
+    "英文名稱沒有找到官方英文版的寫法，用的是意譯。"
+   ],
+   "conflicts": [],
+   "upcoming": [
+    {
+     "what": "第 51 屆弘前城雪燈籠祭開幕（10:00 開幕式）",
+     "date": "2027-02-10",
+     "kind": "on",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "what": "大館能代機場到弘前的機場接駁車開始行駛",
+     "date": "2027-02-11",
+     "kind": "from",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "what": "雪燈籠祭最後一天（到 20:00）",
+     "date": "2027-02-14",
+     "kind": "until",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    },
+    {
+     "what": "冬日櫻花點燈結束",
+     "date": "2027-02-28",
+     "kind": "until",
+     "src": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_yuki"
+    }
+   ]
+  },
+  {
+   "name": "橫手雪祭「雪屋」",
+   "name_ja": "横手の雪まつり「かまくら」",
+   "name_en": "Yokote Snow Festival (Kamakura)",
+   "season": {
+    "start": "2027-02-12",
+    "end": "2027-02-13",
+    "text": "2027 年（令和 9 年）2 月 12 日（五）、13 日（六）舉行。到 2029 年為止試辦改在 2 月第 2 個週五、週六；2028 年是 2/11（五）、2/12（六）。",
+    "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html",
+    "src_also": [
+     "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+    ]
+   },
+   "hours": [
+    {
+     "period": "2/12～2/13",
+     "open": "18:00",
+     "close": "21:00",
+     "last_entry": null,
+     "note": "",
+     "src": "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+    }
+   ],
+   "closed_days": {
+    "text": "只有 2 天。",
+    "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+   },
+   "fees": [
+    {
+     "who": "所有人",
+     "price": null,
+     "price_text": "官方沒寫",
+     "note": "雪屋是小正月祭祀水神的傳統活動，孩子們請人進雪屋喝甜酒；原本是向裡面供奉的水神投香油錢祈求平安。",
+     "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+    }
+   ],
+   "reservation": {
+    "needed": "unknown",
+    "text": "官方沒寫要不要預約。",
+    "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+   },
+   "highlights": [
+    {
+     "name": "雪屋（かまくら）",
+     "name_ja": "かまくら",
+     "en": "Kamakura snow huts",
+     "what": "祭祀水神的小正月傳統活動，約有 450 年歷史；祭典期間市內約有 60 座雪屋，孩子們在裡面說「はいってたんせ（請進來）」「おがんでたんせ（請拜水神）」，請人喝甜酒（あまえこ），裡面供奉水神，祈求家宅平安、生意興隆、五穀豐收。",
+     "hours": "18:00～21:00",
+     "price": "",
+     "src": "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+    },
+    {
+     "name": "雪屋的做法",
+     "name_ja": "かまくらの作り方",
+     "en": "How a kamakura is built",
+     "what": "畫直徑約 3.5 公尺的圓，把雪堆到約 3 公尺高並踩實，正面開高 1.3 公尺、寬 0.7 公尺的入口，牆留 50 公分厚把內部挖空，最後在正面做神龕。",
+     "hours": "",
+     "price": "",
+     "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+    }
+   ],
+   "venues": {
+    "text": "橫手市役所本廳舍前、橫手公園、二葉町，以及市內各處。",
+    "src": "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+   },
+   "access": [
+    {
+     "from": "東京",
+     "steps": "東京站搭秋田新幹線 Komachi（こまち）到大曲站，轉 JR 奧羽本線到橫手站；橫手站再到各會場。",
+     "fare": 17790,
+     "fare_note": "東京到橫手 17,790 日圓（JR 東日本えきねっと顯示的大人參考價格，車資加新幹線指定席特急券，2027/1/8 搭こまち 15 號轉奧羽本線）。",
+     "mins": "約 3 小時 45 分～4 小時",
+     "transfers": 1,
+     "last_back": "2027/1/8 的時刻：19:04 橫手站發（奧羽本線到大曲，轉こまち 44 號）23:04 到東京。2 月會期的時刻出發前再查。",
+     "src": [
+      "https://www.eki-net.com/Personal/reserve/wb/RouteSearchConditionInput/Index"
+     ]
+    },
+    {
+     "from": "橫手站",
+     "steps": "計程車到雪屋館（かまくら館）約 710 日圓（參考車資）；市內路線巴士是羽後交通，時刻與車資要洽羽後交通。",
+     "fare": 710,
+     "fare_note": "計程車到雪屋館的參考車資。",
+     "mins": null,
+     "transfers": 0,
+     "last_back": null,
+     "src": [
+      "https://www.city.yokote.lg.jp/kanko/1001533/1004487.html"
+     ]
+    }
+   ],
+   "passes": [
+    {
+     "name": "JR 東日本鐵路周遊券",
+     "en": "JR EAST PASS",
+     "price": 35000,
+     "price_text": "連續 5 天：大人（12 歲以上）35,000 日圓、兒童（6～11 歲）17,500 日圓；連續 10 天：50,000／25,000 日圓",
+     "who": "持非日本國籍護照的旅客（日本籍不能用）；這張周遊券不需要「短期滯在」身分。購買時要由使用者本人出示有效護照正本。",
+     "covers": "JR 東日本全線（含東北新幹線、秋田新幹線的普通車廂指定席），還有青森鐵道、IGR 岩手銀河鐵道等；不能搭東海道新幹線。搭綠色車廂、GranClass 要另外付費。",
+     "where": "JR 東日本網路訂票系統（JR-EAST Train Reservation）、日本境外旅行社、日本國內車站窗口",
+     "src": "https://www.jreast.co.jp/zh-CHT/multi/pass/eastpass.html",
+     "src_also": [
+      "https://www.jreast.co.jp/zh-CHT/multi/pass/purchase.html"
+     ]
+    }
+   ],
+   "rules": [],
+   "winter_tips": [
+    {
+     "text": "活動在 2 月中旬晚上 18:00～21:00 的戶外舉行。",
+     "src": "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+    }
+   ],
+   "history": [
+    {
+     "season": "到 2026 年",
+     "text": "昭和 29 年（1954）起雪屋固定在 2 月 15 日，之後和梵天祭合稱「雪祭」；官方的基本資訊寫「每年 2 月中旬」。2027～2029 年試辦改在 2 月第 2 個週五、週六。",
+     "src": "https://www.yokotekamakura.com/event/3-5/?event=kamakura"
+    }
+   ],
+   "unverified": [
+    "參觀雪屋要不要錢、雪屋內的甜酒要不要付費，官方沒寫。",
+    "要不要預約、是否有雪屋內用餐等付費體驗，官方沒寫。",
+    "橫手站走到各會場要多久、有沒有祭典接駁巴士，官方沒寫；市內路線巴士（羽後交通）的時刻與車資官方頁面沒列。",
+    "2027 年各會場的雪屋數量、迷你雪屋與點燈內容還沒公布。",
+    "2 月會期的新幹線與奧羽本線時刻、價格（2027/1/8 以外的日期可能不同）。",
+    "英文名稱沒有找到官方英文版的寫法，用的是意譯。"
+   ],
+   "conflicts": [],
+   "upcoming": [
+    {
+     "what": "橫手雪屋第一天",
+     "date": "2027-02-12",
+     "kind": "on",
+     "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+    },
+    {
+     "what": "橫手雪屋最後一天",
+     "date": "2027-02-13",
+     "kind": "until",
+     "src": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "conflicts": []
+}

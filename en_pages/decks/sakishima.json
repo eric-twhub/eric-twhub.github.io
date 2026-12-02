@@ -1,0 +1,287 @@
+{
+ "_of": "cf879806",
+ "zh_json": "sakishima-decks.json",
+ "region": "石垣・宮古",
+ "places": {
+  "宮古": "Miyako",
+  "石垣": "Ishigaki",
+  "竹富": "Taketomi"
+ },
+ "cells": {
+  "官網沒寫開放時間": "Opening hours not stated"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge. Capes, parks and piers usually have only a description of the view, with no opening hours or prices; the table says \"Not stated\" in those cases. Buses on Ishigaki and Miyako run rarely, so always check the bus company's timetable before you set out.",
+ "unverified": {
+  "平久保崎（平久保崎燈塔）：石垣市觀光交流協會只寫從機場開車 40 分；東運輸路線圖把平久保燈塔標在終點「平野」附近，但沒寫從站牌怎麼走、要走多久，班次一天只有幾班，所以不收": "Cape Hirakubo (Hirakubo lighthouse): the Ishigaki tourism association only says it's a 40 min drive from the airport. Azuma Unyu's route map puts the Hirakubo lighthouse near the terminus at Hirano, but doesn't say how to walk there from the stop or how long it takes, and there are only a few buses a day, so it isn't included",
+  "御神崎：觀光交流協會只寫開車（機場、離島碼頭各 35 分）；東運輸有「崎枝」站，但官方沒寫從站牌到岬角怎麼走，不收": "Cape Ugan (御神崎): the tourism association only gives driving times (35 min from the airport or the ferry terminal). Azuma Unyu has a Sakieda (崎枝) stop, but nothing official says how to get from the stop to the cape, so it isn't included",
+  "觀音崎燈塔（琉球觀音埼燈塔）：觀光交流協會只寫開車（離島碼頭 15 分），不收": "Kannonzaki lighthouse (Ryukyu Kannonzaki lighthouse): the tourism association only gives a driving time (15 min from the ferry terminal), so it isn't included",
+  "バンナ公園（エメラルド展望台、渡り鳥観察所、南の島展望台等）：免費、9:00～21:00、12/28～1/4 休，但官網只寫從機場或離島碼頭開車到南口、北口，展望台在開車路線上，不收": "Banna Park (with the Emerald, migratory bird and Minami no Shima viewpoints): free, 9:00–21:00, closed Dec 28 to Jan 4, but the official site only describes driving from the airport or the ferry terminal to the south or north entrance, and the viewpoints are along the driving route, so it isn't included",
+  "石垣島天文台：官網明寫請開車前往，屋頂主要是天體觀望會用，不收": "Ishigakijima Astronomical Observatory: the official site asks visitors to come by car, and the roof is mainly used for stargazing sessions, so it isn't included",
+  "竹富島 なごみの塔（赤山公園）：2006 年登錄有形文化財的展望塔，2020 年 3 月修復完工後仍然不能上下（竹富町觀光協會手冊），沒找到恢復開放的公告，不收": "Nagomi-no-to tower (Akayama Park), Taketomi: an observation tower registered as a Tangible Cultural Property in 2006; the Taketomi tourism association's guidebook says you still can't climb it after repairs finished in March 2020, and we found no notice that it has reopened, so it isn't included",
+  "竹富島 あかやま展望台：只有第三方資料，竹富町觀光協會與竹富島ゆがふ館官網都沒有介紹，開放時間與收費找不到官方出處": "Akayama viewpoint, Taketomi: only third-party sources mention it; neither the Taketomi tourism association nor the Taketomijima Yugafukan site describes it, and no official source gives hours or prices",
+  "小浜島 大岳展望台、西大岳展望台、海人公園マンタ展望台：竹富町觀光協會寫大岳山頂看得到 360 度、天氣好除了與那國島以外的八重山島嶼都看得到，但手冊只建議租車或機車，コハマ交通的島內觀光巴士行程有沒有到大岳官網沒寫，不收": "Otake, Nishi-Otake and Uminchu Park Manta viewpoints, Kohama Island: the Taketomi tourism association says the summit of Otake has a 360-degree view, and on clear days you can see every Yaeyama island except Yonaguni. But the guidebook only suggests renting a car or scooter, and Kohama Kotsu's site doesn't say whether its island tour bus stops at Otake, so they aren't included",
+  "黑島展望台：竹富町觀光協會手冊只寫在島的中央、看得到筆直的縣道，沒寫開放時間與島上交通，不收": "Kuroshima viewpoint: the Taketomi tourism association's guidebook only says it's in the middle of the island with a view of the straight prefectural road; it doesn't give opening hours or how to get around the island, so it isn't included",
+  "西表島 大見謝ロードパーク：竹富町觀光協會寫有看得到海的展望台，但沒寫開放時間，西表島交通的路線巴士停不停沒查到，不收": "Omija Road Park, Iriomote: the Taketomi tourism association says it has a viewpoint overlooking the sea, but doesn't give opening hours, and we couldn't confirm whether the Iriomote Kotsu route bus stops there, so it isn't included",
+  "東平安名崎、平安名埼燈塔：燈光會官網明寫沒有路線巴士、季節性定期觀光巴士要確認，觀光協會只寫從宮古機場開車約 35 分，所以不收；燈塔參觀寄付金 300 円，9:30～12:00、午後 13:00～16:30（3～9 月週末到 17:00）": "Cape Higashi-hennazaki and Hennazaki lighthouse: the lighthouse association's site says there's no route bus and you should check for seasonal sightseeing buses, and the tourism association only says it's about a 35 min drive from Miyako Airport, so it isn't included. The lighthouse entry donation is ¥300, 9:30–12:00 and 13:00–16:30 (until 17:00 on weekends from March to September)",
+  "牧山展望台（伊良部島）：觀光協會只寫從宮古機場開車約 45 分；協栄巴士 9 號みやこ下地島空港リゾート線（官方標為路線不定期運行）有「牧山入口」站，但沒寫從站牌到山頂展望台怎麼走、要走多久，不收": "Makiyama viewpoint (Irabu Island): the tourism association only says it's about a 45 min drive from Miyako Airport. Kyoei Bus route 9, the Miyako-Shimojishima Airport Resort line (officially marked as running irregularly), has a Makiyama Iriguchi (牧山入口) stop, but doesn't say how to walk from the stop to the summit viewpoint or how long it takes, so it isn't included",
+  "西平安名崎：觀光協會只寫從宮古機場開車約 30 分；八千代巴士只到狩俣，不收": "Cape Nishi-hennazaki: the tourism association only says it's about a 30 min drive from Miyako Airport, and the Yachiyo bus only goes as far as Karimata, so it isn't included",
+  "池間大橋、伊良部大橋、來間大橋：是跨海橋，不是展望設施；搭協栄巴士 4 號往來間島會經過來間大橋": "Ikema, Irabu and Kurima bridges: these are bridges over the sea, not viewing facilities; Kyoei Bus route 4 to Kurima Island crosses the Kurima Bridge",
+  "比嘉ロードパーク、フナウサギバナタ、西海岸公園（伊良部）：觀光協會只寫開車，不收": "Higa Road Park, Funausagibanata and Nishikaigan Park (Irabu): the tourism association only describes driving there, so they aren't included",
+  "宮古機場展望デッキ：機場官網（miyako-airport.co.jp）查證時連不上，縣府資料只寫 3 樓有展望デッキ，沒寫開放時間，先不放": "Miyako Airport observation deck: the airport's official site (miyako-airport.co.jp) couldn't be reached when we checked, and prefectural information only says there's an observation deck on the 3rd floor with no opening hours, so it's left out for now"
+ },
+ "decks": {
+  "hakuai": {
+   "_of": "d3356567",
+   "name": "Hakuai Memorial Hall, Ueno German Culture Village (うえのドイツ文化村 博愛記念館)",
+   "short": "Hakuai Memorial Hall",
+   "area": "Ueno",
+   "near": "Ueno Doitsumura (うえのドイツ村), terminus of the Kyoei bus",
+   "desc": "A full-size replica of Germany's Marksburg Castle, built as a memorial to the people of Ueno who rescued the crew of a German merchant ship in 1876. From windows 42 m above the ground you can see the sea, Kurima Island and Imugya, and on clear days as far as Cape Higashi-hennazaki. Inside are recreations of the castle's knights' hall, ladies' room and chapel.",
+   "floor": "Visitors can go to the 8th, 3rd and 2nd floors; the viewing windows are 42 m above the ground",
+   "hours": "9:30–17:30",
+   "last": "17:00",
+   "closed": "Closed Tuesdays and Thursdays; may close at short notice for weather or maintenance; the official site doesn't mention New Year",
+   "price_detail": "Hakuai Memorial Hall: adults ¥750, children ¥400; combined ticket with the Kinder Haus adults ¥850, children ¥400; entry to the culture village itself is free",
+   "book": "The official site doesn't mention booking",
+   "station": "Miyako Kyoei Bus route 5, the Aragusuku-Miyaguni line (towards Miyako Airport, Ueno German Culture Village and Shigira), to the terminus at Ueno Doitsumura (うえのドイツ村). Buses are rare and some don't run on weekends and holidays, so check the Kyoei Bus timetable before you set out. About 15 min by car from Miyako Airport, with free parking",
+   "_zh": {
+    "name": "うえのドイツ文化村 博愛記念館",
+    "short": "博愛記念館",
+    "area": "上野",
+    "near": "協栄巴士終點「うえのドイツ村」",
+    "desc": "照德國馬克斯堡城（マルクスブルク城）原尺寸重建的博愛記念館，紀念 1876 年上野居民救起德國商船船員。從地上 42 公尺的窗戶看得到海、來間島與イムギャー，天氣好遠到東平安名崎。館內重現城內的騎士之間、婦人之間與禮拜堂。",
+    "floor": "參觀樓層 8 樓、3 樓、2 樓，眺望處在地上 42 公尺",
+    "hours": "9:30～17:30",
+    "last": "17:00",
+    "closed": "每週二、週四休；天候或維修可能臨時休園；年末年始官網沒寫",
+    "price_detail": "博愛記念館 大人 750 円、小人 400 円；和キンダーハウス的共通券大人 850 円、小人 400 円；進文化村本身免費",
+    "book": "官網沒寫要預約",
+    "station": "宮古協栄巴士 5 號新里宮國線（往宮古機場、うえのドイツ文化村、シギラ方向）在終點「うえのドイツ村」下車；班次很少，部分班次週六日與假日停駛，出發前看協栄巴士時刻表。開車從宮古機場約 15 分，有免費停車場"
+   }
+  },
+  "tamatori": {
+   "_of": "dac297c0",
+   "name": "Tamatorizaki viewpoint (玉取崎展望台)",
+   "short": "Tamatorizaki",
+   "area": "Ibaruma",
+   "near": "Tamatorizaki (玉取崎) Azuma Unyu bus stop (the official site doesn't say how long the walk is)",
+   "desc": "A single view of the Hirakubo Peninsula and Ishigaki's sea: Ibaruma Bay on the left, Mt. Hanna straight ahead and a stretch of coral reef on the right. Hibiscus flowers along the path to the viewpoint all year round.",
+   "floor": "Outdoor viewpoint",
+   "hours": "Opening hours not stated",
+   "closed": "Not stated",
+   "station": "From the Azuma Unyu bus terminal in Misakicho, central Ishigaki, take the route 2 or 3 island loop, or route 5 or 6 to Hirano, to Tamatorizaki (玉取崎). The official site doesn't say how long the walk is from the stop, and buses are rare. You can also join Azuma Unyu's scheduled sightseeing bus (Ishigaki island tour, leaves the bus terminal daily at 9:15 and returns at 14:00, adults ¥6,500 with lunch, book by 17:00 the day before), which stops at the Tamatorizaki viewpoint. About 20 min by car from Ishigaki Airport, or 40 min from the ferry terminal",
+   "cond": "Outdoor viewpoint; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "玉取崎展望台",
+    "short": "玉取崎",
+    "area": "伊原間",
+    "near": "東運輸巴士「玉取崎」下車（走幾分官網沒寫）",
+    "desc": "一眼看盡平久保半島與石垣的海：左邊是伊原間灣，正面是はんな岳，右邊是一片珊瑚礁。往展望台的步道一年到頭都開著扶桑花。",
+    "floor": "戶外展望台",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "石垣市區美崎町的東運輸巴士總站搭 2、3 號一周線，或 5、6 號往平野的車，在「玉取崎」下車；從站牌走幾分官網沒寫，班次很少。也可以參加東運輸的定期觀光巴士（石垣島一周，每天 9:15 從巴士總站出發、14:00 回到，大人 6,500 円含午餐，前一天 17:00 前預約），行程在玉取崎展望台下車參觀。開車從石垣機場約 20 分、從離島碼頭約 40 分",
+    "cond": "戶外展望台，官網沒寫收費"
+   }
+  },
+  "kabira": {
+   "_of": "47aea18e",
+   "name": "Kabira Park, Kabira Bay (川平公園)",
+   "short": "Kabira Bay",
+   "area": "Kabira",
+   "near": "Kabira Koen-mae (川平公園前) Azuma Unyu bus stop",
+   "desc": "Kabira Bay in northwest Ishigaki is a national Place of Scenic Beauty, designated together with Mt. Omoto, the highest peak in Yaeyama, and later made part of Iriomote-Ishigaki National Park. Small islands float in the bay, and the water shades from blue to green. Kabira Park is right on the bay with a view of all of it, and glass-bottom boats take you out to see the coral and tropical fish.",
+   "floor": "Park by the bay",
+   "hours": "Opening hours not stated",
+   "closed": "Not stated",
+   "station": "From the Azuma Unyu bus terminal take route 9, the Kabira Resort line, or the route 2 or 3 island loop, route 7 Yoshihara line or route 8 west-loop Ibaruma line, to Kabira Koen-mae (川平公園前). From Ishigaki Airport, route 11, the Yonehara Campsite line, goes straight to Kabira (two buses, at 12:15 and 15:00). Azuma Unyu's scheduled sightseeing bus also stops at Kabira Park. About 40 min by car from central Ishigaki",
+   "cond": "Park; the official site doesn't mention a charge. Glass-bottom boats cost extra (adults ¥2,000 for sightseeing bus passengers)",
+   "_zh": {
+    "name": "川平公園（川平灣）",
+    "short": "川平灣",
+    "area": "川平",
+    "near": "東運輸巴士「川平公園前」下車",
+    "desc": "石垣島西北部的川平灣是國家名勝，和八重山最高的於茂登岳一起被指定，後來劃入西表石垣國立公園。灣裡浮著一座座小島，海水從藍漸層到綠；川平公園就在灣邊，看得到整個川平灣，搭玻璃底船可以看珊瑚礁和熱帶魚。",
+    "floor": "灣邊公園",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "東運輸巴士總站搭 9 號川平リゾート線，或 2、3 號一周線、7 號吉原線、8 號西回伊原間線，在「川平公園前」下車；從石垣機場可以搭 11 號米原キャンプ場線直達川平（機場 12:15、15:00 兩班）。東運輸定期觀光巴士的行程也在川平公園下車參觀。開車從石垣市區約 40 分",
+    "cond": "公園，官網沒寫收費；玻璃底船另外收費（定期觀光巴士乘客大人 2,000 円）"
+   }
+  },
+  "ishigakiairport": {
+   "_of": "60fe9533",
+   "name": "Painushima Ishigaki Airport observation deck (南ぬ島石垣空港 展望デッキ)",
+   "short": "Ishigaki Airport",
+   "area": "Shiraho",
+   "near": "Ishigaki Kuko (石垣空港) Azuma Unyu bus stop",
+   "desc": "A rooftop observation deck with a view of the whole runway and planes taking off and landing, plus a 360-degree view of the sea around the airport and Ishigaki's mountains. There's also a viewing deck on the 2nd floor.",
+   "floor": "South side of the domestic terminal roof",
+   "hours": "7:30–20:30",
+   "closed": "The official site doesn't give closing days (hours change for weather and other reasons)",
+   "station": "From the Azuma Unyu bus terminal (via the ferry terminal) take the route 4 (via Hirae, Ohama and Shiraho) or route 10 (via the ANA InterContinental) airport line to Ishigaki Kuko (石垣空港). The observation deck is on the south side of the domestic terminal roof",
+   "cond": "Free; hours may change for weather and other reasons",
+   "_zh": {
+    "name": "南ぬ島石垣機場 展望デッキ",
+    "short": "石垣機場",
+    "area": "白保",
+    "near": "東運輸巴士「石垣空港」",
+    "desc": "看得到整條跑道與飛機起降的屋頂展望デッキ，360 度可以眺望機場周邊的海和石垣島的山。2 樓另有送迎デッキ。",
+    "floor": "國內線航廈屋頂南側",
+    "hours": "7:30～20:30",
+    "closed": "官網沒寫休日（天候等會變更時間）",
+    "station": "東運輸巴士總站（經離島碼頭）搭 4 號（經平得、大濱、白保）或 10 號（經 ANA 洲際飯店）機場線到「石垣空港」；展望デッキ在國內線航廈屋頂南側",
+    "cond": "免費，天候等因素可能變更開放時間"
+   }
+  },
+  "nishisanbashi": {
+   "_of": "1faec41d",
+   "name": "Nishi Sanbashi pier, Taketomi Island (西桟橋)",
+   "short": "Nishi Sanbashi",
+   "area": "Taketomi Island",
+   "near": "Ferry from Ishigaki Port to Taketomi Port, then to the west side of the village (the official site doesn't say how long the walk is)",
+   "desc": "An old pier built in 1938 and still used for a while after Okinawa's return to Japan, registered as a national Tangible Cultural Property in 2005. The white pier runs straight out into the western sea, with Iriomote Island in the distance, and it's Taketomi's sunset spot.",
+   "floor": "Pier over the sea",
+   "hours": "Opening hours not stated",
+   "closed": "Not stated",
+   "station": "From the Ishigaki Port ferry terminal take a Yaeyama Kanko Ferry or Anei Kanko boat to Taketomi Port. Yaeyama Kanko Ferry's October 2026 to February 2027 timetable has departures from Ishigaki 7:30–17:30, with the last boat back from Taketomi to Ishigaki at 17:50 (check Anei Kanko separately). Taketomijima Kotsu runs a shuttle bus from Taketomi Port to the village and beaches, but the official site doesn't say whether it goes to Nishi Sanbashi; you can also rent a bicycle. The official site doesn't say how long it takes to walk from the port to the pier. If you're staying for the sunset, check the last boat back to Ishigaki first",
+   "cond": "Pier; the official site doesn't mention a charge",
+   "_zh": {
+    "name": "竹富島 西棧橋（西桟橋）",
+    "short": "西棧橋",
+    "area": "竹富島",
+    "near": "石垣港搭船到竹富港，再到集落西邊（走幾分官網沒寫）",
+    "desc": "1938 年建造、日本復歸後還用了一陣子的舊棧橋，2005 年登錄為國家有形文化財。白色棧橋筆直伸向西邊的海，遠方看得到西表島，是竹富島看夕陽的地方。",
+    "floor": "海上棧橋",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "石垣港離島碼頭搭八重山觀光渡輪或安榮觀光的船到竹富港；八重山觀光渡輪 2026 年 10 月～2027 年 2 月的時刻是石垣發 7:30～17:30，竹富回石垣最後一班 17:50（安榮觀光另看）。竹富港有竹富島交通的巡迴巴士開往集落與海灘，到不到西棧橋官網沒寫，也可以租自行車；從港口走到西棧橋要多久官網沒寫。看夕陽要先確認回石垣的末班船",
+    "cond": "棧橋，官網沒寫收費"
+   }
+  },
+  "ryuguujo": {
+   "_of": "bd059aba",
+   "name": "Ryuguujo viewpoint (竜宮城展望台)",
+   "short": "Ryuguujo viewpoint",
+   "area": "Kurima Island",
+   "near": "Kurima (来間) Kyoei bus stop (the official site doesn't say how long the walk is)",
+   "desc": "A three-storey viewpoint shaped like the Dragon Palace of legend, on high ground on Kurima Island. Straight ahead is Maehama Beach across the water, with Irabu Island and the Kurima Bridge to either side, and the sea below shades between sand and coral reef.",
+   "floor": "Three-storey viewpoint",
+   "hours": "Opening hours not stated",
+   "closed": "Not stated",
+   "station": "Miyako Kyoei Bus route 4, the Yonaha-Kadekaru line (towards Miyako Airport, the Tokyu hotel, Maehama Beach and Kurima Island), to Kurima (来間). The official site doesn't say how long the walk is from the stop; buses are rare, and some don't run on weekends and holidays. The Miyakojima tourism association only says it's about a 25 min drive from Miyako Airport",
+   "cond": "Viewpoint; the official site doesn't mention a charge. There are toilets, a souvenir shop and a small restaurant by the car park",
+   "_zh": {
+    "name": "竜宮城展望台",
+    "short": "竜宮城展望台",
+    "area": "來間島",
+    "near": "協栄巴士「来間」下車（走幾分官網沒寫）",
+    "desc": "來間島高處、造型像龍宮城的 3 層展望台。正面是對岸的前濱海灘，左右是伊良部島與來間大橋，腳下的海是沙地和珊瑚礁交錯的漸層。",
+    "floor": "3 層樓展望台",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "宮古協栄巴士 4 號與那覇嘉手苅線（往宮古機場、東急飯店、前濱海灘、來間島方向）在「来間」下車；從站牌走幾分官網沒寫，班次很少，部分班次週六日與假日停駛。宮古島觀光協會只寫從宮古機場開車約 25 分",
+    "cond": "展望台，官網沒寫收費；停車場旁有廁所、伴手禮店與食堂"
+   }
+  }
+ },
+ "pages": {
+  "/sakishima/observation-decks/": {
+   "_of": "a837f048",
+   "title": "Ishigaki and Miyako Observation Decks: {n} Viewpoints You Can Reach by Bus or Boat (Pick a Date)",
+   "desc": "Viewpoints on Ishigaki, Taketomi and Miyako you can reach by bus or boat: Tamatorizaki, Kabira Bay, the Ishigaki Airport roof, Taketomi's Nishi Sanbashi pier, the Hakuai Memorial Hall and Kurima's Ryuguujo viewpoint, with hours, prices and closing days. Pick any date in the next 90 days to see that day's hours.",
+   "h1": "Ishigaki and Miyako observation decks: opening hours and prices for all {n}",
+   "intro": [
+    "{n} viewpoints on Ishigaki, Taketomi and Miyako that you can reach by bus or boat: on Ishigaki, the Tamatorizaki viewpoint, Kabira Bay and the airport roof; on Taketomi, the Nishi Sanbashi pier; on Miyako, the Hakuai Memorial Hall and the Ryuguujo viewpoint on Kurima Island. Many well-known viewpoints on both islands can only be reached by car (Cape Hirakubo, Cape Higashi-hennazaki and others); they're in the \"What this page couldn't verify\" list at the bottom, with the reasons."
+   ],
+   "picks": [
+    "<b>No car</b>: on Ishigaki, take the Azuma Unyu bus to Tamatorizaki (玉取崎) or Kabira Koen-mae (川平公園前); on Miyako, take the Kyoei bus to Kurima (来間) or Ueno Doitsumura (うえのドイツ村). Buses are few, so check the timetable before you go.",
+    "<b>Sunsets</b>: Taketomi's Nishi Sanbashi pier runs straight out into the western sea and is the island's sunset spot; check the last boat back to Ishigaki first.",
+    "<b>Waiting for a flight</b>: the rooftop observation deck at Ishigaki Airport is open 7:30–20:30 and free, with a view of the whole runway and the sea around it.",
+    "<b>Miyako</b>: from windows 42 m up, the Hakuai Memorial Hall looks out to the sea and Kurima Island; adults ¥750, closed Tuesdays and Thursdays."
+   ],
+   "faq": [
+    [
+     "Which viewpoints on Ishigaki can you reach without a car?",
+     "The Tamatorizaki viewpoint (Azuma Unyu route 2 or 3 island loop, or route 5 or 6 to Hirano, to Tamatorizaki (玉取崎)), Kabira Bay (route 9 Kabira Resort line and others, to Kabira Koen-mae (川平公園前)) and the rooftop observation deck at Ishigaki Airport. Cape Hirakubo, Cape Ugan and Banna Park don't say how to get there by public transport, so they aren't listed."
+    ],
+    [
+     "Can you get to Cape Higashi-hennazaki by bus?",
+     "The lighthouse's managing body says there's no route bus, so it isn't listed on this page."
+    ],
+    [
+     "Does the Ishigaki Airport observation deck charge?",
+     "No, it's free, 7:30–20:30; hours may change for weather and other reasons. There's also a viewing deck on the 2nd floor."
+    ],
+    [
+     "How much is the Hakuai Memorial Hall on Miyako?",
+     "Adults ¥750, 9:30–17:30, closed Tuesdays and Thursdays. Ueno Doitsumura (うえのドイツ村) is the terminus of Kyoei Bus route 5, the Aragusuku-Miyaguni line."
+    ]
+   ],
+   "related": [
+    [
+     "/ishigaki/ferry/",
+     "⛴️ Ishigaki ferry tickets",
+     "Getting to Taketomi and Iriomote"
+    ],
+    [
+     "/okinawa/observation-decks/",
+     "🗼 Okinawa observation decks",
+     "Naha and around the Churaumi Aquarium"
+    ],
+    [
+     "/japan-free-observation-decks/",
+     "🆓 Free observation decks in Japan",
+     "Viewpoints whose official sites say they're free"
+    ]
+   ],
+   "_zh": {
+    "lede": "石垣島、竹富島、宮古島搭巴士或船到得了的展望點，共 6 處：石垣的玉取崎展望台、川平灣、石垣機場屋頂，竹富島西棧橋，宮古的博愛記念館與來間島竜宮城展望台。兩座島上很多有名的展望點只能開車去（平久保崎、東平安名崎等），這些寫在下面「查不到的」清單，附上理由。",
+    "picks": [
+     "<b>沒租車</b>：石垣搭東運輸巴士到「玉取崎」「川平公園前」，宮古搭協栄巴士到「来間」「うえのドイツ村」；班次不多，出發前先看時刻表。",
+     "<b>看夕陽</b>：竹富島西棧橋筆直伸向西邊的海，是島上看夕陽的地方；回石垣的船末班要先查好。",
+     "<b>等飛機時</b>：石垣機場屋頂展望デッキ 7:30～20:30、免費，看得到整條跑道和周邊的海。",
+     "<b>宮古島</b>：博愛記念館地上 42 公尺的窗戶看得到海與來間島，大人 750 円，週二、週四休。"
+    ],
+    "faq": [
+     [
+      "石垣島沒租車能去哪些展望台？",
+      "玉取崎展望台（東運輸 2、3 號一周線，或 5、6 號往平野的車，「玉取崎」下車）、川平灣（9 號川平リゾート線等，「川平公園前」下車）、石垣機場屋頂展望デッキ。平久保崎、御神崎、バンナ公園沒有寫明大眾運輸怎麼到，所以沒列。"
+     ],
+     [
+      "東平安名崎可以搭巴士去嗎？",
+      "燈塔的管理單位寫明沒有路線巴士，所以這頁沒列。"
+     ],
+     [
+      "石垣機場展望デッキ要錢嗎？",
+      "免費，7:30～20:30，天候等因素可能變更時間；2 樓另有送迎デッキ。"
+     ],
+     [
+      "宮古島博愛記念館多少錢？",
+      "大人 750 円，9:30～17:30，週二、週四休。協栄巴士 5 號新里宮國線的終點就是「うえのドイツ村」。"
+     ]
+    ],
+    "related": [
+     [
+      "/ishigaki/ferry/",
+      "⛴️ 石垣島離島船票",
+      "竹富島、西表島怎麼去"
+     ],
+     [
+      "/okinawa/observation-decks/",
+      "🗼 沖繩觀景台",
+      "那霸、美麗海周邊"
+     ],
+     [
+      "/japan-free-observation-decks/",
+      "🆓 日本免費觀景台",
+      "各地官網寫明免費的展望台"
+     ]
+    ]
+   }
+  }
+ }
+}

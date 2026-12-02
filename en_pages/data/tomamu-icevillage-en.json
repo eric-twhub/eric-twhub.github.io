@@ -1,0 +1,243 @@
+{
+  "_說明": "tomamu-icevillage.json 的英文對照（/en/japan-tomamu-ice-village/，en_pages/winter-spots.py 用）。hours 以中文 period、fees 以中文 who、highlights 以 name_ja、access 以中文 from、passes 以中文 name、rules／winter_tips／unverified／upcoming 以中文原文、conflicts 以中文 what 對應；season、closed_days、reservation 是整段。名稱照 TOMAMU 英文官網（Ice Village、Ice Chapel、Terrace of Frosted Tree、UNKAI Gondola、KUMO Cafe、Resort Center）。_of 是翻譯當時 tomamu-icevillage.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "86bb3ac7",
+  "season": "The 2026–27 season is planned for December 20, 2026 to March 10, 2027. Once the area opens, each ice dome and activity opens when the ice is ready, so they open one by one; dates and content can change with the weather.",
+  "hours": {
+    "2026/12/20～2027/3/10（預定）": {
+      "period": "Dec 20, 2026 to Mar 10, 2027 (tentative)",
+      "note": "Open in the evening only. Whether it's open on the day is posted on the Tomamu Concierge (the resort's online concierge site)."
+    }
+  },
+  "closed_days": "No regular closing days are listed. Dates and content can change with the weather; check the Tomamu Concierge for whether it's open on the day.",
+  "fees": {
+    "7 歲以上（非住客）": {
+      "who": "Age 7 and over (not staying at the resort)",
+      "price_text": "Admission ¥600 (tax included)",
+      "note": "Both resort guests and day visitors can get in."
+    },
+    "Tomamu The Tower、RISONARE Tomamu 住客": {
+      "who": "Guests at Tomamu The Tower and RISONARE Tomamu",
+      "price_text": "Free (some room plans excluded)",
+      "note": "Guests can pick up vouchers for the Ice Village and other facilities at their hotel's front desk before check-in."
+    },
+    "6 歲以下": {
+      "who": "Age 6 and under",
+      "price_text": "The official site only says ¥600 for age 7 and over; it doesn't state a price for age 6 and under"
+    }
+  },
+  "reservation": "The Ice Hotel overnight stay and the Ice Afternoon Tea need booking (bookings opened on September 18, 2026). The official site doesn't say entry itself needs booking.",
+  "highlights": {
+    "氷の教会": {
+      "name": "Ice Chapel",
+      "what": "A chapel made from a single seamless block of ice; the altar, cross, aisle and benches are all ice and snow.",
+      "hours": "Jan 20 to Feb 14, 2027; open to visitors 20:30–21:55 (weddings at 17:00 and 19:00)",
+      "price": "No viewing fee is listed"
+    },
+    "氷の教会コンサート": {
+      "name": "Ice Chapel Concert",
+      "what": "A performance on an instrument made of ice, with a choir, inside the Ice Chapel.",
+      "hours": "Jan 20 to Feb 14, 2027, 20:00–20:15",
+      "price": "Free"
+    },
+    "氷のホテル": {
+      "name": "Ice Hotel",
+      "what": "A room made entirely of ice where you can stay the night; cold-weather sleeping bags are provided.",
+      "hours": "Jan 20 to Feb 20, 2027; viewing 17:00–17:20, 18:20–19:20 and 20:20–21:00; overnight stay 21:40 to 8:00 the next morning",
+      "price": "Viewing free; overnight stay ¥28,000 per person per night (booking required)"
+    },
+    "氷のアフタヌーンティー": {
+      "name": "Ice Afternoon Tea",
+      "what": "A tea set served inside the Ice Hotel, with 7 sweets on an ice stand.",
+      "hours": "Jan 20 to Feb 20, 2027; two sittings at 17:30 and 19:30 (40 minutes each), up to 2 people per group",
+      "price": "¥7,500 per person (booking required)"
+    },
+    "氷のBar": {
+      "name": "Ice Bar",
+      "what": "An ice bar counter and ice shelves; drinks, with or without alcohol, are served in ice glasses.",
+      "hours": "From Dec 20, 2026, 17:00–22:00 (last order 21:45)",
+      "price": "Drinks in an ice glass from ¥1,500"
+    },
+    "氷のレストラン": {
+      "name": "Ice Restaurant",
+      "what": "Dishes served in ice, such as ice cheese fondue and an iceberg bouillabaisse.",
+      "hours": "From Dec 20, 2026, 17:00–22:00 (last order 21:30)",
+      "price": "Iceberg bouillabaisse ¥1,500, ice cheese fondue ¥1,500 and more"
+    },
+    "氷のスイーツショップ": {
+      "name": "Ice Sweets Shop",
+      "what": "Sweets such as white chocolate ice pops, plus marshmallows for toasting.",
+      "hours": "From Dec 30, 2026, 17:00–22:00 (last order 21:30)",
+      "price": "White chocolate ice pop ¥1,000 and more"
+    },
+    "氷の滑り台": {
+      "name": "Ice Slide",
+      "what": "An ice slide from the Ice Village lookout down to the street, plus a smaller slide for children.",
+      "hours": "17:00–22:00",
+      "price": "No fee is listed"
+    },
+    "アイスリンク": {
+      "name": "Ice Rink",
+      "what": "A rink frozen by the natural cold, with new lighting this year that projects ice crystal patterns; skates for hire.",
+      "hours": "17:00–21:45 (last entry 21:30)",
+      "price": "Skate hire ¥1,000"
+    },
+    "氷のブティック": {
+      "name": "Ice Boutique",
+      "what": "Hire an outfit for photos; comes with an original postcard.",
+      "hours": "From Dec 30, 2026, 17:00–22:00 (last entry 21:00)",
+      "price": "Outfit hire plus 1 postcard ¥1,500 (1 hour)"
+    },
+    "氷の写真館": {
+      "name": "Ice Photo Studio",
+      "what": "New this year: a photo space with an ice stove and animal murals.",
+      "hours": "From Dec 30, 2026, 17:00–22:00",
+      "price": "No fee is listed"
+    },
+    "氷のミュージアムショップ・氷の郵便屋": {
+      "name": "Ice Museum Shop / Ice Post Office",
+      "what": "Original goods; buy a postcard and drop it in the ice postbox to send it anywhere in the world.",
+      "hours": "From Dec 20, 2026, 17:00–22:00",
+      "price": "Temperature-sensitive postcard ¥500, postcard ¥250 and more"
+    },
+    "氷のキッズドーム": {
+      "name": "Ice Kids Dome",
+      "what": "An ice maze for children.",
+      "hours": "From Dec 20, 2026, 17:00–22:00",
+      "price": "No fee is listed"
+    },
+    "氷の美術館": {
+      "name": "Ice Museum",
+      "what": "An exhibition on how the ice domes are built and their history.",
+      "hours": "From Dec 20, 2026, 17:00–22:00",
+      "price": "No fee is listed"
+    },
+    "氷の広場・氷の気温塔": {
+      "name": "Ice Plaza / Ice Temperature Tower",
+      "what": "Stoves to warm up by, and a tower showing the current temperature that makes a good photo.",
+      "hours": "17:00–22:00",
+      "price": "No fee is listed"
+    },
+    "霧氷テラス": {
+      "name": "Terrace of Frosted Tree",
+      "what": "A lookout at 1,088 m, one ride up the UNKAI Gondola, with trees covered in frost and views of the Hidaka Mountains; the indoor KUMO Cafe is up there too. The resort's figures for the 2025–26 season: frost on 63% of days on average (72% in December, 58% in January, 48% in February, 42% in March).",
+      "hours": "Dec 1, 2026 to Apr 5, 2027. Dec 1 to Dec 25: 9:00 to last ride up 15:00 (last ride down 15:30); Dec 26 to Jan 19: 9:00 to last ride up 15:30 (last down 16:00); Jan 20 to Feb 10: 7:45 to last ride up 15:30 (last down 16:00; between 7:45 and 9:00 you can't ride to go skiing); Feb 11 to Mar 31: 9:00–15:30 (last down 16:00); Apr 1 to Apr 5: 9:00–15:00 (last down 15:30)",
+      "price": "UNKAI Gondola return: adults (12 and over) ¥2,500, age 7 to 11 ¥1,600, pets ¥500; free with a ski lift ticket. Tickets are sold at the ticket counter in the Resort Center."
+    },
+    "シバレタイム": {
+      "name": "SHIBARE time",
+      "what": "A morning event on the Terrace of Frosted Tree in the coldest weeks of the year; with luck you'll see diamond dust.",
+      "hours": "Jan 20 to Feb 10, 2027, 7:45–9:00",
+      "price": "Free, no booking (you still pay for the gondola)"
+    },
+    "霧氷モーニングハイティー": {
+      "name": "Frosted Tree Morning High Tea",
+      "what": "A morning tea set at KUMO Cafe on the Terrace of Frosted Tree; 3 groups a day, up to 2 people each, open to resort guests and day visitors.",
+      "hours": "Jan 1 to Feb 28, 2027, 8:00–9:00",
+      "price": "¥7,500 per person (tax included, gondola extra); book at least a week ahead"
+    }
+  },
+  "access": {
+    "札幌": {
+      "from": "Sapporo",
+      "steps": "From Sapporo Station, take the JR Limited Express Ozora or Tokachi straight to Tomamu Station, no change. Trains stopping at Tomamu are all reserved seats, with no unreserved cars. Tomamu Station has no ticket office, so buy your tickets in advance (at a staffed station, on JR-EAST Train Reservation, or at the reserved-seat ticket machine inside Tomamu The Tower, which doesn't take cash). At Tomamu, change to the resort shuttle bus.",
+      "fare_note": "Base fare ¥3,520 + limited express reserved seat ¥2,360 = ¥5,880 (one way, adult).",
+      "mins": "About 1 h 35 min to 1 h 50 min",
+      "last_back": "20:20 from Tomamu Station (Limited Express Tokachi 10), arriving Sapporo 22:05"
+    },
+    "新千歲機場（JR）": {
+      "from": "New Chitose Airport (JR)",
+      "steps": "From New Chitose Airport Station, take the Rapid Airport to Minami-Chitose (about 3 minutes) and change to the Limited Express Ozora or Tokachi to Tomamu. At Tomamu, change to the resort shuttle bus.",
+      "fare_note": "Base fare ¥2,550 + limited express reserved seat from Minami-Chitose to Tomamu ¥1,680 = ¥4,230 (unreserved seat on the Rapid Airport; a reserved u-seat on the Rapid Airport adds ¥1,000, for ¥5,230 in total).",
+      "mins": "About 1 h 10 min to 1 h 20 min",
+      "last_back": "20:20 from Tomamu Station (Limited Express Tokachi 10, change at Minami-Chitose), arriving New Chitose Airport 21:38"
+    },
+    "札幌（巴士）": {
+      "from": "Sapporo (bus)",
+      "steps": "The Hokkaido Access Network TOMAMU bus (Bus Liner) runs every day from Dec 1, 2026 to Mar 30, 2027; booking required. Sapporo to Tomamu: service 7701 leaves New Otani Inn Sapporo in central Sapporo at 7:50, reaching the TOMAMU Resort Center at 10:50 and The Tower at 10:55; service 7709 leaves Sapporo at 18:10, runs via New Chitose Airport and reaches The Tower at 21:40. Services nobody has booked 9 days before the travel date don't run.",
+      "fare_note": "Listed as ¥7,000 per person (age 3 to 11 ¥6,000); each direction is booked separately on the booking page.",
+      "mins": "About 3 hours",
+      "last_back": "Last bus to Sapporo: service 7710 leaves The Tower at 16:00 and the Resort Center at 16:10, arriving Sapporo 19:55 (before the Ice Village opens at 17:00, so after the Ice Village the only way back to Sapporo is JR)"
+    },
+    "新千歲機場（巴士）": {
+      "from": "New Chitose Airport (bus)",
+      "steps": "The same Bus Liner leaves the New Chitose Airport domestic terminal at 10:00, 12:20, 14:20, 16:20 and 19:30 (international terminal 14:30, 16:30 and 19:40), reaching Tomamu The Tower at about 12:00, 14:20, 16:30, 18:30 and 21:40. Booking required; services nobody has booked 9 days ahead don't run.",
+      "fare_note": "Listed as ¥6,000 per person (age 3 to 11 ¥5,000).",
+      "mins": "About 2 h to 2 h 10 min",
+      "last_back": "Last bus to New Chitose Airport: service 7710 leaves The Tower at 16:00, arriving at the domestic terminal 18:20"
+    },
+    "TOMAMU 站": {
+      "from": "Tomamu Station",
+      "steps": "The resort shuttle bus waits outside the station to meet trains; both resort guests and day visitors can ride. If there's no bus, call one on the dedicated phone on platform 2 at Tomamu Station. Tell the driver which facility you're going to. The shuttle from the resort back to the station needs booking: tell the front desk you're taking the JR when you arrive.",
+      "fare_note": "The resort doesn't state a fare for the shuttle bus.",
+      "mins": "About 5 minutes to Tomamu The Tower, about 10 minutes to RISONARE Tomamu"
+    }
+  },
+  "passes": {
+    "北海道鐵路周遊券": {
+      "name": "Hokkaido Rail Pass",
+      "price_text": "5 consecutive days: ¥22,000 bought in advance, ¥23,000 at a station; 7 days ¥28,000 / ¥29,000; 10 days ¥37,000 / ¥38,000 (children 6 to 11 half price)",
+      "who": "Foreign visitors with a non-Japanese passport; you need to show your original, valid passport when exchanging or buying it (residence cards and passport copies aren't accepted).",
+      "covers": "Reserved and unreserved ordinary-car seats on limited express, rapid and local trains on all JR Hokkaido lines (except the Hokkaido Shinkansen), as far as Tomamu Station, plus some JR Hokkaido Bus routes. Facilities at the resort aren't included.",
+      "where": "Exchange orders from travel agencies outside Japan, JR-EAST Train Reservation, or designated stations in Hokkaido (New Chitose Airport and Sapporo stations have passport-reading ticket machines)."
+    },
+    "札幌－富良野區域鐵路周遊券": {
+      "name": "Sapporo-Furano Area Pass",
+      "price_text": "¥11,000 bought in advance, ¥12,000 at a station (children 6 to 11 ¥5,500 / ¥6,000), 4 consecutive days",
+      "who": "Foreign visitors with a non-Japanese passport; you need to show your original, valid passport when exchanging or buying it.",
+      "covers": "The official terms state that Tomamu and ROYCE' Town are not included, so this pass can't take you to Tomamu; if you get off outside the area you pay the fare and charges for that section.",
+      "where": "New Chitose Airport, Sapporo and Asahikawa stations, or travel agencies outside Japan and JR-EAST Train Reservation"
+    }
+  },
+  "rules": {
+    "愛絲冰城可帶狗（要繫牽繩），但冰之教堂內與餐飲店內不能進；雲海纜車內要放寵物籠（大型犬除外），KUMO Cafe 不能帶寵物。": "Dogs on a leash are allowed in the Ice Village, but not inside the Ice Chapel or the food and drink outlets. On the UNKAI Gondola pets must be in a carrier (except large dogs), and pets aren't allowed in KUMO Cafe.",
+    "度假村全區禁止使用空拍機（事先取得許可的採訪除外）。": "Drones are banned across the whole resort (except for media coverage approved in advance).",
+    "度假村內未經許可不能以營業為目的拍攝或錄音。": "Commercial filming or recording at the resort needs permission.",
+    "度假村全區禁止放煙火。": "Fireworks are banned across the whole resort."
+  },
+  "winter_tips": {
+    "冬天非常冷，平均約零下 10 度，1 月下旬到 2 月偶爾早上會到零下 30 度左右；空氣乾燥，冷到會痛，耳罩、手套、頸套等遮住皮膚的裝備一定要帶。": "Winter is very cold: about minus 10°C on average, and from late January to February some mornings reach around minus 30°C. The air is dry and the cold hurts, so bring ear muffs, gloves, a neck warmer and anything else that covers your skin.",
+    "愛絲冰城的期間與內容可能因天候變更，各冰屋依結冰狀況陸續開放；去之前看 Tomamu Concierge 的當天營業資訊。": "The Ice Village's dates and content can change with the weather, and the ice domes open one by one as the ice allows; check the Tomamu Concierge for the day's opening information before you go.",
+    "霧冰不是每天都有，營業期間內也可能因天氣沒有霧冰或暫停營業。": "There isn't frost on the trees every day; even in season there may be none, or the terrace may close, because of the weather.",
+    "TOMAMU 站只停特急，全車指定席；車站沒有售票處，要先買好回程車票。": "Only limited express trains stop at Tomamu, and they're all reserved seats; the station has no ticket office, so buy your return ticket in advance."
+  },
+  "unverified": {
+    "6 歲以下入場是否免費，官方只寫 7 歲以上收 600 日圓。": "Whether entry is free for age 6 and under: the official site only says ¥600 for age 7 and over.",
+    "冰之溜滑梯、溜冰場、兒童冰雪樂園、冰之美術館、冰之相片館本身要不要另外付費，官方沒寫（溜冰場只列冰鞋租借 1,000 日圓）。": "Whether the Ice Slide, Ice Rink, Ice Kids Dome, Ice Museum and Ice Photo Studio cost extra: the official site doesn't say (for the Ice Rink it lists only skate hire at ¥1,000).",
+    "冰之教堂參觀要不要另外付費，官方只列參觀時間。": "Whether visiting the Ice Chapel costs extra: the official site lists only the viewing hours.",
+    "入場要不要預約，官方沒寫。": "Whether entry needs booking: the official site doesn't say.",
+    "TOMAMU 站到度假村的接駁巴士要不要錢，官方沒寫；從站到愛絲冰城的路線（下車點、步行距離）官方沒寫。": "Whether the shuttle bus from Tomamu Station to the resort costs anything, and the route from the station to the Ice Village (where to get off, how far to walk): the official site doesn't say.",
+    "雲海纜車 6 歲以下的費用官方沒寫。": "The UNKAI Gondola fare for age 6 and under isn't stated.",
+    "Bus Liner 的 7,000／6,000 日圓是單程還是來回，官方頁面沒寫明。": "Whether the Bus Liner's ¥7,000 / ¥6,000 is one way or return: the official pages don't make it clear.",
+    "JR 特急指定席料金在年末年始等旺季是否加價官方沒寫明（12/29 與 1/20 的官方票價都是 2,360 日圓），以購票時售價為準。": "Whether the JR limited express reserved-seat charge goes up in peak periods such as New Year isn't stated (the official price for both Dec 29 and Jan 20 is ¥2,360); the price when you buy is what counts.",
+    "TOMAMU 站每天的班次與時刻會依日期調整（例如 12/29 札幌 9:56 發有一班 1/20 沒有），出發前再查當天時刻。": "The trains and times at Tomamu Station vary by date (for example, a 9:56 departure from Sapporo runs on Dec 29 but not on Jan 20); check the timetable for your day before you go."
+  },
+  "conflicts": {
+    "冰之溜滑梯最後入場": {
+      "what": "Last entry for the Ice Slide",
+      "text": "The resort's Chinese-language page gives 17:00–22:00 with last entry at 21:30; the Japanese page gives only 17:00–22:00, with no last entry. This page follows the Japanese."
+    },
+    "冰之酒吧最後點餐": {
+      "what": "Last order at the Ice Bar",
+      "text": "The Japanese and English pages give last order at 21:45; the Chinese-language page writes the same time in a different format. This page uses 21:45."
+    },
+    "持滑雪纜車票搭雲海纜車": {
+      "what": "Riding the UNKAI Gondola with a ski lift ticket",
+      "text": "The Japanese and English pages say it's free with a ski lift ticket; the Chinese-language page adds that single-ride tickets are excluded. This page follows the Japanese; check at the ticket counter before you ride."
+    },
+    "Bus Liner 能不能當日來回搭": {
+      "what": "Whether day visitors can ride the Bus Liner",
+      "text": "TOMAMU's own bus page says day-trip skiers from Sapporo are best getting on and off at the Resort Center; the general notes from Hokkaido Access Network, which runs the service, say ski buses are in principle only for guests at hotels in the pick-up and drop-off areas. This page follows TOMAMU's route description, that day visitors can ride; check when you book."
+    }
+  },
+  "upcoming": {
+    "愛絲冰城開放（預定）": "The Ice Village opens (tentative)",
+    "冰之甜點屋、冰之相片館、冰之精品店開放": "The Ice Sweets Shop, Ice Photo Studio and Ice Boutique open",
+    "霧冰晨間奢華茶點開始": "The Frosted Tree Morning High Tea starts",
+    "冰之教堂、冰之酒店、冰之下午茶開放；SHIBARE time 開始": "The Ice Chapel, Ice Hotel and Ice Afternoon Tea open; SHIBARE time starts",
+    "SHIBARE time 結束": "Last day of SHIBARE time",
+    "冰之教堂與音樂會結束": "Last day for the Ice Chapel and the Ice Chapel Concert",
+    "冰之酒店、冰之下午茶結束": "Last day for the Ice Hotel and the Ice Afternoon Tea",
+    "愛絲冰城結束（預定）": "Last day of the Ice Village (tentative)",
+    "霧冰平台冬季營業結束": "Last day of the winter season at the Terrace of Frosted Tree"
+  }
+}

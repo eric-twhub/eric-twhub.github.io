@@ -1,0 +1,26 @@
+{
+ "page": "/en/tokyo/samurai-restaurant/",
+ "dir": "tokyo-samurai-restaurant",
+ "_說明": "英文版新宿武士餐廳頁的插圖牆，圖與中文版共用（illust/sp/tokyo-samurai-restaurant/），說明文字是 tokyo-samurai-restaurant.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "The show: how the official site describes it",
+   "h2": "What the place is like",
+   "intro": "A basement in Kabukicho, Shinjuku, with three daytime shows; you watch while eating a bento or having a drink.",
+   "gallery": [
+    ["stage", "The official site says the show is for audiences 18 and over, with no adult content"],
+    ["shows", "Three daytime shows: starting at 10:50, 14:00 and 16:30, with doors 20 to 30 minutes earlier"],
+    ["bento", "The ticket covers entry, plus a choice of a bento or 2 drinks per person"],
+    ["cal", "From December the official booking price is ¥1,000 less per show; no bookings over New Year, Dec 31 to Jan 4", "2026-11-30"]
+   ]
+  },
+  {
+   "end_of": "Prices by date",
+   "remind": [
+    ["r-id", "Bring your passport", "No one under 18 is admitted, and age is checked at the door; without ID you may not get in."],
+    ["r-cash", "Bring cash for extras", "Extra orders on site are cash only, and you can't bring your own food or drink."],
+    ["r-norf", "No refunds on official bookings", "No refunds or date changes for personal reasons; the KKday product can be cancelled free up to 2 days before the date of use."]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "page": "/en/osaka/kaiyukan/",
+ "dir": "osaka-kaiyukan",
+ "_說明": "英文版海遊館頁的插圖牆，圖與中文版共用（illust/sp/osaka-kaiyukan/），說明文字是 osaka-kaiyukan.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Ticket prices: they change daily",
+   "h2": "What's inside Kaiyukan",
+   "intro": "The official site describes the route as a journey around the Pacific: you start in a sunlit forest and work your way down into the sea and the deep.",
+   "gallery": [
+    [
+     "gate",
+     "The entrance, the Aqua Gate, is like a clear undersea tunnel surrounded by brightly coloured tropical fish"
+    ],
+    [
+     "forest",
+     "The first stop, the Japan Forest, has a waterfall and moss; the official guide lists the Asian small-clawed otters that live here"
+    ],
+    [
+     "pacific",
+     "The star of the aquarium is the huge Pacific Ocean tank, home to whale sharks, rays and schools of fish"
+    ],
+    [
+     "penguin",
+     "The Antarctica area recreates a continent of ice, where the official site says the penguins are full of energy"
+    ],
+    [
+     "dolphin",
+     "The Tasman Sea tank holds Pacific white-sided dolphins, which you can watch swimming in big sweeps"
+    ],
+    [
+     "sealion",
+     "Monterey Bay recreates the sea off California, with sea lions darting between the rocks"
+    ]
+   ]
+  },
+  {
+   "end_of": "Before you go",
+   "remind": [
+    [
+     "r-luggage",
+     "Store big bags before you go in",
+     "Suitcases and large bags can't come in. The big lockers are in the entrance building before you enter; inside the paid area there are only small ones."
+    ],
+    [
+     "r-closed",
+     "One area is closed for work",
+     "The official exhibit guide says the Aleutian Islands area is closed for renovation, so you won't see it for now. Check the official exhibit page again before you go."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there",
+   "remind": [
+    [
+     "r-wheel",
+     "The station isn't called Kaiyukan",
+     "Take the subway Chuo Line to Osakako Station; the station name doesn't mention Kaiyukan. Outside, look for the Tempozan Giant Ferris Wheel: Kaiyukan is right next to it."
+    ]
+   ]
+  }
+ ]
+}

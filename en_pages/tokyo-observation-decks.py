@@ -11,7 +11,7 @@
 # 英文頁不放台幣、不放 Klook；KKday 只放中文區塊本來就有的五個商品（英文商品頁），集中在付費觀景台那一段的最後。
 # 插圖是中文頁同一批 SVG（illust/sp/…），aria-label 是中文，英文頁改成 aria-hidden（裝飾用）。
 if 'TD' in globals() and 'STR' in globals() and 'TTW' in globals() and 'SKY' in globals() and '_td_cells' in globals():
-    _ETD_OF, _ETV_OF, _ETN_OF, _ETS_OF = '6208e54f', 'eeb2d6f6', '6288ed30', '46cd50fe'
+    _ETD_OF, _ETV_OF, _ETN_OF, _ETS_OF = '4449bead', 'eeb2d6f6', '6288ed30', '46cd50fe'
 
     def _etd_hash(x):
         return hashlib.sha1(json.dumps(x, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
@@ -111,11 +111,10 @@ if 'TD' in globals() and 'STR' in globals() and 'TTW' in globals() and 'SKY' in 
         near='1 min walk from Tokyo Station'),
      'bunkyo': dict(
         name='Bunkyo Civic Center, 25th-floor observation lounge', short='Bunkyo Civic Center', area='Korakuen', floor='25th floor', hours='9:00–20:30',
-        reopen='Closed for renovation since March 2025; the ward office plans to reopen it in early December 2026, exact date not yet announced',
-        closed='Dec 29 to Jan 3, and the 3rd Sunday in May', cond='Free',
+        closed='Dec 29 to Jan 3, and the 3rd Sunday in May; also closed on Dec 20, 2026', cond='Free',
         station='About 1 minute from Korakuen Station (Marunouchi and Namboku lines); about 1 minute from Kasuga Station (Mita and Oedo lines)',
         desc="The Bunkyo ward office building. The official site says you can see Skytree to the east, and the Shinjuku skyscrapers and Mount Fuji to the west. "
-             "It is being renovated and can't be visited until it reopens.",
+             "It reopened on Nov 30, 2026 after renovation.",
         near='1 min walk from Korakuen Station'),
      'funabori': dict(
         name='Tower Hall Funabori observatory', short='Tower Hall Funabori', area='Funabori, Edogawa', floor='In a 115 m tower; the observatory is at 103 m',
@@ -225,7 +224,7 @@ if 'TD' in globals() and 'STR' in globals() and 'TTW' in globals() and 'SKY' in 
         floor='33rd and 34th floors of Mori JP Tower (Hills House)',
         hours='34th-floor Sky Room Cafe & Bar 9:00–21:00; it may close early or for the day for private events, and the official site posts hours for about '
               'the next two weeks. 33rd-floor Dining 33: lunch 11:00–15:00, dinner 18:00–23:00',
-        closed='Closed over New Year; closed on private-hire days (all day on Nov 22 and Nov 28)',
+        closed='Closed over New Year; closed on private-hire days',
         cond="No ticket needed: order something at the 34th-floor café bar and you can sit (coffee from ¥800, tax included). Dining 33 on the 33rd floor is a "
              "restaurant anyone can book. The official site doesn't say whether the public can go up to the 33rd-floor lobby just to look",
         station='Directly connected to Kamiyacho Station (Hibiya Line) exit 5 and Roppongi-itchome Station (Namboku Line) exit 4',

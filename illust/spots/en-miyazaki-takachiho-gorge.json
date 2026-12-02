@@ -1,0 +1,63 @@
+{
+ "page": "/en/miyazaki/takachiho-gorge/",
+ "dir": "miyazaki-takachiho-gorge",
+ "_說明": "英文版高千穗峽頁的插圖牆，圖與中文版共用，說明文字是 miyazaki-takachiho-gorge.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "What you need to book",
+   "h2": "What Takachiho Gorge looks like",
+   "intro": "Takachiho Gorge is a stretch of river between rock walls. The boats are on the water at the bottom, and you can also look down from the walking path above.",
+   "gallery": [
+    [
+     "columns",
+     "The rock walls formed when pyroclastic flows from the Aso volcano cooled and were cut by the river; they rise up to about 100 m and show columnar joints"
+    ],
+    [
+     "manai",
+     "Manai Falls drops from the cliff straight into the gorge; the boats can row close to it, but not into the spot where it hits the water"
+    ],
+    [
+     "boat",
+     "A boat is 30 minutes, for up to 3 people (up to 4 with preschool children), and only junior high school students and older may row"
+    ],
+    [
+     "uketsuke",
+     "Check in at the boat reception inside the No. 1 Oshioi car park, then walk to the boarding point"
+    ],
+    [
+     "walk",
+     "A walking path of about 1 km runs along the gorge, and you can see Manai Falls from its viewpoint without a boat"
+    ],
+    [
+     "kagura",
+     "In the evening there is Takachiho Kagura at Takachiho Shrine, 20:00 to 21:00, ¥1,000 for adults"
+    ]
+   ]
+  },
+  {
+   "end_of": "Rules on the boat",
+   "remind": [
+    [
+     "r-vest",
+     "Life jackets inflate when they get wet",
+     "The life jacket inflates as soon as it touches water, and whether on purpose or by accident, you pay ¥3,000 for the gas cylinder if it goes off."
+    ],
+    [
+     "r-rain",
+     "The boats run in the rain, and the rower wears a raincoat",
+     "If the river isn't high, the boats run as normal, but whoever rows must wear a raincoat; the ones on sale cost ¥200, come in size L only and are cash only."
+    ]
+   ]
+  },
+  {
+   "end_of": "Getting there from Kumamoto, Fukuoka or Miyazaki",
+   "remind": [
+    [
+     "r-parking",
+     "There's no car park just for the boats",
+     "You can't reserve a parking space, and there are no spaces set aside for boat users; the official site says even the No. 2 car park is often full all year round."
+    ]
+   ]
+  }
+ ]
+}

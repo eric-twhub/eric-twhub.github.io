@@ -1,0 +1,1293 @@
+{
+ "_of": "3a0af88c",
+ "zh_json": "shizuoka-decks.json",
+ "region": "靜岡",
+ "places": {
+  "靜岡": "Shizuoka",
+  "富士宮": "Fujinomiya",
+  "濱松": "Hamamatsu",
+  "掛川": "Kakegawa",
+  "御前崎": "Omaezaki",
+  "熱海": "Atami",
+  "函南": "Kannami",
+  "三島": "Mishima",
+  "沼津": "Numazu",
+  "伊東": "Ito",
+  "伊豆之國": "Izunokuni",
+  "下田": "Shimoda",
+  "牧之原": "Makinohara",
+  "富士": "Fuji",
+  "伊豆": "Izu"
+ },
+ "cells": {
+  "9:00～12:00、13:00～16:30（平日下午到 16:00）": "9:00–12:00, 13:00–16:30 (weekdays: afternoons until 16:00)",
+  "9:00～17:15（上山最後一班 17:00）": "9:00–17:15 (last ride up 17:00)",
+  "10:00～16:30（大草山站末班下山；かんざんじ站末班上山 16:10）": "10:00–16:30 (last ride down from Okusayama Station; last ride up from Kanzanji Station 16:10)",
+  "10:00～16:30（最後點餐 16:00）": "10:00–16:30 (last food order 16:00)",
+  "10:00～17:00（かんざんじ站末班上行 16:40）": "10:00–17:00 (last ride up from Kanzanji Station 16:40)",
+  "10:00～19:00（6 樓到 24:00）": "10:00–19:00 (6th floor until 24:00)",
+  "10:00～19:00（6 樓到 24:00；年末年始以官網為準）": "10:00–19:00 (6th floor until 24:00; New Year: check the official site)",
+  "10:00～20:00（週四只開到 14:00）": "10:00–20:00 (Thursdays until 14:00 only)",
+  "10:00～20:00（週四只開到 14:00；年末年始以官網為準）": "10:00–20:00 (Thursdays until 14:00 only; New Year: check the official site)",
+  "2 月以後的休業日官網還沒公布": "Closing days from February not announced yet",
+  "24 小時都能散步": "Open to walk around 24 hours",
+  "6:30～8:00 開放看初日出（下雨取消）": "6:30–8:00 open to watch the first sunrise of the year (cancelled if it rains)",
+  "8:00～21:00（全館；各店時間不同）": "8:00–21:00 (whole building; each shop has its own hours)",
+  "8:45～16:45（上山最後一班 16:15）": "8:45–16:45 (last ride up 16:15)",
+  "8:45～16:45（上山最後一班 16:15；年末年始以官網為準）": "8:45–16:45 (last ride up 16:15; New Year: check the official site)",
+  "8:45～17:00（上山最後一班 16:30）": "8:45–17:00 (last ride up 16:30)",
+  "9:00～16:15（上山最後一班 16:00）": "9:00–16:15 (last ride up 16:00)",
+  "9:00～17:00（上山最後一班 16:30）": "9:00–17:00 (last ride up 16:30)",
+  "9:00～17:00（上山最後一班 16:30；年末年始以官網為準）": "9:00–17:00 (last ride up 16:30; New Year: check the official site)",
+  "9:00～17:00（每小時 0、15、30、45 分發車）": "9:00–17:00 (departures at :00, :15, :30 and :45)",
+  "9:00～17:00（每小時 0、15、30、45 分發車；年末年始以官網為準）": "9:00–17:00 (departures at :00, :15, :30 and :45; New Year: check the official site)",
+  "9:00～17:00（週六開到 21:00）": "9:00–17:00 (Saturdays until 21:00)",
+  "9:00～17:00；晚上另有點燈活動 MANTEN 1059，17:15～19:30 纜車每 15 分一班（大人 2,000 円，含纜車來回與山頂咖啡廳一杯飲料）": "9:00–17:00; evening illumination event MANTEN 1059, with a cable car every 15 minutes 17:15–19:30 (adults ¥2,000, including the round trip and one drink at the summit café)",
+  "9:00～17:30（上山最後一班 17:00）": "9:00–17:30 (last ride up 17:00)",
+  "9:00～20:00（紅葉點燈與駿河灣夕陽活動，上山最後一班 19:30）": "9:00–20:00 (autumn-leaf illumination and Suruga Bay sunset event; last ride up 19:30)",
+  "9:30～16:00（最後搭乘 15:55）": "9:30–16:00 (last ride 15:55)",
+  "9:30～16:00（最後搭乘 15:55；年末年始以官網為準）": "9:30–16:00 (last ride 15:55; New Year: check the official site)",
+  "9:30～16:30（かんざんじ站末班上行 16:10）": "9:30–16:30 (last ride up from Kanzanji Station 16:10)",
+  "9:30～17:00（かんざんじ站末班上行 16:40）": "9:30–17:00 (last ride up from Kanzanji Station 16:40)",
+  "9:30～17:30（上山最後一班 17:00）": "9:30–17:30 (last ride up 17:00)",
+  "9:30～17:30（上山最後一班 17:00；年末年始以官網為準）": "9:30–17:30 (last ride up 17:00; New Year: check the official site)",
+  "元旦日出特別運行 5:40～8:00（預定，特別運行票賣到 7:00），山頂步道有管制、不能繞一圈；之後 9:30 起一般運行": "Sunrise special service 5:40–8:00 (planned; special tickets sold until 7:00); access to the summit path is restricted and you can't walk all the way round; regular service from 9:30",
+  "元旦清晨 5:00 開始運行，天氣好可在山頂看日出；當天結束時間官網沒寫": "Runs from 5:00 for the sunrise, which in good weather you can watch from the summit; closing time that day not stated",
+  "入園沒有時間限制，晚上請勿入園（園內沒有照明）": "No set hours, but don't go in after dark (there's no lighting in the park)",
+  "日本平站首班 9:10～久能山站末班 17:00": "First car from Nihondaira Station 9:10, last car from Kunozan Station 17:00",
+  "日本平站首班 9:10～久能山站末班 17:00（年末年始以官網為準）": "First car from Nihondaira Station 9:10, last car from Kunozan Station 17:00 (New Year: check the official site)",
+  "要消費（咖啡 950 円）": "Order required (coffee ¥950)"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {
+  "132038": [
+   "Jukkoku Pass cable car ticket",
+   "Kannami, near Atami"
+  ],
+  "613935": [
+   "ACAO FOREST same-day admission ticket",
+   "Atami"
+  ],
+  "250073": [
+   "Izu Panorama Park ropeway round-trip ticket",
+   "Izunokuni"
+  ]
+ },
+ "free_intro": "These don't need a ticket, or their official sites don't say they charge (the table says \"Not stated\" in that case). For many of the mountain and seaside viewpoints the official sites give only the location and no opening hours, so if you go in the evening, check how you'll get there and back first.",
+ "unverified": {
+  "浜名湖ガーデンパーク 展望塔（高 50 公尺）：官網目前讀不到，只有縣府令和 4 年度資料寫展望塔大人 300 円，現行開放時間與票價無法核對": "Hamanako Garden Park observation tower (浜名湖ガーデンパーク, 50 m high): the official site can't be read at the moment; only a prefectural document from fiscal Reiwa 4 gives ¥300 for adults, so current hours and prices couldn't be checked",
+  "田貫湖（富士宮）：湖畔不是展望設施；富士宮市官網只寫看得到富士山與鑽石富士（4/20、8/20 前後），沒寫大眾運輸，市府小田貫濕原頁寫巴士班次少": "Lake Tanuki (田貫湖, Fujinomiya): the lakeshore isn't an observation facility; the Fujinomiya city site only says you can see Mt. Fuji and Diamond Fuji (around Apr 20 and Aug 20), with nothing on public transport, and the city's Odanuki Wetland page says buses are infrequent",
+  "富士山夢の大橋（富士市）：國道 139 號的道路橋，不是展望設施；富士市 2024 年起和地方開會處理觀光客停車、闖入中央分隔島等安全問題，橋上設了禁止進入柵欄": "Fujisan Yume no Ohashi bridge (富士山夢の大橋, Fuji City): a road bridge on Route 139, not an observation facility; since 2024 Fuji City has been meeting with local residents about safety problems such as visitors' parking and people walking onto the central reservation, and barriers have been put up on the bridge",
+  "靜岡市役所：查不到對外開放的展望樓層，市府的樓層導覽只有辦公室與會議室": "Shizuoka City Hall: no observation floor open to the public could be found; the city's floor guide lists only offices and meeting rooms",
+  "浜名湖オルゴールミュージアム屋頂：在舘山寺纜車大草山站前，併入舘山寺纜車那一筆的說明，沒有另立一筆": "Hamanako Music Box Museum rooftop (浜名湖オルゴールミュージアム): it's in front of the Kanzanji Ropeway's Okusayama Station, so it's covered under the Kanzanji Ropeway rather than listed separately",
+  "久能山東照宮：社殿參拜不是展望設施，併入日本平纜車與夢テラス的附近景點": "Kunozan Toshogu (久能山東照宮): visiting the shrine isn't an observation facility, so it's listed as a nearby sight for the Nihondaira Ropeway and Yume Terrace",
+  "十里木高原展望台（裾野）：裾野市官網的景點頁已下架，市府資料有一份寫巴士路線已停駛，搭不搭得到無法確認，沒收": "Jurigi Kogen observatory (十里木高原, Susono): the Susono city sightseeing page has been taken down, and one city document says the bus route has been discontinued; whether you can get there by bus couldn't be confirmed, so it isn't listed",
+  "富士仏舎利塔平和公園（御殿場）：只找到第三方網站的開放時間與巴士資訊，御殿場市與觀光協會官網找不到可引用的頁面，沒收": "Fuji Peace Park (富士仏舎利塔平和公園, Gotemba): opening hours and bus information were found only on third-party sites, with no page on the Gotemba city or tourism association sites to cite, so it isn't listed",
+  "石廊崎オーシャンパーク（南伊豆）：南伊豆町官網只有 2024 年元旦休憩棟 5:00 營業的公告與町道石廊崎線（漁港到公園）全面封閉的公告，平日開放時間與巴士班次官方頁面沒查到，沒收": "Irozaki Ocean Park (石廊崎オーシャンパーク, Minamiizu): the Minamiizu town site only has a notice that the rest building opened at 5:00 on New Year's Day 2024 and a notice that the town road from the fishing port to the park is fully closed; regular hours and bus times weren't found on any official page, so it isn't listed",
+  "沼津アルプス：沼津市寫是包含香貫山的縱走健行路線，不是單一展望處，已收香貫山展望台": "Numazu Alps (沼津アルプス): Numazu City describes it as a ridge hiking route that includes Mt. Kanuki, not a single viewpoint; the Mt. Kanuki observatory is listed instead",
+  "姫の沢公園（熱海）：熱海市官網介紹為綜合公園（杜鵑、運動設施），展望要再走到岩戸山或十國峠，不算展望台，沒收": "Himenosawa Park (姫の沢公園, Atami): the Atami city site describes it as a general park (azaleas, sports facilities); for a view you have to walk on to Mt. Iwato or Jukkoku Pass, so it doesn't count as an observation deck and isn't listed",
+  "修善寺溫泉街：官方觀光網站沒有標示展望台或展望處，修善寺站出發可到的展望點以達磨山高原休息站收錄": "Shuzenji Onsen town: the official tourism site doesn't mark any observation deck or viewpoint; the viewpoint you can reach from Shuzenji Station is listed as the Darumayama Kogen rest house",
+  "戸田 出逢い岬：只查到沼津市預約制乘合計程車「ふじみgo！」有這個停靠站，展望內容與交通方式在官方景點頁沒查到，沒收": "Deai Misaki cape (出逢い岬, Heda): the only thing found is that Numazu City's shared reservation taxi ふじみgo! has a stop there; no official sightseeing page describing the view or how to get there was found, so it isn't listed",
+  "伊豆スカイライン、玄岳等：只能開車，沒收": "Izu Skyline, Mt. Kurodake and similar: reachable only by car, so not listed",
+  "熱海港周邊、熱海梅園附近：沒找到官方標示為展望台的免費設施；熱海港旁的展望處以 Atami 纜車收錄": "Around Atami Port and near Atami Baien plum garden: no free facility officially labelled as an observation deck was found; the viewpoint by Atami Port is listed as the Atami Ropeway",
+  "富士山 Dragon Tower（田子の浦みなと公園）、梶原山公園展望台：開放時間官網沒寫": "Fujisan Dragon Tower (Tagonoura Minato Park) and the Kajiwarayama Park observatory (梶原山公園): no opening hours on the official sites",
+  "戀人岬展望甲板（伊豆）：9:00～17:00 全年無休，收費與交通這次沒查，先不放": "Koibito Misaki observation deck (恋人岬, Izu): 9:00 to 17:00, open every day of the year, but prices and access weren't checked this time, so it isn't listed for now",
+  "Hotel Okura 濱松 ACT City 31 樓 和樂、山茶花：要用餐的餐廳（11:30～15:00、17:30～21:00），沒收": "Hotel Okura Hamamatsu ACT City 31st floor, Waraku and Sazanka: restaurants where you have to have a meal (11:30 to 15:00, 17:30 to 21:00), so not listed"
+ },
+ "decks": {
+  "nihondairayume": {
+   "_of": "1a1e864f",
+   "_zh": {
+    "name": "日本平夢テラス",
+    "short": "日本平夢テラス",
+    "area": "日本平",
+    "near": "「日本平夢テラス入口」巴士站下車走約 5 分",
+    "desc": "隈研吾建築都市設計事務所設計、大量使用靜岡縣產木材的展望設施，位在標高約 300 公尺的日本平山頂。3 樓展望樓層與一圈約 200 公尺的戶外展望回廊可以 360 度眺望，看得到富士山、駿河灣、三保松原、清水港、伊豆半島、南阿爾卑斯與靜岡市區，晚上也有夜景。天氣不好看不到富士山時，3 樓大螢幕會播富士山影像。1 樓是日本平歷史展示，2 樓是靜岡茶的茶房",
+    "floor": "3 樓展望樓層（建物最高 12.74 公尺，在標高約 300 公尺的山頂）＋戶外展望回廊",
+    "hours": "9:00～17:00",
+    "last": "閉館前 30 分",
+    "closed": "每月第 2 個週二休館（遇假日改隔天平日），年末 12/26～12/31 休館；休館日戶外展望回廊照常開放。2027/1/12、2/9 是照每月第 2 個週二的規則推算",
+    "price_detail": "2026/10/1 起收費：展望設施一般與高中生 100 円、國中小學生 50 円，未上小學免費；身障者與 1 名陪同者免費。沒有團體價，不能再入場。戶外展望回廊免費、24 小時都能進去。現金、信用卡、各種無現金支付都可以",
+    "book": "不用預約，館內售票處買票",
+    "station": "JR 靜岡站北口 11 號乘車處搭靜鐵 Justline 巴士日本平線（往「日本平ロープウェイ」），約 40 分在「日本平夢テラス入口」下車走約 5 分；JR 東靜岡站南口也有同一線巴士，約 25 分",
+    "nearby": [
+     "日本平纜車",
+     "久能山東照宮"
+    ]
+   },
+   "name": "Nihondaira Yume Terrace (日本平夢テラス)",
+   "short": "Nihondaira Yume Terrace",
+   "area": "Nihondaira",
+   "near": "About 5 min walk from the Nihondaira Yume Terrace Iriguchi (日本平夢テラス入口) bus stop",
+   "desc": "An observation building designed by Kengo Kuma and Associates, built with a lot of Shizuoka timber, on the summit of Nihondaira at about 300 m above sea level. The 3rd-floor observation floor and an outdoor promenade about 200 m round give a 360-degree view: Mt. Fuji, Suruga Bay, Miho no Matsubara, Shimizu Port, the Izu Peninsula, the Southern Alps and Shizuoka city, plus a night view after dark. When the weather hides Mt. Fuji, a big screen on the 3rd floor shows footage of it. The 1st floor has an exhibition on Nihondaira's history and the 2nd floor a Shizuoka tea room.",
+   "floor": "3rd-floor observation floor (the building is at most 12.74 m tall, on a summit about 300 m above sea level) plus the outdoor promenade",
+   "hours": "9:00–17:00",
+   "last": "30 minutes before closing",
+   "closed": "The 2nd Tuesday of each month (the next weekday if that's a holiday) and Dec 26 to Dec 31; the outdoor promenade stays open on closing days. Jan 12 and Feb 9, 2027 are worked out from the 2nd-Tuesday rule",
+   "price_detail": "Charged from Oct 1, 2026: observation facility ¥100 for adults and high school students, ¥50 for elementary and junior high school students, free for preschoolers; free for people with disabilities and one companion. No group rate and no re-entry. The outdoor promenade is free and open 24 hours. Cash, credit cards and all kinds of cashless payment accepted",
+   "book": "No booking needed; buy at the ticket counter inside",
+   "station": "From stop 11 at the north exit of JR Shizuoka Station, take the Shizutetsu Justline bus Nihondaira line (towards 日本平ロープウェイ); after about 40 minutes get off at Nihondaira Yume Terrace Iriguchi (日本平夢テラス入口) and walk about 5 minutes. The same line also runs from the south exit of JR Higashi-Shizuoka Station, about 25 minutes",
+   "nearby": {
+    "日本平纜車": [
+     "Nihondaira Ropeway",
+     "About 3 min walk from Yume Terrace to the ropeway's Nihondaira Station"
+    ],
+    "久能山東照宮": [
+     "Kunozan Toshogu",
+     "About 5 more minutes on the Nihondaira Ropeway"
+    ]
+   }
+  },
+  "nihondairarw": {
+   "_of": "a3757cfb",
+   "_zh": {
+    "name": "日本平纜車（日本平ロープウェイ）",
+    "short": "日本平纜車",
+    "area": "日本平",
+    "near": "巴士「日本平ロープウェイ」終點站",
+    "desc": "連接日本平山頂與國寶久能山東照宮、全長 1,065 公尺的纜車，單程約 5 分。車窗下是斷崖「屏風谷」與久能海岸，遠方看得到御前崎與伊豆半島；到久能山這一側，可以同時看到駿河灣與富士山。久能山站到御社殿全是石階，約 80 階",
+    "floor": "全長 1,065 公尺，單程約 5 分",
+    "hours": "日本平站首班 9:10～久能山站末班 17:00",
+    "last": "日本平站末班 16:45（約每 10～15 分一班，人多時連續運轉）",
+    "closed": "官網沒寫定休日；2026/12/1～12/21 設備更新工程全線停駛，這段期間久能山東照宮只能從山下走表參道石階上去",
+    "price_detail": "大人（國中以上）往返 1,250 円、單程 700 円；兒童（4 歲～小學）往返 630 円、單程 350 円。纜車往返＋久能山東照宮參拜的 2 點套票大人（高中以上）1,950 円、國中 1,550 円、小學 930 円；再加東照宮博物館的 3 點套票大人 2,300 円、國中 1,700 円、小學 1,100 円。身障手帳依等級本人 5 折，部分等級陪同 1 名也 5 折。現金、信用卡、QR 支付、電子錢包都可以",
+    "book": "不用預約，日本平站售票窗口買",
+    "station": "JR 靜岡站搭靜鐵 Justline 巴士日本平線，途經英和学院大学與日本平ホテル，約 40 分到終點「日本平ロープウェイ」下車；日本平與久能山之間不能步行往來",
+    "nearby": [
+     "久能山東照宮",
+     "日本平夢テラス"
+    ]
+   },
+   "name": "Nihondaira Ropeway (日本平ロープウェイ)",
+   "short": "Nihondaira Ropeway",
+   "area": "Nihondaira",
+   "near": "Nihondaira Ropeway (日本平ロープウェイ) bus stop, the last stop",
+   "desc": "A 1,065 m ropeway between the summit of Nihondaira and the national treasure Kunozan Toshogu, about 5 minutes each way. Below the cabin are the Byobudani cliffs and the Kuno coast, with Omaezaki and the Izu Peninsula in the distance; on the Kunozan side you can see Suruga Bay and Mt. Fuji together. From Kunozan Station to the main shrine buildings it's all stone steps, about 80 of them.",
+   "floor": "1,065 m long, about 5 minutes each way",
+   "hours": "First car from Nihondaira Station 9:10, last car from Kunozan Station 17:00",
+   "last": "Last car from Nihondaira Station 16:45 (a car about every 10 to 15 minutes, continuous service when busy)",
+   "closed": "No regular closing days on the official site; the whole line is suspended Dec 1 to Dec 21, 2026 for equipment upgrades, and during that time the only way up to Kunozan Toshogu is the Omotesando stone steps from the foot of the mountain",
+   "price_detail": "Adults (junior high and older) ¥1,250 return, ¥700 one way; children (4 to elementary school) ¥630 return, ¥350 one way. Ropeway return plus Kunozan Toshogu admission (2-in-1 ticket): adults (high school and older) ¥1,950, junior high ¥1,550, elementary ¥930; adding the Toshogu Museum (3-in-1 ticket): adults ¥2,300, junior high ¥1,700, elementary ¥1,100. Half price for disability certificate holders depending on the grade, and for one companion for some grades. Cash, credit cards, QR payment and e-money accepted",
+   "book": "No booking needed; buy at the ticket window at Nihondaira Station",
+   "station": "From JR Shizuoka Station take the Shizutetsu Justline bus Nihondaira line, via Eiwa Gakuin University and the Nihondaira Hotel, and after about 40 minutes get off at the last stop, Nihondaira Ropeway (日本平ロープウェイ). You can't walk between Nihondaira and Kunozan",
+   "nearby": {
+    "久能山東照宮": [
+     "Kunozan Toshogu",
+     "About 80 stone steps up from Kunozan Station to the main shrine"
+    ],
+    "日本平夢テラス": [
+     "Nihondaira Yume Terrace",
+     "About 3 min walk from Nihondaira Station"
+    ]
+   }
+  },
+  "dreamsky": {
+   "_of": "5ca4250d",
+   "_zh": {
+    "name": "摩天輪 Dream Sky（観覧車ドリームスカイ）",
+    "short": "Dream Sky 摩天輪",
+    "area": "清水港",
+    "near": "JR 清水站搭免費接駁車約 8 分",
+    "desc": "S-PULSE DREAM PLAZA 的摩天輪，地上高 52 公尺、一圈約 13 分。看得到駿河灣對岸的伊豆半島與世界遺產構成資產三保松原，空氣清澈的日子看得到富士山；晚上點燈，列入日本夜景遺產。可以帶 10 公斤以下的狗搭乘寵物車廂",
+    "floor": "2 樓搭乘，地上高 52 公尺",
+    "hours": "10:00～20:00",
+    "last": "營業結束前 15 分",
+    "closed": "官網沒寫定休日；下雨照常營運，暴風雨或強風時停駛。5 歲以下要有 15 歲以上的人陪同",
+    "price_detail": "1 人 700 円、2 人 1,300 円、3 人 1,800 円、4 人 2,200 円（每個車廂最多 4 人，含免費兒童），0～2 歲免費；出示身障手帳或 Mirairo ID 500 円；16 人以上有團體價。遊樂園的乘物券不能用，只在 2 樓搭乘處前通道的專用售票機賣",
+    "book": "官網沒寫要預約；票只在現場專用售票機賣",
+    "station": "JR 清水站みなと口（東口）圓環搭 S-PULSE DREAM PLAZA 免費接駁車約 8 分（JR 清水站首班 9:45、Dream Plaza 發末班 22:20，中途經靜鐵新清水站）；或 JR 清水站、靜鐵新清水站搭靜鐵巴士三保山の手線（往「東海大学三保水族館／三保灯台」），在「波止場」下車走 1 分。搭乘處在 2 樓",
+    "nearby": [
+     "清水 Marine Park"
+    ]
+   },
+   "name": "Dream Sky Ferris wheel (観覧車ドリームスカイ)",
+   "short": "Dream Sky Ferris wheel",
+   "area": "Shimizu Port",
+   "near": "About 8 min by free shuttle from JR Shimizu Station",
+   "desc": "The Ferris wheel at S-PULSE DREAM PLAZA, 52 m above the ground, about 13 minutes per turn. You can see the Izu Peninsula across Suruga Bay and Miho no Matsubara, part of the World Heritage site, and Mt. Fuji on clear days. It's lit up at night and listed as a Japan Night View Heritage site. Dogs up to 10 kg can ride in the pet gondola.",
+   "floor": "Boarding on the 2nd floor; 52 m above the ground",
+   "hours": "10:00–20:00",
+   "last": "15 minutes before closing",
+   "closed": "No regular closing days on the official site; it runs in the rain but stops in storms or strong wind. Children 5 and under must ride with someone 15 or older",
+   "price_detail": "1 person ¥700, 2 people ¥1,300, 3 people ¥1,800, 4 people ¥2,200 (up to 4 per gondola, including free children); ages 0 to 2 free; ¥500 with a disability certificate or Mirairo ID; group rates for 16 or more. Amusement park ride tickets can't be used; tickets are sold only at the dedicated machine in the passage in front of the 2nd-floor boarding area",
+   "book": "The official site doesn't mention booking; tickets are sold only at the dedicated machine on site",
+   "station": "From the roundabout at the Minato exit (east exit) of JR Shimizu Station, take the free S-PULSE DREAM PLAZA shuttle, about 8 minutes (first from JR Shimizu Station 9:45, last from Dream Plaza 22:20, stopping at Shizutetsu Shin-Shimizu Station on the way). Or from JR Shimizu Station or Shizutetsu Shin-Shimizu Station take the Shizutetsu bus Miho Yamanote line (towards 東海大学三保水族館／三保灯台), get off at Hatoba (波止場) and walk 1 minute. Boarding is on the 2nd floor",
+   "nearby": {
+    "清水 Marine Park": [
+     "Shimizu Marine Park",
+     "The plaza and promenade on the sea side of Dream Plaza"
+    ]
+   }
+  },
+  "fujiwhc": {
+   "_of": "5f0cd0ca",
+   "_zh": {
+    "name": "靜岡縣富士山世界遺產中心（静岡県富士山世界遺産センター）",
+    "short": "富士山世界遺產中心",
+    "area": "富士宮",
+    "near": "JR 身延線富士宮站走 8 分",
+    "desc": "展示棟從 1 樓到 5 樓是一條模擬登山的螺旋坡道，邊走邊看富士山的常設展，走到頂端的 5 樓展望大廳可以看到毫無遮蔽的富士山，旁邊還有戶外露台。展望大廳可以拍照",
+    "floor": "5 樓展望大廳與戶外露台（地上 5 層）",
+    "hours": "9:00～17:00",
+    "last": "閉館前 30 分",
+    "closed": "每月第 3 個週二休館（遇假日開館、隔天休）；設施點檢 2026/11/30～12/4 休館；年末 12/27～12/31 休館",
+    "price_detail": "常設展一般 500 円（2026/4/1 調價），20 人以上團體 400 円要事先申請；未滿 15 歲、70 歲以上、國高中與大學等在學學生、身障者或難病患者與 1 名陪同者免費（要出示證件）。企畫展另計。1 樓商店與咖啡是免費區，不用買票",
+    "book": "官網沒寫個人要預約；團體價要事先申請",
+    "station": "JR 身延線富士宮站走 8 分；新幹線新富士站（富士山口）搭富士急巴士，在「静岡県富士山世界遺産センター」下車。從 JR 靜岡站怎麼去官網沒寫",
+    "nearby": [
+     "富士山本宮淺間大社"
+    ]
+   },
+   "name": "Mt. Fuji World Heritage Center, Shizuoka (静岡県富士山世界遺産センター)",
+   "short": "Mt. Fuji World Heritage Center",
+   "area": "",
+   "near": "8 min walk from Fujinomiya Station (JR Minobu Line)",
+   "desc": "The exhibition building is one spiral ramp from the 1st to the 5th floor, like climbing a mountain, with the permanent exhibition on Mt. Fuji along the way. At the top, the 5th-floor viewing hall looks straight out at Mt. Fuji with nothing in the way, and there's an outdoor terrace next to it. Photos are allowed in the viewing hall.",
+   "floor": "5th-floor viewing hall and outdoor terrace (5 floors above ground)",
+   "hours": "9:00–17:00",
+   "last": "30 minutes before closing",
+   "closed": "The 3rd Tuesday of each month (open if it's a holiday, closed the next day instead); closed Nov 30 to Dec 4, 2026 for facility inspections; closed Dec 27 to Dec 31",
+   "price_detail": "Permanent exhibition ¥500 general admission (new price from Apr 1, 2026); ¥400 for groups of 20 or more, applied for in advance. Free for under-15s, people 70 and over, junior high, high school and university students, people with disabilities or designated intractable diseases and one companion (ID required). Special exhibitions cost extra. The 1st-floor shop and café are in the free area and need no ticket",
+   "book": "The official site doesn't say individuals need to book; group rates must be applied for in advance",
+   "station": "8 minutes on foot from Fujinomiya Station on the JR Minobu Line. From Shin-Fuji Station (Shinkansen, Fujisan exit) take a Fujikyu bus and get off at 静岡県富士山世界遺産センター. The official site doesn't say how to get there from JR Shizuoka Station",
+   "nearby": {
+    "富士山本宮淺間大社": [
+     "Fujisan Hongu Sengen Taisha",
+     "About 5 min walk north of the center"
+    ]
+   }
+  },
+  "actower": {
+   "_of": "10d10c14",
+   "_zh": {
+    "name": "Act Tower 45 樓展望回廊（アクトタワー 展望回廊）",
+    "short": "Act Tower 展望回廊",
+    "area": "濱松站",
+    "near": "JR 濱松站メイワン剪票口走 3 分",
+    "desc": "濱松地標 Act Tower 地上 185 公尺的室內展望回廊，可以俯瞰濱松市區與夜景。南側回廊以人造花裝飾成空中庭園，通往空中教堂；北側回廊展示濱松從樂器製造之城走向「音樂之都」的介紹",
+    "floor": "45 樓，地上 185 公尺",
+    "hours": "11:00～18:00",
+    "last": "17:30",
+    "closed": "官網沒寫定休日；空中教堂有婚禮時南側回廊會暫時限制進入，人多時會限制入場",
+    "price_detail": "大人（國中以上）1,200 円、小學生 600 円，未上小學免費；15 人以上團體與身障手帳持有人大人 1,000 円、小學生 500 円。45 樓入口售票機買票，可用現金、交通系 IC、楽天Edy、WAON、nanaco、楽天ペイ、PayPay、メルペイ，不能刷信用卡",
+    "book": "不用預約；團體要在 1 週前申請",
+    "station": "JR 濱松站メイワン剪票口（東口）走 3 分，有屋頂通道到 Okura Act City Hotel 浜松，搭到 45 樓。メイワン剪票口通行時間 6:00～21:15",
+    "notes": {
+     "2026-11-22": "中午到 13:00 南側回廊關閉"
+    }
+   },
+   "name": "Act Tower observation corridor, 45th floor (アクトタワー 展望回廊)",
+   "short": "Act Tower observation corridor",
+   "area": "Hamamatsu Station",
+   "near": "3 min walk from the May One ticket gate of JR Hamamatsu Station",
+   "desc": "An indoor observation corridor 185 m up in Act Tower, Hamamatsu's landmark, looking over the city and its night view. The south corridor is decorated with artificial flowers as a sky garden and leads to a sky chapel; the north corridor has displays on how Hamamatsu grew from a city that makes musical instruments into a \"city of music\".",
+   "floor": "45th floor, 185 m above the ground",
+   "hours": "11:00–18:00",
+   "last": "17:30",
+   "closed": "No regular closing days on the official site; access to the south corridor may be restricted while there's a wedding in the sky chapel, and entry may be limited when it's crowded",
+   "price_detail": "Adults (junior high and older) ¥1,200, elementary school students ¥600, preschoolers free; groups of 15 or more and disability certificate holders: adults ¥1,000, elementary ¥500. Buy from the ticket machine at the 45th-floor entrance: cash, transport IC cards, Rakuten Edy, WAON, nanaco, Rakuten Pay, PayPay and Merpay accepted, but no credit cards",
+   "book": "No booking needed; groups apply 1 week ahead",
+   "station": "3 minutes on foot from the May One ticket gate (east exit) of JR Hamamatsu Station, along a covered walkway to Okura Act City Hotel Hamamatsu, then up to the 45th floor. The May One gate is open 6:00 to 21:15",
+   "notes": {
+    "2026-11-22": "Act Tower: the south corridor is closed from noon to 13:00"
+   }
+  },
+  "hamamatsujo": {
+   "_of": "ca7b82c1",
+   "_zh": {
+    "name": "濱松城天守閣（浜松城）",
+    "short": "濱松城",
+    "area": "濱松城公園",
+    "near": "JR 濱松站北口走約 20 分",
+    "desc": "德川家康住了 17 年的「出世城」，現在的天守閣是 1958 年重建，地下 1 樓到 2 樓是歷史資料館。最上層展望台的天花板畫著歷代城主的家紋，可以一覽濱松市區，北邊是三方原古戰場、南邊遠州灘、西邊濱名湖，晴天時東邊看得到富士山",
+    "floor": "天守閣最上層展望台（高度官網沒寫）",
+    "hours": "8:30～16:30",
+    "last": "16:20",
+    "closed": "12/29～12/31 休館；颱風等天候不好時可能臨時休館",
+    "price_detail": "大人（高中以上）200 円；國中以下、70 歲以上、身障手帳或療育手帳持有人本人免費",
+    "book": "官網沒寫要預約",
+    "station": "JR 濱松站北口走約 20 分；或濱松站北口巴士總站 1、15 號乘車處搭巴士約 10 分，下車走約 6 分（下車站名官網沒寫）",
+    "nearby": [
+     "松韻亭"
+    ]
+   },
+   "name": "Hamamatsu Castle keep (浜松城)",
+   "short": "Hamamatsu Castle",
+   "area": "Hamamatsu Castle Park",
+   "near": "About 20 min walk from the north exit of JR Hamamatsu Station",
+   "desc": "Tokugawa Ieyasu lived here for 17 years, and it's known as the \"castle of success\". The current keep was rebuilt in 1958, with a history museum from the basement to the 2nd floor. The ceiling of the top-floor observation deck is painted with the family crests of past lords. You can look over Hamamatsu: the Mikatagahara battlefield to the north, the Enshu-nada sea to the south, Lake Hamana to the west, and Mt. Fuji to the east on clear days.",
+   "floor": "Observation deck on the top floor of the keep (height not stated on the official site)",
+   "hours": "8:30–16:30",
+   "last": "16:20",
+   "closed": "Dec 29 to Dec 31; may close at short notice in typhoons and other bad weather",
+   "price_detail": "Adults (high school and older) ¥200; free for junior high and younger, people 70 and over, and holders of a disability or rehabilitation certificate (the holder only)",
+   "book": "The official site doesn't mention booking",
+   "station": "About 20 minutes on foot from the north exit of JR Hamamatsu Station; or take a bus from stop 1 or 15 at the north exit bus terminal, about 10 minutes, then walk about 6 minutes (the official site doesn't name the stop)",
+   "nearby": {
+    "松韻亭": [
+     "Shoin-tei tea house",
+     "In a corner of the Japanese garden in Hamamatsu Castle Park; stop for tea after the keep (¥500 a serving, 10:00 to 16:00)"
+    ]
+   }
+  },
+  "kanzanjirw": {
+   "_of": "25e2742c",
+   "_zh": {
+    "name": "舘山寺纜車與大草山展望台（かんざんじロープウェイ）",
+    "short": "舘山寺纜車",
+    "area": "舘山寺溫泉",
+    "near": "遠鐵巴士「浜名湖パルパル」站",
+    "desc": "日本唯一橫越湖面的纜車，全長 723 公尺，從舘山寺溫泉的かんざんじ站到對岸大草山山頂，單程約 4 分。大草山站屋頂的大草山展望台 360 度環視濱名湖，看得到山下的舘山寺、奧濱名湖和 Act Tower，空氣清澈的季節遠方看得到富士山。山頂站前就是浜名湖オルゴールミュージアム",
+    "floor": "大草山站屋頂展望台（大草山站是 3 層建築）",
+    "hours": "10:00～16:30（大草山站末班下山；かんざんじ站末班上山 16:10）",
+    "last": "かんざんじ站末班上山 16:10",
+    "closed": "每月有幾天停駛日（照營業日曆）；2027/1/12～2/10 年度檢修停駛；風速超過 10 公尺時視情況停駛",
+    "price_detail": "往返大人（國中以上）1,300 円、兒童（3 歲～小學）650 円；纜車往返＋浜名湖オルゴールミュージアム套票大人 1,700 円、兒童 850 円。身障手帳本人與 1 名陪同者往返 700／350 円、套票 1,100／550 円；15 人以上團體往返 1,200／600 円。2025/3/1 起調價。單程票價官網沒寫。可刷卡、交通系 IC、電子錢包",
+    "book": "不用預約；官網有線上售票",
+    "station": "JR 濱松站巴士總站 1 號乘車處搭遠鐵巴士（往舘山寺方向），約 45 分在「浜名湖パルパル」下車，山麓的かんざんじ站和浜名湖パルパル相連（下車後走幾分官網沒寫）",
+    "nearby": [
+     "濱名湖音樂盒博物館",
+     "濱名湖 Pal Pal 遊樂園"
+    ]
+   },
+   "name": "Kanzanji Ropeway and Okusayama observatory (かんざんじロープウェイ)",
+   "short": "Kanzanji Ropeway",
+   "area": "Kanzanji Onsen",
+   "near": "Hamanako Palpal (浜名湖パルパル) stop on the Entetsu bus",
+   "desc": "The only ropeway in Japan that crosses a lake: 723 m from Kanzanji Station in Kanzanji Onsen to the summit of Mt. Okusa (Okusayama) on the other side, about 4 minutes each way. The Okusayama observatory on the roof of the summit station looks 360 degrees around Lake Hamana: Kanzanji below, the inner lake (Oku-Hamanako) and Act Tower, and Mt. Fuji in the distance in the seasons when the air is clear. The Hamanako Music Box Museum is right in front of the summit station.",
+   "floor": "Rooftop observatory of Okusayama Station (a 3-storey building)",
+   "hours": "10:00–16:30 (last ride down from Okusayama Station; last ride up from Kanzanji Station 16:10)",
+   "last": "Last ride up from Kanzanji Station 16:10",
+   "closed": "A few non-operating days each month (see the operating calendar); out of service Jan 12 to Feb 10, 2027 for the annual inspection; may stop when the wind is over 10 m/s",
+   "price_detail": "Return: adults (junior high and older) ¥1,300, children (3 to elementary school) ¥650; ropeway return plus the Hamanako Music Box Museum: adults ¥1,700, children ¥850. Disability certificate holders and one companion: return ¥700 / ¥350, combined ticket ¥1,100 / ¥550; groups of 15 or more: return ¥1,200 / ¥600. Prices changed on Mar 1, 2025. One-way fares aren't on the official site. Cards, transport IC cards and e-money accepted",
+   "book": "No booking needed; the official site sells tickets online",
+   "station": "From stop 1 at the JR Hamamatsu Station bus terminal take an Entetsu bus (towards Kanzanji); after about 45 minutes get off at Hamanako Palpal (浜名湖パルパル). Kanzanji Station at the foot of the ropeway connects to Hamanako Palpal (the official site doesn't say how many minutes on foot from the stop)",
+   "nearby": {
+    "濱名湖音樂盒博物館": [
+     "Hamanako Music Box Museum",
+     "Right in front of the Okusayama summit station; its roof also has a 360-degree view of Lake Hamana"
+    ],
+    "濱名湖 Pal Pal 遊樂園": [
+     "Hamanako Palpal amusement park",
+     "Directly connected to Kanzanji Station at the foot"
+    ]
+   }
+  },
+  "kakegawajo": {
+   "_of": "a32099ab",
+   "_zh": {
+    "name": "掛川城天守閣（掛川城）",
+    "short": "掛川城",
+    "area": "掛川站",
+    "near": "JR 掛川站走 7 分",
+    "desc": "1994 年復原、日本第一座正式木造復原天守，外觀 3 層、內部 4 層，最上面的望樓特別小，是早期天守的樣式。同一張票可以參觀國家重要文化財的二の丸御殿，是全國只有 4 處的現存城郭御殿之一。官網沒寫從天守看得到什麼",
+    "floor": "內部 4 層的最上層望樓（高度官網沒寫）",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "年中無休。2026/11/1～12/31 縮短營業到 16:30",
+    "price_detail": "天守閣與御殿共通：大人（高中以上）410 円、國中小學生 150 円；身障手帳或療育手帳持有人與 1 名陪同者免費。憑票根到二の丸美術館、ステンドグラス美術館有折扣",
+    "book": "官網沒寫要預約",
+    "station": "JR 掛川站走 7 分"
+   },
+   "name": "Kakegawa Castle keep (掛川城)",
+   "short": "Kakegawa Castle",
+   "area": "Kakegawa Station",
+   "near": "7 min walk from JR Kakegawa Station",
+   "desc": "Rebuilt in 1994 as Japan's first properly reconstructed wooden castle keep: 3 storeys outside and 4 inside, with an especially small lookout room on top, in the style of early keeps. The same ticket covers the Ninomaru Goten palace, an Important Cultural Property and one of only 4 surviving castle palaces in Japan. The official site doesn't say what you can see from the keep.",
+   "floor": "Lookout room on the top of the 4 inside floors (height not stated on the official site)",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Open every day of the year. Shorter hours, until 16:30, from Nov 1 to Dec 31, 2026",
+   "price_detail": "Keep and palace combined: adults (high school and older) ¥410, elementary and junior high school students ¥150; free for holders of a disability or rehabilitation certificate and one companion. Your ticket stub gets a discount at the Ninomaru Art Museum and the Stained Glass Museum",
+   "book": "The official site doesn't mention booking",
+   "station": "7 minutes on foot from JR Kakegawa Station"
+  },
+  "omaezakilh": {
+   "_of": "7e529e1d",
+   "_zh": {
+    "name": "御前埼燈塔（御前埼灯台）",
+    "short": "御前埼燈塔",
+    "area": "御前崎",
+    "near": "巴士「御前崎海洋センター」下車走約 10 分",
+    "desc": "1874 年點燈、靜岡縣最南端的磚造燈塔，2021 年列為國家重要文化財，可以爬到燈火部分。位在分隔駿河灣與遠州灘的岬角，天氣好時看得到富士山",
+    "floor": "塔高 22 公尺（地面到頂部），燈火離平均水面 54 公尺",
+    "hours": "9:00～12:00、13:00～16:00",
+    "last": "各時段結束前 15 分",
+    "closed": "官網沒寫定休日；中午 12:00～13:00 暫停受理",
+    "price_detail": "參觀捐款國中以上 300 円；小學以下、身障手帳持有人與 1 名陪同者不收",
+    "book": "官網沒寫要預約",
+    "station": "JR 靜岡站搭靜鐵巴士到相良營業所（約 1 小時 10 分），轉相良御前崎線到「御前崎海洋センター」（約 25 分），走約 10 分；或 JR 東海道線菊川站搭靜鐵巴士菊川浜岡線到浜岡營業所（約 40 分），轉御前崎市內線到「御前崎海洋センター」（約 30 分），走約 10 分"
+   },
+   "name": "Omaezaki Lighthouse (御前埼灯台)",
+   "short": "Omaezaki Lighthouse",
+   "area": "",
+   "near": "About 10 min walk from the Omaezaki Kaiyo Center (御前崎海洋センター) bus stop",
+   "desc": "A brick lighthouse first lit in 1874 at the southernmost point of Shizuoka Prefecture, designated an Important Cultural Property in 2021; you can climb up to the lantern level. It stands on the cape that divides Suruga Bay from the Enshu-nada sea, and you can see Mt. Fuji in good weather.",
+   "floor": "Tower 22 m from the ground to the top; the light is 54 m above mean sea level",
+   "hours": "9:00–12:00, 13:00–16:00",
+   "last": "15 minutes before the end of each session",
+   "closed": "No regular closing days on the official site; no entry from 12:00 to 13:00",
+   "price_detail": "Visitor donation ¥300 for junior high and older; nothing for elementary school and younger, or for disability certificate holders and one companion",
+   "book": "The official site doesn't mention booking",
+   "station": "From JR Shizuoka Station take a Shizutetsu bus to the Sagara depot (相良営業所, about 1 hour 10 minutes), change to the Sagara-Omaezaki line to Omaezaki Kaiyo Center (御前崎海洋センター, about 25 minutes) and walk about 10 minutes. Or from Kikugawa Station on the JR Tokaido Line take the Shizutetsu bus Kikugawa-Hamaoka line to the Hamaoka depot (浜岡営業所, about 40 minutes), change to the Omaezaki city line to Omaezaki Kaiyo Center (about 30 minutes) and walk about 10 minutes"
+  },
+  "atamijo": {
+   "_of": "a2f8bb25",
+   "_zh": {
+    "name": "熱海城",
+    "short": "熱海城",
+    "area": "錦浦山頂",
+    "near": "熱海站搭東海巴士到「後楽園」轉 Atami 纜車，山頂站走 5 分",
+    "desc": "蓋在錦浦山頂的城郭造型觀光設施，天守閣展望台離地 43 公尺、海拔 160 公尺，360 度看熱海市區、湯河原、真鶴半島，天氣好時看得到初島、伊豆大島，還有網代、伊東方向的伊豆半島。海拔 120 公尺處有看海的足湯；城內有武家資料館、日本城郭資料館、浮世繪展，入城的人可以免費玩地下一樓的遊戲區（浮世繪展區的春畫 18 歲以下謝絕）。",
+    "floor": "天守閣展望台（地上 43 公尺、海拔 160 公尺）；足湯在海拔 120 公尺",
+    "hours": "9:00～17:00",
+    "last": "16:30",
+    "closed": "全年無休",
+    "price_detail": "熱海城：大人 1,200 円、國中小學生 650 円、3～6 歲 500 円，2 歲以下免費。熱海城＋隔壁熱海トリックアート迷宮館共通券：大人 2,000 円、國中小學生 1,050 円、3～6 歲 800 円。持身障手帳本人與 1 名陪同者：熱海城大人 600 円。只收現金",
+    "book": "不用預約，現場買票；官網有可列印的折價券（不能和其他優惠併用）",
+    "station": "熱海站 7 號乘車處搭東海巴士「熱海港・後楽園」方向到「後楽園」下車，轉搭 Atami 纜車（アタミロープウェイ）到山頂站再走 5 分；或熱海站 6 號乘車處搭往伊東・網代方向的巴士到「錦ヶ浦」下車走 15 分；觀光周遊巴士「湯～遊～バス」從熱海站約 13 分到「熱海城前」（一日券 800 円，目前只在週六日與假日行駛）；計程車從熱海站約 10 分",
+    "nearby": [
+     "Atami 纜車愛情岬展望台",
+     "熱海錯視藝術迷宮館"
+    ]
+   },
+   "name": "Atami Castle (熱海城)",
+   "short": "Atami Castle",
+   "area": "Nishikigaura hilltop",
+   "near": "From Atami Station, Tokai bus to Korakuen (後楽園), then the Atami Ropeway; 5 min walk from the top station",
+   "desc": "A castle-style tourist attraction on the hilltop above Nishikigaura. The observation deck in the keep is 43 m above the ground and 160 m above sea level, with a 360-degree view of Atami, Yugawara and the Manazuru Peninsula; in good weather you can see Hatsushima and Izu Oshima, and the Izu Peninsula towards Ajiro and Ito. There's a footbath looking out to sea at 120 m above sea level. Inside are a samurai house museum, a museum of Japanese castles and an ukiyo-e exhibition, and castle visitors can use the game corner on the basement floor for free (part of the ukiyo-e exhibition is closed to under-18s).",
+   "floor": "Observation deck in the keep (43 m above the ground, 160 m above sea level); the footbath is 120 m above sea level",
+   "hours": "9:00–17:00",
+   "last": "16:30",
+   "closed": "Open every day of the year",
+   "price_detail": "Atami Castle: adults ¥1,200, elementary and junior high school students ¥650, ages 3 to 6 ¥500, 2 and under free. Combined ticket with the Atami Trick Art Museum next door: adults ¥2,000, elementary and junior high ¥1,050, ages 3 to 6 ¥800. Disability certificate holders and one companion: adults ¥600 for the castle. Cash only",
+   "book": "No booking needed; buy on site. The official site has a printable discount coupon (can't be combined with other discounts)",
+   "station": "From stop 7 at Atami Station take a Tokai bus towards 熱海港・後楽園 to Korakuen (後楽園), change to the Atami Ropeway (アタミロープウェイ) up to the top station and walk 5 minutes. Or from stop 6 take a bus towards Ito / Ajiro, get off at Nishikigaura (錦ヶ浦) and walk 15 minutes. The Yu-Yu Bus sightseeing loop bus (湯～遊～バス) takes about 13 minutes from Atami Station to Atamijo-mae (熱海城前; day pass ¥800; currently runs only on weekends and holidays). About 10 minutes by taxi from Atami Station",
+   "nearby": {
+    "Atami 纜車愛情岬展望台": [
+     "Atami Ropeway, Aijo-misaki observatory",
+     "About 5 min walk from Atami Castle to the ropeway's top station"
+    ],
+    "熱海錯視藝術迷宮館": [
+     "Atami Trick Art Museum",
+     "Same site as Atami Castle; combined tickets available"
+    ]
+   }
+  },
+  "atamirw": {
+   "_of": "4f39db3f",
+   "_zh": {
+    "name": "Atami 纜車與愛情岬展望台（アタミロープウェイ・あいじょう岬展望台）",
+    "short": "Atami 纜車",
+    "area": "熱海港",
+    "near": "熱海站搭東海巴士到終點「後楽園」，下車就到山麓站",
+    "desc": "從熱海港邊一口氣爬上八幡山山頂的纜車，山頂是「愛情岬展望台」，最前端的「うみそらテラス」三面都是懸崖。往下看是熱海市區，背後是箱根群山到真鶴半島，相模灣對面是三浦半島與房總半島，往南是初島和後面的伊豆大島，也俯瞰得到錦ヶ浦。展望台上有咖啡廳。",
+    "floor": "八幡山山頂「あいじょう岬展望台」，前端是「うみそらテラス」（官網沒寫標高）",
+    "hours": "9:30～17:30（上山最後一班 17:00）",
+    "last": "上山最後一班 17:00",
+    "closed": "沒有定休日；設備維護停駛 2026/12/15、2027/1/18～1/22、2/16（日期可能變更）；天候不好停駛",
+    "price_detail": "來回：大人（國中以上）900 円、小孩（4 歲～小學生）500 円；單程：大人 500 円、小孩 300 円；未滿 4 歲免費。在售票處出示手機上的官網優惠頁，來回大人 800 円、小孩 400 円（一組人都能用）。持身障手帳本人與 1 名陪同者來回大人 450 円。山頂的熱海秘寶館另收 2,200 円，未滿 18 歲不能進場。可刷卡、交通 IC 卡、QR 碼支付",
+    "book": "不用預約，沒有時刻表，大約每 10 分一班，車程約 3 分 30 秒",
+    "station": "熱海站巴士總站 7 號乘車處搭「熱海港・後楽園」方向約 10 分，終點「後楽園」下車走 0 分；觀光周遊巴士「湯～遊～バス」從熱海站約 8 分到「マリンスパあたみ」下車走 4 分；也可以搭隔壁 ATAMI BAY RESORT KORAKUEN 的免費接駁車；計程車從熱海站約 10 分",
+    "nearby": [
+     "熱海城",
+     "ATAMI BAY RESORT KORAKUEN"
+    ]
+   },
+   "name": "Atami Ropeway and Aijo-misaki observatory (アタミロープウェイ・あいじょう岬展望台)",
+   "short": "Atami Ropeway",
+   "area": "Atami Port",
+   "near": "From Atami Station, Tokai bus to the last stop, Korakuen (後楽園); the foot station is right there",
+   "desc": "A ropeway that climbs straight from the Atami waterfront to the top of Mt. Hachiman. At the top is the Aijo-misaki observatory, and its tip, the Umisora Terrace, has cliffs on three sides. Below you is Atami; behind are the Hakone mountains through to the Manazuru Peninsula; across Sagami Bay are the Miura and Boso peninsulas; to the south are Hatsushima with Izu Oshima behind it, and you can look down on Nishikigaura. There's a café on the observatory.",
+   "floor": "Aijo-misaki observatory on the top of Mt. Hachiman, with the Umisora Terrace at the tip (elevation not stated on the official site)",
+   "hours": "9:30–17:30 (last ride up 17:00)",
+   "last": "Last ride up 17:00",
+   "closed": "No regular closing days; out of service for maintenance on Dec 15, 2026, Jan 18 to Jan 22, 2027 and Feb 16, 2027 (dates may change); stops in bad weather",
+   "price_detail": "Return: adults (junior high and older) ¥900, children (4 to elementary school) ¥500; one way: adults ¥500, children ¥300; under 4 free. Show the official discount page on your phone at the ticket counter for return tickets at ¥800 for adults and ¥400 for children (works for your whole group). Disability certificate holders and one companion: adults ¥450 return. The Atami Hihokan museum at the summit costs ¥2,200 extra and is not open to under-18s. Cards, transport IC cards and QR payment accepted",
+   "book": "No booking needed and no timetable: about every 10 minutes, a ride of about 3 minutes 30 seconds",
+   "station": "From stop 7 at the Atami Station bus terminal take a bus towards 熱海港・後楽園, about 10 minutes, to the last stop, Korakuen (後楽園); the station is right there. The Yu-Yu Bus sightseeing loop bus (湯～遊～バス) takes about 8 minutes from Atami Station to Marine Spa Atami (マリンスパあたみ), then walk 4 minutes. You can also use the free shuttle of ATAMI BAY RESORT KORAKUEN next door. About 10 minutes by taxi from Atami Station",
+   "nearby": {
+    "熱海城": [
+     "Atami Castle",
+     "About 5 min walk from the top station"
+    ],
+    "ATAMI BAY RESORT KORAKUEN": [
+     "ATAMI BAY RESORT KORAKUEN",
+     "Right next to the foot station, with day-trip hot springs and an Izu food market"
+    ]
+   }
+  },
+  "jukkoku": {
+   "_of": "8312c60c",
+   "_zh": {
+    "name": "十國峠全景纜車（十国峠パノラマケーブルカー）",
+    "short": "十國峠",
+    "area": "十國峠",
+    "near": "熱海站搭伊豆箱根巴士約 40 分到「十国峠登り口」，下車就是山麓站",
+    "desc": "從山麓 3 分鐘就到山頂的懷舊纜車，山頂名字來自從這裡看得到伊豆、駿河、相模、武藏、安房等「十個國」。天氣好時看得到富士山、南阿爾卑斯、駿河灣、湘南海岸與三浦半島，很晴朗時還看得到橫濱、東京的高樓與千葉的房總半島，想看遠一點建議上午來。山頂的「PANORAMA TERRACE 1059」有可以坐、可以躺的各種造型木平台。到 2027/2/27 的週六（1/2 除外）與 12/25、1/10 晚上有點燈活動。纜車預定 2027 年夏天換成四周大玻璃的新斜坡列車。",
+    "floor": "山頂展望區 PANORAMA TERRACE 1059；纜車全長 316 公尺、高低差 101 公尺",
+    "hours": "9:00～17:00（每小時 0、15、30、45 分發車）",
+    "last": "下山最後一班 17:00",
+    "closed": "官網沒寫定休日；強風、打雷等天候不好時停駛",
+    "price_detail": "來回：大人（國中以上）730 円、小孩（小學生）370 円；單程：大人 370 円、小孩 190 円；寵物一隻 300 円。持身障手帳等普通票價半價。冬季晚上點燈活動 MANTEN 1059：大人 2,000 円、小學生 1,000 円（含纜車與一杯飲料）",
+    "book": "白天不用預約；晚上的 MANTEN 1059 票官網有購票連結，內容與售票狀況以購票頁為準",
+    "station": "JR 熱海站搭伊豆箱根巴士（往元箱根或十国峠）約 40 分，「十国峠登り口」下車，巴士站就在纜車與休息站前；山麓站在「森の駅箱根十国峠」2 樓。從三島站怎麼去官網沒寫",
+    "notes": {
+     "2027-01-02": "這天是週六，但 MANTEN 1059 點燈活動不舉行"
+    },
+    "nearby": [
+     "森之站箱根十國峠"
+    ]
+   },
+   "name": "Jukkoku Pass Panorama Cable Car (十国峠パノラマケーブルカー)",
+   "short": "Jukkoku Pass",
+   "area": "Jukkoku Pass",
+   "near": "About 40 min by Izuhakone bus from Atami Station to Jukkokutoge Noboriguchi (十国峠登り口); the foot station is right at the stop",
+   "desc": "An old-style cable car that takes 3 minutes from the foot to the summit. The pass is named for the \"ten provinces\" you can see from here, including Izu, Suruga, Sagami, Musashi and Awa. In good weather you can see Mt. Fuji, the Southern Alps, Suruga Bay, the Shonan coast and the Miura Peninsula, and on very clear days even the high-rises of Yokohama and Tokyo and the Boso Peninsula in Chiba; come in the morning for the best chance of a long view. The PANORAMA TERRACE 1059 at the summit has wooden platforms of different shapes to sit or lie on. There's an evening illumination event on Saturdays until Feb 27, 2027 (except Jan 2), and on Dec 25 and Jan 10. The cable car is due to be replaced in summer 2027 by a new funicular train with large windows all round.",
+   "floor": "Summit viewing area PANORAMA TERRACE 1059; the cable car is 316 m long with a height difference of 101 m",
+   "hours": "9:00–17:00 (departures at :00, :15, :30 and :45)",
+   "last": "Last car down 17:00",
+   "closed": "No regular closing days on the official site; stops in strong wind, thunder and other bad weather",
+   "price_detail": "Return: adults (junior high and older) ¥730, children (elementary school) ¥370; one way: adults ¥370, children ¥190; ¥300 per pet. Half the regular fare with a disability certificate. Winter evening illumination event MANTEN 1059: adults ¥2,000, elementary school students ¥1,000 (including the cable car and one drink)",
+   "book": "No booking needed by day; for the evening MANTEN 1059 the official site links to a ticket page, which has the details and availability",
+   "station": "From JR Atami Station take an Izuhakone bus (towards Motohakone or Jukkokutoge), about 40 minutes, and get off at Jukkokutoge Noboriguchi (十国峠登り口); the stop is in front of the cable car and the roadside station. The foot station is on the 2nd floor of Mori no Eki Hakone Jukkokutoge (森の駅箱根十国峠). The official site doesn't say how to get there from Mishima Station",
+   "notes": {
+    "2027-01-02": "Jukkoku Pass: this is a Saturday, but the MANTEN 1059 illumination isn't held"
+   },
+   "nearby": {
+    "森之站箱根十國峠": [
+     "Mori no Eki Hakone Jukkokutoge",
+     "The cable car's foot station is on the 2nd floor of this building"
+    ]
+   }
+  },
+  "acao": {
+   "_of": "4d73177a",
+   "_zh": {
+    "name": "ACAO FOREST（アカオフォレスト）",
+    "short": "ACAO FOREST",
+    "area": "上多賀",
+    "near": "熱海站前搭免費接駁車，或東海巴士約 15 分到「アカオ フォレスト」",
+    "desc": "蓋在面海丘陵上的花園，由 13 個主題花園組成，以熱海的海和天空當背景。高處的日式庭園「天翔」可以一眼看盡相模灘，還有日本最大的盆栽「鳳凰の松」；斜坡上的花園有以海天為背景的拍照點。散步約 1 小時，平均停留 2 小時。",
+    "floor": "官網沒寫",
+    "hours": "9:00～17:00",
+    "last": "16:00",
+    "closed": "全年無休，天候惡劣可能臨時休園",
+    "price_detail": "大人 2,500 円起（依季節變動）、小學生 1,000 円、未上小學免費；帶寵物不論幾隻另收 1,000 円；持身障手帳請在售票處出示",
+    "book": "不用預約；官網首頁有 KKday 電子票連結",
+    "station": "熱海站前圓環（麥當勞前）搭免費接駁車（車身有 ACAO 標誌的藍色車，22 人座、不能預約、先到先坐）；熱海站發車 9:50、10:50、11:35、12:20、13:05、13:50、14:35、15:25（末班），回程 11:10～17:05 共 9 班，在第一停車場入口上車。也可以從熱海站 6 號乘車處搭東海巴士往網代方向約 15 分，「アカオ フォレスト」下車；計程車約 15 分"
+   },
+   "name": "ACAO FOREST (アカオフォレスト)",
+   "short": "ACAO FOREST",
+   "area": "Kamitaga",
+   "near": "Free shuttle from outside Atami Station, or about 15 min by Tokai bus to アカオ フォレスト",
+   "desc": "A garden on a hillside facing the sea, made up of 13 themed gardens with Atami's sea and sky as the backdrop. From Tensho, a Japanese garden high up, you can take in the whole of the Sagami Sea, and there's Japan's largest bonsai, the Hoo no Matsu pine. The gardens on the slope have photo spots against the sea and sky. A walk round takes about 1 hour; people stay about 2 hours on average.",
+   "floor": "Not stated on the official site",
+   "hours": "9:00–17:00",
+   "last": "16:00",
+   "closed": "Open every day of the year; may close at short notice in bad weather",
+   "price_detail": "Adults from ¥2,500 (varies by season), elementary school students ¥1,000, preschoolers free; ¥1,000 extra if you bring pets, however many; disability certificate holders should show it at the ticket counter",
+   "book": "No booking needed; the official site's home page links to KKday e-tickets",
+   "station": "Free shuttle from the roundabout in front of Atami Station (in front of McDonald's): a blue 22-seat bus with the ACAO logo, no booking, first come first served. From Atami Station at 9:50, 10:50, 11:35, 12:20, 13:05, 13:50, 14:35 and 15:25 (last); 9 return runs from 11:10 to 17:05, boarding at the entrance to the first car park. Or from stop 6 at Atami Station take a Tokai bus towards Ajiro, about 15 minutes, to アカオ フォレスト. About 15 minutes by taxi"
+  },
+  "skywalk": {
+   "_of": "21272adc",
+   "_zh": {
+    "name": "三島 Skywalk（三島スカイウォーク）",
+    "short": "三島 Skywalk",
+    "area": "箱根西麓",
+    "near": "三島站南口 5 號巴士站搭東海巴士約 25 分，「三島スカイウォーク」下車就到",
+    "desc": "全長 400 公尺的行人專用吊橋，高 70 公尺，從橋上同時看得到富士山和駿河灣。園內還有 X 字形、伸到半空的展望平台「SKY CROSS」，可以看富士山、駿河灣與吊橋。11/14～2027/1/24 有「空紅葉」與夕陽活動，11～2 月空氣清澈，看得到傍晚天色變化。",
+    "floor": "吊橋全長 400 公尺、離地 70 公尺；展望平台 SKY CROSS",
+    "hours": "9:00～17:00",
+    "last": "官網沒寫",
+    "closed": "全年無休；活動或天候可能改變營業時間；強風、濃霧、積雪、頻繁打雷、震度 4 以上地震時可能暫停過橋",
+    "price_detail": "吊橋入場：大人 1,100 円起、國高中生 500 円起、小學生 200 円起，幼兒免費；採浮動票價，每月初公布到下個月底的票價。持身障手帳本人與 1 名陪同者大人折 550 円（網路前售票不適用）。園內其他活動另外收費",
+    "book": "吊橋不用預約；官網有網路前售票。園內森林冒險、賽格威等活動要預約",
+    "station": "三島站南口 5 號巴士站搭東海巴士約 25 分（特急約 20 分），「三島スカイウォーク」站下車就到；從元箱根港、箱根湯本站也有巴士可到"
+   },
+   "name": "Mishima Skywalk (三島スカイウォーク)",
+   "short": "Mishima Skywalk",
+   "area": "West Hakone foothills",
+   "near": "About 25 min by Tokai bus from stop 5 at the south exit of Mishima Station; get off at 三島スカイウォーク, right outside",
+   "desc": "A 400 m pedestrian suspension bridge, 70 m high, with Mt. Fuji and Suruga Bay both in view. The park also has SKY CROSS, an X-shaped viewing platform sticking out into the air, looking at Mt. Fuji, Suruga Bay and the bridge. From Nov 14 to Jan 24, 2027 there's a Sora Momiji (sky autumn leaves) and sunset event; from November to February the air is clear and you can watch the evening sky change colour.",
+   "floor": "Suspension bridge 400 m long, 70 m above the ground; SKY CROSS viewing platform",
+   "hours": "9:00–17:00",
+   "last": "Not stated on the official site",
+   "closed": "Open every day of the year; hours may change for events or weather; crossing may be suspended in strong wind, thick fog, snow, frequent lightning or earthquakes of intensity 4 or more",
+   "price_detail": "Bridge admission: adults from ¥1,100, junior high and high school students from ¥500, elementary school students from ¥200, small children free. Prices vary by day; at the start of each month prices are published up to the end of the next month. Disability certificate holders and one companion: ¥550 off the adult price (not for online advance tickets). Other activities in the park cost extra",
+   "book": "No booking needed for the bridge; the official site sells advance tickets online. Activities in the park such as the forest adventure and Segway need booking",
+   "station": "From stop 5 at the south exit of Mishima Station take a Tokai bus, about 25 minutes (about 20 by limited express), and get off at 三島スカイウォーク, right outside. There are also buses from Motohakone Port and Hakone-Yumoto Station"
+  },
+  "byuo": {
+   "_of": "8a841f8d",
+   "_zh": {
+    "name": "沼津港大型展望水門 Byuo（沼津港大型展望水門 びゅうお）",
+    "short": "Byuo 展望水門",
+    "area": "沼津港",
+    "near": "JR 沼津站搭巴士約 10 分，「沼津港」下車",
+    "desc": "2004 年完工的防海嘯水門，閘門寬 40 公尺、高 9.3 公尺，是日本最大級。離地 30 公尺的展望設施看得到富士山、箱根群山、沼津アルプス，還有伸進駿河灣的大瀬崎，也能往下看魚市場與進出的船。晚上水門點燈，2025 年 12 月認定為「日本夜景遺產」。",
+    "floor": "展望設施離地 30 公尺",
+    "hours": "10:00～20:00",
+    "last": "官網沒寫",
+    "closed": "沒有定休日；設施維護時臨時休館；發布警報時可能臨時休館或縮短時間",
+    "price_detail": "大人 300 円、國中小學生 150 円；可用 PayPay",
+    "book": "不用預約；週六日與假日有觀光志工簡單導覽（有時沒有）",
+    "station": "JR 沼津站搭巴士約 10 分，「沼津港」下車（巴士公司與步行時間官網沒寫）；從三島站怎麼去官網沒寫"
+   },
+   "name": "Numazu Port Byuo observation water gate (沼津港大型展望水門 びゅうお)",
+   "short": "Byuo water gate",
+   "area": "Numazu Port",
+   "near": "About 10 min by bus from JR Numazu Station to Numazu-ko (沼津港)",
+   "desc": "A tsunami gate completed in 2004; the gate is 40 m wide and 9.3 m high, among the largest in Japan. The observation level 30 m up looks out to Mt. Fuji, the Hakone mountains, the Numazu Alps and Cape Osezaki reaching into Suruga Bay, and down on the fish market and the boats coming and going. The gate is lit up at night, and in December 2025 it was certified as a Japan Night View Heritage site.",
+   "floor": "Observation level 30 m above the ground",
+   "hours": "10:00–20:00",
+   "last": "Not stated on the official site",
+   "closed": "No regular closing days; closes at short notice for maintenance, and may close or shorten hours when weather warnings are issued",
+   "price_detail": "Adults ¥300, elementary and junior high school students ¥150; PayPay accepted",
+   "book": "No booking needed; volunteer guides give a short tour on weekends and holidays (not always)",
+   "station": "About 10 minutes by bus from JR Numazu Station; get off at Numazu-ko (沼津港) (the official site doesn't name the bus company or the walking time). The official site doesn't say how to get there from Mishima Station"
+  },
+  "omuroyama": {
+   "_of": "a3288e7a",
+   "_zh": {
+    "name": "大室山登山吊椅（大室山登山リフト）",
+    "short": "大室山",
+    "area": "伊豆高原",
+    "near": "伊東站或伊豆高原站搭東海巴士到終點，巴士站前就是大室山",
+    "desc": "標高 580 公尺、整座山是國家天然紀念物的火山，禁止徒步登山，只能搭吊椅上山（約 6 分）。山頂有直徑約 300 公尺的火山口，繞一圈的「お鉢めぐり」約 1,000 公尺、20～30 分，360 度看得到富士山、南阿爾卑斯、伊豆諸島到房總半島，有時看得到晴空塔與橫濱地標塔。元旦有看日出的特別運行，可看到從伊豆大島旁升起的日出與照到陽光的富士山。",
+    "floor": "山頂標高 580 公尺，火山口一圈約 1,000 公尺",
+    "hours": "9:00～16:15（上山最後一班 16:00）",
+    "last": "上山最後一班：10～2 月 16:00、3～9 月 17:00",
+    "closed": "不定休；強風等天候不好時停駛；每年 6 月與 12 月長期檢修停駛（2026/12/7～12/18 停駛）",
+    "price_detail": "吊椅來回：大人（國中以上）1,000 円、小孩（小學生）500 円，未上小學免費；20 人以上團體大人 900 円。只賣來回票、限當天一次。持身障手帳或療育手帳本人與 1 名陪同者半價。可用現金、信用卡、電子錢包、QR 碼",
+    "book": "不用預約，只賣當天票（沒有前售票，團體也不能優先）",
+    "station": "伊東站或伊豆高原站搭東海巴士「シャボテン公園・大室山行き」或「シャボテン公園行き」，終點下車，巴士站前就是大室山（車程官網沒寫）。從熱海站怎麼去官網沒寫",
+    "notes": {
+     "2027-02-14": "每年 2 月第二個週日是大室山「山燒」，天候不好或有積雪會延期"
+    }
+   },
+   "name": "Mt. Omuro chairlift (大室山登山リフト)",
+   "short": "Mt. Omuro",
+   "area": "Izu Kogen",
+   "near": "Tokai bus from Ito or Izu-Kogen Station to the last stop; Mt. Omuro is right in front of the stop",
+   "desc": "A 580 m volcano that is a national natural monument in its entirety. You can't climb it on foot; the only way up is the chairlift (about 6 minutes). At the top is a crater about 300 m across; the walk around the rim (Ohachi-meguri) is about 1,000 m and takes 20 to 30 minutes, with a 360-degree view of Mt. Fuji, the Southern Alps and the Izu Islands through to the Boso Peninsula, and sometimes even Tokyo Skytree and Yokohama Landmark Tower. On New Year's Day there's a special early service for the sunrise, which comes up beside Izu Oshima and lights up Mt. Fuji.",
+   "floor": "Summit 580 m above sea level; the crater rim walk is about 1,000 m",
+   "hours": "9:00–16:15 (last ride up 16:00)",
+   "last": "Last ride up: 16:00 from October to February, 17:00 from March to September",
+   "closed": "Irregular closing days; stops in strong wind and other bad weather; long maintenance closures every June and December (out of service Dec 7 to Dec 18, 2026)",
+   "price_detail": "Chairlift return: adults (junior high and older) ¥1,000, children (elementary school) ¥500, preschoolers free; groups of 20 or more, adults ¥900. Return tickets only, valid for one ride on the day. Half price for holders of a disability or rehabilitation certificate and one companion. Cash, credit cards, e-money and QR codes accepted",
+   "book": "No booking needed; same-day tickets only (no advance tickets, and no priority for groups)",
+   "station": "From Ito Station or Izu-Kogen Station take a Tokai bus bound for シャボテン公園・大室山 or シャボテン公園 to the last stop; Mt. Omuro is right in front of the stop (journey time not stated on the official site). The official site doesn't say how to get there from Atami Station",
+   "notes": {
+    "2027-02-14": "Mt. Omuro: the annual Yamayaki (mountain burning) is held on the second Sunday of February; it's postponed in bad weather or if there's snow"
+   }
+  },
+  "komuroyama": {
+   "_of": "3a9750ec",
+   "_zh": {
+    "name": "小室山吊椅與 MISORA（小室山リッジウォーク“MISORA”）",
+    "short": "小室山 MISORA",
+    "area": "川奈",
+    "near": "伊東站搭東海巴士約 20 分，「小室山リッジウォーク“MISORA”」下車就到",
+    "desc": "海拔 321 公尺的小室山，搭一人座吊椅約 5 分上山頂。山頂一圈木棧道「MISORA」360 度看得到富士山、相模灘、房總半島、伊豆七島與天城連山，冬天的富士山特別漂亮。山頂有全部座位面海的「Café・321」，咖啡廳專用觀景平台只限消費者使用。",
+    "floor": "山頂海拔 321 公尺，木棧道環繞山頂",
+    "hours": "9:30～16:00（最後搭乘 15:55）",
+    "last": "15:55",
+    "closed": "全年無休，檢修或天候不好時停駛",
+    "price_detail": "來回：大人 1,000 円、小學生 100 円；單程：大人 600 円、小學生 100 円。未上小學由大人抱著搭免費（一位大人限抱一位）。寵物免費，但要放進看不到臉的提籠（沒有的話可租，300 円）。沒有身障手帳折扣。東海巴士有巴士來回＋吊椅的「小室山パック」",
+    "book": "不用預約",
+    "station": "伊東站搭東海巴士「小室山リッジウォーク“MISORA”」或「小室山リッジウォーク“MISORA”経由シャボテン公園」方向約 20 分，「小室山リッジウォーク“MISORA”」下車就到；計程車從伊東站約 20 分；伊豆急行川奈站走約 40 分",
+    "nearby": [
+     "小室神社"
+    ]
+   },
+   "name": "Mt. Komuro chairlift and MISORA (小室山リッジウォーク“MISORA”)",
+   "short": "Mt. Komuro MISORA",
+   "area": "Kawana",
+   "near": "About 20 min by Tokai bus from Ito Station; get off at 小室山リッジウォーク“MISORA”, right outside",
+   "desc": "Mt. Komuro is 321 m high, and a single-seat chairlift takes about 5 minutes to the summit. MISORA, a boardwalk around the summit, has a 360-degree view of Mt. Fuji, the Sagami Sea, the Boso Peninsula, the Izu Seven Islands and the Amagi mountains; Mt. Fuji is especially beautiful in winter. At the summit, Café 321 has every seat facing the sea; the café's own viewing deck is for customers only.",
+   "floor": "Summit 321 m above sea level, with a boardwalk around it",
+   "hours": "9:30–16:00 (last ride 15:55)",
+   "last": "15:55",
+   "closed": "Open every day of the year; stops for maintenance or in bad weather",
+   "price_detail": "Return: adults ¥1,000, elementary school students ¥100; one way: adults ¥600, elementary school students ¥100. Preschoolers ride free on an adult's lap (one per adult). Pets free, but they must be in a carrier that hides their face (carriers for rent, ¥300). No disability discount. Tokai Bus sells a Komuroyama Pack covering the bus there and back plus the chairlift",
+   "book": "No booking needed",
+   "station": "From Ito Station take a Tokai bus towards 小室山リッジウォーク“MISORA” or 小室山リッジウォーク“MISORA”経由シャボテン公園, about 20 minutes, and get off at 小室山リッジウォーク“MISORA”, right outside. About 20 minutes by taxi from Ito Station; about 40 minutes on foot from Kawana Station on the Izukyu Line",
+   "nearby": {
+    "小室神社": [
+     "Komuro Shrine",
+     "On the summit of Mt. Komuro"
+    ]
+   }
+  },
+  "izupanorama": {
+   "_of": "c3ec0550",
+   "_zh": {
+    "name": "伊豆全景公園 碧露台（伊豆パノラマパーク・碧テラス）",
+    "short": "伊豆全景公園",
+    "area": "伊豆長岡",
+    "near": "伊豆長岡站搭伊豆箱根巴士到「伊豆の国市役所伊豆パノラマパーク(碧テラス)」，走 1～2 分",
+    "desc": "搭纜車約 7 分鐘到標高 452 公尺的葛城山頂，山頂「碧テラス」有水盤展望平台，天氣好時看得到富士山和駿河灣，水面還會倒映出「逆さ富士」。往前走有橢圓形展望台「アクアリング」、林間步道與圓形展望點「グランドループ」，另有免費的富士見足湯。",
+    "floor": "葛城山頂標高 452 公尺；纜車全長 1,800 公尺、約 7 分",
+    "hours": "9:00～17:00（上山最後一班 16:30）",
+    "last": "上山最後一班：10/16～2/15 是 16:30、2/16～10/15 是 17:00",
+    "closed": "官網沒寫定休日；強風、打雷時停駛（雨天照常運行）",
+    "price_detail": "設施費含纜車來回，現場窗口：大人（國中以上）4,000 円、小孩（小學生）2,000 円、幼兒（3 歲以上）1,000 円；網路前售票平日大人 3,500 円、假日 4,000 円。日本國內居民另有較低票價（現場大人 3,500 円），一般旅客不適用",
+    "book": "不用預約；官網有網路前售票，平日比較便宜",
+    "station": "三島站搭伊豆箱根鐵道駿豆線到伊豆長岡站，轉伊豆箱根巴士「長岡温泉場循環」或「伊豆三津シーパラダイス行」，「伊豆の国市役所伊豆パノラマパーク(碧テラス)」下車走 1～2 分（車程官網沒寫）",
+    "nearby": [
+     "富士見足湯",
+     "葛城神社"
+    ]
+   },
+   "name": "Izu Panorama Park, Ao Terrace (伊豆パノラマパーク・碧テラス)",
+   "short": "Izu Panorama Park",
+   "area": "Izu-Nagaoka",
+   "near": "Izuhakone bus from Izu-Nagaoka Station to 伊豆の国市役所伊豆パノラマパーク(碧テラス), then 1 to 2 min on foot",
+   "desc": "A ropeway of about 7 minutes takes you up to the summit of Mt. Katsuragi, 452 m above sea level. At the summit, Ao Terrace has a water-basin viewing deck where in good weather you can see Mt. Fuji and Suruga Bay, with an upside-down Fuji reflected in the water. Further on are an oval observation deck (Aqua Ring), a woodland path and a round viewpoint (Grand Loop), plus a free footbath with a view of Mt. Fuji.",
+   "floor": "Summit of Mt. Katsuragi, 452 m above sea level; the ropeway is 1,800 m long, about 7 minutes",
+   "hours": "9:00–17:00 (last ride up 16:30)",
+   "last": "Last ride up: 16:30 from Oct 16 to Feb 15, 17:00 from Feb 16 to Oct 15",
+   "closed": "No regular closing days on the official site; stops in strong wind or thunder (runs as usual in the rain)",
+   "price_detail": "The facility fee includes the ropeway return. At the window: adults (junior high and older) ¥4,000, children (elementary school) ¥2,000, small children (3 and over) ¥1,000; online advance tickets for adults ¥3,500 on weekdays, ¥4,000 on holidays. There are lower prices for residents of Japan (adults ¥3,500 at the window), which don't apply to other visitors",
+   "book": "No booking needed; the official site sells advance tickets online, cheaper on weekdays",
+   "station": "From Mishima Station take the Izuhakone Railway Sunzu Line to Izu-Nagaoka Station, change to the Izuhakone bus 長岡温泉場循環 or 伊豆三津シーパラダイス行, get off at 伊豆の国市役所伊豆パノラマパーク(碧テラス) and walk 1 to 2 minutes (journey time not stated on the official site)",
+   "nearby": {
+    "富士見足湯": [
+     "Fujimi footbath",
+     "In the summit area; free"
+    ],
+    "葛城神社": [
+     "Katsuragi Shrine",
+     "At Ao Terrace on the summit"
+    ]
+   }
+  },
+  "nesugata": {
+   "_of": "b1d93fdd",
+   "_zh": {
+    "name": "下田纜車 寢姿山（下田ロープウェイ・寝姿山）",
+    "short": "寢姿山",
+    "area": "伊豆急下田站前",
+    "near": "伊豆急下田站走約 1 分",
+    "desc": "從伊豆急下田站前搭約 3 分 30 秒的纜車到寢姿山山頂公園，名列「伊豆三景」。展望台看得到下田港、伊豆七島與天城連山；公園裡有重現幕末監視黑船的小屋，步道最深處是求姻緣的愛染堂。山頂不能開車上去，也不能步行入園。",
+    "floor": "寝姿山山頂公園（官網沒寫標高）",
+    "hours": "8:45～16:45（上山最後一班 16:15）",
+    "last": "上山最後一班：10/16～3/15 是 16:15、3/16～10/15 是 16:30",
+    "closed": "官網沒寫定休日；天候不好停駛",
+    "price_detail": "來回：大人（國中以上）1,500 円、小孩（小學生）750 円；單程大人 900 円、小孩 450 円；未滿 6 歲每位大人可帶 1 位免費。持身障手帳來回大人 750 円、小孩 380 円。可刷卡、電子錢包、條碼支付",
+    "book": "不用預約；官網有前售票與折價券連結",
+    "station": "伊豆急行伊豆急下田站走約 1 分到山麓站（東京到下田約 2 小時 30 分）",
+    "nearby": [
+     "愛染堂"
+    ]
+   },
+   "name": "Shimoda Ropeway to Mt. Nesugata (下田ロープウェイ・寝姿山)",
+   "short": "Mt. Nesugata",
+   "area": "Izukyu-Shimoda Station",
+   "near": "About 1 min walk from Izukyu-Shimoda Station",
+   "desc": "A ropeway of about 3 minutes 30 seconds from in front of Izukyu-Shimoda Station to the summit park of Mt. Nesugata, counted as one of the Three Views of Izu. The observatory looks over Shimoda Port, the Izu Seven Islands and the Amagi mountains. The park has a reconstruction of the hut used to watch for the Black Ships at the end of the Edo period, and at the far end of the path is Aizendo, a hall people visit to pray for a match. You can't drive to the summit or walk into the park.",
+   "floor": "Summit park of Mt. Nesugata (elevation not stated on the official site)",
+   "hours": "8:45–16:45 (last ride up 16:15)",
+   "last": "Last ride up: 16:15 from Oct 16 to Mar 15, 16:30 from Mar 16 to Oct 15",
+   "closed": "No regular closing days on the official site; stops in bad weather",
+   "price_detail": "Return: adults (junior high and older) ¥1,500, children (elementary school) ¥750; one way: adults ¥900, children ¥450; each adult can bring one child under 6 for free. Disability certificate holders: return ¥750 for adults, ¥380 for children. Cards, e-money and barcode payment accepted",
+   "book": "No booking needed; the official site links to advance tickets and discount coupons",
+   "station": "About 1 minute on foot from Izukyu-Shimoda Station on the Izukyu Line to the foot station (about 2 hours 30 minutes from Tokyo to Shimoda)",
+   "nearby": {
+    "愛染堂": [
+     "Aizendo",
+     "About 10 min walk along the path from the summit station"
+    ]
+   }
+  },
+  "shizuokakencho": {
+   "_of": "b386dd82",
+   "_zh": {
+    "name": "靜岡縣廳別館 21 樓富士山展望大廳（静岡県庁別館21階富士山展望ロビー）",
+    "short": "縣廳富士山展望大廳",
+    "area": "靜岡站北",
+    "near": "JR 靜岡站北口走 15 分",
+    "desc": "縣廳別館是靜岡縣的防災中樞，21 樓開放成展望大廳，可以從上空眺望靜岡市區，天氣好時看得到富士山、南阿爾卑斯與駿河灣",
+    "floor": "別館 21 樓",
+    "hours": "8:30～18:00",
+    "closed": "每月第 3 個週六與隔天週日休館；12/29～1/3 休館，但 2027/1/1 6:30～8:00 開放看初日出（下雨取消）；有工程或典禮時可能不開放",
+    "station": "JR 靜岡站北口沿縣道 27 號（井川湖御幸線）往北走 15 分；從青葉停車場側的出入口進去，搭正面電梯到 21 樓。不用預約或登記",
+    "cond": "縣廳別館 21 樓的展望大廳，不用預約或登記；有工程或典禮時可能不開放，開放日也可能有展示或活動在使用。大廳內禁止飲食"
+   },
+   "name": "Shizuoka Prefectural Office Annex, 21st-floor Mt. Fuji observation lobby (静岡県庁別館21階富士山展望ロビー)",
+   "short": "Shizuoka Prefectural Office 21F",
+   "area": "Shizuoka Station north",
+   "near": "15 min walk from the north exit of JR Shizuoka Station",
+   "desc": "The Prefectural Office Annex is Shizuoka's disaster-management hub, and its 21st floor is open as an observation lobby looking over Shizuoka city, with Mt. Fuji, the Southern Alps and Suruga Bay in good weather.",
+   "floor": "21st floor of the Annex",
+   "hours": "8:30–18:00",
+   "closed": "The 3rd Saturday of each month and the Sunday after; Dec 29 to Jan 3, except that on Jan 1, 2027 it opens 6:30–8:00 for the first sunrise (cancelled if it rains); may be closed for construction work or ceremonies",
+   "station": "From the north exit of JR Shizuoka Station walk north along Prefectural Road 27 (Ikawako-Miyuki line) for 15 minutes; go in by the entrance on the Aoba car park side and take the elevator straight ahead to the 21st floor. No booking or registration needed",
+   "cond": "Free observation lobby on the 21st floor of the Annex; no booking or registration needed. It may be closed for construction work or ceremonies, and on open days exhibitions or events may be using it. No eating or drinking in the lobby"
+  },
+  "mihonomatsubara": {
+   "_of": "396538e5",
+   "_zh": {
+    "name": "三保松原",
+    "short": "三保松原",
+    "area": "三保",
+    "near": "巴士「三保松原入口」下車走約 15 分",
+    "desc": "世界文化遺產「富士山」的構成資產，大正時代成為日本第一個名勝。約 3 萬棵松樹、駿河灣的藍與白浪，加上富士山，就是歌川廣重浮世繪裡的景色。羽衣傳說舞台「羽衣の松」也在這裡",
+    "floor": "海岸邊（地面）",
+    "hours": "24 小時都能散步",
+    "closed": "沒有休息日",
+    "station": "JR 清水站或靜鐵新清水站搭靜鐵巴士三保山手線約 25 分，在「三保松原入口」下車走約 15 分",
+    "cond": "海岸松林，24 小時開放、沒有休息日，不用預約",
+    "nearby": [
+     "神之道"
+    ]
+   },
+   "name": "Miho no Matsubara (三保松原)",
+   "short": "Miho no Matsubara",
+   "area": "Miho",
+   "near": "About 15 min walk from the Miho Matsubara Iriguchi (三保松原入口) bus stop",
+   "desc": "Part of the \"Fujisan\" World Cultural Heritage site, and in the Taisho era the first place in Japan named a Place of Scenic Beauty. Some 30,000 pine trees, the blue water and white waves of Suruga Bay, and Mt. Fuji behind them: the scene from Utagawa Hiroshige's ukiyo-e prints. The Hagoromo no Matsu, the pine from the Hagoromo legend, is also here.",
+   "floor": "On the shore (ground level)",
+   "hours": "Open to walk around 24 hours",
+   "closed": "No closing days",
+   "station": "From JR Shimizu Station or Shizutetsu Shin-Shimizu Station take the Shizutetsu bus Miho Yamanote line, about 25 minutes, get off at Miho Matsubara Iriguchi (三保松原入口) and walk about 15 minutes",
+   "cond": "Pine forest on the coast; open 24 hours with no closing days and no booking",
+   "nearby": {
+    "神之道": [
+     "Kami no Michi",
+     "A path of pines about 500 m long from the Hagoromo no Matsu to Miho Shrine"
+    ]
+   }
+  },
+  "sattatoge": {
+   "_of": "c2687758",
+   "_zh": {
+    "name": "薩埵峠展望台（薩埵峠）",
+    "short": "薩埵峠",
+    "area": "由比、興津",
+    "near": "JR 興津站或由比站走約 45～50 分",
+    "desc": "歌川廣重《東海道五拾三次之內 由井 薩埵嶺》的舞台。展望台看得到富士山與駿河灣，腳下是東名高速、國道 1 號與 JR 線並排通過，古今交錯的景色",
+    "floor": "山路上的戶外展望台（標高官網沒寫）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 興津站走到展望台：薩埵上道路線約 3.4 公里、走約 50 分，薩埵中道路線約 2.9 公里、走約 45 分；JR 由比站約 3.7 公里、走約 50 分",
+    "cond": "山路上的戶外展望台，停車場免費、離展望台走約 2 分；健行步道要注意熊等野生動物，出發前查靜岡市的出沒資訊與通行管制"
+   },
+   "name": "Satta Pass observatory (薩埵峠)",
+   "short": "Satta Pass",
+   "area": "Yui and Okitsu",
+   "near": "About 45 to 50 min walk from JR Okitsu or Yui Station",
+   "desc": "The scene of Utagawa Hiroshige's print of Satta Pass at Yui in the Fifty-three Stations of the Tokaido. The observatory looks out to Mt. Fuji and Suruga Bay, while below you the Tomei Expressway, Route 1 and the JR line run side by side: old and new in one view.",
+   "floor": "Outdoor observatory on a mountain path (elevation not stated on the official site)",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "From JR Okitsu Station to the observatory: about 3.4 km and 50 minutes on the Satta upper route, or about 2.9 km and 45 minutes on the middle route; from JR Yui Station about 3.7 km, about 50 minutes",
+   "cond": "Outdoor observatory on a mountain path; the free car park is about 2 minutes' walk away. Watch out for bears and other wild animals on the hiking trail, and check Shizuoka City's sighting information and any closures before you set off"
+  },
+  "fszdeck": {
+   "_of": "33789892",
+   "_zh": {
+    "name": "富士山靜岡機場航廈展望台（富士山静岡空港 ターミナルビル展望デッキ）",
+    "short": "靜岡機場展望台",
+    "area": "牧之原",
+    "near": "靜岡站搭機場巴士約 50 分",
+    "desc": "展望台正對富士山的方向，冬天比較容易看到富士山，可以同時看飛機起降",
+    "floor": "航廈 3 樓",
+    "hours": "6:40～21:30",
+    "closed": "官網沒寫",
+    "station": "JR 靜岡站（新靜岡起站）搭靜鐵 Justline 機場巴士約 50 分，大人 1,200 円、不用預約但客滿不能上車；JR 島田站、藤枝站、金谷站也有機場巴士；2026/12/1～2027/2/10 JR 濱松站巴士總站有直達巴士約 70 分、大人 1,700 円（遠州鐵道，認可申請中的實證運行）",
+    "cond": "機場航廈 3 樓的戶外展望台，圍欄一部分是玻璃、其餘是鐵絲網，鐵絲網上有相機孔",
+    "nearby": [
+     "石雲院展望台",
+     "機場西側展望廣場",
+     "機場東側展望廣場「だいだらぼっち」"
+    ]
+   },
+   "name": "Mt. Fuji Shizuoka Airport terminal observation deck (富士山静岡空港 ターミナルビル展望デッキ)",
+   "short": "Shizuoka Airport deck",
+   "area": "",
+   "near": "About 50 min by airport bus from Shizuoka Station",
+   "desc": "The deck faces Mt. Fuji, which is easier to see in winter, and you can watch planes take off and land at the same time.",
+   "floor": "3rd floor of the terminal",
+   "hours": "6:40–21:30",
+   "closed": "Not stated on the official site",
+   "station": "From JR Shizuoka Station (starting at Shin-Shizuoka) take the Shizutetsu Justline airport bus, about 50 minutes, adults ¥1,200; no booking, but you can't board when it's full. There are also airport buses from JR Shimada, Fujieda and Kanaya stations. From Dec 1, 2026 to Feb 10, 2027 there's a direct bus from the JR Hamamatsu Station bus terminal, about 70 minutes, adults ¥1,700 (Entetsu; a trial service with its approval application pending)",
+   "cond": "Outdoor observation deck on the 3rd floor of the airport terminal; the fence is partly glass and partly wire mesh, with holes in the mesh for cameras",
+   "nearby": {
+    "石雲院展望台": [
+     "Sekiunin observation deck",
+     "About 450 m to the left (east) after leaving the terminal; 6:00 to 21:30"
+    ],
+    "機場西側展望廣場": [
+     "Airport west viewing plaza",
+     "About 750 m to the right (west) after leaving the terminal; a small hill with a gazebo and benches"
+    ],
+    "機場東側展望廣場「だいだらぼっち」": [
+     "Airport east viewing plaza, Daidarabotchi (だいだらぼっち)",
+     "At the east end of the runway; lie on the grass or the wooden deck and watch the planes"
+    ]
+   }
+  },
+  "rakuza": {
+   "_of": "f994c3b2",
+   "_zh": {
+    "name": "道之驛富士川樂座展望休息室（道の駅 富士川楽座 展望ラウンジ）",
+    "short": "富士川樂座",
+    "area": "富士川",
+    "near": "JR 富士川站搭直達巴士",
+    "desc": "從展望休息室與全景餐廳可以眺望大片富士山與富士川",
+    "floor": "樓層數官網沒寫，和全景餐廳、咖啡店在同一層",
+    "hours": "8:00～21:00（全館；各店時間不同）",
+    "closed": "年中無休；保守點檢時可能臨時休館，秋季可能臨時休幾天",
+    "station": "JR 東海道線富士川站有直達巴士到樂座，是富士市實證運行的路線；樂座發車往富士川站方向平日 7 班、週六日 4 班，假日、8/13～16、12/29～1/3 停駛；新幹線新富士站沒有直達巴士。搭新幹線上行在靜岡站、下行在三島站轉 JR 東海道線到富士川站",
+    "cond": "道之驛館內的展望休息室，裡面有咖啡店「Café 富士山のめぐみ」；從東名高速富士川服務區進來是 3 樓"
+   },
+   "name": "Michi-no-eki Fujikawa Rakuza observation lounge (道の駅 富士川楽座 展望ラウンジ)",
+   "short": "Fujikawa Rakuza",
+   "area": "Fujikawa",
+   "near": "Direct bus from JR Fujikawa Station",
+   "desc": "The observation lounge and the panorama restaurant look out over a wide view of Mt. Fuji and the Fuji River.",
+   "floor": "Number of the floor not stated on the official site; on the same floor as the panorama restaurant and the café",
+   "hours": "8:00–21:00 (whole building; each shop has its own hours)",
+   "closed": "Open all year; may close at short notice for maintenance checks, and for a few days in autumn",
+   "station": "There's a direct bus from Fujikawa Station on the JR Tokaido Line to Rakuza, a trial route run by Fuji City; from Rakuza towards Fujikawa Station there are 7 buses on weekdays and 4 on weekends, with no service on holidays, Aug 13 to 16 and Dec 29 to Jan 3. There's no direct bus from Shin-Fuji Station (Shinkansen). Coming by Shinkansen, change to the JR Tokaido Line for Fujikawa Station at Shizuoka Station if you're travelling towards Tokyo, or at Mishima Station if you're coming from Tokyo",
+   "cond": "An observation lounge inside the roadside station, with the café Café Fujisan no Megumi; coming in from the Fujikawa service area on the Tomei Expressway it's the 3rd floor"
+  },
+  "iwamotoyama": {
+   "_of": "59a092b0",
+   "_zh": {
+    "name": "岩本山公園",
+    "short": "岩本山公園",
+    "area": "富士市北部",
+    "near": "JR 富士站搭社區巴士「こうめ」",
+    "desc": "園內看得到富士山的絕景，也能遠眺駿河灣對面的伊豆半島；梅花與櫻花（約 390 棵，3 月下旬～4 月上旬）季節特別熱鬧",
+    "floor": "標高 193 公尺的山頂公園",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 富士站搭富士市社區巴士「こうめ」到岩本山公園，1 次 300 円；月～土運行，早晚オレンジ路線 3 班、白天グリーン路線 3 班，週日、假日、8/13～15、12/29～1/3 停駛，車程官網沒寫。2027/4/1 起改成只限岩松北地區居民登錄的預約制計程車",
+    "cond": "標高 193 公尺岩本山頂的公園，有停車場 293 台"
+   },
+   "name": "Iwamotoyama Park (岩本山公園)",
+   "short": "Iwamotoyama Park",
+   "area": "North Fuji City",
+   "near": "Community bus こうめ from JR Fuji Station",
+   "desc": "The park has a superb view of Mt. Fuji and looks across Suruga Bay to the Izu Peninsula; it's especially busy in the plum and cherry blossom seasons (about 390 cherry trees, late March to early April).",
+   "floor": "Hilltop park 193 m above sea level",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "From JR Fuji Station take the Fuji City community bus こうめ to Iwamotoyama Park, ¥300 a ride. It runs Monday to Saturday: 3 buses on the Orange route in the morning and evening and 3 on the Green route during the day; no service on Sundays, holidays, Aug 13 to 15 and Dec 29 to Jan 3; journey time not stated on the official site. From Apr 1, 2027 it becomes a booking-only taxi service for registered residents of the Iwamatsu-kita area only",
+   "cond": "A park on the 193 m summit of Mt. Iwamoto, with a 293-space car park"
+  },
+  "kanukiyama": {
+   "_of": "3e0f3a51",
+   "_zh": {
+    "name": "香貫山展望台",
+    "short": "香貫山",
+    "area": "上香貫",
+    "near": "沼津站搭巴士約 7～8 分，再爬山約 50 分",
+    "desc": "沼津站東南約 1 公里的小山，標高 193 公尺的山頂附近有展望廣場，兼防災無線的展望塔 360 度沒有遮擋，看得到沼津市區、駿河灣，天氣好時隔著愛鷹山看得到富士山；晚上是沼津的夜景點。山腰標高約 80 公尺的香陵台有五重塔、商店與廁所。",
+    "floor": "展望廣場在標高約 193 公尺的山頂附近，另有展望塔",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "JR 沼津站搭巴士約 7 分「黒瀬」下車（黒瀬登山口就在站旁走 1 分），到山頂約 50 分；或搭巴士約 8 分「霊山寺」下車，到山頂約 50 分（巴士公司官網沒寫）。從三島站怎麼去官網沒寫",
+    "cond": "市區旁的小山，要沿登山步道走上去；山腰的香陵台可以開車，但停車位只有約 10 台",
+    "nearby": [
+     "香陵台"
+    ]
+   },
+   "name": "Mt. Kanuki observatory (香貫山展望台)",
+   "short": "Mt. Kanuki",
+   "area": "Kamikanuki",
+   "near": "About 7 to 8 min by bus from Numazu Station, then about 50 min uphill on foot",
+   "desc": "A small hill about 1 km southeast of Numazu Station. Near the 193 m summit there's a viewing plaza, and an observation tower (which doubles as a disaster-radio tower) has an unobstructed 360-degree view of Numazu and Suruga Bay, with Mt. Fuji beyond Mt. Ashitaka in good weather; at night it's a Numazu night-view spot. Halfway up, at about 80 m, Koryodai has a five-storey pagoda, a shop and toilets.",
+   "floor": "Viewing plaza near the summit, about 193 m above sea level, plus an observation tower",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "From JR Numazu Station take a bus about 7 minutes to Kurose (黒瀬; the Kurose trailhead is 1 minute from the stop), then about 50 minutes to the summit; or a bus about 8 minutes to Ryozenji (霊山寺), then about 50 minutes to the summit (the official site doesn't name the bus company). The official site doesn't say how to get there from Mishima Station",
+   "cond": "A hill next to the city that you walk up on a hiking trail; you can drive to Koryodai halfway up, but there's space for only about 10 cars",
+   "nearby": {
+    "香陵台": [
+     "Koryodai",
+     "Halfway up; about 1 km of hiking trail to the summit"
+    ]
+   }
+  },
+  "kadowaki": {
+   "_of": "89abdd5f",
+   "_zh": {
+    "name": "門脇埼燈塔展望台（門脇埼灯台）",
+    "short": "門脇埼燈塔",
+    "area": "城崎海岸",
+    "near": "伊豆急行城ヶ崎海岸站走約 35 分",
+    "desc": "約 4,000 年前大室山噴發的熔岩形成的城ヶ崎海岸，門脇岬是海岸第一的景點。地上 24.9 公尺的門脇埼燈塔在離地 17 公尺與 4 公尺處各有展望台，360 度看得到伊豆七島與天城連山；旁邊就是長 48 公尺、高 23 公尺的門脇吊橋。燈塔入口附近有休息處、廁所與小賣店。",
+    "floor": "展望台在地上 17 公尺與 4 公尺（燈塔高 24.9 公尺）",
+    "hours": "官網沒寫",
+    "closed": "官網沒寫",
+    "station": "伊豆急行城ヶ崎海岸站走約 35 分。施工期間從ぼら納屋停車場進不了步道，要改走市道城ケ崎線的人行道",
+    "cond": "城ヶ崎海岸門脇岬上的燈塔展望台，官網沒寫開放時間與收費",
+    "nearby": [
+     "門脇吊橋"
+    ]
+   },
+   "name": "Kadowakizaki Lighthouse observatory (門脇埼灯台)",
+   "short": "Kadowakizaki Lighthouse",
+   "area": "Jogasaki Coast",
+   "near": "About 35 min walk from Jogasaki-Kaigan Station on the Izukyu Line",
+   "desc": "The Jogasaki Coast was formed by lava from an eruption of Mt. Omuro about 4,000 years ago, and Cape Kadowaki is its best-known spot. The 24.9 m Kadowakizaki Lighthouse has observation decks 17 m and 4 m above the ground, with a 360-degree view of the Izu Seven Islands and the Amagi mountains; right next to it is the Kadowaki suspension bridge, 48 m long and 23 m high. Near the lighthouse entrance there's a rest area, toilets and a kiosk.",
+   "floor": "Observation decks 17 m and 4 m above the ground (the lighthouse is 24.9 m tall)",
+   "hours": "Not stated on the official site",
+   "closed": "Not stated on the official site",
+   "station": "About 35 minutes on foot from Jogasaki-Kaigan Station on the Izukyu Line. While construction work is going on you can't reach the trail from the Bora Naya car park; use the sidewalk along the Jogasaki city road instead",
+   "cond": "Lighthouse observatory on Cape Kadowaki on the Jogasaki Coast; the official site gives no opening hours or prices",
+   "nearby": {
+    "門脇吊橋": [
+     "Kadowaki suspension bridge",
+     "Right next to the lighthouse"
+    ]
+   }
+  },
+  "yamanakajo": {
+   "_of": "7ac82232",
+   "_zh": {
+    "name": "山中城跡公園（山中城跡）",
+    "short": "山中城跡",
+    "area": "箱根西麓",
+    "near": "三島站南口 5 號巴士站搭東海巴士約 28 分，「山中城跡」下車走 8 分到眺望點",
+    "desc": "小田原北條氏在戰國末期築的山城，1590 年被豐臣秀吉大軍半天攻下。整理後的史跡公園以格子狀的「障子堀」聞名，天氣好時從西ノ丸西櫓附近可以隔著障子堀看到富士山，岱崎出丸看得到駿河灣與田方平原。園內商店（週一與年末年始休）有障子堀造型鬆餅、御城印與日本百名城印章。",
+    "floor": "眺望點在西ノ丸西櫓附近（官網沒寫標高）",
+    "hours": "入園沒有時間限制，晚上請勿入園（園內沒有照明）",
+    "closed": "沒有休園日；停車場 9:00～17:00 以外上鎖；園內商店週一、年末年始休，3～11 月 10:00～16:00、12～2 月 10:30～15:30",
+    "station": "三島站南口 5 號巴士站搭東海巴士「元箱根港行き」約 28 分，「山中城跡」下車，走約 8 分到公園內西ノ丸西櫓附近的眺望點",
+    "cond": "國家史跡的戰國山城遺址公園，入園免費、沒有時間限制；園內施工，到 2027 年 3 月底（預定）部分區域禁止進入"
+   },
+   "name": "Yamanaka Castle ruins park (山中城跡)",
+   "short": "Yamanaka Castle ruins",
+   "area": "West Hakone foothills",
+   "near": "About 28 min by Tokai bus from stop 5 at the south exit of Mishima Station to 山中城跡, then 8 min on foot to the viewpoint",
+   "desc": "A mountain castle built by the Odawara Hojo clan at the end of the Warring States period and taken in half a day by Toyotomi Hideyoshi's army in 1590. The restored historic park is known for its grid-shaped moats (shoji-bori). In good weather you can see Mt. Fuji beyond the moats from near the Nishinomaru west turret, and Suruga Bay and the Takata plain from the Daisaki Demaru enclosure. The park shop (closed Mondays and over New Year) sells waffles shaped like the moats, castle stamps (goshuin) and the stamp for Japan's 100 Fine Castles.",
+   "floor": "Viewpoint near the Nishinomaru west turret (elevation not stated on the official site)",
+   "hours": "No set hours, but don't go in after dark (there's no lighting in the park)",
+   "closed": "No closing days; the car park is locked outside 9:00 to 17:00; the park shop is closed Mondays and over New Year, open 10:00 to 16:00 from March to November and 10:30 to 15:30 from December to February",
+   "station": "From stop 5 at the south exit of Mishima Station take a Tokai bus bound for Motohakone Port (元箱根港行き), about 28 minutes, get off at 山中城跡 and walk about 8 minutes to the viewpoint near the Nishinomaru west turret",
+   "cond": "A national historic site, the ruins of a Warring States mountain castle; free entry, no set hours. Some areas are closed because of construction work until the end of March 2027 (planned)"
+  },
+  "darumayama": {
+   "_of": "2cd66d80",
+   "_zh": {
+    "name": "達磨山高原休息站（だるま山高原レストハウス）",
+    "short": "達磨山高原",
+    "area": "達磨山",
+    "near": "修善寺站搭往戸田的巴士約 30 分，「だるま山高原レストハウス」下車",
+    "desc": "達磨山高原上的休息站，整面玻璃窗看出去是隔著駿河灣的富士山，可以邊看邊吃飯、喝茶，也賣伊豆伴手禮；旁邊有小屋與露營場。這裡也是達磨山健行路線的起點，從這一帶眺望的駿河灣與富士山被選為伊豆三景之一。",
+    "floor": "官網沒寫",
+    "hours": "10:00～16:30（10～3 月；餐點最後點餐 16:00）",
+    "closed": "週二、週三為主，每月不同（1/28 以前的休業日已列在日曆）；天候不好臨時休業",
+    "station": "伊豆箱根鐵道修善寺站搭東海巴士往戸田方向約 30 分，「だるま山高原レストハウス」下車；班次少，要先查時刻。從三島站到修善寺站怎麼接官網沒寫",
+    "cond": "有展望的休息站兼餐廳，進去用餐或休息；只收現金"
+   },
+   "name": "Darumayama Kogen rest house (だるま山高原レストハウス)",
+   "short": "Darumayama Kogen",
+   "area": "Mt. Daruma",
+   "near": "About 30 min by bus towards Heda from Shuzenji Station; get off at だるま山高原レストハウス",
+   "desc": "A rest house on the Mt. Daruma plateau, with full-length windows looking across Suruga Bay to Mt. Fuji; you can eat or have tea while you look, and it sells Izu souvenirs. There are cabins and a campsite next to it. It's also the start of the Mt. Daruma hiking route, and the view of Suruga Bay and Mt. Fuji from around here was chosen as one of the Three Views of Izu.",
+   "floor": "Not stated on the official site",
+   "hours": "10:00–16:30 (October to March; last food order 16:00)",
+   "closed": "Mostly Tuesdays and Wednesdays, varying by month (closing days up to Jan 28 are on the calendar); closes at short notice in bad weather",
+   "station": "From Shuzenji Station on the Izuhakone Railway take a Tokai bus towards Heda, about 30 minutes, and get off at だるま山高原レストハウス; buses are infrequent, so check the timetable first. The official site doesn't say how to get from Mishima Station to Shuzenji Station",
+   "cond": "A rest house and restaurant with a view; go in to eat or take a break. Cash only"
+  },
+  "fujicity": {
+   "_of": "6d46a9d2",
+   "_zh": {
+    "name": "富士市役所屋頂 Fujisan Terrace Mierula（ふじさんてらすMierula）",
+    "short": "富士市役所屋頂",
+    "area": "吉原",
+    "near": "吉原中央站走 10 分",
+    "desc": "富士市役所的屋頂，看富士山的熱門地點，也能 360 度看全景。",
+    "hours": "平日 4～9 月 8:30～17:15、10～3 月 8:30～16:00；每月第 1 個週日（1 月除外）9:00～16:00",
+    "closed": "週六日與假日不開，但每月第 1 個週日（1 月除外）開放；12/6、2/7 是照規則推算",
+    "station": "吉原中央站走 10 分；或搭巴士在「富士市役所前」下車",
+    "cond": "一般開放，收費官網沒寫"
+   },
+   "name": "Fuji City Hall rooftop, Fujisan Terrace Mierula (ふじさんてらすMierula)",
+   "short": "Fuji City Hall rooftop",
+   "area": "Yoshiwara",
+   "near": "10 min walk from Yoshiwara-Chuo Station",
+   "desc": "The roof of Fuji City Hall, a popular place to see Mt. Fuji, with a 360-degree panorama.",
+   "hours": "Weekdays 8:30–17:15 from April to September, 8:30–16:00 from October to March; also the 1st Sunday of each month (except January) 9:00–16:00",
+   "closed": "Closed weekends and holidays, except that it opens on the 1st Sunday of each month (except January); Dec 6 and Feb 7 are worked out from that rule",
+   "station": "10 minutes on foot from Yoshiwara-Chuo Station, or take a bus to Fuji Shiyakusho-mae (富士市役所前)",
+   "cond": "Open to the public; the official site doesn't say whether it charges"
+  },
+  "nihondairahotel": {
+   "_of": "180490e1",
+   "_zh": {
+    "name": "日本平飯店 Terrace Lounge 與 Upper Lounge",
+    "short": "日本平飯店",
+    "area": "日本平",
+    "near": "靜岡站北口搭巴士約 35 分",
+    "desc": "日本平山頂附近的飯店，大片庭園、藍天，一路看得到富士山、駿河灣到伊豆半島。",
+    "floor": "1 樓 Terrace Lounge、6 樓 Upper Lounge",
+    "hours": "1 樓 Terrace Lounge 10:00～19:00；6 樓 Upper Lounge 11:30～17:00、酒吧 17:00～24:00",
+    "closed": "官網沒寫休日",
+    "station": "JR 靜岡站北口 11 號乘車處搭靜鐵巴士約 35 分",
+    "cond": "不用住宿。6 樓 Upper Lounge 咖啡 950 円；1 樓 Terrace Lounge 不接受預約"
+   },
+   "name": "Nihondaira Hotel Terrace Lounge and Upper Lounge",
+   "short": "Nihondaira Hotel",
+   "area": "Nihondaira",
+   "near": "About 35 min by bus from the north exit of Shizuoka Station",
+   "desc": "A hotel near the summit of Nihondaira with a large garden and open sky, and a view that runs from Mt. Fuji across Suruga Bay to the Izu Peninsula.",
+   "floor": "1st-floor Terrace Lounge, 6th-floor Upper Lounge",
+   "hours": "1st-floor Terrace Lounge 10:00–19:00; 6th-floor Upper Lounge 11:30–17:00, bar 17:00–24:00",
+   "closed": "Closing days not stated on the official site",
+   "station": "From stop 11 at the north exit of JR Shizuoka Station, about 35 minutes by Shizutetsu bus",
+   "cond": "You don't need to be staying at the hotel. Coffee in the 6th-floor Upper Lounge is ¥950; the 1st-floor Terrace Lounge doesn't take reservations"
+  }
+ },
+ "pages": {
+  "/shizuoka/observation-decks/": {
+   "_of": "39700ff0",
+   "title": "Shizuoka Observation Decks: Hours, Prices and Closing Days for {n} Mt. Fuji and Sea Views (Pick a Date)",
+   "h1": "Shizuoka observation decks: opening hours and prices for {n} places to see Mt. Fuji and the sea",
+   "desc": "Observation decks and viewpoints in Shizuoka Prefecture: opening hours, adult prices, nearest stations and closing days for Nihondaira Yume Terrace, the Prefectural Office 21st floor, Miho no Matsubara, Act Tower in Hamamatsu, Atami Castle, Jukkoku Pass, Mishima Skywalk, Mt. Omuro and more. Pick any date in the next 90 days to see that day's hours.",
+   "toc": true,
+   "intro": [
+    "{n} observation decks and viewpoints in Shizuoka Prefecture for views of Mt. Fuji and the sea. In Shizuoka City: the Prefectural Office Annex 21st floor, Nihondaira Yume Terrace and the Nihondaira Ropeway, the Nihondaira Hotel, Miho no Matsubara, the Dream Sky Ferris wheel at Shimizu Port and Satta Pass. In Fuji and Fujinomiya: the Mt. Fuji World Heritage Center, Fujikawa Rakuza, Iwamotoyama Park and the Fuji City Hall rooftop. In Hamamatsu and western Shizuoka: Act Tower, Hamamatsu Castle, the Kanzanji Ropeway, Kakegawa Castle, Omaezaki Lighthouse and Shizuoka Airport. In Atami, Mishima and Numazu: Atami Castle, the Atami Ropeway, Jukkoku Pass, Mishima Skywalk, the Byuo water gate at Numazu Port and more. On the Izu Peninsula: Mt. Omuro, Mt. Komuro, Izu Panorama Park, Mt. Nesugata and more. For many of the mountain and seaside viewpoints the official sites give only the location, and the table says so."
+   ],
+   "picks": [
+    "<b>Mt. Fuji for free</b>: the Mt. Fuji observation lobby on the 21st floor of the Prefectural Office Annex (15 min walk from the north exit of Shizuoka Station; 8:30–18:00; closed the 3rd Saturday and Sunday of each month); Miho no Matsubara is open 24 hours.",
+    "<b>Nihondaira</b>: since Oct 1, 2026 the indoor observation floor at Yume Terrace costs ¥100 for adults, while the outdoor promenade is free and open 24 hours; open until 21:00 on Saturdays, closed the 2nd Tuesday of each month.",
+    "<b>At night</b>: Yume Terrace until 21:00 on Saturdays; the Byuo water gate at Numazu Port and the Dream Sky Ferris wheel in Shimizu until 20:00 (Byuo only until 14:00 on Thursdays); the Shizuoka Airport deck until 21:30.",
+    {
+     "text": "<b>Jukkoku Pass illumination</b>: on {dates:jukkoku:MANTEN}, extra cable cars run in the evening, 17:15–19:30; adults ¥2,000 (including the round trip and one drink)."
+    },
+    "<b>Up a mountain in Izu</b>: the Mt. Omuro chairlift, Mt. Komuro, Izu Panorama Park and Mt. Nesugata all cost ¥1,000 or more return and stop in strong wind, so check the official site for that day's service before you go.",
+    {
+     "text": "<b>Free</b>: the official sites of {names_free} say they're free; the outdoor promenade at Nihondaira Yume Terrace is free too.",
+     "alt": "<b>Free</b>: the outdoor promenade at Nihondaira Yume Terrace is free."
+    },
+    {
+     "dated": [
+      [
+       "2026-12-04",
+       "the Mt. Fuji World Heritage Center is closed Nov 30 to Dec 4 for facility inspections"
+      ],
+      [
+       "2026-12-18",
+       "the Mt. Omuro chairlift is out of service Dec 7 to Dec 18 for maintenance"
+      ],
+      [
+       "2026-12-21",
+       "the Nihondaira Ropeway is out of service Dec 1 to Dec 21 for equipment upgrades, and during that time the only way up to Kunozan Toshogu is the stone steps from the foot of the mountain"
+      ],
+      [
+       "2027-02-10",
+       "the Kanzanji Ropeway is out of service Jan 12 to Feb 10, 2027 for its annual inspection"
+      ],
+      [
+       "2027-02-16",
+       "the Atami Ropeway is out of service for maintenance on Dec 15, Jan 18 to Jan 22 and Feb 16"
+      ]
+     ],
+     "lead": "<b>Coming up</b>: ",
+     "join": "; ",
+     "tail": "."
+    }
+   ],
+   "faq": [
+    [
+     "Where can you see Mt. Fuji for free in Shizuoka?",
+     "The Mt. Fuji observation lobby on the 21st floor of the Prefectural Office Annex is free and needs no booking (8:30–18:00; closed the 3rd Saturday of each month and the Sunday after, and Dec 29 to Jan 3). Miho no Matsubara is open 24 hours, and the outdoor promenade at Nihondaira Yume Terrace is free and open 24 hours."
+    ],
+    [
+     "Does Nihondaira Yume Terrace charge admission?",
+     "Since Oct 1, 2026 the indoor observation facility costs ¥100 for adults and ¥50 for elementary and junior high school students; the outdoor promenade is free and open 24 hours. Open 9:00–17:00, until 21:00 on Saturdays; closed the 2nd Tuesday of each month (the next day if that's a holiday) and Dec 26 to Dec 31."
+    ],
+    [
+     "How much is the Mt. Omuro chairlift, and when does it stop running?",
+     "¥1,000 return for adults; only return tickets are sold. October to February 9:00–16:15 (last ride up 16:00), March to September until 17:15. It stops for long maintenance every June and December; in 2026 that's Dec 7 to Dec 18. It also stops in strong wind and other bad weather."
+    ],
+    [
+     "Where can you look out to sea in Atami?",
+     "The keep of Atami Castle is 43 m above the ground and 160 m above sea level; adults ¥1,200, cash only. The Atami Ropeway is ¥900 return for adults, with the Aijo-misaki observatory at the top. The Jukkoku Pass cable car is about 40 minutes by bus from Atami Station and has a view of Mt. Fuji."
+    ],
+    [
+     "How much is Mishima Skywalk?",
+     "Prices vary by day, from ¥1,100 for adults; at the start of each month prices are published up to the end of the next month. Open 9:00–17:00, every day of the year; about 25 minutes by bus from the south exit of Mishima Station."
+    ]
+   ],
+   "related": [
+    [
+     "/japan-fuji-q/",
+     "🎢 Fuji-Q Highland tickets",
+     "Which days are cheaper"
+    ],
+    [
+     "/japan-hakone-freepass/",
+     "♨️ Hakone Freepass",
+     "How to ride the ropeway and the mountain railway"
+    ],
+    [
+     "/kanto/observation-decks/",
+     "🗼 Greater Tokyo observation decks",
+     "Yokohama, Enoshima, Chiba, Choshi"
+    ]
+   ],
+   "_zh": {
+    "lede": "靜岡縣看富士山、看海的觀景台，共 31 處：靜岡市 7 處（縣廳別館 21 樓、日本平夢テラス與纜車、日本平飯店、三保松原、清水港摩天輪、薩埵峠）、富士與富士宮 4 處（富士山世界遺產中心、富士川樂座、岩本山公園、富士市役所屋頂）、濱松與遠州 6 處（Act Tower、濱松城、舘山寺纜車、掛川城、御前埼燈塔、靜岡機場）、熱海三島沼津 8 處（熱海城、Atami 纜車、十國峠、三島 Skywalk、沼津港 Byuo 等）、伊豆 6 處（大室山、小室山、伊豆全景公園、寢姿山等）。山上與海邊的展望點很多官網只寫地點，表上照實寫。",
+    "picks": [
+     "<b>免費看富士山</b>：縣廳別館 21 樓富士山展望大廳（靜岡站北口走 15 分，8:30～18:00，每月第 3 個週六日休）；三保松原 24 小時都能去。",
+     "<b>日本平</b>：夢テラス 2026/10/1 起室內展望大人 100 円，戶外展望回廊免費、24 小時都能進去；週六開到 21:00，每月第 2 個週二休館。",
+     "<b>晚上去</b>：夢テラス週六到 21:00；沼津港 Byuo、清水 Dream Sky 摩天輪到 20:00（Byuo 週四只到 14:00）；靜岡機場展望台到 21:30。",
+     "<b>十國峠點燈</b>：12/5（六）、12/12（六）、12/19（六）、12/25（五）、12/26（六）、1/9（六）、1/10（日）、1/16（六）、1/23（六）、1/30（六）、2/6（六）、2/13（六）、2/20（六）、2/27（六） 晚上 17:15～19:30 纜車加開，大人 2,000 円（含纜車來回與一杯飲料）。",
+     "<b>伊豆搭纜車上山</b>：大室山吊椅、小室山、伊豆全景公園、寢姿山都是來回 1,000 円以上，強風會停駛，去之前先看官網當天運行狀況。",
+     "<b>不想花錢</b>：縣廳富士山展望大廳、三保松原、山中城跡寫明免費；日本平夢テラス的戶外回廊也免費。",
+     "<b>這陣子要注意</b>：富士山世界遺產中心 11/30～12/4 設施點檢休館；大室山吊椅 12/7～12/18 檢修停駛；日本平纜車 12/1～12/21 設備更新停駛，這段期間久能山東照宮只能從山下走石階上去；舘山寺纜車 2027/1/12～2/10 年度檢修停駛；Atami 纜車維護停駛 12/15、1/18～1/22、2/16。"
+    ],
+    "faq": [
+     [
+      "靜岡哪裡可以免費看富士山？",
+      "縣廳別館 21 樓的富士山展望大廳免費，不用預約（8:30～18:00，每月第 3 個週六與隔天週日休、12/29～1/3 休）；三保松原 24 小時都能去；日本平夢テラス的戶外展望回廊免費、24 小時開放。"
+     ],
+     [
+      "日本平夢テラス要錢嗎？",
+      "2026/10/1 起室內展望設施大人 100 円、國中小學生 50 円；戶外展望回廊免費、24 小時都能進去。9:00～17:00，週六到 21:00，每月第 2 個週二休館（遇假日改隔天），年末 12/26～12/31 休館。"
+     ],
+     [
+      "大室山吊椅多少錢、哪天停駛？",
+      "來回大人 1,000 円，只賣來回票。10～2 月 9:00～16:15（上山最後一班 16:00），3～9 月到 17:15；每年 6 月與 12 月長期檢修停駛，2026 年是 12/7～12/18。強風等天候不好也會停。"
+     ],
+     [
+      "熱海有什麼地方可以看海？",
+      "熱海城天守離地 43 公尺、海拔 160 公尺，大人 1,200 円、只收現金；Atami 纜車往返大人 900 円，山頂是愛情岬展望台。十國峠纜車從熱海站搭巴士約 40 分，看得到富士山。"
+     ],
+     [
+      "三島 Skywalk 票價多少？",
+      "採浮動票價，大人 1,100 円起，每月初公布到下個月底的票價。9:00～17:00，全年無休；三島站南口搭巴士約 25 分。"
+     ]
+    ],
+    "related": [
+     [
+      "/japan-fuji-q/",
+      "🎢 富士急樂園門票",
+      "哪天去比較便宜"
+     ],
+     [
+      "/japan-hakone-freepass/",
+      "♨️ 箱根周遊券",
+      "纜車、登山電車怎麼搭"
+     ],
+     [
+      "/kanto/observation-decks/",
+      "🗼 首都圈觀景台懶人包",
+      "橫濱、江之島、千葉、銚子"
+     ]
+    ]
+   }
+  }
+ }
+}

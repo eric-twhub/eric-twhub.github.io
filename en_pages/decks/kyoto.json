@@ -1,0 +1,519 @@
+{
+ "_說明": "English text for the /en/ observation-deck pages built from kyoto-decks.json (en_pages/observation-decks-regions.py). _zh holds the zh source text each entry was translated from.",
+ "_of": "e4cdc796",
+ "zh_json": "kyoto-decks.json",
+ "region": "關西",
+ "places": {
+  "京都": "Kyoto",
+  "宮津": "Miyazu",
+  "舞鶴": "Maizuru",
+  "宇治": "Uji",
+  "大山崎": "Oyamazaki",
+  "京田邊": "Kyotanabe"
+ },
+ "cells": {
+  "2027 年 4 月起營業時間會改，官網還沒公布": "Hours change from April 2027; the official site hasn't announced them yet",
+  "10:00～17:30（最後入園 17:00）": "10:00–17:30 (last entry 17:00)",
+  "9:00～18:00（纜車末班）": "9:00–18:00 (last cable car)",
+  "10:00～17:00（最後入園 16:30）": "10:00–17:00 (last entry 16:30)",
+  "9:00～16:00（山頂到 16:30）": "9:00–16:00 (summit until 16:30)",
+  "9:00～17:00（纜車末班）": "9:00–17:00 (last cable car)",
+  "9:00～17:30（纜車末班）": "9:00–17:30 (last cable car)",
+  "全天開放": "Open all day",
+  "冬季休園（官網寫 12/7～4 月中旬）": "Closed for winter (Dec 7 to mid-April, per the official site)",
+  "官網沒寫開放時間": "Hours not stated",
+  "青木葉谷免費；旗立松官網沒寫": "Aokibadani free; Hatatate-matsu not stated"
+ },
+ "phrases": [],
+ "table_notes": {},
+ "kk": {},
+ "free_intro": "These are viewpoints in parks, on mountain trails and in shrine grounds. Most of their official sites give neither opening hours nor prices, so the table says \"Not stated\". On mountain paths, come down before dark.",
+ "unverified": {
+  "船岡山公園（北區）：京都市的資料寫全天開園、市巴士「船岡山」走約 2 分、標高 112 公尺，但沒介紹看得到什麼（只在眺望景觀清單裡列為看五山送火的地點），先不放": "Funaokayama Park (Kita ward): a Kyoto city document says it's open all day, about 2 min on foot from the Funaokayama city bus stop and 112 m high, but doesn't describe what you can see (it's only on a list of places to watch the Gozan Okuribi bonfires), so it's left out for now",
+  "大文字山（火床）：林野廳寫火床可以一覽市區，市巴士銀閣寺道下車走 20 分到登山口一帶，但沒有開放時間，先不放": "Mt. Daimonji (the bonfire bed): the Forestry Agency says you can look over the city from the bonfire bed, and the trailhead area is 20 min on foot from the Ginkakuji-michi city bus stop, but no opening hours are given, so it's left out for now",
+  "清水寺：官網寫本堂舞台高約 13 公尺、可以俯瞰京都街景，6:00～18:00（11/21～11/30 夜間到 21:30），但拜觀料金額官網沒寫，先不放": "Kiyomizu-dera: the official site says the main hall's stage is about 13 m high and looks over Kyoto, open 6:00–18:00 (until 21:30 in the evening from Nov 21 to Nov 30), but it doesn't give the admission fee, so it's left out for now",
+  "伏見稻荷 四ツ辻：官網沒介紹這裡的景色，只在荒神峰的說明裡提到，所以改收荒神峰": "Yotsutsuji at Fushimi Inari: the official site doesn't describe the view here and only mentions it in the description of Kojin-mine, so Kojin-mine is listed instead",
+  "比叡山 つつじヶ丘：官方介紹沒寫在京都府還是滋賀縣，步行時間同一頁寫了 15 分與 20 分兩種": "Tsutsujigaoka on Mt. Hiei: the official description doesn't say whether it's in Kyoto or Shiga Prefecture, and the same page gives two walking times, 15 and 20 minutes",
+  "比叡山 登仙台：只能開車走比叡山 Driveway（收費道路）；夢見が丘在滋賀縣大津市": "Tosendai on Mt. Hiei: only reachable by car on the Hieizan Driveway (a toll road); Yumemigaoka is in Otsu, Shiga Prefecture",
+  "嵐山高雄 Parkway 的展望台：只能開車走收費道路": "Observation points on the Arashiyama-Takao Parkway: only reachable by car on a toll road",
+  "京都府廳：2 號館屋頂綠化「京てらす」平日 9:00～16:30（11～2 月到 16:00）一般公開，但官網沒寫看得到什麼，也沒寫免費，先不放": "Kyoto Prefectural Office: the rooftop garden of Building 2, Kyo-Terrace, is open to the public on weekdays 9:00–16:30 (until 16:00 from November to February), but the official site doesn't say what you can see or that it's free, so it's left out for now",
+  "京都市區的飯店與大樓：京都塔 3 樓 Sky Lounge 空-KUU-（消費就能免費搭展望室電梯）收在關西懶人包的「要在店裡消費才能上去的」；清水 The Hotel Seiryu 屋頂 K36（座位費 1,100 円）、Hotel Okura 京都 17 樓、Granvia 京都 15 樓 Cotociel（週一休）交通或時間沒查齊，京都塔大樓 10 樓 TOWERLAND ROOFTOP 冬季只開部分日子，先不放": "Hotels and buildings in central Kyoto: Sky Lounge KUU on the 3rd floor of the Kyoto Tower observation deck (ordering gets you a free ride in the observation deck lift) is in the 'order something to go up' section of the Kansai guide. K36 on the roof of The Hotel Seiryu in Kiyomizu (seat charge ¥1,100), the 17th floor of Hotel Okura Kyoto and Cotociel on the 15th floor of Hotel Granvia Kyoto (closed Mondays) couldn't be fully checked for access or hours, and TOWERLAND ROOFTOP on the 10th floor of the Kyoto Tower building only opens on some days in winter, so they're left out for now",
+  "京都市役所 本廳舍 屋頂庭園：市府寫誰都可以進出，但沒有把它當看景的地方介紹": "Kyoto City Hall main building rooftop garden: the city says anyone can go in, but doesn't present it as a place for the view"
+ },
+ "decks": {
+  "gmhiei": {
+   "_of": "8e051771",
+   "_zh": {
+    "name": "Garden Museum 比叡（ガーデンミュージアム比叡）",
+    "short": "Garden Museum 比叡",
+    "area": "比叡山",
+    "near": "叡山ロープウェイ比叡山頂站下車即到",
+    "desc": "比叡山頂的庭園美術館，官網寫標高 840 公尺，眼下可以看琵琶湖和京都；園內有展望塔（只有樓梯）。2026 年度營業到 12/6，之後冬季休園。",
+    "floor": "山頂庭園與展望塔（展望塔只有樓梯）",
+    "hours": "10:00～17:00",
+    "last": "16:30",
+    "closed": "每週三休；2026/12/7～4 月中旬冬季休園；官網寫營業時間與休日可能不預告變更",
+    "price_detail": "入園費：4/18～11/23 大人（國中以上）1,200 円、小學生 600 円；11/24～12/6 大人 600 円、小學生 300 円。纜車另計（京福官網）：叡山ケーブル大人單程 600 円、來回 1,200 円；叡山ロープウェイ大人單程 400 円、來回 800 円，纜車只收現金",
+    "book": "官網沒寫要預約",
+    "station": "叡山電車出町柳站搭到八瀬比叡山口站，走約 5 分到ケーブル八瀬站；叡山ケーブル（9 分）到ケーブル比叡站，走 1 分轉叡山ロープウェイ（3 分）到比叡山頂站，下車即到。也可從 JR 京都站或京阪三條站、出町柳站搭巴士到「比叡山頂」下車即到",
+    "nearby": [
+     "比叡山延暦寺（東塔、西塔）",
+     "つつじヶ丘"
+    ]
+   },
+   "name": "Garden Museum Hiei (ガーデンミュージアム比叡)",
+   "short": "Garden Museum Hiei",
+   "area": "Mt. Hiei",
+   "near": "Right by Hieizan-cho Station on the Eizan Ropeway",
+   "desc": "A garden museum at the top of Mt. Hiei; the official site says it's 840 m up, with Lake Biwa and Kyoto below. There's an observation tower in the grounds (stairs only). In 2026 it's open until Dec 6 and then closed for winter.",
+   "floor": "Summit gardens and observation tower (stairs only)",
+   "hours": "10:00–17:00",
+   "last": "16:30",
+   "closed": "Closed Wednesdays; closed for winter from Dec 7, 2026 to mid-April; the official site says hours and closing days may change without notice",
+   "price_detail": "Admission: Apr 18 to Nov 23, adults (junior high and older) ¥1,200, elementary students ¥600; Nov 24 to Dec 6, adults ¥600, elementary students ¥300. The cable car and ropeway are extra (per the Keifuku site): Eizan Cable adults ¥600 one way, ¥1,200 return; Eizan Ropeway adults ¥400 one way, ¥800 return; cash only",
+   "book": "The official site doesn't mention booking",
+   "station": "Eizan Railway from Demachiyanagi to Yase-Hieizanguchi, then about 5 min on foot to Cable Yase Station; the Eizan Cable (9 min) to Cable Hiei Station, then 1 min on foot to the Eizan Ropeway (3 min) to Hieizan-cho Station, right by the museum. Buses also run from JR Kyoto Station, Keihan Sanjo Station and Demachiyanagi Station to the Hieizan-cho stop (比叡山頂), right by the entrance",
+   "nearby": {
+    "比叡山延暦寺（東塔、西塔）": [
+     "Enryaku-ji on Mt. Hiei (Todo and Saito areas)",
+     "The museum's site says about 30 to 40 min on the mountain trail (unpaved; take the bus if it rains)"
+    ],
+    "つつじヶ丘": [
+     "Tsutsujigaoka",
+     "About 15 min on foot from Hieizan-cho Station on the Eizan Ropeway (the same page also says about 20 min)"
+    ]
+   }
+  },
+  "viewland": {
+   "_of": "c95b0a17",
+   "_zh": {
+    "name": "天橋立 View Land（天橋立ビューランド）",
+    "short": "天橋立 View Land",
+    "area": "天橋立 文珠",
+    "near": "京都丹後鐵道天橋立站走約 5 分到吊椅／單軌車乘車處",
+    "desc": "文珠山山頂的展望遊樂園，官網寫海拔約 130 公尺。從股のぞき台彎腰倒看，天橋立像飛龍升天，叫「飛龍觀」；園內的飛龍觀迴廊免費。沒有定休日。",
+    "floor": "山頂展望遊樂園（戶外展望處、股のぞき台、飛龍觀迴廊）",
+    "hours": "9:00～17:00",
+    "last": "售票到閉園前 30 分（11/16～2/15 售票 9:00～16:30）",
+    "closed": "沒有定休日（臨時休業看官網公告）；2026/12/15～12/17 工程休業；2027/4/13～4/15、12/14～12/16 設施維護休業；下雪時可能延後開園",
+    "price_detail": "入園費含吊椅或單軌車來回：大人（國中以上）1,000 円、小學生 500 円；未上小學的幼兒每位大人可帶 1 人免費。可付現金或信用卡等",
+    "book": "官網沒寫要預約（單軌車限 40 人、先到先上）",
+    "station": "天橋立站走約 5 分到吊椅（リフト）與單軌車（モノレール）山麓站，搭上山（吊椅單程 6 分、單軌車單程 7 分），下車後走 1～2 分到展望處",
+    "notes": {
+     "2026-12-14": "吊椅檢修全天停駛，只有單軌車（每 20 分一班、限 40 人）",
+     "2026-12-18": "吊椅檢修全天停駛，只有單軌車（每 20 分一班、限 40 人）",
+     "2027-01-20": "吊椅 15:00 起停駛",
+     "2027-01-21": "吊椅到 11:00 前停駛",
+     "2027-02-17": "吊椅 15:00 起停駛",
+     "2027-02-18": "吊椅到 11:00 前停駛",
+     "2027-03-03": "單軌車全天停駛"
+    },
+    "nearby": [
+     "智恩寺（文殊堂）",
+     "天橋立觀光船乘船處",
+     "天橋立（松樹砂洲）",
+     "傘松公園"
+    ]
+   },
+   "name": "Amanohashidate View Land (天橋立ビューランド)",
+   "short": "Amanohashidate View Land",
+   "area": "Amanohashidate, Monju",
+   "near": "About 5 min walk from Amanohashidate Station (Kyoto Tango Railway) to the chairlift and monorail",
+   "desc": "A hilltop viewing park on Mt. Monju; the official site says it's about 130 m above sea level. Bend over and look at Amanohashidate upside down from the matanozoki platform and it looks like a dragon flying up into the sky, a view called Hiryukan; the Hiryukan walkway in the park is free. No regular closing days.",
+   "floor": "Hilltop viewing park (outdoor viewpoints, matanozoki platform, Hiryukan walkway)",
+   "hours": "9:00–17:00",
+   "last": "Ticket sales end 30 min before closing (from Nov 16 to Feb 15, tickets are sold 9:00–16:30)",
+   "closed": "No regular closing days (temporary closures are announced on the official site); closed for construction Dec 15 to Dec 17, 2026; closed for maintenance Apr 13 to Apr 15 and Dec 14 to Dec 16, 2027; opening may be delayed when it snows",
+   "price_detail": "Admission including the chairlift or monorail return: adults (junior high and older) ¥1,000, elementary students ¥500; each adult can bring one preschool child free. Cash or credit card",
+   "book": "The official site doesn't mention booking (the monorail holds 40 people, first come, first served)",
+   "station": "About 5 min walk from Amanohashidate Station to the base station of the chairlift and monorail; ride up (chairlift 6 min, monorail 7 min one way), then 1 to 2 min on foot to the viewpoints",
+   "notes": {
+    "2026-12-14": "View Land: the chairlift is out of service all day for maintenance, monorail only (every 20 min, up to 40 people)",
+    "2026-12-18": "View Land: the chairlift is out of service all day for maintenance, monorail only (every 20 min, up to 40 people)",
+    "2027-01-20": "View Land: the chairlift stops from 15:00",
+    "2027-01-21": "View Land: the chairlift doesn't run until 11:00",
+    "2027-02-17": "View Land: the chairlift stops from 15:00",
+    "2027-02-18": "View Land: the chairlift doesn't run until 11:00",
+    "2027-03-03": "View Land: the monorail is out of service all day"
+   },
+   "nearby": {
+    "智恩寺（文殊堂）": [
+     "Chion-ji (Monju-do)",
+     "The temple gate is about 5 min walk from View Land's base station"
+    ],
+    "天橋立觀光船乘船處": [
+     "Amanohashidate sightseeing boat pier",
+     "About 5 min walk from the base station; about 12 min across to the Fuchu side"
+    ],
+    "天橋立（松樹砂洲）": [
+     "Amanohashidate (the pine-covered sandbar)",
+     "3.6 km long: about 50 min on foot or 20 min by bike one way; you enter by the swing bridge"
+    ],
+    "傘松公園": [
+     "Kasamatsu Park",
+     "The official site points to it as the viewpoint across the water (go there on View Land's closing days)"
+    ]
+   }
+  },
+  "kasamatsu": {
+   "_of": "6596f4a3",
+   "_zh": {
+    "name": "天橋立 傘松公園（昇龍觀）",
+    "short": "傘松公園",
+    "area": "天橋立 府中",
+    "near": "天橋立站搭觀光船約 12 分到一の宮，再走約 5 分到纜車府中站",
+    "desc": "天橋立北側府中地區海拔 130 公尺的公園，從這裡看天橋立像往上升的龍，叫「昇龍觀」；官網寫是「股のぞき」的發源地。展望區前端的 Sky Deck 有一段透明地板。",
+    "floor": "山上公園（Sky Deck、Sky Terrace、股のぞき台）",
+    "hours": "9:00～17:30（纜車末班）",
+    "last": "官網只寫纜車末班時間：3～10 月 18:00、11 月與 2 月 17:30、12～1 月 17:00",
+    "closed": "沒有定休日，天候不佳或檢修時會停；2026/12/18 停電工程全天休業（纜車、吊椅、登山巴士、AmaTerrace 都停）。吊椅 12/1～1/5 10:00～16:00，1/6～2 月底只開週六日與假日",
+    "price_detail": "纜車與吊椅共用票：大人來回 800 円、單程 400 円；小孩來回 400 円、單程 200 円（上山搭纜車、下山搭吊椅也可以）。府中站可刷卡與交通 IC 卡，山上傘松站只收現金",
+    "book": "官網只有團體預約表單，個人沒寫要預約",
+    "station": "官網建議從天橋立站搭天橋立觀光船約 12 分到對岸一の宮站，走約 5 分到纜車府中站；搭纜車（約 4 分）或吊椅（約 6～8 分）上山",
+    "nearby": [
+     "元伊勢 籠神社",
+     "眞名井神社（籠神社奧宮）",
+     "成相寺"
+    ]
+   },
+   "name": "Amanohashidate Kasamatsu Park (傘松公園)",
+   "short": "Kasamatsu Park",
+   "area": "Amanohashidate, Fuchu",
+   "near": "About 12 min by sightseeing boat from Amanohashidate Station to Ichinomiya, then about 5 min walk to the cable car's Fuchu Station",
+   "desc": "A park 130 m up in the Fuchu area on the north side of Amanohashidate; from here the sandbar looks like a rising dragon, a view called Shoryukan. The official site says it's where matanozoki (looking upside down between your legs) began. The Sky Deck at the front of the viewing area has a stretch of see-through floor.",
+   "floor": "Hilltop park (Sky Deck, Sky Terrace, matanozoki platform)",
+   "hours": "9:00–17:30 (last cable car)",
+   "last": "The official site only gives the last cable car: 18:00 from March to October, 17:30 in November and February, 17:00 in December and January",
+   "closed": "No regular closing days; services stop in bad weather or for maintenance; closed all day on Dec 18, 2026 for electrical work (the cable car, chairlift, mountain bus and AmaTerrace all stop). The chairlift runs 10:00–16:00 from Dec 1 to Jan 5, and only on weekends and holidays from Jan 6 to the end of February",
+   "price_detail": "Shared cable car and chairlift ticket: adults ¥800 return, ¥400 one way; children ¥400 return, ¥200 one way (you can go up by cable car and down by chairlift). Cards and transport IC cards are accepted at Fuchu Station; Kasamatsu Station at the top is cash only",
+   "book": "The official site only has a booking form for groups; nothing about booking for individuals",
+   "station": "The official site suggests taking the Amanohashidate sightseeing boat from Amanohashidate Station, about 12 min to Ichinomiya on the other side, then walking about 5 min to the cable car's Fuchu Station; go up by cable car (about 4 min) or chairlift (about 6 to 8 min)",
+   "nearby": {
+    "元伊勢 籠神社": [
+     "Moto-Ise Kono Shrine",
+     "About 1 min walk from Ichinomiya pier"
+    ],
+    "眞名井神社（籠神社奧宮）": [
+     "Manai Shrine (inner shrine of Kono Shrine)",
+     "The official model route: 10 min on foot from Kono Shrine to Manai Shrine, then 11 min to the cable car's Fuchu Station"
+    ],
+    "成相寺": [
+     "Nariai-ji",
+     "About 7 min by mountain bus from Kasamatsu Station; about 30 to 40 min on foot (about 2 km uphill)"
+    ]
+   }
+  },
+  "goro": {
+   "_of": "9efaec46",
+   "_zh": {
+    "name": "五老 Sky Tower（五老スカイタワー）",
+    "short": "五老 Sky Tower",
+    "area": "舞鶴",
+    "near": "JR 西舞鶴站、東舞鶴站搭計程車約 15 分",
+    "desc": "舞鶴五老ヶ岳山頂公園裡的塔，展望室海拔 325 公尺，可以 360 度看舞鶴灣的谷灣海岸和市區，官網寫看得到海上自衛隊護衛艦；10～2 月是雲海景點。",
+    "floor": "展望室（地上 28.2 公尺、海拔 325.2 公尺）",
+    "hours": "9:00～19:00",
+    "last": "閉館前 30 分",
+    "closed": "全年無休；12～3 月提早到 17:00 關",
+    "price_detail": "大人（高中以上）300 円、國中小學生 150 円；沒有團體折扣",
+    "book": "官網沒寫要預約",
+    "station": "JR 西舞鶴站、東舞鶴站搭計程車約 15 分；搭京都交通巴士約 10 分到「五老ヶ岳公園口」再走約 60 分",
+    "notes": {
+     "2027-01-01": "官網寫元旦清晨臨時營業看日出（日出約 7:05），幾點開官網沒寫"
+    },
+    "nearby": [
+     "共樂公園"
+    ]
+   },
+   "name": "Goro Sky Tower (五老スカイタワー)",
+   "short": "Goro Sky Tower",
+   "area": "Maizuru",
+   "near": "About 15 min by taxi from JR Nishi-Maizuru or Higashi-Maizuru Station",
+   "desc": "A tower in the summit park of Mt. Goro in Maizuru. The observation room is 325 m above sea level, with a 360-degree view of the ria coast of Maizuru Bay and the city; the official site says you can see Maritime Self-Defense Force destroyers. From October to February it's a spot for seas of clouds.",
+   "floor": "Observation room (28.2 m above the ground, 325.2 m above sea level)",
+   "hours": "9:00–19:00",
+   "last": "30 minutes before closing",
+   "closed": "Open all year; closes early, at 17:00, from December to March",
+   "price_detail": "Adults (high school and older) ¥300, elementary and junior high students ¥150; no group discount",
+   "book": "The official site doesn't mention booking",
+   "station": "About 15 min by taxi from JR Nishi-Maizuru or Higashi-Maizuru Station; or about 10 min by Kyoto Kotsu bus to Gorogatake Koen-guchi, then about 60 min on foot",
+   "notes": {
+    "2027-01-01": "Goro Sky Tower: the official site says it opens specially early on New Year's morning for the sunrise (sunrise about 7:05), but doesn't say what time it opens"
+   },
+   "nearby": {
+    "共樂公園": [
+     "Kyoraku Park",
+     "Walk down the mountain trail from Matsu no Hiroba in the park (500 m from the summit plaza)"
+    ]
+   }
+  },
+  "monkeypark": {
+   "_of": "84f6d5c0",
+   "_zh": {
+    "name": "嵐山 Monkey Park Iwatayama（嵐山モンキーパークいわたやま）",
+    "short": "嵐山 Monkey Park",
+    "area": "嵐山",
+    "near": "阪急嵐山站走約 7 分到入口（入口到山頂再爬約 20 分）",
+    "desc": "約 120 隻野生日本獼猴的山，官網寫標高 160 公尺的休息處可以一望京都市區，天氣好看得到京都塔。",
+    "floor": "山頂休息處（標高 160 公尺）",
+    "hours": "9:00～16:00（山頂到 16:30）",
+    "last": "官網沒寫最後入園；買票後 15 分內要入園",
+    "closed": "不定休；1/1 休園；大雨、大雪、颱風等天候很差時關園，猴子回山上時也會提早關",
+    "price_detail": "大人（16 歲以上）800 円、小孩（4～15 歲）400 円，3 歲以下免費；只收現金",
+    "book": "官網沒寫要預約",
+    "station": "阪急嵐山站走約 7 分、嵐電嵐山站走約 10 分、JR 嵯峨嵐山站走約 15 分、市巴士／京都巴士「嵐山公園」走 5 分；渡月橋南側沿河往上游約 20 公尺，入口在檪谷宗像神社境內左手邊，進去後爬山約 20 分（先有 120 階樓梯）",
+    "nearby": [
+     "渡月橋",
+     "檪谷宗像神社"
+    ]
+   },
+   "name": "Arashiyama Monkey Park Iwatayama (嵐山モンキーパークいわたやま)",
+   "short": "Arashiyama Monkey Park",
+   "area": "Arashiyama",
+   "near": "About 7 min walk from Hankyu Arashiyama Station to the entrance (then about a 20 min climb to the top)",
+   "desc": "A hill home to about 120 wild Japanese macaques. The official site says the rest area at 160 m looks over Kyoto, and on a clear day you can see Kyoto Tower.",
+   "floor": "Rest area at the summit (160 m above sea level)",
+   "hours": "9:00–16:00 (summit until 16:30)",
+   "last": "The official site doesn't give a last entry; you must enter within 15 min of buying a ticket",
+   "closed": "Irregular closing days; closed Jan 1; closed in very bad weather such as heavy rain, heavy snow or typhoons, and may close early when the monkeys go back up the mountain",
+   "price_detail": "Adults (16 and over) ¥800, children (4 to 15) ¥400, 3 and under free; cash only",
+   "book": "The official site doesn't mention booking",
+   "station": "About 7 min walk from Hankyu Arashiyama Station, 10 min from Randen Arashiyama Station, 15 min from JR Saga-Arashiyama Station, or 5 min from the Arashiyama Koen stop (city bus and Kyoto Bus). From the south end of Togetsukyo Bridge go about 20 m upstream along the river; the entrance is on the left inside the grounds of Ichitani Munakata Shrine, and from there it's about a 20 min climb (starting with 120 steps)",
+   "nearby": {
+    "渡月橋": [
+     "Togetsukyo Bridge",
+     "The entrance is at the south end of the bridge, about 20 m upstream along the river"
+    ],
+    "檪谷宗像神社": [
+     "Ichitani Munakata Shrine",
+     "The park entrance is inside the shrine grounds"
+    ]
+   }
+  },
+  "kameyama": {
+   "_of": "c64a2d44",
+   "_zh": {
+    "name": "嵐山公園 龜山地區 展望台",
+    "short": "嵐山公園 龜山地區",
+    "area": "嵐山",
+    "near": "京福、阪急嵐山站走 5 分（官網寫的是嵐山公園整體，沒寫到龜山地區展望台走幾分）",
+    "desc": "小倉山東南側的丘陵，園路沿線有廣場、休息處、展望台，官網寫西側是可以看保津峽的絕佳眺望地。",
+    "floor": "公園展望台（戶外）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "官網寫嵐山公園：JR 嵯峨嵐山站走 15 分、京福與阪急嵐山站走 5 分；沒寫龜山地區展望台的走法",
+    "cond": "京都府管理的風致公園，官網沒寫收費也沒寫開放時間",
+    "nearby": [
+     "渡月橋",
+     "天龍寺"
+    ]
+   },
+   "name": "Arashiyama Park, Kameyama area observation deck (嵐山公園 亀山地区)",
+   "short": "Arashiyama Park Kameyama",
+   "area": "Arashiyama",
+   "near": "5 min walk from Keifuku and Hankyu Arashiyama stations (the time given is for Arashiyama Park as a whole, not the Kameyama deck)",
+   "desc": "Hills on the southeast side of Mt. Ogura, with open spaces, rest areas and an observation deck along the paths; the official site says the west side is a great place to look over the Hozukyo Gorge.",
+   "floor": "Park observation deck (outdoors)",
+   "hours": "Hours not stated",
+   "closed": "Not stated",
+   "station": "The official site says Arashiyama Park is 15 min on foot from JR Saga-Arashiyama Station and 5 min from Keifuku and Hankyu Arashiyama stations; it doesn't say how to get to the Kameyama observation deck",
+   "cond": "A scenic park run by Kyoto Prefecture; the official site gives neither prices nor opening hours",
+   "nearby": {
+    "渡月橋": [
+     "Togetsukyo Bridge",
+     ""
+    ],
+    "天龍寺": [
+     "Tenryu-ji",
+     ""
+    ]
+   }
+  },
+  "inari_kojin": {
+   "_of": "5f283645",
+   "_zh": {
+    "name": "伏見稻荷大社 稻荷山 荒神峰（田中社神蹟）",
+    "short": "伏見稻荷 荒神峰",
+    "area": "伏見",
+    "near": "JR 稻荷站下車就到伏見稻荷大社（官網沒寫走到荒神峰幾分）",
+    "desc": "稻荷山的神蹟之一，官網寫繞到神蹟後方視野就打開，可以清楚看到在四ツ辻看不到的京都市中心以北。",
+    "floor": "山中神蹟後方（戶外）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫；12/30～1/6 境內停車場關閉",
+    "station": "JR 奈良線稻荷站下車就到、京阪伏見稻荷站往東走 5 分、市巴士南 5 系統「稲荷大社前」往東走 7 分到大社；從大社上稻荷山到荒神峰的時間官網沒寫",
+    "cond": "稻荷山整座是神社境內，官網沒寫參拜時間與費用"
+   },
+   "name": "Kojin-mine on Mt. Inari, Fushimi Inari Taisha (稲荷山 荒神峰)",
+   "short": "Fushimi Inari Kojin-mine",
+   "area": "Fushimi",
+   "near": "Fushimi Inari Taisha is right by JR Inari Station (no walking time to Kojin-mine given)",
+   "desc": "One of the sacred sites on Mt. Inari (the Tanaka-sha sacred site). The official site says that if you go round behind it the view opens up, and you can clearly see the part of Kyoto north of the center that you can't see from Yotsutsuji.",
+   "floor": "Behind the sacred site on the mountain (outdoors)",
+   "hours": "Hours not stated",
+   "closed": "Not stated; the shrine car parks are closed Dec 30 to Jan 6",
+   "station": "Right by Inari Station on the JR Nara Line; 5 min walk east from Keihan Fushimi-Inari Station; 7 min walk east from the Inari Taisha-mae stop (city bus Minami 5). The official site doesn't say how long it takes from the shrine up Mt. Inari to Kojin-mine",
+   "cond": "The whole of Mt. Inari is shrine grounds; the official site gives neither visiting hours nor fees"
+  },
+  "daikichi": {
+   "_of": "967c9e09",
+   "_zh": {
+    "name": "宇治 大吉山（佛德山）展望台",
+    "short": "大吉山展望台",
+    "area": "宇治",
+    "near": "京阪宇治站走 10 分到大吉山一帶，登山口到展望台再爬約 20 分",
+    "desc": "宇治市觀光協會寫是可以一望宇治街景的絕景點，緩坡登上去；宇治市散步路線把它和宇治上神社、興聖寺排在同一條路線。",
+    "floor": "山上展望台（戶外）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "京阪宇治線宇治站走 10 分（府觀光聯盟寫的是到大吉山一帶）；登山口在源氏物語博物館南側入口沿さわらびの道往南一點，登山口到展望台約 20 分",
+    "cond": "山上步道的展望台，官網沒寫收費與開放時間；宇治市散步地圖提醒下山段有陡坡",
+    "nearby": [
+     "宇治上神社",
+     "宇治市源氏物語博物館",
+     "宇治神社",
+     "興聖寺"
+    ]
+   },
+   "name": "Mt. Daikichi (Mt. Buttoku) observation deck, Uji (大吉山展望台)",
+   "short": "Mt. Daikichi deck",
+   "area": "Uji",
+   "near": "10 min walk from Keihan Uji Station to the Mt. Daikichi area, then about 20 min up from the trailhead",
+   "desc": "The Uji City Tourism Association calls it a superb viewpoint over the town of Uji, reached by a gentle climb; Uji city's walking route puts it on the same route as Ujigami Shrine and Kosho-ji.",
+   "floor": "Observation deck on the mountain (outdoors)",
+   "hours": "Hours not stated",
+   "closed": "Not stated",
+   "station": "10 min walk from Uji Station on the Keihan Uji Line (the prefectural tourism federation's figure is to the Mt. Daikichi area); the trailhead is a little south of the south entrance of the Tale of Genji Museum, along the Sawarabi-no-michi path, and from there it's about 20 min to the deck",
+   "cond": "An observation deck on a mountain trail; the official site gives neither prices nor opening hours. Uji city's walking map warns of steep sections on the way down",
+   "nearby": {
+    "宇治上神社": [
+     "Ujigami Shrine",
+     "0.2 km in a straight line"
+    ],
+    "宇治市源氏物語博物館": [
+     "Uji City Tale of Genji Museum",
+     "0.2 km in a straight line; the trailhead is a little south of the museum's south entrance, along the Sawarabi-no-michi path"
+    ],
+    "宇治神社": [
+     "Uji Shrine",
+     "0.3 km in a straight line"
+    ],
+    "興聖寺": [
+     "Kosho-ji",
+     "Uji city walking route A: Mt. Daikichi deck to Kosho-ji (no time given)"
+    ]
+   }
+  },
+  "tennozan": {
+   "_of": "df112259",
+   "_zh": {
+    "name": "天王山 青木葉谷展望廣場・旗立松展望台",
+    "short": "天王山展望台",
+    "area": "大山崎",
+    "near": "JR 山崎站、阪急大山崎站走約 35 分（登山步道途中）",
+    "desc": "天王山登山道 6 合目的青木葉谷展望廣場晴天看得到大阪平野，遠到阿倍野 HARUKAS；7 合目的旗立松展望台看得到山崎合戰古戰場和桂川、宇治川、木津川匯成淀川的三川合流，也看得到京都市區。",
+    "floor": "登山步道 6 合目、7 合目的展望廣場（戶外）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網寫青木葉谷沒有定休日；旗立松沒寫",
+    "station": "阪急大山崎站走 2 分到 JR 山崎站，JR 山崎站走 15 分到寶積寺，寶積寺再走 15 分到旗立松展望台（大山崎町官網）；府觀光聯盟寫兩處展望處都是 JR 山崎站或阪急大山崎站走約 35 分",
+    "cond": "登山步道上的展望處；府觀光聯盟寫青木葉谷展望廣場免費、沒有定休日，旗立松沒寫收費；步道途中沒有廁所",
+    "nearby": [
+     "寶積寺",
+     "十七烈士之墓",
+     "酒解神社",
+     "天王山山頂（山崎城跡）"
+    ]
+   },
+   "name": "Mt. Tenno: Aokibadani viewing plaza and Hatatate-matsu observation deck (天王山 青木葉谷展望広場, 旗立松展望台)",
+   "short": "Mt. Tenno decks",
+   "area": "Oyamazaki",
+   "near": "About 35 min walk from JR Yamazaki or Hankyu Oyamazaki Station (partway up the trail)",
+   "desc": "On a clear day, the Aokibadani viewing plaza at the 6th station of the Mt. Tenno trail looks over the Osaka Plain as far as Abeno Harukas. The Hatatate-matsu deck at the 7th station looks over the old battlefield of the Battle of Yamazaki and the place where the Katsura, Uji and Kizu rivers meet to form the Yodo, and you can also see central Kyoto.",
+   "floor": "Viewing areas at the 6th and 7th stations of the trail (outdoors)",
+   "hours": "Hours not stated",
+   "closed": "The official site says Aokibadani has no closing days; nothing on Hatatate-matsu",
+   "station": "From Hankyu Oyamazaki Station it's 2 min on foot to JR Yamazaki Station, 15 min from there to Hoshaku-ji and 15 min more to the Hatatate-matsu deck (per the Oyamazaki town site); the prefectural tourism federation says both viewpoints are about 35 min on foot from JR Yamazaki or Hankyu Oyamazaki Station",
+   "cond": "Viewpoints on a hiking trail; the prefectural tourism federation says the Aokibadani plaza is free with no closing days, and gives no price for Hatatate-matsu; there are no toilets along the trail",
+   "nearby": {
+    "寶積寺": [
+     "Hoshaku-ji",
+     "About 15 min from Hoshaku-ji to the Hatatate-matsu deck"
+    ],
+    "十七烈士之墓": [
+     "Graves of the Seventeen Patriots",
+     "About 5 min up from the Hatatate-matsu deck"
+    ],
+    "酒解神社": [
+     "Sakatoke Shrine",
+     "About 5 min on from the Graves of the Seventeen Patriots"
+    ],
+    "天王山山頂（山崎城跡）": [
+     "Mt. Tenno summit (Yamazaki Castle ruins)",
+     "About 15 min on from Sakatoke Shrine"
+    ]
+   }
+  },
+  "kannabi": {
+   "_of": "eb0edb96",
+   "_zh": {
+    "name": "甘南備山 山頂展望台",
+    "short": "甘南備山",
+    "area": "京田邊",
+    "near": "近鐵新田邊站或 JR 京田邊站走 30 分到山腳，再爬 30 分到山頂",
+    "desc": "山城地方的地標，官網寫從山頂展望台南看同志社大學、西看八幡市區、北看到京都市中心。官網另寫令和 8 年 4 月雄山三角點附近會完成隈研吾設計的「らせんのビューテラス」，官網還沒寫是否已經完成。",
+    "floor": "山頂展望台（戶外）",
+    "hours": "官網沒寫開放時間",
+    "closed": "官網沒寫",
+    "station": "近鐵京都線新田邊站或 JR 學研都市線京田邊站下車，走 30 分到山腳、山腳到山頂再走 30 分；官網要人搭大眾運輸、走路入山",
+    "cond": "山頂步道的展望台，官網沒寫收費與開放時間",
+    "nearby": [
+     "WOOD DESIGN PARK 京都－彩－",
+     "酬恩庵一休寺"
+    ]
+   },
+   "name": "Mt. Kannabi summit observation deck (甘南備山)",
+   "short": "Mt. Kannabi",
+   "area": "Kyotanabe",
+   "near": "30 min walk from Kintetsu Shin-Tanabe or JR Kyotanabe Station to the foot, then a 30 min climb to the summit",
+   "desc": "A landmark of the Yamashiro area. The official site says that from the summit deck you see Doshisha University to the south, Yawata city to the west and as far as central Kyoto to the north. It also says a 'spiral view terrace' designed by Kengo Kuma was due to be finished near the summit triangulation point in April 2026, but it doesn't yet say whether it has been.",
+   "floor": "Summit observation deck (outdoors)",
+   "hours": "Hours not stated",
+   "closed": "Not stated",
+   "station": "From Shin-Tanabe Station (Kintetsu Kyoto Line) or Kyotanabe Station (JR Gakkentoshi Line), 30 min on foot to the foot of the mountain and another 30 min to the summit; the official site asks visitors to come by public transport and walk in",
+   "cond": "An observation deck on a summit trail; the official site gives neither prices nor opening hours",
+   "nearby": {
+    "WOOD DESIGN PARK 京都－彩－": [
+     "WOOD DESIGN PARK Kyoto Sai",
+     "1.5 km in a straight line"
+    ],
+    "酬恩庵一休寺": [
+     "Shuon-an Ikkyu-ji",
+     "1.7 km in a straight line"
+    ]
+   }
+  },
+  "higashiyamapark": {
+   "_of": "34ba60a1",
+   "_zh": {
+    "name": "東山山頂公園展望台（將軍塚旁）",
+    "short": "東山山頂公園展望台",
+    "area": "東山",
+    "near": "京阪巴士「将軍塚青龍殿」站走約 2 分",
+    "desc": "可以一覽京都市區的展望台，登錄日本夜景遺產。",
+    "hours": "全天開放",
+    "closed": "全天開放的寫法出自京都市 2022 年的資料，現行的公園專頁沒找到",
+    "station": "京阪巴士「将軍塚青龍殿」站走約 2 分",
+    "cond": "免費入園，和將軍塚青龍殿的收費區域分開"
+   },
+   "name": "Higashiyama Summit Park observation deck (東山山頂公園), next to Shogunzuka",
+   "short": "Higashiyama Summit Park deck",
+   "area": "Higashiyama",
+   "near": "About 2 min walk from the Shogunzuka Seiryuden stop (Keihan Bus)",
+   "desc": "An observation deck looking over all of Kyoto, listed as a Japan Night View Heritage site.",
+   "hours": "Open all day",
+   "closed": "The 'open all day' information comes from a 2022 Kyoto city document; no current page for the park could be found",
+   "station": "About 2 min walk from the Shogunzuka Seiryuden stop (将軍塚青龍殿) on the Keihan Bus",
+   "cond": "Free entry; separate from the paid area of Shogunzuka Seiryuden"
+  }
+ },
+ "pages": {}
+}

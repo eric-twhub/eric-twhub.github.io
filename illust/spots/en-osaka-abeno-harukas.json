@@ -1,0 +1,53 @@
+{
+ "page": "/en/osaka/abeno-harukas/",
+ "dir": "osaka-abeno-harukas",
+ "_說明": "英文版阿倍野展望台頁的插圖牆，圖與中文版共用（illust/sp/osaka-abeno-harukas/），說明文字是 osaka-abeno-harukas.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "What's at the top",
+   "intro": "The observatory is on the 58th to 60th floors: you go up to the glass corridor on the 60th floor first, the 59th floor is the shop, and the 58th floor has the open-air Sky Garden and a cafe-restaurant.",
+   "gallery": [
+    [
+     "corridor",
+     "The 60th floor is a full ring of floor-to-ceiling glass, looking out over the Osaka plain from about 300 metres up"
+    ],
+    [
+     "view",
+     "The official site says that on a clear day you can see Kyoto, Mount Rokko, the Akashi Kaikyo Bridge, Awaji Island and Kansai Airport"
+    ],
+    [
+     "garden",
+     "The 58th-floor Sky Garden is an open-air plaza open to the top of the building, with wooden decking and plants, where you can feel the wind"
+    ],
+    [
+     "kotatsu",
+     "A limited-time winter event: sit around a kotatsu (heated table) in the 58th-floor Sky Garden for oden or hot pot, booked and paid separately"
+    ],
+    [
+     "edge",
+     "EDGE THE HARUKAS: walk a walkway about 60 cm wide at the very top of the building, clipped to a safety line, for an extra charge"
+    ],
+    [
+     "heliport",
+     "Heliport tour: sign up on the day at the 60th-floor service counter after entering, then visit the heliport on the roof for about 10 minutes"
+    ]
+   ]
+  },
+  {
+   "end_of": "Opening hours and getting up there",
+   "remind": [
+    [
+     "r-shuttle",
+     "The shuttle elevator is on B1 or the 2nd floor",
+     "The observatory entrance is on the 16th floor, but the shuttle elevator that goes straight there leaves from basement level 1 or the 2nd floor of the building. Coming from the station, look for the elevators on those two floors."
+    ],
+    [
+     "r-shop",
+     "Observatory-only goods are sold only on the 59th floor",
+     "There's a shop on the 16th floor too, but goods sold only at the observatory are in the 59th-floor shop, and a regular ticket doesn't let you back in once you leave. If you want a souvenir, buy it while you're up there."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "_說明": "shikotsu-icefest.json 的英文對照（/en/japan-shikotsu-ice-festival/，en_pages/winter-spots.py 用）。對應方式同 tomamu-icevillage-en.json；交通「開車」用 label 當標題；「新千歲機場、千歲（路線巴士）」中文頁也不顯示（沒有車資與時間），這裡不翻。bits 是結論句用的中文片段。_of 是翻譯當時 shikotsu-icefest.json（不含 _ 開頭與 checked）的雜湊。",
+  "_of": "a3a2cb81",
+  "season": "From Saturday, January 30 to Tuesday, February 23, 2027 (a public holiday), at Lake Shikotsu Onsen in Chitose.",
+  "hours": {
+    "2027 會期": {
+      "period": "2027 festival",
+      "note": "Lights on from 16:30. The organiser hasn't announced opening hours for 2027 yet; in 2026 it was open 10:00–20:00, lit 16:30–20:00."
+    }
+  },
+  "closed_days": "No closing days have been announced for the festival period; in 2026 it was open every day of the festival.",
+  "fees": {
+    "國中生以上，平日": {
+      "who": "Junior high school age and over, weekdays",
+      "price_text": "¥1,000"
+    },
+    "國中生以上，週六日與國定假日": {
+      "who": "Junior high school age and over, Saturdays, Sundays and public holidays",
+      "price_text": "¥3,000",
+      "note": "In 2026 it was ¥1,000 every day, weekday or weekend."
+    },
+    "小學生以下": {
+      "who": "Elementary school age and under",
+      "price_text": "Free"
+    }
+  },
+  "payment": "In 2026 you could pay in cash, by credit card or with PayPay; the organiser hasn't announced 2027 yet.",
+  "reservation": "You pay admission at the venue on the day; the organiser doesn't ask you to book.",
+  "highlights": {
+    "支笏湖ブルー": {
+      "name": "Shikotsu Blue ice sculptures",
+      "what": "Sprinklers spray the very clear water of Lake Shikotsu onto frames, where it slowly freezes into ice sculptures large and small; by day they show a natural blue called \"Shikotsu Blue\", and at night they're lit in colour.",
+      "hours": "Lit from 16:30",
+      "price": "Included in admission"
+    },
+    "支笏湖温泉": {
+      "name": "Lake Shikotsu Onsen",
+      "what": "The venue is right in the Lake Shikotsu Onsen hot spring area; the inns next to it let you bathe without staying, so you can warm up after seeing the ice."
+    }
+  },
+  "access": {
+    "新千歲機場": {
+      "from": "New Chitose Airport",
+      "steps": "About 40 minutes by taxi, roughly ¥7,000; larger chartered taxis are also available.",
+      "fare_note": "Taxi about ¥7,000 (the rough figure the organiser gave in 2026).",
+      "mins": "About 40 minutes"
+    },
+    "新千歲機場、千歲站（會期限定接駁巴士，2026 年資料）": {
+      "from": "New Chitose Airport and Chitose Station (festival shuttle bus, 2026 information)",
+      "steps": "In 2026 the \"Hyoto BLUE LINER\" ran only during the festival, back and forth between New Chitose Airport, JR Chitose Station and Lake Shikotsu Onsen (the festival); it had to be booked in advance, had 45 seats and no standing, and was run by Sapporo Kanko Bus. Whether it runs in 2027, and its times and fares, haven't been announced.",
+      "fare_note": "In 2026: ¥2,000 for junior high school age and over, ¥1,000 for elementary school children; 2027 not announced."
+    },
+    "札幌（北海道中央巴士定期觀光巴士，傍晚點燈場）": {
+      "from": "Sapporo (Hokkaido Chuo Bus sightseeing tour, evening light-up)",
+      "steps": "The \"Light-up Lake Shikotsu Ice Festival course\" runs every day from January 30 to February 23, 2027: it leaves Sapporo Station North Exit at 13:20, stops for breaks at Wattsu PA and Michi-no-Eki Salmon Park Chitose, spends 16:00–17:45 at the Ice Festival (lights on from 16:30), and drops off at Sapporo Factory at 19:35, the Sapporo Clock Tower at 19:40 and Sapporo Station North Exit at 19:51. It doesn't go via New Chitose Airport or Minami-Chitose.",
+      "fare_note": "Adults ¥5,500, children ¥2,800; Ice Festival admission is extra.",
+      "mins": "About 6 hr 31 min in all",
+      "last_back": "Leaves Lake Shikotsu at 17:45 (as part of the tour) and gets back to Sapporo Station North Exit at 19:51."
+    },
+    "札幌（北海道中央巴士定期觀光巴士，白天場）": {
+      "from": "Sapporo (Hokkaido Chuo Bus sightseeing tour, daytime)",
+      "steps": "The \"Lake Shikotsu Ice Festival and Northern Horse Park course\", January 30 to February 23, 2027: it leaves Sapporo Station North Exit at 8:40, spends 10:50–12:30 at the Ice Festival with lunch on your own, 13:30–15:00 at Northern Horse Park, lets you get off at New Chitose Airport at 15:20, and gets back to Sapporo Station North Exit at 16:56.",
+      "fare_note": "Adults ¥5,900, children ¥3,000, including Northern Horse Park admission; Ice Festival admission is extra.",
+      "mins": "About 8 hr 16 min in all (about 6 hr 30 min if you get off at New Chitose Airport)",
+      "last_back": "Leaves Lake Shikotsu at 12:30 (as part of the tour)."
+    },
+    "開車": {
+      "from": "car",
+      "label": "By car",
+      "steps": "Search for \"Shikotsuko Onsen\" (Lake Shikotsu Onsen) on your navigation. From Sapporo it's about 40 minutes by car to Lake Shikotsu Onsen in Shikotsu-Toya National Park.",
+      "mins": "About 40 minutes from Sapporo"
+    }
+  },
+  "passes": {},
+  "rules": {
+    "在會場拍婚紗照等有另外的規定，要先看主辦單位公告（2026 年資料）。": "Wedding photo shoots and the like at the venue have separate rules; check the organiser's notice first (2026 information)."
+  },
+  "winter_tips": {
+    "會場非常冷、地面非常滑，要穿保暖衣物、走路小心。": "It's very cold at the venue and the ground is very slippery; dress warmly and walk carefully.",
+    "會場內沒有休息室和商店；支笏湖溫泉的店家大多 17:00 左右就打烊，傍晚去最好先買好輕食。": "There's no rest area or shop inside the venue; most shops at Lake Shikotsu Onsen close around 17:00, so if you go in the evening, buy a snack beforehand.",
+    "塞車可能讓觀光巴士在會場的時間變短，甚至趕不上看冰濤祭。": "Traffic jams can cut the sightseeing bus's time at the venue short, or even mean it misses the festival."
+  },
+  "unverified": {
+    "2027 年的開放時間（2026 年是 10:00～20:00），主辦單位還沒公布；點燈 16:30 起。": "Opening hours for 2027 (in 2026 it was 10:00–20:00) haven't been announced by the organiser; lights on from 16:30.",
+    "2027 年入場費平日 1,000 日圓、週末假日 3,000 日圓，是北海道中央巴士觀光巴士頁面寫的金額，主辦單位的 2027 年公告還沒看到。": "The 2027 admission of ¥1,000 on weekdays and ¥3,000 on weekends and holidays is the figure on Hokkaido Chuo Bus's sightseeing bus page; no 2027 notice from the organiser has been seen yet.",
+    "2027 年是否行駛冰濤 BLUE LINER 接駁巴士、時刻、票價與預約方式，還沒公布。": "Whether the Hyoto BLUE LINER shuttle runs in 2027, and its times, fares and booking, haven't been announced.",
+    "新千歲機場、千歲往支笏湖的北海道中央巴士路線巴士，車資、班次、回程末班都還沒確認。": "Fares, frequency and the last bus back for Hokkaido Chuo Bus route buses from New Chitose Airport and Chitose to Lake Shikotsu haven't been checked yet.",
+    "2027 年的冰雕內容與活動（煙火、導覽團、Cosplay 等）還沒公布。": "The 2027 ice sculptures and events (fireworks, guided tours, cosplay and so on) haven't been announced.",
+    "英文名稱各官方網站寫法不一，這裡用北海道觀光機構英文版的寫法。": "Official sites spell the English name in different ways; this page uses the spelling on the Hokkaido Tourism Organization's English site."
+  },
+  "conflicts": {
+    "2027 年入場費": {
+      "what": "2027 admission",
+      "text": "In 2026 the organiser's site said a flat ¥1,000 for junior high school age and over; Hokkaido Chuo Bus's 2027 sightseeing bus page says ¥1,000 for adults on weekdays and ¥3,000 for adults on Saturdays, Sundays and public holidays. This season follows Hokkaido Chuo Bus's 2027 figures."
+    }
+  },
+  "upcoming": {
+    "千歲・支笏湖冰濤祭開幕": "The Chitose-Lake Shikotsu Ice Festival opens",
+    "千歲・支笏湖冰濤祭最後一天": "Last day of the Chitose-Lake Shikotsu Ice Festival"
+  },
+  "bits": {
+    "支笏湖溫泉的店家大多 17:00 左右就打烊，傍晚去最好先買好輕食。": "most shops at Lake Shikotsu Onsen close around 17:00, so if you go in the evening, buy a snack beforehand."
+  }
+}

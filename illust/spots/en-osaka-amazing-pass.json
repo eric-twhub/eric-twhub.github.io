@@ -1,0 +1,58 @@
+{
+ "page": "/en/osaka/amazing-pass/",
+ "dir": "osaka-amazing-pass",
+ "_說明": "英文版大阪周遊卡頁的插圖牆，圖與中文版共用（illust/sp/osaka-amazing-pass/），說明文字是 osaka-amazing-pass.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Prices",
+   "h2": "Where one pass takes you",
+   "intro": "Ride the subway and city buses as much as you like, and get into each of the 39 facilities on the official list once for free. Here are some popular ones.",
+   "gallery": [
+    [
+     "castle",
+     "Osaka Castle Main Tower is free, and so is the Toyotomi Ishigaki-kan the same day; closed Dec 28 to Jan 1"
+    ],
+    [
+     "sky",
+     "The Kuchu Teien Observatory at the Umeda Sky Building is free if you enter before 15:00, and 10% off with the pass after that"
+    ],
+    [
+     "tower",
+     "The Tsutenkaku observation deck is free; exchange the pass for a timed ticket at the window on the day. The tower's slide is free too, for 120 cm tall and over"
+    ],
+    [
+     "river",
+     "The Dotonbori river cruise is free; exchange the pass for a set departure on site on the day, and once a boat is full you can't board"
+    ],
+    [
+     "wheel",
+     "The Tempozan Giant Ferris Wheel next to Kaiyukan is free; Kaiyukan itself doesn't take the pass"
+    ],
+    [
+     "metro",
+     "Ride all Osaka Metro lines and Osaka City Buses, plus set sections of five private railways in the city; JR isn't included"
+    ]
+   ]
+  },
+  {
+   "end_of": "How to buy and use it",
+   "remind": [
+    [
+     "r-sunset",
+     "The Umeda Sky Building isn't free in the evening",
+     "The Umeda Sky Building observatory is free only if you enter before 15:00; for sunset or night views, the pass only gets you 10% off. To go free, go before 3 pm."
+    ],
+    [
+     "r-boat",
+     "Want an evening boat? Exchange your pass early",
+     "The Dotonbori river cruise has to be exchanged for a departure on site on the day, and evening departures go early. If you want one of those, stop by and exchange it in the daytime."
+    ],
+    [
+     "r-3am",
+     "Arriving late at night? Don't tap \"Start using\" yet",
+     "The pass day changes at 3:00. If you tap \"Start using\" between 0:00 and 2:59, it expires at 3:00 and you've wasted a day, so wait until morning."
+    ]
+   ]
+  }
+ ]
+}
