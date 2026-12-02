@@ -14,24 +14,24 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$5,577（7 天有紀錄），這張低 62%"
+   "12 月出發的票，每天最便宜的平均要 NT$5,593（8 天有紀錄），這張低 62%"
   ],
-  "med": 12646,
+  "med": 12647,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 2125,
    "hi": 6320,
-   "days": 10
+   "days": 11
   },
   "mbase": {
-   "avg": 5577,
-   "days": 7,
+   "avg": 5593,
+   "days": 8,
    "month": 12
   },
   "rank": 1,
-  "n": 26
+  "n": 28
  },
  {
   "slug": "2026-12-03-kaohsiung-okinawa",
@@ -82,7 +82,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,163（27 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,181（27 天有紀錄），這張低 59%"
   ],
   "med": 8940,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
@@ -94,7 +94,7 @@
    "days": 39
   },
   "mbase": {
-   "avg": 8163,
+   "avg": 8181,
    "days": 27,
    "month": 12
   },
@@ -117,7 +117,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12770,
+  "med": 12767,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
@@ -128,12 +128,12 @@
  },
  {
   "slug": "2026-12-03-taichung-nagoya",
-  "title": "台中飛名古屋 NT$5,713 來回含稅｜台灣虎航 12/07 出發",
+  "title": "台中飛名古屋 NT$4,988 來回含稅｜台灣虎航 12/07 出發",
   "o": "台中",
   "c": "名古屋",
   "_oiata": "RMQ",
   "_diata": "NGO",
-  "price": 5713,
+  "price": 4988,
   "air": "台灣虎航",
   "dep": "2026-12-07",
   "ret": "2026-12-09",
@@ -153,12 +153,12 @@
  },
  {
   "slug": "2026-12-03-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,776 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,576 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5776,
+  "price": 5576,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -167,7 +167,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12302,
+  "med": 12202,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -192,7 +192,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 13538,
+  "med": 13552,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-27&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "金澤",
   "cslug": "kanazawa",
@@ -331,13 +331,13 @@
  },
  {
   "slug": "2026-12-03-transfer-osaka-hiroshima",
-  "title": "飛大阪轉乘去廣島，比直飛省 NT$4,527",
+  "title": "飛大阪轉乘去廣島，比直飛省 NT$4,526",
   "o": "台灣",
   "c": "廣島",
   "via": "大阪",
-  "price": 10991,
+  "price": 10992,
   "air": "飛大阪再轉乘",
-  "fl_price": 6727,
+  "fl_price": 6728,
   "fl_rt": true,
   "fl_to": "大阪",
   "tr_twd": 2132,
@@ -347,10 +347,10 @@
   "stops": "山陽新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$4,527"
+   "比直飛省 NT$4,526"
   ],
   "med": 15518,
-  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=MM17983788001798391400000150TPEKIX17992197001799228700000210KIXTPE_23a55d0995adf3068c52e00529ddd9d8_16902&search_date=02122026&expected_price_uuid=01a2346d-b62f-8040-af5a-03aa6efab995&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4QeEqoP1M62zqPtkBA06w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6727&marker=775639",
+  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=MM17983788001798391400000150TPEKIX17992197001799228700000210KIXTPE_23a55d0995adf3068c52e00529ddd9d8_16902&search_date=02122026&expected_price_uuid=01a2346d-b62f-8040-af5a-03aa6efab995&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4QeEqoP1M62zqPtkBA06w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6728&marker=775639",
   "hotelcity": "廣島",
   "cslug": "hiroshima"
  },
