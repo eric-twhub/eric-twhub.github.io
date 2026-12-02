@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-kaohsiung-okinawa",
- "generated": "2026-12-02 11:37",
+ "generated": "2026-12-02 11:47",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "okinawa",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 3834,
+ "med": 4115,
  "n_rt": 10,
  "others": [
   {

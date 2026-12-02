@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$4,816（9 天有紀錄），這張低 46%"
+   "12 月出發的票，每天最便宜的平均要 NT$4,934（9 天有紀錄），這張低 48%"
   ],
   "med": 10683,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 12
   },
   "mbase": {
-   "avg": 4816,
+   "avg": 4934,
    "days": 9,
    "month": 12
   },
@@ -48,19 +48,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,192（30 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,209（30 天有紀錄），這張低 59%"
   ],
   "med": 8942,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4334,
+   "lo": 4379,
    "hi": 9367,
    "days": 42
   },
   "mbase": {
-   "avg": 8192,
+   "avg": 8209,
    "days": 30,
    "month": 12
   },
@@ -83,14 +83,14 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 3834,
+  "med": 4115,
   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-17&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 3379,
-   "hi": 5510,
-   "days": 6
+   "hi": 6029,
+   "days": 7
   },
   "mbase": null,
   "rank": 1,
@@ -98,22 +98,22 @@
  },
  {
   "slug": "2026-12-02-taipei-ishigaki",
-  "title": "台北飛石垣島 NT$3,596 來回含稅｜台灣虎航 01/02 出發",
+  "title": "台北飛石垣島 NT$3,634 來回含稅｜台灣虎航 01/12 出發",
   "o": "台北",
   "c": "石垣島",
   "_oiata": "TPE",
   "_diata": "ISG",
-  "price": 3596,
+  "price": 3634,
   "air": "台灣虎航",
-  "dep": "2027-01-02",
-  "ret": "2027-01-06",
+  "dep": "2027-01-12",
+  "ret": "2027-01-16",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000"
   ],
   "med": 12745,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-02&inbound=ISG-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
   "usual": null,
