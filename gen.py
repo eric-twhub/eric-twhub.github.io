@@ -2102,6 +2102,7 @@ def topnav(cur=''):
             + '<hr><b>上網與門號</b>'
             + link('/japan-esim/', '📱 日本 eSIM 比較')
             + link('/japan-esim-native-roaming/', '📱 原生還是漫遊')
+            + link('/japan-esim-chatgpt/', '🤖 eSIM 能不能用 ChatGPT')
             + link('/japan-sms-roaming/', '✉️ 台灣門號收簡訊')
             + link('/japan-povo-esim/', '📶 povo 旅客 eSIM')
             + link('/japan-roaming-vs-esim/', '📡 漫遊 vs eSIM 比價')
@@ -8063,6 +8064,8 @@ if EG:
         f'<s>落地之後還回得去市區嗎</s></a>'
       + f'<a class="ct" href="{U("/japan-flight-baggage/")}"><b>🧳 廉航行李費</b>'
         f'<s>加購時機差一倍</s></a>'
+      + f'<a class="ct" href="{U("/japan-esim-chatgpt/")}"><b>🤖 eSIM 能不能用 ChatGPT</b>'
+        f'<s>IP 在哪一國，各家 AI 開不開放</s></a>'
       + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b>'
         f'<s>不買漫遊方案，三家答案不一樣</s></a>'
       + f'<a class="ct" href="{U("/tokyo/")}"><b>東京機票</b><s>今天查到的價格</s></a></div>'
@@ -8071,6 +8074,170 @@ if EG:
         '各家 eSIM 實際採用哪種路由，仍請以供應商的正式回覆或你自己啟用後的實測為準。</p>'
       + foot())
     pages.append(('/japan-esim-native-roaming/', 0.7))
+
+# ---------- 日本 eSIM 能不能用 ChatGPT（IP 地區 × AI 開放地區）----------
+# 2026-12-03 起。AI 那半邊只收官方開放清單；eSIM 那半邊只收賣家在商品頁自己寫的
+# 「資源類型／IP 地址」或業者名稱。商品頁每月回查（esim-ai.json 的 checked）。
+if os.path.exists('esim-ai.json'):
+    EAI = json.load(open('esim-ai.json', encoding='utf-8'))
+else:
+    EAI = None
+
+if EAI:
+    _eai_sm = '<br><small style="color:var(--dim)">'
+    _eai_rg = EAI['regions']
+    _eai_ok = {1: ('win', '開放'), 0: ('lose', '沒列')}
+
+    def _eai_lk(u, t):
+        return (f'<a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">'
+                f'{html.escape(t)}</a>')
+
+    # AI × 地區
+    _eai_ai = ''.join(
+        f'<tr><td><b>{html.escape(a["name"])}</b>{_eai_sm}{html.escape(a["sub"])}</small></td>'
+        + ''.join(f'<td class="{_eai_ok[a[k]][0]}"><b>{_eai_ok[a[k]][1]}</b></td>' for k, _ in _eai_rg)
+        + f'<td><small>{_eai_lk(a["src"], a["src_name"])}</small></td></tr>' for a in EAI['ai'])
+    _eai_ai_tbl = ('<div class="tw"><table><thead><tr><th>服務</th>'
+                   + ''.join(f'<th>IP 在{n}</th>' for _, n in _eai_rg)
+                   + '<th>官方清單</th></tr></thead><tbody>' + _eai_ai + '</tbody></table></div>')
+    _eai_nolist = ''.join(
+        f'<li><b>{html.escape(x["name"])}</b>：{html.escape(x["says"])}'
+        + (f'{_eai_sm}{_eai_lk(x["src"], x["src_name"])}</small>' if x.get('src') else '') + '</li>'
+        for x in EAI['ai_nolist'])
+
+    # Trip.com：分潤參數取自 partners.json 的 hotel template（同一個 Trip.com 聯盟帳號）
+    _eai_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                if k in ('Allianceid', 'SID', 'trip_sub3')}
+
+    def _eai_trip(pid):
+        q = {'locale': 'zh-TW', 'curr': 'TWD'}
+        q.update(_eai_aff)
+        q['trip_sub1'] = 'esim-chatgpt_' + pid
+        return f'https://tw.trip.com/things-to-do/detail/{pid}/?' + urllib.parse.urlencode(q)
+
+    def _eai_read(r):
+        ip = r.get('ip')
+        if r.get('rule'):
+            return ('win', html.escape(EAI['trip_rules'][r['rule']]['read']))
+        if r.get('flag'):
+            return ('lose', '<b>' + html.escape(r['flag']) + '</b>')
+        if ip == '日本' or r.get('ip_inferred') == '日本':
+            return ('win', 'ChatGPT、Claude、Gemini 都在開放清單上')
+        if ip == '香港':
+            return ('lose', 'ChatGPT、Claude 不在開放清單上')
+        if ip == '香港/新加坡':
+            return ('', '分到新加坡可以，分到香港 ChatGPT、Claude 不行；商品頁沒寫怎麼分')
+        return ('', '看不出來，到了日本自己驗')
+
+    _eai_trip_rows = ''
+    for r in EAI['trip']:
+        c, t = _eai_read(r)
+        ipcell = html.escape(r['ip']) if r.get('ip') else (
+            f'<small>{html.escape(r["ip_text"])}</small>' if r.get('ip_text') else '<small>沒寫</small>')
+        _eai_trip_rows += (
+            f'<tr><td><a href="{html.escape(_eai_trip(r["id"]))}" target="_blank" '
+            f'rel="nofollow noopener sponsored">{html.escape(r["name"])}</a></td>'
+            f'<td>{html.escape(r["type"])}</td><td><b>{ipcell}</b></td>'
+            f'<td class="{c}">{t}</td></tr>')
+    _eai_n = {k: sum(1 for r in EAI['trip'] if f(r)) for k, f in {
+        'jp': lambda r: r.get('ip') == '日本' or r.get('ip_inferred') == '日本',
+        'hksg': lambda r: r.get('ip') == '香港/新加坡',
+        'hk': lambda r: r.get('ip') == '香港',
+        'none': lambda r: not r.get('ip') and not r.get('ip_inferred')}.items()}
+    _eai_rules = ''.join(
+        f'<blockquote class="q">{html.escape(v["quote"])}<cite>{html.escape(v["read"])}</cite></blockquote>'
+        for v in EAI['trip_rules'].values())
+
+    # KKday
+    _eai_kk_rows = ''
+    for r in EAI['kkday']:
+        lab, c, read = EAI['kkday_kind'][r['kind']]
+        _eai_kk_rows += (
+            f'<tr><td><a href="{html.escape(kkday("https://www.kkday.com/zh-tw/product/" + r["id"], "esim-chatgpt", r["id"]))}" '
+            f'target="_blank" rel="nofollow noopener sponsored">{html.escape(r["name"])}</a></td>'
+            f'<td>「{html.escape(r["quote"])}」</td>'
+            f'<td class="{c}"><b>{html.escape(lab)}</b>{_eai_sm}{html.escape(read)}</small></td></tr>')
+
+    _eai_oth = ''.join(
+        f'<h3>{html.escape(o["what"])}</h3><p class="lede">{html.escape(o["says"])}</p>'
+        f'<p class="lede"><b>{html.escape(o["read"])}</b></p>'
+        + (f'<p class="disc">出處：{_eai_lk(o["src"], "官方部落格")}</p>' if o.get('src') else '')
+        + (f'<p class="disc"><a href="{U(o["link"])}">{html.escape(o["link_text"])}</a></p>' if o.get('link') else '')
+        for o in EAI['others'])
+
+    _eai_ct = ''.join(
+        f'<h3>{html.escape(c["t"])}</h3><p class="lede">{html.escape(c["b"])}</p>'
+        + (f'<p class="disc">出處：{_eai_lk(c["src"], c["src_name"])}</p>' if c.get('src') else '')
+        + (f'<p class="disc"><a href="{U(c["link"])}">{html.escape(c["link_text"])}</a></p>' if c.get('link') else '')
+        for c in EAI['cautions'])
+    _eai_w1, _eai_w2 = EAI['trip_jp_ip_warn'], EAI['kkday_warn']
+    _eai_ct += ('<blockquote class="q">' + html.escape(_eai_w1['quote'])
+                + f'<cite>{_eai_lk(_eai_w1["src"], _eai_w1["where"])}</cite></blockquote>'
+                + '<blockquote class="q">' + html.escape(_eai_w2['quote'])
+                + f'<cite>{html.escape(_eai_w2["where"])}</cite></blockquote>')
+
+    _eai_chk = ''.join(f'<h3>{i}. {html.escape(s["what"])}</h3><p class="lede">{html.escape(s["how"])}</p>'
+                       for i, s in enumerate(EAI['check_steps'], 1))
+    _eai_un = ''.join(f'<li><b>{html.escape(u["what"])}</b>{_eai_sm}{html.escape(u["why"])}</small></li>'
+                      for u in EAI['unverified'])
+
+    eai_faq = [tuple(x) for x in EAI['faq']]
+    eai_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+        for q, a in eai_faq]}, ensure_ascii=False)
+
+    eai_title = '日本 eSIM 能用 ChatGPT 嗎？看 IP 在哪一國：Trip.com、KKday 商品頁寫法與各家 AI 開放地區對照'
+    eai_desc = ('日本 eSIM 能不能用 ChatGPT、Claude、Gemini，看的是 IP 落在哪一國。'
+                'IP 在香港時 ChatGPT、Claude 不在官方開放清單上，Gemini 網頁版反而有香港。'
+                f'整理 Trip.com {len(EAI["trip"])} 個日本 eSIM 的 IP 欄位、KKday 商品頁的寫法，以及出國用 AI 的注意事項。')
+
+    write('japan-esim-chatgpt/index.html',
+      head(eai_title, eai_desc, 'japan-esim-chatgpt/',
+           '<script type="application/ld+json">' + eai_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('eSIM 能不能用 ChatGPT', None)])
+      + '<h1>日本 eSIM 能不能用 ChatGPT？先看 IP 在哪一國</h1>'
+      + '<p class="lede">「可用 ChatGPT」是賣家寫在商品標題上的話。真正決定打不打得開的是兩件事：'
+        '你的 eSIM 連上之後 IP 落在哪一國，以及那個 AI 有沒有開放那一國。兩邊都有官方資料可以對。</p>'
+      + f'<div class="today"><div class="tday">各家 AI 的官方開放清單與 Trip.com、KKday 商品頁原文，'
+        f'查證於 {EAI["checked"]}</div>'
+        f'<div class="tans">IP 在日本、台灣、新加坡，ChatGPT、Claude、Gemini 都開放；<b>IP 在香港，ChatGPT、Claude 不在開放清單上</b></div>'
+        f'<div class="tsub">Gemini 網頁版的官方清單反而有香港、澳門，所以「香港 IP 不能用 AI」只對一部分服務成立。</div>'
+        f'<div class="tbuf">Trip.com 的日本 eSIM 商品頁有「IP 地址」欄位：{len(EAI["trip"])} 個裡 '
+        f'<b>{_eai_n["jp"]} 個寫日本</b>、{_eai_n["hksg"]} 個寫香港／新加坡、{_eai_n["hk"]} 個只寫香港、'
+        f'{_eai_n["none"]} 個沒寫。</div></div>'
+      + '<h2>各家 AI 官方開放哪些地區</h2>'
+      + '<p class="lede">下表只列旅遊 eSIM 常見的 IP 出口。「沒列」是官方清單上沒有這個地區。</p>'
+      + _eai_ai_tbl
+      + f'<p class="disc">{html.escape(EAI["ai_app_note"])}出處：{_eai_lk(EAI["ai_app_src"], "Gemini 行動應用程式說明")}</p>'
+      + '<h3>官方沒有逐國清單的</h3>'
+      + f'<ul class="lede">{_eai_nolist}</ul>'
+      + '<h2>Trip.com：商品頁直接寫了 IP 地址</h2>'
+      + f'<p class="lede">{html.escape(EAI["trip_src_note"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>商品</th><th>資源類型</th><th>IP 地址</th>'
+        '<th>對 ChatGPT、Claude 的意思</th></tr></thead><tbody>' + _eai_trip_rows + '</tbody></table></div>'
+      + '<p class="lede">寫「香港/新加坡」的商品裡，有兩個在商品詳情寫出了怎麼分：</p>' + _eai_rules
+      + '<h2>KKday：有些寫了 IP，有些只寫由哪家業者提供</h2>'
+      + '<p class="lede">KKday 的商品頁沒有固定的 IP 欄位，下表抄的是商品說明裡的原文。</p>'
+      + '<div class="tw"><table><thead><tr><th>商品</th><th>商品頁寫法</th><th>看得出什麼</th>'
+        '</tr></thead><tbody>' + _eai_kk_rows + '</tbody></table></div>'
+      + '<h2>不買 eSIM 的話</h2>' + _eai_oth
+      + '<h2>到了日本，三步自己驗</h2>' + _eai_chk
+      + f'<p class="disc"><a href="{U("/japan-esim-native-roaming/")}">原生和漫遊差在哪、IP 為什麼會跑到香港</a>，'
+        '另一頁有規格層面的說明。</p>'
+      + '<h2>注意事項</h2>' + _eai_ct
+      + '<h2>這頁查不到的部分</h2>'
+      + f'<ul class="lede">{_eai_un}</ul>'
+      + faq_visible(eai_faq)
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b><s>232 個方案的每日單價</s></a>'
+      + f'<a class="ct" href="{U("/japan-esim-native-roaming/")}"><b>📱 原生還是漫遊</b><s>會不會變成香港的網路</s></a>'
+      + f'<a class="ct" href="{U("/japan-roaming-vs-esim/")}"><b>📡 漫遊 vs eSIM 比價</b><s>三家電信和 eSIM 逐天算</s></a>'
+      + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b><s>不買漫遊方案，三家答案不一樣</s></a>'
+      + f'<a class="ct" href="{U("/japan-povo-esim/")}"><b>📶 povo 旅客 eSIM</b><s>日本電信商自己的門號</s></a></div>'
+      + f'<p class="disc">AI 開放地區以各服務官方清單為準，eSIM 的資源類型、IP 與業者名稱以商品頁當下寫的為準，'
+        f'本頁查證於 {EAI["checked"]}。賣家的說法不代表各家 AI 的保證，出發前請再看一次商品頁。</p>'
+      + foot())
+    pages.append(('/japan-esim-chatgpt/', 0.7))
 
 # ---------- 台灣門號在日本收簡訊 ----------
 # docomo 的 3G 在 2026-03-31 收掉之後，這題的答案跟去年不一樣了：
@@ -8394,6 +8561,8 @@ if PV:
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-roaming-vs-esim/")}"><b>📡 漫遊 vs eSIM 比價</b>'
         f'<s>三家電信和 eSIM 逐天算</s></a>'
+      + f'<a class="ct" href="{U("/japan-esim-chatgpt/")}"><b>🤖 eSIM 能不能用 ChatGPT</b>'
+        f'<s>IP 在哪一國，各家 AI 開不開放</s></a>'
       + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b>'
         f'<s>註冊 Japan SIM 也要收得到</s></a>'
       + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b>'
@@ -20586,6 +20755,8 @@ if RP and _ES.get('products') and PV:
         f'<s>232 個方案的每日單價</s></a>'
       + f'<a class="ct" href="{U("/japan-povo-esim/")}"><b>📶 povo 旅客 eSIM</b>'
         f'<s>三種買法價差很大</s></a>'
+      + f'<a class="ct" href="{U("/japan-esim-chatgpt/")}"><b>🤖 eSIM 能不能用 ChatGPT</b>'
+        f'<s>IP 在哪一國，各家 AI 開不開放</s></a>'
       + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b>'
         f'<s>不買漫遊方案，三家答案不一樣</s></a>'
       + f'<a class="ct" href="{U("/japan-esim-native-roaming/")}"><b>📱 原生還是漫遊</b>'
@@ -42356,6 +42527,8 @@ SEARCH_SYN = [
     ['全家', 'familymart', 'family mart', 'ファミリーマート', 'ファミマ'],
     ['kddi', 'au電信', 'au 電信'],
     ['日本網卡', '日本上網', '日本esim', '日本 esim'],
+    ['chatgpt', 'chat gpt', 'openai', 'ai工具', 'ai 工具', '人工智慧', 'claude', 'gemini', 'copilot'],
+    ['ip位址', 'ip 位址', 'ip地址', 'ip 地址', '香港ip', '香港 ip', '日本ip', '日本 ip', '鎖區', '地區限制'],
     ['簡訊', 'sms', '短信', 'ショートメッセージ'],
     ['驗證碼', 'otp', '認證碼', '簡訊驗證碼', '一次性密碼'],
     ['漫遊', '國際漫遊', '原號漫遊', 'roaming', 'ローミング', '漫遊方案', '漫遊比價'],
