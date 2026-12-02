@@ -82,6 +82,11 @@ if 'TF_D' in globals() and os.path.exists('refund-fees.json'):
      '大國藥妝': ('Daikoku Drug', 'e5fabbe1', None),
      '鶴羽藥妝': ('Tsuruha Drug', '27ec2781', None),
      'COSMOS 藥品': ('Cosmos Pharmacy', '73194050', None),
+     'SUGI 藥局': ('Sugi Pharmacy', 'c50e32bc', ('None', '', '¥1,000',
+                  'Refunds go through Global Blue: within 90 days from the day after purchase, register how you want to be refunded on the Global Blue website or app. '
+                  'From Dec 1 every store offers tax-free (except stores that only fill prescriptions). If you choose cash at the airport, the refund operator charges its own fee. '
+                  'The store notes the no-fee period and conditions may change or end without notice.',
+                  'Sugi Pharmacy official notice (in Chinese)')),
      '高島屋': ('Takashimaya', '7a33d445', ('23%', 'The consumption tax amount', 'About ¥770',
                                          'At refund, 23% of the consumption tax is deducted as a system fee, or 21% if the pre-tax total is ¥1,000,000 or more. '
                                          "That works out to 2.3% of the pre-tax purchase, the same as Daimaru's maximum. The Nihombashi and Kyoto store pages and the official "

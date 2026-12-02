@@ -3,9 +3,10 @@
 # _ECT_OF 是翻譯當時 concert.json（不含 checked、_說明）的雜湊：中文改了會在建置時印「英文版待更新」，
 # 對不上的那一項英文頁先不放。改完英文後把 _ECT_OF 換成建置印出的新雜湊。
 # 中文頁的「住在台灣的人」改寫成「不住在日本的人」；英文頁不放台灣相關的說法。
+# concert.json 的 pay（台新 Richart 卡切哪個方案）是台灣發卡的內容，2026-12-02 使用者決定英文頁不放；雜湊已含 pay，改 pay 也會提醒，看過不用翻就只換雜湊。
 if os.path.exists('concert.json'):
     _ECT = json.load(open('concert.json', encoding='utf-8'))
-    _ECT_OF = 'defc44ff'
+    _ECT_OF = '2e007b76'
     _ect_h = hashlib.sha1(json.dumps({k: v for k, v in _ECT.items() if k not in ('checked', '_說明')}, ensure_ascii=False,
                                      sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _ect_h != _ECT_OF:
