@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-02",
- "_說明": "機場到市區交通資料（成田、羽田、關西）。所有數字取自營運業者自己的官網或業者自己架設的時刻表／檢索頁（keisei.ekitan.com、train-cloud.navitime.biz/tokyo-monorail、kensaku.nankai.co.jp、jr-odekake.net 的 MyDia），src 是該數字的出處。fare 為大人單程一般車票（含特急券時為合計），fare_ic 為 IC 價，沒有另列就是 null。mins 是字串，mins_kind 說明是「最短」「約」「時刻表計算」或「路線檢索」與查詢日。查不到的事放 unverified，不推測；null 代表沒查到，不代表沒有。日文站名放 *_ja 欄位。 2026-12-02 整理進網站時，羽田京急轉 JR 的時間改用含換車的路線檢索（原官方估計放在 mins_official）。",
+ "_說明": "機場到市區交通資料（成田、羽田、關西、新千歲、中部、福岡、那霸）。所有數字取自營運業者自己的官網或業者自己架設的時刻表／檢索頁（keisei.ekitan.com、train-cloud.navitime.biz/tokyo-monorail、kensaku.nankai.co.jp、jr-odekake.net 的 MyDia），src 是該數字的出處。fare 為大人單程一般車票（含特急券時為合計），fare_ic 為 IC 價，沒有另列就是 null。mins 是字串，mins_kind 說明是「最短」「約」「時刻表計算」或「路線檢索」與查詢日。查不到的事放 unverified，不推測；null 代表沒查到，不代表沒有。日文站名放 *_ja 欄位。 2026-12-02 整理進網站時，羽田京急轉 JR 的時間改用含換車的路線檢索（原官方估計放在 mins_official）。",
  "airports": [
   {
    "code": "NRT",
@@ -1626,6 +1626,1292 @@
      "src": "https://www.kate.co.jp/info/detail/441"
     }
    ]
+  },
+  {
+   "code": "CTS",
+   "name": "新千歲機場",
+   "name_en": "New Chitose Airport",
+   "terminal_note": "JR 新千歲機場站在航廈地下 1 樓，國內線航廈的出發口、到達口直通剪票口，不用走到戶外。國際線航廈要經連絡設施（有電動步道）走到國內線航廈，再下到地下 1 樓。機場巴士與計程車的乘車處，國內線、國際線航廈都在 1 樓；往札幌市區的巴士在國際線 84 號乘車處上車。",
+   "terminal_note_src": "https://www.hokkaido-airports.com/ja/new-chitose/access/jr/",
+   "ticket_counters": [
+    {
+     "name": "JR Information Desk（新千歲機場站，可換購、購買外國旅客周遊券）",
+     "place": "JR 新千歲機場站，8:30～19:00；旁邊的護照讀取售票機 7:00～22:00",
+     "src": "https://www.jrhokkaido.co.jp/global/pdf/e-railpass-station.pdf"
+    },
+    {
+     "name": "國內線巴士櫃台",
+     "place": "國內線航廈 1 樓（各方向巴士時刻、乘車處）",
+     "src": "https://www.hokkaido-airports.com/ja/new-chitose/access/"
+    },
+    {
+     "name": "國際線交通案內櫃台",
+     "place": "國際線航廈 1 樓",
+     "src": "https://www.hokkaido-airports.com/ja/new-chitose/access/"
+    },
+    {
+     "name": "中央巴士 新千歲機場櫃台（來回票、回數票）",
+     "place": "新千歲機場（可刷信用卡買來回票、回數票）",
+     "src": "https://www.chuo-bus.co.jp/airport/ticket/"
+    }
+   ],
+   "stations": [
+    {
+     "key": "cts",
+     "name": "新千歲機場站",
+     "name_ja": "新千歳空港駅",
+     "en": "New Chitose Airport Station",
+     "src": "https://www.jrhokkaido.co.jp/airport/"
+    }
+   ],
+   "options": [
+    {
+     "key": "airport_rapid",
+     "name": "JR 快速エアポート（特別快速、快速、區間快速）",
+     "en": "JR Rapid Airport",
+     "kind": "train",
+     "seat": "自由席；4 號車「uシート」為指定席（43 席）",
+     "ic_ok": "yes",
+     "ic_note": "Kitaca、Suica、ICOCA 等交通 IC 卡可直接進站坐自由席（小樽到新千歲機場之間可用）。坐 uシート 另買指定席券，えきねっと 的チケットレス座席指定券搭配 IC 卡進站即可。往余市、俱知安、二世古方向 IC 卡不能用。",
+     "freq": "照官方時刻表數：新千歲機場站往札幌方向エアポート每天 83 班（6:38～23:21），9～16 點每小時 6 班（特別快速 1、快速 3、區間快速 2）；其中 25 班直通小樽（8:30～22:05）",
+     "freq_src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=9650",
+     "luggage": "隨身行李每人 2 件，每件三邊合計 250 公分以內、長 2 公尺以內、30 公斤以內；uシート 有大型行李放置處。",
+     "buy": "有 IC 卡直接進站；售票機（只收現金）、指定席售票機與 JR 窗口（現金、信用卡）；uシート 可在 えきねっと（JR-EAST Train Reservation）預約",
+     "buy_src": "https://www.jrhokkaido.co.jp/global/english/travel/airport.html",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/regular/index.html",
+     "notes": "uシート 指定席費 1,000 日圓（えきねっと チケットレス座席指定券 800 日圓，全年適用），2026-03-14 起的價格。往小樽要坐終點是小樽的車，「手稲」「ほしみ」行到不了小樽。6:38 首班之前另有普通車。停駛時 JR 北海道建議改搭機場巴士或計程車，並請看站內告示與官網運行資訊。"
+    },
+    {
+     "key": "airport_bus",
+     "name": "新千歲機場聯絡巴士 札幌都心線（北海道中央巴士、北都交通共同營運）",
+     "en": "New Chitose Airport Liner Bus (Sapporo city center)",
+     "kind": "bus",
+     "seat": "不劃位、不用預約（客滿等下一班）",
+     "ic_ok": "partial",
+     "ic_note": "交通系 IC 卡（SAPICA、Kitaca、Suica 等）只能在中央巴士的班次使用；PayPay 只限北都交通的班次；現金、信用卡感應、來回票、回數票兩家都能用。下車時付款。",
+     "freq": "2026-12-11 起：機場往札幌站前・薄野路線每天 72 班（國際線航廈 8:46～22:59），另有都心飯店巡迴線 11 班（國際線航廈 12:36～19:36）",
+     "freq_src": "https://www.chuo-bus.co.jp/feature/airport/",
+     "luggage": "大型行李箱可放巴士行李艙。",
+     "buy": "不用預約，上車後下車時付款；來回票、回數票在中央巴士札幌市內各窗口、新千歲機場櫃台（可刷卡）、車上購買",
+     "buy_src": "https://www.chuo-bus.co.jp/airport/ticket/",
+     "src": "https://www.chuo-bus.co.jp/feature/airport/",
+     "notes": "2026-12-11 改版：分成「札幌站前・薄野」與「札幌都心飯店巡迴」兩條，另新設只往機場方向的「薄野發機場直達」；票價不變（札幌都心～月寒東 1-19 大人 1,500 日圓）。道路狀況或高速公路封閉時可能臨時停駛、大幅延誤或中途停止。"
+    },
+    {
+     "key": "hokto_jozankei",
+     "name": "北都交通 定山溪溫泉－新千歲機場巴士",
+     "en": "Jozankei Onsen - New Chitose Airport Bus (Hokuto Kotsu)",
+     "kind": "bus",
+     "seat": "不劃位",
+     "ic_ok": "no",
+     "ic_note": "北都交通的空港連絡巴士可用現金、信用卡感應、PayPay，交通系 IC 卡不能用。",
+     "freq": "時刻表每天 1 班往返（機場國內線 ANA 側 14:00、國際線 14:02 發）",
+     "freq_src": "https://www.hokto.co.jp/chitose-jyozankei/",
+     "luggage": null,
+     "buy": "上車不用預約，下車時付款",
+     "buy_src": "https://www.hokto.co.jp/chitose-jyozankei/",
+     "src": "https://www.hokto.co.jp/chitose-jyozankei/",
+     "notes": "官網運行狀態顯示「全便運休」。國際線在 85 號乘車處上車；票價一律大人 3,000 日圓。"
+    },
+    {
+     "key": "taxi",
+     "name": "計程車（跳表）",
+     "en": "Taxi (metered)",
+     "kind": "taxi",
+     "seat": "包車",
+     "ic_ok": null,
+     "ic_note": null,
+     "freq": null,
+     "freq_src": null,
+     "luggage": null,
+     "buy": "國內線航廈 1 樓 2 處、國際線航廈 1 樓 1 處的計程車乘車處",
+     "buy_src": "https://www.hokkaido-airports.com/ja/new-chitose/access/taxi/",
+     "src": "https://www.hokto.co.jp/hire-chitose/",
+     "notes": "沒有定額車資：北都交通千歲分公司寫明千歲地區不做定額計程車，一律跳表。千歲地區跳表：起跳 1.4 公里 740 日圓，深夜早朝（22 時～5 時）加 2 成，冬季（12/10～翌年 3/26）加 2 成，超過 7,000 日圓的部分打 9 折，高速公路費另付（2026-07-10 起的價格）。"
+    }
+   ],
+   "routes": [
+    {
+     "to": "sapporo",
+     "to_name": "札幌",
+     "to_en": "Sapporo",
+     "opt": "airport_rapid",
+     "dest_station": "札幌站",
+     "dest_station_ja": "札幌駅",
+     "dest_station_en": "Sapporo",
+     "fare": 1230,
+     "fare_ic": null,
+     "mins": "33～44",
+     "mins_kind": "時刻表計算（2026-12 時刻表，新千歲機場站出發）",
+     "transfers": 0,
+     "transfer_note": "特別快速最快 33 分、快速 37～42 分、區間快速 43～44 分；坐 uシート 加 1,000（えきねっと 800），合計 2,230",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/regular/index.html"
+    },
+    {
+     "to": "sapporo",
+     "to_name": "札幌",
+     "to_en": "Sapporo",
+     "opt": "airport_bus",
+     "dest_station": "札幌站前（巴士站）",
+     "dest_station_ja": "札幌駅前",
+     "dest_station_en": "Sapporo Station",
+     "fare": 1500,
+     "fare_ic": null,
+     "mins": "65",
+     "mins_kind": "時刻表計算（國際線航廈出發，2026-12-11 起）",
+     "transfers": 0,
+     "transfer_note": "國內線 ANA 側出發 69～71 分；12/10 以前舊時刻表國際線出發約 71 分",
+     "src": "https://www.chuo-bus.co.jp/feature/airport/"
+    },
+    {
+     "to": "odori",
+     "to_name": "大通",
+     "to_en": "Odori",
+     "opt": "airport_bus",
+     "dest_station": "大通公園（巴士站）",
+     "dest_station_ja": "大通公園",
+     "dest_station_en": "Odori Park",
+     "fare": 1500,
+     "fare_ic": null,
+     "mins": "62",
+     "mins_kind": "時刻表計算（國際線航廈出發，2026-12-11 起）",
+     "transfers": 0,
+     "transfer_note": "12/10 以前舊時刻表約 66 分",
+     "src": "https://www.chuo-bus.co.jp/feature/airport/"
+    },
+    {
+     "to": "susukino",
+     "to_name": "薄野",
+     "to_en": "Susukino",
+     "opt": "airport_bus",
+     "dest_station": "南3條薄野（巴士站）",
+     "dest_station_ja": "南３条すすきの",
+     "dest_station_en": "Minami 3-jo Susukino",
+     "fare": 1500,
+     "fare_ic": null,
+     "mins": "59",
+     "mins_kind": "時刻表計算（國際線航廈出發，2026-12-11 起）",
+     "transfers": 0,
+     "transfer_note": "12/10 以前舊時刻表約 62 分",
+     "src": "https://www.chuo-bus.co.jp/feature/airport/"
+    },
+    {
+     "to": "nakajima_park",
+     "to_name": "中島公園",
+     "to_en": "Nakajima Park",
+     "opt": "airport_bus",
+     "dest_station": "中島公園（巴士站）",
+     "dest_station_ja": "中島公園",
+     "dest_station_en": "Nakajima Park",
+     "fare": 1500,
+     "fare_ic": null,
+     "mins": "57",
+     "mins_kind": "時刻表計算（國際線航廈出發，都心飯店巡迴線，2026-12-11 起）",
+     "transfers": 0,
+     "transfer_note": "每天 11 班；之後繞經大通一帶飯店，到京王廣場飯店約 75 分",
+     "src": "https://www.chuo-bus.co.jp/feature/airport/"
+    },
+    {
+     "to": "otaru",
+     "to_name": "小樽",
+     "to_en": "Otaru",
+     "opt": "airport_rapid",
+     "dest_station": "小樽站",
+     "dest_station_ja": "小樽駅",
+     "dest_station_en": "Otaru",
+     "fare": 2040,
+     "fare_ic": null,
+     "mins": "74～94",
+     "mins_kind": "時刻表計算（2026-12 時刻表，直通班次）",
+     "transfers": 0,
+     "transfer_note": "直通小樽每天 25 班：特別快速約 74～75 分、快速約 76～83 分，晚間在札幌停較久要 91～94 分；其他時段在札幌換車。uシート 加 1,000，合計 3,040",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=9650"
+    },
+    {
+     "to": "jozankei",
+     "to_name": "定山溪溫泉",
+     "to_en": "Jozankei Onsen",
+     "opt": "hokto_jozankei",
+     "dest_station": "定山溪（巴士站）",
+     "dest_station_ja": "定山渓",
+     "dest_station_en": "Jozankei",
+     "fare": 3000,
+     "fare_ic": null,
+     "mins": "107",
+     "mins_kind": "時刻表計算（國際線航廈 14:02 發）",
+     "transfers": 0,
+     "transfer_note": "停駛中；定山溪湯の町約 99 分",
+     "src": "https://www.hokto.co.jp/chitose-jyozankei/"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "airport_rapid",
+     "name": "札幌－登別地區周遊券",
+     "en": "Sapporo-Noboribetsu Area Pass",
+     "price": 10000,
+     "who": "所有持非日本護照的旅客（2025-04-01 起）；換票、購票時要出示護照正本",
+     "valid": "連續 4 天，範圍內 JR 特急、快速、普通列車的普通車指定席與自由席（含新千歲機場、札幌、小樽、登別；不含洞爺）；不能坐 JR 北海道巴士、札幌市電與地下鐵",
+     "where": "日本境外旅行社兌換券或 JR-EAST Train Reservation 預購；新千歲機場、札幌、登別站的指定窗口，或新千歲機場、札幌站的護照讀取售票機",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "note": "大人 事先購買 10,000、在日本車站購買 11,000（兒童半價）。官方寫範圍內快速列車的普通車指定席也能坐，指定席名額有限時可能劃不到位。",
+     "price_text": "事先購買 10,000／車站購買 11,000 円"
+    },
+    {
+     "opt": "airport_rapid",
+     "name": "札幌－富良野地區周遊券",
+     "en": "Sapporo-Furano Area Pass",
+     "price": 11000,
+     "who": "所有持非日本護照的旅客（2025-04-01 起）；換票、購票時要出示護照正本",
+     "valid": "連續 4 天，範圍內 JR 特急、快速、普通列車的普通車指定席與自由席（含新千歲機場、札幌、小樽、富良野、美瑛、旭川；不含トマム、ROYCE'Town）",
+     "where": "日本境外旅行社兌換券或 JR-EAST Train Reservation 預購；新千歲機場、札幌、旭川站的指定窗口，或新千歲機場、札幌站的護照讀取售票機",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "note": "大人 事先購買 11,000、在日本車站購買 12,000（兒童半價）。",
+     "price_text": "事先購買 11,000／車站購買 12,000 円"
+    },
+    {
+     "opt": "airport_rapid",
+     "name": "北海道鐵路周遊券",
+     "en": "Hokkaido Rail Pass",
+     "price": 22000,
+     "who": "所有持非日本護照的旅客（2025-04-01 起）；換票、購票時要出示護照正本",
+     "valid": "連續 5、7、10 天，JR 北海道全線（北海道新幹線除外）普通車指定席與自由席，部分 JR 北海道巴士可用",
+     "where": "日本境外旅行社兌換券或 JR-EAST Train Reservation 預購；JR 北海道指定窗口，或新千歲機場、札幌站的護照讀取售票機",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "note": "大人 事先購買 5 天 22,000／7 天 28,000／10 天 37,000，在日本車站購買各加 1,000（兒童半價）。",
+     "price_text": "5 天 22,000～10 天 38,000 円"
+    },
+    {
+     "opt": "airport_bus",
+     "name": "機場聯絡巴士 來回票、回數票",
+     "en": "Airport bus round-trip / coupon tickets",
+     "price": 2900,
+     "who": "任何人",
+     "valid": "大人單程 1,500 區間：來回票 2,900（兒童 1,450）、回數票 4 張 手機版 5,100／紙本 5,600；大人單程 1,400 區間：來回票 2,700、回數票 4,700／5,200；兒童沒有回數票",
+     "where": "中央巴士札幌市內各窗口、新千歲機場櫃台（可刷信用卡）、巴士車上（車上不賣兒童來回票）；北都交通班次也可使用",
+     "src": "https://www.chuo-bus.co.jp/airport/ticket/",
+     "note": "往小樽的機場巴士不賣來回票、回數票。",
+     "price_text": "來回 2,900 円（1,500 區間）"
+    }
+   ],
+   "unverified": [
+    "從國際線航廈走到 JR 新千歲機場站要幾分鐘。",
+    "JR 的 IC 車資：JR 北海道的票價表只列車票價，本頁寫的是車票價。",
+    "機場聯絡巴士 12/11 起的新時刻表以中央巴士的改版專頁為準，北都交通網站在 12/11 前仍是舊時刻表。",
+    "定山溪溫泉巴士全部停駛的原因與恢復日。",
+    "札幌地區個別計程車業者的預約制機場定額方案沒有逐家確認，本頁不列定額金額。",
+    "中央巴士新千歲機場直達小樽的巴士（小樽系統）沒有收進本頁。",
+    "巴士站英文名稱（Minami 3-jo Susukino 等）是照羅馬拼音寫的。"
+   ],
+   "suspended": [
+    {
+     "what": "北都交通 新千歲機場－定山溪溫泉巴士全部停駛，恢復日未公布",
+     "src": "https://www.hokto.co.jp/chitose-jyozankei/"
+    }
+   ]
+  },
+  {
+   "code": "NGO",
+   "name": "中部國際機場",
+   "name_en": "Chubu Centrair International Airport",
+   "terminal_note": "第1航廈：名鐵中部國際機場站直通 Access Plaza，從到達大廳走到車站約 5 分鐘；機場巴士與計程車乘車處都在 Access Plaza 1 樓（從到達大廳經連絡通道過去）。第2航廈（春秋航空、宿霧太平洋航空、台灣虎航、濟州航空、香港快運）沒有車站，從車站經 P1 停車場連絡通道步行約 7 分鐘，或在 Access Plaza 1 樓 7 號乘車處搭免費航廈接駁巴士（約每 15 分鐘一班，9:05～21:35）。",
+   "terminal_note_src": "https://www.centrair.jp/access/terminal2/index.html",
+   "ticket_counters": [
+    {
+     "name": "名鐵 Travel Plaza（中部國際機場站）",
+     "place": "中部國際機場站，7:00～20:00（可刷信用卡）",
+     "src": "https://www.meitetsu.co.jp/eng/train/Ticket/info/index.html"
+    },
+    {
+     "name": "名鐵 中部國際機場站 售票機、窗口",
+     "place": "剪票口左側（可買車票與 μチケット）",
+     "src": "https://www.meitetsu.co.jp/eng/airport-access/index.html"
+    },
+    {
+     "name": "セントラルジャパントラベルセンター（セントレアリムジン 車票）",
+     "place": "第1航廈 2 樓到達大廳，9:00～19:00（現金、信用卡）",
+     "src": "https://www.meitetsu-bus.co.jp/airport/limousine"
+    },
+    {
+     "name": "セントレアリムジン 無現金售票機",
+     "place": "Access Plaza 1 樓（只收信用卡感應、QR 碼支付）",
+     "src": "https://www.meitetsu-bus.co.jp/airport/limousine"
+    }
+   ],
+   "stations": [
+    {
+     "key": "ngo",
+     "name": "中部國際機場站（名鐵）",
+     "name_ja": "中部国際空港駅",
+     "en": "Central Japan International Airport Station",
+     "src": "https://www.meitetsu.co.jp/eng/airport-access/index.html"
+    }
+   ],
+   "options": [
+    {
+     "key": "musky",
+     "name": "名鐵 μSKY（ミュースカイ）",
+     "en": "Meitetsu μSKY Limited Express",
+     "kind": "train",
+     "seat": "全車特別車（對號座）",
+     "ic_ok": "yes",
+     "ic_note": "manaca 等交通 IC 卡可付車資，μチケット（特別車両券）450 日圓要另買。中部國際機場、名鐵名古屋、金山站可刷感應式信用卡進出（一律成人票價）。",
+     "freq": "照官方檢索數：平日往名鐵名古屋方向 31 班（7:03～22:07），白天每小時 2 班（每小時 07、37 分）",
+     "freq_src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00004372&date=2026-12-03&depTime=0",
+     "luggage": null,
+     "buy": "剪票口左側售票機與窗口、名鐵 Travel Plaza（7:00～20:00，可刷卡）、名鐵「特別車チケットレスサービス」；μチケット 乘車日一個月前開賣",
+     "buy_src": "https://www.meitetsu.co.jp/train/ticket_fare/mu/mu_ticket/index.html",
+     "src": "https://www.meitetsu.co.jp/train/centrair/guidance/index.html",
+     "notes": "從 1 號月台出發。μチケット 不分年齡一律 450 日圓；沒先買、上車補票要 500 日圓。チケットレス 的離峰 300 日圓優惠不適用中部國際機場站上下車。部分班次是 8 節車廂。"
+    },
+    {
+     "key": "meitetsu_ltd_exp",
+     "name": "名鐵特急（一部特別車）",
+     "en": "Meitetsu Limited Express (partly First Class)",
+     "kind": "train",
+     "seat": "1、2 號車是特別車（對號座，要 μチケット），其餘一般車不劃位",
+     "ic_ok": "yes",
+     "ic_note": "一般車只要車資，IC 卡或感應式信用卡可直接進站；坐特別車另買 μチケット 450 日圓。",
+     "freq": "照官方檢索數：平日往名鐵名古屋方向 28 班（9:17～22:47）、週六 32 班（6:51～22:47），白天每小時 2 班",
+     "freq_src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00004372&date=2026-12-03&depTime=0",
+     "luggage": null,
+     "buy": "一般售票機、IC 直接進站；特別車的 μチケット 在售票機、窗口或特別車チケットレスサービス購買",
+     "buy_src": "https://www.meitetsu.co.jp/eng/airport-access/index.html",
+     "src": "https://www.meitetsu.co.jp/train/centrair/guidance/index.html",
+     "notes": "從 2 號或 3 號月台出發。末班 23:31 是全車一般車的特急。同價錢的準急、急行停站較多，到名鐵名古屋約 46～55 分；中部國際機場站首班 5:24。"
+    },
+    {
+     "key": "centrair_limousine",
+     "name": "セントレアリムジン（名鐵巴士，往栄・伏見）",
+     "en": "Centrair Limousine (Meitetsu Bus)",
+     "kind": "bus",
+     "seat": "座席定員制（不劃位，客滿搭不上）",
+     "ic_ok": "yes",
+     "ic_note": "現金、交通系 IC 卡、信用卡感應、Alipay+、WeChat Pay；IC 卡與信用卡上下車各感應一次。機場 12:40 發的班次是完全無現金試辦班，不收現金。",
+     "freq": "機場出發每天 7 班（7:40～17:40，大約每 2 小時一班）",
+     "freq_src": "https://www.meitetsu-bus.co.jp/airport/limousine",
+     "luggage": null,
+     "buy": "下車時付款；第1航廈 2 樓 セントラルジャパントラベルセンター、Access Plaza 1 樓無現金售票機；網路票 CentX（名鐵）、WILLER TRAVEL",
+     "buy_src": "https://www.meitetsu-bus.co.jp/airport/limousine",
+     "src": "https://www.meitetsu-bus.co.jp/airport/limousine",
+     "notes": "第1航廈 Access Plaza 1 樓 6 號乘車處；第2航廈不能上車。往市區依序停名古屋東急飯店、栄、錦通本町、名古屋觀光飯店。名鐵巴士 2026-12-01 調整路線巴士票價，機場巴士不在調整範圍。"
+    },
+    {
+     "key": "nagoya_bus_liner",
+     "name": "名古屋巴士 エアポートライナー（往名古屋站西口）",
+     "en": "Nagoya Bus Airport Liner",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "no",
+     "ic_note": "只收現金。",
+     "freq": "機場出發每天 2 班（0:30、7:00）",
+     "freq_src": "http://www.nagoyabus.jp/centrair/",
+     "luggage": "行李空間有限，大型行李可能被拒載。",
+     "buy": "官網有預約連結；車資現金支付",
+     "buy_src": "http://www.nagoyabus.jp/centrair/",
+     "src": "http://www.nagoyabus.jp/centrair/",
+     "notes": "深夜 0:30 發的班次適合晚到的航班。"
+    },
+    {
+     "key": "taxi",
+     "name": "計程車（跳表）",
+     "en": "Taxi (metered)",
+     "kind": "taxi",
+     "seat": "包車",
+     "ic_ok": null,
+     "ic_note": null,
+     "freq": null,
+     "freq_src": null,
+     "luggage": null,
+     "buy": "第1航廈在 Access Plaza 1 樓、第2航廈在該棟 1 樓的計程車乘車處",
+     "buy_src": "https://www.centrair.jp/access/taxi.html",
+     "src": "https://www.centrair.jp/assets/doc/taxi_02.pdf",
+     "notes": "機場官網寫明 2007-12-10 起原本的定額車資已取消，改為跳表。官網的跳表概算表（非定額）：到名古屋站（中村區）約 20,000 日圓、通行費約 1,910 日圓、約 50 分鐘；到愛知縣廳（中區）約 21,000 日圓。深夜早朝（22 時～5 時）加 2 成，含セントレア大橋在內的高速公路費由乘客負擔。"
+    }
+   ],
+   "routes": [
+    {
+     "to": "nagoya",
+     "to_name": "名古屋",
+     "to_en": "Nagoya",
+     "opt": "musky",
+     "dest_station": "名鐵名古屋站",
+     "dest_station_ja": "名鉄名古屋駅",
+     "dest_station_en": "Meitetsu Nagoya",
+     "fare": 1430,
+     "fare_ic": null,
+     "mins": "29～43",
+     "mins_kind": "官方檢索（2026-12-03 平日）",
+     "transfers": 0,
+     "transfer_note": "白天 29～30 分，早上 7、8 點班次較慢；名鐵標示標準所要時間 28 分。車資 980＋μチケット 450",
+     "src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00004372&date=2026-12-03&depTime=0"
+    },
+    {
+     "to": "nagoya",
+     "to_name": "名古屋",
+     "to_en": "Nagoya",
+     "opt": "meitetsu_ltd_exp",
+     "dest_station": "名鐵名古屋站",
+     "dest_station_ja": "名鉄名古屋駅",
+     "dest_station_en": "Meitetsu Nagoya",
+     "fare": 980,
+     "fare_ic": null,
+     "mins": "37～41",
+     "mins_kind": "官方檢索（2026-12-03 平日）",
+     "transfers": 0,
+     "transfer_note": "坐 1、2 號車特別車要加 μチケット 450（合計 1,430）；名鐵標示標準所要時間 36 分",
+     "src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00004372&date=2026-12-03&depTime=0"
+    },
+    {
+     "to": "nagoya",
+     "to_name": "名古屋",
+     "to_en": "Nagoya",
+     "opt": "nagoya_bus_liner",
+     "dest_station": "名古屋站西口（巴士站）",
+     "dest_station_ja": "名古屋駅（西口）",
+     "dest_station_en": "Nagoya Station (West Exit)",
+     "fare": 1500,
+     "fare_ic": null,
+     "mins": "55",
+     "mins_kind": "時刻表",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "http://www.nagoyabus.jp/centrair/"
+    },
+    {
+     "to": "kanayama",
+     "to_name": "金山",
+     "to_en": "Kanayama",
+     "opt": "musky",
+     "dest_station": "金山站",
+     "dest_station_ja": "金山駅",
+     "dest_station_en": "Kanayama",
+     "fare": 1360,
+     "fare_ic": null,
+     "mins": "24～37",
+     "mins_kind": "官方檢索（2026-12-03 平日）",
+     "transfers": 0,
+     "transfer_note": "白天 24～25 分。車資 910＋μチケット 450",
+     "src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00001879&date=2026-12-03&depTime=0"
+    },
+    {
+     "to": "kanayama",
+     "to_name": "金山",
+     "to_en": "Kanayama",
+     "opt": "meitetsu_ltd_exp",
+     "dest_station": "金山站",
+     "dest_station_ja": "金山駅",
+     "dest_station_en": "Kanayama",
+     "fare": 910,
+     "fare_ic": null,
+     "mins": "32～35",
+     "mins_kind": "官方檢索（2026-12-03 平日）",
+     "transfers": 0,
+     "transfer_note": "坐特別車加 μチケット 450（合計 1,360）",
+     "src": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/DepArrTimeList?snode=00009406&gnode=00001879&date=2026-12-03&depTime=0"
+    },
+    {
+     "to": "sakae",
+     "to_name": "栄",
+     "to_en": "Sakae",
+     "opt": "centrair_limousine",
+     "dest_station": "栄（巴士站）",
+     "dest_station_ja": "栄",
+     "dest_station_en": "Sakae",
+     "fare": 2000,
+     "fare_ic": null,
+     "mins": "55",
+     "mins_kind": "時刻表計算（第1航廈 6 號出發）",
+     "transfers": 0,
+     "transfer_note": "名古屋東急飯店約 50 分；之後到錦通本町約 58 分、名古屋觀光飯店（伏見）約 61 分",
+     "src": "https://www.meitetsu-bus.co.jp/airport/limousine"
+    }
+   ],
+   "discounts": [],
+   "unverified": [
+    "外國旅客限定票：旅行社平台在賣標示「限持外國護照」的名鐵機場車票（Airport Ticket），名鐵官網的優惠票頁沒有列這張票，價格與購買條件還沒確認。",
+    "名鐵的 IC 車資：名鐵檢索只列一般車資，本頁寫的是車票價。",
+    "μSKY 與特急的大型行李放置空間。",
+    "名古屋巴士 エアポートライナー 是否一定要預約、座位制度，以及官方英文名稱。"
+   ]
+  },
+  {
+   "code": "FUK",
+   "name": "福岡機場",
+   "name_en": "Fukuoka Airport",
+   "terminal_note": "國際線航廈沒有地鐵站。地鐵福岡空港站和國內線航廈直接相連；從國際線要先在 5 號站牌搭免費接駁巴士到國內線航廈，下車處附近就是地鐵 1A、1B 出入口。往博多站也可以在國際線 6、7 號站牌直接搭西鐵直達巴士。",
+   "terminal_note_src": "https://www.fukuoka-airport.jp/access/subway.html",
+   "ticket_counters": [
+    {
+     "name": "西鐵巴士國際線售票處",
+     "place": "國際線航廈 1 樓巴士總站（賣 SUNQ Pass、FUKUOKA TOURIST CITY PASS）",
+     "src": "https://www.sunqpass.jp/buy/01.html"
+    },
+    {
+     "name": "HEARTS 機場巴士櫃台",
+     "place": "國際線航廈 1 樓（信用卡、QR 支付、現金）",
+     "src": "https://www.hearts81.com/airport/"
+    },
+    {
+     "name": "九州高速巴士預約中心",
+     "place": "電話 092-734-2727（8:00～19:00）；由布院、別府高速巴士需預約",
+     "src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/"
+    }
+   ],
+   "stations": [
+    {
+     "key": "fuk_subway",
+     "name": "福岡空港站（地鐵）",
+     "name_ja": "福岡空港駅",
+     "en": "Fukuoka Airport",
+     "src": "https://www.fukuoka-airport.jp/access/subway.html"
+    }
+   ],
+   "options": [
+    {
+     "key": "shuttle",
+     "name": "國際線⇔國內線免費接駁巴士",
+     "en": "Free Shuttle Bus (International ⇔ Domestic)",
+     "kind": "bus",
+     "seat": "不劃位",
+     "ic_ok": "no",
+     "ic_note": "免費搭乘",
+     "freq": "國際線站牌首班 6:18、末班 23:21；7～18 點每 5～6 分鐘一班",
+     "freq_src": "https://www.fukuoka-airport.jp/access/bus2.html",
+     "luggage": null,
+     "buy": "免費，不用買票",
+     "buy_src": "https://www.fukuoka-airport.jp/access/bus2.html",
+     "src": "https://www.fukuoka-airport.jp/access/bus2.html",
+     "notes": "國際線 5 號站牌上車，在「國內線旅客航廈 連絡巴士乘降場」下車轉地鐵，車程約 10 分鐘；限機場使用者搭乘。"
+    },
+    {
+     "key": "subway",
+     "name": "福岡市地鐵空港線",
+     "en": "Fukuoka City Subway Airport Line",
+     "kind": "train",
+     "seat": "通勤座位（不劃位）",
+     "ic_ok": "yes",
+     "ic_note": "はやかけん與 Suica、ICOCA、nimoca、SUGOCA 等全國交通系 IC 都能用；全線 36 站也可用信用卡感應搭車（Visa、Mastercard、JCB、AMEX、Diners、Discover、銀聯），感應搭車一天最多扣 640 円。",
+     "freq": "照官方時刻表數：福岡空港站往博多、天神方向平日 181 班、週六日與假日 141 班，5:43～0:35，白天每小時約 8～9 班",
+     "freq_src": "https://fukuoka-city-subway.jorudan.biz/pc/diagramdtl?mode=1&fr=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF&frkbn=4&frsk=R&tosk=&dt=202612031812&dgm=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF:%E7%A6%8F%E5%B2%A1%E5%9C%B0%E4%B8%8B%E9%89%84%E7%A9%BA%E6%B8%AF%E7%B7%9A:%E8%A5%BF%E5%94%90%E6%B4%A5:%E6%9D%B1%E6%AF%94%E6%81%B5:0&p=8",
+     "luggage": null,
+     "buy": "一般售票機、IC 或信用卡感應直接進站",
+     "buy_src": "https://subway.city.fukuoka.lg.jp/topics/detail.php?id=1895",
+     "src": "https://subway.city.fukuoka.lg.jp/fare/futuken/",
+     "notes": "從國內線航廈直接進站；國際線旅客要先搭免費接駁巴士到國內線航廈。"
+    },
+    {
+     "key": "nishitetsu_direct",
+     "name": "西鐵巴士 博多站⇔福岡機場國際線直達",
+     "en": "Nishitetsu Bus (Hakata Station ⇔ Fukuoka Airport International Terminal)",
+     "kind": "bus",
+     "seat": "不劃位",
+     "ic_ok": "yes",
+     "ic_note": "交通系 IC 或信用卡感應 380 円（比現金少 20 円）；這條線試行全面無現金，現金只在不得已時收；SUNQ Pass、福岡市內 1 日乘車券也能搭。",
+     "freq": "照官方時刻表數：國際線出發每天 48 班，8:00～21:00（9～17 點每 15 分鐘一班）",
+     "freq_src": "https://www.nishitetsu.jp/userfiles/page_contents/2870e9f25916adb1d92af8328e6b4d89.pdf",
+     "luggage": null,
+     "buy": "車上付款（IC、信用卡感應）",
+     "buy_src": "https://www.nishitetsu.jp/bus/norikata/cashlessbus/",
+     "src": "https://www.nishitetsu.jp/bus/rosen/akeito/",
+     "notes": "國際線 6、7 號站牌上車，直達博多站筑紫口（2025-04-26 起改停筑紫口）。"
+    },
+    {
+     "key": "airport_express",
+     "name": "西鐵 Airport Express 天神",
+     "en": "Nishitetsu Airport Express (Tenjin)",
+     "kind": "bus",
+     "seat": "不劃位",
+     "ic_ok": "yes",
+     "ic_note": "只收交通系 IC（480 円）與現金；不能用信用卡；SUNQ Pass、ALL KYUSHU PASS 可搭，其他乘車券不行。",
+     "freq": "照官方時刻表數：國際線往天神平日 17 班 8:56～18:44，週末與假日 17 班 8:56～18:46（2026-10-25 改正）",
+     "freq_src": "https://www.nishitetsu.jp/userfiles/page_contents/e2cf260ff4c8dff27cde1aed486d636c.pdf",
+     "luggage": null,
+     "buy": "車上付款",
+     "buy_src": "https://www.nishitetsu.jp/bus/rosen/airportexpress",
+     "src": "https://www.nishitetsu.jp/bus/rosen/airportexpress",
+     "notes": "國際線 8 號站牌上車，中途不停，直達西鐵天神高速巴士總站 6 號乘車處。"
+    },
+    {
+     "key": "hearts",
+     "name": "HEARTS 機場巴士",
+     "en": "HEARTS Airport Bus",
+     "kind": "bus",
+     "seat": "不劃位，坐滿為止",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：國際線出發每天 10 班 9:00～19:45，另有 19:30 一班只在週三到週日行駛、不到天神",
+     "freq_src": "https://www.hearts81.com/airport/",
+     "luggage": null,
+     "buy": "國際線 1 樓 HEARTS 櫃台（信用卡、QR 支付、現金）",
+     "buy_src": "https://www.hearts81.com/airport/",
+     "src": "https://www.hearts81.com/airport/",
+     "notes": "國際線 11 號站牌（國際線 1 樓）上車；單程 600 円、來回 1,000 円；先到 HEARTS 巴士站博多，再到福岡市役所前（天神）。"
+    },
+    {
+     "key": "tabito",
+     "name": "太宰府直達巴士「旅人」",
+     "en": "Dazaifu Liner Bus \"Tabito\"",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "yes",
+     "ic_note": "交通系 IC 或信用卡感應 680 円（比現金少 20 円）",
+     "freq": "照官方時刻表數：國際線往太宰府平日 19 班 8:45～13:55，週六日與假日 25 班 8:32～13:57",
+     "freq_src": "https://jik.nishitetsu.jp/busroute?f=busikisaki&list=0000,D11069&ns=1&tei_type=2/",
+     "luggage": null,
+     "buy": "車上付款",
+     "buy_src": "https://www.nishitetsu.jp/bus/norikata/cashlessbus/",
+     "src": "https://www.nishitetsu.jp/bus/rosen/dazaihu_liner/",
+     "notes": "國際線 8 號站牌上車；從機場不能搭到博多巴士總站。"
+    },
+    {
+     "key": "yufuin_go",
+     "name": "高速巴士「ゆふいん號」",
+     "en": "Highway Bus \"Yufuin-go\"",
+     "kind": "bus",
+     "seat": "全車指定席（需預約）",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：國際線往由布院每天 14 班 9:08～17:08（2025-04-01 改正）",
+     "freq_src": "https://www.nishitetsu.jp/userfiles/page_contents/41b9de6982234233a188dc633c9e10ef.pdf",
+     "luggage": null,
+     "buy": "九州高速巴士預約中心、網路預約",
+     "buy_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "notes": "國際線 10 號站牌上車；網路早鳥「WEB早割7」2,880 円。"
+    },
+    {
+     "key": "toyokuni_beppu",
+     "name": "高速巴士「とよのくに號」（別府）",
+     "en": "Highway Bus \"Toyonokuni-go\" (Beppu)",
+     "kind": "bus",
+     "seat": "全車指定席（需預約）",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：國際線往別府每天 11 班 9:21～21:46（2026-10-01 改正；博多 7:40 發車那班不停國際線）",
+     "freq_src": "https://www.nishitetsu.jp/userfiles/page_contents/a9d3f66629b4ffab48da6fcc990bf777.pdf",
+     "luggage": null,
+     "buy": "九州高速巴士預約中心、網路預約",
+     "buy_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/beppu/",
+     "src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/beppu/",
+     "notes": "天神到別府北浜 3,250 円；從國際線上車的票價沒有另外公布。"
+    },
+    {
+     "key": "taxi",
+     "name": "計程車",
+     "en": "Taxi",
+     "kind": "taxi",
+     "seat": "包車",
+     "ic_ok": null,
+     "ic_note": null,
+     "freq": null,
+     "freq_src": null,
+     "luggage": null,
+     "buy": "機場計程車招呼站",
+     "buy_src": "https://www.fukuoka-airport.jp/access/taxi.html",
+     "src": "https://www.fukuoka-airport.jp/access/taxi.html",
+     "notes": "福岡機場官網沒有定額車資表，只列福岡市計程車協會電話（092-434-5100）；福岡交通圈的計程車車資在 2026-07-01 調整過。"
+    }
+   ],
+   "routes": [
+    {
+     "to": "hakata",
+     "to_name": "博多",
+     "to_en": "Hakata",
+     "opt": "subway",
+     "dest_station": "博多站",
+     "dest_station_ja": "博多駅",
+     "dest_station_en": "Hakata",
+     "fare": 260,
+     "fare_ic": null,
+     "mins": "5",
+     "mins_kind": "路線檢索（2026-12-03，福岡空港站出發）",
+     "transfers": 1,
+     "transfer_note": "時間只算地鐵；國際線要先搭免費接駁巴士到國內線航廈（約 10 分鐘）再搭地鐵",
+     "src": "https://fukuoka-city-subway.jorudan.biz/pc/nsresult?mode=0&skbn=1&fr=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF&frkbn=4&frsk=&to=%E5%8D%9A%E5%A4%9A&tokbn=4&tosk=&dt=202612031000&p=1",
+     "mins_partial": true
+    },
+    {
+     "to": "hakata",
+     "to_name": "博多",
+     "to_en": "Hakata",
+     "opt": "nishitetsu_direct",
+     "dest_station": "博多站筑紫口",
+     "dest_station_ja": "博多駅筑紫口",
+     "dest_station_en": "Hakata Station (Chikushi Exit)",
+     "fare": 400,
+     "fare_ic": 380,
+     "mins": "22",
+     "mins_kind": "路線檢索（2026-12-03，國際線 10:00 出發）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://jik.nishitetsu.jp/route?f_zahyo_flg=0&f_list=&f_list=0000%2CD11069&fkeyword=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF%E5%9B%BD%E9%9A%9B%E7%B7%9A&t_zahyo_flg=0&t_list=0000%2CL00002&rightnow_flg=2&sdate=2026%2F12%2F03&stime_h=10&stime_m=00&stime_flg=1&jkn_busnavi=1&syosaiFlg=0"
+    },
+    {
+     "to": "hakata",
+     "to_name": "博多",
+     "to_en": "Hakata",
+     "opt": "hearts",
+     "dest_station": "HEARTS 巴士站博多",
+     "dest_station_ja": "HEARTSバスステーション博多",
+     "dest_station_en": "HEARTS Bus Station Hakata",
+     "fare": 600,
+     "fare_ic": null,
+     "mins": "15～20",
+     "mins_kind": "約（國際線出發）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://www.hearts81.com/airport/"
+    },
+    {
+     "to": "tenjin",
+     "to_name": "天神",
+     "to_en": "Tenjin",
+     "opt": "subway",
+     "dest_station": "天神站",
+     "dest_station_ja": "天神駅",
+     "dest_station_en": "Tenjin",
+     "fare": 260,
+     "fare_ic": null,
+     "mins": "10～12",
+     "mins_kind": "路線檢索（2026-12-03，福岡空港站出發）",
+     "transfers": 1,
+     "transfer_note": "時間只算地鐵；國際線要先搭免費接駁巴士到國內線航廈（約 10 分鐘）再搭地鐵",
+     "src": "https://fukuoka-city-subway.jorudan.biz/pc/nsresult?mode=0&skbn=1&fr=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF&frkbn=4&frsk=&to=%E5%A4%A9%E7%A5%9E&tokbn=4&tosk=&dt=202612031000&p=1",
+     "mins_partial": true
+    },
+    {
+     "to": "tenjin",
+     "to_name": "天神",
+     "to_en": "Tenjin",
+     "opt": "airport_express",
+     "dest_station": "西鐵天神高速巴士總站",
+     "dest_station_ja": "西鉄天神高速バスターミナル",
+     "dest_station_en": "Nishitetsu Tenjin Expressway Bus Terminal",
+     "fare": 500,
+     "fare_ic": 480,
+     "mins": "30～40",
+     "mins_kind": "約（國際線出發，2026-10-25 改正）",
+     "transfers": 0,
+     "transfer_note": "只收 IC 與現金，不能刷信用卡",
+     "src": "https://www.nishitetsu.jp/bus/rosen/airportexpress"
+    },
+    {
+     "to": "tenjin",
+     "to_name": "天神",
+     "to_en": "Tenjin",
+     "opt": "hearts",
+     "dest_station": "福岡市役所前",
+     "dest_station_ja": "福岡市役所前",
+     "dest_station_en": "Fukuoka City Hall",
+     "fare": 600,
+     "fare_ic": null,
+     "mins": "35～40",
+     "mins_kind": "約（國際線出發）",
+     "transfers": 0,
+     "transfer_note": "先停博多；週三到週日 19:30 那班不到天神",
+     "src": "https://www.hearts81.com/airport/"
+    },
+    {
+     "to": "dazaifu",
+     "to_name": "太宰府",
+     "to_en": "Dazaifu",
+     "opt": "tabito",
+     "dest_station": "太宰府",
+     "dest_station_ja": "太宰府",
+     "dest_station_en": "Dazaifu",
+     "fare": 700,
+     "fare_ic": 680,
+     "mins": "25",
+     "mins_kind": "約（國際線出發）",
+     "transfers": 0,
+     "transfer_note": "只有上午到下午早些的班次（國際線末班 13:55 左右）",
+     "src": "https://www.nishitetsu.jp/bus/rosen/dazaihu_liner/"
+    },
+    {
+     "to": "yufuin",
+     "to_name": "由布院",
+     "to_en": "Yufuin",
+     "opt": "yufuin_go",
+     "dest_station": "由布院站前巴士中心",
+     "dest_station_ja": "由布院駅前バスセンター",
+     "dest_station_en": "Yufuin Station Bus Center",
+     "fare": 3250,
+     "fare_ic": null,
+     "mins": "99～111",
+     "mins_kind": "時刻表（國際線出發；直達 99 分，各站停 111 分）",
+     "transfers": 0,
+     "transfer_note": "需預約",
+     "src": "https://www.nishitetsu.jp/userfiles/page_contents/41b9de6982234233a188dc633c9e10ef.pdf"
+    },
+    {
+     "to": "beppu",
+     "to_name": "別府",
+     "to_en": "Beppu",
+     "opt": "toyokuni_beppu",
+     "dest_station": "別府北浜",
+     "dest_station_ja": "別府北浜",
+     "dest_station_en": "Beppu Kitahama",
+     "fare": null,
+     "fare_ic": null,
+     "mins": "128",
+     "mins_kind": "時刻表計算（國際線出發，每天 11 班 9:21～21:46）",
+     "transfers": 0,
+     "transfer_note": "需預約；票價只公布天神到別府北浜 3,250 円",
+     "src": "https://www.nishitetsu.jp/userfiles/page_contents/a9d3f66629b4ffab48da6fcc990bf777.pdf"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "subway",
+     "name": "FUKUOKA TOURIST CITY PASS",
+     "en": "FUKUOKA TOURIST CITY PASS",
+     "price": 2500,
+     "who": "持短期滯在身分在日本停留的外國旅客（購買時出示護照）",
+     "valid": "1 天內不限次數：福岡市區版 2,500（兒童 1,250），加太宰府版 2,800（兒童 1,400）；太宰府直達巴士「旅人」不能搭",
+     "where": "福岡機場國內線與國際線巴士總站、天神與博多巴士總站、地鐵天神站與博多站服務中心等；也有手機版（my route App，限韓國、台灣、泰國旅客）",
+     "src": "https://yokanavi.com/en/tourist-city-pass/",
+     "price_text": "2,500 円起"
+    },
+    {
+     "opt": "nishitetsu_direct",
+     "name": "SUNQ Pass",
+     "en": "SUNQ Pass",
+     "price": 10000,
+     "who": "不限外國旅客",
+     "valid": "北部九州＋下關 3 天：數位版 10,000／紙本 12,000；南部九州 3 天：8,500／10,000；全九州＋下關 3 天：12,000／14,000；全九州 4 天：15,000／17,000。數位版可在 5 天內挑 3 天、7 天內挑 4 天，紙本要連續使用",
+     "where": "福岡機場國際線航廈、巴士總站等",
+     "src": "https://www.sunqpass.jp/buy/01.html",
+     "note": "2024-10-01 起的價格",
+     "price_text": "10,000 円起（數位版）"
+    },
+    {
+     "opt": "subway",
+     "name": "福岡市地鐵 1 日乘車券",
+     "en": "Fukuoka City Subway 1-Day Pass",
+     "price": 640,
+     "who": "所有乘客（不限外國旅客）",
+     "valid": "當天地鐵全線不限次數",
+     "where": null,
+     "src": "https://subway.city.fukuoka.lg.jp/fare/card/",
+     "note": "用信用卡感應搭地鐵，一天扣款最多也是 640 円"
+    }
+   ],
+   "unverified": [
+    "計程車定額車資：福岡機場官網沒有列，只列福岡市計程車協會電話；協會網站也沒有機場定額車資。",
+    "從國際線搭「とよのくに號」到別府的票價（只公布天神到別府北浜 3,250 円）。",
+    "國際線往小倉的直達高速巴士：機場官網國際線巴士站牌一覽沒有小倉。",
+    "日清觀光（別府、大分）與南九州觀光巴士（宮崎、鹿兒島）的國際線路線停駛中，恢復日期沒有公布。",
+    "HEARTS 機場巴士能不能用交通系 IC；「旅人」的座位與行李規定；由布院、別府高速巴士能不能用 IC。",
+    "巴士站的英文名稱（Hakata Station (Chikushi Exit)、Nishitetsu Tenjin Expressway Bus Terminal、HEARTS Bus Station Hakata、Fukuoka City Hall、Yufuin Station Bus Center、Beppu Kitahama）是照羅馬拼音或直譯，官方英文名稱還沒確認。",
+    "西鐵 2027-02-27 一般路線巴士調整車資，機場直達巴士與 Airport Express 是否在內還沒確認。"
+   ]
+  },
+  {
+   "code": "OKA",
+   "name": "那霸機場",
+   "name_en": "Naha Airport",
+   "terminal_note": "ゆいレール（沖繩單軌電車）起點那霸機場站就在機場。機場巴士依路線分 ①～⑥ 號站牌：往中北部的利木津巴士與やんばる急行在 ①，117 號在 ②，北谷直行 TK05 在 ⑤，瀨長島、Outlet 方向的 TK02 在 ⑥。",
+   "terminal_note_src": "https://www.naha-airport.co.jp/access/bus/",
+   "ticket_counters": [
+    {
+     "name": "那霸機場觀光服務處",
+     "place": "國內線、國際線航廈（賣沖繩路線巴士周遊券）",
+     "src": "https://www.okinawapass.com/"
+    },
+    {
+     "name": "ゆいレール售票機",
+     "place": "那霸機場站（1 日、2 日乘車券各站都能買）",
+     "src": "https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/1day-pass/"
+    }
+   ],
+   "stations": [
+    {
+     "key": "yui_naha_airport",
+     "name": "那霸機場站（ゆいレール）",
+     "name_ja": "那覇空港駅",
+     "en": "Naha Airport",
+     "src": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare"
+    }
+   ],
+   "options": [
+    {
+     "key": "yui_rail",
+     "name": "ゆいレール（沖繩都市單軌電車）",
+     "en": "Yui Rail (Okinawa Urban Monorail)",
+     "kind": "train",
+     "seat": "通勤座位（不劃位）",
+     "ic_ok": "yes",
+     "ic_note": "OKICA 與 Suica、Kitaca、PASMO、manaca、TOICA、PiTaPa、ICOCA、はやかけん、nimoca、SUGOCA 都能用（含手機版）；這裡不能買或退 Suica，也不能自動加值；相鄰站 200 円優惠只限 OKICA。另有信用卡感應搭車與 QR 車票。",
+     "freq": "照官方時刻表數：那霸機場站往首里、てだこ浦西方向平日 153 班、週六日與假日 115 班，6:00～23:30（週五深夜另有 0:00 一班到牧志）",
+     "freq_src": "https://www.yui-rail.co.jp/common/json/timetable/normal/12280_1.json",
+     "luggage": null,
+     "buy": "一般售票機、IC 直接進站",
+     "buy_src": "https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/suica/",
+     "src": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare",
+     "notes": "國際通西端在縣廳前站，東端在牧志站。"
+    },
+    {
+     "key": "tk02",
+     "name": "東京巴士 TK02 ウミカジライナー",
+     "en": "Tokyo Bus TK02 Umikaji Liner",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "no",
+     "ic_note": "不能用交通系 IC；現金或信用卡感應付款。",
+     "freq": "照官方時刻表數：機場往瀨長島方向平日 25 班 8:07～20:57，週六日與假日 24 班 8:02～20:42",
+     "freq_src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk0102-2026.pdf",
+     "luggage": null,
+     "buy": "車上付款（現金、信用卡感應）",
+     "buy_src": "https://www.tokyobus.jp/okinawa/payment-tk0102",
+     "src": "https://www.tokyobus.jp/okinawa/one-city-bus01/",
+     "notes": "⑥ 號站牌上車，經赤嶺站、瀨長島到 Outlet Ashibinaa、iias 沖繩豐崎、糸滿；晚上最後兩班不停 Outlet。"
+    },
+    {
+     "key": "tk05",
+     "name": "東京巴士 TK05 北谷直行接駁",
+     "en": "Tokyo Bus TK05 Chatan Direct Shuttle",
+     "kind": "bus",
+     "seat": "49 席，先到先坐",
+     "ic_ok": "yes",
+     "ic_note": "交通系 IC、信用卡感應、現金都能付；各種周遊券不能用。",
+     "freq": "照官方時刻表數：機場出發每天 5 班 11:45、13:45、15:15、17:15、18:45",
+     "freq_src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk05-timetable2025.pdf",
+     "luggage": null,
+     "buy": "車上付款",
+     "buy_src": "https://www.tokyobus.jp/okinawa/one-city-bus04/",
+     "src": "https://www.tokyobus.jp/okinawa/one-city-bus04/",
+     "notes": "直達北谷 Gateway（美濱美國村），每人 1,000 円（兒童 500）。"
+    },
+    {
+     "key": "limousine",
+     "name": "機場利木津巴士（沖繩巴士）",
+     "en": "Airport Limousine Bus (Okinawa Bus)",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：2026-12-01 起 A 區（北谷方向）機場出發每天只有 1 班（14:10）；C、CD 區往恩納度假飯店另有班次，DE、E、AB 區停駛中",
+     "freq_src": "https://okinawabus.com/wp/wp-content/uploads/2026/12/6b7984145d02a5577576ecc0632ca36d.pdf",
+     "luggage": null,
+     "buy": null,
+     "buy_src": null,
+     "src": "https://okinawabus.com/wp/ls/ls_timetable_fares/",
+     "notes": "① 號站牌上車，停沿線度假飯店。"
+    },
+    {
+     "key": "yanbaru_express",
+     "name": "やんばる急行巴士",
+     "en": "Yanbaru Expressway Bus",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "yes",
+     "ic_note": "全國交通系 IC（PiTaPa、OKICA 除外）、信用卡感應、PayPay、au PAY 等都能用。",
+     "freq": "照官方時刻表數：機場出發到記念公園（美麗海水族館）每天 8 班 10:10～19:40（2025-11-01 起；20:30 那班只到今歸仁村役場）",
+     "freq_src": "https://yanbaru-expressbus.com/wp-content/themes/ykb/download/time/251101-time-d.pdf",
+     "luggage": null,
+     "buy": "車上付款",
+     "buy_src": "https://yanbaru-expressbus.com/about-payment/",
+     "src": "https://yanbaru-expressbus.com/wp-content/themes/ykb/download/time/251101-time-d.pdf",
+     "notes": "往本部半島，記念公園前（中央門）與 Royal View Hotel 美ら海（水族館）同為 2,000 円。"
+    },
+    {
+     "key": "bus117",
+     "name": "117 號 高速巴士美ら海直行",
+     "en": "Route 117 Expressway Bus (Churaumi Direct)",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：機場出發每天 8 班 6:45～13:40",
+     "freq_src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "luggage": null,
+     "buy": null,
+     "buy_src": null,
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "notes": "② 號站牌上車，終點 Orion Hotel Motobu；那霸巴士、琉球巴士、沖繩巴士共同營運；沖繩路線巴士周遊券不能搭。"
+    },
+    {
+     "key": "bus143",
+     "name": "143 號 空港北谷線（沖繩巴士）",
+     "en": "Route 143 Airport–Chatan Line (Okinawa Bus)",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：平日 8 班 8:35～15:10，週六 6 班 10:05～17:20，週日與假日 6 班 10:40～17:25",
+     "freq_src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "luggage": null,
+     "buy": null,
+     "buy_src": null,
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "notes": "經 PARCO CITY 到北谷 Gateway。"
+    },
+    {
+     "key": "bus95",
+     "name": "95 號 空港あしびなー線（那霸巴士）",
+     "en": "Route 95 Airport–Ashibinaa Line (Naha Bus)",
+     "kind": "bus",
+     "seat": null,
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "照官方時刻表數：經 Outlet Ashibinaa 的班次每天 20 班 10:00～20:25（21:05、22:00 兩班只到 iias 沖繩豐崎）",
+     "freq_src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "luggage": null,
+     "buy": null,
+     "buy_src": null,
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000",
+     "notes": null
+    },
+    {
+     "key": "taxi",
+     "name": "計程車",
+     "en": "Taxi",
+     "kind": "taxi",
+     "seat": "包車",
+     "ic_ok": null,
+     "ic_note": null,
+     "freq": null,
+     "freq_src": null,
+     "luggage": null,
+     "buy": "機場計程車招呼站",
+     "buy_src": "https://www.naha-airport.co.jp/access/taxi/",
+     "src": "https://www.naha-airport.co.jp/access/taxi/",
+     "notes": "機場官網只有小型車車資參考表，註明是試算網站的估計值、不保證實際金額；沒有定額車資。"
+    }
+   ],
+   "routes": [
+    {
+     "to": "kokusai",
+     "to_name": "國際通",
+     "to_en": "Kokusai-dori",
+     "opt": "yui_rail",
+     "dest_station": "縣廳前站",
+     "dest_station_ja": "県庁前駅",
+     "dest_station_en": "Kenchomae",
+     "fare": 290,
+     "fare_ic": null,
+     "mins": "13",
+     "mins_kind": "官方票價表（那霸機場站出發）",
+     "transfers": 0,
+     "transfer_note": "縣廳前站在國際通西端；到東端的牧志站 320 円、16 分",
+     "src": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare"
+    },
+    {
+     "to": "miebashi",
+     "to_name": "美榮橋",
+     "to_en": "Miebashi",
+     "opt": "yui_rail",
+     "dest_station": "美榮橋站",
+     "dest_station_ja": "美栄橋駅",
+     "dest_station_en": "Miebashi",
+     "fare": 320,
+     "fare_ic": null,
+     "mins": "14",
+     "mins_kind": "官方票價表（那霸機場站出發）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare"
+    },
+    {
+     "to": "makishi",
+     "to_name": "牧志",
+     "to_en": "Makishi",
+     "opt": "yui_rail",
+     "dest_station": "牧志站",
+     "dest_station_ja": "牧志駅",
+     "dest_station_en": "Makishi",
+     "fare": 320,
+     "fare_ic": null,
+     "mins": "16",
+     "mins_kind": "官方票價表（那霸機場站出發）",
+     "transfers": 0,
+     "transfer_note": "國際通東端",
+     "src": "https://www.yui-rail.co.jp/routemap/nahakuko/?t=fare"
+    },
+    {
+     "to": "chatan",
+     "to_name": "北谷（美國村）",
+     "to_en": "Chatan (American Village)",
+     "opt": "tk05",
+     "dest_station": "北谷 Gateway",
+     "dest_station_ja": "北谷ゲートウェイ",
+     "dest_station_en": "Chatan Gateway",
+     "fare": 1000,
+     "fare_ic": null,
+     "mins": "60",
+     "mins_kind": "時刻表（機場出發，每天 5 班）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk05-timetable2025.pdf"
+    },
+    {
+     "to": "chatan",
+     "to_name": "北谷（美國村）",
+     "to_en": "Chatan (American Village)",
+     "opt": "limousine",
+     "dest_station": "北谷 Gateway",
+     "dest_station_ja": "北谷ゲートウェイ",
+     "dest_station_en": "Chatan Gateway",
+     "fare": 1000,
+     "fare_ic": null,
+     "mins": "72",
+     "mins_kind": "時刻表計算（機場 14:10 出發，每天 1 班）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://okinawabus.com/wp/wp-content/uploads/2026/12/6b7984145d02a5577576ecc0632ca36d.pdf"
+    },
+    {
+     "to": "chatan",
+     "to_name": "北谷（美國村）",
+     "to_en": "Chatan (American Village)",
+     "opt": "bus143",
+     "dest_station": "北谷 Gateway",
+     "dest_station_ja": "北谷ゲートウェイ",
+     "dest_station_en": "Chatan Gateway",
+     "fare": null,
+     "fare_ic": null,
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 0,
+     "transfer_note": "票價與車程還沒確認",
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000"
+    },
+    {
+     "to": "senaga",
+     "to_name": "瀨長島",
+     "to_en": "Senagajima",
+     "opt": "tk02",
+     "dest_station": "瀨長島飯店 Umikaji Terrace",
+     "dest_station_ja": "瀬長島ホテル ウミカジテラス",
+     "dest_station_en": "Senagajima Hotel Umikaji Terrace",
+     "fare": 250,
+     "fare_ic": null,
+     "mins": "18～22",
+     "mins_kind": "時刻表計算（機場出發）",
+     "transfers": 0,
+     "transfer_note": "下一站 Storyline 瀨長島也是 250 円",
+     "src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk0102-2026.pdf"
+    },
+    {
+     "to": "churaumi",
+     "to_name": "美麗海水族館",
+     "to_en": "Okinawa Churaumi Aquarium",
+     "opt": "yanbaru_express",
+     "dest_station": "記念公園前",
+     "dest_station_ja": "記念公園前",
+     "dest_station_en": "Kinen Koen Mae",
+     "fare": 2000,
+     "fare_ic": null,
+     "mins": "135～140",
+     "mins_kind": "時刻表計算（機場出發，每天 8 班 10:10～19:40）",
+     "transfers": 0,
+     "transfer_note": null,
+     "src": "https://yanbaru-expressbus.com/wp-content/themes/ykb/download/time/251101-time-d.pdf"
+    },
+    {
+     "to": "churaumi",
+     "to_name": "美麗海水族館",
+     "to_en": "Okinawa Churaumi Aquarium",
+     "opt": "bus117",
+     "dest_station": "Orion Hotel Motobu（終點）",
+     "dest_station_ja": "オリオンホテルモトブ",
+     "dest_station_en": "Orion Hotel Motobu",
+     "fare": null,
+     "fare_ic": null,
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 0,
+     "transfer_note": "票價、車程、有沒有停記念公園前都還沒確認",
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000"
+    },
+    {
+     "to": "ashibinaa",
+     "to_name": "Outlet Ashibinaa",
+     "to_en": "Outlet Mall Ashibinaa",
+     "opt": "tk02",
+     "dest_station": "Outlet Ashibinaa",
+     "dest_station_ja": "アウトレットモール あしびなー",
+     "dest_station_en": "Outlet Mall Ashibinaa",
+     "fare": 360,
+     "fare_ic": null,
+     "mins": "28～34",
+     "mins_kind": "時刻表計算（機場出發）",
+     "transfers": 0,
+     "transfer_note": "晚上最後兩班不停（平日最後一班停 Outlet 的是 19:57，週末 19:42）",
+     "src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk0102-2026.pdf"
+    },
+    {
+     "to": "ashibinaa",
+     "to_name": "Outlet Ashibinaa",
+     "to_en": "Outlet Mall Ashibinaa",
+     "opt": "bus95",
+     "dest_station": "Outlet Ashibinaa",
+     "dest_station_ja": "アウトレットモール あしびなー",
+     "dest_station_en": "Outlet Mall Ashibinaa",
+     "fare": null,
+     "fare_ic": null,
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 0,
+     "transfer_note": "票價與車程還沒確認",
+     "src": "https://www.busnavi-okinawa.com/top/ViewTimeTable?selectLang=ja&parentCompanyCode=9000&stationSid=70edc793-005e-4b3d-892c-a712acf7cb2a&busStopCode=16020000"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "yui_rail",
+     "name": "ゆいレール 1 日乘車券",
+     "en": "Yui Rail 1-Day Pass",
+     "price": 1000,
+     "who": "所有乘客（不限外國旅客）",
+     "valid": "購買後 24 小時內不限次數（兒童 500）",
+     "where": "ゆいレール各站",
+     "src": "https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/1day-pass/"
+    },
+    {
+     "opt": "yui_rail",
+     "name": "ゆいレール 2 日乘車券",
+     "en": "Yui Rail 2-Day Pass",
+     "price": 1800,
+     "who": "所有乘客（不限外國旅客）",
+     "valid": "購買後 48 小時內不限次數（兒童 900）",
+     "where": "ゆいレール各站",
+     "src": "https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/1day-pass/"
+    },
+    {
+     "opt": "yui_rail",
+     "name": "バスモノパス",
+     "en": "Bus & Monorail Pass",
+     "price": 1500,
+     "who": null,
+     "valid": "1 天內那霸巴士與ゆいレール不限次數（兒童 750）",
+     "where": null,
+     "src": "https://www.yui-rail.co.jp/ticketinfo-ticket/ticket/"
+    },
+    {
+     "opt": "yui_rail",
+     "name": "沖繩路線巴士周遊券",
+     "en": "Okinawa Bus Pass",
+     "price": 2000,
+     "who": "觀光客（可能被要求出示護照、縣外住址證明或回程機票；日本其他縣市的旅客也能買，不限外國旅客）",
+     "valid": "巴士 1 日 2,900（兒童 1,450）、3 日 5,800（2,900）；巴士＋ゆいレール 1 日 3,500（1,750）、3 日 6,400（3,200）；離峰 1 日券 2,000（1,000，9:00～16:00 上車）。111、117 號、利木津巴士與觀光巴士不能搭",
+     "where": "只有電子票（OTOPa）；那霸機場國內線、國際線觀光服務處也有販售",
+     "src": "https://www.okinawapass.com/",
+     "price_text": "2,000 円起（離峰 1 日券）"
+    }
+   ],
+   "unverified": [
+    "計程車定額車資：機場官網只有試算網站的估計值，沒有定額車資。",
+    "117 號美ら海直行巴士的票價、車程，以及有沒有停記念公園前。",
+    "143 號（往北谷）與 95 號（往 Outlet Ashibinaa）的票價與車程。",
+    "TK02 反方向（機場往波之上、國際通入口）的票價。",
+    "巴士的外國旅客專用票：沒有找到巴士公司官方販售、限外國旅客的票。",
+    "バスモノパス 的購買資格與販售地點。",
+    "機場利木津巴士能不能用 IC、座位與行李規定；A 區 12 月起只剩 1 班是不是暫時性的。",
+    "TK02、TK05、やんばる急行、117 號的座位與行李規定。",
+    "英文站名 Kenchomae、Miebashi、Makishi、Kinen Koen Mae、Chatan Gateway 是照羅馬拼音或直譯，官方英文名稱還沒確認。"
+   ]
   }
  ],
  "upcoming": [
@@ -1662,6 +2948,30 @@
    "airports": [
     "NRT"
    ]
+  },
+  {
+   "what": "新千歲機場聯絡巴士札幌都心線改版：分成「札幌站前・薄野」與「札幌都心飯店巡迴」兩條，新設只往機場方向的「薄野發機場直達」，全線增班；票價不變",
+   "date": "2026-12-11",
+   "src": "https://www.hokto.co.jp/information/49138/",
+   "airports": [
+    "CTS"
+   ]
+  },
+  {
+   "what": "千歲、札幌地區計程車冬季加成 2 成開始（到 2027-03-26）",
+   "date": "2026-12-10",
+   "src": "https://www.hokto.co.jp/hire-chitose/",
+   "airports": [
+    "CTS"
+   ]
+  },
+  {
+   "what": "西鐵巴士福岡地區一般路線車資 2027-02-27 起每段加 30 円（用 IC 或無現金付款折 30 円，實付不變），目前正在申請認可；高速巴士不在內",
+   "date": "2027-02-27",
+   "src": "https://www.nishitetsu.jp/bus/unchinkaitei_2027/",
+   "airports": [
+    "FUK"
+   ]
   }
  ],
  "conflicts": [
@@ -1679,6 +2989,54 @@
    "what": "京急的時間",
    "text": "京急英文頁寫第3航廈到新宿約 30 分、池袋約 38 分，沒算品川換車；京急自己的路線檢索是 39、47 分。本頁照檢索寫。",
    "src": "https://norikae.keikyu.co.jp/hnd-tokyo/norikae/N3"
+  },
+  {
+   "what": "JR 北海道周遊券的資格",
+   "text": "同一頁上方寫所有持非日本護照者都能用，下方換票說明仍留著「要出示有短期滯在章的護照」的文字，旁邊又註明 2025-04-01 起所有非日本護照持有者都可使用。本頁照 2025-04-01 起的寫法。",
+   "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+   "airports": [
+    "CTS"
+   ]
+  },
+  {
+   "what": "新千歲機場官網的時間",
+   "text": "機場官網的 JR 頁寫到札幌約 30 分，交通總覽頁寫電車約 40 分、巴士到 JR 札幌站約 1 小時 50 分；JR 時刻表最快 33 分，巴士時刻表國際線出發 65 分（12/10 以前約 71 分）。本頁照業者的時刻表寫。",
+   "src": "https://www.hokkaido-airports.com/ja/new-chitose/access/",
+   "airports": [
+    "CTS"
+   ]
+  },
+  {
+   "what": "中部國際機場 6 號乘車處的目的地",
+   "text": "機場官網寫 6 號乘車處往「栄・伏見・名古屋駅（名鉄バスセンター）」，名鐵巴士的セントレアリムジン頁只列名古屋東急飯店、栄、錦通本町、名古屋觀光飯店，沒有名鐵巴士中心。本頁照名鐵巴士寫。",
+   "src": "https://www.meitetsu-bus.co.jp/airport/limousine",
+   "airports": [
+    "NGO"
+   ]
+  },
+  {
+   "what": "福岡機場國際線⇔國內線接駁巴士車程",
+   "text": "福岡機場官網寫約 10 分鐘，西鐵「旅人」介紹頁寫約 11 分鐘。本頁照機場官網。",
+   "src": "https://www.fukuoka-airport.jp/access/bus2.html",
+   "airports": [
+    "FUK"
+   ]
+  },
+  {
+   "what": "やんばる急行巴士那霸機場上車站牌",
+   "text": "やんばる急行 2025-11-01 起的時刻表 PDF 寫國內線 2 號站牌，另一份時刻表 PDF 與那霸機場官網寫 1 號站牌。本頁照機場官網。",
+   "src": "https://yanbaru-expressbus.com/wp-content/themes/ykb/download/time/251101-time-d.pdf",
+   "airports": [
+    "OKA"
+   ]
+  },
+  {
+   "what": "TK05 北谷直行接駁上車站牌",
+   "text": "東京巴士 TK05 時刻表寫國內線航廈 1 樓 1 號站牌，那霸機場官網把 TK05 列在 ⑤ 號站牌。本頁照機場官網。",
+   "src": "https://www.tokyobus.jp/okinawa/wp-content/themes/tokyobus-okinawa/pdf/tk05-timetable2025.pdf",
+   "airports": [
+    "OKA"
+   ]
   }
  ]
 }
