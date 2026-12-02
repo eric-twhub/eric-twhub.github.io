@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-taipei-okayama",
- "generated": "2026-12-02 20:41",
+ "generated": "2026-12-02 21:04",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -27,7 +27,7 @@
  "reasons": [
   "這條航線平常最低落在 NT$6,613–NT$8,113，這張是近期 16 筆紀錄中第 1 低"
  ],
- "med": 12412,
+ "med": 12640,
  "n_rt": 16,
  "others": [
   {
