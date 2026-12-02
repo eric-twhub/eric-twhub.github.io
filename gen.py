@@ -1993,6 +1993,7 @@ def topnav(cur=''):
             + link('/nagoya/nabana-no-sato/', '🌸 名花之里燈海門票')
             + link('/japan-zao-juhyo/', '🌲 藏王樹冰點燈與雪怪車')
             + link('/japan-winter-illumination/', '✨ 1 月以後還看得到的冬季點燈')
+            + link('/japan-new-year-hours/', '🎍 跨年 12/31～1/3 店家電車營業時間')
             + link('/japan-snow-day-trip/', '⛄ 當天來回去哪裡看雪')
             + link('/miyazaki/takachiho-gorge/', '🚣 高千穗峽划船怎麼預約')
             + link('/ishigaki/ferry/', '⛴️ 石垣島離島船票怎麼買')
@@ -2147,6 +2148,7 @@ _AD_MAP = [
     ('tokyo/narita-airport-to-city', 'transfer'), ('tokyo/haneda-airport-to-city', 'transfer'),
     ('osaka/kansai-airport-to-city', 'transfer'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
+    ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
     ('japan-pokemon-cafe', 'esim'),
     ('japan-fujiko-museum', 'esim'),
@@ -3461,6 +3463,7 @@ _STK_PREFIX = sorted({
     '/japan-ginzan-onsen/': 'st/ginzan', '/japan-tsurunoyu/': 'st/rotenburo',
     '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman',
     '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
+    '/japan-new-year-hours/': 'st/calendar',
     '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
     '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
@@ -32613,6 +32616,186 @@ if os.path.exists('airport-city.json'):
         _apc_page(_a)
 
 
+# ---------- 跨年 2026～27 營業時間：百貨、電車跨夜、銀行 ATM、景點 ----------
+# 資料在 newyear.json（2026-12-02 查，只收業者自己的 2026-27 公告或官網常設規定）。只做營業時間與班次；
+# 倒數、初詣、除夜之鐘、初日出、燈飾歸主線的各地聖誕跨年頁（xmas-ny.json）。#rail 錨點主線那幾頁會連過來，不要改名。
+# kind：announced 公告、rule 常設規定、unverified 還沒公布（days 留空，不拿去年的時間填）。recheck 過了建置會提醒。
+if os.path.exists('newyear.json'):
+    NYH = json.load(open('newyear.json', encoding='utf-8'))
+    _nyh_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    _nyh_iso = _nyh_today.isoformat()
+    _nyh_it = NYH['items']
+    _nyh_due = [x['name'] for x in _nyh_it if x.get('recheck') and x['recheck'] <= _nyh_iso]
+    if _nyh_due and _nyh_iso <= '2027-01-04':
+        print(f'  ⚠ 跨年營業時間頁有 {len(_nyh_due)} 筆到了回查日（newyear.json 的 recheck）：' + '、'.join(_nyh_due[:6]) + ('…' if len(_nyh_due) > 6 else ''))
+    _NYH_WD = '一二三四五六日'
+    _NYH_CITY = [('tokyo', '東京'), ('yokohama', '橫濱'), ('osaka', '大阪'), ('kyoto', '京都'), ('kobe', '神戶'), ('nara', '奈良'),
+                 ('nagoya', '名古屋'), ('sapporo', '札幌'), ('fukuoka', '福岡'), ('all', '全國')]
+    _nyh_cn = dict(_NYH_CITY)
+    _NYH_SEC = [('dept', '百貨公司與 Outlet', ['dept', 'outlet']),
+                ('shops', '電器行、唐吉訶德、藥妝、超商', ['electronics', 'discount', 'drug', 'cvs']),
+                ('rail', '電車：跨年夜有沒有通宵、假日班表', ['rail', 'subway', 'airport']),
+                ('bank', '銀行、ATM、郵局', ['bank', 'post']),
+                ('sight', '景點、觀景台、樂園', ['sight', 'deck', 'theme'])]
+
+    def _nyh_md(iso, wd=True):
+        d = datetime.date.fromisoformat(iso)
+        return f'{d.month}/{d.day}' + (f'（{_NYH_WD[d.weekday()]}）' if wd else '')
+
+    def _nyh_day(v):
+        s = html.escape(v)
+        if v.startswith('休') or v.startswith('全館休') or v.startswith('一般休業'):
+            return f'<b class="nyx">{s}</b>'
+        return s
+
+    def _nyh_card(x):
+        rows = ''.join(f'<dt>{_nyh_md(k)}</dt><dd>{_nyh_day(v)}</dd>' for k, v in sorted(x['days'].items()))
+        tag = '常設規定' if x['kind'] == 'rule' else (f'{_nyh_md(x["announced"], False)} 公布' if x.get('announced') else '官方公告')
+        jp = x['jp'] if x['jp'] != x['name'] else ''
+        return (f'<div class="memo nyc" data-c="{x["city"]}"><b class="mt">{html.escape(x["name"])}</b>'
+                f'<p class="wnjp">{html.escape(jp + ("・" if jp else "") + _nyh_cn.get(x["city"], ""))}</p>'
+                + (f'<dl>{rows}</dl>' if rows else '')
+                + (f'<p class="wnn">{html.escape(x["summary"])}</p>' if x.get('summary') else '')
+                + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a>'
+                f'<span class="nytag">{tag}</span></p></div>')
+
+    def _nyh_pend(x):
+        note = x.get('note') or ('還沒公布' + (f'；去年 {_nyh_md(x["last_year_announced"], False)} 公布' if x.get('last_year_announced') else ''))
+        lk = x.get('src') or x.get('last_year_src')
+        return (f'<li data-c="{x["city"]}"><b>{html.escape(x["name"])}</b>（{_nyh_cn.get(x["city"], "")}）：{html.escape(note)}'
+                + (f' <a href="{html.escape(lk)}" target="_blank" rel="nofollow noopener">官網</a>' if lk else '') + '</li>')
+
+    def _nyh_d(x, iso):
+        return x['days'].get(iso, '')
+
+    # 結論與 FAQ 用的清單：從資料算，不手寫店名
+    _nyh_dept = [x for x in _nyh_it if x['cat'] == 'dept' and x['kind'] != 'unverified']
+    _nyh_open2 = [x['name'] for x in _nyh_dept if _nyh_d(x, '2027-01-02') and not _nyh_d(x, '2027-01-02').startswith('休')]
+    _nyh_shut2 = [x['name'] for x in _nyh_dept if _nyh_d(x, '2027-01-02').startswith('休')]
+    _nyh_open1 = [x['name'] for x in _nyh_it if x['cat'] in ('dept', 'outlet') and _nyh_d(x, '2027-01-01')
+                  and not _nyh_d(x, '2027-01-01').startswith('休')]
+    _nyh_rails = [x for x in _nyh_it if x['cat'] in ('rail', 'subway') and x['kind'] == 'announced']
+    # 「末班後有臨時車」的（JR 東西）另列一行，不算有通宵也不算不通宵；名稱裡有「、」的用 short 短名
+    def _nyh_sn(x):
+        return x.get('short') or x['name']
+    _nyh_extra = [x for x in _nyh_rails if '臨時車' in _nyh_d(x, '2026-12-31') + (x.get('summary') or '') and 'JR' in x['name']]
+    _nyh_allnight = [_nyh_sn(x) for x in _nyh_rails if x not in _nyh_extra and '通宵' in _nyh_d(x, '2026-12-31')
+                     and not any(w in _nyh_d(x, '2026-12-31') for w in ('無通宵', '不通宵', '不是通宵'))]
+    _nyh_nonight = [_nyh_sn(x) for x in _nyh_rails if x not in _nyh_extra
+                    and ('無通宵' in _nyh_d(x, '2026-12-31') or '不通宵' in (x.get('summary') or ''))]
+    _nyh_pending_rail = [_nyh_sn(x) for x in _nyh_it if x['cat'] in ('rail', 'subway') and x['kind'] == 'unverified' and '新幹線' not in x['name']]
+    _nyh_past = _nyh_iso > '2027-01-04'
+    _nyh_n_ann = sum(1 for x in _nyh_it if x['kind'] != 'unverified')
+
+    _nyh_faq = [
+        ('元旦日本的百貨公司有開嗎？',
+         ('本頁收的百貨元旦全部休。' if not [n for n in _nyh_open1 if n in [x['name'] for x in _nyh_dept]] else '')
+         + ('只休元旦、1/2 就開的有：' + '、'.join(_nyh_open2) + '。' if _nyh_open2 else '')
+         + ('1/1、1/2 都休的有：' + '、'.join(_nyh_shut2) + '。' if _nyh_shut2 else '')
+         + ('元旦照開的是 ' + '、'.join(n for n in _nyh_open1 if n not in [x['name'] for x in _nyh_dept]) + '。'
+            if [n for n in _nyh_open1 if n not in [x['name'] for x in _nyh_dept]] else '')),
+        ('跨年夜（12/31）日本的電車有通宵嗎？',
+         ('已經公告會通宵的只有：' + '、'.join(_nyh_allnight) + '。' if _nyh_allnight else '')
+         + '已經公告不通宵的有：' + '、'.join(_nyh_nonight) + '。'
+         + 'JR 東日本首都圈與 JR 西日本大阪環狀線末班車後有臨時車，但不是整晚通宵。'
+         + ('還沒公布的：' + '、'.join(_nyh_pending_rail) + '。' if _nyh_pending_rail else '')),
+        ('跨年夜可以去 ATM 領錢嗎？',
+         '郵儲銀行（ゆうちょ）的 ATM 12/31 21:00 到 1/1 7:00 暫停，超商裡的小型 ATM 除外；1/1～1/3 車站、商場與超商裡的郵儲 ATM 整天收手續費。'
+         'Seven 銀行 ATM 年末年始有沒有暫停還沒確認。要領現金，12/31 晚上 9 點前先領好比較保險。'),
+        ('年末年始可以去銀行換日幣嗎？',
+         '銀行窗口 12/31～1/3 依法休息，換外幣的窗口也一樣；機場的兌換所不在這個規定裡，各家自己公告。'),
+        ('唐吉訶德、Bic Camera 元旦有開嗎？',
+         '兩家的 2026～27 公告都還沒出。唐吉訶德去年 12/24 才公布，當時約 660 家元旦營業；Bic Camera 去年 12/19 公布。'),
+        ('元旦去景點會不會白跑？',
+         '有幾個要注意：SHIBUYA SKY 元旦一般票不開放（只有日出活動票），札幌電視塔元旦全館休，'
+         '大阪城天守閣與京都國立博物館 1/2 才開。東京國立博物館元旦中午就開，晴空塔、海遊館反而提早開門。'),
+    ]
+    _nyh_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                         for q, a in _nyh_faq]}, ensure_ascii=False)
+
+    _nyh_secs = ''
+    for _k, _lab, _cats in _NYH_SEC:
+        _xs = [x for x in _nyh_it if x['cat'] in _cats]
+        _ok = [x for x in _xs if x['kind'] != 'unverified']
+        _pd = [x for x in _xs if x['kind'] == 'unverified']
+        _intro = ''
+        if _k == 'rail':
+            _intro = ('<div class="pick"><b>跨年夜通宵一覽</b><ul>'
+                      + (f'<li><b>有通宵</b>：{"、".join(_nyh_allnight)}</li>' if _nyh_allnight else '')
+                      + f'<li><b>不通宵</b>：{"、".join(_nyh_nonight)}</li>'
+                      + '<li><b>末班後有臨時車（不是通宵）</b>：JR 東日本首都圈 6 條路線；JR 西日本大阪環狀線、夢咲線到 3 點左右</li>'
+                      + (f'<li><b>還沒公布</b>：{"、".join(_nyh_pending_rail)}</li>' if _nyh_pending_rail else '')
+                      + '</ul></div>'
+                      '<p class="ap">「土休日ダイヤ」是假日班表：平日上班時段的班次會少一些，搭車前用業者的時刻查詢看當天。</p>')
+        if _k == 'dept':
+            _intro = ('<p class="ap">12/31 大多 17:00～18:00 就關，要辦免稅的早點去，免稅櫃台有最後受理時間（例如橫濱高島屋 12/31 是 17:30）。'
+                      f'初賣當天的福袋整理在 <a href="{U("/japan-fukubukuro/")}">2027 福袋怎麼買</a>。</p>')
+        _nyh_secs += (f'<h2 id="{_k}">{_lab}</h2>' + _intro
+                      + (f'<div class="memos">{"".join(_nyh_card(x) for x in _ok)}</div>' if _ok else '')
+                      + (f'<h3>還沒公布的</h3><ul class="nyp">{"".join(_nyh_pend(x) for x in _pd)}</ul>' if _pd else ''))
+
+    _nyh_css = ('<style>.nyx{color:var(--acc)}.nytag{font-size:.76rem;color:var(--dim);margin-left:.6em}'
+                '.nyc dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:.4em 0}.nyc dt{color:var(--dim);font-size:.86rem;white-space:nowrap}'
+                '.nyc dd{margin:0}.wnjp{font-size:.8rem;color:var(--dim);margin:.1em 0 .3em}'
+                '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}'
+                '.nyf{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 1em}.nyf button{border:1px solid var(--line);background:var(--card);'
+                'border-radius:999px;padding:4px 12px;font:inherit;font-size:.88rem;cursor:pointer;color:inherit}'
+                '.nyf button[aria-pressed="true"]{background:var(--acc);color:#fff;border-color:var(--acc)}'
+                '.nyhide{display:none!important}</style>')
+    _nyh_js = ('<script>(function(){var f=document.querySelector(".nyf");if(!f)return;'
+               'f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var c=b.dataset.c;'
+               'f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});'
+               'document.querySelectorAll(".nyc,.nyp li").forEach(function(el){var k=el.dataset.c;'
+               'el.classList.toggle("nyhide",!(c==="all"||k===c||k==="all"))});});})();</script>')
+    _nyh_used = {x['city'] for x in _nyh_it}
+
+    write('japan-new-year-hours/index.html',
+      head('日本跨年 2026～27 營業時間：百貨、電車跨夜通宵、銀行 ATM、景點 12/31～1/3 開不開',
+           '日本年末年始 12/29～1/4 哪些店休、哪些照開：高島屋、大丸、三越伊勢丹等百貨元旦與 1/2 的營業時間，'
+           '跨年夜哪些電車通宵（京成、近鐵、名古屋地下鐵）、哪些不通宵，銀行窗口與郵儲 ATM 暫停時段，'
+           '晴空塔、SHIBUYA SKY、海遊館、大阪城等景點年末年始時間，全部引官方公告；還沒公布的列出去年公布日。',
+           'japan-new-year-hours/',
+           '<script type="application/ld+json">' + _nyh_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('跨年營業時間', None)])
+      + _nyh_css
+      + '<article class="art">'
+      + '<h1>日本跨年 2026～27：百貨、電車、銀行、景點 12/31～1/3 開不開</h1>'
+      + f'<p class="by">更新於 {NYH["checked"]}・資料來自各店家、鐵道與景點官方公告</p>'
+      + ('<p class="ap"><mark>2026～27 年末年始已經過了</mark>，以下是當時的公告。</p>' if _nyh_past else '')
+      + '<p class="ap">日本的年末年始（12/29～1/3）很多店會休，元旦休最多。這頁只整理<mark>營業時間與班次</mark>：'
+        f'百貨、電器行、電車、銀行 ATM、付費景點，目前收了 {_nyh_n_ann} 筆官方公告或常設規定；還沒公布的列在各段最後，附去年公布的日期。</p>'
+      + '<div class="pick"><b>先講結論</b><ul>'
+      + (f'<li><b>百貨</b>：元旦幾乎都休。{"、".join(_nyh_open2)} 1/2 就開；{"、".join(_nyh_shut2[:5])}{"等" if len(_nyh_shut2) > 5 else ""} 1/1、1/2 都休。12/31 多半 17:00～18:00 就關。</li>'
+         if _nyh_open2 or _nyh_shut2 else '')
+      + (f'<li><b>電車</b>：跨年夜整晚通宵的只有 {"、".join(_nyh_allnight)}（京成只到京成成田站，不到成田機場）。東京 Metro、都營、JR 都沒有通宵。12/30～1/3 多數業者跑假日班表。</li>'
+         if _nyh_allnight else '')
+      + '<li><b>錢</b>：銀行窗口 12/31～1/3 休；郵儲 ATM 12/31 21:00～1/1 7:00 暫停。</li>'
+      + '<li><b>景點</b>：SHIBUYA SKY 元旦一般票不開、札幌電視塔元旦全休、大阪城與京都國立博物館 1/2 才開。</li>'
+      + '</ul></div>'
+      + '<nav class="atoc"><b>這篇有</b><ol>'
+      + ''.join(f'<li><a href="#{k}">{lab}</a></li>' for k, lab, _ in _NYH_SEC)
+      + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+      + '<div class="nyf" role="group" aria-label="只看某個城市"><button type="button" data-c="all" aria-pressed="true">全部</button>'
+      + ''.join(f'<button type="button" data-c="{k}" aria-pressed="false">{v}</button>' for k, v in _NYH_CITY if k != 'all' and k in _nyh_used)
+      + '</div>'
+      + _nyh_secs
+      + f'<p class="ap">年末年始晚上落地：<a href="{U("/japan-airport-last-train/")}">機場末班車</a>、'
+        f'<a href="{U("/tokyo/narita-airport-to-city/")}">成田</a>、<a href="{U("/tokyo/haneda-airport-to-city/")}">羽田</a>、'
+        f'<a href="{U("/osaka/kansai-airport-to-city/")}">關西機場</a>到市區怎麼搭。1 月還看得到的燈飾：'
+        f'<a href="{U("/japan-winter-illumination/")}">冬季點燈</a>。</p>'
+      + '<div id="faq"></div>' + faq_visible(_nyh_faq)
+      + (('<details class="more"><summary>官方頁面要注意的地方</summary><ul>'
+          + ''.join(f'<li><b>{html.escape(c["item"])}</b>：{html.escape(c["text"])} '
+                    f'<a href="{html.escape(c["src"])}" target="_blank" rel="nofollow noopener">官網</a></li>' for c in NYH['conflicts'])
+          + '</ul></details>') if NYH.get('conflicts') else '')
+      + '<p class="disc">營業時間以各店家、業者官方公告為準，分店可能不同，整理可能有疏漏。'
+        f'查證於 {NYH["checked"]}，還沒公布的項目公布後會補上，但不一定即時。</p>'
+      + '</article>' + _nyh_js
+      + foot())
+    pages.append(('/japan-new-year-hours/', 0.7))
+
+
 # 觀景台登記表：東京、關西、九州三個區塊各自把每一處登記進來，城市頁與用途頁（在九州區塊後面）從這裡挑。
 OBS = []
 # 觀景台「附近順便去」：資料在 deck-nearby.json（{地區: {段落 id: [{name, ja, how, src, page?}]}}），只收官網或觀光局寫到的鄰近關係。
@@ -39031,6 +39214,8 @@ SEARCH_SYN = [
     ['rapi:t', 'rapit', 'ラピート', '南海特急'],
     ['單軌電車', '東京單軌', 'モノレール', 'monorail'],
     ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
+    ['跨年', '年末年始', '元旦', '新年', '正月', '過年', 'new year', 'newyear'],
+    ['通宵', '終夜運転', '跨夜', '末班車延長'],
     ['銀山溫泉', 'ginzan'],
     ['溫泉', 'onsen'],
     ['鶴之湯', '鶴の湯', 'tsurunoyu'],
