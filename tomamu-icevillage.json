@@ -1,0 +1,436 @@
+{
+ "checked": "2026-12-02",
+ "name": "星野 TOMAMU 愛絲冰城（冰之村）",
+ "name_ja": "星野リゾート トマム アイスヴィレッジ",
+ "name_en": "Ice Village, Hoshino Resorts TOMAMU",
+ "season": {
+  "start": "2026-12-20",
+  "end": "2027-03-10",
+  "text": "2026～27 季預定 2026/12/20 至 2027/3/10。各冰屋與體驗在區域開放後，依結冰狀況準備好才陸續開放；期間與內容可能因天候變更。",
+  "src": "https://www.snowtomamu.jp/winter/icevillage/"
+ },
+ "hours": [
+  {
+   "period": "2026/12/20～2027/3/10（預定）",
+   "open": "17:00",
+   "close": "22:00",
+   "last_entry": "21:30",
+   "note": "只在晚上開放。當天營業狀況以 Tomamu Concierge（線上禮賓部）公告為準。",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  }
+ ],
+ "closed_days": {
+  "text": "官方沒有列固定公休日；期間與內容可能因天候變更，當天是否營業以 Tomamu Concierge 公告為準。",
+  "src": "https://www.snowtomamu.jp/winter/icevillage/"
+ },
+ "fees": [
+  {
+   "who": "7 歲以上（非住客）",
+   "price": 600,
+   "price_text": "入場費 600 日圓（含稅）",
+   "note": "住客與當日來回的旅客都能入場。",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "who": "Tomamu The Tower、RISONARE Tomamu 住客",
+   "price": 0,
+   "price_text": "免費（部分住宿方案除外）",
+   "note": "住客在入住手續前可到各飯店櫃台領取愛絲冰城等設施的使用券。",
+   "src": "https://www.snowtomamu.jp/winter/faq/"
+  },
+  {
+   "who": "6 歲以下",
+   "price": null,
+   "price_text": "官方只寫 7 歲以上收 600 日圓，沒有寫明 6 歲以下的費用",
+   "note": "",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  }
+ ],
+ "reservation": {
+  "needed": "partial",
+  "text": "冰之酒店住宿體驗、冰之下午茶要預約（2026/9/18 起開放預約）；入場本身官方沒有寫要預約。",
+  "src": "https://www.snowtomamu.jp/winter/icevillage/"
+ },
+ "highlights": [
+  {
+   "name": "冰之教堂",
+   "name_ja": "氷の教会",
+   "en": "Ice Chapel",
+   "what": "用一整塊無接縫的冰打造的教堂，祭壇、十字架、走道、椅子都是冰與雪做的。",
+   "hours": "2027/1/20～2/14，參觀 20:30～21:55（17:00、19:00 舉行婚禮）",
+   "price": "參觀官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之教堂音樂會",
+   "name_ja": "氷の教会コンサート",
+   "en": "Ice Chapel Concert",
+   "what": "在冰教堂裡演奏冰做的樂器「冰琴」，搭配聖歌隊合唱。",
+   "hours": "2027/1/20～2/14，20:00～20:15",
+   "price": "免費",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之酒店",
+   "name_ja": "氷のホテル",
+   "en": "Ice Hotel",
+   "what": "整個房間都是冰做的，可以住一晚，備有寒地用睡袋。",
+   "hours": "2027/1/20～2/20；參觀 17:00～17:20、18:20～19:20、20:20～21:00；住宿 21:40～隔天 8:00",
+   "price": "參觀免費；住宿每人每晚 28,000 日圓（要預約）",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之下午茶",
+   "name_ja": "氷のアフタヌーンティー",
+   "en": "Ice Afternoon Tea",
+   "what": "在冰之酒店裡吃的茶點套餐，7 種點心放在冰做的點心架上。",
+   "hours": "2027/1/20～2/20，17:30、19:30 兩場（每場 40 分鐘），每組最多 2 人",
+   "price": "每人 7,500 日圓（要預約）",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之酒吧",
+   "name_ja": "氷のBar",
+   "en": "Ice Bar",
+   "what": "冰做的吧台和酒櫃，飲料裝在冰杯裡，有含酒精和無酒精。",
+   "hours": "2026/12/20 起，17:00～22:00（21:45 最後點餐）",
+   "price": "附冰杯飲料 1,500 日圓起",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之餐廳",
+   "name_ja": "氷のレストラン",
+   "en": "Ice Restaurant",
+   "what": "冰之起司鍋、冰山馬賽魚湯等用冰做容器的料理。",
+   "hours": "2026/12/20 起，17:00～22:00（21:30 最後點餐）",
+   "price": "冰山馬賽魚湯 1,500 日圓、冰之起司鍋 1,500 日圓等",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之甜點屋",
+   "name_ja": "氷のスイーツショップ",
+   "en": "Ice Sweets Shop",
+   "what": "白巧克力冰棒等甜點，也賣烤棉花糖用的棉花糖。",
+   "hours": "2026/12/30 起，17:00～22:00（21:30 最後點餐）",
+   "price": "白巧克力冰棒 1,000 日圓等",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之溜滑梯",
+   "name_ja": "氷の滑り台",
+   "en": "Ice Slide",
+   "what": "從愛絲冰城的展望台一路滑到街上的冰溜滑梯，另有小孩用的小型溜滑梯。",
+   "hours": "17:00～22:00",
+   "price": "官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "溜冰場",
+   "name_ja": "アイスリンク",
+   "en": "Ice Rink",
+   "what": "天然低溫結成的溜冰場，今年加了投影冰晶圖案的燈光，可租冰鞋。",
+   "hours": "17:00～21:45（21:30 最後受理）",
+   "price": "冰鞋租借 1,000 日圓",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之精品店",
+   "name_ja": "氷のブティック",
+   "en": "Ice Boutique",
+   "what": "租借服裝拍照，附一張原創明信片。",
+   "hours": "2026/12/30 起，17:00～22:00（21:00 最後受理）",
+   "price": "服裝租借＋明信片 1 張 1,500 日圓（1 小時）",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之相片館",
+   "name_ja": "氷の写真館",
+   "en": "Ice Photo Studio",
+   "what": "今年新增，有冰暖爐與動物壁畫的拍照空間。",
+   "hours": "2026/12/30 起，17:00～22:00",
+   "price": "官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之美術館商店・冰之郵局",
+   "name_ja": "氷のミュージアムショップ・氷の郵便屋",
+   "en": "Ice Museum Shop / Ice Post Office",
+   "what": "賣原創商品；買明信片投進冰郵筒可以寄到世界各地。",
+   "hours": "2026/12/20 起，17:00～22:00",
+   "price": "感溫明信片 500 日圓、明信片 250 日圓等",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "兒童冰雪樂園",
+   "name_ja": "氷のキッズドーム",
+   "en": "Ice Kids Dome",
+   "what": "給小孩玩的冰迷宮。",
+   "hours": "2026/12/20 起，17:00～22:00",
+   "price": "官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之美術館",
+   "name_ja": "氷の美術館",
+   "en": "Ice Museum",
+   "what": "介紹冰屋怎麼蓋、有什麼歷史的展示館。",
+   "hours": "2026/12/20 起，17:00～22:00",
+   "price": "官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "冰之廣場・冰之氣溫塔",
+   "name_ja": "氷の広場・氷の気温塔",
+   "en": "Ice Plaza / Ice Temperature Tower",
+   "what": "有暖爐可以取暖，氣溫塔顯示當下氣溫，可拍照留念。",
+   "hours": "17:00～22:00",
+   "price": "官方沒列費用",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "name": "霧冰平台",
+   "name_ja": "霧氷テラス",
+   "en": "Terrace of Frosted Tree",
+   "what": "海拔 1,088 公尺的展望台，搭雲海纜車一趟就到，可以看樹木結滿霧冰和日高山脈；有室內的 KUMO Cafe。官方公布 2025～26 季霧冰平均發生率 63%（12 月 72%、1 月 58%、2 月 48%、3 月 42%）。",
+   "hours": "2026/12/1～2027/4/5。12/1～12/25：9:00～15:00 末班上行（15:30 末班下行）；12/26～1/19：9:00～15:30 末班上行（16:00 末班下行）；1/20～2/10：7:45～15:30 末班上行（16:00 末班下行，7:45～9:00 不能以滑雪為目的搭乘）；2/11～3/31：9:00～15:30（16:00 末班下行）；4/1～4/5：9:00～15:00（15:30 末班下行）",
+   "price": "雲海纜車來回：大人（12 歲以上）2,500 日圓、7～11 歲 1,600 日圓、寵物 500 日圓；持滑雪纜車票免費。票在度假村中心（Resort Center）的售票處買。",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "name": "SHIBARE time",
+   "name_ja": "シバレタイム",
+   "en": "SHIBARE time",
+   "what": "一年最冷的時期在霧冰平台舉辦的晨間活動，運氣好可以看到鑽石塵。",
+   "hours": "2027/1/20～2/10，7:45～9:00",
+   "price": "活動免費、不用預約（上山仍要付纜車費）",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "name": "霧冰晨間奢華茶點",
+   "name_ja": "霧氷モーニングハイティー",
+   "en": "Frosted Tree Morning High Tea",
+   "what": "在霧冰平台的 KUMO Cafe 吃的早晨茶點套餐，每天 3 組、每組最多 2 人，住客和當日來回都能訂。",
+   "hours": "2027/1/1～2/28，8:00～9:00",
+   "price": "每人 7,500 日圓（含稅，另付纜車費），要在一週前預約",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  }
+ ],
+ "access": [
+  {
+   "from": "札幌",
+   "steps": "札幌站搭 JR 特急「大空」或「十勝」（おおぞら／とかち）直達 TOMAMU 站，不用轉車。停 TOMAMU 站的列車全車指定席，沒有自由席。TOMAMU 站沒有售票處，要事先買好車票（站員駐點車站、JR 東日本 JR-EAST Train Reservation、或 Tomamu The Tower 內的指定席售票機，售票機不收現金）。到站後轉度假村接駁巴士。",
+   "fare": 5880,
+   "fare_note": "乘車券 3,520 日圓＋特急指定席 2,360 日圓＝5,880 日圓（單程，大人）。",
+   "mins": "約 1 小時 35 分～1 小時 50 分",
+   "transfers": 0,
+   "last_back": "20:20 TOMAMU 站發（特急十勝 10 號），22:05 到札幌",
+   "trains": "2027/1/20 的時刻：TOMAMU 往札幌每天 10 班（7:41、8:58、9:52、10:58、12:15、13:59、14:51、16:35、18:44、20:20 發）；札幌往 TOMAMU 也是每天 10 班，最早 6:48 發。",
+   "src": [
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E3%83%88%E3%83%9E%E3%83%A0&via_node01=&via_node02=&via_node03=&year=2027&month=01&day=20&hour=9&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E3%83%88%E3%83%9E%E3%83%A0&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2027&month=01&day=20&hour=18&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php?node=%E3%83%88%E3%83%9E%E3%83%A0&linename=%EF%BC%AA%EF%BC%B2%E7%9F%B3%E5%8B%9D%E7%B7%9A&directionname=%E6%9C%AD%E5%B9%8C&next_node_id=451&directionname2=%E5%B8%AF%E5%BA%83%E3%83%BB%E9%87%A7%E8%B7%AF%7C453",
+    "https://www.snowtomamu.jp/winter/access/"
+   ]
+  },
+  {
+   "from": "新千歲機場（JR）",
+   "steps": "新千歲機場站搭快速 Airport（エアポート）到南千歲站（約 3 分鐘），換特急「大空」或「十勝」到 TOMAMU 站。到站後轉度假村接駁巴士。",
+   "fare": 4230,
+   "fare_note": "乘車券 2,550 日圓＋南千歲到 TOMAMU 的特急指定席 1,680 日圓＝4,230 日圓（快速 Airport 坐自由席；若坐快速 Airport 的指定席 u-seat 再加 1,000 日圓，合計 5,230 日圓）。",
+   "mins": "約 1 小時 10 分～1 小時 20 分",
+   "transfers": 1,
+   "last_back": "20:20 TOMAMU 站發（特急十勝 10 號，南千歲轉車），21:38 到新千歲機場",
+   "src": [
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&arv_node=%E3%83%88%E3%83%9E%E3%83%A0&via_node01=&via_node02=&via_node03=&year=2027&month=01&day=20&hour=10&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E3%83%88%E3%83%9E%E3%83%A0&arv_node=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&via_node01=&via_node02=&via_node03=&year=2027&month=01&day=20&hour=19&minute=0&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+    "https://www.snowtomamu.jp/winter/access/"
+   ]
+  },
+  {
+   "from": "札幌（巴士）",
+   "steps": "北海道 Access Network 的 TOMAMU 巴士（Bus Liner），2026/12/1～2027/3/30 每天行駛，要預約。札幌往 TOMAMU：7701 班 7:50 從札幌市內的 New Otani Inn 札幌（ニューオータニイン札幌）發，10:50 到 TOMAMU Resort Center、10:55 到 The Tower；7709 班 18:10 札幌發、經新千歲機場，21:40 到 The Tower。使用日 9 天前都沒人預約的班次不開。",
+   "fare": 7000,
+   "fare_note": "官方標示每人 7,000 日圓（3～11 歲 6,000 日圓），預約頁按方向分開訂。",
+   "mins": "約 3 小時",
+   "transfers": 0,
+   "last_back": "往札幌末班：7710 班 16:00 The Tower、16:10 Resort Center 發，19:55 到札幌（比愛絲冰城 17:00 開放還早，看完冰城回札幌只能搭 JR）",
+   "src": [
+    "https://www.snowtomamu.jp/bus_26w/",
+    "https://www.access-n.jp/winter2026/skibus/detail/sapporo_tomamu.html"
+   ]
+  },
+  {
+   "from": "新千歲機場（巴士）",
+   "steps": "同一條 Bus Liner，新千歲機場國內線航廈 10:00、12:20、14:20、16:20、19:30 發（國際線航廈 14:30、16:30、19:40 發），分別約 12:00、14:20、16:30、18:30、21:40 到 Tomamu The Tower。要預約，9 天前沒人預約的班次不開。",
+   "fare": 6000,
+   "fare_note": "官方標示每人 6,000 日圓（3～11 歲 5,000 日圓）。",
+   "mins": "約 2 小時～2 小時 10 分",
+   "transfers": 0,
+   "last_back": "往新千歲機場末班：7710 班 16:00 The Tower 發，18:20 到國內線航廈",
+   "src": [
+    "https://www.snowtomamu.jp/bus_26w/",
+    "https://www.access-n.jp/winter2026/skibus/detail/chitose_tomamu.html"
+   ]
+  },
+  {
+   "from": "TOMAMU 站",
+   "steps": "度假村接駁巴士配合列車到站時間在站前等候，住客和當日來回的旅客都能搭；站前沒車時，用 TOMAMU 站 2 號月台的專用電話叫車。上車時告訴司機要去哪個設施。從度假村回車站的接駁要預約，到達時先跟櫃台說要搭 JR。",
+   "fare": null,
+   "fare_note": "官方沒有寫接駁巴士的費用。",
+   "mins": "到 Tomamu The Tower 約 5 分鐘，到 RISONARE Tomamu 約 10 分鐘",
+   "transfers": 0,
+   "last_back": null,
+   "src": [
+    "https://www.snowtomamu.jp/winter/access/",
+    "https://www.snowtomamu.jp/winter/faq/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "name": "北海道鐵路周遊券",
+   "en": "Hokkaido Rail Pass",
+   "price": 22000,
+   "price_text": "連續 5 日：預購 22,000 日圓、車站購買 23,000 日圓；連續 7 日 28,000／29,000 日圓；連續 10 日 37,000／38,000 日圓（兒童 6～11 歲半價）",
+   "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本（在留卡、護照影本不受理）。",
+   "covers": "JR 北海道全線（北海道新幹線除外）的特急、快速、普通列車普通車廂指定席與自由席，可坐到 TOMAMU 站；部分 JR 北海道巴士。度假村內設施的費用不含在內。",
+   "where": "日本境外旅行社的兌換券、JR-EAST Train Reservation，或北海道指定車站（新千歲機場站、札幌站有護照讀取售票機）。",
+   "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+  },
+  {
+   "name": "札幌－富良野區域鐵路周遊券",
+   "en": "Sapporo-Furano Area Pass",
+   "price": 11000,
+   "price_text": "預購 11,000 日圓、車站購買 12,000 日圓（兒童 6～11 歲 5,500／6,000 日圓），連續 4 天",
+   "who": "持非日本護照的外國旅客；兌換或購買時要出示有效護照正本。",
+   "covers": "官方條款寫明「不含 TOMAMU、ROYCE'Town」，這張不能坐到 TOMAMU；在範圍外下車要補區間票價與費用。",
+   "where": "新千歲機場站、札幌站、旭川站，或日本境外旅行社、JR-EAST Train Reservation",
+   "src": "https://www.jrhokkaido.co.jp/global/chinese/ticket/railpass/index.html"
+  }
+ ],
+ "rules": [
+  {
+   "text": "愛絲冰城可帶狗（要繫牽繩），但冰之教堂內與餐飲店內不能進；雲海纜車內要放寵物籠（大型犬除外），KUMO Cafe 不能帶寵物。",
+   "src": "https://www.snowtomamu.jp/winter/faq/"
+  },
+  {
+   "text": "度假村全區禁止使用空拍機（事先取得許可的採訪除外）。",
+   "src": "https://www.snowtomamu.jp/winter/faq/"
+  },
+  {
+   "text": "度假村內未經許可不能以營業為目的拍攝或錄音。",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "text": "度假村全區禁止放煙火。",
+   "src": "https://www.snowtomamu.jp/winter/faq/"
+  }
+ ],
+ "winter_tips": [
+  {
+   "text": "冬天非常冷，平均約零下 10 度，1 月下旬到 2 月偶爾早上會到零下 30 度左右；空氣乾燥，冷到會痛，耳罩、手套、頸套等遮住皮膚的裝備一定要帶。",
+   "src": "https://www.snowtomamu.jp/winter/faq/"
+  },
+  {
+   "text": "愛絲冰城的期間與內容可能因天候變更，各冰屋依結冰狀況陸續開放；去之前看 Tomamu Concierge 的當天營業資訊。",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "text": "霧冰不是每天都有，營業期間內也可能因天氣沒有霧冰或暫停營業。",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "text": "TOMAMU 站只停特急，全車指定席；車站沒有售票處，要先買好回程車票。",
+   "src": "https://www.snowtomamu.jp/winter/access/"
+  }
+ ],
+ "unverified": [
+  "6 歲以下入場是否免費，官方只寫 7 歲以上收 600 日圓。",
+  "冰之溜滑梯、溜冰場、兒童冰雪樂園、冰之美術館、冰之相片館本身要不要另外付費，官方沒寫（溜冰場只列冰鞋租借 1,000 日圓）。",
+  "冰之教堂參觀要不要另外付費，官方只列參觀時間。",
+  "入場要不要預約，官方沒寫。",
+  "TOMAMU 站到度假村的接駁巴士要不要錢，官方沒寫；從站到愛絲冰城的路線（下車點、步行距離）官方沒寫。",
+  "雲海纜車 6 歲以下的費用官方沒寫。",
+  "Bus Liner 的 7,000／6,000 日圓是單程還是來回，官方頁面沒寫明。",
+  "JR 特急指定席料金在年末年始等旺季是否加價官方沒寫明（12/29 與 1/20 的官方票價都是 2,360 日圓），以購票時售價為準。",
+  "TOMAMU 站每天的班次與時刻會依日期調整（例如 12/29 札幌 9:56 發有一班 1/20 沒有），出發前再查當天時刻。"
+ ],
+ "conflicts": [
+  {
+   "what": "冰之溜滑梯最後入場",
+   "text": "繁中頁寫 17:00～22:00、最後入場 21:30；日文頁只寫 17:00～22:00，沒寫最後入場。本頁照日文。",
+   "src": "https://www.snowtomamu.jp/winter/cn/icevillage/"
+  },
+  {
+   "what": "冰之酒吧最後點餐",
+   "text": "日文、英文頁寫 21:45 最後點餐；繁中頁寫「下午9點45分」。本頁照日文 21:45。",
+   "src": "https://www.snowtomamu.jp/winter/cn/icevillage/"
+  },
+  {
+   "what": "持滑雪纜車票搭雲海纜車",
+   "text": "日文、英文頁寫持滑雪纜車票（リフト券）免費；繁中頁另寫「單程票除外」。本頁照日文，搭乘前在售票處確認。",
+   "src": "https://www.snowtomamu.jp/winter/cn/frosttree/"
+  },
+  {
+   "what": "Bus Liner 能不能當日來回搭",
+   "text": "TOMAMU 官方巴士頁寫從札幌當日來回滑雪的旅客在 Resort Center 上下車較方便；營運的北海道 Access Network 共通注意事項寫「スキーバスは基本として乗降車地区ホテルにご宿泊のお客様に限り利用可能」（原則上限上下車地區的飯店住客）。本頁照 TOMAMU 官方路線說明，當日來回可搭，預約時再確認。",
+   "src": "https://www.access-n.jp/winter2026/skibus/detail/sapporo_tomamu.html"
+  }
+ ],
+ "upcoming": [
+  {
+   "what": "愛絲冰城開放（預定）",
+   "date": "2026-12-20",
+   "kind": "on",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "冰之甜點屋、冰之相片館、冰之精品店開放",
+   "date": "2026-12-30",
+   "kind": "from",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "霧冰晨間奢華茶點開始",
+   "date": "2027-01-01",
+   "kind": "from",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "what": "冰之教堂、冰之酒店、冰之下午茶開放；SHIBARE time 開始",
+   "date": "2027-01-20",
+   "kind": "from",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "SHIBARE time 結束",
+   "date": "2027-02-10",
+   "kind": "until",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  },
+  {
+   "what": "冰之教堂與音樂會結束",
+   "date": "2027-02-14",
+   "kind": "until",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "冰之酒店、冰之下午茶結束",
+   "date": "2027-02-20",
+   "kind": "until",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "愛絲冰城結束（預定）",
+   "date": "2027-03-10",
+   "kind": "until",
+   "src": "https://www.snowtomamu.jp/winter/icevillage/"
+  },
+  {
+   "what": "霧冰平台冬季營業結束",
+   "date": "2027-04-05",
+   "kind": "until",
+   "src": "https://www.snowtomamu.jp/winter/frosttree/"
+  }
+ ]
+}

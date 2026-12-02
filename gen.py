@@ -1993,6 +1993,8 @@ def topnav(cur=''):
             + link('/japan-asahiyama-zoo/', '🐧 旭山動物園企鵝散步時間')
             + link('/nagoya/nabana-no-sato/', '🌸 名花之里燈海門票')
             + link('/japan-zao-juhyo/', '🌲 藏王樹冰點燈與雪怪車')
+            + link('/japan-tomamu-ice-village/', '🧊 TOMAMU 愛絲冰城（冰之村）')
+            + link('/japan-snow-monkey/', '🐒 地獄谷雪猴泡溫泉')
             + link('/japan-winter-illumination/', '✨ 1 月以後還看得到的冬季點燈')
             + link('/japan-new-year-hours/', '🎍 跨年 12/31～1/3 店家電車營業時間')
             + link('/japan-snow-day-trip/', '⛄ 當天來回去哪裡看雪')
@@ -2202,6 +2204,7 @@ _AD_MAP = [
     ('japan-asahiyama-zoo', 'esim'),
     ('nagoya/nabana-no-sato', 'activity2'),
     ('japan-zao-juhyo', 'esim'),
+    ('japan-tomamu-ice-village', 'activity2'), ('japan-snow-monkey', 'activity2'),
     ('miyazaki/takachiho-gorge', 'car'),
     ('ishigaki/ferry', 'car'),
     ('japan-tsurunoyu', 'transport'),
@@ -3481,7 +3484,7 @@ _STK_PREFIX = sorted({
     '/sapporo/new-chitose-airport-to-city/': 'st/luggage', '/nagoya/chubu-airport-to-city/': 'st/luggage',
     '/fukuoka/fukuoka-airport-to-city/': 'st/luggage', '/okinawa/naha-airport-to-city/': 'st/luggage',
     '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
-    '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
+    '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
     '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk',
@@ -32304,6 +32307,368 @@ if os.path.exists('winter.json'):
       + foot())
     pages.append(('/japan-snow-day-trip/', 0.7))
 
+# ---------- 冬季限定景點：星野 TOMAMU 愛絲冰城、地獄谷野猿公苑（雪猴泡湯） ----------
+# 資料在 tomamu-icevillage.json、jigokudani.json（2026-12-02 查，設施官網、JR 北海道、長野電鐵、長電巴士官網）。
+# 兩頁欄位相同，共用一個產生函式；結論句與 FAQ 的日期、價格、車資、末班都從資料當場拿，抓不到那句就不放。
+# upcoming 的 kind：on＝那天、from＝那天起、until＝到那天為止；季節結束後頁面會標「這一季已經結束」。
+_WS_TODAY = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+_WS_WD = '一二三四五六日'
+
+
+def _ws_t(s):
+    s = re.sub(r'（https?://[^）]*）', '', s or '')
+    s = re.sub(r'(\d) ?日圓', r'\1 円', s)
+    return html.escape(s, quote=False)
+
+
+def _ws_d(s, wd=True):
+    d = datetime.date.fromisoformat(s)
+    return f'{d.month}/{d.day}' + (f'（{_WS_WD[d.weekday()]}）' if wd else '')
+
+
+def _ws_hm(s):
+    return re.sub(r'^0(\d)', r'\1', s or '')
+
+
+def _ws_who(w):
+    w = w or ''
+    if '非日本' in w or '外國旅客' in w and '沒有限定' not in w:
+        return '拿台灣護照來觀光的可以買'
+    if '沒有限定' in w or '不限' in w:
+        return '不限國籍'
+    return ''
+
+
+def _ws_page(D, cfg):
+    url = cfg['url']
+    s_from = datetime.date.fromisoformat(D['season']['start']) if D['season'].get('start') else None
+    s_to = datetime.date.fromisoformat(D['season']['end']) if D['season'].get('end') else None
+    past = bool(s_to and _WS_TODAY > s_to)
+    picks, faq = cfg['picks'](D), cfg['faq'](D)
+    hrs = D['hours']
+
+    def _src_host(u):
+        return u.split('//')[1].split('/')[0] if '//' in u else u
+
+    srcs, hosts = [], set()
+    for x in ([D['season']] + hrs + D['fees'] + [D['reservation']] + D['highlights'] + D['passes']):
+        if x.get('src') and x['src'] not in srcs:
+            srcs.append(x['src'])
+    for a in D['access']:
+        for u in (a['src'] if isinstance(a.get('src'), list) else [a.get('src')]):
+            if u and u not in srcs:
+                srcs.append(u)
+
+    ups = sorted(D.get('upcoming') or [], key=lambda u: u['date'])
+    up_rows = []
+    for u in ups:
+        d = datetime.date.fromisoformat(u['date'])
+        if d < _WS_TODAY:
+            continue
+        lab = {'on': '', 'from': ' 起', 'until': ' 為止'}.get(u.get('kind'), '')
+        up_rows.append(f'<li><b>{_ws_d(u["date"])}{lab}</b>：{_ws_t(u["what"])}</li>')
+
+    hr_rows = ''.join(
+        f'<div class="apr"><div class="apm"><b>{_ws_t(h["period"])}</b>'
+        + (f'<small>{_ws_t(h["note"])}</small>' if h.get('note') else '') + '</div>'
+        f'<div class="apv" data-l="時間">{_ws_hm(h["open"])}～{_ws_hm(h["close"])}</div>'
+        f'<div class="apv" data-l="最後入場">{_ws_hm(h["last_entry"]) if h.get("last_entry") else "官網沒寫"}</div></div>'
+        for h in hrs)
+    fee_rows = ''.join(
+        f'<div class="apr wsf"><div class="apm"><b>{_ws_t(f["who"])}</b>'
+        + (f'<small>{_ws_t(f["note"])}</small>' if f.get('note') else '') + '</div>'
+        f'<div class="apv" data-l="費用">{_ws_t(f.get("price_text") or (str(f["price"]) + " 円" if f.get("price") is not None else "官網沒寫"))}</div></div>'
+        for f in D['fees'])
+
+    def _hl(h):
+        rows = [('什麼時候', h.get('hours')), ('費用', h.get('price'))]
+        return (f'<div class="memo"><b class="mt">{_ws_t(h["name"])}</b>'
+                + f'<p class="wnn" style="margin:.2em 0 .4em;color:inherit">{_ws_t(h.get("what"))}</p><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl></div>')
+
+    def _ac(a):
+        fare = (f'{a["fare"]:,} 円' if a.get('fare') else '')
+        rows = [('怎麼搭', a.get('steps')), ('車資', (fare + '：' if fare else '') + (a.get('fare_note') or '')),
+                ('時間', a.get('mins')), ('換車', ('直達' if not a.get('transfers') else f'換 {a["transfers"]} 次') if a.get('fare') else None),
+                ('最後一班回程', a.get('last_back'))]
+        return (f'<div class="memo"><b class="mt">從{_ws_t(a["from"])}</b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl></div>')
+
+    def _ps(p):
+        lab = _ws_who(p.get('who'))
+        rows = [('價格', p.get('price_text') or (f'{p["price"]:,} 円' if p.get('price') else None)),
+                ('誰能買', (lab + '。' if lab else '') + (p.get('who') or '')),
+                ('含什麼', p.get('covers')), ('哪裡買', p.get('where'))]
+        return (f'<div class="memo"><b class="mt">{_ws_t(p["name"])}</b><dl>'
+                + ''.join(f'<dt>{k}</dt><dd>{_ws_t(v)}</dd>' for k, v in rows if v) + '</dl>'
+                + (f'<p class="lk"><a href="{html.escape(p["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if p.get('src') else '')
+                + '</div>')
+
+    status = ''
+    if s_from and _WS_TODAY < s_from:
+        status = f'今年 {_ws_d(D["season"]["start"])}開放，還有 {(s_from - _WS_TODAY).days} 天。'
+    elif s_from and s_to and s_from <= _WS_TODAY <= s_to:
+        status = cfg.get('in_season', '現在是開放期間，到 {end}為止。').format(end=_ws_d(D['season']['end']))
+
+    ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                     "mainEntity": [{"@type": "Question", "name": q,
+                                     "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a)}}
+                                    for q, a in faq]}, ensure_ascii=False)
+    ev = ''
+    if cfg.get('event') and s_from and s_to:
+        ev = json.dumps({"@context": "https://schema.org", "@type": "Event", "name": cfg['event'],
+                         "startDate": D['season']['start'], "endDate": D['season']['end'],
+                         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                         "eventStatus": "https://schema.org/EventScheduled",
+                         "location": {"@type": "Place", "name": D['name_ja'],
+                                      "address": {"@type": "PostalAddress", "addressLocality": cfg['locality'],
+                                                  "addressRegion": cfg['region'], "addressCountry": "JP"}}},
+                        ensure_ascii=False)
+    toc = [('when', '什麼時候開'), ('fee', '費用與預約'), ('see', cfg['see_h']), ('access', '怎麼去')]
+    if D['passes']:
+        toc.append(('pass', '優惠票'))
+    toc += [('rule', '規定與冬天要注意的事')] + ([('next', '接下來的日期')] if up_rows else []) + [('faq', '常見問題')]
+    body = (
+        f'<h1>{html.escape(cfg["h1"])}</h1>'
+        f'<p class="by">更新於 {D["checked"]}・{html.escape(cfg["by"])}</p>'
+        + (f'<p class="warn">{html.escape(cfg["past"])}</p>' if past else '')
+        + f'<p class="ap">{cfg["lede"]}</p>'
+        + '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks if p) + '</ul></div>'
+        + '<nav class="atoc"><b>這篇有</b><ol>' + ''.join(f'<li><a href="#{k}">{v}</a></li>' for k, v in toc) + '</ol></nav>'
+        + '<h2 id="when">什麼時候開、幾點開</h2>'
+        + f'<p class="ap">{(html.escape(status) + " ") if status and not past else ""}{_ws_t(D["season"]["text"])}</p>'
+        + f'<div class="aprs">{hr_rows}</div>'
+        + f'<p class="ap"><b>公休</b>：{_ws_t(D["closed_days"]["text"])}</p>'
+        + '<h2 id="fee">費用與預約</h2>'
+        + f'<div class="aprs">{fee_rows}</div>'
+        + f'<p class="ap"><b>要不要預約</b>：{_ws_t(D["reservation"]["text"])}</p>'
+        + f'<h2 id="see">{html.escape(cfg["see_h"])}</h2>'
+        + '<div class="memos">' + ''.join(_hl(h) for h in D['highlights']) + '</div>'
+        + '<h2 id="access">怎麼去</h2>'
+        + (f'<p class="ap">{cfg["access_lede"]}</p>' if cfg.get('access_lede') else '')
+        + '<div class="memos">' + ''.join(_ac(a) for a in D['access']) + '</div>'
+        + (('<h2 id="pass">優惠票</h2><div class="memos">' + ''.join(_ps(p) for p in D['passes']) + '</div>') if D['passes'] else '')
+        + '<h2 id="rule">規定與冬天要注意的事</h2>'
+        + '<h3>現場規定</h3><ul>' + ''.join(f'<li>{_ws_t(r["text"])}</li>' for r in D['rules']) + '</ul>'
+        + '<h3>冬天要注意</h3><ul>' + ''.join(f'<li>{_ws_t(r["text"])}</li>' for r in D['winter_tips']) + '</ul>'
+        + (('<h2 id="next">接下來的日期</h2><ul>' + ''.join(up_rows) + '</ul>') if up_rows else '')
+        + '<p class="ap">' + re.sub(r'href="(/[^"]*)"', lambda m: 'href="' + U(m.group(1)) + '"', cfg['see_also']) + '</p>'
+        + '<div id="faq"></div>' + faq_visible(faq)
+        + (('<details class="more"><summary>官方寫法不一致</summary><ul>'
+            + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_ws_t(c["text"])}</li>' for c in D['conflicts'])
+            + '</ul></details>') if D.get('conflicts') else '')
+        + (('<details class="more"><summary>還沒確認的</summary><ul>'
+            + ''.join(f'<li>{_ws_t(u)}</li>' for u in D['unverified']) + '</ul></details>') if D.get('unverified') else '')
+        + '<details class="more"><summary>資料來源</summary><ul>'
+        + ''.join(f'<li><a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">{html.escape(_src_host(u))}</a></li>'
+                  for u in srcs if not (_src_host(u) in hosts or hosts.add(_src_host(u))))
+        + '</ul></details>'
+        + f'<p class="disc">日期、價格與車資以設施與各業者官方公告為準，整理可能有疏漏。查證於 {D["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+    )
+    css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+           '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+           '.apr.wsf{grid-template-columns:minmax(0,1fr) 13em}'
+           '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+           '@media(max-width:600px){.apr,.apr.wsf{grid-template-columns:repeat(2,minmax(0,1fr))}.apm{grid-column:1/-1}'
+           '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+           '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+    write(url.strip('/') + '/index.html',
+          head(cfg['title'], cfg['desc'](D), url.strip('/') + '/',
+               '<script type="application/ld+json">' + ld + '</script>'
+               + ('<script type="application/ld+json">' + ev + '</script>' if ev else ''))
+          + topnav() + crumbs([('首頁', '/'), cfg['crumb'], (cfg['short'], None)])
+          + css + '<article class="art">' + body + '</article>' + foot())
+    pages.append((url, 0.7))
+    print(f'   {cfg["short"]}頁：{D["season"].get("start") or "日期未公布"}～{D["season"].get("end") or ""}'
+          f'{"（已結束）" if past else ""}、看點 {len(D["highlights"])}、交通 {len(D["access"])}')
+
+
+def _ws_get(D, key, kw):
+    if key == 'access':
+        return next((x for x in D[key] if x['from'].startswith(kw)), None)
+    return next((x for x in D[key] if kw in (x.get('name') or x.get('who') or '')), None)
+
+
+def _ws_rx(pat, s, g=1):
+    m = re.search(pat, s or '')
+    return m.group(g) if m else None
+
+
+# --- TOMAMU 愛絲冰城 ---
+def _tm_picks(D):
+    h = D['hours'][0]
+    fee = next((f for f in D['fees'] if f.get('price')), None)
+    jr = next((a for a in D['access'] if a['from'] == '札幌'), None)
+    bus = _ws_get(D, 'access', '札幌（巴士')
+    bus_last = _ws_rx(r'([\d:]+) Resort Center 發', (bus or {}).get('last_back'))
+    ch = _ws_get(D, 'highlights', '冰之教堂')
+    ht = next((x for x in D['highlights'] if x['name'] == '冰之酒店'), None)
+    fr = _ws_get(D, 'highlights', '霧冰平台')
+    fr_p = _ws_rx(r'大人（12 歲以上）([\d,]+)', (fr or {}).get('price'))
+    hp = _ws_get(D, 'passes', '北海道鐵路')
+    sf = _ws_get(D, 'passes', '富良野')
+    out = []
+    if D['season'].get('start'):
+        out.append(f'<b>開放期間</b>：{_ws_d(D["season"]["start"])}～{_ws_d(D["season"]["end"])}（官方寫預定），'
+                   f'每天 {_ws_hm(h["open"])}～{_ws_hm(h["close"])}'
+                   + (f'，最後入場 {_ws_hm(h["last_entry"])}' if h.get('last_entry') else '') + '，<mark>只在晚上開</mark>。')
+    if fee:
+        out.append(f'<b>不住 TOMAMU 也能進</b>：入場費 7 歲以上 {fee["price"]:,} 円，住客免費（部分住宿方案除外）。')
+    if jr and jr.get('fare'):
+        out.append(f'<b>從札幌當天來回只能搭 JR</b>：特急直達 TOMAMU 站 {jr["fare"]:,} 円、{_ws_t(jr["mins"])}，全車指定席；'
+                   + (f'回札幌末班 {_ws_t(jr["last_back"])}。' if jr.get('last_back') else '')
+                   + (f'Bus Liner 回札幌的末班 {bus_last} 就開走了，比冰城 {_ws_hm(h["open"])} 開門還早。' if bus_last else ''))
+    if ch and ht:
+        ht_p = _ws_rx(r'住宿每人每晚 ([\d,]+) 日圓', ht['price']) or ''
+        out.append(f'<b>冰之教堂、冰之酒店比較晚開</b>：教堂 {_ws_t(ch["hours"].split("，")[0])}，'
+                   f'冰之酒店 {_ws_t(ht["hours"].split("；")[0])}' + (f'，住一晚每人 {ht_p} 円，要預約。' if ht_p else '。'))
+    if fr and fr_p:
+        out.append(f'<b>白天可以上霧冰平台</b>：雲海纜車來回大人 {fr_p} 円，霧冰不是每天都有。')
+    if hp and sf:
+        out.append(f'<b>周遊券</b>：{html.escape(hp["name"])}可以坐到 TOMAMU 站；{html.escape(sf["name"])}<mark>不含 TOMAMU</mark>。')
+    return out
+
+
+def _tm_faq(D):
+    h = D['hours'][0]
+    fee = next((f for f in D['fees'] if f.get('price')), None)
+    jr = next((a for a in D['access'] if a['from'] == '札幌'), None)
+    cj = _ws_get(D, 'access', '新千歲機場（JR')
+    ch = _ws_get(D, 'highlights', '冰之教堂')
+    ht = next((x for x in D['highlights'] if x['name'] == '冰之酒店'), None)
+    fr = _ws_get(D, 'highlights', '霧冰平台')
+    sf = _ws_get(D, 'passes', '富良野')
+    q = []
+    if fee:
+        q.append(('不住 TOMAMU 可以去冰之村嗎？',
+                  f'可以。非住客 7 歲以上入場費 {fee["price"]:,} 円，當日來回的旅客也能進；'
+                  'Tomamu The Tower、RISONARE Tomamu 的住客免費（部分住宿方案除外）。'))
+    if jr and jr.get('fare'):
+        q.append(('從札幌當天來回冰之村可以嗎？',
+                  f'可以，但回程要搭 JR。冰城 {_ws_hm(h["open"])} 才開，札幌到 TOMAMU 站特急 {jr["fare"]:,} 円、{_ws_t(jr["mins"])}，'
+                  + (f'回札幌末班 {_ws_t(jr["last_back"])}。' if jr.get('last_back') else '')
+                  + 'TOMAMU 站沒有售票處，回程車票要先買好。'))
+    if cj and cj.get('fare'):
+        q.append(('從新千歲機場怎麼去 TOMAMU？', _ws_t(cj['steps']) + f' 車資 {cj["fare"]:,} 円，{_ws_t(cj["mins"])}。'))
+    if ch and ht:
+        q.append(('冰之教堂、冰之酒店什麼時候開？',
+                  f'冰之教堂 {_ws_t(ch["hours"])}；冰之酒店 {_ws_t(ht["hours"])}，{_ws_t(ht["price"])}。'))
+    if fr:
+        q.append(('霧冰平台怎麼上去、多少錢？', f'{_ws_t(fr["what"])} 費用：{_ws_t(fr["price"])}'))
+    if sf:
+        q.append(('外國旅客周遊券能坐到 TOMAMU 嗎？',
+                  '北海道鐵路周遊券可以；' + html.escape(sf['name']) + '不行：' + _ws_t(sf['covers'])))
+    if D['winter_tips']:
+        q.append(('晚上多冷、要穿什麼？', _ws_t(D['winter_tips'][0]['text'])))
+    return q
+
+
+# --- 地獄谷野猿公苑 ---
+def _jg_picks(D):
+    h = D['hours'][0]
+    on = next((f for f in D['fees'] if '網路' in f['who'] and '大人' in f['who']), None)
+    walk = next((f for f in D['fees'] if '現場' in f['who'] and '大人' in f['who']), None)
+    ex = _ws_get(D, 'access', '長野站（急行巴士')
+    rl = _ws_get(D, 'access', '長野站（長野電鐵')
+    pr = _ws_get(D, 'passes', 'SNOW MONKEY PASS')
+    pb = _ws_get(D, 'passes', 'for Bus')
+    jr = _ws_get(D, 'passes', 'JR 東日本')
+    out = [f'<b>冬季開園</b> {_ws_hm(h["open"])}～{_ws_hm(h["close"])}，全年無休，但會因天候或猴子的行動臨時休園。'
+           '官方說猴子泡溫泉多在天冷的 12～3 月左右，<mark>不是全天都在泡</mark>，也可能整天都沒出現。']
+    if on and walk:
+        out.append(f'<b>先買網路票</b>：大人 {on["price"]:,} 円（現場 {walk["price"]:,} 円）。冬季入園網路票優先，沒票可能要等，人多時進不去。')
+    if ex and ex.get('fare'):
+        _exs = _ws_rx(r'(\d{4})/(\d+)/(\d+)～', ex.get('steps'), 0)
+        _exd = datetime.date(*map(int, _exs.rstrip('～').split('/'))) if _exs else None
+        out.append(f'<b>從長野站最省事</b>：急行巴士 Ex24 直達スノーモンキーパーク站'
+                   + (f'（{_exd.month}/{_exd.day} 起）' if _exd and _exd > _WS_TODAY else '')
+                   + f'，{ex["fare"]:,} 円、{_ws_t(_ws_rx(r"^([^，]+)", ex["mins"]))}'
+                   + (f'；回長野末班 {_ws_t(_ws_rx(r"^([^（]+)", ex["last_back"]))}' if ex.get('last_back') else '')
+                   + (f'。巴士來回加入園的套票 {pb["price"]:,} 円' if pb and pb.get('price') else '') + '。')
+    if rl and rl.get('fare') and pr and pr.get('price') and on:
+        sep = rl['fare'] * 2 + on['price']
+        diff = sep - pr['price']
+        out.append(f'<b>最省錢</b>：長野電鐵加路線巴士單程 {rl["fare"]:,} 円；'
+                   + (f'雪猴通票 {pr["price"]:,} 円含電車一日、巴士來回和入園，比分開買（車資來回加網路入園票 {sep:,} 円）便宜 {diff:,} 円。'
+                      if diff > 0 else f'雪猴通票 {pr["price"]:,} 円含電車一日、巴士來回和入園。'))
+    out.append('<b>下車還要走 30～35 分鐘</b>未鋪裝的山路，冬天積雪結冰，穿雪靴、帶簡易冰爪。')
+    if jr:
+        out.append(f'<b>JR 東日本鐵路周遊券</b>可以坐新幹線到長野，但<mark>長野電鐵不能用</mark>，要另外買票。')
+    return out
+
+
+def _jg_faq(D):
+    on = next((f for f in D['fees'] if '網路' in f['who'] and '大人' in f['who']), None)
+    ex = _ws_get(D, 'access', '長野站（急行巴士')
+    rl = _ws_get(D, 'access', '長野站（長野電鐵')
+    tk = _ws_get(D, 'access', '東京')
+    pr = _ws_get(D, 'passes', 'SNOW MONKEY PASS')
+    q = [('猴子什麼時候會泡溫泉？', _ws_t(D['highlights'][0]['what']) + ' 公苑每週會發布猴子大約幾點到、幾點走的預報，官網也有即時影像，出發前可以先看。'),
+         ('要先買票嗎？', _ws_t(D['reservation']['text']))]
+    if on:
+        q[1] = (q[1][0], q[1][1] + f' 網路票大人 {on["price"]:,} 円。')
+    if ex and ex.get('fare'):
+        q.append(('從長野站怎麼去？',
+                  f'最直接是長野站東口的急行巴士 Ex24，{ex["fare"]:,} 円、{_ws_t(ex["mins"])}。'
+                  + (f'或搭長野電鐵到湯田中再轉路線巴士，單程 {rl["fare"]:,} 円。' if rl and rl.get('fare') else '')))
+    if tk and tk.get('fare'):
+        q.append(('從東京當天來回可以嗎？',
+                  f'{_ws_t(tk["steps"])} 車資合計約 {tk["fare"]:,} 円（{_ws_t(tk["fare_note"])}），{_ws_t(tk["mins"])}。'
+                  '公苑 16:00 閉園，官方請遊客在閉園前 30 分鐘抵達，早上出發比較從容。'))
+    if pr:
+        q.append(('雪猴通票（SNOW MONKEY PASS）划算嗎？',
+                  f'{pr["price"]:,} 円：{_ws_t(pr["covers"])} {_ws_t(pr["who"])}'))
+    if len(D['winter_tips']) > 1:
+        q.append(('要走多遠、要穿什麼？', _ws_t(D['winter_tips'][0]['text']) + ' ' + _ws_t(D['winter_tips'][1]['text'])))
+    selfie = next((r for r in D['rules'] if '自拍棒' in r['text']), None)
+    if selfie:
+        q.append(('可以用自拍棒、空拍機嗎？', '不行。' + _ws_t(selfie['text'])))
+    return q
+
+
+_WS_PAGES = [
+    ('tomamu-icevillage.json', {
+        'url': '/japan-tomamu-ice-village/', 'crumb': ('北海道', '/hokkaido/'), 'short': 'TOMAMU 愛絲冰城',
+        'title': '星野 TOMAMU 愛絲冰城（冰之村）2026～27：開放日期、入場費、冰之教堂與冰之酒店、從札幌怎麼去',
+        'h1': '星野 TOMAMU 愛絲冰城（冰之村）2026～27：幾號開、要不要錢、從札幌當天來回怎麼搭',
+        'by': '資料來自星野 TOMAMU 與 JR 北海道官網',
+        'past': '2026～27 這一季的愛絲冰城已經結束，下面是這一季的資料；下一季日期公布後會更新。',
+        'lede': '北海道 TOMAMU 度假村每年冬天用冰蓋出一座小鎮，有冰做的教堂、酒吧、旅館和溜滑梯，只在晚上點燈開放。'
+                '不住度假村也能買票進去，但回札幌的巴士比冰城開門還早收班，當天來回要算好 JR 末班。',
+        'see_h': '裡面有什麼',
+        'access_lede': 'TOMAMU 站只停特急，全車指定席，站內沒有售票處；到站後轉度假村的免費接駁巴士（官方沒寫費用，住客和當日來回都能搭）。',
+        'see_also': '北海道冬天其他活動：<a href="/sapporo/snow-festival/">札幌雪祭 2027</a>、'
+                    '<a href="/sapporo/otaru-snow-light-path/">小樽雪燈之路 2027</a>、<a href="/japan-ryuhyo-monogatari/">流冰物語號</a>；'
+                    '從新千歲機場進札幌，看<a href="/sapporo/new-chitose-airport-to-city/">新千歲機場到札幌</a>。',
+        'event': '星野 TOMAMU 愛絲冰城 2026～27', 'locality': '勇払郡占冠村', 'region': '北海道',
+        'picks': _tm_picks, 'faq': _tm_faq,
+        'desc': lambda D: (f'星野 TOMAMU 愛絲冰城 2026～27 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
+                           f'每天 {_ws_hm(D["hours"][0]["open"])}～{_ws_hm(D["hours"][0]["close"])}，非住客入場費、'
+                           '冰之教堂與冰之酒店開放日、霧冰平台纜車、從札幌與新千歲機場怎麼去、回程末班。'),
+    }),
+    ('jigokudani.json', {
+        'url': '/japan-snow-monkey/', 'crumb': ('中部・北陸', '/chubu/'), 'short': '地獄谷野猿公苑',
+        'in_season': '現在是冬季開園時間，到 {end}為止。',
+        'title': '地獄谷野猿公苑（雪猴泡溫泉）2026～27：冬季開園時間、門票、網路票、從長野和東京怎麼去',
+        'h1': '地獄谷野猿公苑：看雪猴泡溫泉要幾點去、門票、從長野和東京怎麼去',
+        'by': '資料來自地獄谷野猿公苑、長野電鐵與長電巴士官網',
+        'past': '這一季的冬季資料已經過期，下面是 2026～27 冬季的內容；新一季公布後會更新。',
+        'lede': '長野縣山之內町的地獄谷野猿公苑，冬天可以看到野生日本獼猴泡在溫泉裡取暖。'
+                '猴子是野生的，不保證會出現；從巴士站還要在雪地走 30 分鐘以上。',
+        'see_h': '看什麼',
+        'access_lede': '最近的車站是長野電鐵的湯田中站，從長野站搭急行巴士可以直達公苑前的スノーモンキーパーク站。',
+        'see_also': '冬天其他看雪的地方：<a href="/japan-snow-day-trip/">當天來回看雪</a>、<a href="/japan-zao-juhyo/">藏王樹冰</a>、'
+                    '<a href="/japan-ginzan-onsen/">銀山溫泉</a>；JR 周遊券怎麼用，看<a href="/japan-jr-pass/">JR Pass 劃位</a>。',
+        'picks': _jg_picks, 'faq': _jg_faq,
+        'desc': lambda D: (f'地獄谷野猿公苑冬季 {_ws_hm(D["hours"][0]["open"])}～{_ws_hm(D["hours"][0]["close"])}，'
+                           '猴子什麼時候泡溫泉、網路票與現場票價、冬季網路票優先入園、長野站急行巴士、雪猴通票、要走多遠穿什麼。'),
+    }),
+]
+for _wf, _wc in _WS_PAGES:
+    if os.path.exists(_wf):
+        _ws_page(json.load(open(_wf, encoding='utf-8')), _wc)
+
+
 # ---------- 機場進市區怎麼選：成田、羽田、關西 ----------
 # 資料在 airport-city.json（2026-12-02 查，每個數字引業者或機場官網）。三頁共用一個產生函式，
 # 結論句裡的車資與時間都從資料當場拿，資料改了句子跟著變。upcoming 的日期過了而資料還沒重查，建置時會提醒。
@@ -40107,6 +40472,12 @@ SEARCH_SYN = [
     ['名花之里', 'なばなの里', 'nabana'],
     ['旭山動物園', 'asahiyama'],
     ['藏王', 'zao'],
+    ['冰之村', '冰村', '冰之城', '愛絲冰城', 'アイスヴィレッジ', 'ice village', 'icevillage'],
+    ['tomamu', 'トマム', '星野tomamu', '星野トマム', '占冠'],
+    ['霧冰平台', '霧氷テラス', '霧冰', '雲海纜車'],
+    ['地獄谷', '野猿公苑', '地獄谷野猿公苑', 'jigokudani'],
+    ['雪猴', '猴子泡湯', '猴子泡溫泉', 'snow monkey', 'スノーモンキー', '泡湯猴子'],
+    ['湯田中', '長野電鐵', '長野電鉄', '長電'],
     ['樹冰', '雪怪'],
     ['點燈', '燈飾', '燈海', '光雕', 'illumination', 'イルミネーション', 'イルミ', 'light up', 'lightup'],
     ['看雪', '玩雪', '雪地', '雪橇', '堆雪人', '打雪仗', 'snow'],

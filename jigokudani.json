@@ -1,0 +1,346 @@
+{
+ "checked": "2026-12-02",
+ "name": "地獄谷野猿公苑（雪猴泡湯）",
+ "name_ja": "地獄谷野猿公苑",
+ "name_en": "Jigokudani Yaen-Koen (Jigokudani Wild Snow Monkey Park)",
+ "season": {
+  "start": "2026-11-01",
+  "end": "2027-03-31",
+  "text": "全年開放、沒有固定公休日。冬季（11 月～3 月）開放時間 9:00～16:00，4 月起改夏季時間。官方說猴子泡溫泉是天冷的 12 月～3 月左右，但不是一整年、也不是全天都在泡。",
+  "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+ },
+ "hours": [
+  {
+   "period": "冬季（11 月～3 月）",
+   "open": "09:00",
+   "close": "16:00",
+   "last_entry": null,
+   "note": "閉園時要能離開公苑，官方請遊客在閉園前 30 分鐘抵達公苑。",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "period": "夏季（4 月～10 月）",
+   "open": "08:30",
+   "close": "17:00",
+   "last_entry": null,
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  }
+ ],
+ "closed_days": {
+  "text": "沒有公休日（全年無休）。但會因天候、猴子的行動、自然災害等，不預告臨時休園或提早閉園。",
+  "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+ },
+ "fees": [
+  {
+   "who": "大人（18 歲以上），現場購票",
+   "price": 1000,
+   "price_text": "1,000 日圓（含稅，2026/12/1 起）",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "who": "兒童（小學生～高中生），現場購票",
+   "price": 500,
+   "price_text": "500 日圓（含稅）",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "who": "大人（18 歲以上），網路票",
+   "price": 880,
+   "price_text": "880 日圓（含稅）",
+   "note": "網路票要指定日期，入園日 3 個月前開賣。",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "who": "兒童（小學生～高中生），網路票",
+   "price": 440,
+   "price_text": "440 日圓（含稅）",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "who": "未滿 6 歲",
+   "price": 0,
+   "price_text": "免費（限有監護人陪同）",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "who": "持身心障礙手冊等",
+   "price": 500,
+   "price_text": "大人 500 日圓、兒童 250 日圓（只在現場窗口受理，網路票不適用）",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/information/information-3104/"
+  },
+  {
+   "who": "20 人以上團體",
+   "price": 840,
+   "price_text": "現場大人 840 日圓、兒童 420 日圓；網路票大人 740 日圓、兒童 380 日圓",
+   "note": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  }
+ ],
+ "reservation": {
+  "needed": "partial",
+  "text": "不用預約也能入園，但冬季（12 月～4 月）入園以持網路票的人優先；沒有網路票可能要等，人多時可能進不去。網路票指定日期，入園日 3 個月前開賣。沒有票的人先到上林溫泉的「地獄谷野猿公苑票務中心」買票。",
+  "src": "https://jigokudani-yaenkoen.co.jp/information/3061/"
+ },
+ "highlights": [
+  {
+   "name": "泡溫泉的日本獼猴",
+   "name_ja": "温泉に入るサル",
+   "en": "Snow monkeys bathing in the hot spring",
+   "what": "野生的日本獼猴會進公苑的溫泉取暖；官方說泡湯多在天冷的 12 月～3 月左右，是熬過寒冬的方法之一，不是一整年、全天都在泡。",
+   "hours": "依猴子行動而定",
+   "price": "含在入園費",
+   "src": "https://jigokudani-yaenkoen.co.jp/flow/"
+  },
+  {
+   "name": "猴子出勤預報與每日在園狀況",
+   "name_ja": "サルたち出勤予報",
+   "en": "Monkeys' appearance forecast",
+   "what": "公苑每週發布猴子大約幾點到、幾點離開的預報，每天也在 Facebook、X 公布當天狀況；猴子是野生的，可能整天都不出現。",
+   "hours": "例：11/23～11/30 預報到達 9:00～10:00、離開 14:30～15:30，建議 9:30～15:30 來",
+   "price": "免費查看",
+   "src": "https://jigokudani-yaenkoen.co.jp/"
+  },
+  {
+   "name": "即時影像",
+   "name_ja": "ライブカメラ",
+   "en": "Live camera",
+   "what": "官網有靜態影像與影片的即時攝影機，出發前可以先看猴子在不在、雪多不多。",
+   "hours": "",
+   "price": "免費",
+   "src": "https://jigokudani-yaenkoen.co.jp/"
+  },
+  {
+   "name": "地獄谷野猿公苑票務中心",
+   "name_ja": "地獄谷野猿公苑チケットセンター（スノーモンキーチケットセンター）",
+   "en": "Snow Monkey Ticket Center",
+   "what": "2026/12/1 在上林溫泉、專用免費停車場附近開幕；沒有網路票的人要先在這裡買票（售票機收現金與信用卡），也有官方商品、只收現金的投幣置物櫃，可確認猴子現在在不在公苑。",
+   "hours": "官方沒寫營業時間",
+   "price": "",
+   "src": "https://jigokudani-yaenkoen.co.jp/information/information-3167/"
+  }
+ ],
+ "access": [
+  {
+   "from": "東京（新幹線＋長野電鐵＋路線巴士）",
+   "steps": "東京站搭北陸新幹線（かがやき・はくたか・あさま）到長野站；轉長野電鐵往湯田中（特急約 44 分鐘，部分普通車要在信州中野轉車）；湯田中站轉長電路線巴士到「スノーモンキーパーク」站（約 8～10 分鐘）；下車後走步道約 30～35 分鐘到公苑。",
+   "fare": 10400,
+   "fare_note": "新幹線東京到長野 8,250 日圓（えきねっと 顯示的成人參考價格，乘車券與特急券合計）＋長野電鐵長野到湯田中 1,660 日圓＋長野電鐵特急券 100 日圓（自由席；坐指定席另加 300 日圓）＋湯田中到スノーモンキーパーク巴士 390 日圓＝10,400 日圓（單程，大人）。入園費另計。",
+   "mins": "車程合計約 2 小時 15 分起（新幹線最快約 80 分鐘、長野電鐵特急約 44 分鐘、巴士約 10 分鐘，不含轉乘等待），再步行 30～35 分鐘",
+   "transfers": 2,
+   "last_back": "巴士 スノーモンキーパーク 18:55 發（19:09 到湯田中）接長野電鐵 19:15 湯田中發、20:26 到長野；巴士末班 19:01 發（19:15 到湯田中）。長野電鐵湯田中往長野的末班是 21:17 發、22:31 到長野（信州中野轉車）",
+   "src": [
+    "https://www.eki-net.com/personal/top/index",
+    "https://www.nagaden-net.co.jp/hubfs/ikoku20210313-01-1.pdf",
+    "https://www.nagaden-net.co.jp/hubfs/unchin_20251201.pdf",
+    "https://www.nagaden-net.co.jp/info/ticket?hsLang=ja",
+    "http://www.nagadenbus.co.jp/news/5ff48ce7c91d0e8e54a96eb22a5918bb3e39ebc0.pdf",
+    "https://www.nagadenbus.co.jp/local/fare/bus-stop.php?route=YDS02&bs=0",
+    "https://jigokudani-yaenkoen.co.jp/access/"
+   ]
+  },
+  {
+   "from": "長野站（急行巴士 Ex24 直達）",
+   "steps": "長野站東口 24 號乘車處搭長電急行巴士 Ex24「スノーモンキーパーク線」直達スノーモンキーパーク站（約 50 分鐘），2026/12/5～2027/4/5 每天行駛，冬季直達車 20～30 分鐘一班。長野站東口發車：8:00、8:20、8:40、9:00、9:20、9:40、10:00、10:20、10:40、11:00、11:30、12:00、12:30、13:00、13:30。定員制，依排隊順序上車，客滿要等下一班。長電巴士請旅客事先在網路買「巴士＋入園券套票」；長野站東口 1 樓案內所「あるよ」的當天票額滿時可能不賣；車上不能付款、超商也不賣。",
+   "fare": 3000,
+   "fare_note": "長野站東口到スノーモンキーパーク單程 3,000 日圓（大人，2026/12/5 起的冬季運賃；兒童半價）。",
+   "mins": "約 50 分鐘（回程約 55 分鐘），下車後步行 30～35 分鐘",
+   "transfers": 0,
+   "last_back": "スノーモンキーパーク 17:00 發、17:55 到長野站東口（回程 11:00～17:00 共 15 班）",
+   "src": [
+    "http://www.nagadenbus.co.jp/news/2026/10/2026-2027.php",
+    "http://www.nagadenbus.co.jp/news/183e57b3b9b97bbdf57858743567940169655f3d.pdf",
+    "http://www.nagadenbus.co.jp/news/a4b0811e64f78de92518b833ff611261386c9af5.pdf"
+   ]
+  },
+  {
+   "from": "長野站（長野電鐵＋路線巴士）",
+   "steps": "長野電鐵長野站（地下月台）搭往湯田中的列車到湯田中站（終點），特急約 44 分鐘；湯田中站轉長電路線巴士（奧志賀高原線 S、白根火山線 K、上林線 20 都停）到スノーモンキーパーク站，約 8～10 分鐘；下車步行 30～35 分鐘。",
+   "fare": 2150,
+   "fare_note": "長野電鐵 1,660 日圓＋特急券 100 日圓（自由席）＋巴士 390 日圓＝2,150 日圓（單程，大人）。長野電鐵不能直接刷 Suica 等 IC 卡進站，要在售票機買票（售票機可用現金、信用卡、QR 支付、交通 IC 卡付款）。",
+   "mins": "約 1 小時起（不含轉乘等待），再步行 30～35 分鐘",
+   "transfers": 1,
+   "last_back": "巴士 スノーモンキーパーク 19:01 發（末班）；長野電鐵湯田中往長野末班 21:17 發、22:31 到長野",
+   "src": [
+    "https://www.nagaden-net.co.jp/hubfs/ikoku20210313-01-1.pdf",
+    "https://www.nagaden-net.co.jp/hubfs/unchin_20251201.pdf",
+    "https://www.nagaden-net.co.jp/info/ticket?hsLang=ja",
+    "http://www.nagadenbus.co.jp/news/5ff48ce7c91d0e8e54a96eb22a5918bb3e39ebc0.pdf",
+    "https://www.nagadenbus.co.jp/local/fare/bus-stop.php?route=YDS02&bs=0",
+    "http://www.nagadenbus.co.jp/news/d017cd305e9a3123f93ab14cacdbc0ef41593085.pdf"
+   ]
+  },
+  {
+   "from": "湯田中站（路線巴士）",
+   "steps": "2026/12/5～2027/4/5 冬季時刻（平日、假日共用），湯田中站往スノーモンキーパーク發車：7:10、7:40、8:25、9:18、9:20、10:48、11:15、11:53、12:30、13:15、13:33、15:20、15:58、16:25、17:40、18:20（只平日）、18:43。回程スノーモンキーパーク往湯田中：6:50、6:52（只平日）、7:51（只平日）、8:20、9:21、9:35、10:28、11:05、11:41、12:10、12:26、13:36、13:50、14:23、15:06、16:15、16:51、17:41、17:56、18:55、19:01。標「只平日」的班次在寒假（12/24～1/6）與春假（3/18～4/5）停駛。",
+   "fare": 390,
+   "fare_note": "湯田中站到スノーモンキーパーク 390 日圓（大人）。車上也可用 PayPay、支付寶、信用卡感應等無現金支付。",
+   "mins": "約 8～10 分鐘",
+   "transfers": 0,
+   "last_back": "19:01 スノーモンキーパーク發、19:15 到湯田中",
+   "src": [
+    "http://www.nagadenbus.co.jp/news/5ff48ce7c91d0e8e54a96eb22a5918bb3e39ebc0.pdf",
+    "https://www.nagadenbus.co.jp/local/fare/bus-stop.php?route=YDS02&bs=0"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "name": "雪猴通票（SNOW MONKEY PASS）",
+   "en": "SNOW MONKEY PASS",
+   "price": 5100,
+   "price_text": "大人 5,100 日圓、小孩 2,550 日圓",
+   "who": "條款沒有限定國籍或外國旅客，大人、小孩都能買；只在長野電鐵各站的自動售票機賣，窗口不賣；只限購買當天使用。",
+   "covers": "長野電鐵全線（電車）一日自由搭乘（含特急自由席特急券）＋長電路線巴士湯田中站～スノーモンキーパーク來回 1 次＋地獄谷野猿公苑入園 1 次。不能坐急行巴士。公苑臨時休園或猴子不在都不退費；臨時休園時停賣。",
+   "where": "長野電鐵長野、湯田中等 20 站的自動售票機；販售期間 2026/12/5～2027/3 月中旬",
+   "src": "https://www.nagaden-net.co.jp/info/ticket?hsLang=ja"
+  },
+  {
+   "name": "雪猴通票巴士版（Snow Monkey Pass for Bus）",
+   "en": "SNOW MONKEY PASS for BUS",
+   "price": 6800,
+   "price_text": "來回套票：大人（國中生以上）6,800 日圓、兒童（小學生）3,400 日圓",
+   "who": "條款沒有限定國籍；網路購買要登入 Webket 會員。",
+   "covers": "長電急行巴士長野站東口～スノーモンキーパーク站來回＋地獄谷野猿公苑入園 1 次。不能坐湯田中站的路線巴士。另有只含去程巴士＋入園券的單程套票。猴子不在不退費。",
+   "where": "網路（Webket）賣 2026/12/5～2027/4/5 的使用日，使用日 90 天前 0:00 起到前一天可買；當天票在長野站東口 1 樓「あるよ」的售票機買",
+   "src": "https://webket.jp/pc/ticket/itemdetail?fc=00480&ac=0107&igc=0001"
+  },
+  {
+   "name": "JR 東日本鐵路周遊券",
+   "en": "JR EAST PASS",
+   "price": 35000,
+   "price_text": "5 天 35,000 日圓、10 天 50,000 日圓（兒童 6～11 歲半價）",
+   "who": "只限持非日本護照的旅客使用；購買與取票要出示護照正本。",
+   "covers": "JR 東日本線（含新幹線，可坐東京到長野）與條款列出的幾家鐵道公司。長野電鐵不在可搭乘的公司名單內，長野到湯田中要另外買票。",
+   "where": "JR 東日本官方預約網站或指定車站",
+   "src": "https://www.jreast.co.jp/en/multi/pass/eastpass_terms.html"
+  }
+ ],
+ "rules": [
+  {
+   "text": "不要讓猴子看到食物，也不能餵食；入園前把食物寄放好。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "不能摸猴子、嚇猴子；小猴子靠近時也絕對不要伸手。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "不要近距離盯著猴子的眼睛看，保持距離觀察；猴子靠近時要主動走開。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "不能帶狗、貓等動物入園，導盲犬、導聾犬、肢體輔助犬也不行。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "可以用相機、手機拍照，也可以開閃光燈；但不能把相機或手機貼近猴子。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "禁止自拍棒、空拍機、把相機伸進溫泉等特殊拍攝方式。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "不能跟猴子一起泡溫泉，這裡不是溫泉設施。",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "text": "不遵守規定的人可能會被請出公苑。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "不能採集野生動植物、昆蟲。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  }
+ ],
+ "winter_tips": [
+  {
+   "text": "從停車場或巴士站到公苑要走約 30 分鐘的未鋪裝山路；從上林溫泉到地獄谷約 2 公里，大致平坦但有部分坡道。",
+   "src": "https://jigokudani-yaenkoen.co.jp/access/"
+  },
+  {
+   "text": "冬天建議穿雨靴或雪靴，準備簡易冰爪（簡易アイゼン）會更安全；冬季路面積雪結冰，要做好防寒和止滑。",
+   "src": "https://jigokudani-yaenkoen.co.jp/caution/"
+  },
+  {
+   "text": "沿路與公苑內有坡道、高低差和樓梯，輪椅、推車都無法通行。",
+   "src": "https://jigokudani-yaenkoen.co.jp/access/"
+  },
+  {
+   "text": "2026/12/1～2027/3/31 渋溫泉那一側的地獄谷收費停車場封閉，冬季只能從上林溫泉這一側（公苑專用免費停車場）進去。",
+   "src": "https://jigokudani-yaenkoen.co.jp/information/information-3165/"
+  },
+  {
+   "text": "年末年始及 12 月～3 月的週六、日、國定假日會停用部分停車場，官方請遊客搭大眾運輸前往。",
+   "src": "https://jigokudani-yaenkoen.co.jp/information/3061/"
+  },
+  {
+   "text": "猴子是野生的，可能整天都不出現；即使猴子不在、或公苑臨時休園，入園費與雪猴通票都不退。",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  }
+ ],
+ "unverified": [
+  "北陸新幹線東京到長野，JR 東日本預約網站只列合計參考價格 8,250 日圓，乘車券與特急券各多少、這是指定席還是自由席的金額，沒有寫明。",
+  "長野往東京的北陸新幹線末班時刻還沒確認，回程前請查 JR 東日本時刻表。",
+  "長野電鐵官方公布的全線時刻表是 2021 年 3 月 13 日修訂版，之後若有調整以車站公告為準。",
+  "長野電鐵普通車從長野到湯田中要多久，沒有統一的數字（部分班次要在信州中野或須坂轉車）。",
+  "雪猴通票巴士版的單程套票（只含去程巴士與入園）價格還沒確認。",
+  "雪猴通票（電車版）2027 年 3 月中旬的確切停售日期官方沒寫。",
+  "地獄谷野猿公苑票務中心的營業時間官方沒寫。",
+  "從東京直達的高速巴士「雪物語」冬季有沒有開、時刻與票價還沒確認。"
+ ],
+ "conflicts": [
+  {
+   "what": "大人年票價格",
+   "text": "日文「營業時間與費用」頁寫年票大人 6,300 日圓；同一官網 2026/9/20 的「費用調整公告」與英文頁都寫 6,000 日圓。本頁照調整公告寫 6,000 日圓。",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "what": "巴士站走到公苑要多久",
+   "text": "日文交通頁寫從スノーモンキーパーク巴士站步行 35 分鐘；同官網「第一次來」頁與網路票頁寫約 30 分鐘，「湯道遊步道」說明寫上林溫泉到地獄谷約 2 公里、30 分鐘左右。本頁寫 30～35 分鐘。",
+   "src": "https://jigokudani-yaenkoen.co.jp/access/"
+  },
+  {
+   "what": "長野電鐵特急到湯田中的時間",
+   "text": "公苑日文交通頁寫長野電鐵特急 38 分鐘；長野電鐵的導覽傳單寫 44 分鐘，時刻表上特急也是約 44 分鐘（例：長野 9:53 發、湯田中 10:37 到）。本頁照時刻表寫約 44 分鐘。",
+   "src": "https://www.nagaden-net.co.jp/hubfs/timetable_2026sp.pdf"
+  },
+  {
+   "what": "長野站直達巴士的時間",
+   "text": "公苑日文交通頁寫志賀高原行急行巴士 41 分鐘；長電巴士冬季 Ex24 時刻表為長野 → スノーモンキーパーク 50 分鐘、回程 55 分鐘。本頁照長電巴士時刻表。另外 Ex24 冬季要搭的是「急行スノーモンキーパーク線」，往志賀高原的 Ex23 不經過スノーモンキーパーク。",
+   "src": "http://www.nagadenbus.co.jp/news/2026/10/2026-2027.php"
+  }
+ ],
+ "upcoming": [
+  {
+   "what": "長電急行巴士 Ex24 冬季直達班次開始、冬季運賃開始；雪猴通票（電車版）開賣",
+   "date": "2026-12-05",
+   "kind": "from",
+   "src": "http://www.nagadenbus.co.jp/news/2026/10/2026-2027.php"
+  },
+  {
+   "what": "渋溫泉側地獄谷收費停車場冬季封閉結束",
+   "date": "2027-03-31",
+   "kind": "until",
+   "src": "https://jigokudani-yaenkoen.co.jp/information/information-3165/"
+  },
+  {
+   "what": "改夏季開放時間 8:30～17:00",
+   "date": "2027-04-01",
+   "kind": "from",
+   "src": "https://jigokudani-yaenkoen.co.jp/guide/"
+  },
+  {
+   "what": "Ex24 冬季時刻表與雪猴通票巴士版網路販售使用期間結束",
+   "date": "2027-04-05",
+   "kind": "until",
+   "src": "http://www.nagadenbus.co.jp/news/183e57b3b9b97bbdf57858743567940169655f3d.pdf"
+  }
+ ]
+}
