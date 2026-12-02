@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-taipei-okayama",
- "generated": "2026-12-02 17:28",
+ "generated": "2026-12-02 18:21",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -11,9 +11,9 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6222,
-  "dep": "2026-12-27",
-  "ret": "2026-12-31",
+  "price": 6568,
+  "dep": "2026-12-08",
+  "ret": "2026-12-12",
   "dept": "11:10",
   "rett": "15:25",
   "rt": true,
@@ -21,34 +21,15 @@
   "dur": 330,
   "dur_to": 145,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-27&inbound=OKJ-TPE&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-08&inbound=OKJ-TPE&returnDate=2026-12-12&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
-  "這條航線平常最低落在 NT$6,568–NT$8,113，這張是近期 16 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$6,613–NT$8,113，這張是近期 16 筆紀錄中第 1 低"
  ],
  "med": 12412,
  "n_rt": 16,
  "others": [
-  {
-   "o": "TPE",
-   "d": "OKJ",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 6568,
-   "dep": "2026-12-08",
-   "ret": "2026-12-12",
-   "dept": "11:10",
-   "rett": "15:25",
-   "rt": true,
-   "tr": 0,
-   "dur": 330,
-   "dur_to": 145,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-08&inbound=OKJ-TPE&returnDate=2026-12-12&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "OKJ",
@@ -66,6 +47,25 @@
    "dur_to": 145,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-17&inbound=OKJ-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "TPE",
+   "d": "OKJ",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6622,
+   "dep": "2026-12-27",
+   "ret": "2026-12-31",
+   "dept": "11:10",
+   "rett": "15:25",
+   "rt": true,
+   "tr": 0,
+   "dur": 330,
+   "dur_to": 145,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-27&inbound=OKJ-TPE&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
