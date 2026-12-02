@@ -33187,8 +33187,12 @@ if os.path.exists('airport-city.json'):
             h1 = '函館機場到函館站、湯之川溫泉、五稜郭怎麼去'
             desc = (f'函館機場進市區：機場連絡巴士到函館站 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}，'
                     f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}，往湯之川溫泉、五稜郭搭哪一條，能不能刷 Suica。')
-            lede = ('函館機場沒有鐵路，進市區搭巴士：函館帝產巴士的機場連絡巴士比較快，函館巴士的路線巴士比較便宜。'
-                    '湯之川溫泉就在機場往市區的路上。每個數字都引業者自己的官網或機場官網。')
+            _t, _b = R('函館站', 'teisan') or {}, R('函館站', 'hakobus_96') or {}
+            _cmp = (_t.get('fare') and _b.get('fare') and _apc_min(_t) and _apc_min(_b)
+                    and _apc_min(_t) < _apc_min(_b) and _b['fare'] < _t['fare'])
+            lede = ('函館機場沒有鐵路，進市區搭巴士'
+                    + ('：函館帝產巴士的機場連絡巴士比較快，函館巴士的路線巴士比較便宜。' if _cmp else '，有機場連絡巴士和函館巴士的路線巴士兩種。')
+                    + '湯之川溫泉就在機場往市區的路上。每個數字都引業者自己的官網或機場官網。')
             picks = [
                 f'到<b>函館站</b>：機場連絡巴士 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}' + (f'，每天 {_tn} 班' if _tn else '') + '；'
                 f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}、{mins("函館站", "hakobus_96")}' + (f'，每天 {_n96} 班' if _n96 else '')
@@ -33204,7 +33208,8 @@ if os.path.exists('airport-city.json'):
                 ('函館機場的巴士可以刷 Suica 嗎？',
                  '函館巴士：' + _apc_t(opts.get('hakobus_96', {}).get('ic_note') or '還沒確認') + ' 機場連絡巴士：' + _apc_t(opts.get('teisan', {}).get('ic_note') or '還沒確認')),
                 ('函館機場到湯之川溫泉怎麼去？',
-                 f'函館巴士 96、7 系統都停湯の川溫泉，{fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；機場連絡巴士也停，{fare("湯の川溫泉", "teisan")}。'),
+                 f'函館巴士 96 系統到湯の川溫泉 {fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；'
+                 f'7 系統到湯の川溫泉電停 {fare("湯の川溫泉", "hakobus_7")}、{mins("湯の川溫泉", "hakobus_7")}；機場連絡巴士也停，{fare("湯の川溫泉", "teisan")}。'),
                 ('函館機場到五稜郭怎麼去？',
                  f'函館巴士 5 系統到五稜郭塔 {fare("五稜郭", "hakobus_5")}、{mins("五稜郭", "hakobus_5")}；7 系統到五稜郭公園入口 {fare("五稜郭", "hakobus_7")}。'),
                 _txq,
@@ -33217,7 +33222,10 @@ if os.path.exists('airport-city.json'):
             h1 = '鹿兒島機場到鹿兒島中央站、天文館、霧島溫泉怎麼去'
             desc = (f'鹿兒島機場進市區：機場巴士到鹿兒島中央站 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，'
                     f'到天文館 {mins("天文館", "limousine")}；往霧島溫泉鄉、霧島神宮的巴士與 1 日券，怎麼付款。')
-            lede = ('鹿兒島機場沒有鐵路，往市區搭機場巴士，先停鹿兒島中央站再到天文館。往霧島溫泉鄉、霧島神宮另有巴士，車程比進市區短。'
+            _mr = min([_apc_min(r) for r in routes if r['to_name'] == '霧島溫泉鄉（丸尾）' and _apc_min(r)] or [0])
+            _mc = _apc_min(R('鹿兒島中央站', 'limousine') or {})
+            lede = ('鹿兒島機場沒有鐵路，往市區搭機場巴士，先停鹿兒島中央站再到天文館。往霧島溫泉鄉、霧島神宮另有巴士'
+                    + ('，到霧島溫泉鄉的車程比進市區短' if _mr and _mc and _mr < _mc else '') + '。'
                     '每個數字都引業者自己的官網或機場官網。')
             picks = [
                 f'住<b>鹿兒島中央站</b>：機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}'
@@ -33231,7 +33239,9 @@ if os.path.exists('airport-city.json'):
             faq = [
                 ('鹿兒島機場到鹿兒島中央站多久、多少錢？',
                  f'機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，不用換車。'),
-                ('機場巴士可以刷 IC 卡嗎？', _apc_t(opts['limousine'].get('ic_note')) or '還沒確認。'),
+                ('機場巴士可以刷 IC 卡嗎？',
+                 ('Suica 等交通 IC 卡能不能用，業者官網沒寫。' if opts['limousine'].get('ic_ok') == 'unknown' else '')
+                 + (_apc_t(opts['limousine'].get('ic_note')) or '')),
                 ('鹿兒島機場到霧島溫泉怎麼去？',
                  f'搭霧島線 {fare("霧島溫泉鄉（丸尾）", "kirishima_line")}、到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_line")}；'
                  f'或霧島神宮接駁巴士（1 日券 {fare("霧島神宮", "kirishima_jingu_bus")}），到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_jingu_bus")}。'),
