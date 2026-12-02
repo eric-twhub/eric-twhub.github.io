@@ -33366,7 +33366,7 @@ if os.path.exists('corridors.json'):
     CRD = json.load(open('corridors.json', encoding='utf-8'))
     _CR = {c['id']: c for c in CRD['corridors']}
     _cr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
-    _CR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗'}
+    _CR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗', 'ferry': '⛴️'}
     _CR_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
 
     def _cr_t(s):
@@ -33562,6 +33562,7 @@ if os.path.exists('corridors.json'):
         discs = [x for c in cs for x in c['discounts']]
         seen = set()
         discs = [x for x in discs if not (x['name'] in seen or seen.add(x['name']))]
+        discs = [x for x in discs if not x.get('until') or x['until'] >= _cr_today]  # 期間限定票過了停售日就不列
         picks = P['picks'](ctx)
         faq = P['faq'](ctx)
         ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
