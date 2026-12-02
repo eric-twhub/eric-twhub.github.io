@@ -2565,18 +2565,24 @@ if os.path.exists('splash.json') and json.load(open('splash.json', encoding='utf
 
 # 其他英文頁：en_pages/*.py 一個主題一個檔，在站內搜尋之前用 exec 跑（共用 gen.py 的全域變數）。
 # 檔頭用註解登記：# page: /中文網址/ | 總覽頁上的英文短名 | 分類
+# 沒有中文版、只有英文的頁：# page-en: /en/英文網址/ | 英文短名 | 分類（不進 EN_PAGES，所以不會補 hreflang 與切換鈕）
 # 中文頁要在寫檔前就知道有沒有英文版（hreflang 與切換鈕在 write() 補），所以這裡先只讀檔頭。
 EN_MODS = []
 EN_HUB = []   # (分類, 英文網址, 短名)
 for _f in sorted(glob.glob('en_pages/*.py')):
-    _hdr = [l[len('# page:'):].strip() for l in open(_f, encoding='utf-8') if l.startswith('# page:')]
-    if not _hdr:
+    _lines = open(_f, encoding='utf-8').read().splitlines()
+    _hdr = [l[len('# page:'):].strip() for l in _lines if l.startswith('# page:')]
+    _hdr_en = [l[len('# page-en:'):].strip() for l in _lines if l.startswith('# page-en:')]
+    if not (_hdr or _hdr_en):
         continue
     EN_MODS.append(_f)
     for _h in _hdr:
         _zu, _lab, _grp = [x.strip() for x in _h.split('|')]
         EN_PAGES[_zu] = '/en' + _zu
         EN_HUB.append((_grp, '/en' + _zu, _lab))
+    for _h in _hdr_en:
+        _eu, _lab, _grp = [x.strip() for x in _h.split('|')]
+        EN_HUB.append((_grp, _eu, _lab))
 
 def en_alt(zh_url):
     """中英兩版互加的 hreflang；x-default 指中文版"""
