@@ -2,9 +2,11 @@
 # page: /tokyo/tokyo-to-nikko/ | Tokyo to Nikko: SPACIA X, Kegon or JR | Trains and getting around
 # page: /osaka/osaka-to-kyoto/ | Osaka to Kyoto: JR, Hankyu, Keihan or Shinkansen | Trains and getting around
 # page: /osaka/kyoto-osaka-to-nara/ | Kyoto and Osaka to Nara: Kintetsu or JR | Trains and getting around
-# 城市之間怎麼去四頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
+# page: /tokyo/tokyo-to-karuizawa/ | Tokyo to Karuizawa: Shinkansen or highway bus | Trains and getting around
+# page: /tokyo/tokyo-to-kamakura/ | Tokyo to Kamakura and Enoshima: JR, Odakyu or Enoden | Trains and getting around
+# 城市之間怎麼去六頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
 # 結論句與 FAQ 裡的數字也當場拿（算法照 gen.py「城市之間怎麼去」區段的 _cr_page）；中文頁結論句寫死的數字
-# （巴士每天幾班、網路價、特急券差價、到站時間等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
+# （巴士每天幾班、網路價、特急券差價、到站時間、江之電車程車資、綠色車廂價等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
 # 顯示的文字在 en_pages/data/corridors-en.json：corridors 底下 options 以 key、routes 以「from|opt|dest_station_en」、
 # discounts 以中文 name；首末班站名、時間補充、首末班補充、unverified、upcoming 以中文原文、conflicts 以中文 what 對應。
 # 少一項就印「英文版待更新」、那一項英文頁先不放（不會印出中文）。
@@ -816,6 +818,167 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
              'on the Miyakoji Rapid.'),
         ]
 
+    # ---- Tokyo to Karuizawa ----
+    def _ecr_kz_nums(c):
+        K = 'tokyo-karuizawa'
+        tw = c['disc'](K, 'TOKYO Wide')
+        bus = c['R'](K, 'seibu_chikuma', 'ikebukuro', 'karuizawa')
+        # 千曲線依乘車日三種票價，從 fare_note 抓最低與最高（中文頁寫「X 円起」，X 其實是最高的 A 票價）
+        lv = re.search(r'依乘車日 ([\d,]+)／([\d,]+)／([\d,]+)', (bus or {}).get('fare_note') or '')
+        lv = sorted(int(x.replace(',', '')) for x in lv.groups()) if lv else None
+        return dict(
+            nwd=_ecr_n(r'平日 (\d+) 班', c['O'](K, 'hokuriku_shinkansen').get('freq')),
+            nsh=_ecr_n(r'每天 (\d+) 班', c['O'](K, 'shibuya_kusatsu_bus').get('freq')),
+            tw=tw if tw and tw.get('price') else None, twd=_ecr_n(r'連續 (\d+) 天', (tw or {}).get('valid')),
+            rt=(c['R'](K, 'hokuriku_shinkansen', 'tokyo') or {}).get('fare'),
+            bus=(f'{_ecr_yen(lv[0])} to {_ecr_yen(lv[-1])}' if lv and lv[0] != lv[-1]
+                 else c['fare'](K, 'seibu_chikuma', 'ikebukuro', 'karuizawa')),
+        )
+
+    def _ecr_kz_lede(c):
+        return ('The fastest way to Karuizawa is the Hokuriku Shinkansen, straight from Tokyo Station with no change. To save '
+                'money, there are highway buses from Ikebukuro and Shinjuku, which you need to book. Every number comes from '
+                "the operator's own site or official timetable.")
+
+    def _ecr_kz_picks(c):
+        K = 'tokyo-karuizawa'
+        n = _ecr_kz_nums(c)
+        shb = c['fare'](K, 'shibuya_kusatsu_bus', 'shibuya')
+        return [
+            f'<b>From Tokyo Station</b>: the Hokuriku Shinkansen runs straight to Karuizawa, {c["fare"](K, "hokuriku_shinkansen", "tokyo")} '
+            f'(Shinkansen eTicket reserved seat), {c["mins"](K, "hokuriku_shinkansen", "tokyo")}'
+            + (f', {n["nwd"]} trains on weekdays' if n['nwd'] else '') + ', no change.',
+            f'<b>Board at Ueno or Omiya</b> for a lower price: from Ueno {c["fare"](K, "hokuriku_shinkansen", "ueno")}, from Omiya '
+            f'{c["fare"](K, "hokuriku_shinkansen", "omiya")}.',
+            f'<b>On a budget</b>: the Chikuma Line highway bus from Ikebukuro or Busta Shinjuku is {n["bus"]} depending on the travel '
+            f'date, {c["mins"](K, "seibu_chikuma", "ikebukuro")} from Ikebukuro, and you need to book; '
+            + (f'the bus from Shibuya runs only {"once" if n["nsh"] == 1 else str(n["nsh"]) + " times"} a day, {shb}.' if n['nsh']
+               else f'the bus from Shibuya is {shb}.'),
+            f'<b>Last trains</b>: the last Shinkansen from Tokyo to Karuizawa leaves at {_ecr_last(c["FL"](K, "hokuriku_shinkansen", "東京"))}; '
+            f'the last from Karuizawa back to Tokyo leaves at {_ecr_last(c["FL"](K, "hokuriku_shinkansen", "輕井澤"))}.',
+            (f'<b>Visiting Japan on a non-Japanese passport</b>: the JR TOKYO Wide Pass ({_ecr_yen(n["tw"]["price"])}'
+             + (f', {n["twd"]} consecutive days' if n['twd'] else '') + ') covers Karuizawa.') if n['tw'] else '',
+        ]
+
+    def _ecr_kz_faq(c):
+        K = 'tokyo-karuizawa'
+        n = _ecr_kz_nums(c)
+        tk_l, kz_l = c['FL'](K, 'hokuriku_shinkansen', '東京'), c['FL'](K, 'hokuriku_shinkansen', '輕井澤')
+        bs_l = c['FL'](K, 'seibu_chikuma', '輕井澤')
+        q = [
+            ('How much is the Shinkansen from Tokyo to Karuizawa?',
+             f'Tokyo to Karuizawa is {c["fare"](K, "hokuriku_shinkansen", "tokyo")}, from Ueno {c["fare"](K, "hokuriku_shinkansen", "ueno")} '
+             f'and from Omiya {c["fare"](K, "hokuriku_shinkansen", "omiya")}. These are regular-season prices for a Shinkansen eTicket '
+             'reserved seat on Eki-net (fare plus limited express ticket). Paper tickets bought at a station window cost a different '
+             'amount, and unreserved seats are priced separately.'),
+            ('How long does it take from Tokyo to Karuizawa?',
+             f'By Shinkansen, {c["mins"](K, "hokuriku_shinkansen", "tokyo")} from Tokyo and {c["mins"](K, "hokuriku_shinkansen", "omiya")} '
+             f'from Omiya. By highway bus, {c["mins"](K, "seibu_chikuma", "ikebukuro")} from Ikebukuro, and longer in traffic.'),
+            ('What time is the last train back from Karuizawa to Tokyo?',
+             f'On weekdays the last Shinkansen from Karuizawa to Tokyo leaves at {_ecr_last(kz_l)}. The last Chikuma Line highway bus '
+             f'back leaves at {_ecr_last(bs_l)}, and you need to book it.'),
+            ('What time is the first train from Tokyo to Karuizawa?',
+             f'The first Shinkansen leaves Tokyo Station at {_ecr_last(tk_l, "first")}.'),
+        ]
+        if n['tw'] and n['rt']:
+            p = n['tw']['price']
+            q.append(('Is the JR TOKYO Wide Pass worth it for Karuizawa?',
+                      f'The JR TOKYO Wide Pass is {_ecr_yen(p)}' + (f' for {n["twd"]} consecutive days' if n['twd'] else '')
+                      + f', and Karuizawa is within its area. The Shinkansen from Tokyo to Karuizawa is {_ecr_yen(n["rt"])} one way, '
+                      f'{_ecr_yen(n["rt"] * 2)} return' + (', so a single round trip already costs more than the pass.' if n['rt'] * 2 > p else '.')
+                      + ' Only holders of a non-Japanese passport can buy it.'))
+        return q
+
+    # ---- Tokyo to Kamakura and Enoshima ----
+    def _ecr_km_nums(c):
+        K = 'tokyo-kamakura'
+        fp, nr = c['disc'](K, 'Free Pass'), c['disc'](K, 'のりおりくん')
+        ke = re.search(r'鎌倉～江之島 ([\d,]+) 日圓[^，；]*，約 (\d+) 分鐘', c['O'](K, 'enoden').get('notes') or '')
+        # 綠色車廂價：從各路線 fare_note 抓（Suica／紙本／公里級距），同級距的出發站併成一句
+        bands = {}
+        for lab, opt, frm in (('Tokyo', 'jr_yokosuka', 'tokyo'), ('Shinagawa', 'jr_yokosuka', 'shinagawa'),
+                              ('Shinjuku', 'jr_shonan_shinjuku', 'shinjuku'), ('Shibuya', 'jr_shonan_shinjuku', 'shibuya')):
+            m = re.search(r'綠色車廂另付 Suica ([\d,]+)／紙本 ([\d,]+)（(\d+) 公里以內）',
+                          (c['R'](K, opt, frm, 'kamakura') or {}).get('fare_note') or '')
+            if m:
+                bands.setdefault((int(m.group(3)), int(m.group(1).replace(',', '')), int(m.group(2).replace(',', ''))), []).append(lab)
+        return dict(
+            fp=fp if fp and fp.get('price') else None, nr=nr if nr and nr.get('price') else None,
+            rc=_ecr_n(r'平日 (\d+) 班', c['O'](K, 'odakyu_romancecar').get('freq')),
+            every=_ecr_n(r'大約每 (\d+) 分鐘一班', c['O'](K, 'jr_yokosuka').get('freq')),
+            ke_fare=int(ke.group(1).replace(',', '')) if ke else None, ke_min=int(ke.group(2)) if ke else None,
+            bands=sorted(bands.items(), key=lambda x: -x[0][0]),
+        )
+
+    def _ecr_km_lede(c):
+        return ('JR is the most direct way to Kamakura: the Yokosuka Line from Tokyo Station or Shinagawa, the Shonan-Shinjuku '
+                'Line from Shinjuku or Shibuya. To start at Enoshima, take Odakyu; between Kamakura and Enoshima, take the Enoden. '
+                "Every number comes from the operator's own site or official timetable.")
+
+    def _ecr_km_picks(c):
+        K = 'tokyo-kamakura'
+        n = _ecr_km_nums(c)
+        rc = ('shinjuku_odakyu', 'katase_enoshima')
+        return [
+            f'<b>From Tokyo Station or Shinagawa</b>: the JR Yokosuka Line runs straight to Kamakura, '
+            f'{c["fare"](K, "jr_yokosuka", "tokyo")} from Tokyo ({c["mins"](K, "jr_yokosuka", "tokyo")}) and '
+            f'{c["fare"](K, "jr_yokosuka", "shinagawa")} from Shinagawa. Just tap in with Suica.',
+            f'<b>From Shinjuku or Shibuya</b>: Shonan-Shinjuku Line trains bound for Zushi run straight to Kamakura, '
+            f'{c["fare"](K, "jr_shonan_shinjuku", "shinjuku")} from Shinjuku ({c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}); '
+            'on other trains, change at Ofuna.',
+            f'<b>Enoshima first</b>: Odakyu from Shinjuku to Katase-Enoshima is {c["fare"](K, "odakyu_local", *rc)} with no limited '
+            f'express ticket (most trains need a change at Fujisawa); the Romancecar runs direct, {c["fare"](K, "odakyu_romancecar", *rc)}, '
+            f'{c["mins"](K, "odakyu_romancecar", *rc)}' + (f', but there are only {n["rc"]} on weekdays' if n['rc'] else '') + '.',
+            (f'<b>Kamakura and Enoshima in one day</b>: Odakyu\'s Enoshima-Kamakura Freepass from Shinjuku is {_ecr_yen(n["fp"]["price"])}, '
+             'covering a round trip from Shinjuku to Fujisawa and unlimited Enoden rides for the day'
+             + (f'; if you only ride the Enoden, the Noriorikun 1-day pass is {_ecr_yen(n["nr"]["price"])}' if n['nr'] else '')
+             + '.') if n['fp'] else '',
+            f'<b>Last trains</b>: the last Yokosuka Line train from Kamakura back to Tokyo leaves at '
+            f'{_ecr_last(c["FL"](K, "jr_yokosuka", "鎌倉"))}; the last direct Shonan-Shinjuku Line train back to Shinjuku leaves at '
+            f'{_ecr_last(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))}.',
+        ]
+
+    def _ecr_km_faq(c):
+        K = 'tokyo-kamakura'
+        n = _ecr_km_nums(c)
+        rc = ('shinjuku_odakyu', 'katase_enoshima')
+        ft = (_ecr_E['corridors'][K].get('discounts') or {}).get((n['fp'] or {}).get('name'), {})
+
+        def names(ls):
+            return ', '.join(ls[:-1]) + ' or ' + ls[-1] if len(ls) > 1 else ls[0]
+        green = '; '.join(f'from {names(ls)} to Kamakura (up to {km} km), {_ecr_yen(su)} with Suica or {_ecr_yen(pa)} on paper'
+                          for (km, su, pa), ls in n['bands'])
+        q = [
+            ("What's the easiest way from Tokyo to Kamakura?",
+             f'From Tokyo Station, take the JR Yokosuka Line straight to Kamakura: {c["fare"](K, "jr_yokosuka", "tokyo")}, '
+             f'{c["mins"](K, "jr_yokosuka", "tokyo")}' + (f', about every {n["every"]} minutes in the daytime' if n['every'] else '')
+             + '. Just tap in with Suica.'),
+            ('Do I need to change trains from Shinjuku to Kamakura?',
+             f'Not on Shonan-Shinjuku Line trains bound for Zushi: {c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}, '
+             f'{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}. Trains bound for Odawara or Hiratsuka need a change to the Yokosuka '
+             'Line at Ofuna.'),
+            ('How do I get from Kamakura to Enoshima?',
+             ('Take the Enoden: Kamakura to Enoshima Station is about ' f'{n["ke_min"]} minutes and {_ecr_yen(n["ke_fare"])}. '
+              if n['ke_min'] and n['ke_fare'] else 'Take the Enoden from Kamakura to Enoshima Station. ')
+             + f'To go straight from Tokyo to Enoshima, JR to Kamakura then the Enoden is {c["fare"](K, "enoden", "tokyo", "enoshima_enoden")} '
+             f'in total; or take JR to Ofuna and the Shonan Monorail to Shonan-Enoshima, {c["fare"](K, "shonan_monorail", "tokyo", "shonan_enoshima")} in total.'),
+            ('How much is the Green Car to Kamakura?',
+             ('Both the Yokosuka Line and the Shonan-Shinjuku Line have Green Cars (unreserved seats), paid on top of the fare: '
+              + green + '.') if green else ''),
+        ]
+        if n['fp']:
+            q.append(('Is the Enoshima-Kamakura Freepass worth it?',
+                      f'From Shinjuku it costs {_ecr_yen(n["fp"]["price"])}'
+                      + (f'. {ft["valid"]}' if ft.get('valid') else '')
+                      + f'. The Odakyu fare from Shinjuku to Katase-Enoshima is {c["fare"](K, "odakyu_local", *rc)} one way, so whether '
+                        'it pays off depends on how many Enoden rides you take that day; the Romancecar needs a separate limited express ticket.'
+                      + (f' If you only travel between Kamakura and Enoshima, the Enoden 1-day pass Noriorikun is {_ecr_yen(n["nr"]["price"])}.'
+                         if n['nr'] else '')))
+        q.append(('What time is the last train from Kamakura back to Tokyo?',
+                  f'On weekdays the last Yokosuka Line train from Kamakura to Tokyo leaves at {_ecr_last(c["FL"](K, "jr_yokosuka", "鎌倉"))}; '
+                  f'the last direct Shonan-Shinjuku Line train to Shinjuku leaves at {_ecr_last(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))}.'))
+        return q
+
     def _ecr_see(*parts):
         return lambda: ' '.join(p for p in (f() for f in parts) if p)
 
@@ -823,7 +986,9 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
         # items 只留有英文版的連結，一個都沒有就整句不放
         def f():
             ls = [x for x in (_ecr_link(z, l) for z, l in items) if x]
-            return (pre + ' and '.join(ls) + post) if ls else ''
+            if not ls:
+                return ''
+            return pre + (', '.join(ls[:-1]) + ' and ' + ls[-1] if len(ls) > 1 else ls[0]) + post
         return f
 
     _ECR_PAGES = [
@@ -887,6 +1052,37 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
                      ('osaka-nara', 'From Osaka Station or Tennoji (JR)', {'osaka_jr', 'tennoji'})],
              picks=_ecr_na_picks, faq=_ecr_na_faq,
              see_also=_ecr_see(_ecr_s1('Between Osaka and Kyoto: see ', [('/osaka/osaka-to-kyoto/', 'Osaka to Kyoto')]))),
+        dict(url='/tokyo/tokyo-to-karuizawa/', corridors=['tokyo-karuizawa'],
+             title='Tokyo to Karuizawa (2026): Hokuriku Shinkansen vs Highway Bus, Fares, Times, First and Last Trains and Rail Passes',
+             h1='Tokyo to Karuizawa: Shinkansen or highway bus?',
+             desc=lambda c: (f'Tokyo to Karuizawa: Hokuriku Shinkansen {c["fare"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}, '
+                             f'{c["mins"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}, cheaper from Ueno or Omiya; highway buses '
+                             f'from Ikebukuro and Shinjuku {_ecr_kz_nums(c)["bus"]}. First and last trains and JR passes.'),
+             lede=_ecr_kz_lede, main_to={'karuizawa'},
+             groups=[('tokyo-karuizawa', 'From Tokyo Station', {'tokyo'}),
+                     ('tokyo-karuizawa', 'From Ueno or Omiya', {'ueno', 'omiya'}),
+                     ('tokyo-karuizawa', 'From Ikebukuro or Shinjuku (highway bus)', {'ikebukuro', 'busta'}),
+                     ('tokyo-karuizawa', 'From Shibuya (highway bus)', {'shibuya'})],
+             picks=_ecr_kz_picks, faq=_ecr_kz_faq,
+             see_also=_ecr_see(_ecr_s1('More trips from Tokyo: ', [('/tokyo/tokyo-to-kamakura/', 'Tokyo to Kamakura and Enoshima'),
+                                                                   ('/tokyo/tokyo-to-nikko/', 'Tokyo to Nikko'),
+                                                                   ('/tokyo/tokyo-to-kawaguchiko/', 'Tokyo to Kawaguchiko')]))),
+        dict(url='/tokyo/tokyo-to-kamakura/', corridors=['tokyo-kamakura'],
+             title='Tokyo to Kamakura and Enoshima (2026): JR, Odakyu and Enoden Fares, Times, Last Trains and Day Passes',
+             h1='Tokyo to Kamakura and Enoshima: JR Yokosuka Line, Shonan-Shinjuku Line or Odakyu?',
+             desc=lambda c: (f'Tokyo to Kamakura: JR Yokosuka Line {c["fare"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}, '
+                             f'{c["mins"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}; Shonan-Shinjuku Line from Shinjuku '
+                             f'{c["fare"]("tokyo-kamakura", "jr_shonan_shinjuku", "shinjuku")}; Odakyu to Katase-Enoshima '
+                             f'{c["fare"]("tokyo-kamakura", "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}. The Enoden, the '
+                             'Enoshima-Kamakura Freepass, last trains and Green Cars.'),
+             lede=_ecr_km_lede, main_to={'kamakura'},
+             groups=[('tokyo-kamakura', 'From Tokyo Station or Shinagawa', {'tokyo', 'shinagawa'}),
+                     ('tokyo-kamakura', 'From Shinjuku or Shibuya (JR)', {'shinjuku', 'shibuya'}),
+                     ('tokyo-kamakura', 'From Shinjuku (Odakyu)', {'shinjuku_odakyu'})],
+             picks=_ecr_km_picks, faq=_ecr_km_faq,
+             see_also=_ecr_see(_ecr_s1('More trips from Tokyo: ', [('/tokyo/tokyo-to-karuizawa/', 'Tokyo to Karuizawa'),
+                                                                   ('/tokyo/tokyo-to-nikko/', 'Tokyo to Nikko'),
+                                                                   ('/tokyo/tokyo-to-kawaguchiko/', 'Tokyo to Kawaguchiko')]))),
     ]
     for _ecr_P in _ECR_PAGES:
         if all(i in _ECR for i in _ecr_P['corridors']):

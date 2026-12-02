@@ -1,6 +1,6 @@
 {
-  "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "65d8c4be",
+  "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/、/en/tokyo/tokyo-to-karuizawa/、/en/tokyo/tokyo-to-kamakura/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "d0057487",
   "stations": {
     "新宿": "Shinjuku",
     "河口湖": "Kawaguchiko",
@@ -26,7 +26,13 @@
     "大阪難波": "Osaka-Namba",
     "大阪（環狀線）": "Osaka (Loop Line platforms)",
     "奈良（直達）": "Nara (direct trains)",
-    "大阪站（直達）": "Osaka Station (direct trains)"
+    "大阪站（直達）": "Osaka Station (direct trains)",
+    "輕井澤": "Karuizawa",
+    "池袋／Busta 新宿": "Ikebukuro / Busta Shinjuku",
+    "輕井澤站前": "Karuizawa Station",
+    "鎌倉": "Kamakura",
+    "片瀨江之島": "Katase-Enoshima",
+    "藤澤": "Fujisawa"
   },
   "mk": {
     "特急": "Limited Express",
@@ -40,7 +46,9 @@
     "快速急行，平日日中": "Rapid Express, weekday daytime",
     "平日 10:47 發": "the 10:47 on weekdays",
     "9:10 發，平日 9:45、土休日 9:44 到": "leaves 9:10, arrives 9:45 on weekdays, 9:44 on weekends and holidays",
-    "大和路快速": "Yamatoji Rapid"
+    "大和路快速": "Yamatoji Rapid",
+    "直達班次": "direct trains",
+    "快速、特別快速": "Rapid and Special Rapid trains"
   },
   "fl_notes": {
     "定期車。另有季節加開的富士回遊 93 號（新宿 11:34 發），開到 2027/2/26 的平日，12/30～1/8 不開": "Regular trains. There's also the seasonal Fuji Excursion 93 (leaves Shinjuku 11:34) on weekdays until Feb 26, 2027, not running Dec 30 to Jan 8",
@@ -73,7 +81,26 @@
     "直達車；首班為區間快速。更早、更晚要先到天王寺換車": "Direct trains; the first is a Regional Rapid. Earlier or later, change at Tennoji",
     "直達車；更早、更晚要先到天王寺換車": "Direct trains; earlier or later, change at Tennoji",
     "20:30 之後奈良發的車多開往 JR 難波（末班 23:30），要到大阪站得在天王寺等站換車": "After 20:30 most trains from Nara go to JR Namba (last at 23:30); for Osaka Station, change at Tennoji or another station",
-    "20:30 之後奈良發的車多開往 JR 難波（末班 23:30）": "After 20:30 most trains from Nara go to JR Namba (last at 23:30)"
+    "20:30 之後奈良發的車多開往 JR 難波（末班 23:30）": "After 20:30 most trains from Nara go to JR Namba (last at 23:30)",
+    "首班はくたか 551 號 07:32 到；末班あさま 633 號 23:19 到": "The first is Hakutaka 551 (arrives 7:32); the last is Asama 633 (arrives 23:19)",
+    "末班 23:19 到": "The last train arrives 23:19",
+    "首班あさま 600 號 07:40 到東京；末班はくたか 578 號上野 23:18、東京 23:24 到": "The first is Asama 600 (arrives Tokyo 7:40); the last is Hakutaka 578 (arrives Ueno 23:18, Tokyo 23:24)",
+    "末班東京 23:24 到；部分只在特定日行駛的班次只開到上野": "The last train arrives Tokyo 23:24; some trains that run only on certain days terminate at Ueno",
+    "首班 Busta 新宿 6:45 發（池袋 7:15）10:12 到；末班池袋 18:50 發 21:53 到": "The first bus leaves Busta Shinjuku 6:45 (Ikebukuro 7:15) and arrives 10:12; the last leaves Ikebukuro 18:50 and arrives 21:53",
+    "末班 17:30 發，20:23 到 Busta 新宿；10:00 那班只在土休日與特定日行駛": "The last bus leaves 17:30 and arrives Busta Shinjuku 20:23; the 10:00 runs only on weekends, holidays and certain other days",
+    "首班 06:20 到；末班 00:31 到": "The first train arrives 6:20; the last arrives 0:31",
+    "末班 00:31 到": "The last train arrives 0:31",
+    "首班 05:52 到；末班 00:00 到東京（23:39 那班只到品川，00:27 到）": "The first train arrives 5:52; the last arrives Tokyo at 0:00 (the 23:39 goes only as far as Shinagawa, arriving 0:27)",
+    "末班 00:00 到東京": "The last train arrives Tokyo at 0:00",
+    "直達班次；末班 22:46 到。其他時間在大船換車": "Direct trains; the last arrives 22:46. At other times, change at Ofuna",
+    "直達班次；末班 22:44 到": "Direct trains; the last arrives 22:44",
+    "直達班次；末班 22:13 到": "Direct trains; the last arrives 22:13",
+    "直達班次；末班 22:42 到": "Direct trains; the last arrives 22:42",
+    "直達片瀨江之島的只有 3 班；末班ホームウェイ 83 號 19:28 到": "Only 3 trains run direct to Katase-Enoshima; the last, Homeway 83, arrives 19:28",
+    "末班ホームウェイ 87 號 21:20 到": "The last, Homeway 87, arrives 21:20",
+    "只有 3 班；末班えのしま 6 號 20:48 到": "Only 3 trains; the last, Enoshima 6, arrives 20:48",
+    "末班えのしま 4 號 21:05 到": "The last, Enoshima 4, arrives 21:05",
+    "23:38 那班只到江之島；官方時刻表不分平日與假日": "The 23:38 goes only as far as Enoshima; the official timetable is the same on weekdays and weekends"
   },
   "unverified": {
     "JR 東京～大月的車資還沒確認，所以東京站出發的直通普通列車總價先不列。": "The JR fare from Tokyo to Otsuki isn't confirmed yet, so there's no total for the through local train from Tokyo Station.",
@@ -113,7 +140,17 @@
     "JR 特急「いにしへ」（週末假日京都 10:42 發、奈良 16:13 發，全車對號座）的費用，還沒確認。": "The cost of the JR Limited Express Inishie (weekends and holidays, leaving Kyoto 10:42 and Nara 16:13, all seats reserved) isn't confirmed yet.",
     "あをによし週四以外哪幾天停駛，要看近鐵的行駛日曆。": "Apart from Thursdays, the days the Aoniyoshi doesn't run are on Kintetsu's operating calendar.",
     "近鐵奈良回大阪難波的快速急行車程，本頁只確認過一班（43 分鐘）。": "For the Rapid Express from Kintetsu-Nara back to Osaka-Namba, the journey time is confirmed for only one train (43 minutes).",
-    "JR 大阪站經おおさか東線直達奈良的快速（平日傍晚 17:36～19:06 有 4 班）與週末的特急「まほろば」（9:58、14:15），車程與費用本頁沒有列。": "Times and fares aren't listed here for the direct rapid trains from JR Osaka Station to Nara via the Osaka Higashi Line (4 on weekday evenings, 17:36 to 19:06) or the weekend Limited Express Mahoroba (9:58, 14:15)."
+    "JR 大阪站經おおさか東線直達奈良的快速（平日傍晚 17:36～19:06 有 4 班）與週末的特急「まほろば」（9:58、14:15），車程與費用本頁沒有列。": "Times and fares aren't listed here for the direct rapid trains from JR Osaka Station to Nara via the Osaka Higashi Line (4 on weekday evenings, 17:36 to 19:06) or the weekend Limited Express Mahoroba (9:58, 14:15).",
+    "北陸新幹線自由席的票價，官方新幹線eチケット價格表沒有列出。": "Unreserved-seat prices on the Hokuriku Shinkansen aren't in the official Shinkansen eTicket price list.",
+    "在車站窗口或售票機買紙本車票（不經えきねっと）的指定席價格；えきねっと官方只寫新幹線eチケット指定席比較便宜。": "The reserved-seat price for a paper ticket bought at a station window or machine (not through Eki-net) isn't listed here; Eki-net only says Shinkansen eTicket reserved seats are cheaper.",
+    "用 Suica 等交通 IC 卡直接刷北陸新幹線（不經えきねっと）能不能搭到輕井澤、價格多少。": "Whether you can ride the Hokuriku Shinkansen to Karuizawa by tapping Suica or another transit IC card directly (not through Eki-net), and what it costs, isn't confirmed yet.",
+    "千曲線到中輕井澤的票價，官方只寫「軽井沢・佐久・小諸地区」同一區，沒有單獨列出中輕井澤。": "The Chikuma Line fare to Naka-karuizawa isn't listed separately: the operator gives one fare zone for the Karuizawa, Saku and Komoro area.",
+    "搭普通列車經高崎、橫川再轉 JR 巴士關東碓冰線到輕井澤的總車資與時間。": "The total fare and time by local trains via Takasaki and Yokokawa, then the JR Bus Kanto Usui Line to Karuizawa, aren't listed here.",
+    "JR 東京、品川、新宿、澀谷到鎌倉、藤澤、大船刷 Suica 等 IC 卡的扣款金額；えきねっと經路檢索只列車票價。": "IC card fares on JR from Tokyo, Shinagawa, Shinjuku and Shibuya to Kamakura, Fujisawa and Ofuna aren't confirmed yet; Eki-net's route search lists only paper ticket fares.",
+    "小田急快速急行（不搭浪漫特快）新宿到藤澤、片瀨江之島的車程，官方站別時刻表只列出發時刻。": "Journey times on Odakyu Rapid Express trains (not the Romancecar) from Shinjuku to Fujisawa and Katase-Enoshima aren't confirmed yet; Odakyu's station timetables list only departure times.",
+    "江之電刷 IC 卡的扣款金額，官方運賃表沒有分列（湘南單軌有寫現金與 IC 同價，江之電沒寫）。": "Enoden's official fare table doesn't list IC card fares separately (the Shonan Monorail says cash and IC cost the same; Enoden doesn't say).",
+    "JR TOKYO Wide Pass 能否搭到鎌倉：官方範圍圖畫出三浦半島方向的 JR 路線，但沒有標出鎌倉站名。": "Whether the JR TOKYO Wide Pass covers Kamakura isn't confirmed yet: the official area map shows the JR lines toward the Miura Peninsula but doesn't name Kamakura Station.",
+    "湘南單軌電車的班次與首末班。": "Shonan Monorail frequency and first and last trains aren't confirmed yet."
   },
   "conflicts": {
     "富士回遊最快車程": {
@@ -131,6 +168,10 @@
     "京阪淀屋橋到出町柳的車資": {
       "what": "Keihan fare from Yodoyabashi to Demachiyanagi",
       "text": "The worked example on Keihan's English Premium Car page gives the Yodoyabashi to Demachiyanagi fare as ¥470; the fare chart for Keihan's Yodoyabashi Station (revised October 1, 2025) gives ¥550. This page goes by the fare chart, ¥550."
+    },
+    "千曲線車程": {
+      "what": "Chikuma Line journey time",
+      "text": "The Chikuma Line's official page gives journey times of 3 hours 42 minutes and 3 hours 38 minutes without saying between which stops; the timetable on the same page works out at about 2 hours 57 minutes to 3 hours 3 minutes from Ikebukuro to Karuizawa Station. This page goes by the timetable."
     }
   },
   "upcoming": {
@@ -669,6 +710,224 @@
         "tennoji|jr_yamatoji|Nara": {"from": "Tennoji (JR)", "to": "JR Nara"}
       },
       "discounts": {}
+    },
+    "tokyo-karuizawa": {
+      "options": {
+        "hokuriku_shinkansen": {
+          "name": "Hokuriku Shinkansen Asama / Hakutaka",
+          "short": "Hokuriku Shinkansen",
+          "seat": "Every train that stops at Karuizawa has unreserved cars (some ordinary cars are reserved), plus a Green Car",
+          "ic_note": "you need a separate Shinkansen limited express ticket; with a Shinkansen eTicket from Eki-net, the ticket is linked to your transit IC card or phone and you go through the gates with it.",
+          "freq": "From Tokyo to Karuizawa: 44 trains on weekdays, 51 on weekends and holidays (including trains that run only on certain days); first 6:28, last 22:08.",
+          "buy": "JR East ticket offices, reserved-seat ticket machines, Eki-net (Shinkansen eTicket)",
+          "reserve": "Booking a reserved seat is recommended; no booking needed for unreserved seats.",
+          "notes": "The price is the fare plus a limited express ticket. Regular-season Shinkansen eTicket prices from the official price list: Tokyo to Karuizawa ¥5,930 (fare ¥2,750 + limited express ¥3,180), Ueno to Karuizawa ¥5,720 (¥2,750 + ¥2,970), Omiya to Karuizawa ¥5,060 (¥2,090 + ¥2,970); children half price. The limited express ticket costs ¥400 more in the peak season, ¥200 more in busy periods and ¥200 less in quiet periods. Shinkansen eTicket reserved seats are ¥200 cheaper than paper tickets."
+        },
+        "seibu_chikuma": {
+          "name": "Highway bus: Chikuma Line (Seibu Bus and partners)",
+          "short": "Chikuma Line highway bus",
+          "seat": "All seats reserved, 4 seats across, with Wi-Fi and a toilet on board",
+          "freq": "6 buses a day to Karuizawa Station (leaving Ikebukuro 7:15, 8:40, 14:10, 15:40 and 18:50, and Busta Shinjuku 6:45, 9:30 and 15:10; some stop at only one of the two); back from Karuizawa Station 8:00 to 17:30, with some buses running only on weekdays or only on weekends and holidays.",
+          "buy": "Book on Hassha Orai Net",
+          "reserve": "Booking required.",
+          "notes": "Run jointly by Seibu Bus, Seibu Kanko Bus and Chikuma Bus, via Kawagoe-Matoba and Tomioka. Fares to the Karuizawa, Saku and Komoro area come in three levels, A, B and C, depending on the travel date (adults ¥2,900 / ¥2,600 / ¥2,400, children ¥1,450 / ¥1,300 / ¥1,200); the level differs by bus and by day, so check the official fare calendar. Paying online by card on Hassha Orai Net is cheaper (¥2,840 / ¥2,550 / ¥2,350). Late December is mostly level A."
+        },
+        "shibuya_kusatsu_bus": {
+          "name": "Highway bus: Shibuya to Karuizawa and Kusatsu",
+          "short": "Highway bus from Shibuya",
+          "seat": "Reserved seats",
+          "freq": "1 bus a day to Karuizawa Station (leaving Futako-tamagawa 9:20 and Shibuya Mark City 9:40, arriving 12:35); back from Karuizawa Station at 16:30, arriving Shibuya 19:15.",
+          "buy": "Book on highwaybus.com",
+          "reserve": "Booking required.",
+          "notes": "Run jointly by four companies including Tokyu Bus and Keio Bus. On the same route, the 8:40 Keio Bus departure doesn't stop at Karuizawa."
+        }
+      },
+      "routes": {
+        "tokyo|hokuriku_shinkansen|Karuizawa": {
+          "from": "Tokyo", "to": "Karuizawa",
+          "fn": "Shinkansen eTicket (Eki-net) reserved seat, regular season: fare ¥2,750 + limited express ticket ¥3,180; children ¥2,960"
+        },
+        "ueno|hokuriku_shinkansen|Karuizawa": {
+          "from": "Ueno", "to": "Karuizawa",
+          "fn": "Shinkansen eTicket (Eki-net) reserved seat, regular season: fare ¥2,750 + limited express ticket ¥2,970; children ¥2,850"
+        },
+        "omiya|hokuriku_shinkansen|Karuizawa": {
+          "from": "Omiya", "to": "Karuizawa",
+          "fn": "Shinkansen eTicket (Eki-net) reserved seat, regular season: fare ¥2,090 + limited express ticket ¥2,970; children ¥2,520"
+        },
+        "ikebukuro|seibu_chikuma|Karuizawa Sta.": {
+          "from": "Ikebukuro Station East Exit", "to": "Karuizawa Station",
+          "fn": "Depends on the travel date: ¥2,900 / ¥2,600 / ¥2,400 (paying online by card: ¥2,840 / ¥2,550 / ¥2,350)"
+        },
+        "busta|seibu_chikuma|Karuizawa Sta.": {
+          "from": "Busta Shinjuku", "to": "Karuizawa Station",
+          "fn": "Depends on the travel date: ¥2,900 / ¥2,600 / ¥2,400 (paying online by card: ¥2,840 / ¥2,550 / ¥2,350)",
+          "tn": "No change; the 6:45 and 15:10 go via Ikebukuro first"
+        },
+        "ikebukuro|seibu_chikuma|Naka-karuizawa": {
+          "from": "Ikebukuro Station East Exit", "to": "Naka-karuizawa",
+          "fn": "The operator's fare zone is the Karuizawa, Saku and Komoro area; depends on the travel date: ¥2,900 / ¥2,600 / ¥2,400",
+          "tn": "Only three buses stop at Naka-karuizawa: 14:10 and 18:50 from Ikebukuro and 9:30 from Busta Shinjuku"
+        },
+        "shibuya|shibuya_kusatsu_bus|Karuizawa Sta.": {
+          "from": "Shibuya Mark City", "to": "Karuizawa Station",
+          "fn": "Same price at the counter or on board; children ¥1,750",
+          "tn": "No change; only 1 bus a day"
+        }
+      },
+      "discounts": {
+        "JR 東日本鐵路周遊券（JR EAST PASS）": {
+          "name": "JR EAST PASS (Nagano, Niigata area)",
+          "price_text": "5 days: adults ¥35,000, children ¥17,500; 10 days: adults ¥50,000, children ¥25,000",
+          "who": "Holders of a non-Japanese passport only; you have to show your original passport to buy and use it",
+          "valid": "5 or 10 consecutive days; the Hokuriku Shinkansen between Tokyo and Karuizawa is within the area, in both reserved and unreserved ordinary-car seats"
+        },
+        "JR TOKYO Wide Pass": {
+          "price_text": "Adults ¥16,000, children ¥8,000",
+          "who": "Holders of a non-Japanese passport only; you have to show your original passport to buy and use it",
+          "valid": "3 consecutive days from a start date you choose; on the Hokuriku Shinkansen the area runs as far as Sakudaira, so Karuizawa is included",
+          "note": "Green Cars and GranClass cost extra; JR buses aren't covered."
+        },
+        "Japan Rail Pass（全國版）": {
+          "name": "Japan Rail Pass",
+          "price_text": "Bought on the official site: ordinary 7 days ¥50,000, 14 days ¥80,000, 21 days ¥100,000 (children half price); Green 7 days ¥70,000, 14 days ¥110,000, 21 days ¥140,000. Ordinary passes bought from overseas sales agents: ¥53,000 / ¥84,000 / ¥105,000",
+          "who": "Foreign tourists entering Japan with Temporary Visitor status (you need the Temporary Visitor stamp or sticker when you enter; the automated immigration gates don't give you one); or Japanese nationals who have lived abroad for 10 or more consecutive years and meet the conditions (sold only outside Japan)",
+          "valid": "7, 14 or 21 consecutive days; covers the Hokuriku Shinkansen; JR Bus Kanto highway buses aren't covered"
+        }
+      }
+    },
+    "tokyo-kamakura": {
+      "options": {
+        "jr_yokosuka": {
+          "name": "JR Yokosuka Line",
+          "short": "JR Yokosuka Line",
+          "seat": "No seat reservations in ordinary cars; Green Cars (unreserved) need a separate Green Car ticket",
+          "ic_note": "tap in with Suica, PASMO or another transit IC card for ordinary cars; the Green Car needs a separate Green Car ticket, which is cheaper bought with Suica than on paper.",
+          "freq": "Direct trains from Tokyo to Kamakura: 82 on weekdays, 80 on weekends and holidays, about every 15 minutes in the daytime.",
+          "buy": "Ticket machines at any station, or tap in with an IC card",
+          "notes": "Green Car tickets (same price for adults and children): up to 50 km, ¥750 with Suica or ¥1,010 on paper; up to 100 km, ¥1,000 with Suica or ¥1,260 on paper; 101 km and over, ¥1,550 with Suica or ¥1,810 on paper. Bought on board, they always cost the paper price."
+        },
+        "jr_shonan_shinjuku": {
+          "name": "JR Shonan-Shinjuku Line",
+          "short": "JR Shonan-Shinjuku Line",
+          "seat": "No seat reservations in ordinary cars; Green Cars (unreserved)",
+          "ic_note": "tap in with a transit IC card for ordinary cars; the Green Car costs extra. The Narita Express and the Limited Express Shonan need a separate limited express ticket.",
+          "freq": "Direct to Kamakura from Shinjuku (trains bound for Zushi): 24 on weekdays (leaving 8:19 to 21:45), 25 on weekends and holidays. Other trains, bound for Odawara, Hiratsuka or Kozu, run on the Tokaido Line: for Kamakura you change to the Yokosuka Line at Ofuna, but they go straight to Fujisawa.",
+          "buy": "Ticket machines at any station, or tap in with an IC card",
+          "notes": "Green Car tickets cost the same as on the Yokosuka Line."
+        },
+        "odakyu_romancecar": {
+          "name": "Odakyu Limited Express Romancecar (Enoshima, Homeway)",
+          "short": "Romancecar",
+          "seat": "All seats reserved",
+          "ic_note": "you can pay the fare with a transit IC card, but you need a separate limited express ticket (¥350 extra if you board without one).",
+          "freq": "Direct from Shinjuku to Katase-Enoshima: 3 trains on weekdays (16:20, 17:20, 18:20); 10 on weekends and holidays (7:20 to 20:20), plus 2 Metro Enoshima trains from Omotesando on the Tokyo Metro.",
+          "buy": "Ticket machines and windows at Odakyu stations, EMot and others",
+          "reserve": "Buying your limited express ticket in advance is recommended.",
+          "notes": "Shinjuku to Katase-Enoshima: limited express ticket ¥750 (¥700 ticketless) + fare (¥650 by ticket, ¥649 by IC card). Children's limited express tickets are half price. On weekends and holidays the Enoshima runs coupled to the Hakone, bound for Hakone, and they split at Sagami-Ono, so sit in the right car."
+        },
+        "odakyu_local": {
+          "name": "Odakyu Enoshima Line (Rapid Express and others)",
+          "short": "Odakyu",
+          "seat": "No seat reservations",
+          "ic_note": "tap in with a transit IC card; no limited express ticket needed.",
+          "freq": "Most Rapid Express trains from Shinjuku go to Fujisawa and a few run straight to Katase-Enoshima; most trains at Katase-Enoshima shuttle to and from Fujisawa, about 5 an hour.",
+          "buy": "Ticket machines at any station, or tap in with an IC card",
+          "notes": "Fares: Shinjuku to Katase-Enoshima ¥650 by ticket, ¥649 by IC card; Shinjuku to Fujisawa ¥610 by ticket, ¥607 by IC card. The last connection from Shinjuku to Katase-Enoshima leaves at 23:34."
+        },
+        "enoden": {
+          "name": "Enoden (Enoshima Electric Railway)",
+          "short": "Enoden",
+          "seat": "No seat reservations",
+          "ic_note": "Suica, PASMO, ICOCA and the other nationwide transit IC cards all work.",
+          "freq": "From Kamakura toward Fujisawa about every 14 minutes; first 5:20, last to Fujisawa 23:05 (the 23:38 goes only as far as Enoshima).",
+          "buy": "Ticket machines at Enoden stations, or tap in with an IC card",
+          "notes": "Kamakura to Fujisawa ¥310 (children ¥160), about 37 minutes; Kamakura to Enoshima ¥260 (children ¥130), about 24 minutes; Fujisawa to Enoshima ¥220 (children ¥110), about 9 minutes (the operator gives these times as a guide)."
+        },
+        "shonan_monorail": {
+          "name": "Shonan Monorail",
+          "short": "Shonan Monorail",
+          "seat": "No seat reservations",
+          "ic_note": "transit IC cards work and cost the same as cash; you can also ride by tapping a contactless credit card.",
+          "buy": "Ticket machines at any station, or a transit IC card",
+          "notes": "Ofuna to Shonan-Enoshima ¥340 (children ¥170); the operator gives 14 minutes. From Tokyo or Shinagawa, take JR to Ofuna and change."
+        }
+      },
+      "routes": {
+        "tokyo|jr_yokosuka|Kamakura": {
+          "from": "Tokyo", "to": "Kamakura",
+          "fn": "Paper ticket fare (Eki-net reference price, 51.0 km); a Green Car costs ¥1,000 extra with Suica or ¥1,260 on paper (up to 100 km)"
+        },
+        "shinagawa|jr_yokosuka|Kamakura": {
+          "from": "Shinagawa", "to": "Kamakura",
+          "fn": "Paper ticket fare (Eki-net reference price, 44.2 km); a Green Car costs ¥750 extra with Suica or ¥1,010 on paper (up to 50 km)"
+        },
+        "shinjuku|jr_shonan_shinjuku|Kamakura": {
+          "from": "Shinjuku", "to": "Kamakura",
+          "fn": "Paper ticket fare (Eki-net reference price, 54.8 km); a Green Car costs ¥1,000 extra with Suica or ¥1,260 on paper (up to 100 km)",
+          "tn": "Trains bound for Zushi run direct; trains bound for Odawara, Hiratsuka and other stations need a change to the Yokosuka Line at Ofuna"
+        },
+        "shibuya|jr_shonan_shinjuku|Kamakura": {
+          "from": "Shibuya", "to": "Kamakura",
+          "fn": "Paper ticket fare (Eki-net reference price, 51.4 km); a Green Car costs ¥1,000 extra with Suica or ¥1,260 on paper (up to 100 km)",
+          "tn": "Trains bound for Zushi run direct; on other trains, change at Ofuna"
+        },
+        "shinjuku|jr_shonan_shinjuku|Fujisawa": {
+          "from": "Shinjuku", "to": "Fujisawa",
+          "fn": "Paper ticket fare (Eki-net reference price, 54.9 km)",
+          "tn": "Trains bound for Odawara, Hiratsuka and Kozu run direct; at Fujisawa change to the Enoden or Odakyu"
+        },
+        "shinjuku_odakyu|odakyu_romancecar|Katase-Enoshima": {
+          "from": "Shinjuku (Odakyu)", "to": "Katase-Enoshima",
+          "fn": "Ticket ¥650 + limited express ticket ¥750; with an IC card (¥649) and a ticketless limited express ticket (¥700) it's ¥1,349",
+          "tn": "No change; some Homeway trains go only as far as Fujisawa"
+        },
+        "shinjuku_odakyu|odakyu_local|Katase-Enoshima": {
+          "from": "Shinjuku (Odakyu)", "to": "Katase-Enoshima",
+          "fn": "No limited express ticket needed",
+          "tn": "Most trains need a change at Fujisawa; a few run direct"
+        },
+        "shinjuku_odakyu|enoden|Kamakura": {
+          "from": "Shinjuku (Odakyu)", "to": "Kamakura",
+          "fn": "Odakyu Shinjuku to Fujisawa ¥610 (IC ¥607) + Enoden Fujisawa to Kamakura ¥310",
+          "tn": "Odakyu to Fujisawa, then change to the Enoden (Fujisawa to Kamakura about 37 minutes)"
+        },
+        "tokyo|shonan_monorail|Shonan-Enoshima": {
+          "from": "Tokyo", "to": "Shonan-Enoshima",
+          "fn": "JR Tokyo to Ofuna ticket ¥910 (Eki-net reference price) + Shonan Monorail Ofuna to Shonan-Enoshima ¥340 (same by cash or IC card)",
+          "tn": "JR Yokosuka Line to Ofuna, then change to the Shonan Monorail (about 14 minutes)"
+        },
+        "tokyo|enoden|Enoshima": {
+          "from": "Tokyo", "to": "Enoshima (Enoden)",
+          "fn": "JR Tokyo to Kamakura ticket ¥1,040 (Eki-net reference price) + Enoden Kamakura to Enoshima ¥260",
+          "tn": "JR Yokosuka Line to Kamakura, then change to the Enoden (about 24 minutes)"
+        }
+      },
+      "discounts": {
+        "江之島・鎌倉 Free Pass": {
+          "name": "Enoshima-Kamakura Freepass",
+          "price_text": "From Shinjuku: adults ¥1,640, children ¥430. Adult prices from other stations: Machida ¥1,180, Shin-Yurigaoka ¥1,330, Odakyu Tama Center ¥1,490, Yamato ¥1,040",
+          "who": "Anyone",
+          "valid": "One day: one round trip between your starting station and Fujisawa (you can get off on the way), plus unlimited rides that day on the Odakyu line between Fujisawa and Katase-Enoshima and on the whole Enoden line",
+          "where": "The EMot app, EMot Online Tickets, ticket machines (same-day tickets only) and windows at Odakyu stations, and Odakyu travel centers; on sale from one month before",
+          "note": "The Romancecar needs a separate limited express ticket."
+        },
+        "江之電一日券「のりおりくん」": {
+          "name": "Enoden 1-Day Pass Noriorikun",
+          "price_text": "Adults ¥800, children ¥400",
+          "who": "Anyone",
+          "valid": "The day you buy it only; the whole Enoden line, getting on and off at any station",
+          "where": "Ticket machines at Enoden stations, or a digital version on EMot (smartphones only)",
+          "note": "No refunds once you've started using it; some shops along the line give discounts to pass holders."
+        },
+        "Japan Rail Pass（全國版）": {
+          "name": "Japan Rail Pass",
+          "price_text": "Bought on the official site: ordinary 7 days ¥50,000, 14 days ¥80,000, 21 days ¥100,000 (children half price); Green from ¥70,000 for 7 days",
+          "who": "Foreign tourists entering Japan with Temporary Visitor status (you need the Temporary Visitor stamp or sticker when you enter; the automated immigration gates don't give you one); or Japanese nationals who have lived abroad for 10 or more consecutive years and meet the conditions (sold only outside Japan)",
+          "valid": "7, 14 or 21 consecutive days; covers the JR Yokosuka Line and Shonan-Shinjuku Line, but not the Enoden, Odakyu or the Shonan Monorail",
+          "note": "Not worth it for a single trip to Kamakura; it suits itineraries that also use the Shinkansen in the same period."
+        }
+      }
     }
   }
 }
