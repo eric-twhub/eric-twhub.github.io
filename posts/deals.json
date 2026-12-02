@@ -14,19 +14,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$5,228（9 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$5,340（9 天有紀錄），這張低 60%"
   ],
   "med": 12372,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 2525,
+   "lo": 2125,
    "hi": 6320,
    "days": 12
   },
   "mbase": {
-   "avg": 5228,
+   "avg": 5340,
    "days": 9,
    "month": 12
   },
@@ -127,6 +127,31 @@
   "n": 6
  },
  {
+  "slug": "2026-12-02-taichung-nagoya",
+  "title": "台中飛名古屋 NT$4,988 來回含稅｜台灣虎航 12/07 出發",
+  "o": "台中",
+  "c": "名古屋",
+  "_oiata": "RMQ",
+  "_diata": "NGO",
+  "price": 4988,
+  "air": "台灣虎航",
+  "dep": "2026-12-07",
+  "ret": "2026-12-09",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 8273,
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-NGO&departureDate=2026-12-07&inbound=NGO-RMQ&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
+  "hotelcity": "名古屋",
+  "cslug": "nagoya",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 3
+ },
+ {
   "slug": "2026-12-02-taipei-miyazaki",
   "title": "台北飛宮崎 NT$5,576 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
@@ -152,31 +177,6 @@
   "n": 2
  },
  {
-  "slug": "2026-12-02-taichung-nagoya",
-  "title": "台中飛名古屋 NT$5,713 來回含稅｜台灣虎航 12/07 出發",
-  "o": "台中",
-  "c": "名古屋",
-  "_oiata": "RMQ",
-  "_diata": "NGO",
-  "price": 5713,
-  "air": "台灣虎航",
-  "dep": "2026-12-07",
-  "ret": "2026-12-09",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000"
-  ],
-  "med": 8273,
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-NGO&departureDate=2026-12-07&inbound=NGO-RMQ&returnDate=2026-12-09&type=return&adult=1&language=zh-TW",
-  "hotelcity": "名古屋",
-  "cslug": "nagoya",
-  "usual": null,
-  "mbase": null,
-  "rank": 1,
-  "n": 3
- },
- {
   "slug": "2026-12-02-taipei-kanazawa",
   "title": "台北飛金澤・小松 NT$5,942 來回含稅｜台灣虎航 12/27 出發",
   "o": "台北",
@@ -192,7 +192,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 14293,
+  "med": 14294,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-27&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "金澤",
   "cslug": "kanazawa",
@@ -323,13 +323,13 @@
  },
  {
   "slug": "2026-12-02-transfer-osaka-hiroshima",
-  "title": "飛大阪轉乘去廣島，比直飛省 NT$4,515",
+  "title": "飛大阪轉乘去廣島，比直飛省 NT$4,514",
   "o": "台灣",
   "c": "廣島",
   "via": "大阪",
-  "price": 11003,
+  "price": 11004,
   "air": "飛大阪再轉乘",
-  "fl_price": 6729,
+  "fl_price": 6730,
   "fl_rt": true,
   "fl_to": "大阪",
   "tr_twd": 2137,
@@ -339,10 +339,10 @@
   "stops": "山陽新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$4,515"
+   "比直飛省 NT$4,514"
   ],
   "med": 15518,
-  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=MM17983788001798391400000150TPEKIX17992197001799228700000210KIXTPE_23a55d0995adf3068c52e00529ddd9d8_16902&search_date=02122026&expected_price_uuid=01a2346d-b62f-8040-af5a-03aa6efab995&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4QeEqoP1M62zqPtkBA06w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6729&marker=775639",
+  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=MM17983788001798391400000150TPEKIX17992197001799228700000210KIXTPE_23a55d0995adf3068c52e00529ddd9d8_16902&search_date=02122026&expected_price_uuid=01a2346d-b62f-8040-af5a-03aa6efab995&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4QeEqoP1M62zqPtkBA06w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6730&marker=775639",
   "hotelcity": "廣島",
   "cslug": "hiroshima"
  },
