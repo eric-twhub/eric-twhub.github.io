@@ -2015,6 +2015,10 @@ def topnav(cur=''):
             + link('/nagoya/chubu-airport-to-city/', '🚆 中部機場到名古屋怎麼選')
             + link('/fukuoka/fukuoka-airport-to-city/', '🚆 福岡機場到博多、天神怎麼選')
             + link('/okinawa/naha-airport-to-city/', '🚝 那霸機場到市區怎麼選')
+            + link('/sendai/sendai-airport-to-city/', '🚆 仙台機場到仙台站怎麼選')
+            + link('/hiroshima/hiroshima-airport-to-city/', '🚌 廣島機場到廣島站怎麼選')
+            + link('/hakodate/hakodate-airport-to-city/', '🚌 函館機場到函館站怎麼選')
+            + link('/kagoshima/kagoshima-airport-to-city/', '🚌 鹿兒島機場到市區怎麼選')
             + link('/osaka/osaka-to-kyoto/', '🚃 大阪到京都怎麼去')
             + link('/osaka/kyoto-osaka-to-nara/', '🦌 京都、大阪到奈良怎麼去')
             + link('/tokyo/tokyo-to-kawaguchiko/', '🗻 東京到河口湖怎麼去')
@@ -2165,6 +2169,8 @@ _AD_MAP = [
     ('tokyo/narita-airport-to-city', 'transfer'), ('tokyo/haneda-airport-to-city', 'transfer'),
     ('osaka/kansai-airport-to-city', 'transfer'),
     ('sapporo/new-chitose-airport-to-city', 'transfer'), ('nagoya/chubu-airport-to-city', 'transfer'),
+    ('sendai/sendai-airport-to-city', 'transfer'), ('hiroshima/hiroshima-airport-to-city', 'transfer'),
+    ('hakodate/hakodate-airport-to-city', 'transfer'), ('kagoshima/kagoshima-airport-to-city', 'transfer'),
     ('fukuoka/fukuoka-airport-to-city', 'transfer'), ('okinawa/naha-airport-to-city', 'transfer'),
     ('osaka/osaka-to-kyoto', 'activity2'), ('osaka/kyoto-osaka-to-nara', 'activity2'),
     ('tokyo/tokyo-to-kawaguchiko', 'activity2'), ('tokyo/tokyo-to-nikko', 'activity2'),
@@ -3491,6 +3497,8 @@ _STK_PREFIX = sorted({
     '/japan-new-year-hours/': 'st/calendar',
     '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
     '/sapporo/new-chitose-airport-to-city/': 'st/luggage', '/nagoya/chubu-airport-to-city/': 'st/luggage',
+    '/sendai/sendai-airport-to-city/': 'st/luggage', '/hiroshima/hiroshima-airport-to-city/': 'st/luggage',
+    '/hakodate/hakodate-airport-to-city/': 'st/luggage', '/kagoshima/kagoshima-airport-to-city/': 'st/luggage',
     '/fukuoka/fukuoka-airport-to-city/': 'st/luggage', '/okinawa/naha-airport-to-city/': 'st/luggage',
     '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
     '/tokyo/tokyo-to-karuizawa/': 'st/shinkansen', '/tokyo/tokyo-to-kamakura/': 'st/shinkansen',
@@ -32690,13 +32698,17 @@ if os.path.exists('airport-city.json'):
     _APC_PAGE = {'NRT': '/tokyo/narita-airport-to-city/', 'HND': '/tokyo/haneda-airport-to-city/',
                  'KIX': '/osaka/kansai-airport-to-city/', 'CTS': '/sapporo/new-chitose-airport-to-city/',
                  'NGO': '/nagoya/chubu-airport-to-city/', 'FUK': '/fukuoka/fukuoka-airport-to-city/',
-                 'OKA': '/okinawa/naha-airport-to-city/'}
+                 'OKA': '/okinawa/naha-airport-to-city/', 'SDJ': '/sendai/sendai-airport-to-city/',
+                 'HIJ': '/hiroshima/hiroshima-airport-to-city/', 'HKD': '/hakodate/hakodate-airport-to-city/',
+                 'KOJ': '/kagoshima/kagoshima-airport-to-city/'}
     _APC_NAME = {'NRT': '成田機場到市區', 'HND': '羽田機場到市區', 'KIX': '關西機場到大阪、京都',
                  'CTS': '新千歲機場到札幌', 'NGO': '中部機場到名古屋', 'FUK': '福岡機場到博多、天神',
-                 'OKA': '那霸機場到市區'}
+                 'OKA': '那霸機場到市區', 'SDJ': '仙台機場到仙台站', 'HIJ': '廣島機場到廣島站',
+                 'HKD': '函館機場到函館站', 'KOJ': '鹿兒島機場到市區'}
     _APC_CITY = {'NRT': ('東京', '/tokyo/'), 'HND': ('東京', '/tokyo/'), 'KIX': ('大阪', '/osaka/'),
                  'CTS': ('札幌', '/sapporo/'), 'NGO': ('名古屋', '/nagoya/'), 'FUK': ('福岡', '/fukuoka/'),
-                 'OKA': ('沖繩', '/okinawa/')}
+                 'OKA': ('沖繩', '/okinawa/'), 'SDJ': ('仙台', '/sendai/'), 'HIJ': ('廣島', '/hiroshima/'),
+                 'HKD': ('函館', '/hakodate/'), 'KOJ': ('鹿兒島', '/kagoshima/')}
     _APC_HAVE = {a['code'] for a in APC['airports']}
     _APC_ICON = {'train': '🚆', 'bus': '🚌', 'ferry': '⛴️', 'taxi': '🚕'}
     _APC_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
@@ -32851,6 +32863,15 @@ if os.path.exists('airport-city.json'):
         _hk = _hkm.group(1) if _hkm else '？'
 
         # 每個機場的標題、開場、結論、FAQ
+        def _ox(k, pat, field='freq'):
+            m = re.search(pat, opts.get(k, {}).get(field) or '')
+            return m.group(1) if m else None
+
+        def _rv(to, opt, k='fare'):
+            return (R(to, opt) or {}).get(k)
+        _txn = opts.get('taxi', {}).get('notes') or ''
+        _txq = ('計程車有定額嗎？', _apc_t(_txn) if _txn else '還沒確認。')
+
         if code == 'NRT':
             title = '成田機場到市區怎麼選：Skyliner、N\'EX、Access 特急、巴士的車資與時間（2026）'
             h1 = '成田機場到上野、東京站、新宿、淺草怎麼去：Skyliner、N\'EX 還是巴士'
@@ -33083,6 +33104,139 @@ if os.path.exists('airport-city.json'):
             if _bp:
                 faq.append(('沖繩路線巴士周遊券能坐機場巴士嗎？',
                             f'{html.escape(_bp["name"])} {html.escape(_bp.get("price_text") or "")}：{_apc_t(_bp.get("valid"))}。誰能買：{_apc_t(_bp["who"])}。'))
+        elif code == 'SDJ':
+            _n = _ox('access_line', r'每天 (\d+) 班')
+            _iv = _ox('access_line', r'白天每 (\d+) 分鐘一班')
+            _ss = _ox('access_line', r'往松島海岸的末班車 (\d+:\d+) 從仙台發車', 'notes') or \
+                re.search(r'往松島海岸的末班車 (\d+:\d+)', (R('松島海岸', 'access_line') or {}).get('transfer_note') or '')
+            if _ss and not isinstance(_ss, str):
+                _ss = _ss.group(1)
+            _yn = _ox('yamagata_bus', r'每天 (\d+) 班')
+            _zp = re.search(r'(\d{4})-(\d{2})-(\d{2})～(\d{4})-(\d{2})-(\d{2})', opts.get('zao_bus', {}).get('freq') or '')
+            _sap = next((x for x in a['discounts'] if 'Sendai Area' in x['name']), None)
+            _jep = next((x for x in a['discounts'] if 'JR EAST PASS' in x['name']), None)
+            title = '仙台機場到仙台站怎麼去：仙台機場線的車資、時間與班次，往松島、山形、藏王溫泉（2026～27 冬季）'
+            h1 = '仙台機場到仙台站、松島、山形怎麼去'
+            desc = (f'仙台機場進仙台市區：仙台機場線直通 JR 仙台站 {fare("仙台站", "access_line")}、{mins("仙台站", "access_line")}，'
+                    '往松島海岸怎麼轉車，往山形、藏王溫泉的巴士，能不能刷 Suica，JR EAST PASS 與 Sendai Area Pass。')
+            lede = ('仙台機場進市區搭仙台機場線，直通 JR 仙台站、不用換車。機場官網列的巴士只往山形、名取、岩沼與冬季滑雪場。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'往<b>仙台站</b>：仙台機場線 {fare("仙台站", "access_line")}' + (f'（IC {_rv("仙台站", "access_line", "fare_ic"):,} 円）' if _rv("仙台站", "access_line", "fare_ic") else '')
+                + f'、{mins("仙台站", "access_line")}' + (f'，每天 {_n} 班' if _n else '') + (f'，白天每 {_iv} 分鐘一班' if _iv else '') + '，Suica 直接刷。',
+                f'去<b>松島海岸</b>：仙台站轉 JR 仙石線，兩段車程合計 {mins("松島海岸", "access_line")}，不含換車時間'
+                + (f'；仙台往松島海岸末班 {_ss} 發' if _ss else '') + '。',
+            ]
+            if R('山形', 'yamagata_bus'):
+                picks.append(f'往<b>山形</b>：山交巴士直達 {fare("山形", "yamagata_bus")}、{mins("山形", "yamagata_bus")}' + (f'，每天只有 {_yn} 班' if _yn else '') + '。')
+            if R('藏王溫泉', 'zao_bus') and _zp:
+                picks.append(f'冬天去<b>藏王溫泉</b>：{int(_zp.group(2))}/{int(_zp.group(3))}～{int(_zp.group(5))}/{int(_zp.group(6))} 有直達巴士，'
+                             f'{fare("藏王溫泉", "zao_bus")}、{mins("藏王溫泉", "zao_bus")}，要預約。')
+            if _sap and _sap.get('price') and _rv('仙台站', 'access_line'):
+                picks.append(f'<b>外國旅客</b>：Sendai Area Pass {_sap["price"]:,} 円一天，含仙台機場線；機場到仙台站來回 {_rv("仙台站", "access_line") * 2:,} 円。'
+                             + (f'買的地方：{_apc_t(_sap["where"])}。' if _sap.get('where') else ''))
+            faq = [
+                ('仙台機場到仙台站多久、多少錢？',
+                 f'搭仙台機場線 {fare("仙台站", "access_line")}、{mins("仙台站", "access_line")}，全部列車直通仙台站，中途不用換車。'),
+                ('仙台機場線可以刷 Suica 嗎？', _apc_t(opts['access_line'].get('ic_note')) or '還沒確認。'),
+                ('仙台機場有巴士到仙台站嗎？', '機場官網列的路線巴士只往山形、名取、岩沼與冬季滑雪場，進仙台市區搭仙台機場線。'),
+                ('仙台機場到松島怎麼去？',
+                 f'搭仙台機場線到仙台站，轉 JR 仙石線到松島海岸，兩段車程合計 {mins("松島海岸", "access_line")}，另加換車時間。'),
+                _txq,
+            ]
+            if _jep and _jep.get('price'):
+                faq.append(('JR EAST PASS 能坐仙台機場線嗎？', f'{html.escape(_jep["name"])}：{_apc_t(_jep.get("valid"))}。{_apc_t(_jep.get("who"))}。'))
+        elif code == 'HIJ':
+            _n1 = _ox('limo_station', r'每天 (\d+) 班')
+            _sx = re.search(r'每人 ([\d,]+～[\d,]+) 円', (R('宮島口', 'miyajima_taxi') or {}).get('transfer_note') or opts.get('miyajima_taxi', {}).get('notes') or '')
+            _ls, _hk = _rv('廣島站', 'limo_station'), _rv('廣島站', 'hakuichi_bus')
+            title = '廣島機場到廣島站怎麼去：利木津巴士、白市站轉 JR、往宮島口的車資與時間（2026）'
+            h1 = '廣島機場到廣島站、紙屋町、宮島口怎麼去'
+            desc = (f'廣島機場進市區：利木津巴士到廣島站 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}，'
+                    f'到廣島巴士中心（紙屋町）{fare("紙屋町（廣島巴士中心）", "limo_bc")}，白市站轉 JR、往宮島口的乘合計程車，能不能刷 Suica。')
+            lede = ('廣島機場沒有鐵路，進市區主要搭利木津巴士，分成往廣島站和往廣島巴士中心（紙屋町）兩條。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>廣島站一帶</b>：利木津巴士 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}' + (f'，每天 {_n1} 班' if _n1 else '') + '。',
+                f'住<b>紙屋町、和平公園、八丁堀</b>：搭往廣島巴士中心的班次，{fare("紙屋町（廣島巴士中心）", "limo_bc")}、{mins("紙屋町（廣島巴士中心）", "limo_bc")}。',
+            ]
+            if _ls and _hk and _hk < _ls:
+                picks.append(f'<b>省一點</b>：白市站連絡巴士轉 JR 山陽本線到廣島站 {fare("廣島站", "hakuichi_bus")}，比利木津少 {_ls - _hk:,} 円，'
+                             f'但要換車，{mins("廣島站", "hakuichi_bus")}。')
+            if R('宮島口', 'miyajima_taxi'):
+                picks.append(f'<b>直接去宮島</b>：宮島口乘合計程車' + (f'每人 {_sx.group(1)} 円' if _sx else f' {fare("宮島口", "miyajima_taxi")}')
+                             + f'、{mins("宮島口", "miyajima_taxi")}，要預約。')
+            if opts.get('limo_station', {}).get('ic_ok') == 'yes':
+                picks.append('利木津巴士可刷 Suica 等交通 IC 卡，也能刷信用卡感應。')
+            faq = [
+                ('廣島機場到廣島站多久、多少錢？',
+                 f'利木津巴士 {fare("廣島站", "limo_station")}、{mins("廣島站", "limo_station")}，不用換車。'),
+                ('到和平公園要搭哪一班？',
+                 f'搭往廣島巴士中心的利木津，{fare("紙屋町（廣島巴士中心）", "limo_bc")}、{mins("紙屋町（廣島巴士中心）", "limo_bc")}；巴士中心在紙屋町，離和平公園最近。'),
+                ('利木津巴士可以刷 Suica 嗎？', _apc_t(opts['limo_station'].get('ic_note')) or '還沒確認。'),
+                ('廣島機場怎麼去宮島？',
+                 '宮島口乘合計程車直達' + (f'，每人 {_sx.group(1)} 円' if _sx else '') + f'、{mins("宮島口", "miyajima_taxi")}，要預約；'
+                 f'或搭白市站連絡巴士轉 JR 山陽本線，{mins("宮島口", "hakuichi_bus")}，部分班次要在廣島站再換車。'),
+                _txq,
+            ]
+        elif code == 'HKD':
+            _tn = _ox('teisan', r'每天 (\d+) 班')
+            _n96 = _ox('hakobus_96', r'每天 (\d+) 班')
+            _nop = '函館市電、函館巴士的 1 日券不能搭' in (opts.get('teisan', {}).get('ic_note') or '')
+            title = '函館機場到函館站怎麼去：機場連絡巴士、函館巴士的車資與時間，往湯之川溫泉、五稜郭（2026～27 冬季）'
+            h1 = '函館機場到函館站、湯之川溫泉、五稜郭怎麼去'
+            desc = (f'函館機場進市區：機場連絡巴士到函館站 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}，'
+                    f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}，往湯之川溫泉、五稜郭搭哪一條，能不能刷 Suica。')
+            lede = ('函館機場沒有鐵路，進市區搭巴士：函館帝產巴士的機場連絡巴士比較快，函館巴士的路線巴士比較便宜。'
+                    '湯之川溫泉就在機場往市區的路上。每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'到<b>函館站</b>：機場連絡巴士 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}' + (f'，每天 {_tn} 班' if _tn else '') + '；'
+                f'函館巴士 96 系統 {fare("函館站", "hakobus_96")}、{mins("函館站", "hakobus_96")}' + (f'，每天 {_n96} 班' if _n96 else '')
+                + ('，可刷 Suica 等交通 IC 卡' if opts.get('hakobus_96', {}).get('ic_ok') == 'yes' else '') + '。',
+                f'住<b>湯之川溫泉</b>：函館巴士 {fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；機場連絡巴士 {fare("湯の川溫泉", "teisan")}。',
+                f'去<b>五稜郭</b>：函館巴士 5 系統到五稜郭塔 {fare("五稜郭", "hakobus_5")}、{mins("五稜郭", "hakobus_5")}。',
+            ]
+            if _nop:
+                picks.append('機場連絡巴士不能用函館市電、函館巴士的 1 日券，可刷信用卡感應。')
+            faq = [
+                ('函館機場到函館站多少錢？',
+                 f'機場連絡巴士 {fare("函館站", "teisan")}、{mins("函館站", "teisan")}；函館巴士 96 系統 {fare("函館站", "hakobus_96")}、{mins("函館站", "hakobus_96")}。'),
+                ('函館機場的巴士可以刷 Suica 嗎？',
+                 '函館巴士：' + _apc_t(opts.get('hakobus_96', {}).get('ic_note') or '還沒確認') + ' 機場連絡巴士：' + _apc_t(opts.get('teisan', {}).get('ic_note') or '還沒確認')),
+                ('函館機場到湯之川溫泉怎麼去？',
+                 f'函館巴士 96、7 系統都停湯の川溫泉，{fare("湯の川溫泉", "hakobus_96")}、{mins("湯の川溫泉", "hakobus_96")}；機場連絡巴士也停，{fare("湯の川溫泉", "teisan")}。'),
+                ('函館機場到五稜郭怎麼去？',
+                 f'函館巴士 5 系統到五稜郭塔 {fare("五稜郭", "hakobus_5")}、{mins("五稜郭", "hakobus_5")}；7 系統到五稜郭公園入口 {fare("五稜郭", "hakobus_7")}。'),
+                _txq,
+            ]
+        elif code == 'KOJ':
+            _n = _ox('limousine', r'每天 (\d+) 班')
+            _iv = _ox('limousine', r'大約每 (\d+) 分鐘一班')
+            _fl = re.search(r'(\d+:\d+)～(\d+:\d+)', opts.get('limousine', {}).get('freq') or '')
+            title = '鹿兒島機場到鹿兒島中央站、天文館怎麼去：機場巴士的車資與時間，往霧島溫泉、霧島神宮（2026）'
+            h1 = '鹿兒島機場到鹿兒島中央站、天文館、霧島溫泉怎麼去'
+            desc = (f'鹿兒島機場進市區：機場巴士到鹿兒島中央站 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，'
+                    f'到天文館 {mins("天文館", "limousine")}；往霧島溫泉鄉、霧島神宮的巴士與 1 日券，怎麼付款。')
+            lede = ('鹿兒島機場沒有鐵路，往市區搭機場巴士，先停鹿兒島中央站再到天文館。往霧島溫泉鄉、霧島神宮另有巴士，車程比進市區短。'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>鹿兒島中央站</b>：機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}'
+                + (f'，每天 {_n} 班' if _n else '') + (f'，大約每 {_iv} 分鐘一班' if _iv else '') + '。',
+                f'住<b>天文館</b>：同一班車坐到天文館，{fare("天文館", "limousine")}、{mins("天文館", "limousine")}。',
+                f'去<b>霧島溫泉鄉</b>：霧島線 {fare("霧島溫泉鄉（丸尾）", "kirishima_line")}、{mins("霧島溫泉鄉（丸尾）", "kirishima_line")}；'
+                f'霧島神宮接駁巴士要用 1 日券 {fare("霧島神宮", "kirishima_jingu_bus")}，到霧島神宮 {mins("霧島神宮", "kirishima_jingu_bus")}。',
+            ]
+            if _fl:
+                picks.append(f'<b>首末班</b>：往市區的機場巴士 {_fl.group(1)}～{_fl.group(2)} 發。')
+            faq = [
+                ('鹿兒島機場到鹿兒島中央站多久、多少錢？',
+                 f'機場巴士 {fare("鹿兒島中央站", "limousine")}、{mins("鹿兒島中央站", "limousine")}，不用換車。'),
+                ('機場巴士可以刷 IC 卡嗎？', _apc_t(opts['limousine'].get('ic_note')) or '還沒確認。'),
+                ('鹿兒島機場到霧島溫泉怎麼去？',
+                 f'搭霧島線 {fare("霧島溫泉鄉（丸尾）", "kirishima_line")}、到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_line")}；'
+                 f'或霧島神宮接駁巴士（1 日券 {fare("霧島神宮", "kirishima_jingu_bus")}），到丸尾 {mins("霧島溫泉鄉（丸尾）", "kirishima_jingu_bus")}。'),
+                _txq,
+            ]
         elif code == 'KIX':
             title = '關西機場到大阪、京都怎麼選：HARUKA、rapi:t、南海、利木津巴士的車資與時間（2026）'
             h1 = '關西機場到難波、梅田、京都、神戶、奈良怎麼去：HARUKA、rapi:t 還是巴士'
@@ -40895,6 +41049,15 @@ SEARCH_SYN = [
     ['羽田', '羽田機場', '羽田空港', 'haneda', 'hnd'],
     ['關西機場', '關西空港', '関西空港', '關空', '関空', 'kix', 'kansai airport'],
     ['新千歲', '新千歳', '新千歲機場', '新千歳空港', '千歲機場', '千歳空港', 'new chitose', 'chitose', 'cts'],
+    ['仙台機場', '仙台空港', 'sendai airport', 'sdj', '仙台機場線', '仙台空港アクセス線'],
+    ['廣島機場', '広島空港', '廣島空港', 'hiroshima airport', 'hij'],
+    ['函館機場', '函館空港', 'hakodate airport', 'hkd'],
+    ['鹿兒島機場', '鹿児島空港', '鹿兒島空港', 'kagoshima airport', 'koj'],
+    ['湯之川', '湯の川', '湯之川溫泉', '湯の川温泉', 'yunokawa'],
+    ['霧島', '霧島溫泉', '霧島温泉', '霧島神宮', 'kirishima'],
+    ['天文館', 'tenmonkan'],
+    ['五稜郭', 'goryokaku', '五稜郭塔'],
+    ['松島', 'matsushima', '松島海岸'],
     ['中部機場', '中部國際機場', '中部国際空港', 'セントレア', '名古屋機場', 'centrair', 'chubu airport', 'ngo'],
     ['福岡機場', '福岡空港', 'fukuoka airport'],
     ['那霸機場', '那覇空港', '那霸空港', '沖繩機場', 'naha airport'],
