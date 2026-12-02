@@ -8,9 +8,13 @@
 # page: /fukuoka/fukuoka-to-dazaifu/ | Fukuoka to Dazaifu: Nishitetsu train or Tabito bus | Trains and getting around
 # page: /fukuoka/fukuoka-to-yufuin/ | Fukuoka to Yufuin: Yufuin no Mori, Yufu or highway bus | Trains and getting around
 # page: /nagoya/nagoya-to-takayama/ | Nagoya to Takayama: Limited Express Hida or highway bus | Trains and getting around
-# 城市之間怎麼去十頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
+# page: /sapporo/sapporo-to-otaru/ | Sapporo to Otaru: JR or highway bus | Trains and getting around
+# page: /hiroshima/hiroshima-to-miyajima/ | Hiroshima to Miyajima: JR and ferry, Hiroden or direct boat | Trains and getting around
+# page: /osaka/osaka-to-kobe/ | Osaka to Kobe: JR, Hankyu, Hanshin or Shinkansen | Trains and getting around
+# page: /kyoto/kyoto-to-arashiyama/ | Kyoto to Arashiyama: JR, Hankyu, Randen or city bus | Trains and getting around
+# 城市之間怎麼去十四頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
 # 結論句與 FAQ 裡的數字也當場拿（算法照 gen.py「城市之間怎麼去」區段的 _cr_page）；中文頁結論句寫死的數字
-# （巴士每天幾班、網路價、特急券差價、到站時間、江之電車程車資、綠色車廂價、動物園巴士與太宰府巴士段票價、散策きっぷ差價等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
+# （巴士每天幾班、網路價、特急券差價、到站時間、江之電車程車資、綠色車廂價、動物園巴士與太宰府巴士段票價、散策きっぷ差價、uシート加價、宮島訪問稅、直通班數等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
 # 顯示的文字在 en_pages/data/corridors-en.json：corridors 底下 options 以 key、routes 以「from|opt|dest_station_en」、
 # discounts 以中文 name；首末班站名、時間補充、首末班補充、unverified、upcoming 以中文原文、conflicts 以中文 what 對應。
 # 少一項就印「英文版待更新」、那一項英文頁先不放（不會印出中文）。
@@ -37,7 +41,7 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
         o = next((o for o in _ECR['nagoya-takayama']['options'] if o['key'] == 'hida'), {})
         m = re.search(r'～(\d{4})/(\d+)/(\d+) 全車對號座', o.get('seat') or '')
         return bool(m) and _ecr_today <= f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}'
-    _ECR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗'}
+    _ECR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗', 'ferry': '⛴️'}
     _ECR_IC = {'yes': 'Yes', 'no': 'No', 'partial': 'Partly', 'unknown': 'Not stated by the operator'}
     _ecr_cjk = re.compile(r'[぀-ヿ㐀-鿿！-～]')
 
@@ -169,6 +173,11 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
             sm = []
             ch = min(priced, key=lambda r: r['fare']) if len({r['opt'] for r in priced}) > 1 else None
             fa = min(timed, key=_ecr_min) if len({r['opt'] for r in timed}) > 1 else None
+            # 兩種方式同價或同時間就不說誰最便宜、最快（同中文頁）
+            if ch and any(r['opt'] != ch['opt'] and r['fare'] == ch['fare'] for r in priced):
+                ch = None
+            if fa and any(r['opt'] != fa['opt'] and _ecr_min(r) == _ecr_min(fa) for r in timed):
+                fa = None
             bus_note = ('; bus times are timetable times and traffic can make them longer'
                         if fa and opts.get(fa['opt'], {}).get('kind') == 'bus' else '')
             if ch and fa and ch is fa:
@@ -324,6 +333,7 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
                 if x['name'] not in seen:
                     seen.add(x['name'])
                     discs.append((c['id'], x))
+        discs = [(cid, x) for cid, x in discs if not x.get('until') or x['until'] >= _ecr_today]  # 期間限定票過了停售日就不列（同中文頁）
         dhtml = ''.join(_disc_card(cid, x) for cid, x in discs)
 
         picks = [p for p in P['picks'](ctx) if p]
@@ -1299,6 +1309,334 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
             q.append(('Does the Hida have unreserved seats?', 'Seats: ' + _ecr_low(ht['seat'].rstrip('.')) + '.'))
         return q
 
+    def _ecr_fle(K, opt, st):
+        # 首末班站名完全相符、平日或每天（同中文頁 _cr_fle）
+        return next((x for x in _ECR[K]['first_last'] if x['opt'] == opt and x['from_station'] == st
+                     and x['day'] in ('平日', '每天')), None)
+
+    def _ecr_who(x, K):
+        # 購買資格：判斷同中文頁 _cr_who；外國旅客票照 who 原文的英文寫，不寫哪國護照
+        w = x.get('who') or ''
+        if '不限' in w or '任何人' in w:
+            return 'Anyone can buy it'
+        if '外國' in w or '非日本' in w or '短期' in w or 'visitors' in w or '訪日' in w:
+            t = ((_ecr_E['corridors'].get(K) or {}).get('discounts') or {}).get(x['name']) or {}
+            return ('Only for ' + _ecr_low(t['who'])) if t.get('who') else ''
+        return ''
+
+    def _ecr_dname(K, x):
+        t = ((_ecr_E['corridors'].get(K) or {}).get('discounts') or {}).get(x['name']) or {}
+        return t.get('name') or x.get('en') or ''
+
+    def _ecr_dfield(K, x, f):
+        if not x.get(f):
+            return ''
+        return (((_ecr_E['corridors'].get(K) or {}).get('discounts') or {}).get(x['name']) or {}).get(f) or ''
+
+    # ---- Sapporo to Otaru ----
+    def _ecr_ot_nums(c):
+        K = 'sapporo-otaru'
+        ap, lo, bs = c['O'](K, 'jr_airport'), c['O'](K, 'jr_local'), c['O'](K, 'bus_otaru')
+        dn = re.search(r'札幌往小樽方向以快速身分直通的有 (\d+) 班（札幌 ([\d:]+)～([\d:]+) 發）', ap.get('freq') or '')
+        mo = next((d for d in _ECR[K].get('destinations') or [] if d['key'] == 'minami_otaru'), {})
+        area_zh = _ecr_re(r'（(.+)）', mo.get('name'))
+        area = None
+        if area_zh:
+            area = ((_ecr_E['corridors'][K].get('destinations') or {}).get(mo['name']) or {}).get('area')
+            if not area:
+                _en_todo.append(f'城市之間：{K} 目的地「{mo["name"]}」沒有英文，英文頁先不放那一句')
+        return dict(
+            dn=dn,
+            us=_ecr_n(r'uシート 另加 ([\d,]+) 円', (c['R'](K, 'jr_airport', 'sapporo', 'otaru') or {}).get('fare_note')),
+            cn=_ecr_n(r'新千歲機場直達小樽一天 (\d+) 班', ap.get('freq')),
+            ln=_ecr_n(r'札幌往小樽方向每天 (\d+) 班', lo.get('freq')),
+            rt=_ecr_n(r'往返 ([\d,]+) 円', bs.get('notes')),
+            area=area,
+        )
+
+    def _ecr_ot_lede(c):
+        return ('There are two ways from Sapporo to Otaru: JR or the highway bus. On JR, the Rapid Airport and local trains cost '
+                'the same and differ only in time; the bus is a little cheaper but slower. For Sakaimachi-dori and the Otaru Music '
+                "Box Museum, Minami-Otaru Station is closer. Every number comes from the operator's own site or official timetable.")
+
+    def _ecr_ot_picks(c):
+        K = 'sapporo-otaru'
+        n = _ecr_ot_nums(c)
+        dn = n['dn']
+        return [
+            f'<b>Fastest</b>: JR Rapid Airport trains running through to Otaru, {c["fare"](K, "jr_airport", "sapporo", "otaru")}, '
+            f'{c["mins"](K, "jr_airport", "sapporo", "otaru")}'
+            + (f', {dn.group(1)} through trains a day from Sapporo ({dn.group(2)} to {dn.group(3)})' if dn else '')
+            + (f'; for a reserved seat, add {_ecr_yen(n["us"])} for the u-Seat' if n['us'] else '') + '.',
+            f'<b>Local trains, same fare</b>: {c["fare"](K, "jr_local", "sapporo", "otaru")}, {c["mins"](K, "jr_local", "sapporo", "otaru")}'
+            + (f', {n["ln"]} trains a day (including the Airport trains that run through)' if n['ln'] else '')
+            + '; just tap in with Suica or another transit IC card.',
+            f'<b>Cheapest</b>: the highway bus Kosoku Otaru-go, {c["fare"](K, "bus_otaru", "sapporo", "otaru")}'
+            + (f' ({_ecr_yen(n["rt"])} return)' if n['rt'] else '')
+            + f', {c["mins"](K, "bus_otaru", "sapporo", "otaru")}; board outside Sapporo Station.',
+            f'<b>Straight from New Chitose Airport</b>: JR through trains to Otaru, {c["fare"](K, "jr_airport", "new_chitose", "otaru")}, '
+            f'{c["mins"](K, "jr_airport", "new_chitose", "otaru")}' + (f', {n["cn"]} trains a day' if n['cn'] else '') + '.',
+            f'<b>Last trips</b>: the last train from Sapporo to Otaru leaves at {_ecr_last(c["FL"](K, "jr_local", "札幌"))}; from Otaru '
+            f'back to Sapporo, the last JR train leaves at {_ecr_last(c["FL"](K, "jr_local", "小樽"))} and the last highway bus at '
+            f'{_ecr_last(c["FL"](K, "bus_otaru", "小樽"))}.',
+        ]
+
+    def _ecr_ot_faq(c):
+        K = 'sapporo-otaru'
+        n = _ecr_ot_nums(c)
+        aq = c['disc'](K, '水族館')
+        mo_r, ot_r = c['R'](K, 'jr_local', 'sapporo', 'minami_otaru'), c['R'](K, 'jr_local', 'sapporo', 'otaru')
+        same = mo_r and ot_r and mo_r.get('fare') is not None and mo_r.get('fare') == ot_r.get('fare')
+        q = [
+            ('Should I take JR or the bus from Sapporo to Otaru?',
+             f'JR is {c["fare"](K, "jr_local", "sapporo", "otaru")}: {c["mins"](K, "jr_airport", "sapporo", "otaru")} on the Rapid Airport, '
+             f'{c["mins"](K, "jr_local", "sapporo", "otaru")} on a local train. The highway bus Kosoku Otaru-go is '
+             f'{c["fare"](K, "bus_otaru", "sapporo", "otaru")}, {c["mins"](K, "bus_otaru", "sapporo", "otaru")}: cheaper but slower, and '
+             'bus times are timetable times, so bad road conditions can make the trip longer.'),
+            ('Should I get off at Otaru or Minami-Otaru?',
+             (f'Minami-Otaru Station is closer to {n["area"]}. ' if n['area'] else '')
+             + f'JR from Sapporo to Minami-Otaru is {c["fare"](K, "jr_local", "sapporo", "minami_otaru")}, '
+             f'{c["mins"](K, "jr_airport", "sapporo", "minami_otaru")} on the Rapid Airport'
+             + (', the same fare as to Otaru Station.' if same else '.')),
+            ('Can I go straight from New Chitose Airport to Otaru?',
+             f'Yes. Some JR Rapid Airport trains run through to Otaru: {c["fare"](K, "jr_airport", "new_chitose", "otaru")}, '
+             f'{c["mins"](K, "jr_airport", "new_chitose", "otaru")}. Check that the train is bound for Otaru before you board.'),
+            ('What time is the last train or bus from Otaru back to Sapporo?',
+             f'The last JR train leaves at {_ecr_last(c["FL"](K, "jr_local", "小樽"))}; the last Kosoku Otaru-go leaves at '
+             f'{_ecr_last(c["FL"](K, "bus_otaru", "小樽"))}.'),
+        ]
+        if aq and aq.get('price'):
+            nm, va = _ecr_dname(K, aq), _ecr_dfield(K, aq, 'valid')
+            if nm and va:
+                wm = re.search(r'冬季（(\d{4})/(\d+)/(\d+)～(\d{4})/(\d+)/(\d+) 使用）大人 ([\d,]+) 円.*其他期間大人 ([\d,]+) 円', aq.get('price_text') or '')
+                pr = f'costs {_ecr_yen(aq["price"])}'
+                if wm:
+                    w0 = datetime.date(int(wm.group(1)), int(wm.group(2)), int(wm.group(3)))
+                    w1 = datetime.date(int(wm.group(4)), int(wm.group(5)), int(wm.group(6)))
+                    _t = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+                    wv, nv = int(wm.group(7).replace(',', '')), int(wm.group(8).replace(',', ''))
+                    pr = (f'costs {_ecr_yen(wv)} for adults at the winter price (for use until {_EN_MON[w1.month - 1]} {w1.day}; {_ecr_yen(nv)} after that)' if w0 <= _t <= w1 else
+                          f'costs {_ecr_yen(nv)} for adults ({_ecr_yen(wv)} at the winter price, for use from {_EN_MON[w0.month - 1]} {w0.day} to {_EN_MON[w1.month - 1]} {w1.day})' if _t < w0 else
+                          f'costs {_ecr_yen(nv)} for adults')
+                q.append(('Is there a ticket that includes transport?', f'The {nm} {pr}. {_ecr_cap(va)}.'))
+        return q
+
+    # ---- Hiroshima to Miyajima ----
+    def _ecr_mj_nums(c):
+        K = 'hiroshima-miyajima'
+        jn = c['O'](K, 'jr_ferry').get('notes') or ''
+        taxs = _ecr_re(r'(上島要另付宮島訪問稅[^。]*。)', jn)
+        hd = c['disc'](K, '一日乘車乘船')
+        return dict(
+            tax=_ecr_n(r'宮島訪問稅 (\d+) 円', (c['R'](K, 'jr_ferry', 'miyajimaguchi') or {}).get('fare_note')),
+            jq=_ecr_re(r'土休日快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sanyo', 'hiroshima_st') or {}).get('transfer_note')),
+            jl=_ecr_fle(K, 'jr_ferry', '宮島'), ml=_ecr_fle(K, 'matsudai', '宮島'),
+            hd=hd if hd and hd.get('price') else None,
+            hr=c['R'](K, 'hiroden', 'hiroshima_st'), fr=c['R'](K, 'matsudai', 'miyajimaguchi'),
+            jrpass='JR Pass' in jn,
+            taxs=taxs, taxn=_ecr_n(r'宮島訪問稅 (\d+) 円', taxs), taxic='IC' in (taxs or ''),
+            rt=_ecr_n(r'往返 ([\d,]+) 円', c['O'](K, 'aqua_heritage').get('notes')),
+        )
+
+    def _ecr_mj_lede(c):
+        return ('To reach Miyajima, either go to Miyajimaguchi and take a ferry across, or take the direct boat from Peace Memorial '
+                'Park. From Hiroshima Station, JR is fastest; from around the Atomic Bomb Dome, the Hiroden streetcar saves you '
+                'going back to Hiroshima Station first. Everyone landing on the island pays the Miyajima visitor tax. Every number '
+                "comes from the operator's own site or official timetable.")
+
+    def _ecr_mj_picks(c):
+        K = 'hiroshima-miyajima'
+        n = _ecr_mj_nums(c)
+        jl, ml, hd, hr, fr = n['jl'], n['ml'], n['hd'], n['hr'], n['fr']
+        jlast, mlast = (jl or {}).get('last'), (ml or {}).get('last')
+        jf, mf = c['R'](K, 'jr_ferry', 'miyajimaguchi'), fr
+        if jf and mf and jf.get('fare') is not None and jf.get('fare') == mf.get('fare'):
+            ferry = f'JR West Miyajima Ferry and Miyajima Matsudai Kisen both charge {_ecr_yen(jf["fare"])}'
+        else:
+            ferry = (f'JR West Miyajima Ferry charges {_ecr_fare(jf)} and Miyajima Matsudai Kisen {_ecr_fare(mf)}')
+        tail = []
+        if n['jrpass']:
+            tail.append('A JR Pass covers the JR ferry.')
+        if jlast and mlast and jlast > mlast:
+            tail.append(f'The last boats back from Miyajima are JR at {_ecr_last(jl)} and Matsudai at {_ecr_last(ml)}, '
+                        'so take JR in the evening.')
+        out = [
+            f'<b>From Hiroshima Station</b>: JR Sanyo Line to Miyajimaguchi, {c["fare"](K, "jr_sanyo", "hiroshima_st")}, '
+            f'{c["mins"](K, "jr_sanyo", "hiroshima_st")}'
+            + (f' ({n["jq"].replace("～", "–")} min by Rapid on weekends and holidays)' if n['jq'] else '')
+            + f', then the ferry, {c["fare"](K, "jr_ferry", "miyajimaguchi")}, {c["mins"](K, "jr_ferry", "miyajimaguchi")}'
+            + (f'; landing on the island costs another {_ecr_yen(n["tax"])} for the Miyajima visitor tax' if n['tax'] else '') + '.',
+            f'<b>From around the Atomic Bomb Dome</b>: Hiroden Line 2 to Hiroden-miyajima-guchi, {c["fare"](K, "hiroden", "genbaku_dome")}, '
+            f'{c["mins"](K, "hiroden", "genbaku_dome")}, with the ferry pier right next to the stop; or the World Heritage Sea Route boat '
+            f'from Motoyasu Bridge straight to Miyajima, {c["fare"](K, "aqua_heritage", "peace_park")}, {c["mins"](K, "aqua_heritage", "peace_park")}.',
+            f'<b>Two ferry companies</b>: {ferry}.' + (' ' + ' '.join(tail) if tail else ''),
+            f'<b>Last trips back to Hiroshima</b>: JR from Miyajimaguchi at {_ecr_last(c["FL"](K, "jr_sanyo", "宮島口"))}; Hiroden from '
+            f'Hiroden-miyajima-guchi at {_ecr_last(c["FL"](K, "hiroden", "廣電宮島口"))}.',
+        ]
+        nm = _ecr_dname(K, hd) if hd else ''
+        if hd and nm and hr and hr.get('fare') and fr and fr.get('fare'):
+            single = hr['fare'] * 2 + fr['fare'] * 2 + int(n['tax'] or 0)
+            df = hd['price'] - single
+            out.append(f'<b>{_ecr_es(nm)}</b>, {_ecr_yen(hd["price"])}: all Hiroden lines plus a Matsudai Kisen return trip and the '
+                       f'Miyajima visitor tax; riding only Hiroden and the Matsudai ferry to Miyajima and back costs {_ecr_yen(single)} '
+                       'bought separately'
+                       + (f', so the pass costs {_ecr_yen(df)} more and pays off if you take one more Hiroden ride in the city that day.'
+                          if 0 < df < hr['fare'] else
+                          f', so the pass saves {_ecr_yen(-df)}.' if df < 0 else f', so the pass costs {_ecr_yen(df)} more.' if df > 0 else ', the same price.'))
+        return out
+
+    def _ecr_mj_faq(c):
+        K = 'hiroshima-miyajima'
+        n = _ecr_mj_nums(c)
+        if n['taxs'] and n['taxn']:
+            tax_a = (f'Each person pays {_ecr_yen(n["taxn"])} every time they land on the island. You pay it together with your ferry '
+                     'ticket' + (', and if you go through the ferry gate with a transit IC card, the tax is deducted along with the fare.'
+                                 if n['taxic'] else '.'))
+        else:
+            tax_a = 'Everyone landing on the island pays the Miyajima visitor tax; you pay it together with your ferry ticket.'
+        return [
+            ('What is the fastest way from Hiroshima to Miyajima?',
+             f'From Hiroshima Station, take the JR Sanyo Line to Miyajimaguchi ({c["mins"](K, "jr_sanyo", "hiroshima_st")}), then the '
+             f'ferry ({c["mins"](K, "jr_ferry", "miyajimaguchi")}). From Peace Memorial Park, take the World Heritage Sea Route boat '
+             f'straight across, {c["mins"](K, "aqua_heritage", "peace_park")}.'),
+            ('How do I pay the Miyajima visitor tax?', tax_a),
+            ('Can I use a JR Pass on the Miyajima ferry?',
+             'Yes, on the JR West Miyajima Ferry; the Miyajima visitor tax is extra.' if n['jrpass'] else "This isn't confirmed yet."),
+            ('How much is the World Heritage Sea Route boat?',
+             f'{_ecr_cap(c["fare"](K, "aqua_heritage", "peace_park"))} one way' + (f', {_ecr_yen(n["rt"])} return' if n['rt'] else '')
+             + f', {c["mins"](K, "aqua_heritage", "peace_park")}; the Miyajima visitor tax is extra.'),
+            ('What time is the last ferry and train back from Miyajima to Hiroshima?',
+             f'The last JR ferry leaves Miyajima at {_ecr_last(n["jl"])} and the last Matsudai Kisen boat at {_ecr_last(n["ml"])}; the '
+             f'last JR train from Miyajimaguchi to Hiroshima leaves at {_ecr_last(c["FL"](K, "jr_sanyo", "宮島口"))}.'),
+        ]
+
+    # ---- Osaka to Kobe ----
+    def _ecr_kb_two(c, K, a, b, la, lb, frm, to):
+        # 兩家同價就說「都是」，不同價分開寫
+        ra, rb = c['R'](K, a, frm, to), c['R'](K, b, frm, to)
+        if ra and rb and ra.get('fare') is not None and ra.get('fare') == rb.get('fare'):
+            return f'{la} and {lb} both cost {_ecr_yen(ra["fare"])}'
+        return f'{la} costs {_ecr_fare(ra)} and {lb} {_ecr_fare(rb)}'
+
+    def _ecr_kb_picks(c):
+        K = 'osaka-kobe'
+        mp = c['disc'](K, '關西迷你')
+        mpv = _ecr_dfield(K, mp, 'valid') if mp else ''
+        mpn = _ecr_dname(K, mp) if mp else ''
+        who = _ecr_who(mp, K) if mp else ''
+        return [
+            f'<b>Fastest</b>: the JR Special Rapid from Osaka to Sannomiya, {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}, '
+            f'{c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}.',
+            f'<b>Cheapest</b>: from Osaka-umeda to Kobe-sannomiya, '
+            + _ecr_kb_two(c, K, 'hankyu_kobe', 'hanshin_main', 'Hankyu', 'Hanshin', 'osaka_umeda', 'sannomiya')
+            + f'; the Hankyu Limited Express takes {c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}, Hanshin '
+            f'{c["mins"](K, "hanshin_main", "osaka_umeda", "sannomiya")}. The two companies\' Umeda stations are separate stations.',
+            f'<b>To Motomachi and Nankinmachi (Chinatown)</b>: Hanshin runs direct to Motomachi, '
+            f'{c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}, {c["mins"](K, "hanshin_main", "osaka_umeda", "motomachi")}; '
+            'the JR Special Rapid doesn\'t stop at Motomachi, so change at Sannomiya.',
+            f'<b>Staying in Namba</b>: the Hanshin Namba Line Rapid Express runs direct to Kobe-sannomiya, '
+            f'{c["fare"](K, "hanshin_namba", "namba", "sannomiya")}, {c["mins"](K, "hanshin_namba", "namba", "sannomiya")}.',
+            f'<b>Shinkansen</b> from Shin-Osaka to Shin-Kobe: {c["fare"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}, '
+            f'{c["mins"](K, "jr_shinkansen", "shin_osaka", "shin_kobe")}; Shin-Kobe is a different station from Sannomiya.',
+            f'<b>Last trains back to Osaka</b>: JR from Sannomiya at {_ecr_last(c["FL"](K, "jr_kobe", "三ノ宮"))}, Hankyu from '
+            f'Kobe-sannomiya at {_ecr_last(c["FL"](K, "hankyu_kobe", "神戸三宮"))} and Hanshin from Kobe-sannomiya at '
+            f'{_ecr_last(c["FL"](K, "hanshin_main", "神戸三宮"))}.',
+            (f'<b>{_ecr_es(mpn)}</b>, {_ecr_yen(mp["price"])}: {_ecr_low(_ecr_es(mpv))}.' + (f' {_ecr_es(who)}.' if who else '')
+             if mp and mp.get('price') and mpn and mpv else ''),
+        ]
+
+    def _ecr_kb_faq(c):
+        K = 'osaka-kobe'
+        return [
+            ('What is the cheapest way from Osaka to Kobe?',
+             f'Hankyu or Hanshin, {c["fare"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")} from Osaka-umeda to Kobe-sannomiya; JR is '
+             f'{c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}.'
+             if (c['R'](K, 'hankyu_kobe', 'osaka_umeda', 'sannomiya') or {}).get('fare') == (c['R'](K, 'hanshin_main', 'osaka_umeda', 'sannomiya') or {}).get('fare')
+             else _ecr_kb_two(c, K, 'hankyu_kobe', 'hanshin_main', 'Hankyu', 'Hanshin', 'osaka_umeda', 'sannomiya')
+             + f' from Osaka-umeda to Kobe-sannomiya; JR is {c["fare"](K, "jr_kobe", "osaka_umeda", "sannomiya")}.'),
+            ('How long does it take from Osaka to Kobe?',
+             f'JR Special Rapid from Osaka to Sannomiya: {c["mins"](K, "jr_kobe", "osaka_umeda", "sannomiya")}; Hankyu Limited Express: '
+             f'{c["mins"](K, "hankyu_kobe", "osaka_umeda", "sannomiya")}.'),
+            ('Which station should I use for Nankinmachi?',
+             f'Motomachi. Hanshin runs direct to Motomachi for {c["fare"](K, "hanshin_main", "osaka_umeda", "motomachi")}; the JR '
+             f'Special Rapid doesn\'t stop at Motomachi, so change at Sannomiya ({c["mins"](K, "jr_kobe", "osaka_umeda", "motomachi")}).'),
+            ('Is Shin-Kobe the same station as Sannomiya?',
+             'No. The Shinkansen stops at Shin-Kobe, which is a different station from Sannomiya.'),
+            ('How do I get from Namba to Kobe?',
+             f'The Hanshin Namba Line Rapid Express runs direct to Kobe-sannomiya, {c["fare"](K, "hanshin_namba", "namba", "sannomiya")}, '
+             f'{c["mins"](K, "hanshin_namba", "namba", "sannomiya")}; other trains need a change at Amagasaki.'),
+            ('What time is the last train from Kobe back to Osaka?',
+             f'The last JR train leaves Sannomiya at {_ecr_last(c["FL"](K, "jr_kobe", "三ノ宮"))}; from Kobe-sannomiya, the last Hankyu '
+             f'leaves at {_ecr_last(c["FL"](K, "hankyu_kobe", "神戸三宮"))} and the last Hanshin at '
+             f'{_ecr_last(c["FL"](K, "hanshin_main", "神戸三宮"))}.'),
+        ]
+
+    # ---- Kyoto to Arashiyama ----
+    def _ecr_ar_nums(c):
+        K = 'kyoto-arashiyama'
+        rd = c['disc'](K, '嵐電 1 日')
+        return dict(
+            jq=_ecr_re(r'快速、Ｅ快速 ([\d～]+) 分鐘', (c['R'](K, 'jr_sagano', 'kyoto_st') or {}).get('transfer_note')),
+            rd=rd if rd and rd.get('price') else None, rdn=_ecr_dname(K, rd) if rd else '',
+            rr=c['R'](K, 'randen', 'shijo_omiya'),
+            bus_we='土曜與休日' in (c['O'](K, 'city_bus_28').get('notes') or ''),
+        )
+
+    def _ecr_ar_lede(c):
+        return ('Arashiyama has three stations: JR Saga-Arashiyama, Randen Arashiyama and Hankyu Arashiyama. From Kyoto Station, '
+                'take JR; from Kawaramachi or Karasuma, take Hankyu; from Shijo-Omiya or around Kitano Tenmangu, take the Randen '
+                "tram. Every number comes from the operator's own site or official timetable.")
+
+    def _ecr_ar_picks(c):
+        K = 'kyoto-arashiyama'
+        n = _ecr_ar_nums(c)
+        out = [
+            f'<b>From Kyoto Station</b>: JR Sagano Line to Saga-Arashiyama, {c["fare"](K, "jr_sagano", "kyoto_st")}, '
+            f'{c["mins"](K, "jr_sagano", "kyoto_st")}' + (f' ({n["jq"].replace("～", "–")} min by Rapid)' if n['jq'] else '') + '.',
+            f'<b>From Kawaramachi or Karasuma</b>: Hankyu Kyoto Line to Katsura, then change to the Arashiyama Line, '
+            f'{c["fare"](K, "hankyu_arashiyama", "kawaramachi")}, {c["mins"](K, "hankyu_arashiyama", "kawaramachi")}, arriving at Hankyu '
+            'Arashiyama Station.',
+            f'<b>From Shijo-Omiya</b>: the Randen tram runs direct to Randen Arashiyama Station (in front of Tenryu-ji), '
+            f'{c["fare"](K, "randen", "shijo_omiya")}, {c["mins"](K, "randen", "shijo_omiya")}.',
+            f'<b>City Bus 28</b>: direct from Kyoto Station to Arashiyama, {c["fare"](K, "city_bus_28", "kyoto_st")}, '
+            f'{c["mins"](K, "city_bus_28", "kyoto_st")}, slower than the train'
+            + ('; on weekends and holidays, buses back don\'t stop at the Arashiyama Tenryuji-mae stop' if n['bus_we'] else '') + '.',
+            f'<b>Last trains back</b>: JR from Saga-Arashiyama at {_ecr_last(c["FL"](K, "jr_sagano", "嵯峨嵐山"))}, Randen from '
+            f'Arashiyama to Shijo-Omiya at {_ecr_last(c["FL"](K, "randen", "嵐山"))}, and the Hankyu Arashiyama Line to Katsura at '
+            f'{_ecr_last(c["FL"](K, "hankyu_arashiyama", "嵐山"))} (it only goes as far as Katsura).',
+        ]
+        rd, rr = n['rd'], n['rr']
+        if rd and n['rdn'] and rr and rr.get('fare'):
+            k = -(-rd['price'] // rr['fare'])
+            out.append(f'<b>{_ecr_es(n["rdn"])}</b>, {_ecr_yen(rd["price"])}; a single ride is {_ecr_yen(rr["fare"])}, so it\'s cheaper '
+                       f'if you ride {k} or more times in a day.')
+        return out
+
+    def _ecr_ar_faq(c):
+        K = 'kyoto-arashiyama'
+        n = _ecr_ar_nums(c)
+        q = [
+            ('How do I get from Kyoto Station to Arashiyama?',
+             f'JR Sagano Line to Saga-Arashiyama, {c["fare"](K, "jr_sagano", "kyoto_st")}, {c["mins"](K, "jr_sagano", "kyoto_st")}; or City '
+             f'Bus 28 direct to Arashiyama, {c["fare"](K, "city_bus_28", "kyoto_st")}, {c["mins"](K, "city_bus_28", "kyoto_st")}.'),
+            ('How do I get from Kawaramachi to Arashiyama?',
+             f'Take the Hankyu Kyoto Line to Katsura and change to the Arashiyama Line: {c["fare"](K, "hankyu_arashiyama", "kawaramachi")}, '
+             f'{c["mins"](K, "hankyu_arashiyama", "kawaramachi")}.'),
+            ('Arashiyama has three stations. What is the difference?',
+             'JR Saga-Arashiyama, Randen Arashiyama (in front of Tenryu-ji) and Hankyu Arashiyama are three separate stations; which '
+             'one you use depends on where you start and which line you take.'),
+            ('What time is the last train from Arashiyama back to Kyoto?',
+             f'The last JR train leaves Saga-Arashiyama at {_ecr_last(c["FL"](K, "jr_sagano", "嵯峨嵐山"))}; the last Randen tram to '
+             f'Shijo-Omiya at {_ecr_last(c["FL"](K, "randen", "嵐山"))}; the last Hankyu Arashiyama Line train to Katsura at '
+             f'{_ecr_last(c["FL"](K, "hankyu_arashiyama", "嵐山"))} (it only goes as far as Katsura).'),
+        ]
+        rd, rr = n['rd'], n['rr']
+        if rd and n['rdn'] and rr and rr.get('fare'):
+            q.append((f'Is the {n["rdn"]} worth it?',
+                      f'It costs {_ecr_yen(rd["price"])} and a single ride is {_ecr_yen(rr["fare"])}, so it\'s cheaper if you ride '
+                      f'{-(-rd["price"] // rr["fare"])} or more times in a day.'))
+        return q
+
     def _ecr_see(*parts):
         return lambda: ' '.join(p for p in (f() for f in parts) if p)
 
@@ -1454,6 +1792,64 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
              picks=_ecr_ty_picks, faq=_ecr_ty_faq,
              see_also=_ecr_see(_ecr_s1('Going on to Shirakawa-go? See ', [('/japan-takayama-shirakawago-bus/', 'Takayama to Shirakawa-go bus')]),
                                _ecr_s1('Flying in? See ', [('/nagoya/chubu-airport-to-city/', 'Chubu Centrair Airport to Nagoya')]))),
+        dict(url='/sapporo/sapporo-to-otaru/', corridors=['sapporo-otaru'],
+             title='Sapporo to Otaru (2026): JR Rapid Airport vs Local Train vs Highway Bus, Fares, Times and Last Trains',
+             h1='Sapporo to Otaru: JR or the Kosoku Otaru-go bus?',
+             desc=lambda c: (f'Sapporo to Otaru: JR {c["fare"]("sapporo-otaru", "jr_local", "sapporo", "otaru")} (Rapid Airport '
+                             f'{c["mins"]("sapporo-otaru", "jr_airport", "sapporo", "otaru")}); highway bus Kosoku Otaru-go '
+                             f'{c["fare"]("sapporo-otaru", "bus_otaru", "sapporo", "otaru")}. JR through trains from New Chitose Airport, '
+                             'Minami-Otaru Station, last trains and rail passes.'),
+             lede=_ecr_ot_lede, main_to={'otaru'},
+             groups=[('sapporo-otaru', 'From Sapporo', {'sapporo'}),
+                     ('sapporo-otaru', 'From New Chitose Airport', {'new_chitose'})],
+             picks=_ecr_ot_picks, faq=_ecr_ot_faq,
+             see_also=_ecr_see(_ecr_s1('Going in winter? See ', [('/sapporo/otaru-snow-light-path/', 'Otaru Snow Light Path')]),
+                               _ecr_s1('Flying in? See ', [('/sapporo/new-chitose-airport-to-city/', 'New Chitose Airport to Sapporo')]))),
+        dict(url='/hiroshima/hiroshima-to-miyajima/', corridors=['hiroshima-miyajima'],
+             title='Hiroshima to Miyajima (2026): JR and Ferry, Hiroden or the Direct Boat, Fares, Times, Last Ferries and the Visitor Tax',
+             h1='Hiroshima to Miyajima (Itsukushima Shrine): JR, Hiroden or the direct boat?',
+             desc=lambda c: (f'Hiroshima to Miyajima: JR to Miyajimaguchi {c["fare"]("hiroshima-miyajima", "jr_sanyo", "hiroshima_st")} plus '
+                             f'the ferry {c["fare"]("hiroshima-miyajima", "jr_ferry", "miyajimaguchi")}; Hiroden streetcar '
+                             f'{c["fare"]("hiroshima-miyajima", "hiroden", "hiroshima_st")}; direct boat from Peace Memorial Park '
+                             f'{c["fare"]("hiroshima-miyajima", "aqua_heritage", "peace_park")}. The Miyajima visitor tax, last ferries '
+                             'from both companies and one-day passes.'),
+             lede=_ecr_mj_lede, main_to={'miyajimaguchi', 'miyajima'},
+             groups=[('hiroshima-miyajima', 'From Hiroshima Station', {'hiroshima_st'}),
+                     ('hiroshima-miyajima', 'From the Atomic Bomb Dome or Peace Memorial Park', {'genbaku_dome', 'peace_park'}),
+                     ('hiroshima-miyajima', 'Miyajimaguchi to Miyajima (ferry)', {'miyajimaguchi'})],
+             picks=_ecr_mj_picks, faq=_ecr_mj_faq,
+             see_also=_ecr_see(_ecr_s1('Flying in? See ', [('/hiroshima/hiroshima-airport-to-city/', 'Hiroshima Airport to the city')]))),
+        dict(url='/osaka/osaka-to-kobe/', corridors=['osaka-kobe'],
+             title='Osaka to Kobe (2026): JR Special Rapid vs Hankyu vs Hanshin vs Shinkansen, Fares, Times and Last Trains',
+             h1='Osaka to Kobe: JR, Hankyu, Hanshin or Shinkansen?',
+             desc=lambda c: (f'Osaka to Kobe Sannomiya: JR Special Rapid {c["fare"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}, '
+                             f'{c["mins"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}; Hankyu and Hanshin '
+                             f'{c["fare"]("osaka-kobe", "hankyu_kobe", "osaka_umeda", "sannomiya")}. Motomachi and Nankinmachi, Kobe '
+                             'Station, starting from Namba, the Shinkansen and last trains.'),
+             lede=lambda c: ('Osaka and Kobe are linked by three railways, JR, Hankyu and Hanshin, plus the Shinkansen. JR is fastest, '
+                             'Hankyu and Hanshin are cheaper; for Motomachi and Nankinmachi, Hanshin runs direct, and if you\'re staying '
+                             "in Namba, take the Hanshin Namba Line. Every number comes from the operator's own site or official timetable."),
+             main_to={'sannomiya'},
+             groups=[('osaka-kobe', 'From Umeda (Osaka Station)', {'osaka_umeda'}),
+                     ('osaka-kobe', 'From Namba', {'namba'}),
+                     ('osaka-kobe', 'From Shin-Osaka (Shinkansen)', {'shin_osaka'})],
+             picks=_ecr_kb_picks, faq=_ecr_kb_faq,
+             see_also=_ecr_see(_ecr_s1('More trips from Osaka: ', [('/osaka/osaka-to-kyoto/', 'Osaka to Kyoto'),
+                                                                   ('/osaka/kyoto-osaka-to-nara/', 'Kyoto and Osaka to Nara')]))),
+        dict(url='/kyoto/kyoto-to-arashiyama/', corridors=['kyoto-arashiyama'],
+             title='Kyoto to Arashiyama (2026): JR Sagano Line, Hankyu, Randen or City Bus 28, Fares, Times and Last Trains',
+             h1='Kyoto to Arashiyama: JR, Hankyu, Randen or bus?',
+             desc=lambda c: (f'Kyoto to Arashiyama: JR from Kyoto Station {c["fare"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}, '
+                             f'{c["mins"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}; Hankyu from Kawaramachi '
+                             f'{c["fare"]("kyoto-arashiyama", "hankyu_arashiyama", "kawaramachi")}; Randen from Shijo-Omiya '
+                             f'{c["fare"]("kyoto-arashiyama", "randen", "shijo_omiya")}. How Arashiyama\'s three stations differ, last '
+                             'trains and one-day passes.'),
+             lede=_ecr_ar_lede,
+             groups=[('kyoto-arashiyama', 'From Kyoto Station', {'kyoto_st'}),
+                     ('kyoto-arashiyama', 'From Kawaramachi or Karasuma', {'kawaramachi'}),
+                     ('kyoto-arashiyama', 'From Shijo-Omiya or Kitano-Hakubaicho (Randen)', {'shijo_omiya', 'kitano'})],
+             picks=_ecr_ar_picks, faq=_ecr_ar_faq,
+             see_also=_ecr_see(_ecr_s1('Coming from Osaka? See ', [('/osaka/osaka-to-kyoto/', 'Osaka to Kyoto')]))),
     ]
     for _ecr_P in _ECR_PAGES:
         if all(i in _ECR for i in _ecr_P['corridors']):

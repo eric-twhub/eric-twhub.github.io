@@ -5165,7 +5165,7 @@
      "opt": "hiroden",
      "from_station": "廣島站",
      "to_station": "廣電宮島口",
-     "day": "平日",
+     "day": "每天",
      "first": "06:44",
      "last": "22:31",
      "last_note": "末班 23:43 到宮島口；土休日首末班相同",

@@ -34590,7 +34590,7 @@ if os.path.exists('corridors.json'):
             + (f'，札幌出發直通的每天 {dn.group(1)} 班（{dn.group(2)}～{dn.group(3)}）' if dn else '')
             + (f'；想坐對號座加 uシート {us} 円' if us else '') + '。',
             f'<b>普通車同價</b>：{c["fare"](K, "jr_local", "sapporo", "otaru")}、{c["mins"](K, "jr_local", "sapporo", "otaru")}'
-            + (f'，每天 {ln} 班（含直通的エアポート）' if ln else '') + '，Suica 直接刷。',
+            + (f'，每天 {ln} 班（含直通的エアポート）' if ln else '') + '，Suica 等交通 IC 卡直接刷。',
             f'<b>最便宜</b>：高速おたる号 {c["fare"](K, "bus_otaru", "sapporo", "otaru")}' + (f'（來回 {rt} 円）' if rt else '')
             + f'、{c["mins"](K, "bus_otaru", "sapporo", "otaru")}，札幌駅前上車。',
             f'<b>從新千歲機場直接去</b>：JR 直通小樽 {c["fare"](K, "jr_airport", "new_chitose", "otaru")}、{c["mins"](K, "jr_airport", "new_chitose", "otaru")}'
@@ -34618,7 +34618,17 @@ if os.path.exists('corridors.json'):
              f'JR 末班 {_crf(c["FL"](K, "jr_local", "小樽"))} 發；高速おたる号末班 {_crf(c["FL"](K, "bus_otaru", "小樽"))} 發。'),
         ]
         if aq and aq.get('price'):
-            q.append(('有含交通的套票嗎？', f'{html.escape(aq["name"])} {aq["price"]:,} 円，{_cr_t(aq.get("valid") or "")}。'))
+            # 冬季價只在使用期間內：期間外講平常價，另註冬季價從哪天起
+            wm = re.search(r'冬季（(\d{4})/(\d+)/(\d+)～(\d{4})/(\d+)/(\d+) 使用）大人 ([\d,]+) 円.*其他期間大人 ([\d,]+) 円', aq.get('price_text') or '')
+            if wm:
+                w0 = f'{int(wm.group(1)):04d}-{int(wm.group(2)):02d}-{int(wm.group(3)):02d}'
+                w1 = f'{int(wm.group(4)):04d}-{int(wm.group(5)):02d}-{int(wm.group(6)):02d}'
+                pr = (f'冬季價大人 {wm.group(7)} 円（使用到 {int(wm.group(5))}/{int(wm.group(6))}，之後 {wm.group(8)} 円）' if w0 <= _cr_today <= w1 else
+                      f'大人 {wm.group(8)} 円（{int(wm.group(2))}/{int(wm.group(3))}～{int(wm.group(5))}/{int(wm.group(6))} 使用的冬季價 {wm.group(7)} 円）' if _cr_today < w0 else
+                      f'大人 {wm.group(8)} 円')
+            else:
+                pr = f'{aq["price"]:,} 円'
+            q.append(('有含交通的套票嗎？', f'{html.escape(aq["name"])} {pr}，{_cr_t(aq.get("valid") or "")}。'))
         return q
 
     # ---- 廣島到宮島 ----
@@ -34638,7 +34648,7 @@ if os.path.exists('corridors.json'):
             f'碼頭就在旁邊；或從元安橋搭世界遺產航路直達宮島 {c["fare"](K, "aqua_heritage", "peace_park")}、{c["mins"](K, "aqua_heritage", "peace_park")}。',
             f'<b>渡輪有兩家</b>：JR 西日本宮島渡輪和宮島松大汽船都是 {c["fare"](K, "jr_ferry", "miyajimaguchi")}；'
             + ('JR Pass 可以直接搭 JR 渡輪；' if 'JR Pass' in (_cr_o(c, K, 'jr_ferry').get('notes') or '') else '')
-            + (f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}，晚上回程搭 JR。' if jlast and mlast and jlast > mlast else '。'),
+            + (f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}，晚上回程搭 JR。' if jlast and mlast and jlast > mlast else f'宮島回程末班 JR {_crf(jl)}、松大 {_crf(ml)}。'),
             f'<b>回廣島末班</b>：JR 宮島口 {_crf(c["FL"](K, "jr_sanyo", "宮島口"))} 發；廣電宮島口 {_crf(c["FL"](K, "hiroden", "廣電宮島口"))} 發。',
         ]
         if hd and hd.get('price') and hr and hr.get('fare') and fr and fr.get('fare'):
@@ -34647,7 +34657,7 @@ if os.path.exists('corridors.json'):
             out.append(f'<b>廣電一日乘車乘船券</b> {hd["price"]:,} 円，含廣電全線與松大汽船來回、宮島訪問稅；'
                        f'只搭廣電、松大汽船來回宮島，分開買是 {single:,} 円'
                        + (f'，一日券貴 {df:,} 円，當天在市區再搭一趟廣電就划算。' if 0 < df < hr['fare'] else
-                          f'，一日券便宜 {-df:,} 円。' if df < 0 else '。'))
+                          f'，一日券便宜 {-df:,} 円。' if df < 0 else f'，一日券貴 {df:,} 円。' if df > 0 else '，價錢一樣。'))
         return out
 
     def _cr_mj_faq(c):
