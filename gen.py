@@ -2019,6 +2019,8 @@ def topnav(cur=''):
             + link('/osaka/kyoto-osaka-to-nara/', '🦌 京都、大阪到奈良怎麼去')
             + link('/tokyo/tokyo-to-kawaguchiko/', '🗻 東京到河口湖怎麼去')
             + link('/tokyo/tokyo-to-nikko/', '⛩️ 東京到日光怎麼去')
+            + link('/tokyo/tokyo-to-karuizawa/', '🌲 東京到輕井澤怎麼去')
+            + link('/tokyo/tokyo-to-kamakura/', '🌊 東京到鎌倉、江之島怎麼去')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2162,6 +2164,7 @@ _AD_MAP = [
     ('fukuoka/fukuoka-airport-to-city', 'transfer'), ('okinawa/naha-airport-to-city', 'transfer'),
     ('osaka/osaka-to-kyoto', 'activity2'), ('osaka/kyoto-osaka-to-nara', 'activity2'),
     ('tokyo/tokyo-to-kawaguchiko', 'activity2'), ('tokyo/tokyo-to-nikko', 'activity2'),
+    ('tokyo/tokyo-to-karuizawa', 'activity2'), ('tokyo/tokyo-to-kamakura', 'activity2'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
@@ -3484,6 +3487,7 @@ _STK_PREFIX = sorted({
     '/sapporo/new-chitose-airport-to-city/': 'st/luggage', '/nagoya/chubu-airport-to-city/': 'st/luggage',
     '/fukuoka/fukuoka-airport-to-city/': 'st/luggage', '/okinawa/naha-airport-to-city/': 'st/luggage',
     '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
+    '/tokyo/tokyo-to-karuizawa/': 'st/shinkansen', '/tokyo/tokyo-to-kamakura/': 'st/shinkansen',
     '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -33651,6 +33655,94 @@ if os.path.exists('corridors.json'):
              + 'JR 關西迷你周遊券 3,000 円（3 天）可搭 JR 奈良線、大和路線，也只賣短期滯在的外國旅客。'),
         ]
 
+    # ---- 東京到輕井澤 ----
+    def _cr_kz_picks(c):
+        K = 'tokyo-karuizawa'
+        n_wd = re.search(r'平日 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'hokuriku_shinkansen'), ''))
+        tw = c['disc'](K, 'TOKYO Wide')
+        return [
+            f'<b>東京站出發</b>：北陸新幹線直達，{c["fare"](K, "hokuriku_shinkansen", "tokyo")}（えきねっと 指定席）、'
+            f'{c["mins"](K, "hokuriku_shinkansen", "tokyo")}' + (f'，平日 {n_wd.group(1)} 班' if n_wd else '') + '，不用換車。',
+            f'<b>從上野、大宮上車</b>比較便宜：上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、大宮 {c["fare"](K, "hokuriku_shinkansen", "omiya")}。',
+            f'<b>想省錢</b>：池袋、Busta 新宿的高速巴士千曲線 {c["fare"](K, "seibu_chikuma", "ikebukuro")}起（依乘車日不同），'
+            f'池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，要預約；澀谷出發的巴士每天只有 1 班，{c["fare"](K, "shibuya_kusatsu_bus", "shibuya")}。',
+            f'<b>末班</b>：東京往輕井澤新幹線末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "東京"))} 發；'
+            f'輕井澤回東京末班 {_crf(c["FL"](K, "hokuriku_shinkansen", "輕井澤"))} 發。',
+            (f'<b>拿台灣護照</b>：JR TOKYO Wide Pass {tw["price"]:,} 円（連續 3 天），輕井澤在範圍內。' if tw and tw.get('price') else ''),
+        ]
+
+    def _cr_kz_faq(c):
+        K = 'tokyo-karuizawa'
+        tk_l, kz_l = c['FL'](K, 'hokuriku_shinkansen', '東京'), c['FL'](K, 'hokuriku_shinkansen', '輕井澤')
+        bs_l = c['FL'](K, 'seibu_chikuma', '輕井澤')
+        tw = c['disc'](K, 'TOKYO Wide')
+        rt = (c['R'](K, 'hokuriku_shinkansen', 'tokyo') or {}).get('fare')
+        q = [
+            ('東京到輕井澤新幹線多少錢？',
+             f'東京到輕井澤 {c["fare"](K, "hokuriku_shinkansen", "tokyo")}、上野 {c["fare"](K, "hokuriku_shinkansen", "ueno")}、'
+             f'大宮 {c["fare"](K, "hokuriku_shinkansen", "omiya")}，都是えきねっと 新幹線eチケット 指定席的通常期價格（車資加特急券）。'
+             '在車站窗口買紙本車票的價格不一樣，自由席也另有價格。'),
+            ('東京到輕井澤要多久？',
+             f'新幹線東京出發 {c["mins"](K, "hokuriku_shinkansen", "tokyo")}、大宮出發 {c["mins"](K, "hokuriku_shinkansen", "omiya")}；'
+             f'高速巴士池袋出發 {c["mins"](K, "seibu_chikuma", "ikebukuro")}，塞車會更久。'),
+            ('從輕井澤回東京最晚幾點？',
+             f'平日新幹線輕井澤往東京末班 {_crf(kz_l)} 發；高速巴士千曲線回程末班 {_crf(bs_l)} 發，要先預約。'),
+            ('東京到輕井澤最早幾點有車？', f'新幹線東京站首班 {_crf(tk_l, "first")} 發。'),
+        ]
+        if tw and tw.get('price') and rt:
+            q.append(('JR TOKYO Wide Pass 去輕井澤划算嗎？',
+                      f'JR TOKYO Wide Pass {tw["price"]:,} 円，連續 3 天，輕井澤在範圍內；東京到輕井澤新幹線單程 {rt:,} 円，'
+                      f'來回 {rt * 2:,} 円' + ('，一趟來回就超過周遊券的價格。' if rt * 2 > tw['price'] else '。')
+                      + '只限持非日本護照的旅客。'))
+        return q
+
+    # ---- 東京到鎌倉、江之島 ----
+    def _cr_km_picks(c):
+        K = 'tokyo-kamakura'
+        rc_n = re.search(r'平日 (\d+) 班', next((o.get('freq') or '' for o in c['C'][K]['options'] if o['key'] == 'odakyu_romancecar'), ''))
+        fp = c['disc'](K, 'Free Pass')
+        nr = c['disc'](K, 'のりおりくん')
+        return [
+            f'<b>東京站、品川出發</b>：JR 橫須賀線直達鎌倉，東京 {c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}；'
+            f'品川 {c["fare"](K, "jr_yokosuka", "shinagawa")}。Suica 直接刷。',
+            f'<b>新宿、澀谷出發</b>：湘南新宿ライン 開往逗子的班次直達鎌倉，新宿 {c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}、'
+            f'{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}；其他班次要在大船換車。',
+            f'<b>先去江之島</b>：小田急新宿到片瀨江之島 {c["fare"](K, "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，不用特急券（大多在藤澤換車）；'
+            f'浪漫特快直達 {c["fare"](K, "odakyu_romancecar", "shinjuku_odakyu", "katase_enoshima")}、{c["mins"](K, "odakyu_romancecar", "shinjuku_odakyu", "katase_enoshima")}'
+            + (f'，但平日只有 {rc_n.group(1)} 班' if rc_n else '') + '。',
+            (f'<b>鎌倉、江之島一起玩</b>：小田急「江之島・鎌倉 Free Pass」新宿出發 {fp["price"]:,} 円，含新宿到藤澤來回和江之電一天無限搭'
+             + (f'；只坐江之電就買「のりおりくん」{nr["price"]:,} 円' if nr and nr.get('price') else '') + '。') if fp and fp.get('price') else '',
+            f'<b>末班</b>：鎌倉回東京的橫須賀線末班 {_crf(c["FL"](K, "jr_yokosuka", "鎌倉"))} 發；'
+            f'回新宿的湘南新宿ライン直達末班 {_crf(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))} 發。',
+        ]
+
+    def _cr_km_faq(c):
+        K = 'tokyo-kamakura'
+        fp = c['disc'](K, 'Free Pass')
+        nr = c['disc'](K, 'のりおりくん')
+        q = [
+            ('東京到鎌倉怎麼搭最方便？',
+             f'東京站搭 JR 橫須賀線直達鎌倉，{c["fare"](K, "jr_yokosuka", "tokyo")}、{c["mins"](K, "jr_yokosuka", "tokyo")}，白天大約每 15 分鐘一班，'
+             'Suica 直接刷進站。'),
+            ('新宿到鎌倉要換車嗎？',
+             f'搭湘南新宿ライン 開往逗子的班次不用換車，{c["fare"](K, "jr_shonan_shinjuku", "shinjuku")}、{c["mins"](K, "jr_shonan_shinjuku", "shinjuku")}；'
+             '開往小田原、平塚的班次要在大船換橫須賀線。'),
+            ('鎌倉到江之島怎麼去？',
+             f'搭江之電，鎌倉到江之島站約 24 分鐘、260 円。從東京直接去江之島，JR 到鎌倉再轉江之電合計 {c["fare"](K, "enoden", "tokyo", "enoshima_enoden")}；'
+             f'或 JR 到大船轉湘南單軌到湘南江之島，合計 {c["fare"](K, "shonan_monorail", "tokyo", "shonan_enoshima")}。'),
+            ('鎌倉的綠色車廂要多少？',
+             '橫須賀線、湘南新宿ライン都有綠色車廂（自由席），車資以外另付：東京、新宿、澀谷到鎌倉是 100 公里以內，Suica 1,000 円、紙本 1,260 円；'
+             '品川到鎌倉是 50 公里以內，Suica 750 円、紙本 1,010 円。'),
+        ]
+        if fp and fp.get('price'):
+            q.append(('江之島・鎌倉 Free Pass 划算嗎？',
+                      f'新宿出發 {fp["price"]:,} 円：{_cr_t(fp["valid"])}。小田急新宿到片瀨江之島單程 '
+                      f'{c["fare"](K, "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，划不划算看當天要在江之電搭幾段；坐浪漫特快要另買特急券。'
+                      + (f'只在鎌倉、江之島之間移動，江之電一日券「のりおりくん」{nr["price"]:,} 円。' if nr and nr.get('price') else '')))
+        q.append(('從鎌倉回東京最晚幾點？',
+                  f'平日橫須賀線鎌倉往東京末班 {_crf(c["FL"](K, "jr_yokosuka", "鎌倉"))} 發；湘南新宿ライン 直達新宿末班 {_crf(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))} 發。'))
+        return q
+
     _CR_PAGES = [
         dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
              title='東京到河口湖怎麼去：富士回遊、高速巴士的車資、時間、末班與訂票（2026）',
@@ -33716,6 +33808,38 @@ if os.path.exists('corridors.json'):
                      ('osaka-nara', '大阪站、天王寺出發（JR）', {'osaka_jr', 'tennoji'})],
              picks=_cr_na_picks, faq=_cr_na_faq, crumb=('大阪', '/osaka/'), crumb_name='京都、大阪到奈良',
              see_also=f'大阪和京都之間怎麼搭，看<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>。'),
+        dict(url='/tokyo/tokyo-to-karuizawa/', corridors=['tokyo-karuizawa'],
+             title='東京到輕井澤怎麼去：北陸新幹線、高速巴士的車資、時間、首末班與周遊券（2026）',
+             h1='東京到輕井澤怎麼去：新幹線還是高速巴士',
+             desc=lambda c: (f'東京到輕井澤：北陸新幹線 {c["fare"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}、'
+                             f'{c["mins"]("tokyo-karuizawa", "hokuriku_shinkansen", "tokyo")}，上野、大宮上車更便宜；'
+                             f'池袋、新宿高速巴士 {c["fare"]("tokyo-karuizawa", "seibu_chikuma", "ikebukuro")}起，首末班與 JR 周遊券。'),
+             lede='去輕井澤最快是北陸新幹線，東京站直達不用換車；想省錢可以搭池袋、新宿出發的高速巴士，要預約。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'karuizawa'},
+             groups=[('tokyo-karuizawa', '東京站出發', {'tokyo'}),
+                     ('tokyo-karuizawa', '上野、大宮出發', {'ueno', 'omiya'}),
+                     ('tokyo-karuizawa', '池袋、新宿出發（高速巴士）', {'ikebukuro', 'busta'}),
+                     ('tokyo-karuizawa', '澀谷出發（高速巴士）', {'shibuya'})],
+             picks=_cr_kz_picks, faq=_cr_kz_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到輕井澤',
+             see_also=(f'東京近郊其他地方：<a href="{U("/tokyo/tokyo-to-kamakura/")}">東京到鎌倉、江之島</a>、'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>、<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。')),
+        dict(url='/tokyo/tokyo-to-kamakura/', corridors=['tokyo-kamakura'],
+             title='東京到鎌倉、江之島怎麼去：JR、小田急、江之電的車資、時間、末班與一日券（2026）',
+             h1='東京到鎌倉、江之島怎麼去：JR 橫須賀線、湘南新宿ライン還是小田急',
+             desc=lambda c: (f'東京到鎌倉：JR 橫須賀線 {c["fare"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}、{c["mins"]("tokyo-kamakura", "jr_yokosuka", "tokyo")}；'
+                             f'新宿湘南新宿ライン {c["fare"]("tokyo-kamakura", "jr_shonan_shinjuku", "shinjuku")}；'
+                             f'小田急到片瀨江之島 {c["fare"]("tokyo-kamakura", "odakyu_local", "shinjuku_odakyu", "katase_enoshima")}，'
+                             '江之電、江之島・鎌倉 Free Pass、末班與綠色車廂。'),
+             lede='去鎌倉搭 JR 最直接，東京站、品川坐橫須賀線，新宿、澀谷坐湘南新宿ライン；先去江之島可以走小田急，鎌倉和江之島之間搭江之電。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kamakura'},
+             groups=[('tokyo-kamakura', '東京站、品川出發', {'tokyo', 'shinagawa'}),
+                     ('tokyo-kamakura', '新宿、澀谷出發（JR）', {'shinjuku', 'shibuya'}),
+                     ('tokyo-kamakura', '小田急新宿出發', {'shinjuku_odakyu'})],
+             picks=_cr_km_picks, faq=_cr_km_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到鎌倉、江之島',
+             see_also=(f'東京近郊其他地方：<a href="{U("/tokyo/tokyo-to-karuizawa/")}">東京到輕井澤</a>、'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>、<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。')),
     ]
     for _P in _CR_PAGES:
         _P['picks'] = (lambda f: (lambda c: [p for p in f(c) if p]))(_P['picks'])
@@ -40499,6 +40623,14 @@ SEARCH_SYN = [
     ['單軌電車', '東京單軌', 'モノレール', 'monorail'],
     ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
     ['河口湖', 'kawaguchiko', '富士五湖', 'fuji five lakes'],
+    ['輕井澤', '軽井沢', '輕井沢', 'karuizawa', '中輕井澤', '中軽井沢'],
+    ['北陸新幹線', 'あさま', '淺間號', 'はくたか', 'hokuriku shinkansen'],
+    ['鎌倉', 'kamakura', '鐮倉'],
+    ['江之島', '江ノ島', '江の島', 'enoshima', '片瀨江之島', '片瀬江ノ島'],
+    ['江之電', '江ノ電', '江電', 'enoden', 'のりおりくん'],
+    ['湘南新宿ライン', '湘南新宿線', 'shonan shinjuku line'],
+    ['橫須賀線', '横須賀線', 'yokosuka line'],
+    ['浪漫特快', 'ロマンスカー', 'romancecar', '小田急特急'],
     ['富士回遊', '富士回遊號', 'fuji excursion', 'ふじかいゆう'],
     ['日光', 'nikko', '東照宮', 'toshogu'],
     ['spacia x', 'spaciax', 'スペーシアx', 'スペーシア x', 'spacia'],
