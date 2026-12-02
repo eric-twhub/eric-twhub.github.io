@@ -2021,6 +2021,10 @@ def topnav(cur=''):
             + link('/tokyo/tokyo-to-nikko/', '⛩️ 東京到日光怎麼去')
             + link('/tokyo/tokyo-to-karuizawa/', '🌲 東京到輕井澤怎麼去')
             + link('/tokyo/tokyo-to-kamakura/', '🌊 東京到鎌倉、江之島怎麼去')
+            + link('/sapporo/sapporo-to-asahikawa/', '🐧 札幌到旭川、旭山動物園怎麼去')
+            + link('/fukuoka/fukuoka-to-dazaifu/', '⛩️ 福岡到太宰府怎麼去')
+            + link('/fukuoka/fukuoka-to-yufuin/', '♨️ 福岡到由布院怎麼去')
+            + link('/nagoya/nagoya-to-takayama/', '🏔️ 名古屋到高山怎麼去')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2165,6 +2169,8 @@ _AD_MAP = [
     ('osaka/osaka-to-kyoto', 'activity2'), ('osaka/kyoto-osaka-to-nara', 'activity2'),
     ('tokyo/tokyo-to-kawaguchiko', 'activity2'), ('tokyo/tokyo-to-nikko', 'activity2'),
     ('tokyo/tokyo-to-karuizawa', 'activity2'), ('tokyo/tokyo-to-kamakura', 'activity2'),
+    ('sapporo/sapporo-to-asahikawa', 'activity2'), ('fukuoka/fukuoka-to-dazaifu', 'activity2'),
+    ('fukuoka/fukuoka-to-yufuin', 'activity2'), ('nagoya/nagoya-to-takayama', 'activity2'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
@@ -3488,6 +3494,8 @@ _STK_PREFIX = sorted({
     '/fukuoka/fukuoka-airport-to-city/': 'st/luggage', '/okinawa/naha-airport-to-city/': 'st/luggage',
     '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
     '/tokyo/tokyo-to-karuizawa/': 'st/shinkansen', '/tokyo/tokyo-to-kamakura/': 'st/shinkansen',
+    '/sapporo/sapporo-to-asahikawa/': 'st/shinkansen', '/fukuoka/fukuoka-to-dazaifu/': 'st/shinkansen',
+    '/fukuoka/fukuoka-to-yufuin/': 'st/shinkansen', '/nagoya/nagoya-to-takayama/': 'st/shinkansen',
     '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -33333,7 +33341,7 @@ if os.path.exists('corridors.json'):
                     if a and b and a == b:
                         return a
                     return f'{a or "還沒確認"}～{b or "還沒確認"}'
-                same = wd and we and cell(wd) == cell(we)
+                same = (wd and we and cell(wd) == cell(we)) or (wd and wd['day'] == '每天' and not we)
                 notes = []
                 nw = (wd or {}).get('last_note') or ''
                 ne = (we or {}).get('last_note') or ''
@@ -33768,6 +33776,199 @@ if os.path.exists('corridors.json'):
                   f'平日橫須賀線鎌倉往東京末班 {_crf(c["FL"](K, "jr_yokosuka", "鎌倉"))} 發；湘南新宿ライン 直達新宿末班 {_crf(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))} 發。'))
         return q
 
+    # ---- 第三批共用 ----
+    def _crx(pat, s, g=1):
+        m = re.search(pat, s or '')
+        return m.group(g) if m else None
+
+    def _cr_p(s):
+        # 句尾補句號
+        s = s or ''
+        return s if not s or s[-1] in '。！？」' else s + '。'
+
+    def _cr_o(c, K, key):
+        return next((o for o in c['C'][K]['options'] if o['key'] == key), {})
+
+    # ---- 札幌到旭川（旭山動物園） ----
+    def _cr_as_picks(c):
+        K = 'sapporo-asahikawa'
+        jr, bs = c['R'](K, 'jr_ltd', 'sapporo', 'asahikawa'), c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'asahikawa_bus')
+        n_jr = _crx(r'每天 (\d+) 班', _cr_o(c, K, 'jr_ltd').get('freq'))
+        n_bs = _crx(r'每天 ([\d～]+) 班', _cr_o(c, K, 'bus_asahikawa').get('freq'))
+        zb = _crx(r'動物園線巴士 ([\d,]+) 日圓', (c['R'](K, 'jr_ltd', 'sapporo', 'zoo') or {}).get('fare_note'))
+        zf = c['FL'](K, 'zoo_bus', '旭川')
+        zback = _crx(r'回程動物園末班 (\d+:\d+)', (zf or {}).get('last_note'))
+        ap = c['disc'](K, 'Furano')
+        out = [
+            f'<b>最快</b>：JR 特急ライラック、カムイ {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")}（車資加指定席特急券）、'
+            f'{c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}' + (f'，每天 {n_jr} 班' if n_jr else '') + '，全車對號座。',
+            f'<b>最便宜</b>：高速あさひかわ号 {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}、'
+            f'{c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}' + (f'，每天 {n_bs} 班' if n_bs else '') + '，札幌站前上車，不劃位。',
+            f'<b>普通列車</b>只付車資 {c["fare"](K, "jr_local", "sapporo", "asahikawa")}，要 {c["mins"](K, "jr_local", "sapporo", "asahikawa")}，'
+            '在岩見沢換車；' + (f'比巴士貴 {(c["R"](K, "jr_local", "sapporo", "asahikawa") or {}).get("fare", 0) - (bs or {}).get("fare", 0):,} 円，又比較慢。'
+                                if bs and bs.get('fare') and (c['R'](K, 'jr_local', 'sapporo', 'asahikawa') or {}).get('fare', 0) > bs['fare'] else '時間多很多。'),
+        ]
+        if zb:
+            out.append(f'<b>去旭山動物園</b>：到旭川站前 6 號站牌轉旭川電氣軌道巴士，{zb} 円'
+                       + (f'；冬季旭川站前出發 {_crf(zf, "first")}～{_crf(zf)}' if zf else '')
+                       + (f'，回程動物園末班 {zback}' if zback else '') + '。這條巴士 Suica、Kitaca 不能刷。')
+        out.append(f'<b>末班</b>：JR 特急札幌往旭川 {_crf(c["FL"](K, "jr_ltd", "札幌"))} 發，旭川回札幌 {_crf(c["FL"](K, "jr_ltd", "旭川"))} 發；'
+                   f'高速巴士旭川回札幌 {_crf(c["FL"](K, "bus_asahikawa", "旭川"))} 發。')
+        if ap and ap.get('price') and jr and jr.get('fare'):
+            out.append(f'<b>外國旅客</b>：Sapporo-Furano Area Pass {ap["price"]:,} 円（事先購買價），JR 特急來回 {jr["fare"] * 2:,} 円'
+                       + ('，一趟來回就回本。' if jr['fare'] * 2 >= ap['price'] else '，只跑一趟來回不夠回本，要再搭別段（例如去富良野）才划算。'))
+        return out
+
+    def _cr_as_faq(c):
+        K = 'sapporo-asahikawa'
+        z1, z2 = c['R'](K, 'jr_ltd', 'sapporo', 'zoo'), c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'zoo')
+        q = [
+            ('札幌到旭川多久？',
+             f'JR 特急 {c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}；高速あさひかわ号 {c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}，'
+             f'雪天塞車會更久；普通列車 {c["mins"](K, "jr_local", "sapporo", "asahikawa")}。'),
+            ('札幌到旭川最便宜怎麼去？',
+             f'高速あさひかわ号 {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}；JR 特急 {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")}、'
+             f'普通列車 {c["fare"](K, "jr_local", "sapporo", "asahikawa")}。'),
+        ]
+        if z1 and z2 and z1.get('fare') and z2.get('fare'):
+            q.append(('札幌怎麼去旭山動物園？',
+                      f'先到旭川，再在旭川站前轉動物園線巴士。JR 特急加巴士合計 {z1["fare"]:,} 円，高速巴士加動物園巴士合計 {z2["fare"]:,} 円；'
+                      '總時間要看在旭川站等動物園巴士多久。'))
+        zo = _cr_o(c, K, 'zoo_bus')
+        if zo.get('ic_note'):
+            q.append(('旭山動物園的巴士可以刷 Suica 嗎？', _cr_p(_cr_t(zo['ic_note']))))
+        bo = _cr_o(c, K, 'bus_asahikawa')
+        if bo.get('ic_note'):
+            q.append(('高速あさひかわ号 可以刷 IC 卡嗎？', _cr_p(_cr_t(bo['ic_note']))))
+        q.append(('旭川回札幌最晚幾點？',
+                  f'JR 特急末班 {_crf(c["FL"](K, "jr_ltd", "旭川"))} 發；高速巴士末班 {_crf(c["FL"](K, "bus_asahikawa", "旭川"))} 發。'))
+        return q
+
+    # ---- 福岡到太宰府 ----
+    def _cr_dz_picks(c):
+        K = 'fukuoka-dazaifu'
+        nt = c['R'](K, 'nishitetsu', 'tenjin')
+        tb = c['R'](K, 'tabito', 'hakata_bt')
+        jb = _crx(r'太宰府段 ([\d,]+) 日圓', (c['R'](K, 'jr_bus', 'hakata_jr') or {}).get('fare_note'))
+        sk = c['disc'](K, '散策')
+        tbw, tbe = c['FL'](K, 'tabito', '博多'), c['FL'](K, 'tabito', '博多', '土休日')
+        out = [
+            f'<b>天神出發</b>：西鐵電車 {c["fare"](K, "nishitetsu", "tenjin")}、{c["mins"](K, "nishitetsu", "tenjin")}，大多數班次在西鐵二日市換太宰府線；可刷 Suica 等交通 IC 卡。',
+            f'<b>博多出發</b>：直達巴士「旅人」{c["fare"](K, "tabito", "hakata_bt")}'
+            + (f'（刷 IC 卡或信用卡 {tb["fare_ic"]:,} 円）' if tb and tb.get('fare_ic') else '')
+            + f'、{c["mins"](K, "tabito", "hakata_bt")}，博多巴士總站 1 樓上車，不用換車；'
+            + (f'但只開白天，平日 {_crf(tbw, "first")}～{_crf(tbw)}、週末假日到 {_crf(tbe)}。' if tbw else '只開白天。'),
+        ]
+        if jb:
+            out.append(f'<b>拿 JR Pass</b>：JR 鹿兒島本線到二日市，再轉西鐵巴士（巴士段 {jb} 円）。')
+        out.append(f'<b>回程末班</b>：西鐵電車太宰府回天神平日 {_crf(c["FL"](K, "nishitetsu", "太宰府"))} 發；'
+                   f'「旅人」回博多平日 {_crf(c["FL"](K, "tabito", "太宰府"))}、週末假日 {_crf(c["FL"](K, "tabito", "太宰府", "土休日"))} 發。')
+        if sk and sk.get('price') and nt and nt.get('fare'):
+            d = sk['price'] - nt['fare'] * 2
+            out.append(f'<b>太宰府散策きっぷ</b> {sk["price"]:,} 円：天神～太宰府來回電車票加梅枝餅兌換券，'
+                       + (f'比單買來回 {nt["fare"] * 2:,} 円多 {d:,} 円。' if d > 0 else f'比單買來回 {nt["fare"] * 2:,} 円還便宜。'))
+        return out
+
+    def _cr_dz_faq(c):
+        K = 'fukuoka-dazaifu'
+        sk, dp = c['disc'](K, '散策'), c['disc'](K, '1DAY')
+        nt = c['R'](K, 'nishitetsu', 'tenjin')
+        q = [
+            ('博多到太宰府怎麼去？',
+             f'博多巴士總站搭直達巴士「旅人」，{c["fare"](K, "tabito", "hakata_bt")}、{c["mins"](K, "tabito", "hakata_bt")}，不用換車。'
+             f'或先到天神搭西鐵電車，{c["fare"](K, "nishitetsu", "tenjin")}、{c["mins"](K, "nishitetsu", "tenjin")}。'),
+            ('天神到太宰府要換車嗎？', _cr_t(_cr_o(c, K, 'nishitetsu').get('freq') or '') or '大多數班次要在西鐵二日市換車。'),
+            ('太宰府回福岡最晚幾點？',
+             f'西鐵電車平日末班 {_crf(c["FL"](K, "nishitetsu", "太宰府"))} 發（在二日市換車）；'
+             f'「旅人」巴士平日末班 {_crf(c["FL"](K, "tabito", "太宰府"))} 發，晚上只能搭電車。'),
+            ('西鐵電車可以刷 Suica 嗎？', _cr_t(_cr_o(c, K, 'nishitetsu').get('ic_note') or '') or '還沒確認。'),
+        ]
+        if sk and sk.get('price') and nt and nt.get('fare'):
+            q.append(('太宰府散策きっぷ划算嗎？',
+                      f'{sk["price"]:,} 円，含天神～太宰府來回車票、梅枝餅兌換券 1 個與周邊折扣券；單買來回車資 {nt["fare"] * 2:,} 円，'
+                      + (f'差 {sk["price"] - nt["fare"] * 2:,} 円。' if sk['price'] > nt['fare'] * 2 else '散策きっぷ比較便宜。')))
+        if dp and dp.get('price'):
+            q.append(('FUKUOKA 1DAY PASS 能去太宰府嗎？', f'可以，{dp["price"]:,} 円：{_cr_t(dp.get("note") or "")}'))
+        return q
+
+    # ---- 福岡到由布院 ----
+    def _cr_yf_picks(c):
+        K = 'fukuoka-yufuin'
+        yn = _crx(r'每天 (\d+) 往返', _cr_o(c, K, 'yufuinnomori').get('freq'))
+        yfs = _crx(r'坐指定席是 ([\d,]+) 日圓', (c['R'](K, 'yufu', 'hakata') or {}).get('fare_note'))
+        bn = _crx(r'每天 (\d+) 往返', _cr_o(c, K, 'bus_yufuin').get('freq'))
+        bw = _crx(r'WEB 早割 7 是 ([\d,]+) 日圓', (c['R'](K, 'bus_yufuin', 'hakata_bt') or {}).get('fare_note'))
+        rp = c['disc'](K, 'KYUSHU') or c['disc'](K, '九州鐵路')
+        ym = c['R'](K, 'yufuinnomori', 'hakata')
+        out = [
+            f'<b>想坐觀光列車</b>：特急ゆふいんの森 {c["fare"](K, "yufuinnomori", "hakata")}、{c["mins"](K, "yufuinnomori", "hakata")}'
+            + (f'，每天 {yn} 往返' if yn else '') + '，全車對號座，要先訂位。',
+            f'<b>一般特急</b>ゆふ：自由席 {c["fare"](K, "yufu", "hakata")}' + (f'、指定席 {yfs} 円' if yfs else '')
+            + f'，{c["mins"](K, "yufu", "hakata")}。',
+            f'<b>最便宜</b>：高速巴士ゆふいん号 {c["fare"](K, "bus_yufuin", "hakata_bt")}' + (f'（網路早鳥 {bw} 円）' if bw else '')
+            + f'、{c["mins"](K, "bus_yufuin", "hakata_bt")}' + (f'，每天 {bn} 往返' if bn else '') + '，要預約。',
+            f'<b>回程末班</b>：ゆふいんの森 由布院 {_crf(c["FL"](K, "yufuinnomori", "由布院"))} 發、ゆふ {_crf(c["FL"](K, "yufu", "由布院"))} 發、'
+            f'高速巴士 {_crf(c["FL"](K, "bus_yufuin", "由布院"))} 發。',
+        ]
+        if rp and rp.get('price') and ym and ym.get('fare'):
+            out.append(f'<b>外國旅客</b>：JR 九州鐵路周遊券（北九州）3 天 {rp["price"]:,} 円，ゆふいんの森來回 {ym["fare"] * 2:,} 円'
+                       + ('，一趟來回就回本' if ym['fare'] * 2 >= rp['price'] else '') + '；事先在網路訂ゆふいんの森每段另收手續費，看下面優惠票。')
+        return out
+
+    def _cr_yf_faq(c):
+        K = 'fukuoka-yufuin'
+        mo, bo = _cr_o(c, K, 'yufuinnomori'), _cr_o(c, K, 'bus_yufuin')
+        q = [
+            ('博多到由布院搭什麼？',
+             f'JR 特急ゆふいんの森 {c["fare"](K, "yufuinnomori", "hakata")}、ゆふ自由席 {c["fare"](K, "yufu", "hakata")}，'
+             f'或高速巴士ゆふいん号 {c["fare"](K, "bus_yufuin", "hakata_bt")}。'),
+            ('ゆふいんの森怎麼訂？', _cr_p(_cr_t((mo.get('buy') or '') + ('。' + mo['seat'] if mo.get('seat') else ''))) or '還沒確認。'),
+            ('由布院回博多最晚幾點？',
+             f'JR 特急ゆふ末班 {_crf(c["FL"](K, "yufu", "由布院"))} 發；ゆふいんの森 {_crf(c["FL"](K, "yufuinnomori", "由布院"))} 發；'
+             f'高速巴士 {_crf(c["FL"](K, "bus_yufuin", "由布院"))} 發。'),
+            ('高速巴士ゆふいん号要預約嗎？', _cr_p(_cr_t((bo.get('seat') or '') + ('。' + bo['buy'] if bo.get('buy') else ''))) or '還沒確認。'),
+        ]
+        return q
+
+    # ---- 名古屋到高山 ----
+    def _cr_ty_picks(c):
+        K = 'nagoya-takayama'
+        hx = _crx(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note'))
+        hn = _crx(r'名古屋往高山每天 (\d+) 班', _cr_o(c, K, 'hida').get('freq'))
+        bn = _crx(r'往高山每天 (\d+) 班', _cr_o(c, K, 'bus_takayama').get('freq'))
+        bw = _crx(r'網路價 ([\d,]+) 日圓', (c['R'](K, 'bus_takayama', 'meitetsu_bc') or {}).get('fare_note'))
+        tp = c['disc'](K, '高山・北陸')
+        out = [
+            f'<b>火車</b>：JR 特急ひだ {c["mins"](K, "hida", "nagoya")}' + (f'，每天 {hn} 班' if hn else '')
+            + (f'；指定席特急券 {hx} 円，車資另外算' if hx else '') + '。',
+            f'<b>巴士</b>：高速巴士高山～名古屋線 {c["fare"](K, "bus_takayama", "meitetsu_bc")}' + (f'（網路價 {bw} 円）' if bw else '')
+            + f'，名鐵巴士中心出發 {c["mins"](K, "bus_takayama", "meitetsu_bc")}' + (f'，每天 {bn} 班' if bn else '') + '，全車對號座要預約。',
+            f'<b>回程末班</b>：ひだ高山往名古屋 {_crf(c["FL"](K, "hida", "高山"))} 發；高速巴士 {_crf(c["FL"](K, "bus_takayama", "高山"))} 發。',
+        ]
+        if tp and tp.get('price'):
+            out.append(f'<b>外國旅客</b>：高山・北陸エリア周遊きっぷ {tp["price"]:,} 円（{_cr_t(tp.get("valid") or "")}）'
+                       + ('，也含濃飛巴士白川鄉路線' if '白川鄉' in (tp.get('note') or '') else '') + '；要接著去白川鄉、金澤的話看下面優惠票。')
+        return out
+
+    def _cr_ty_faq(c):
+        K = 'nagoya-takayama'
+        ho, bo = _cr_o(c, K, 'hida'), _cr_o(c, K, 'bus_takayama')
+        hx = _crx(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note'))
+        q = [
+            ('名古屋到高山要多久？',
+             f'JR 特急ひだ {c["mins"](K, "hida", "nagoya")}；高速巴士名鐵巴士中心出發 {c["mins"](K, "bus_takayama", "meitetsu_bc")}、'
+             f'JR 名古屋站出發 {c["mins"](K, "bus_takayama", "nagoya_bus")}，雪天可能更久。'),
+            ('名古屋到高山多少錢？',
+             f'高速巴士 {c["fare"](K, "bus_takayama", "meitetsu_bc")}。ひだ' + (f'指定席特急券 {hx} 円，' if hx else '') + '另外要付乘車券車資。'),
+            ('從高山回名古屋最晚幾點？',
+             f'ひだ末班 {_crf(c["FL"](K, "hida", "高山"))} 發；高速巴士末班 {_crf(c["FL"](K, "bus_takayama", "高山"))} 發。'),
+            ('高速巴士要預約嗎？', _cr_p(_cr_t((bo.get('seat') or '') + ('。' + bo['buy'] if bo.get('buy') else ''))) or '還沒確認。'),
+        ]
+        if ho.get('seat'):
+            q.append(('ひだ有自由席嗎？', _cr_p(_cr_t(ho['seat']))))
+        return q
+
+
     _CR_PAGES = [
         dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
              title='東京到河口湖怎麼去：富士回遊、高速巴士的車資、時間、末班與訂票（2026）',
@@ -33865,6 +34066,60 @@ if os.path.exists('corridors.json'):
              picks=_cr_km_picks, faq=_cr_km_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到鎌倉、江之島',
              see_also=(f'東京近郊其他地方：<a href="{U("/tokyo/tokyo-to-karuizawa/")}">東京到輕井澤</a>、'
                        f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>、<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。')),
+        dict(url='/sapporo/sapporo-to-asahikawa/', corridors=['sapporo-asahikawa'],
+             title='札幌到旭川怎麼去：JR 特急、高速巴士的車資、時間、末班，轉車去旭山動物園（2026）',
+             h1='札幌到旭川、旭山動物園怎麼去：JR 特急還是高速巴士',
+             desc=lambda c: (f'札幌到旭川：JR 特急ライラック、カムイ {c["fare"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}、'
+                             f'{c["mins"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}；高速あさひかわ号 '
+                             f'{c["fare"]("sapporo-asahikawa", "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}。旭川站轉旭山動物園巴士、首末班與周遊券。'),
+             lede='札幌到旭川有 JR 特急、高速巴士、普通列車三種走法。去旭山動物園要先到旭川，再在旭川站前轉動物園巴士。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'asahikawa', 'asahikawa_bus'},
+             groups=[('sapporo-asahikawa', '札幌出發', {'sapporo', 'sapporo_bus'})],
+             picks=_cr_as_picks, faq=_cr_as_faq, crumb=('札幌', '/sapporo/'), crumb_name='札幌到旭川',
+             see_also=(f'動物園本身的開園時間、企鵝散步看<a href="{U("/japan-asahiyama-zoo/")}">旭山動物園企鵝散步</a>；'
+                       f'從機場進札幌看<a href="{U("/sapporo/new-chitose-airport-to-city/")}">新千歲機場到札幌</a>。')),
+        dict(url='/fukuoka/fukuoka-to-dazaifu/', corridors=['fukuoka-dazaifu'],
+             title='福岡到太宰府怎麼去：西鐵電車、直達巴士「旅人」的車資、時間、末班與散策きっぷ（2026）',
+             h1='福岡到太宰府怎麼去：天神搭西鐵、博多搭直達巴士',
+             desc=lambda c: (f'福岡到太宰府：天神西鐵電車 {c["fare"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}、'
+                             f'{c["mins"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}；博多巴士總站直達巴士「旅人」'
+                             f'{c["fare"]("fukuoka-dazaifu", "tabito", "hakata_bt")}。首末班、太宰府散策きっぷ、FUKUOKA 1DAY PASS。'),
+             lede='去太宰府看住在哪：天神附近搭西鐵電車，博多附近搭直達巴士「旅人」；巴士只開白天，晚上回程只能搭電車。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'dazaifu', 'dazaifu_bus'},
+             groups=[('fukuoka-dazaifu', '天神出發', {'tenjin'}),
+                     ('fukuoka-dazaifu', '博多出發', {'hakata_bt', 'hakata_jr'})],
+             picks=_cr_dz_picks, faq=_cr_dz_faq, crumb=('福岡', '/fukuoka/'), crumb_name='福岡到太宰府',
+             see_also=(f'福岡出發的另一條熱門路線：<a href="{U("/fukuoka/fukuoka-to-yufuin/")}">福岡到由布院</a>；'
+                       f'從機場進市區看<a href="{U("/fukuoka/fukuoka-airport-to-city/")}">福岡機場到博多、天神</a>。')),
+        dict(url='/fukuoka/fukuoka-to-yufuin/', corridors=['fukuoka-yufuin'],
+             title='福岡到由布院怎麼去：ゆふいんの森、特急ゆふ、高速巴士的車資、時間與末班（2026）',
+             h1='福岡到由布院怎麼去：ゆふいんの森、特急ゆふ還是高速巴士',
+             desc=lambda c: (f'博多到由布院：ゆふいんの森 {c["fare"]("fukuoka-yufuin", "yufuinnomori", "hakata")}、'
+                             f'特急ゆふ自由席 {c["fare"]("fukuoka-yufuin", "yufu", "hakata")}、高速巴士 '
+                             f'{c["fare"]("fukuoka-yufuin", "bus_yufuin", "hakata_bt")}，比時間、班次、末班與 JR 九州周遊券。'),
+             lede='博多到由布院有觀光列車ゆふいんの森、一般特急ゆふ、高速巴士三種。ゆふいんの森和巴士都要先訂位。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'yufuin', 'yufuin_bc'},
+             groups=[('fukuoka-yufuin', '博多出發', {'hakata', 'hakata_bt'}),
+                     ('fukuoka-yufuin', '天神出發（高速巴士）', {'tenjin_bt'})],
+             picks=_cr_yf_picks, faq=_cr_yf_faq, crumb=('福岡', '/fukuoka/'), crumb_name='福岡到由布院',
+             see_also=(f'福岡出發的另一條熱門路線：<a href="{U("/fukuoka/fukuoka-to-dazaifu/")}">福岡到太宰府</a>；'
+                       f'從機場進市區看<a href="{U("/fukuoka/fukuoka-airport-to-city/")}">福岡機場到博多、天神</a>。')),
+        dict(url='/nagoya/nagoya-to-takayama/', corridors=['nagoya-takayama'],
+             title='名古屋到高山怎麼去：特急ひだ、高速巴士的時間、車資、末班與周遊券（2026）',
+             h1='名古屋到高山怎麼去：特急ひだ還是高速巴士',
+             desc=lambda c: (f'名古屋到高山：JR 特急ひだ {c["mins"]("nagoya-takayama", "hida", "nagoya")}；高速巴士 '
+                             f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}、{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}。'
+                             '首末班、過年全車對號座、高山・北陸周遊券。'),
+             lede='名古屋到高山有 JR 特急ひだ和高速巴士兩種，都不用換車。巴士便宜但要預約，ひだ比較快。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'takayama', 'takayama_bc'},
+             groups=[('nagoya-takayama', '名古屋出發', {'nagoya', 'meitetsu_bc', 'nagoya_bus'})],
+             picks=_cr_ty_picks, faq=_cr_ty_faq, crumb=('名古屋', '/nagoya/'), crumb_name='名古屋到高山',
+             see_also=(f'接著去白川鄉看<a href="{U("/japan-takayama-shirakawago-bus/")}">高山到白川鄉巴士</a>；'
+                       f'從機場進名古屋看<a href="{U("/nagoya/chubu-airport-to-city/")}">中部機場到名古屋</a>。')),
     ]
     for _P in _CR_PAGES:
         _P['picks'] = (lambda f: (lambda c: [p for p in f(c) if p]))(_P['picks'])
@@ -40649,6 +40904,13 @@ SEARCH_SYN = [
     ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
     ['河口湖', 'kawaguchiko', '富士五湖', 'fuji five lakes'],
     ['輕井澤', '軽井沢', '輕井沢', 'karuizawa', '中輕井澤', '中軽井沢'],
+    ['旭川', 'asahikawa', '旭山動物園', '旭山', 'asahiyama'],
+    ['ライラック', 'カムイ', '萊拉克', 'lilac', 'kamui'],
+    ['太宰府', '太宰府天滿宮', '太宰府天満宮', 'dazaifu'],
+    ['西鐵', '西鉄', 'nishitetsu', '旅人巴士'],
+    ['由布院', '湯布院', '由布院溫泉', 'yufuin', 'yufuin no mori', 'ゆふいんの森', '由布院之森'],
+    ['高山', '飛驒高山', '飛騨高山', 'takayama', 'hida takayama'],
+    ['ひだ', '特急ひだ', '飛驒號', 'wide view hida', 'hida limited express'],
     ['北陸新幹線', 'あさま', '淺間號', 'はくたか', 'hokuriku shinkansen'],
     ['鎌倉', 'kamakura', '鐮倉'],
     ['江之島', '江ノ島', '江の島', 'enoshima', '片瀨江之島', '片瀬江ノ島'],

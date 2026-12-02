@@ -3304,6 +3304,1157 @@
    ],
    "conflicts": [],
    "upcoming": []
+  },
+  {
+   "id": "sapporo-asahikawa",
+   "from": "札幌",
+   "to": "旭川（旭山動物園）",
+   "from_en": "Sapporo",
+   "to_en": "Asahikawa (Asahiyama Zoo)",
+   "origins": [
+    {
+     "key": "sapporo",
+     "name": "JR 札幌站",
+     "name_ja": "札幌駅",
+     "en": "Sapporo Station (JR)"
+    },
+    {
+     "key": "sapporo_bus",
+     "name": "札幌站前巴士站（高速巴士）",
+     "name_ja": "札幌駅前",
+     "en": "Sapporo Station-mae (bus stop)"
+    }
+   ],
+   "destinations": [
+    {
+     "key": "asahikawa",
+     "name": "JR 旭川站",
+     "name_ja": "旭川駅",
+     "en": "Asahikawa Station"
+    },
+    {
+     "key": "asahikawa_bus",
+     "name": "旭川站前巴士站",
+     "name_ja": "旭川駅前",
+     "en": "Asahikawa Station-mae (bus stop)"
+    },
+    {
+     "key": "zoo",
+     "name": "旭山動物園",
+     "name_ja": "旭山動物園",
+     "en": "Asahiyama Zoo"
+    }
+   ],
+   "options": [
+    {
+     "key": "jr_ltd",
+     "name": "JR 特急「ライラック」「カムイ」",
+     "en": "Limited Express Lilac / Kamui",
+     "kind": "train",
+     "seat": "全車對號座（2026/3/14 起 JR 北海道所有特急都沒有自由座）；也可買同價的「座席未指定券」坐空位，有人持該座位的指定券來就要讓座",
+     "ic_ok": "partial",
+     "ic_note": "乘車券部分可刷 Kitaca 等交通 IC 卡（札幌～旭川在同一個 IC 卡區內），指定席特急券一定要另外買。",
+     "freq": "札幌往旭川每天 21 班ライラック、カムイ（6:29～22:00），另有オホーツク 2 班、宗谷 1 班也停旭川；旭川往札幌每天 21 班（6:00～22:00），另有オホーツク 2 班、宗谷 1 班。",
+     "freq_src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=110",
+     "buy": "JR 北海道綠色窗口、指定席售票機、えきねっと；ライラック、カムイ另有在來線チケットレス特急券（2026/12/1 乘車起可用）",
+     "buy_src": "https://www.jrhokkaido.co.jp/CM/Otoku/007285/",
+     "reserve": "建議先劃位；指定席客滿時，座席未指定券只能站在指定席車廂的通道或車門口。",
+     "reserve_src": "https://www.jrhokkaido.co.jp/zensha/",
+     "src": "https://www.jrhokkaido.co.jp/zensha/",
+     "notes": "自由席來回優惠票「Sきっぷ」2026/3/9 起停售。えきねっと會員限定的「特急トクだ値」是乘車券加指定席特急券的折扣組合，價格隨訂位時機變動。座席未指定券不能在えきねっと買。"
+    },
+    {
+     "key": "jr_local",
+     "name": "JR 普通列車（函館本線）",
+     "en": "JR local trains (Hakodate Main Line)",
+     "kind": "train",
+     "seat": "通勤型座位（不劃位）",
+     "ic_ok": "yes",
+     "ic_note": "只付乘車券，札幌～旭川在同一個 IC 卡區內，可刷 Kitaca 等交通 IC 卡。",
+     "freq": null,
+     "freq_src": null,
+     "buy": "一般售票機或 IC 卡直接進站",
+     "buy_src": "https://www.jrhokkaido.co.jp/global/english/ticket/kitaca/index.html",
+     "reserve": "不用預約",
+     "reserve_src": null,
+     "src": "https://jrhokkaidonorikae.com/",
+     "notes": "在岩見沢換車，部分班次還要在滝川再換一次。"
+    },
+    {
+     "key": "bus_asahikawa",
+     "name": "高速巴士「高速あさひかわ号」",
+     "en": "Highway Bus Kosoku Asahikawa-go",
+     "kind": "bus",
+     "seat": "不劃位；客滿時可能要坐補助座椅或改搭下一班",
+     "ic_ok": "yes",
+     "ic_note": "2026/12/1 起可刷交通 IC 卡（上車、下車都要感應）；道北巴士行駛的班次不能用 SAPICA。也可用信用卡感應付款。",
+     "freq": "札幌站前往旭川每天 31～34 班（7:00～21:30；8:00 那班只在週五、六、日與國定假日，14:15、18:45 只在週五，14:45、19:50 只在週六、日與國定假日）；旭川往札幌 6:00～21:30。",
+     "freq_src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "buy": "下車時付現、刷 IC 卡或信用卡感應；來回票與回數券另售",
+     "buy_src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "reserve": "客滿時可能請你坐補助座椅，或改搭下一班。",
+     "reserve_src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "notes": "北海道中央巴士、JR 北海道巴士、道北巴士共同運行。大人單程 2,500 日圓、來回 4,700 日圓。車上有廁所、4 排座椅與免費 Wi-Fi，中途不休息；全程 140 公里。札幌另一個上車處是札幌總站（比站前早約 5 分鐘發車）。"
+    },
+    {
+     "key": "zoo_bus",
+     "name": "旭川電氣軌道巴士 旭山動物園線（41、42、47 號）",
+     "en": "Asahikawa Denki Kido Bus to Asahiyama Zoo (routes 41, 42, 47)",
+     "kind": "bus",
+     "seat": "一般路線巴士",
+     "ic_ok": "partial",
+     "ic_note": "只能用旭川當地的 Asaca 卡與 DoCARD，Kitaca、Suica 等交通 IC 卡不能用。",
+     "freq": "冬季時刻（2026/11/11～2027/4/7）旭川站前往動物園平日 18 班、週末與國定假日 20 班（8:40～14:40），回程動物園出發 11:40～16:10。",
+     "freq_src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+     "buy": "上車取整理券，下車付現或刷 Asaca、DoCARD",
+     "buy_src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+     "reserve": "不用預約",
+     "reserve_src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+     "src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+     "notes": "在旭川站前 6 號站牌上車。41 號經 4 条通、47 號經 10 条通；42 號從 7 条昭和通出發，10:35、11:35 兩班只在週末與國定假日。動物園休園日與開園時間外，只開到旭山公園入口。另有旭川機場～動物園的 78 號（約 35 分鐘、只在週末與國定假日、不用預約）。"
+    }
+   ],
+   "routes": [
+    {
+     "from": "sapporo",
+     "to": "asahikawa",
+     "opt": "jr_ltd",
+     "from_station": "札幌站",
+     "from_station_ja": "札幌駅",
+     "from_station_en": "Sapporo",
+     "dest_station": "旭川站",
+     "dest_station_ja": "旭川駅",
+     "dest_station_en": "Asahikawa",
+     "fare": 5440,
+     "fare_ic": null,
+     "fare_note": "乘車券 3,080 日圓（可刷 IC 卡）＋指定席特急券 2,360 日圓",
+     "mins": "85～87",
+     "mins_kind": "時刻表計算（ライラック、カムイ）",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=110",
+     "fare_src": "https://www.jrhokkaido.co.jp/global/english/ticket/kitaca/index.html"
+    },
+    {
+     "from": "sapporo",
+     "to": "asahikawa",
+     "opt": "jr_local",
+     "from_station": "札幌站",
+     "from_station_ja": "札幌駅",
+     "from_station_en": "Sapporo",
+     "dest_station": "旭川站",
+     "dest_station_ja": "旭川駅",
+     "dest_station_en": "Asahikawa",
+     "fare": 3080,
+     "fare_ic": null,
+     "fare_note": "只要乘車券",
+     "mins": "150～191",
+     "mins_kind": "官方路線檢索（2026-12-10 白天）",
+     "transfers": 1,
+     "transfer_note": "在岩見沢換車，部分班次另在滝川換車",
+     "src": "https://jrhokkaidonorikae.com/",
+     "fare_src": "https://www.jrhokkaido.co.jp/global/english/ticket/kitaca/index.html"
+    },
+    {
+     "from": "sapporo_bus",
+     "to": "asahikawa_bus",
+     "opt": "bus_asahikawa",
+     "from_station": "札幌站前",
+     "from_station_ja": "札幌駅前",
+     "from_station_en": "Sapporo Station-mae",
+     "dest_station": "旭川站前",
+     "dest_station_ja": "旭川駅前",
+     "dest_station_en": "Asahikawa Station-mae",
+     "fare": 2500,
+     "fare_ic": null,
+     "fare_note": "大人單程；來回 4,700 日圓",
+     "mins": "約 145",
+     "mins_kind": "官方寫約（冬季）；夏季約 125",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "fare_src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1"
+    },
+    {
+     "from": "sapporo",
+     "to": "zoo",
+     "opt": "jr_ltd",
+     "from_station": "札幌站",
+     "from_station_ja": "札幌駅",
+     "from_station_en": "Sapporo",
+     "dest_station": "旭山動物園",
+     "dest_station_ja": "旭山動物園",
+     "dest_station_en": "Asahiyama Zoo",
+     "fare": 6110,
+     "fare_ic": null,
+     "fare_note": "JR 5,440 日圓（乘車券 3,080＋指定席特急券 2,360）＋動物園線巴士 670 日圓",
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 1,
+     "transfer_note": "在旭川站前 6 號站牌轉旭川電氣軌道巴士 41、42、47 號，巴士約 30～47 分鐘",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=110",
+     "fare_src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/"
+    },
+    {
+     "from": "sapporo_bus",
+     "to": "zoo",
+     "opt": "bus_asahikawa",
+     "from_station": "札幌站前",
+     "from_station_ja": "札幌駅前",
+     "from_station_en": "Sapporo Station-mae",
+     "dest_station": "旭山動物園",
+     "dest_station_ja": "旭山動物園",
+     "dest_station_en": "Asahiyama Zoo",
+     "fare": 3170,
+     "fare_ic": null,
+     "fare_note": "高速巴士 2,500 日圓＋動物園線巴士 670 日圓",
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 1,
+     "transfer_note": "在旭川站前 6 號站牌轉旭川電氣軌道巴士 41、42、47 號，巴士約 30～47 分鐘",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "fare_src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/"
+    }
+   ],
+   "first_last": [
+    {
+     "opt": "jr_ltd",
+     "from_station": "札幌",
+     "to_station": "旭川",
+     "day": "每天",
+     "first": "06:29",
+     "last": "22:00",
+     "last_note": "首班ライラック 1 號（旭川 7:56 到），末班カムイ 45 號（旭川 23:25 到）",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=110"
+    },
+    {
+     "opt": "jr_ltd",
+     "from_station": "旭川",
+     "to_station": "札幌",
+     "day": "每天",
+     "first": "06:00",
+     "last": "22:00",
+     "last_note": "首班ライラック 2 號（札幌 7:33 到），末班ライラック 46 號（札幌 23:25 到）",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=111"
+    },
+    {
+     "opt": "bus_asahikawa",
+     "from_station": "札幌站前",
+     "to_station": "旭川站前",
+     "day": "平日",
+     "first": "07:00",
+     "last": "21:30",
+     "last_note": "時刻表平日、假日共用（另有只在週五或週末行駛的班次）",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1"
+    },
+    {
+     "opt": "bus_asahikawa",
+     "from_station": "札幌站前",
+     "to_station": "旭川站前",
+     "day": "土休日",
+     "first": "07:00",
+     "last": "21:30",
+     "last_note": "時刻表平日、假日共用（另有只在週五或週末行駛的班次）",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1"
+    },
+    {
+     "opt": "bus_asahikawa",
+     "from_station": "旭川站前",
+     "to_station": "札幌站前",
+     "day": "平日",
+     "first": "06:00",
+     "last": "21:30",
+     "last_note": "時刻表平日、假日共用",
+     "src": "https://www.chuo-bus.co.jp/highway/index.cgi?ope=det&n=8&t=170&o=2"
+    },
+    {
+     "opt": "bus_asahikawa",
+     "from_station": "旭川站前",
+     "to_station": "札幌站前",
+     "day": "土休日",
+     "first": "06:00",
+     "last": "21:30",
+     "last_note": "時刻表平日、假日共用",
+     "src": "https://www.chuo-bus.co.jp/highway/index.cgi?ope=det&n=8&t=170&o=2"
+    },
+    {
+     "opt": "zoo_bus",
+     "from_station": "旭川站前",
+     "to_station": "旭山動物園",
+     "day": "每天",
+     "first": "08:40",
+     "last": "14:40",
+     "last_note": "冬季時刻（到 2027/4/7）；回程動物園末班 16:10",
+     "src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "jr_ltd",
+     "name": "Sapporo-Furano Area Pass",
+     "en": "Sapporo-Furano Area Pass",
+     "price": 11000,
+     "price_text": "事先購買大人 11,000 日圓、兒童 5,500 日圓；在日本當地買大人 12,000 日圓、兒童 6,000 日圓",
+     "who": "持非日本護照的旅客都能用，取票、購買時要出示有效護照正本（在留卡、護照影本不行）",
+     "valid": "連續 4 天",
+     "where": "新千歲機場站、札幌站、旭川站的指定窗口；也可先在 JR-EAST Train Reservation 預約",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "note": "範圍含札幌～旭川，可坐特急普通車指定席；JR 北海道特急全車對號座，上車前一定要先拿指定席券。"
+    },
+    {
+     "opt": "jr_ltd",
+     "name": "Hokkaido Rail Pass",
+     "en": "Hokkaido Rail Pass",
+     "price": 22000,
+     "price_text": "5 天 22,000 日圓、7 天 28,000 日圓、10 天 37,000 日圓（事先購買價；在日本當地買各加 1,000 日圓）",
+     "who": "持非日本護照的旅客都能用，取票、購買時要出示有效護照正本（在留卡、護照影本不行）",
+     "valid": "連續 5、7 或 10 天",
+     "where": "新千歲機場站、札幌站等指定窗口；也可先在 JR-EAST Train Reservation 預約，或在海外旅行社買兌換券",
+     "src": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "note": "JR 北海道全線特急普通車指定席都能坐，上車前要先拿指定席券。"
+    },
+    {
+     "opt": "bus_asahikawa",
+     "name": "高速あさひかわ号 回數券",
+     "en": "Kosoku Asahikawa-go coupon tickets",
+     "price": 9000,
+     "price_text": "4 張 9,000 日圓（手機票 BUSMO）／9,200 日圓（紙本）；10 張 21,700／22,100 日圓；20 張 40,000／42,000 日圓",
+     "who": "不限身分",
+     "valid": "購買日起 6 個月",
+     "where": "手機 BUSMO 或紙本回數券",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1",
+     "note": "單程 2,500 日圓，4 張回數券每張約省 250 日圓。"
+    }
+   ],
+   "unverified": [
+    "JR 北海道指定席特急券 2,360 日圓有沒有依日期加減價，還沒確認。",
+    "札幌～旭川普通列車每天的班數；車程範圍只涵蓋部分班次。",
+    "札幌有沒有直達旭山動物園的定期路線巴士；北海道中央巴士另有含動物園的一日遊行程（旅遊商品）。",
+    "「旭山動物園きっぷ」不在 JR 北海道目前的優惠車票清單上，現在有沒有替代的套票，還沒確認。",
+    "高速あさひかわ号能不能預約座位，還沒確認。",
+    "旭山動物園冬季的開園日與開園時間，以動物園官網公告為準。",
+    "札幌到旭山動物園的總時間，要看在旭川站等動物園巴士多久。"
+   ],
+   "conflicts": [
+    {
+     "what": "高速あさひかわ号車程",
+     "text": "時刻表標示「2026 年 7 月 1 日更新（夏季時刻）」，表定札幌站前到旭川站前 125 分鐘；同一頁的所要時間寫夏季約 2 小時 5 分、冬季約 2 小時 25 分。本頁冬季車程照約 2 小時 25 分列。",
+     "src": "https://www.chuo-bus.co.jp/highway/?t=170&ope=list&o=1"
+    }
+   ],
+   "upcoming": [
+    {
+     "what": "JR 北海道 12/30～1/3 改用假日時刻",
+     "date": "2026-12-30",
+     "src": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=110",
+     "kind": "from"
+    },
+    {
+     "what": "旭山動物園線冬季時刻（平日 18 班、週末與國定假日 20 班）",
+     "date": "2027-04-07",
+     "src": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+     "kind": "until"
+    }
+   ]
+  },
+  {
+   "id": "fukuoka-dazaifu",
+   "from": "福岡",
+   "to": "太宰府",
+   "from_en": "Fukuoka",
+   "to_en": "Dazaifu",
+   "origins": [
+    {
+     "key": "tenjin",
+     "name": "西鐵福岡（天神）站",
+     "name_ja": "西鉄福岡（天神）駅",
+     "en": "Nishitetsu Fukuoka (Tenjin) Station"
+    },
+    {
+     "key": "hakata_bt",
+     "name": "博多巴士總站",
+     "name_ja": "博多バスターミナル",
+     "en": "Hakata Bus Terminal"
+    },
+    {
+     "key": "hakata_jr",
+     "name": "JR 博多站",
+     "name_ja": "博多駅",
+     "en": "Hakata Station (JR)"
+    }
+   ],
+   "destinations": [
+    {
+     "key": "dazaifu",
+     "name": "西鐵太宰府站",
+     "name_ja": "太宰府駅",
+     "en": "Dazaifu Station (Nishitetsu)"
+    },
+    {
+     "key": "dazaifu_bus",
+     "name": "太宰府巴士站",
+     "name_ja": "太宰府",
+     "en": "Dazaifu (bus stop)"
+    }
+   ],
+   "options": [
+    {
+     "key": "nishitetsu",
+     "name": "西鐵電車（天神大牟田線＋太宰府線）",
+     "en": "Nishitetsu Tenjin Omuta Line + Dazaifu Line",
+     "kind": "train",
+     "seat": "一般座位（不劃位）",
+     "ic_ok": "yes",
+     "ic_note": "可刷 nimoca，以及 Suica、ICOCA、SUGOCA 等全國互通的交通 IC 卡。",
+     "freq": "大多數班次要在西鐵二日市換太宰府線；平日與假日早上天神 9:18～11:48 每 30 分鐘有一班直達太宰府的急行。",
+     "freq_src": "http://jik.nishitetsu.jp/trainroute?f=traintimetable&list=0002",
+     "buy": "各站售票機或交通 IC 卡直接進站",
+     "buy_src": "https://www.nimoca.jp/use/train/",
+     "reserve": "不用預約",
+     "reserve_src": null,
+     "src": "https://www.nishitetsu.jp/train/2026_unchin-kaitei-ninka/",
+     "notes": "2026/4/1 票價調整後，天神到太宰府大人 480 日圓。太宰府站開出的電車都只到二日市或小郡，回程一定要在二日市換車。"
+    },
+    {
+     "key": "tabito",
+     "name": "西鐵巴士 太宰府直達巴士「旅人」",
+     "en": "Nishitetsu Dazaifu Liner Bus \"Tabito\"",
+     "kind": "bus",
+     "seat": "一般座位（不劃位）",
+     "ic_ok": "yes",
+     "ic_note": "2025/10/1 起試辦全面無現金：可刷 nimoca、SUGOCA、Suica、ICOCA 等交通 IC 卡、信用卡感應或乘車券；刷 IC 卡或信用卡車資少 20 日圓。",
+     "freq": "博多巴士總站往太宰府大約每 15～30 分鐘一班（平日 8:00～16:40、週末與國定假日 8:00～17:10）；部分班次繞經福岡機場國際線（機場不能下車）。",
+     "freq_src": "https://jik.nishitetsu.jp/route",
+     "buy": "上車刷 IC 卡或信用卡感應",
+     "buy_src": "https://www.nishitetsu.jp/bus/norikata/cashlessbus/",
+     "reserve": "不用預約",
+     "reserve_src": null,
+     "src": "https://www.nishitetsu.jp/bus/norikata/cashlessbus/",
+     "notes": "博多巴士總站 1 樓 11 號乘車處上車。博多巴士總站到太宰府 800 日圓，刷 IC 卡或信用卡 780 日圓；福岡機場國際線航廈到太宰府 700 日圓。實在沒辦法時才收現金。"
+    },
+    {
+     "key": "jr_bus",
+     "name": "JR 鹿兒島本線到二日市，轉西鐵巴士",
+     "en": "JR Kagoshima Line to Futsukaichi + Nishitetsu bus",
+     "kind": "train",
+     "seat": "JR 普通、快速列車不劃位；巴士為一般路線巴士",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": null,
+     "freq_src": null,
+     "buy": null,
+     "buy_src": null,
+     "reserve": "不用預約",
+     "reserve_src": null,
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10",
+     "notes": "JR 博多到二日市搭快速或普通列車約 16～28 分鐘。在 JR 二日市站前搭西鐵巴士 1-2 號往太宰府（430 日圓，大約每小時一班，約 27～33 分鐘）。"
+    }
+   ],
+   "routes": [
+    {
+     "from": "tenjin",
+     "to": "dazaifu",
+     "opt": "nishitetsu",
+     "from_station": "西鐵福岡（天神）站",
+     "from_station_ja": "西鉄福岡（天神）駅",
+     "from_station_en": "Nishitetsu Fukuoka (Tenjin)",
+     "dest_station": "太宰府站",
+     "dest_station_ja": "太宰府駅",
+     "dest_station_en": "Dazaifu",
+     "fare": 480,
+     "fare_ic": null,
+     "fare_note": "大人單程",
+     "mins": "28～35",
+     "mins_kind": "官方路線檢索（白天特急轉車約 28 分、直達急行 29 分；清晨深夜較久）",
+     "transfers": 1,
+     "transfer_note": "大多數班次在西鐵二日市換太宰府線；早上 9:18～11:48 的直達急行不用換車",
+     "src": "https://jik.nishitetsu.jp/route",
+     "fare_src": "https://www.nishitetsu.jp/train/2026_unchin-kaitei-ninka/"
+    },
+    {
+     "from": "hakata_bt",
+     "to": "dazaifu_bus",
+     "opt": "tabito",
+     "from_station": "博多巴士總站",
+     "from_station_ja": "博多バスターミナル",
+     "from_station_en": "Hakata Bus Terminal",
+     "dest_station": "太宰府",
+     "dest_station_ja": "太宰府",
+     "dest_station_en": "Dazaifu",
+     "fare": 800,
+     "fare_ic": 780,
+     "fare_note": "刷 IC 卡或信用卡感應 780 日圓",
+     "mins": "33～42",
+     "mins_kind": "官方路線檢索（直達 33 分鐘，繞經福岡機場的班次 40～42 分鐘）",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://jik.nishitetsu.jp/route",
+     "fare_src": "https://www.nishitetsu.jp/bus/norikata/cashlessbus/"
+    },
+    {
+     "from": "hakata_jr",
+     "to": "dazaifu_bus",
+     "opt": "jr_bus",
+     "from_station": "JR 博多站",
+     "from_station_ja": "博多駅",
+     "from_station_en": "Hakata",
+     "dest_station": "太宰府",
+     "dest_station_ja": "太宰府",
+     "dest_station_en": "Dazaifu",
+     "fare": null,
+     "fare_ic": null,
+     "fare_note": "西鐵巴士 JR 二日市～太宰府段 430 日圓，JR 博多～二日市的車資另計",
+     "mins": null,
+     "mins_kind": null,
+     "transfers": 1,
+     "transfer_note": "在 JR 二日市站換西鐵巴士 1-2 號，巴士約 27～33 分鐘",
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10",
+     "fare_src": "https://jik.nishitetsu.jp/route"
+    }
+   ],
+   "first_last": [
+    {
+     "opt": "nishitetsu",
+     "from_station": "西鐵福岡（天神）",
+     "to_station": "太宰府",
+     "day": "平日",
+     "first": "05:11",
+     "last": "23:15",
+     "last_note": "首班 5:46 到，末班 23:47 到（在二日市換車）",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "nishitetsu",
+     "from_station": "西鐵福岡（天神）",
+     "to_station": "太宰府",
+     "day": "土休日",
+     "first": "05:32",
+     "last": "23:05",
+     "last_note": "首班 6:10 到，末班 23:47 到（在二日市換車）",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "nishitetsu",
+     "from_station": "太宰府",
+     "to_station": "西鐵福岡（天神）",
+     "day": "平日",
+     "first": "05:26",
+     "last": "23:05",
+     "last_note": "末班 23:41 到天神",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "nishitetsu",
+     "from_station": "太宰府",
+     "to_station": "西鐵福岡（天神）",
+     "day": "土休日",
+     "first": "05:26",
+     "last": "23:05",
+     "last_note": "末班 23:41 到天神",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "tabito",
+     "from_station": "博多巴士總站",
+     "to_station": "太宰府",
+     "day": "平日",
+     "first": "08:00",
+     "last": "16:40",
+     "last_note": null,
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "tabito",
+     "from_station": "博多巴士總站",
+     "to_station": "太宰府",
+     "day": "土休日",
+     "first": "08:00",
+     "last": "17:10",
+     "last_note": null,
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "tabito",
+     "from_station": "太宰府",
+     "to_station": "博多巴士總站",
+     "day": "平日",
+     "first": "09:00",
+     "last": "17:45",
+     "last_note": "回程在博多巴士總站 2 樓下車",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "tabito",
+     "from_station": "太宰府",
+     "to_station": "博多巴士總站",
+     "day": "土休日",
+     "first": "09:15",
+     "last": "18:40",
+     "last_note": "回程在博多巴士總站 2 樓下車",
+     "src": "https://jik.nishitetsu.jp/route"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "nishitetsu",
+     "name": "太宰府散策きっぷ",
+     "en": "Dazaifu Sansaku Ticket",
+     "price": 1040,
+     "price_text": "紙本大人 1,040 日圓、兒童 600 日圓；手機票（my route）大人 1,000 日圓、兒童 580 日圓",
+     "who": "不限身分",
+     "valid": "購買日起 1 個月內使用，開始使用後 2 天內有效",
+     "where": "紙本在西鐵福岡（天神）站；手機票用 my route App（可在日本、韓國、泰國、台灣註冊）",
+     "src": "http://www.ensen24.jp/kippu/en/dazaifu-sansaku/",
+     "note": "含天神～太宰府來回車票、梅枝餅兌換券 1 個與太宰府周邊設施折扣券。途中只能在都府樓前、西鐵二日市、西鐵五条、太宰府出站，要走有站務員的閘門。"
+    },
+    {
+     "opt": "nishitetsu",
+     "name": "太宰府・柳川観光きっぷ",
+     "en": "Dazaifu & Yanagawa Sightseeing Ticket",
+     "price": 3730,
+     "price_text": "紙本大人 3,730 日圓、兒童 1,870 日圓；手機票大人 3,620 日圓、兒童 1,810 日圓",
+     "who": "不限身分；手機票可用瀏覽器在 Paymul 購買，註冊不限國家",
+     "valid": "紙本購買日起 1 個月、手機票購買日起 30 天；開始使用後 2 天內有效",
+     "where": "紙本在西鐵福岡（天神）站、藥院站；手機票用 Paymul 或 my route",
+     "src": "http://www.ensen24.jp/kippu/en/dazaifu-yanagawa/",
+     "note": "含天神（藥院）→太宰府→柳川→天神的電車票與柳川遊船券，另附折扣券。途中只能在太宰府、西鐵柳川出站。"
+    },
+    {
+     "opt": "nishitetsu",
+     "name": "FUKUOKA 1DAY PASS",
+     "en": "FUKUOKA 1DAY PASS",
+     "price": 2980,
+     "price_text": "大人 2,980 日圓、兒童 1,490 日圓",
+     "who": "不限身分",
+     "valid": "刮開的那一天",
+     "where": "西鐵福岡（天神）、藥院、西鐵二日市等站，博多巴士總站、天神高速巴士總站、天神站觀光服務處等",
+     "src": "http://www.ensen24.jp/kippu/en/1day-pass/",
+     "note": "西鐵電車天神～柳川、太宰府線、甘木線，加上福岡、久留米、佐賀、筑豐地區的西鐵路線巴士一天無限搭。是刮刮票，要走有站務員的閘門。"
+    }
+   ],
+   "unverified": [
+    "西鐵電車刷 IC 卡的扣款金額。",
+    "JR 博多～二日市的車資（JR 轉巴士只列巴士段價格）。",
+    "JR 博多站經二日市轉巴士到太宰府的總時間，看轉乘等多久。",
+    "「旅人」全面無現金試辦到什麼時候，還沒確認。",
+    "FUKUOKA 1DAY PASS 能不能搭「旅人」，還沒確認。",
+    "西鐵電車與巴士年末年始的特別時刻；上面的首末班是一般平日與週末假日。"
+   ],
+   "conflicts": [],
+   "upcoming": []
+  },
+  {
+   "id": "fukuoka-yufuin",
+   "from": "福岡",
+   "to": "由布院",
+   "from_en": "Fukuoka",
+   "to_en": "Yufuin",
+   "origins": [
+    {
+     "key": "hakata",
+     "name": "JR 博多站",
+     "name_ja": "博多駅",
+     "en": "Hakata Station (JR)"
+    },
+    {
+     "key": "hakata_bt",
+     "name": "博多巴士總站",
+     "name_ja": "博多バスターミナル",
+     "en": "Hakata Bus Terminal"
+    },
+    {
+     "key": "tenjin_bt",
+     "name": "西鐵天神高速巴士總站",
+     "name_ja": "西鉄天神高速バスターミナル",
+     "en": "Nishitetsu Tenjin Expressway Bus Terminal"
+    }
+   ],
+   "destinations": [
+    {
+     "key": "yufuin",
+     "name": "JR 由布院站",
+     "name_ja": "由布院駅",
+     "en": "Yufuin Station"
+    },
+    {
+     "key": "yufuin_bc",
+     "name": "由布院站前巴士中心",
+     "name_ja": "由布院駅前バスセンター",
+     "en": "Yufuin Station-mae Bus Center"
+    }
+   ],
+   "options": [
+    {
+     "key": "yufuinnomori",
+     "name": "JR 特急「ゆふいんの森」",
+     "en": "Limited Express YUFUIN NO MORI",
+     "kind": "train",
+     "seat": "全車對號座（沒有自由座）",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "每天 3 往返：博多 9:17、10:11、14:38 發；由布院 12:01、15:56、17:17 發往博多。部分日子 3、4 號停駛，同一時段改由特急「ゆふ」行駛。",
+     "freq_src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "buy": "JR 九州網路列車預約（要先註冊 JR 九州 Web 會員）",
+     "buy_src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "reserve": "乘車日 1 個月前上午 10 點開賣",
+     "reserve_src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "notes": "2026/3/14 時刻改正後的時刻。ゆふいんの森指定席特急料金比一般特急多 500 日圓；繁忙期加 200、最繁忙期加 400 日圓，JR 九州在來線沒有閑散期。網路限定的「九州ネットきっぷ」博多～由布院 5,600 日圓。ゆふいんの森因故停駛時，同一時刻改開特急「ゆふ」。"
+    },
+    {
+     "key": "yufu",
+     "name": "JR 特急「ゆふ」",
+     "en": "Limited Express YUFU",
+     "kind": "train",
+     "seat": "指定席＋自由席（ゆふ 73、74 號全車對號座）",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "博多往由布院每天 3 班（7:43、12:14、18:30）；由布院往博多每天 3 班（9:08、14:15、19:27）。另有ゆふ 73、74 號只在ゆふいんの森 3、4 號停駛的日子行駛。",
+     "freq_src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10",
+     "buy": "JR 九州車站綠色窗口、指定席售票機、JR 九州網路列車預約",
+     "buy_src": "https://www.jrkyushu.co.jp/railway/ticket/rule/03/index.html",
+     "reserve": "自由席不用預約；指定席可事先劃位",
+     "reserve_src": null,
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10",
+     "notes": "一般特急料金：101～150 公里指定席 2,330 日圓（通常期）、自由席 1,800 日圓。"
+    },
+    {
+     "key": "bus_yufuin",
+     "name": "高速巴士「ゆふいん号」",
+     "en": "Highway Bus Yufuin-go",
+     "kind": "bus",
+     "seat": "座位指定制，要預約",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "每天 14 往返；博多巴士總站往由布院 8:48～16:48，由布院往福岡 8:00～17:00。平日、假日同一時刻。",
+     "freq_src": "https://jik.nishitetsu.jp/route",
+     "buy": "ハイウェイバスドットコム（高速巴士網站）或電話 092-734-2727 預約",
+     "buy_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "reserve": "乘車日前一個月的同一天早上 8 點開放預約，可訂到乘車當天",
+     "reserve_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "notes": "西日本鐵道、日田巴士、龜之井巴士共同運行，也停福岡機場；車上有免費 Wi-Fi。福岡～由布院站前巴士中心大人 3,250 日圓，兒童半價；「WEB 早割 7」2,880 日圓（只限網路預約、網路刷卡，部分班次與座位數量有限，要在乘車日 8 天前付款）。博多巴士總站在 3 樓 34 號乘車處。"
+    }
+   ],
+   "routes": [
+    {
+     "from": "hakata",
+     "to": "yufuin",
+     "opt": "yufuinnomori",
+     "from_station": "博多站",
+     "from_station_ja": "博多駅",
+     "from_station_en": "Hakata",
+     "dest_station": "由布院站",
+     "dest_station_ja": "由布院駅",
+     "dest_station_en": "Yufuin",
+     "fare": 6130,
+     "fare_ic": null,
+     "fare_note": "乘車券 3,300 日圓＋指定席特急券 2,830 日圓（通常期）",
+     "mins": "130～141",
+     "mins_kind": "時刻表計算",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "fare_src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/"
+    },
+    {
+     "from": "hakata",
+     "to": "yufuin",
+     "opt": "yufu",
+     "from_station": "博多站",
+     "from_station_ja": "博多駅",
+     "from_station_en": "Hakata",
+     "dest_station": "由布院站",
+     "dest_station_ja": "由布院駅",
+     "dest_station_en": "Yufuin",
+     "fare": 5100,
+     "fare_ic": null,
+     "fare_note": "乘車券 3,300 日圓＋自由席特急券 1,800 日圓；坐指定席是 5,630 日圓（通常期）",
+     "mins": "127～145",
+     "mins_kind": "時刻表計算",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10",
+     "fare_src": "https://www.jrkyushu.co.jp/railway/ticket/rule/03/index.html"
+    },
+    {
+     "from": "hakata_bt",
+     "to": "yufuin_bc",
+     "opt": "bus_yufuin",
+     "from_station": "博多巴士總站",
+     "from_station_ja": "博多バスターミナル",
+     "from_station_en": "Hakata Bus Terminal",
+     "dest_station": "由布院站前巴士中心",
+     "dest_station_ja": "由布院駅前バスセンター",
+     "dest_station_en": "Yufuin Station-mae Bus Center",
+     "fare": 3250,
+     "fare_ic": null,
+     "fare_note": "大人單程；WEB 早割 7 是 2,880 日圓",
+     "mins": "119～131",
+     "mins_kind": "官方路線檢索",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://jik.nishitetsu.jp/route",
+     "fare_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/"
+    },
+    {
+     "from": "tenjin_bt",
+     "to": "yufuin_bc",
+     "opt": "bus_yufuin",
+     "from_station": "西鐵天神高速巴士總站",
+     "from_station_ja": "西鉄天神高速バスターミナル",
+     "from_station_en": "Nishitetsu Tenjin Expressway Bus Terminal",
+     "dest_station": "由布院站前巴士中心",
+     "dest_station_ja": "由布院駅前バスセンター",
+     "dest_station_en": "Yufuin Station-mae Bus Center",
+     "fare": 3250,
+     "fare_ic": null,
+     "fare_note": "大人單程；WEB 早割 7 是 2,880 日圓",
+     "mins": "142～154",
+     "mins_kind": "官方路線檢索",
+     "transfers": 0,
+     "transfer_note": "不用換車（經博多巴士總站）",
+     "src": "https://jik.nishitetsu.jp/route",
+     "fare_src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/"
+    }
+   ],
+   "first_last": [
+    {
+     "opt": "yufuinnomori",
+     "from_station": "博多",
+     "to_station": "由布院",
+     "day": "每天",
+     "first": "09:17",
+     "last": "14:38",
+     "last_note": "末班ゆふいんの森 5 號，由布院 16:50 到",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/"
+    },
+    {
+     "opt": "yufuinnomori",
+     "from_station": "由布院",
+     "to_station": "博多",
+     "day": "每天",
+     "first": "12:01",
+     "last": "17:17",
+     "last_note": "末班ゆふいんの森 6 號，博多 19:27 到",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/"
+    },
+    {
+     "opt": "yufu",
+     "from_station": "博多",
+     "to_station": "由布院",
+     "day": "每天",
+     "first": "07:43",
+     "last": "18:30",
+     "last_note": "首班ゆふ 1 號（由布院 10:02 到），末班ゆふ 5 號（由布院 20:49 到，開往大分）",
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28283&ym=202612&d=10"
+    },
+    {
+     "opt": "yufu",
+     "from_station": "由布院",
+     "to_station": "博多",
+     "day": "每天",
+     "first": "09:08",
+     "last": "19:27",
+     "last_note": "首班ゆふ 2 號（博多 11:20 到），末班ゆふ 6 號（博多 21:34 到）",
+     "src": "https://www.jrkyushu-timetable.jp/cgi-bin/jr-k_time/tt_dep.cgi?c=28814&ym=202612&d=10"
+    },
+    {
+     "opt": "bus_yufuin",
+     "from_station": "博多巴士總站",
+     "to_station": "由布院站前巴士中心",
+     "day": "每天",
+     "first": "08:48",
+     "last": "16:48",
+     "last_note": "天神出發是 8:25～16:25",
+     "src": "https://jik.nishitetsu.jp/route"
+    },
+    {
+     "opt": "bus_yufuin",
+     "from_station": "由布院站前巴士中心",
+     "to_station": "博多巴士總站",
+     "day": "每天",
+     "first": "08:00",
+     "last": "17:00",
+     "last_note": "末班 19:25 到天神",
+     "src": "https://jik.nishitetsu.jp/route"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "yufuinnomori",
+     "name": "JR 九州鐵路周遊券（北九州）",
+     "en": "JR KYUSHU RAIL PASS (Northern Kyushu Area)",
+     "price": 15000,
+     "price_text": "3 天大人 15,000 日圓、兒童 7,500 日圓；5 天大人 17,000 日圓、兒童 8,500 日圓",
+     "who": "以觀光為目的、用「短期滯在」身分入境、持日本以外國家護照且住在日本以外的非日本國籍旅客",
+     "valid": "連續 3 或 5 天",
+     "where": null,
+     "src": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+     "note": "ゆふいんの森與ゆふ都在範圍內。北九州版免費劃位最多 6 次，在 JR 九州綠色窗口或指定席售票機劃位；事先在網路預訂 D&S 觀光列車（ゆふいんの森屬於此類）每段另收 1,500 日圓（兒童半價）。"
+    },
+    {
+     "opt": "bus_yufuin",
+     "name": "とりっぷきっぷゆふいん",
+     "en": "Trip Kippu Yufuin",
+     "price": 7200,
+     "price_text": "7,200 日圓",
+     "who": "不限身分",
+     "valid": null,
+     "where": null,
+     "src": "https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/",
+     "note": "福岡～由布院高速巴士來回票，加上「Myべっぷフリー」2 日券的兌換券。"
+    }
+   ],
+   "unverified": [
+    "JR 九州特急搭博多～由布院能不能用 SUGOCA 等交通 IC 卡付乘車券部分，還沒確認。",
+    "ゆふ的合計價官方沒有直接列出，5,100、5,630 日圓是乘車券 3,300 日圓加上 101～150 公里的一般特急料金。",
+    "ゆふいんの森、ゆふ的指定席在繁忙期加 200、最繁忙期加 400 日圓，哪幾天屬於繁忙期、最繁忙期。",
+    "ゆふいんの森 2027 年 3 月以後的運行日，官方預定 2027 年 1 月中旬公布。",
+    "九州ネットきっぷ 5,600 日圓的購買條件與退改規定。",
+    "高速巴士ゆふいん号能不能刷 IC 卡，還沒確認。",
+    "とりっぷきっぷゆふいん的有效期間與售票處。",
+    "JR 九州鐵路周遊券在哪裡買、怎麼取票。"
+   ],
+   "conflicts": [],
+   "upcoming": [
+    {
+     "what": "ゆふいんの森 3、4 號停駛，同一時段改由特急ゆふ 73、74 號行駛（ゆふいんの森 1、2、5、6 號照常）",
+     "date": "2026-12-04",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "kind": "until"
+    },
+    {
+     "what": "2027/1/13～15、1/18～21 ゆふいんの森 3、4 號停駛，改由特急ゆふ 73、74 號行駛；1、2、5、6 號照常，改用第一代車廂",
+     "date": "2027-01-13",
+     "src": "https://www.jrkyushu.co.jp/trains/yufuinnomori/",
+     "kind": "from"
+    }
+   ]
+  },
+  {
+   "id": "nagoya-takayama",
+   "from": "名古屋",
+   "to": "高山",
+   "from_en": "Nagoya",
+   "to_en": "Takayama",
+   "origins": [
+    {
+     "key": "nagoya",
+     "name": "JR 名古屋站",
+     "name_ja": "名古屋駅",
+     "en": "Nagoya Station (JR)"
+    },
+    {
+     "key": "meitetsu_bc",
+     "name": "名鐵巴士中心",
+     "name_ja": "名鉄バスセンター",
+     "en": "Meitetsu Bus Center"
+    },
+    {
+     "key": "nagoya_bus",
+     "name": "JR 名古屋站巴士站",
+     "name_ja": "JR名古屋駅",
+     "en": "JR Nagoya Station (bus stop)"
+    }
+   ],
+   "destinations": [
+    {
+     "key": "takayama",
+     "name": "JR 高山站",
+     "name_ja": "高山駅",
+     "en": "Takayama Station"
+    },
+    {
+     "key": "takayama_bc",
+     "name": "高山濃飛巴士中心",
+     "name_ja": "高山濃飛バスセンター",
+     "en": "Takayama Nohi Bus Center"
+    }
+   ],
+   "options": [
+    {
+     "key": "hida",
+     "name": "JR 特急「ひだ」（HC85 系）",
+     "en": "Limited Express HIDA",
+     "kind": "train",
+     "seat": "普通車有指定席也有自由席，另有綠色車廂；2026/12/25～2027/1/5 全車對號座",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "名古屋往高山每天 10 班（7:43～20:17）；高山往名古屋每天 10 班（6:45～18:48）。ひだ 5 號在岐阜與大阪出發的ひだ 25 號連結。",
+     "freq_src": "https://timetable.jr-odekake.net/line-timetable/2363?date=20261210",
+     "buy": "JR 車站綠色窗口、指定席售票機；e5489 可買チケットレス特急券（普通車指定席、綠色車廂）",
+     "buy_src": "https://railway.jr-central.co.jp/ticketless/",
+     "reserve": "指定席特急券乘車日 1 個月前同一天上午 10 點開賣",
+     "reserve_src": "https://railway.jr-central.co.jp/zairai/",
+     "src": "https://timetable.jr-odekake.net/train-timetable/32271?date=20261210",
+     "notes": "チケットレス特急券名古屋～高山普通車指定席大人 2,730 日圓、兒童 1,360 日圓，綠色車廂大人 5,000 日圓、兒童 3,900 日圓（只是特急券，乘車券要另外買）。標示的是通常期價格：閑散期減 200、繁忙期加 200、最繁忙期加 400 日圓。"
+    },
+    {
+     "key": "bus_takayama",
+     "name": "高速巴士 高山～名古屋線",
+     "en": "Highway Bus Takayama – Nagoya",
+     "kind": "bus",
+     "seat": "全車對號座，要預約",
+     "ic_ok": "unknown",
+     "ic_note": null,
+     "freq": "名鐵巴士中心往高山每天 12 班（7:00～20:30），高山往名古屋每天 12 班（6:30～19:00）；部分班次停郡上八幡 IC。",
+     "freq_src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "buy": "ハイウェイバスドットコム（網站、App）、濃飛巴士預約中心 0577-32-1688（9:00～17:00）、名鐵高速巴士預約中心 0570-08-0489（9:00～18:00）",
+     "buy_src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "reserve": "乘車日 1 個月前（前月同一天）開始受理；網路預約要在預約日起 3 天內、且出發前一天 24 點前付款，否則自動取消",
+     "reserve_src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "notes": "濃飛巴士、名鐵巴士、JR 東海巴士共同運行。名古屋（名鐵巴士中心、JR 名古屋站）～高山濃飛巴士中心大人單程 3,600 日圓、網路價 3,300 日圓。車上不賣來回票。客滿時可改搭岐阜～高山線。"
+    }
+   ],
+   "routes": [
+    {
+     "from": "nagoya",
+     "to": "takayama",
+     "opt": "hida",
+     "from_station": "名古屋站",
+     "from_station_ja": "名古屋駅",
+     "from_station_en": "Nagoya",
+     "dest_station": "高山站",
+     "dest_station_ja": "高山駅",
+     "dest_station_en": "Takayama",
+     "fare": null,
+     "fare_ic": null,
+     "fare_note": "特急券（普通車指定席，通常期）2,730 日圓，乘車券另計",
+     "mins": "135～162",
+     "mins_kind": "時刻表計算",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://timetable.jr-odekake.net/line-timetable/2363?date=20261210",
+     "fare_src": "https://railway.jr-central.co.jp/ticketless/"
+    },
+    {
+     "from": "meitetsu_bc",
+     "to": "takayama_bc",
+     "opt": "bus_takayama",
+     "from_station": "名鐵巴士中心",
+     "from_station_ja": "名鉄バスセンター",
+     "from_station_en": "Meitetsu Bus Center",
+     "dest_station": "高山濃飛巴士中心",
+     "dest_station_ja": "高山濃飛バスセンター",
+     "dest_station_en": "Takayama Nohi Bus Center",
+     "fare": 3600,
+     "fare_ic": null,
+     "fare_note": "大人單程；網路價 3,300 日圓",
+     "mins": "170",
+     "mins_kind": "官方時刻表（每班相同）",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "fare_src": "https://www.nouhibus.co.jp/highwaybus/nagoya/"
+    },
+    {
+     "from": "nagoya_bus",
+     "to": "takayama_bc",
+     "opt": "bus_takayama",
+     "from_station": "JR 名古屋站（巴士站）",
+     "from_station_ja": "JR名古屋駅",
+     "from_station_en": "JR Nagoya Station",
+     "dest_station": "高山濃飛巴士中心",
+     "dest_station_ja": "高山濃飛バスセンター",
+     "dest_station_en": "Takayama Nohi Bus Center",
+     "fare": 3600,
+     "fare_ic": null,
+     "fare_note": "大人單程；網路價 3,300 日圓",
+     "mins": "155",
+     "mins_kind": "官方時刻表（每班相同）",
+     "transfers": 0,
+     "transfer_note": "不用換車",
+     "src": "https://www.nouhibus.co.jp/highwaybus/nagoya/",
+     "fare_src": "https://www.nouhibus.co.jp/highwaybus/nagoya/"
+    }
+   ],
+   "first_last": [
+    {
+     "opt": "hida",
+     "from_station": "名古屋",
+     "to_station": "高山",
+     "day": "每天",
+     "first": "07:43",
+     "last": "20:17",
+     "last_note": "首班ひだ 1 號（高山 10:16 到），末班ひだ 19 號（高山 22:49 到）",
+     "src": "https://timetable.jr-odekake.net/line-timetable/2363?date=20261210"
+    },
+    {
+     "opt": "hida",
+     "from_station": "高山",
+     "to_station": "名古屋",
+     "day": "每天",
+     "first": "06:45",
+     "last": "18:48",
+     "last_note": "首班ひだ 2 號（名古屋 9:12 到），末班ひだ 20 號（名古屋 21:03 到）",
+     "src": "https://timetable.jr-odekake.net/line-timetable/2364?date=20261210"
+    },
+    {
+     "opt": "bus_takayama",
+     "from_station": "名鐵巴士中心",
+     "to_station": "高山濃飛巴士中心",
+     "day": "每天",
+     "first": "07:00",
+     "last": "20:30",
+     "last_note": "末班 23:20 到高山；JR 名古屋站巴士站比名鐵巴士中心晚 15 分鐘發車",
+     "src": "https://www.nouhibus.co.jp/highwaybus/nagoya/"
+    },
+    {
+     "opt": "bus_takayama",
+     "from_station": "高山濃飛巴士中心",
+     "to_station": "名鐵巴士中心",
+     "day": "每天",
+     "first": "06:30",
+     "last": "19:00",
+     "last_note": "末班 21:35 到 JR 名古屋站、21:45 到名鐵巴士中心",
+     "src": "https://www.nouhibus.co.jp/highwaybus/nagoya/"
+    }
+   ],
+   "discounts": [
+    {
+     "opt": "hida",
+     "name": "高山・北陸エリア周遊きっぷ",
+     "en": "Takayama-Hokuriku Area Tourist Pass",
+     "price": 19800,
+     "price_text": "大人 19,800 日圓、兒童 9,900 日圓",
+     "who": "只限持日本以外國家核發護照、且護照上有「短期滯在」入境章或貼紙的外國旅客（開票時出示）",
+     "valid": "連續 5 天",
+     "where": "官方網站線上訂購後到指定地點取票；或在指定旅行社買兌換券（MCO）。線上劃位用 JR-WEST ONLINE TRAIN RESERVATION，乘車日 1 個月前上午 10 點起",
+     "src": "https://touristpass.jp/en/takayama_hokuriku/",
+     "note": "名古屋～富山（經東海道線、高山線）的 JR 特急、普通列車自由席可隨意搭乘，JR 特急與北陸新幹線指定席免費劃位最多 6 次；也含北陸新幹線富山～敦賀自由席、大阪周邊 JR 區間與濃飛巴士白川鄉等路線。2026/12/25～2027/1/5 ひだ全車對號座，上車前要先拿免費的指定席券（算在 6 次內）。"
+    },
+    {
+     "opt": "hida",
+     "name": "JAPAN RAIL PASS（全國版）",
+     "en": "JAPAN RAIL PASS",
+     "price": 50000,
+     "price_text": "普通車 7 天 50,000 日圓、14 天 80,000 日圓、21 天 100,000 日圓（官方網站價格；兒童半價）；綠色車廂 7 天 70,000 日圓",
+     "who": "以「短期滯在」身分入境觀光的外國旅客（護照上要有「短期滯在」入境章或貼紙）；另有符合條件的旅居海外日本人",
+     "valid": "連續 7、14 或 21 天",
+     "where": "JAPAN RAIL PASS 官方網站，或海外指定旅行社（兌換券價格較高）",
+     "src": "https://japanrailpass.net/en/purchase/price/",
+     "note": "JR 線的特急都能搭，ひだ也包含在內，可以免費劃位。"
+    }
+   ],
+   "unverified": [
+    "名古屋～高山的 JR 乘車券運賃（ひだ只列特急券價格）。",
+    "ひだ自由席特急券的價格還沒確認。",
+    "ひだ的乘車券部分能不能刷 TOICA 等交通 IC 卡搭到高山，還沒確認。",
+    "高速巴士高山～名古屋線能不能刷 IC 卡，還沒確認。",
+    "JR 東海冬季加開的臨時ひだ班次。"
+   ],
+   "conflicts": [],
+   "upcoming": [
+    {
+     "what": "特急ひだ全車對號座到 2027/1/5（不賣自由席特急券；指定席客滿時發售數量有限的立席特急券，價格同自由席特急券，えきねっと、e5489 買不到）",
+     "date": "2026-12-25",
+     "src": "https://railway.jr-central.co.jp/zairai/",
+     "kind": "from"
+    }
+   ]
   }
  ]
 }
