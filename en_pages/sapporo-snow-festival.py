@@ -137,7 +137,8 @@ if 'SNF' in globals():
               'Opening and light-up hours for each site, how to get there, what to wear on icy streets, and when the sculptures come down.',
               '/sapporo/snow-festival/',
               '<script type="application/ld+json">' + _esf_ld + '</script>'
-              '<script type="application/ld+json">' + _esf_ev + '</script>')
+              '<script type="application/ld+json">' + _ev_more(_esf_ev, EN_PAGES['/sapporo/snow-festival/'],
+                  f'The Sapporo Snow Festival {SNF["year"]} runs {_esf_span} at three free sites: Odori, Susukino and Tsudome.') + '</script>')
       + en_topnav('/sapporo/snow-festival/')
       + f'<h1>Sapporo Snow Festival {SNF["year"]}: {_esf_md(_snf_a, False)} to {_esf_md(_snf_b, False)}</h1>'
       + f'<p class="lede">The Sapporo Snow Festival (さっぽろ雪まつり) in {SNF["year"]} is the {_esf_ord}, running {_esf_n} days from {_esf_span}. '

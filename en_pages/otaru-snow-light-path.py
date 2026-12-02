@@ -275,7 +275,7 @@ if os.path.exists('otaru.json') and os.path.exists('en_pages/data/otaru-en.json'
     _eot_page = (en_head('Otaru Snow Light Path 2027: Dates, Hours, Venues, Volunteering and How to Get There from Sapporo',
                          _eot_desc, _eot_zu,
                          '<script type="application/ld+json">' + _eot_ld + '</script>'
-                         + ('<script type="application/ld+json">' + _eot_ev + '</script>' if _eot_ev else ''))
+                         + ('<script type="application/ld+json">' + _ev_more(_eot_ev, EN_PAGES[_eot_zu], _eot_desc) + '</script>' if _eot_ev else ''))
                  + en_topnav(_eot_zu) + _eot_css + '<article class="art">' + _eot_body + '</article>' + en_foot())
     _eot_left = sorted(set(_eot_cjk.findall(re.sub(r'<script.*?</script>|<head>.*?</head>', '', _eot_body, flags=re.S))))
     if _eot_left:

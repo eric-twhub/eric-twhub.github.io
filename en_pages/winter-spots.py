@@ -300,14 +300,14 @@ def _ews_page(D, E, T, cfg):
                                     for q, a in faq]}, ensure_ascii=False)
 
     def _ev(S, name, loc, reg, place):
-        return json.dumps({"@context": "https://schema.org", "@type": "Event", "name": name,
+        return _ev_more(json.dumps({"@context": "https://schema.org", "@type": "Event", "name": name,
                            "startDate": S['season']['start'], "endDate": S['season']['end'],
                            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                            "eventStatus": "https://schema.org/EventScheduled",
                            "location": {"@type": "Place", "name": place,
                                         "address": {"@type": "PostalAddress", "addressLocality": loc,
                                                     "addressRegion": reg, "addressCountry": "JP"}}},
-                          ensure_ascii=False)
+                          ensure_ascii=False), en_url, cfg['desc'](D), S.get('fees'))
     evs = []
     if multi:
         for S, e in zip(sites, cfg.get('events') or []):

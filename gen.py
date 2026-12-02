@@ -1861,6 +1861,25 @@ def _og_img(path):
     s = _og_slug(path)
     return f'{SITE}{BASE}/og/{s if s in OG_SLUGS else "default"}.png'
 
+def _ev_more(ev, path, desc, fees=None):
+    """活動結構化資料補 description、image、offers（GSC 2026-12-02 來信列為建議欄位）。
+
+    offers 只用資料裡查到的費用（fees 每筆的 price 與官方出處 src）；免費活動（isAccessibleForFree）標 0 円。
+    organizer、performer 沒有查證過的資料，不填。ev 是 json 字串，空字串原樣回傳。
+    """
+    if not ev:
+        return ev
+    d = json.loads(ev)
+    d['description'] = re.sub('<[^>]+>', '', desc)
+    d['image'] = [_og_img(path)]
+    offs = [{"@type": "Offer", "price": f['price'], "priceCurrency": "JPY", "url": f['src']}
+            for f in (fees or []) if isinstance(f.get('price'), (int, float)) and f.get('src')]
+    if not offs and d.get('isAccessibleForFree'):
+        offs = [{"@type": "Offer", "price": 0, "priceCurrency": "JPY", "url": d.get('url') or f'{SITE}{BASE}{path}'}]
+    if offs:
+        d['offers'] = offs
+    return json.dumps(d, ensure_ascii=False)
+
 _XNY_REG = None
 def _xny_regions():
     global _XNY_REG
@@ -32773,7 +32792,7 @@ def _ws_page(D, cfg):
     for S, e in zip(sites, evs):
         if not (e and S['season'].get('start') and S['season'].get('end')):
             continue
-        ev += '<script type="application/ld+json">' + json.dumps(
+        ev += '<script type="application/ld+json">' + _ev_more(json.dumps(
             {"@context": "https://schema.org", "@type": "Event", "name": e[0],
              "startDate": S['season']['start'], "endDate": S['season']['end'],
              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -32781,7 +32800,7 @@ def _ws_page(D, cfg):
              "location": {"@type": "Place", "name": S['name_ja'],
                           "address": {"@type": "PostalAddress", "addressLocality": e[1],
                                       "addressRegion": e[2], "addressCountry": "JP"}}},
-            ensure_ascii=False) + '</script>'
+            ensure_ascii=False), cfg['url'], cfg['desc'](D), S.get('fees')) + '</script>'
     extra = cfg['extra'](D) if cfg.get('extra') else None
     if multi:
         toc = ([extra[0]] if extra else []) + [(f's{i}', cfg['site_short'][i]) for i in range(len(sites))]
@@ -35390,7 +35409,7 @@ if os.path.exists('otaru.json'):
     write(_ot_url.strip('/') + '/index.html',
           head('小樽雪燈之路 2027：日期、點燈時間、會場、志工報名與交通', _ot_desc, _ot_url.strip('/') + '/',
                '<script type="application/ld+json">' + _ot_ld + '</script>'
-               + ('<script type="application/ld+json">' + _ot_ev + '</script>' if _ot_ev else ''))
+               + ('<script type="application/ld+json">' + _ev_more(_ot_ev, _ot_url, _ot_desc) + '</script>' if _ot_ev else ''))
           + topnav() + crumbs([('首頁', '/'), ('札幌', '/sapporo/'), ('小樽雪燈之路 2027', None)])
           + _ot_css + '<article class="art">' + _ot_body + '</article>' + foot())
     pages.append((_ot_url, 0.7))
@@ -41858,13 +41877,14 @@ if os.path.exists('snowfes.json'):
     _snf_fl = html.escape(plink('flight', o='tpe', d='cts', dep=SNF['start'], ret=SNF['end'],
                                 tt='rt', sub='snowfes'))
 
+    _snf_desc = (f'札幌雪祭 {SNF["year"]} 年 {_snf_span}，大通、薄野、Tsudome 三個會場免費。'
+                 '整理各會場開放與點燈時間、怎麼去、和台灣春節連假重疊的日子，以及雪祭那週與之後出發的機票價差。')
     write('sapporo/snow-festival/index.html',
       head(f'札幌雪祭 {SNF["year"]}：{_snf_md(_snf_a, False)}～{_snf_md(_snf_b, False)} 三個會場時間、撞上春節的機票價差、怎麼去',
-           f'札幌雪祭 {SNF["year"]} 年 {_snf_span}，大通、薄野、Tsudome 三個會場免費。'
-           '整理各會場開放與點燈時間、怎麼去、和台灣春節連假重疊的日子，以及雪祭那週與之後出發的機票價差。',
+           _snf_desc,
            'sapporo/snow-festival/',
            '<script type="application/ld+json">' + snf_ld + '</script>'
-           '<script type="application/ld+json">' + snf_ev + '</script>')
+           '<script type="application/ld+json">' + _ev_more(snf_ev, '/sapporo/snow-festival/', _snf_desc) + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('札幌', '/sapporo/'), (f'札幌雪祭 {SNF["year"]}', None)])
       + f'<h1>札幌雪祭 {SNF["year"]}：{_snf_md(_snf_a, False)}～{_snf_md(_snf_b, False)}，剛好撞上春節連假</h1>'
       + f'<p class="lede">札幌雪祭（さっぽろ雪まつり）{SNF["year"]} 年是第 {SNF["edition"]} 屆，{_snf_span}共 {len(_snf_days)} 天，'
