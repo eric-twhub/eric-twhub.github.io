@@ -1,0 +1,97 @@
+{
+  "_說明": "sounkyo-icefall.json 的英文對照（/en/japan-sounkyo-ice-fall-festival/，en_pages/winter-spots.py 用）。對應方式同 tomamu-icevillage-en.json；交通「開車」用 label 當標題。_of 是翻譯當時 sounkyo-icefall.json（不含 _ 開頭與 checked）的雜湊。",
+  "_of": "30a4876c",
+  "season": "The 52nd Sounkyo Onsen Ice Fall Festival runs from Saturday, January 23 to Sunday, March 7, 2027, at a special venue in Sounkyo Onsen, Kamikawa Town.",
+  "hours": {
+    "平日": {
+      "period": "Weekdays"
+    },
+    "週六、週日、國定假日": {
+      "period": "Saturdays, Sundays and public holidays"
+    }
+  },
+  "closed_days": "Open every day during the festival; the official site doesn't list any closing days.",
+  "fees": {
+    "協力金（每人）": {
+      "who": "Entry contribution (kyoryokukin), per person",
+      "price_text": "¥1,000",
+      "note": "The official site doesn't say whether children pay the same or how it's collected; the 2027 ticket page isn't open yet."
+    }
+  },
+  "reservation": "Entry works on a contribution basis and the official site doesn't ask you to book; its ticket page currently says \"Coming soon\".",
+  "highlights": {
+    "氷瀑まつり会場": {
+      "name": "Ice Fall Festival grounds (lit up)",
+      "what": "A venue built from ice pillars, ice walls and ice huts, lit in colour at night; the theme on the 2027 poster is \"a moving fantasy world where ice and light intertwine\", and the poster also shows fireworks.",
+      "hours": "Weekdays 17:00–21:30, weekends and holidays 11:00–21:30",
+      "price": "Entry contribution ¥1,000"
+    }
+  },
+  "access": {
+    "旭川站": {
+      "from": "Asahikawa Station",
+      "steps": "From stop 8 at the Ekimae Bus Touch bus area in front of Asahikawa Station, take the Dohoku Bus Sounkyo-Kamikawa line straight to Sounkyo, then walk about 5 minutes to the venue. Buses leave Asahikawa for Sounkyo 7 times a day: 6:55, 9:55, 10:55, 13:25, 14:25, 16:35 and 18:25.",
+      "fare_note": "Asahikawa to Sounkyo ¥2,140 (one way, adults; children ¥1,070). Dohoku Bus's official online ticket costs the same and can be bought on your phone.",
+      "mins": "About 2 hours (the 6:55 arrives at 8:54)",
+      "last_back": "The last direct bus to Asahikawa leaves Sounkyo at 17:00 (arriving in front of Asahikawa Station at 18:55). After a weekday evening visit: take the 18:55 bus from Sounkyo to Kamikawa (arriving at the Kamikawa Mori no Terrace bus stop at 19:25), then change to the 20:24 JR train from Kamikawa (arriving in Asahikawa at 21:22) or the 21:04 Taisetsu from Kamikawa (arriving in Asahikawa at 21:44)."
+    },
+    "上川站": {
+      "from": "Kamikawa Station",
+      "steps": "From the Dohoku Bus stop \"Kamikawa Mori no Terrace\" in front of JR Kamikawa Station, take a bus bound for Sounkyo, get off at Sounkyo Onsen and walk about 5 minutes to the venue. Buses leave Kamikawa for Sounkyo 10 times a day: 8:24, 9:30, 10:50, 11:24, 12:24, 14:00, 14:54, 15:54, 18:04 and 19:54 (the 9:30, 10:50 and 14:00 start at Kamikawa; the others come from Asahikawa).",
+      "fare_note": "Kamikawa to Sounkyo ¥890 (one way, adults; children ¥450).",
+      "mins": "About 30 minutes",
+      "last_back": "18:55 from Sounkyo (arriving at the Kamikawa Mori no Terrace bus stop at 19:25)."
+    },
+    "札幌": {
+      "from": "Sapporo",
+      "steps": "Take the JR Lilac or Kamui limited express from Sapporo Station to Asahikawa (about 1 hr 25 min), then the Dohoku Bus from in front of Asahikawa Station to Sounkyo (about 2 hours). You can also change at Asahikawa to JR for Kamikawa Station and take the bus from there, about 30 minutes. JR Hokkaido limited expresses are all reserved seats.",
+      "fare_note": "JR fare Sapporo to Asahikawa ¥3,080 + limited express reserved seat ¥2,360 + Dohoku Bus Asahikawa to Sounkyo ¥2,140 = ¥7,580 (one way, adults).",
+      "mins": "From about 3 hr 30 min (not counting waits between connections)",
+      "last_back": "Same-day return to Sapporo: the 18:55 bus from Sounkyo to Kamikawa (arriving 19:25), then the 21:04 Taisetsu from Kamikawa to Asahikawa (arriving 21:44), then the 22:00 Lilac 46 limited express from Asahikawa, reaching Sapporo at 23:25. On this route back, JR from Kamikawa to Sapporo is ¥4,400 + limited express reserved seat ¥2,360, plus the ¥890 bus, ¥7,650 in total. Times are for February 10, 2027."
+    },
+    "開車": {
+      "from": "car",
+      "label": "By car",
+      "steps": "Leave the Asahikawa-Mombetsu Expressway at the Kamikawa-Sounkyo interchange and follow Route 39 for about 25 km, about 30 minutes; the venue has a free car park.",
+      "mins": "About 30 minutes from the interchange"
+    }
+  },
+  "passes": {
+    "北海道鐵路周遊券": {
+      "name": "Hokkaido Rail Pass",
+      "who": "Foreign visitors holding a non-Japanese passport; you must show your valid original passport when you exchange or buy it (residence cards and passport copies aren't accepted).",
+      "price_text": "5 consecutive days: ¥22,000 bought in advance, ¥23,000 bought at a station; 7 consecutive days ¥28,000 / ¥29,000; 10 consecutive days ¥37,000 / ¥38,000 (children 6 to 11 half price)",
+      "where": "An exchange order from a travel agency outside Japan, JR-EAST Train Reservation, or designated stations in Hokkaido",
+      "covers": "All JR Hokkaido lines (except the Hokkaido Shinkansen), including Sapporo to Asahikawa and Kamikawa; the Dohoku Bus to Sounkyo isn't covered, so you pay that fare separately."
+    },
+    "札幌－富良野區域鐵路周遊券": {
+      "name": "Sapporo-Furano Area Pass",
+      "price_text": "¥11,000 bought in advance, ¥12,000 bought at a station (children 6 to 11 ¥5,500 / ¥6,000), 4 consecutive days",
+      "who": "Foreign visitors holding a non-Japanese passport; you must show your valid original passport when you exchange or buy it.",
+      "covers": "JR between New Chitose Airport, Sapporo, Otaru, Furano, Biei and Asahikawa, including the limited express from Sapporo to Asahikawa; it doesn't cover buses, so the Dohoku Bus is extra.",
+      "where": "An exchange order from a travel agency outside Japan, JR-EAST Train Reservation, or designated stations in Hokkaido"
+    }
+  },
+  "rules": {},
+  "winter_tips": {
+    "會場非常冷，要穿保暖衣物和有止滑的鞋子；會場休息處有賣手套和止滑鞋套。": "It's very cold at the venue; wear warm clothes and shoes with good grip. The rest area at the venue sells gloves and anti-slip shoe covers.",
+    "平日 17:00 才開場，直達旭川的末班巴士 17:00 就從層雲峽發車；平日晚上看完只能搭 18:55 往上川的巴士再轉 JR，或住在層雲峽溫泉。": "On weekdays the venue only opens at 17:00, and the last direct bus to Asahikawa leaves Sounkyo at 17:00; after a weekday evening visit, your only options are the 18:55 bus to Kamikawa and then JR, or staying at Sounkyo Onsen."
+  },
+  "unverified": {
+    "2027 年的會場地圖、冰雕與看點、煙火日期官方還沒公布（地圖頁、冬季活動頁、購票頁都寫 Coming soon）。": "The 2027 venue map, ice sculptures, highlights and fireworks dates haven't been announced yet (the map, winter events and ticket pages all say Coming soon).",
+    "協力金 1,000 日圓是否兒童同價、小孩幾歲免費，官方沒寫。": "The official site doesn't say whether the ¥1,000 contribution is the same for children, or up to what age children get in free.",
+    "道北巴士時刻表是 2026/7/1 改點版，官方沒寫冬季是否變動；搭車前再確認。": "The Dohoku Bus timetable is the version revised on July 1, 2026; the operator doesn't say whether it changes in winter, so check before you ride.",
+    "會場有沒有現場規定（例如禁止空拍機、腳架），官方沒寫。": "The official site doesn't say whether there are on-site rules (for example on drones or tripods)."
+  },
+  "conflicts": {
+    "會場電話受理期間": {
+      "what": "Dates of the venue phone line",
+      "text": "The top of the home page says the festival venue phone line runs Jan 24 to Mar 8, while the footer says Jan 23 to Mar 7; Jan 24 to Mar 8 were the dates of last year's (2026) festival. This page follows Jan 23 to Mar 7 from the 2027 poster and the home page."
+    }
+  },
+  "upcoming": {
+    "第 52 屆冰瀑祭開幕": "The 52nd Ice Fall Festival opens",
+    "第 52 屆冰瀑祭最後一天": "Last day of the 52nd Ice Fall Festival"
+  },
+  "bits": {}
+}

@@ -32924,6 +32924,7 @@ def _sh_faq(D):
     wd, we = _ws_fee(D, '平日'), _ws_fee(D, '週六日')
     if wd and we:
         q.append(('入場費多少？', f'國中生以上平日 {wd["price"]:,} 円、週六日與國定假日 {we["price"]:,} 円，小學生以下免費。'
+                  '主辦單位還沒公布 2027 年票價，週末假日的價錢是北海道中央巴士頁面寫的。'
                   + (_ws_t(we['note']) if we.get('note') else '')))
     ev = _ws_get(D, 'access', '札幌（北海道中央巴士定期觀光巴士，傍晚')
     if ev:
@@ -32963,7 +32964,7 @@ def _th_picks(D):
     out.append('<b>弘前</b>：' + ('免費入園，' if H['fees'] and H['fees'][0].get('price') == 0 else '')
                + (f'雪燈籠與雪像約 {nl} 座、蓮池旁迷你雪屋約 {nk} 座，' if nl and nk else '')
                + (f'點燈 {lt} 起' if lt else '') + ('；弘前城天守冬天休館' if '天守' in hn and '休館' in hn else '') + '。')
-    ny = _ws_rx(r'市內約 (\d+) 座雪屋', next((h['what'] for h in Y['highlights'] if h['name'].startswith('雪屋（')), ''))
+    ny = _ws_rx(r'市內約有? ?(\d+) 座雪屋', next((h['what'] for h in Y['highlights'] if h['name'].startswith('雪屋（')), ''))
     yh = Y['hours'][0]
     out.append(f'<b>橫手</b>：只有兩個晚上，{_ws_hm(yh["open"])}～{_ws_hm(yh["close"])}'
                + (f'，市內約 {ny} 座雪屋' if ny else '') + '，孩子會請你進雪屋喝甜酒；參觀要不要錢官方沒寫。')
@@ -32972,7 +32973,8 @@ def _th_picks(D):
         out.append(f'<b>從東京</b>：新幹線轉 JR 到弘前 {th["fare"]:,} 円、到橫手 {ty["fare"]:,} 円（えきねっと標示的 1 月參考價格，2 月可能不同）。')
     jp = next((p for p in H['passes'] if p.get('price')), None)
     if jp:
-        out.append(f'<b>{html.escape(jp["name"])}</b>連續 5 天 {jp["price"]:,} 円，東北新幹線、秋田新幹線都能坐；{_ws_t(_ws_who(jp.get("who")))}。')
+        nd = _ws_rx(r'連續 (\d+) 天：大人', jp.get('price_text'))
+        out.append(f'<b>{html.escape(jp["name"])}</b>' + (f'連續 {nd} 天 ' if nd else '') + f'{jp["price"]:,} 円，東北新幹線、秋田新幹線都能坐；{_ws_t(_ws_who(jp.get("who")))}。')
     return out
 
 
@@ -33063,7 +33065,7 @@ _WS_PAGES = [
         'title': '層雲峽溫泉冰瀑祭 2027：日期、開放時間、協力金、從旭川和札幌怎麼去、平日晚上怎麼回',
         'h1': '層雲峽溫泉冰瀑祭 2027：幾號開、幾點開、平日晚上看完怎麼回旭川',
         'by': '資料來自層雲峽觀光協會、道北巴士與 JR 北海道',
-        'past': '第 52 屆冰瀑祭已經結束，下面是這一季的資料；下一屆公布後會更新。',
+        'past': '這一屆冰瀑祭已經結束，下面是這一屆的資料；下一屆公布後會更新。',
         'lede': '大雪山腳下的層雲峽溫泉每年冬天用冰柱、冰牆蓋出一座冰之會場，晚上打上彩色燈光。'
                 '會場在溫泉街旁邊，平日傍晚才開，回旭川的直達巴士收班很早，要先算好回程或住一晚。',
         'see_h': '會場有什麼',
