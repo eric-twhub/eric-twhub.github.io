@@ -32661,7 +32661,7 @@ if os.path.exists('newyear.json'):
 
     def _nyh_pend(x):
         note = x.get('note') or ('還沒公布' + (f'；去年 {_nyh_md(x["last_year_announced"], False)} 公布' if x.get('last_year_announced') else ''))
-        lk = x.get('src') or x.get('last_year_src')
+        lk = (x.get('src') or x.get('last_year_src') or '').split(' ; ')[0]  # 有的欄位放兩個網址，用「 ; 」隔開
         return (f'<li data-c="{x["city"]}"><b>{html.escape(x["name"])}</b>（{_nyh_cn.get(x["city"], "")}）：{html.escape(note)}'
                 + (f' <a href="{html.escape(lk)}" target="_blank" rel="nofollow noopener">官網</a>' if lk else '') + '</li>')
 
