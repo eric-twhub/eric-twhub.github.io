@@ -1269,7 +1269,7 @@
  },
  "pages": {
   "/hokkaido/observation-decks/": {
-   "_of": "d7a57c1c",
+   "_of": "78dab7d0",
    "title": "Hokkaido Observation Decks: Hours and Prices for {n} Decks in Sapporo, Hakodate, Otaru, Lake Toya and Abashiri (Pick a Date)",
    "desc": "{n} observation decks in Hokkaido: opening hours, adult prices, winter suspension days and the nearest station for Sapporo TV Tower, JR Tower T38, Mt. Moiwa, nORIA, Goryokaku Tower, Mt. Hakodate, Mt. Tengu in Otaru and the Asahidake and Kurodake ropeways, plus viewpoints with no ticket such as Tomakomai City Hall, Mt. Tento and the Silo Observatory at Lake Toya. Pick any date in the next 90 days to see that day's hours.",
    "h1": "Hokkaido observation decks: opening hours and prices for all {n}",
@@ -1323,8 +1323,8 @@
    "picks": [
     "<b>In Sapporo</b>: at night, Sapporo TV Tower, JR Tower T38 and Mt. Moiwa are open until 22:00; the nORIA Ferris wheel runs until 1:00 on Fridays, Saturdays and the night before a holiday.",
     "<b>In Hakodate</b>: the road up Mt. Hakodate is closed for winter from Nov 9, 2026 to Apr 12, 2027, so cars can't go up; Goryokaku Tower is open 9:00–18:00.",
-    "<b>In Otaru</b>: the Mt. Tengu ropeway was closed for autumn maintenance until Nov 27, and from Nov 28 it runs until 20:00.",
-    "<b>Daisetsuzan</b>: the Asahidake Ropeway is closed for maintenance until Dec 10, and the Kurodake Ropeway was until Nov 30; neither has published its operating calendar from January 2027 yet.",
+    "<b>In Otaru</b>: the Mt. Tengu ropeway runs until 20:00 in winter.",
+    "<b>Daisetsuzan</b>: the Asahidake Ropeway is closed for maintenance until Dec 10, and the Kurodake Ropeway runs 8:00–16:00; neither has published its operating calendar from January 2027 yet.",
     {
      "text": "<b>On a budget</b>: the official sites say these are free: {names_free}. The roof of the Mt. Hakodate summit observatory is also free, but the ropeway needs a ticket."
     },
@@ -1349,11 +1349,11 @@
     ],
     [
      "Is the Mt. Tengu ropeway in Otaru running now?",
-     "It was closed for autumn maintenance from Nov 4 to Nov 27, 2026, and from Nov 28 runs on winter hours, 9:00–20:00 (last ride up 19:48), ¥2,000 return for adults. It closes early on Dec 31 and Jan 1 to Jan 3."
+     "It runs on winter hours, 9:00–20:00 (last ride up 19:48), ¥2,000 return for adults. It closes early on Dec 31 and Jan 1 to Jan 3."
     ],
     [
      "Do the Asahidake and Kurodake ropeways run in winter?",
-     "The Asahidake Ropeway is closed for maintenance from Nov 16 to Dec 10, 2026, and from Dec 11 the first car leaves at 9:00 and the last car down is at 15:40. The Kurodake Ropeway was closed for maintenance from Nov 9 to Nov 30, and from Dec 1 runs 8:00–16:00. Neither has published its operating calendar from January 2027 yet."
+     "The Asahidake Ropeway is closed for maintenance from Nov 16 to Dec 10, 2026, and from Dec 11 the first car leaves at 9:00 and the last car down is at 15:40. The Kurodake Ropeway runs 8:00–16:00 (the 12:20 car doesn't run). Neither has published its operating calendar from January 2027 yet."
     ],
     [
      "Is the Sapporo Dome observation deck open every day?",

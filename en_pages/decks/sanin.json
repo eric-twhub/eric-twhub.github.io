@@ -301,7 +301,7 @@
  },
  "pages": {
   "/sanin/observation-decks/": {
-   "_of": "f2b0cc6d",
+   "_of": "8cb67fed",
    "title": "San'in Observation Decks: Hours and Prices for {n} Viewpoints in Tottori, Yonago, Matsue and Izumo (Pick a Date)",
    "desc": "Observation decks in Tottori, Yonago, Sakaiminato, Matsue and Izumo: opening hours, adult prices and closing days for the Sand Museum, Sakyu Center, Yume Minato Tower, Matsue Castle, Hinomisaki Lighthouse and the airport decks. Pick any date in the next 90 days to see that day's hours.",
    "h1": "San'in observation decks: opening hours and prices for all {n}",
@@ -365,7 +365,7 @@
     ]
    ],
    "_zh": {
-    "lede": "鳥取、米子、境港、松江、出雲能上去看景的地方，共 10 處：鳥取 3 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 4 處（夢みなとタワー、米子城跡、米子鬼太郎機場）、松江 1 處（松江城天守）、出雲 2 處（出雲日御碕燈台、出雲緣結機場）。城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收，表上照實寫。",
+    "lede": "鳥取、米子、境港、松江、出雲能上去看景的地方，共 10 處：鳥取 3 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 4 處（夢みなとタワー、夢みなとタワー 4 樓咖啡、米子城跡、米子鬼太郎機場）、松江 1 處（松江城天守）、出雲 2 處（出雲日御碕燈台、出雲緣結機場）。城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收，表上照實寫。",
     "picks": [
      "<b>看鳥取砂丘</b>：砂の美術館館外的展望廣場一次看得到砂丘和日本海，大人 800 円；砂丘センター屋頂的眺望露台也看得到整片砂丘。",
      "<b>從米子機場出發</b>：境港夢みなとタワー地上 43 公尺，大人 300 円，看得到大山與中海；4 樓咖啡不用買展望室門票。",

@@ -1556,7 +1556,7 @@
  },
  "pages": {
   "/kyushu/observation-decks/": {
-   "_of": "a526e139",
+   "_of": "ceca72ac",
    "title": "Kyushu Observation Decks: Hours and Prices for {n} Decks in Fukuoka, Kitakyushu, Nagasaki, Kumamoto, Beppu and Kagoshima",
    "desc": "{n} observation decks in Kyushu: opening hours, adult prices, whether to book and the nearest station for Fukuoka Tower, Mt. Sarakura, Kokura Castle, Kumamoto Castle, Beppu Global Tower and the Unzen Ropeway, plus viewpoints with no ticket such as Mt. Inasa, ACROS Fukuoka, Nagasaki City Hall, SAGA360 and Kumamoto City Hall. Pick a date to see that day's hours.",
    "h1": "Kyushu observation decks: opening hours and prices for all {n}",
@@ -1613,12 +1613,7 @@
     },
     {
      "lead": "The short version: many of Kyushu's <mark>prefectural and city government observation floors</mark> stay open into the evening, and you can see the night view from the 19th floor of Nagasaki City Hall, the 14th floor of Kumamoto City Hall and SAGA360 at the Saga Prefectural Office. The Mt. Sarakura cable car is closed on Tuesdays; ",
-     "dated": [
-      [
-       "2026-11-25",
-       "the Nagasaki Ropeway up Mt. Inasa doesn't run on Nov 24 and Nov 25"
-      ]
-     ],
+     "dated": [],
      "tail": ".",
      "alt": "The short version: many of Kyushu's <mark>prefectural and city government observation floors</mark> stay open into the evening, and you can see the night view from the 19th floor of Nagasaki City Hall, the 14th floor of Kumamoto City Hall and SAGA360 at the Saga Prefectural Office. The Mt. Sarakura cable car is closed on Tuesdays."
     }
@@ -1627,12 +1622,7 @@
     "<b>In Fukuoka</b>: by day, go to the ACROS Step Garden (the observation deck at the very top only opens on weekends) or the free Hakata Port Tower (closed Wednesdays); at night, Fukuoka Tower is open until 22:00, also over New Year.",
     {
      "lead": "<b>In Kitakyushu</b>: avoid Tuesdays for Mt. Sarakura; ",
-     "dated": [
-      [
-       "2026-11-29",
-       "Kokura Castle stays open into the evening at the end of November for the Christmas market"
-      ]
-     ],
+     "dated": [],
      "tail": ".",
      "alt": "<b>In Kitakyushu</b>: avoid Tuesdays for Mt. Sarakura."
     },
@@ -1650,7 +1640,7 @@
     ],
     {
      "q": "Does it cost anything to see Nagasaki's night view?",
-     "a": "The Mt. Inasa summit observatory itself is free and its rooftop terrace is open 24 hours, but the Nagasaki Ropeway up costs ¥1,900 return. The observation floor on the 19th floor of Nagasaki City Hall is free and open until 21:30 (closed Dec 29 to Jan 3). The Nagasaki Ropeway doesn't run at all on Nov 24 and Nov 25, 2026; the slope car runs as usual.",
+     "a": "The Mt. Inasa summit observatory itself is free and its rooftop terrace is open 24 hours, but the Nagasaki Ropeway up costs ¥1,900 return. The observation floor on the 19th floor of Nagasaki City Hall is free and open until 21:30 (closed Dec 29 to Jan 3).",
      "until": "2026-11-25",
      "alt": "The Mt. Inasa summit observatory itself is free and its rooftop terrace is open 24 hours, but the Nagasaki Ropeway up costs ¥1,900 return. The observation floor on the 19th floor of Nagasaki City Hall is free and open until 21:30 (closed Dec 29 to Jan 3)."
     },
@@ -1780,7 +1770,7 @@
    }
   },
   "/nagasaki/observation-decks/": {
-   "_of": "392c66ba",
+   "_of": "d83b4696",
    "title": "Nagasaki Observation Decks: Hours, Prices and Closing Days for {n} Decks (Pick a Date)",
    "h1": "Nagasaki observation decks: opening hours and prices for all {n}",
    "region_label": "Kyushu",
@@ -1791,12 +1781,7 @@
    "picks": [
     {
      "lead": "<b>Best for the night view</b>: the Mt. Inasa rooftop terrace is open 24 hours. The Nagasaki Ropeway costs ¥1,900 return and the slope car ¥1,000 return. ",
-     "dated": [
-      [
-       "2026-11-25",
-       "The ropeway doesn't run on Nov 24 and Nov 25, 2026 (the slope car runs as usual)"
-      ]
-     ],
+     "dated": [],
      "tail": ".",
      "alt": "<b>Best for the night view</b>: the Mt. Inasa rooftop terrace is open 24 hours. The Nagasaki Ropeway costs ¥1,900 return and the slope car ¥1,000 return."
     },
@@ -1810,7 +1795,7 @@
     },
     {
      "q": "When doesn't the Mt. Inasa ropeway run?",
-     "a": "It doesn't run at all on Nov 24 and Nov 25, 2026 (the slope car runs as usual). It also stops for maintenance every year in mid-June, and in strong wind.",
+     "a": "It stops for maintenance every year in mid-June, and in strong wind.",
      "until": "2026-11-25",
      "alt": "It stops for maintenance every year in mid-June, and in strong wind."
     },
@@ -1834,7 +1819,7 @@
    "_zh": {
     "lede": "長崎市區看夜景的 4 個地方：稻佐山山頂展望台本身免費，上山的纜車另外買；長崎市役所 19 樓免費開到 21:30；長崎縣廳 8 樓開到 20:50；鍋冠山就在哥拉巴園後面。",
     "picks": [
-     "<b>夜景首選</b>：稻佐山屋頂露台 24 小時開放，長崎纜車來回 1,900 円，斜坡車來回 1,000 円。2026/11/24、11/25 纜車停駛（斜坡車照開）。",
+     "<b>夜景首選</b>：稻佐山屋頂露台 24 小時開放，長崎纜車來回 1,900 円，斜坡車來回 1,000 円。",
      "<b>不想搭纜車</b>：長崎市役所 19 樓（地上 80 公尺，開到 21:30，12/29～1/3 不開），電車「市役所」站下車即到。",
      "<b>逛完哥拉巴園</b>：鍋冠山從第 2 門走約 10 分，官網沒寫開放時間，晚上有步道照明。"
     ],
@@ -1845,7 +1830,7 @@
      ],
      [
       "稻佐山纜車哪天停駛？",
-      "2026/11/24、11/25 全天停駛（斜坡車照開）；每年 6 月中旬檢修停駛，強風也會停。"
+      "每年 6 月中旬檢修停駛，強風也會停。"
      ],
      [
       "長崎縣廳展望室幾點開？",
@@ -1867,7 +1852,7 @@
    }
   },
   "/kitakyushu/observation-decks/": {
-   "_of": "010c3f0c",
+   "_of": "170121fe",
    "title": "Kitakyushu Observation Decks: Hours, Prices and Closing Days for {n} Decks (Pick a Date)",
    "h1": "Kitakyushu observation decks: opening hours and prices for all {n}",
    "region_label": "Kyushu",
@@ -1877,10 +1862,6 @@
    ],
    "picks": [
     "<b>Avoid Tuesdays for Mt. Sarakura</b>: the cable car is closed every Tuesday (open if Tuesday is a holiday), and from Feb 15 to Feb 26, 2027 it is out of service for maintenance; the observatory closes with it.",
-    {
-     "text": "<b>Kokura Castle in the evening</b>: from Nov 20 to Nov 29 it stays open later for the Christmas market, until 21:00 on Fridays and Sundays and 22:00 on Saturdays (check the official notice before a Saturday evening visit).",
-     "until": "2026-11-29"
-    },
     "<b>Mojiko</b>: open until 22:00 every day; from Apr 1, 2026, adults pay ¥600 (Kitakyushu residents ¥400)."
    ],
    "faq": [
@@ -1913,7 +1894,6 @@
     "lede": "北九州的 3 個觀景台：八幡的皿倉山搭纜車再轉斜坡車上山，小倉城天守閣 5 樓看城下町和關門海峽，門司港懷舊展望室在門司港懷舊地區。三個都要買票。",
     "picks": [
      "<b>皿倉山避開週二</b>：纜車每週二休（遇假日照開），2027/2/15～2/26 檢修停駛，展望台也跟著休。",
-     "<b>小倉城晚上</b>：11/20～11/29 配合聖誕市集延長，週五、週日到 21:00，週六到 22:00（週六晚上去之前先看官網公告）。",
      "<b>門司港</b>：每天開到 22:00；2026/4/1 起大人 600 円（北九州市民 400 円）。"
     ],
     "faq": [

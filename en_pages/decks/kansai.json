@@ -493,7 +493,7 @@
    "area": "Mt. Rokko",
    "near": "At the Rokko Garden Terrace stop of the Rokko Sanjo bus",
    "desc": "The observatory at Rokko Garden Terrace. You get up by cable car and then the mountaintop bus. Winter hours (Nov 30, 2026 to Jan 11, 2027): weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 aren't on the official site yet.",
-   "hours": "Mar 20 to Nov 29, 2026: 10:00–21:00; winter hours from Nov 30 not announced yet",
+   "hours": "Winter (Nov 30, 2026 to Jan 11, 2027): weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 not announced yet",
    "last": "30 minutes before closing",
    "price_detail": "Adults (junior high and older) ¥1,000, age 4 to elementary school ¥500; the Rokko Cable Car is extra, ¥800 one way, ¥1,550 return",
    "book": "Buy on site",
@@ -1649,13 +1649,13 @@
    ]
   },
   "/kobe/observation-decks/": {
-   "_of": "9e975b50",
+   "_of": "e56f77fe",
    "_zh": {
     "lede": "神戶看港口和夜景的 12 個地方：市區有神戶港塔、馬賽克大摩天輪、市役所 24 樓、維納斯橋，山上有摩耶山掬星台、六甲枝垂れ、六甲花園露台、六甲山天覽台和布引香草園，另外還有明石海峽大橋的舞子海上步道、神戶機場展望甲板，以及三宮阪急大樓 29 樓要在店裡消費的咖啡餐廳。摩耶山纜車和布引香草園纜車冬天都有停駛檢修的期間，選日期前先看下面的總表。",
     "picks": [
      "<b>晚上去</b>：神戶港塔開到 23:00（最後入場 22:30），一定要先買指定時段的票；馬賽克大摩天輪、市役所 24 樓到 22:00。",
      "<b>不想花錢</b>：維納斯橋全天可以去（神戶觀光局寫入場無料）；市役所 24 樓開到 22:00，官網沒寫「免費」兩個字。",
-     "<b>上山看夜景</b>：摩耶山纜車週二休，2027/1/12～3/19 全線停駛；布引香草園纜車 2027/1/23～2/19 停駛；六甲枝垂れ 11/30 以後的冬季時間官網還沒公布。",
+     "<b>上山看夜景</b>：摩耶山纜車週二休，2027/1/12～3/19 全線停駛；布引香草園纜車 2027/1/23～2/19 停駛；六甲枝垂れ冬季 2027/1/11 前平日 10:00～18:00、週六日與假日 10:00～20:00，1/12 以後官網還沒公布。",
      "<b>年末年始</b>：市役所 24 樓 12/29～1/3 不開。"
     ],
     "faq": [
@@ -1699,7 +1699,7 @@
    "picks": [
     "<b>At night</b>: Kobe Port Tower is open until 23:00 (last entry 22:30), and you must buy a ticket for a set time slot; the Mosaic Ferris wheel and the 24th floor of City Hall are open until 22:00.",
     "<b>On a budget</b>: Venus Bridge is open all day (the Kobe tourism bureau says entry is free); the 24th floor of City Hall is open until 22:00, though its official site doesn't actually say 'free'.",
-    "<b>Night views from the mountains</b>: the Mt. Maya cable car is closed on Tuesdays and the whole line is suspended from Jan 12 to Mar 19, 2027; the Nunobiki Herb Gardens ropeway is suspended from Jan 23 to Feb 19, 2027; Rokko Shidare's winter hours from Nov 30 haven't been announced yet.",
+    "<b>Night views from the mountains</b>: the Mt. Maya cable car is closed on Tuesdays and the whole line is suspended from Jan 12 to Mar 19, 2027; the Nunobiki Herb Gardens ropeway is suspended from Jan 23 to Feb 19, 2027; Rokko Shidare's winter hours until Jan 11, 2027 are weekdays 10:00–18:00, weekends and holidays 10:00–20:00; hours from Jan 12 haven't been announced yet.",
     "<b>New Year</b>: the 24th floor of City Hall is closed Dec 29 to Jan 3."
    ],
    "faq": [
@@ -1734,7 +1734,7 @@
    ]
   },
   "/kyoto/observation-decks/": {
-   "_of": "c2b8077d",
+   "_of": "a3d4ceae",
    "_zh": {
     "lede": "京都市區能上去看景的 9 個地方：京都塔、將軍塚青龍殿、比叡山的 Garden Museum 比叡、嵐山 Monkey Park 要買票，將軍塚旁的東山山頂公園展望台免費，京都車站大樓的大階梯、嵐山公園龜山地區、伏見稻荷的荒神峰官網沒寫收不收；京都塔展望室 3 樓的 Sky Lounge 空-KUU- 消費就能免費搭展望室電梯。再加上京都府其他地方的 6 處：天橋立兩邊的 View Land 和傘松公園、舞鶴的五老 Sky Tower、宇治的大吉山、大山崎的天王山、京田邊的甘南備山。",
     "picks": [
@@ -1838,7 +1838,7 @@
      "q": "Is Garden Museum Hiei on Mt. Hiei open in winter?",
      "a": "In 2026 it's open until Dec 6, then closed for winter from Dec 7 until mid-April. From Nov 24 to Dec 6 adult admission is ¥600 (it was ¥1,200 before that), and it's closed on Wednesdays. The Eizan cable car and ropeway are extra and take cash only.",
      "until": "2026-12-06",
-     "alt": "No. It's closed for winter from Dec 7, 2026 until mid-April."
+     "alt": "In 2026 it's open until Dec 6, then closed for winter from Dec 7 until mid-April, and it's closed on Wednesdays. The Eizan cable car and ropeway are extra and take cash only."
     },
     [
      "Should I go to View Land or Kasamatsu Park at Amanohashidate?",

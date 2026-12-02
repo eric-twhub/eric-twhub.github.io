@@ -762,7 +762,7 @@
  },
  "pages": {
   "/shikoku/observation-decks/": {
-   "_of": "62108741",
+   "_of": "849a465e",
    "title": "Shikoku and Okayama Observation Decks: Hours and Prices for {n} Viewpoints, from Takamatsu to Naruto and Matsuyama (Pick a Date)",
    "desc": "Observation decks in Shikoku and Okayama: opening hours, adult prices and closing days for Symbol Tower, Yashima, Gold Tower, the Seto Ohashi Tower, Kankakei, Uzu-no-Michi, Matsuyama, Kochi and Okayama castles and more. Pick any date in the next 90 days to see that day's hours.",
    "h1": "Shikoku and Okayama observation decks: opening hours and prices for all {n}",
@@ -784,10 +784,6 @@
     },
     {
      "dated": [
-      [
-       "2026-11-29",
-       "Okayama Castle's autumn light-up runs Nov 20 to 29, open until 20:30 (last entry to the keep 20:00)"
-      ],
       [
        "2026-12-10",
        "Gold Tower is closed Dec 10 for equipment maintenance"
@@ -814,11 +810,11 @@
     ],
     [
      "How much is the Kankakei Ropeway?",
-     "A return ticket for adults is ¥2,340 from Dec 1 to 10 and ¥2,160 from Dec 11 to Mar 20. From Dec 21 to Mar 20 it closes at 16:30. If you go up on the last car, you can't do a return trip."
+     "A return ticket for adults is ¥2,340 from Dec 1 to 10 and ¥2,160 from Dec 11 to Mar 20. Hours are 8:30–17:00 from Dec 1 to 20 and 8:30–16:30 from Dec 21 to Mar 20. If you go up on the last car, you can't do a return trip."
     ],
     [
      "When is the Seto Ohashi Tower closed?",
-     "Mondays, or the next day if Monday is a holiday (closed Jan 12); 9:00–17:00, adults ¥800. About 20 min by bus or taxi from JR Sakaide Station."
+     "Mondays, or the next day if Monday is a holiday (for example, closed Jan 12); 9:00–17:00, adults ¥800. About 20 min by bus or taxi from JR Sakaide Station."
     ],
     [
      "How late is Okayama Castle open?",
@@ -849,7 +845,7 @@
      "<b>屋島</b>：やしまーる入館免費，週二休；部分週五、週六與假日前一天開到 21:00，會加開夜間接駁巴士。",
      "<b>看城</b>：松山城天守大人 520 円、高知城 500 円、岡山城 500 円，三座城的天守都看得到整個市區。",
      "<b>看漩渦</b>：鳴門的渦之道走在大鳴門橋橋桁裡，大人 510 円；JR 德島站前搭巴士約 80 分。",
-     "<b>小豆島寒霞溪</b>：纜車往返大人 11 月 2,700 円、12/1～12/10 2,340 円、12/11 起 2,160 円，11 月是紅葉季。",
+     "<b>小豆島寒霞溪</b>：纜車往返大人 12/1～12/10 2,340 円、12/11 起 2,160 円。",
      "<b>這陣子要注意</b>：Gold Tower 12/10 設備維護休館；渦之道 12/14～12/16 臨時休館，松山城 12/16 大掃除休館。"
     ],
     "faq": [
@@ -863,15 +859,15 @@
      ],
      [
       "寒霞溪纜車多少錢？",
-      "往返大人 11/1～11/30 是 2,700 円，12/1～12/10 是 2,340 円，12/11～3/20 是 2,160 円。11/30 前 8:00～17:00，12/21～3/20 到 16:30。最後一班上去就不能搭往返。"
+      "往返大人 12/1～12/10 是 2,340 円，12/11～3/20 是 2,160 円。12/1～12/20 8:30～17:00，12/21～3/20 8:30～16:30。最後一班上去就不能搭往返。"
      ],
      [
       "瀨戶大橋塔哪天休？",
-      "週一休，遇假日改隔天休（11/24、1/12 休），9:00～17:00，大人 800 円。JR 坂出站搭巴士或計程車約 20 分。"
+      "週一休，遇假日改隔天休（例如 1/12 休），9:00～17:00，大人 800 円。JR 坂出站搭巴士或計程車約 20 分。"
      ],
      [
       "岡山城開到幾點？",
-      "平常 9:00～17:30，大人 500 円；11/20～11/29 秋季點燈開到 20:30，天守入場到 20:00。"
+      "平常 9:00～17:30，大人 500 円。"
      ]
     ],
     "related": [
