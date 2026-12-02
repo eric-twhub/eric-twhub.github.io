@@ -14752,7 +14752,7 @@ if INS:
     pages.append(('/japan-travel-insurance/', 0.7))
 
 # ---------- 去日本的新制度 ----------
-# 做成計算機而不是條文整理：住宿稅四個城市四套算法，
+# 做成計算機而不是條文整理：住宿稅四個城市各一套算法，
 # 同一個房價在不同城市差好幾倍，用表格講不清楚，輸入數字才看得出來。
 if os.path.exists('japan-rules.json'):
     JR = json.load(open('japan-rules.json', encoding='utf-8'))
@@ -14762,8 +14762,75 @@ if os.path.exists('japan-rules.json'):
     _qr = JR.get('quarantine') or {}
     _jr_rate = JPY          # 站上其他頁一律用這個匯率，這裡不要另外算一套
 
+    # 狀態與時態一律依建置當天（日本日期）從 json 的日期算，不寫死「尚未實施」：
+    # 有 from 且在未來＝已公告；已過＝已實施；同 key 開頭的下一套制度（tokyo → tokyo2027）
+    # 上路後舊制不列。英文版 en_pages/japan-travel-rules.py 用同一套規則。
+    _jr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+    def _jr_day(x):
+        return datetime.date.fromisoformat(x) if isinstance(x, str) else x
+
+    def _jr_md(x):
+        x = _jr_day(x)
+        return f'{x.year}/{x.month}/{x.day}'
+
+    _JR_NUM = dict(enumerate('零一二三四五六七八九十', 0))
+
+    def _jr_n(n):
+        return _JR_NUM.get(n, str(n))
+
+    def _jr_next(c):
+        return next((x for x in _lt['cities'] if x['key'] != c['key']
+                     and x['key'].startswith(c['key']) and x.get('from')), None)
+
+    def _jr_prev(c):
+        return next((x for x in _lt['cities'] if x['key'] != c['key']
+                     and c['key'].startswith(x['key'])), None)
+
+    _jr_cities = []         # 今天還要列的制度，各自帶 disp（顯示名）與 st（狀態）
+    for _c in _lt['cities']:
+        _nx = _jr_next(_c)
+        if _nx and _jr_today >= _jr_day(_nx['from']):
+            continue
+        _c = dict(_c)
+        if _c.get('from') and _jr_today < _jr_day(_c['from']):
+            _c['disp'] = f'{_c["name"]}（{_jr_md(_c["from"])} 起）'
+            _c['st'] = f'已公告，{_jr_md(_c["from"])} 起實施'
+        elif _c.get('from'):
+            _c['disp'] = _c['name']
+            _c['st'] = f'已實施（{_jr_md(_c["from"])} 起）'
+        elif _nx:
+            _until = _jr_md(_jr_day(_nx['from']) - datetime.timedelta(days=1))
+            _c['disp'] = f'{_c["name"]}（現行，到 {_until}）'
+            _c['st'] = f'現行制度，到 {_until}'
+        else:
+            _c['disp'] = _c['name']
+            _c['st'] = '現行制度'
+        _jr_cities.append(_c)
+    _jr_areas = list(dict.fromkeys(c['name'] for c in _jr_cities))
+    _jr_short = '、'.join(a[:-1] if a[-1] in '都府縣市' else a for a in _jr_areas)
+    _jr_pending = [c for c in _jr_cities if c.get('from') and _jr_today < _jr_day(c['from'])]
+    _jr_pending_txt = '、'.join(
+        f'{c["name"]}{"的新制" if _jr_prev(c) else ""}（{_jr_md(c["from"])} 起）'
+        for c in sorted(_jr_pending, key=lambda c: c['from']))
+    _jr_by = {c['key']: c for c in _lt['cities']}
+    _jr_t27 = _jr_by.get('tokyo2027')
+    _jr_t27_on = bool(_jr_t27) and _jr_today >= _jr_day(_jr_t27['from'])
+    _jr_osa, _jr_kyo = _jr_by.get('osaka'), _jr_by.get('kyoto')
+    _jr_two_tokyo = sum(1 for c in _jr_cities if c['key'].startswith('tokyo')) > 1
+
+    # 出境稅：漲幅的台幣用全站匯率當場算
+    _jr_dt_on = _jr_today >= _jr_day(_dt['from'])
+    _jr_up = int(_dt['new']) - int(_dt['old'])
+    _jr_up_twd = int(round(_jr_up * _jr_rate / 10) * 10)
+
+    def _jr_fill(t):
+        return (t.replace('{up}', f'¥{_jr_up:,}')
+                 .replace('{up_twd}', f'NT${_jr_up_twd:,}')
+                 .replace('{up_twd4}', f'NT${_jr_up_twd * 4:,}'))
+
     _dt_pts = ''.join(
-        f'<div class="pp"><b>{html.escape(p["t"])}</b><p>{html.escape(p["d"])}</p></div>'
+        f'<div class="pp"><b>{html.escape(p["t"])}</b><p>{html.escape(_jr_fill(p["d"]))}</p></div>'
         for p in _dt['points'])
 
     def _jr_city_row(c):
@@ -14775,8 +14842,8 @@ if os.path.exists('japan-rules.json'):
             r = '定額分級'
         ex = ('無門檻，再便宜都收' if not c.get('exempt_below')
               else f'未達 ¥{c["exempt_below"]:,} 免稅')
-        st = c['status'] + (f'（{c["from"]} 起）' if c.get('from') else '')
-        return (f'<tr><td class="nm"><b>{html.escape(c["name"])}</b><br>'
+        st = c['st']
+        return (f'<tr><td class="nm"><b>{html.escape(c["disp"])}</b><br>'
                 f'<small>{html.escape(st)}</small></td>'
                 f'<td class="nm">{html.escape(r)}</td>'
                 f'<td class="nm">{html.escape(ex)}</td>'
@@ -14784,14 +14851,14 @@ if os.path.exists('japan-rules.json'):
 
     _jr_tbl = ('<div class="tw"><table><tr><th>地區</th><th>稅率</th>'
                '<th>免稅門檻</th><th>適用設施</th></tr>'
-               + ''.join(_jr_city_row(c) for c in _lt['cities']) + '</table></div>')
+               + ''.join(_jr_city_row(c) for c in _jr_cities) + '</table></div>')
 
     _jr_notes = ''.join(
-        f'<details class="faq"><summary>{html.escape(c["name"])}</summary><div>'
+        f'<details class="faq"><summary>{html.escape(c["disp"])}</summary><div>'
         f'{html.escape(c["note"])}　'
         f'<a href="{c["src"]}" target="_blank" rel="nofollow noopener">'
         f'{html.escape(c["src_name"])} →</a></div></details>'
-        for c in _lt['cities'])
+        for c in _jr_cities)
 
     _pb_rows = ''.join(
         f'<tr><td class="nm"><b>{r["n"]}. {html.escape(r["t"])}</b>'
@@ -14834,7 +14901,7 @@ if os.path.exists('japan-rules.json'):
                 f'<td class="{cls}"><b>{mark}</b></td>'
                 f'<td><small>{html.escape(note)}</small></td></tr>')
 
-    _qr_items = (('<div class="tw"><table><tr><th>伴手禮</th><th>帶得了嗎</th>'
+    _qr_items = (('<div class="tw"><table><tr><th>伴手禮</th><th>帶進日本</th>'
                   '<th>依據</th></tr>'
                   + ''.join(_qr_item(r) for r in _qr['tw_items']) + '</table></div>')
                  if _qr else '')
@@ -14879,7 +14946,11 @@ if os.path.exists('japan-rules.json'):
  run();
 })();
 """
-    _JRJS = ('<script>var JRC=' + json.dumps(_lt['cities'], ensure_ascii=False)
+    _JRJS = ('<script>var JRC=' + json.dumps(
+                 [{'name': c['disp'], 'mode': c['mode'], 'rate': c.get('rate'), 'cap': c.get('cap'),
+                   'base_floor': c.get('base_floor'), 'base_cap': c.get('base_cap'),
+                   'exempt_below': c.get('exempt_below'), 'tiers': c.get('tiers')}
+                  for c in _jr_cities], ensure_ascii=False)
              + ';var JRATE=' + str(round(_jr_rate, 6)) + ';'
              + _JR_FN + '</script>')
 
@@ -14898,10 +14969,16 @@ if os.path.exists('japan-rules.json'):
       '每人每晚，而且用的是「純住宿費」，不含餐費與消費稅。所以含早餐的方案要先把早餐價格扣掉再看級距。'
       '沖繩另外規定課稅基礎要把千位以下捨去，例如純住宿 8,500 日圓先算成 8,000 再乘 2%。'),
      ('住青年旅館也要繳住宿稅嗎？',
-      '要看地區與時點。東京現行制度只對旅館與飯店課稅，簡易宿所與民泊不課；'
-      '但 2027 年 4 月 1 日起會把簡易宿所與民泊納入，同時免稅門檻提高到未達 13,000 日圓，'
-      '所以一晚幾千日圓的床位實際上仍然免稅。大阪的免稅門檻是未達 5,000 日圓，'
-      '京都則完全沒有門檻，再便宜都要收 200 日圓起。'),
+      '要看地區與時點。'
+      + ((f'東京現行制度只對旅館與飯店課稅，簡易宿所與民泊不課；'
+          f'但 {_jr_md(_jr_t27["from"])} 起會把簡易宿所與民泊納入，同時免稅門檻提高到未達 '
+          f'{_jr_t27["exempt_below"]:,} 日圓，所以一晚幾千日圓的床位實際上仍然免稅。')
+         if _jr_t27 and not _jr_t27_on else
+         (f'東京從 {_jr_md(_jr_t27["from"])} 起把簡易宿所與民泊也納入課稅，但未達 '
+          f'{_jr_t27["exempt_below"]:,} 日圓免稅，所以一晚幾千日圓的床位實際上仍然免稅。')
+         if _jr_t27 else '')
+      + (f'大阪的免稅門檻是未達 {_jr_osa["exempt_below"]:,} 日圓，' if _jr_osa else '')
+      + (f'京都則完全沒有門檻，再便宜都要收 {_jr_kyo["tiers"][0][2]:,} 日圓起。' if _jr_kyo else '')),
      ('行動電源真的不能在飛機上充電嗎？',
       '2026 年 4 月 24 日起不行，而且兩個方向都禁止：不能對行動電源充電，也不能用行動電源對其他裝置充電。'
       '要充手機請用機上的電源。這條在官方文件裡標示為可能依航空法處罰的項目之一。'),
@@ -14942,12 +15019,12 @@ if os.path.exists('japan-rules.json'):
     _RL_CARD = [
      ('01', '四條新制，都會動到你的錢包', '出境稅、住宿稅、電源、檢疫'),
      ('02', '出境稅 ¥1,000 → ¥3,000', '看的是發券日不是出發日'),
-     ('03', '住宿稅怎麼算', '四個地區五套算法'),
+     ('03', '住宿稅怎麼算', f'{_jr_n(len(_jr_areas))}個地區{_jr_n(len(_jr_cities))}套算法'),
      ('04', '住宿稅實算', '同樣房價各地差很多'),
      ('05', '行動電源的七條新規', '哪幾條違反有罰則'),
-     ('06', '肉製品：流傳的數字是錯的', '100 萬是六年前的舊數字'),
+     ('06', '肉製品：流傳的數字是錯的', '100 萬是 2020 年修法前的數字'),
      ('07', '這些帶不帶得了', '肉鬆、肉乾、泡麵肉包'),
-     ('08', '還沒查的三件', '這頁的範圍'),
+     ('08', f'還沒查的 {len(JR["unverified"])} 件', '這頁的範圍'),
     ]
     _rl_cards = (
       '<h2>整理成圖片</h2>'
@@ -14984,14 +15061,18 @@ if os.path.exists('japan-rules.json'):
       + f'<p class="lede">{html.escape(JR["_起因"])}</p>'
       + '<div class="today">'
         f'<div class="tday">官方文件原文，查證於 {JR["checked"]}</div>'
-        '<div class="tans">出境稅<b>已經</b>是 ¥3,000</div>'
-        '<div class="tsub">2026 年 7 月 1 日起實施，不是研議中。'
-        '¥2,000 的漲幅換算約 NT$400 一個人，一家四口一千六，'
+      + ((f'<div class="tans">出境稅<b>已經</b>是 ¥{_dt["new"]:,}</div>'
+          f'<div class="tsub">{_jr_md(_dt["from"])} 起實施，不是研議中。')
+         if _jr_dt_on else
+         (f'<div class="tans">出境稅 {_jr_md(_dt["from"])} 起漲到 ¥{_dt["new"]:,}</div>'
+          f'<div class="tsub">已經公告，不是研議中。'))
+      + f'¥{_jr_up:,} 的漲幅換算約 NT${_jr_up_twd:,} 一個人，一家四口約 NT${_jr_up_twd * 4:,}，'
         '剛好是很多人覺得「怎麼比印象中貴」的那個差額。'
         '不過它由航空公司加在票價裡代收，本站的含稅票價早就包含了。</div>'
         '<div class="tbuf">真正要自己準備錢的是<b>住宿稅</b>。'
-        '東京、大阪、京都、沖繩四個地方四套算法，門檻與級距都不一樣，'
-        '而且東京與沖繩的新制還沒上路。下面輸入房價直接比。</div></div>'
+      + f'{_jr_short}{_jr_n(len(_jr_areas))}個地方{_jr_n(len(_jr_cities))}套算法，門檻與級距都不一樣'
+      + (f'，而且{_jr_pending_txt}還沒上路' if _jr_pending else '')
+      + '。下面輸入房價直接比。</div></div>'
       + '<h2>住宿稅：輸入你的房價</h2>'
       + '<p class="lede">填「每人每晚的純住宿費」，也就是扣掉早餐與消費稅之後的金額。'
         '稅是按人按晚算的，不是按房間。</p>'
@@ -15004,9 +15085,9 @@ if os.path.exists('japan-rules.json'):
       + f'<p class="disc">台幣以中間匯率 {_jr_rate} 換算，不含刷卡手續費。'
         '住宿稅多數情況在現場收，但訂房網站已代收時不必重複付，'
         '要看你訂房明細有沒有列出來。</p>'
-      + '<h2>四個地區、五套算法</h2>'
-      + '<p class="lede">東京同時列了現行與 2027 新制，因為那是同一個地方的兩套算法，'
-        '你出發的時間決定適用哪一套。</p>' + _jr_tbl
+      + f'<h2>{_jr_n(len(_jr_areas))}個地區、{_jr_n(len(_jr_cities))}套算法</h2>'
+      + (f'<p class="lede">東京同時列了現行與 {_jr_day(_jr_t27["from"]).year} 新制，因為那是同一個地方的兩套算法，'
+         '你住宿的日期決定適用哪一套。</p>' if _jr_two_tokyo and _jr_t27 else '') + _jr_tbl
       + '<h2>各地的細節與出處</h2>' + _jr_notes
       + _rl_cards
       + '<h2>出境稅：看的是發券日，不是出發日</h2>'
@@ -15021,7 +15102,8 @@ if os.path.exists('japan-rules.json'):
          if _dt.get('src2') else '')
       + f'<h2>行動電源：{_pb["from"]} 起的新規</h2>'
       + f'<p class="lede">{html.escape(_pb["_背景"])}'
-        f'官方給旅客的七點說明如下，其中五點違反時可能依航空法處罰。</p>'
+        f'官方給旅客的{_jr_n(len(_pb["rules"]))}點說明如下，其中'
+        f'{_jr_n(sum(1 for r in _pb["rules"] if r["penalty"]))}點違反時可能依航空法處罰。</p>'
       + '<div class="tw narrow"><table><tr><th>規定</th><th>性質</th></tr>'
       + _pb_rows + '</table></div>'
       + f'<p class="disc">{html.escape(_pb["penalty_note"])}　'
@@ -15046,8 +15128,13 @@ if os.path.exists('japan-rules.json'):
           + f'<p class="disc">{html.escape(_qi["asf"])}　'
             f'<a href="{_qi["src"]}" target="_blank" rel="nofollow noopener">'
             f'{html.escape(_qi["src_name"])} →</a></p>'
-          + '<h3>常見伴手禮對照</h3>' + _qr_items
-          + f'<p class="disc">{html.escape(_qo["exempt_note"])}</p>'
+          + '<h3>常見伴手禮對照</h3>'
+          + '<p class="lede">第二欄是帶進日本的結論；說明裡寫「回台灣」的，是從日本帶回台灣那一側。</p>'
+          + _qr_items
+          + f'<p class="disc">{html.escape(_qo["exempt_note"])}'
+          + (f'　<a href="{_qo["exempt_src"]}" target="_blank" rel="nofollow noopener">'
+             f'{html.escape(_qo["exempt_src_name"])} →</a>' if _qo.get('exempt_src') else '')
+          + '</p>'
           + f'<p class="disc">乳製品：{html.escape(_qo["dairy"])}　'
             f'<a href="{_qo["dairy_src"]}" target="_blank" rel="nofollow noopener">'
             f'{html.escape(_qo["dairy_src_name"])} →</a></p>')

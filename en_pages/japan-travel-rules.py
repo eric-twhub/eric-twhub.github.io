@@ -4,9 +4,9 @@
 # 對照改完英文後把 _EJR_OF 換成建置印出的新雜湊。住宿稅各城市另有逐列雜湊，那一列改過、英文還沒跟上時先不放說明文字。
 # 英文頁拿掉的：台幣換算（計算機與出境稅漲幅）、「本站含稅票價」、社群貼文起因、中文圖卡、
 # 肉製品「日本帶回台灣」整段（台灣法規、防檢署、台灣的豬瘟公告迷思）、肉鬆那一列、和牛入境台灣那一條待查。
-# 東京現行／2027 新制、沖繩的「已實施／尚未實施」依建置當天日期自動切換（中文頁是寫死的狀態文字）。
+# 東京現行／2027 新制、沖繩的「已實施／尚未實施」依建置當天日期自動切換（中文頁 gen.py 的 _jr_cities 用同一套規則）。
 if 'JR' in globals():
-    _EJR_OF = '32d0890e'
+    _EJR_OF = '83c7527c'
     _ejr_src = {k: v for k, v in JR.items() if k not in ('checked', 'refund_fee')}
     _ejr_h = hashlib.sha1(json.dumps(_ejr_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _ejr_h != _EJR_OF:
@@ -40,25 +40,25 @@ if 'JR' in globals():
     # ---------- 住宿稅 ----------
     # key → (翻譯當時那一列的雜湊, 英文地名, 適用設施, 說明, 出處名稱, 出處語言)
     _EJR_CITY = {
-     'tokyo': ('6b8e38d1', 'Tokyo', 'Ryokan and hotels',
+     'tokyo': ('e5fcfa2e', 'Tokyo', 'Ryokan and hotels',
                "Under the current system, simple lodgings (kan'i shukusho, 簡易宿所, such as hostels) and private rentals (minpaku, 民泊) are not taxed.",
                'Tokyo Metropolitan Government: approval and start date of the accommodation tax', 'ja'),
-     'tokyo2027': ('2802141c', 'Tokyo', 'Ryokan and hotels, plus simple lodgings (such as hostels) and private rentals (minpaku)',
+     'tokyo2027': ('dbf5b77d', 'Tokyo', 'Ryokan and hotels, plus simple lodgings (such as hostels) and private rentals (minpaku)',
                'This system swaps the flat amounts for a 3% rate and raises the exemption threshold from under ¥10,000 to under ¥13,000, '
                'for stays from 1 April 2027.',
                'Tokyo Metropolitan Government: approval and start date of the accommodation tax', 'ja'),
-     'osaka': ('94d9f56e', 'Osaka Prefecture', 'Lodging facilities in the prefecture',
+     'osaka': ('a2b4e249', 'Osaka Prefecture', 'Lodging facilities in the prefecture',
                'The exemption threshold dropped from under ¥7,000 to under ¥5,000, and every bracket went up. '
                'Cheap places that used to be exempt may now be taxed.',
                'Osaka Prefecture: the accommodation tax has changed', 'ja'),
-     'kyoto': ('3265ff61', 'Kyoto City', 'Lodging facilities in the city',
+     'kyoto': ('f2967d2b', 'Kyoto City', 'Lodging facilities in the city',
                'There is no exemption threshold: even the cheapest stay is taxed. The top bracket is ¥10,000 a night.',
                "Kyoto City: accommodation tax leaflet (PDF)", 'zh'),
-     'okinawa': ('9cb22691', 'Okinawa Prefecture',
+     'okinawa': ('2c14d364', 'Okinawa Prefecture',
                'Ryokan, hotels, simple lodgings, special-zone minpaku and minpaku in the prefecture',
-               'A 2% rate, capped at ¥2,000 a night. Round the taxable amount down to the nearest ¥1,000 first. '
-               'Motobu, Onna, Chatan, Miyakojima and Ishigaki also levy a municipal tax, but the total is still 2% '
-               '(0.8% prefecture plus 1.2% municipality).',
+               'A 2% rate, capped at ¥2,000 a night. The taxable amount is capped at ¥100,000 and rounded down to the nearest ¥1,000. '
+               'Motobu, Onna, Chatan, Miyakojima, Ishigaki and Nago plan to levy a municipal tax as well, but the total is still 2% '
+               '(0.8% for the prefecture, capped at ¥800, plus 1.2% for the municipality, capped at ¥1,200).',
                'Okinawa Prefecture: Okinawa accommodation tax', 'ja'),
     }
     _ejr_cities_all = JR['lodging_tax']['cities']
@@ -254,12 +254,14 @@ if 'JR' in globals():
     _EJR_CERT = {
      '肉與內臟，不分生鮮、冷藏、冷凍或已加熱調理': 'Meat and offal, whether fresh, chilled, frozen or cooked',
      '蛋，含蛋殼': 'Eggs, including eggshells',
-     '骨、牙、脂肪、血液、體液、皮、毛、羽、角': 'Bones, teeth, fat, blood, body fluids, skin, hair, feathers and horns',
-     '生乳、精液、受精卵、糞、尿': 'Raw milk, semen, fertilized eggs, feces and urine',
-     '乳製品（隨身攜帶品除外，另有條件）': 'Dairy products (except those carried by travellers, under the conditions below)',
-     '蜜蜂': 'Honeybees',
+     '骨、牙（2027/1/1 起）、脂肪、血液、體液、皮、毛、羽、角、喙、蹄、爪、腱（皮包、羊毛衣這類成品除外）':
+         'Bones, teeth (from 1 January 2027), fat, blood, body fluids, skin, hair, feathers, horns, beaks, hooves, claws and tendons '
+         '(finished goods such as leather bags and wool sweaters are not covered)',
+     '生乳、精液、受精卵、未受精卵、糞、尿': 'Raw milk, semen, fertilized and unfertilized eggs, feces and urine',
+     '乳製品（旅客隨身或後送行李帶的除外）': 'Dairy products (except those in travellers\' carry-on or unaccompanied baggage)',
+     '蜜蜂（含蟲體的，蜂蜜不算）': 'Honeybees (anything containing the insects; honey is not covered)',
      '以上述為原料的加工品': 'Processed products made from any of the above',
-     '穀物的稻稈、飼料用乾草': 'Grain straw and hay for animal feed',
+     '穀物的莖稈、飼料用乾草（部分地區）': 'Grain straw and hay for animal feed (from some regions)',
     }
     _ejr_cert = ''
     for _x in _ejr_qo.get('need_cert', []):
@@ -268,17 +270,20 @@ if 'JR' in globals():
         else:
             _en_todo.append(f'去日本的新制度：檢疫證明書品項「{_x}」沒有英文')
     # 伴手禮對照：只翻日本這一側的依據；肉鬆是台灣伴手禮，英文頁不放。
-    # 罐頭那一列中文標 ✅ 是因為台灣那一側明文除外；只看日本這一側是「有放行空間、要問檢疫所」，所以英文標 ⚠️。
+    # 中文表的第二欄是「帶進日本」的結論，英文直接沿用；說明裡「回台灣：」那半句（台灣那一側）英文不翻。
     _EJR_ITEM_SKIP = {'肉鬆'}
     _EJR_ITEM = {
      '肉乾、牛肉乾': ('Jerky, including beef jerky', '❌', "The official list names jerky."),
      '香腸、臘肉、火腿': ('Sausages, cured pork, ham', '❌', 'Also on the list, and vacuum packing makes no difference.'),
      '含肉餡月餅、肉包': ('Meat buns (nikuman) and pastries with meat filling', '❌', 'The official list names nikuman (肉まん).'),
      '泡麵附的肉包': ('Meat sachets in instant noodles', '⚠️',
-                 "It depends on whether it is a sealed retort pouch heat-sterilized after filling. If it is, it may be allowed; if you're not sure, don't bring it."),
+                 "Dried toppings in cup noodles, or in bagged instant noodles you only add hot water to, are outside quarantine. "
+                 "A separate meat sauce pouch has to meet the criteria for cans and retort pouches; if you're not sure, don't bring it."),
      '高溫滅菌罐頭': ('Heat-sterilized canned food', '⚠️',
-                 "Japan leaves room for these, but ask the Animal Quarantine Service about the criteria."),
-     '乳製品、起司': ('Dairy products, cheese', '⚠️', 'No certificate needed entering Japan if 10 kg or less and not for business use.'),
+                 "Outside quarantine if it meets the criteria (sealed, pressure-heat sterilized or shelf-stable for 12 months or more, "
+                 "industrially made), but you need to be able to show that if asked. If you can't tell, ask the Animal Quarantine Service first."),
+     '乳製品、起司': ('Dairy products, cheese', '✅',
+                 "Not subject to quarantine in carry-on or unaccompanied baggage; over 10 kg or for business use, a certificate is recommended."),
     }
     _ejr_items = ''
     for _nm, _mk, _nt in _ejr_qr.get('tw_items', []):
@@ -297,9 +302,12 @@ if 'JR' in globals():
      '其他縣市的住宿稅': ('Accommodation tax elsewhere in Japan',
         'More municipalities have an accommodation tax than the four areas here. Hokkaido, Fukuoka, Kanazawa and others have their own systems, '
         "which this page hasn't checked."),
-     '沖繩五個市町村各自的開徵時程': ("When Okinawa's five municipal taxes start",
+     '沖繩六個市町村各自的開徵時程': ("When Okinawa's six municipal taxes start",
         "The prefectural tax {} on 1 February 2027, but the prefecture's page doesn't say whether the municipal taxes in Motobu, Onna, Chatan, "
-        "Miyakojima and Ishigaki start on the same day. Check each municipality's own notice."),
+        "Miyakojima, Ishigaki and Nago start on the same day. Check each municipality's own notice."),
+     '行動電源容量上限 2027 年會不會降到 100Wh': ('Whether the power bank limit drops to 100Wh in 2027',
+        "Japan Airlines' notice says IATA rule changes may limit power banks to 100Wh from January 2027. Japan's Civil Aviation Bureau "
+        "hasn't announced this, so this page follows the current 160Wh limit."),
      '東京 2027 新制對訂房網站代收的影響': ("How booking sites will collect Tokyo's 2027 tax",
         'Under the current system the tax is mostly collected by booking sites. How each platform will handle it once the new system covers '
         "minpaku and simple lodgings hasn't been announced."),
@@ -454,7 +462,8 @@ if 'JR' in globals():
         f'with Japan following from {_ejr_d(_ejr_pb_from)}. These are the seven points the Japanese Civil Aviation Bureau gives passengers; '
         f'breaking points {", ".join(_ejr_pb_pen[:-1])} or {_ejr_pb_pen[-1]} may be penalized under the Civil Aeronautics Act.</p>'
       + '<div class="tw narrow"><table><tr><th>Rule</th><th>Type</th></tr>' + _ejr_pb_rows + '</table></div>'
-      + '<p class="disc">The other points are worded as requests. Source: '
+      + '<p class="disc">The other points are worded as requests. The notice also says airlines may set stricter rules, '
+        "so follow your airline's instructions. Source: "
         f'{_ejr_a(_ejr_pb["src"], "MLIT Civil Aviation Bureau: new rules for carrying power banks on board (PDF)")}.</p>'
       + ((f'<h2>Bringing meat products into Japan</h2>'
           f'<p class="lede">Under the Act on Domestic Animal Infectious Diseases Control (家畜伝染病予防法), as amended on {_ejr_d(_ejr_qo["from"])}, '
@@ -470,12 +479,16 @@ if 'JR' in globals():
           'so the check takes time. The items are destroyed, and serious cases are reported to the police.</p>'
           + ('<h3>Common items</h3><div class="tw"><table><tr><th>Item</th><th>Can you bring it?</th><th>Why</th></tr>'
              + _ejr_items + '</table></div>' if _ejr_items else '')
-          + '<p class="disc">Sealed, unopened cans, bottles and retort pouches that keep at room temperature for 12 months or more have some room: '
-            "the law treats items 'clearly without risk of spreading pathogens, judged by the manufacturing process and so on' as outside quarantine. "
-            "This site hasn't found the page with the item-by-item criteria, so there's no list to shop from here; if you want to bring something, "
-            'ask the Animal Quarantine Service first.</p>'
-          + '<p class="disc">Dairy products: no certificate is needed if they are in your carry-on or unaccompanied baggage, not for sale or business use, '
-            'and 10 kg or less (not counting animal feed). Over 10 kg, or for business use, you need one. '
+          + '<p class="disc">The Animal Quarantine Service publishes criteria for items that, because of how they are made, are not treated as '
+            'quarantine items. Three matter for food souvenirs: cans, bottles and retort pouches that are sealed in an airtight container, '
+            'pressure-heat sterilized to the core after sealing (F0 of 3 or more) and industrially made (with over 40% moisture or a water activity of 0.85 or more); '
+            'similar industrially made products that contain liquid, are sealed in an airtight container and keep unopened at room temperature for 12 months or more; '
+            'and the dried toppings in cup noodles and bagged instant foods you only add hot water to. If asked, you need to be able to show the item meets the criteria; '
+            "if you can't tell from the packaging, ask the Animal Quarantine Service first. "
+            + (f'{_ejr_a(_ejr_qo["exempt_src"], "Animal Quarantine Service: criteria for items outside quarantine")}.'
+               if _ejr_qo.get('exempt_src') else '') + '</p>'
+          + '<p class="disc">Dairy products in a traveller\'s carry-on or unaccompanied baggage are not subject to quarantine, so no certificate is needed. '
+            'For dairy products for sale or business use, over 10 kg, or for animal feed, the official page says getting a certificate is recommended. '
             f'{_ejr_a(_ejr_qo["dairy_src"], "Animal Quarantine Service: dairy products")}.</p>')
          if _ejr_qo else '')
       + "<h2>What this page doesn't cover</h2>" + f'<ul class="lede">{_ejr_un}</ul>'

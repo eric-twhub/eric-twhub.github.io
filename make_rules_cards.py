@@ -7,7 +7,7 @@
 用法：python3 make_rules_cards.py
 輸出：japan-travel-rules/cards/rule-01.png … -08.png
 """
-import json, os, re, sys, shutil, subprocess, tempfile, hashlib
+import json, os, re, sys, shutil, subprocess, tempfile, hashlib, datetime
 import html as htm
 
 W, H = 1080, 1350
@@ -16,6 +16,55 @@ SRC = 'japan-rules.json'
 E = htm.escape
 # 住宿稅試算用的房價（純住宿費、未稅）
 DEMO = [6000, 10000, 18000, 30000]
+
+
+def _today():
+    # 日本日期。狀態（已公告／已實施、哪幾套制度還要列）跟網頁一樣依日期算
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+
+def _day(x):
+    return datetime.date.fromisoformat(x) if isinstance(x, str) else x
+
+
+def _md(x):
+    x = _day(x)
+    return f'{x.year}/{x.month}/{x.day}'
+
+
+NUM = dict(enumerate('零一二三四五六七八九十'))
+
+
+def shown(d, today=None):
+    """今天還要列的住宿稅制度：(city, 顯示名, 短名, 狀態)。規則同 gen.py 的 _jr_cities。"""
+    today = today or _today()
+    allc = d['lodging_tax']['cities']
+    out = []
+    for c in allc:
+        nx = next((x for x in allc if x['key'] != c['key']
+                   and x['key'].startswith(c['key']) and x.get('from')), None)
+        if nx and today >= _day(nx['from']):
+            continue
+        base = c['name'][:-1] if c['name'][-1] in '都府縣市' else c['name']
+        if c.get('from') and today < _day(c['from']):
+            f = _day(c['from'])
+            out.append((c, f'{c["name"]}（{_md(f)} 起）', f'{base} {f.year % 100}/{f.month}', '已公告，尚未實施'))
+        elif c.get('from'):
+            out.append((c, c['name'], base, '已實施'))
+        elif nx:
+            until = _day(nx['from']) - datetime.timedelta(days=1)
+            out.append((c, f'{c["name"]}（到 {_md(until)}）', f'{base} 現行', '現行制度'))
+        else:
+            out.append((c, c['name'], base, '現行制度'))
+    return out
+
+
+def _rate():
+    # 全站同一個匯率（apple.json，CI 每天更新）；讀不到就不印台幣
+    try:
+        return float(json.load(open('apple.json', encoding='utf-8'))['rate']['jpy_twd'])
+    except Exception:
+        return None
 
 
 def fingerprint(d):
@@ -27,7 +76,10 @@ def fingerprint(d):
            d['quarantine']['outbound']['penalty'],
            [[m['claim'], m['verdict']] for m in d['quarantine']['myths']],
            [list(x) for x in d['quarantine']['tw_items']],
-           d['checked']]
+           d['checked'],
+           # 日期一到（例如沖繩開徵、東京換新制），圖上的狀態就舊了，要讓 gen.py 提醒重跑
+           [[c['key'], st] for c, nm, sn, st in shown(d)],
+           [[u['what']] for u in d['unverified']]]
     return hashlib.sha1(json.dumps(pay, ensure_ascii=False,
                                    sort_keys=True).encode('utf-8')).hexdigest()[:12]
 
@@ -109,21 +161,20 @@ def foot(i, n, note):
             f'<div class="pg">{i} / {n}</div></div>')
 
 
-def short_name(name):
-    """表頭用的短名。原名帶括號註記（例如「東京都（2027/4/1 起）」），
-    直接截斷會變成「東京都（2」，看不出是什麼。"""
-    m = re.match(r'(.{2,3})[都府縣市]?（(\d{4})/(\d{1,2})', name)
-    if m:
-        return f'{m.group(1)} {m.group(2)[2:]}/{int(m.group(3))}'
-    return name
-
-
 def lodging(c, price):
-    """某地某房價的每人每晚住宿稅。純住宿費、未稅。"""
+    """某地某房價的每人每晚住宿稅。純住宿費、未稅。算法同網頁計算機。"""
     if price < (c.get('exempt_below') or 0):
         return 0
     if c['mode'] == 'rate':
-        return round(price * c['rate'] / 100)
+        base = price
+        if c.get('base_cap'):
+            base = min(base, c['base_cap'])
+        if c.get('base_floor'):
+            base = base // c['base_floor'] * c['base_floor']
+        t = base * c['rate'] / 100
+        if c.get('cap'):
+            t = min(t, c['cap'])
+        return int(t)
     for lo, hi, amt in c['tiers']:
         if price >= lo and (hi is None or price < hi):
             return amt
@@ -133,12 +184,20 @@ def lodging(c, price):
 def build(d):
     n = 8
     dt = d['departure_tax']
-    cities = d['lodging_tax']['cities']
+    cities = shown(d)
+    areas = list(dict.fromkeys(c['name'] for c, *_ in cities))
     pb = d['power_bank']
     q = d['quarantine']
     fnote = f'每一條都讀官方原文，查證於 {d["checked"]}'
     out = []
     up = int(dt['new']) - int(dt['old'])
+    rate = _rate()
+    up_twd = int(round(up * rate / 10) * 10) if rate else None
+
+    def fill(t):
+        return (t.replace('{up}', f'¥{up:,}')
+                 .replace('{up_twd}', f'NT${up_twd:,}' if up_twd else '')
+                 .replace('{up_twd4}', f'NT${up_twd * 4:,}' if up_twd else ''))
 
     # ── 1 封面 ──
     pen_n = sum(1 for r in pb['rules'] if r['penalty'])
@@ -149,7 +208,8 @@ def build(d):
              '<div class="stat">'
              f'<div><b>¥{int(dt["new"]):,}</b>'
              f'<span>出境稅<br>{dt["from"]} 起</span></div>'
-             f'<div><b>+¥{up:,}</b><span>比以前多<br>約 NT$400 一人</span></div>'
+             f'<div><b>+¥{up:,}</b><span>比以前多<br>'
+             + (f'約 NT${up_twd:,} 一人' if up_twd else '每人每次') + '</span></div>'
              f'<div><b>{len(cities)}</b><span>套住宿稅<br>算法各不同</span></div>'
              f'<div><b>{pen_n}</b><span>條行動電源規定<br>違反有罰則</span></div></div>'
              '<div class="note">出境稅看的是<b>發券日</b>，不是出發日。'
@@ -160,55 +220,67 @@ def build(d):
 
     # ── 2 出境稅 ──
     rows = ''.join(
-        f'<div class="blk"><b><i>{i:02}</i>{E(p["t"])}</b><s>{E(p["d"])}</s></div>'
+        f'<div class="blk"><b><i>{i:02}</i>{E(p["t"])}</b><s>{E(fill(p["d"]))}</s></div>'
         for i, p in enumerate(dt['points'], 1))
     inner = ('<div class="kick">社群上兩種說法都有人講</div>'
              f'<h1>出境稅 <em>¥{int(dt["old"]):,} → ¥{int(dt["new"]):,}</em></h1>'
-             f'<div class="sub">{E(dt["name"])}，{dt["from"]} 起實施。'
-             '官方文件講得很清楚，但有一條過渡措施很多人沒注意到。</div>'
+             f'<div class="sub">{E(dt["name"])}，{dt["from"]} 起'
+             + ('實施。' if _today() >= _day(dt['from']) else '調漲，已經公告。')
+             + '官方文件講得很清楚，但有一條過渡措施很多人沒注意到。</div>'
              f'<div class="list">{rows}</div>' + foot(2, n, fnote))
     out.append(('rule-02.png', page(inner)))
 
     # ── 3 住宿稅算法 ──
     rows = ''
-    for c in cities:
+    for c, nm, sn, st in cities:
         if c['mode'] == 'rate':
-            how = f'房價的 {c["rate"]:g}%'
+            how = f'房價的 {c["rate"]:g}%' + (f'，每晚上限 ¥{c["cap"]:,}' if c.get('cap') else '')
         else:
             seg = []
             for lo, hi, amt in c['tiers']:
-                seg.append(f'¥{lo:,} 起 ¥{amt}' if hi is None
-                           else f'¥{lo:,}–{hi:,} 收 ¥{amt}')
+                seg.append(f'¥{lo:,} 起 ¥{amt:,}' if hi is None
+                           else f'¥{lo:,}–{hi:,} 收 ¥{amt:,}')
             how = '　'.join(seg)
         ex = c.get('exempt_below') or 0
-        rows += (f'<div class="blk"><b>{E(c["name"])}'
-                 f'<span class="tag">{E(c["status"])}</span></b>'
+        rows += (f'<div class="blk"><b>{E(nm)}'
+                 f'<span class="tag">{E(st)}</span></b>'
                  f'<s>{E(how)}'
                  + (f'<br>未滿 ¥{ex:,} 免稅' if ex else '<br>沒有免稅門檻')
                  + '</s></div>')
-    inner = ('<div class="kick">四個地區，五套算法</div>'
+    inner = (f'<div class="kick">{NUM.get(len(areas), len(areas))}個地區，'
+             f'{NUM.get(len(cities), len(cities))}套算法</div>'
              '<h1>住宿稅<em>怎麼算</em></h1>'
              f'<div class="sub">{E(d["lodging_tax"]["_課稅基礎共通"])}</div>'
              f'<div class="list">{rows}</div>' + foot(3, n, fnote))
     out.append(('rule-03.png', page(inner)))
 
     # ── 4 住宿稅實算 ──
+    by = {c['key']: c for c, *_ in cities}
+    legend = ''
+    if 'kyoto' in by and not by['kyoto'].get('exempt_below'):
+        legend += '京都沒有免稅門檻，再便宜也要課；'
+    t0, t1 = by.get('tokyo'), by.get('tokyo2027')
+    if t0 and t1:
+        legend += (f'東京現行制度未滿 ¥{t0["exempt_below"]:,} 不課，'
+                   f'{_day(t1["from"]).year}/{_day(t1["from"]).month} 起改成房價的 {t1["rate"]:g}%'
+                   f'（未滿 ¥{t1["exempt_below"]:,} 不課）。')
+    elif t1:
+        legend += f'東京是房價的 {t1["rate"]:g}%，未滿 ¥{t1["exempt_below"]:,} 不課。'
+    legend += '稅通常現場收，訂房網站已代收就不必重複付。'
     rows = ('<div class="hd"><div class="nm">純住宿費</div>'
-            + ''.join(f'<div class="v">{E(short_name(c["name"]))}</div>'
-                       for c in cities)
+            + ''.join(f'<div class="v">{E(sn)}</div>'
+                       for c, nm, sn, st in cities)
             + '</div>')
     for p in DEMO:
         rows += (f'<div class="row"><div class="nm">¥{p:,}</div>'
                  + ''.join(
                      (f'<div class="v">¥{lodging(c, p):,}</div>' if lodging(c, p)
-                      else '<div class="v z">免稅</div>') for c in cities)
+                      else '<div class="v z">免稅</div>') for c, *_ in cities)
                  + '</div>')
     inner = ('<div class="kick">同樣的房價，各地差很多</div>'
              '<h1>住宿稅<em>實算</em></h1>'
              '<div class="sub">每人每晚。以純住宿費計算，不含餐費與消費稅。</div>'
-             '<div class="legend">京都沒有免稅門檻，再便宜也要課；'
-             '東京現行制度未滿 ¥10,000 不課，2027/4 起改成房價的 3%。'
-             '稅通常現場收，訂房網站已代收就不必重複付。</div>'
+             f'<div class="legend">{E(legend)}</div>'
              f'<div class="list">{rows}</div>' + foot(4, n, fnote))
     out.append(('rule-04.png', page(inner)))
 
@@ -246,8 +318,8 @@ def build(d):
         for x in q['tw_items'])
     inner = ('<div class="kick">出發時放進行李就已經違規</div>'
              '<h1>這些<em>帶不帶得了</em></h1>'
-             '<div class="sub">台灣人最常帶的幾樣。出境入境兩個方向都適用，'
-             '不是只有回程要注意。</div>'
+             '<div class="sub">台灣人最常帶的幾樣。標記是帶進日本的結論，'
+             '寫「回台灣」的是帶回台灣那一側。</div>'
              f'<div class="list">{rows}</div>' + foot(7, n, fnote))
     out.append(('rule-07.png', page(inner)))
 
@@ -257,7 +329,7 @@ def build(d):
         for u in d['unverified'])
     inner = ('<div class="kick">這頁的範圍</div>'
              f'<h1>還沒查的 <em>{len(d["unverified"])} 件</em></h1>'
-             '<div class="sub">有住宿稅的自治體不只這四個。'
+             f'<div class="sub">有住宿稅的自治體不只這{NUM.get(len(areas), len(areas))}個。'
              '這幾件沒查到官方公告，就不寫。</div>'
              f'<div class="list">{rows}</div>' + foot(8, n, fnote))
     out.append(('rule-08.png', page(inner)))
