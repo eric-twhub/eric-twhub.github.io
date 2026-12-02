@@ -1,6 +1,6 @@
 {
-  "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/、/en/tokyo/tokyo-to-karuizawa/、/en/tokyo/tokyo-to-kamakura/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "d0057487",
+  "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/、/en/tokyo/tokyo-to-karuizawa/、/en/tokyo/tokyo-to-kamakura/、/en/sapporo/sapporo-to-asahikawa/、/en/fukuoka/fukuoka-to-dazaifu/、/en/fukuoka/fukuoka-to-yufuin/、/en/nagoya/nagoya-to-takayama/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "ab0e1936",
   "stations": {
     "新宿": "Shinjuku",
     "河口湖": "Kawaguchiko",
@@ -32,7 +32,22 @@
     "輕井澤站前": "Karuizawa Station",
     "鎌倉": "Kamakura",
     "片瀨江之島": "Katase-Enoshima",
-    "藤澤": "Fujisawa"
+    "藤澤": "Fujisawa",
+    "札幌": "Sapporo",
+    "旭川": "Asahikawa",
+    "札幌站前": "Sapporo Station-mae",
+    "旭川站前": "Asahikawa Station-mae",
+    "旭山動物園": "Asahiyama Zoo",
+    "西鐵福岡（天神）": "Nishitetsu Fukuoka (Tenjin)",
+    "太宰府": "Dazaifu",
+    "博多巴士總站": "Hakata Bus Terminal",
+    "博多": "Hakata",
+    "由布院": "Yufuin",
+    "由布院站前巴士中心": "Yufuin Station-mae Bus Center",
+    "名古屋": "Nagoya",
+    "高山": "Takayama",
+    "名鐵巴士中心": "Meitetsu Bus Center",
+    "高山濃飛巴士中心": "Takayama Nohi Bus Center"
   },
   "mk": {
     "特急": "Limited Express",
@@ -48,7 +63,13 @@
     "9:10 發，平日 9:45、土休日 9:44 到": "leaves 9:10, arrives 9:45 on weekdays, 9:44 on weekends and holidays",
     "大和路快速": "Yamatoji Rapid",
     "直達班次": "direct trains",
-    "快速、特別快速": "Rapid and Special Rapid trains"
+    "快速、特別快速": "Rapid and Special Rapid trains",
+    "ライラック、カムイ": "Lilac and Kamui",
+    "白天": "daytime",
+    "冬季": "winter",
+    "白天特急轉車約 28 分、直達急行 29 分；清晨深夜較久": "about 28 min by daytime Limited Express with a change, 29 min by direct Express; longer early in the morning and late at night",
+    "直達 33 分鐘，繞經福岡機場的班次 40～42 分鐘": "33 min direct, 40 to 42 min on buses via Fukuoka Airport",
+    "每班相同": "the same for every bus"
   },
   "fl_notes": {
     "定期車。另有季節加開的富士回遊 93 號（新宿 11:34 發），開到 2027/2/26 的平日，12/30～1/8 不開": "Regular trains. There's also the seasonal Fuji Excursion 93 (leaves Shinjuku 11:34) on weekdays until Feb 26, 2027, not running Dec 30 to Jan 8",
@@ -100,7 +121,26 @@
     "末班ホームウェイ 87 號 21:20 到": "The last, Homeway 87, arrives 21:20",
     "只有 3 班；末班えのしま 6 號 20:48 到": "Only 3 trains; the last, Enoshima 6, arrives 20:48",
     "末班えのしま 4 號 21:05 到": "The last, Enoshima 4, arrives 21:05",
-    "23:38 那班只到江之島；官方時刻表不分平日與假日": "The 23:38 goes only as far as Enoshima; the official timetable is the same on weekdays and weekends"
+    "23:38 那班只到江之島；官方時刻表不分平日與假日": "The 23:38 goes only as far as Enoshima; the official timetable is the same on weekdays and weekends",
+    "首班ライラック 1 號（旭川 7:56 到），末班カムイ 45 號（旭川 23:25 到）": "The first is Lilac 1 (arrives Asahikawa 7:56); the last is Kamui 45 (arrives Asahikawa 23:25)",
+    "首班ライラック 2 號（札幌 7:33 到），末班ライラック 46 號（札幌 23:25 到）": "The first is Lilac 2 (arrives Sapporo 7:33); the last is Lilac 46 (arrives Sapporo 23:25)",
+    "時刻表平日、假日共用（另有只在週五或週末行駛的班次）": "The timetable is the same on weekdays and weekends (some buses run only on Fridays or weekends)",
+    "時刻表平日、假日共用": "The timetable is the same on weekdays and weekends",
+    "冬季時刻（到 2027/4/7）；回程動物園末班 16:10": "Winter timetable (until Apr 7, 2027); the last bus back from the zoo leaves 16:10",
+    "首班 5:46 到，末班 23:47 到（在二日市換車）": "The first train arrives 5:46; the last arrives 23:47 (change at Futsukaichi)",
+    "首班 6:10 到，末班 23:47 到（在二日市換車）": "The first train arrives 6:10; the last arrives 23:47 (change at Futsukaichi)",
+    "末班 23:41 到天神": "The last train arrives Tenjin 23:41",
+    "回程在博多巴士總站 2 樓下車": "On the way back you get off on the 2nd floor of Hakata Bus Terminal",
+    "末班ゆふいんの森 5 號，由布院 16:50 到": "The last is Yufuin no Mori 5, arriving Yufuin 16:50",
+    "末班ゆふいんの森 6 號，博多 19:27 到": "The last is Yufuin no Mori 6, arriving Hakata 19:27",
+    "首班ゆふ 1 號（由布院 10:02 到），末班ゆふ 5 號（由布院 20:49 到，開往大分）": "The first is Yufu 1 (arrives Yufuin 10:02); the last is Yufu 5 (arrives Yufuin 20:49, bound for Oita)",
+    "首班ゆふ 2 號（博多 11:20 到），末班ゆふ 6 號（博多 21:34 到）": "The first is Yufu 2 (arrives Hakata 11:20); the last is Yufu 6 (arrives Hakata 21:34)",
+    "天神出發是 8:25～16:25": "From Tenjin, buses leave 8:25 to 16:25",
+    "末班 19:25 到天神": "The last bus arrives Tenjin 19:25",
+    "首班ひだ 1 號（高山 10:16 到），末班ひだ 19 號（高山 22:49 到）": "The first is Hida 1 (arrives Takayama 10:16); the last is Hida 19 (arrives Takayama 22:49)",
+    "首班ひだ 2 號（名古屋 9:12 到），末班ひだ 20 號（名古屋 21:03 到）": "The first is Hida 2 (arrives Nagoya 9:12); the last is Hida 20 (arrives Nagoya 21:03)",
+    "末班 23:20 到高山；JR 名古屋站巴士站比名鐵巴士中心晚 15 分鐘發車": "The last bus arrives Takayama 23:20; buses leave the JR Nagoya Station stop 15 minutes after Meitetsu Bus Center",
+    "末班 21:35 到 JR 名古屋站、21:45 到名鐵巴士中心": "The last bus arrives JR Nagoya Station 21:35 and Meitetsu Bus Center 21:45"
   },
   "unverified": {
     "JR 東京～大月的車資還沒確認，所以東京站出發的直通普通列車總價先不列。": "The JR fare from Tokyo to Otsuki isn't confirmed yet, so there's no total for the through local train from Tokyo Station.",
@@ -150,7 +190,33 @@
     "小田急快速急行（不搭浪漫特快）新宿到藤澤、片瀨江之島的車程，官方站別時刻表只列出發時刻。": "Journey times on Odakyu Rapid Express trains (not the Romancecar) from Shinjuku to Fujisawa and Katase-Enoshima aren't confirmed yet; Odakyu's station timetables list only departure times.",
     "江之電刷 IC 卡的扣款金額，官方運賃表沒有分列（湘南單軌有寫現金與 IC 同價，江之電沒寫）。": "Enoden's official fare table doesn't list IC card fares separately (the Shonan Monorail says cash and IC cost the same; Enoden doesn't say).",
     "JR TOKYO Wide Pass 能否搭到鎌倉：官方範圍圖畫出三浦半島方向的 JR 路線，但沒有標出鎌倉站名。": "Whether the JR TOKYO Wide Pass covers Kamakura isn't confirmed yet: the official area map shows the JR lines toward the Miura Peninsula but doesn't name Kamakura Station.",
-    "湘南單軌電車的班次與首末班。": "Shonan Monorail frequency and first and last trains aren't confirmed yet."
+    "湘南單軌電車的班次與首末班。": "Shonan Monorail frequency and first and last trains aren't confirmed yet.",
+    "JR 北海道指定席特急券 2,360 日圓有沒有依日期加減價，還沒確認。": "Whether JR Hokkaido's ¥2,360 reserved-seat limited express ticket costs more or less on certain dates isn't confirmed yet.",
+    "札幌～旭川普通列車每天的班數；車程範圍只涵蓋部分班次。": "How many local trains run between Sapporo and Asahikawa each day isn't confirmed yet; the journey time range covers only some of them.",
+    "札幌有沒有直達旭山動物園的定期路線巴士；北海道中央巴士另有含動物園的一日遊行程（旅遊商品）。": "Whether any regular bus runs straight from Sapporo to Asahiyama Zoo isn't confirmed yet; Hokkaido Chuo Bus separately sells day tours that include the zoo.",
+    "「旭山動物園きっぷ」不在 JR 北海道目前的優惠車票清單上，現在有沒有替代的套票，還沒確認。": "The Asahiyama Zoo Kippu isn't on JR Hokkaido's current list of discount tickets; whether there's a replacement package isn't confirmed yet.",
+    "高速あさひかわ号能不能預約座位，還沒確認。": "Whether seats on the Kosoku Asahikawa-go can be reserved isn't confirmed yet.",
+    "旭山動物園冬季的開園日與開園時間，以動物園官網公告為準。": "For Asahiyama Zoo's winter opening days and hours, go by the zoo's official notices.",
+    "札幌到旭山動物園的總時間，要看在旭川站等動物園巴士多久。": "The total time from Sapporo to Asahiyama Zoo depends on how long you wait for the zoo bus at Asahikawa Station.",
+    "西鐵電車刷 IC 卡的扣款金額。": "The IC card fare on Nishitetsu trains isn't confirmed yet.",
+    "JR 博多～二日市的車資（JR 轉巴士只列巴士段價格）。": "The JR fare from Hakata to Futsukaichi isn't listed; for JR plus bus, only the bus price is given.",
+    "JR 博多站經二日市轉巴士到太宰府的總時間，看轉乘等多久。": "The total time from JR Hakata to Dazaifu via Futsukaichi depends on how long you wait for the bus.",
+    "「旅人」全面無現金試辦到什麼時候，還沒確認。": "When the Tabito's fully cashless trial ends isn't confirmed yet.",
+    "FUKUOKA 1DAY PASS 能不能搭「旅人」，還沒確認。": "Whether the FUKUOKA 1DAY PASS covers the Tabito bus isn't confirmed yet.",
+    "西鐵電車與巴士年末年始的特別時刻；上面的首末班是一般平日與週末假日。": "Special New Year timetables for Nishitetsu trains and buses aren't listed; the first and last times above are for ordinary weekdays, weekends and holidays.",
+    "JR 九州特急搭博多～由布院能不能用 SUGOCA 等交通 IC 卡付乘車券部分，還沒確認。": "Whether you can pay the fare part of a JR Kyushu limited express between Hakata and Yufuin with SUGOCA or another transit IC card isn't confirmed yet.",
+    "ゆふ的合計價官方沒有直接列出，5,100、5,630 日圓是乘車券 3,300 日圓加上 101～150 公里的一般特急料金。": "JR Kyushu doesn't list a total price for the Yufu; ¥5,100 and ¥5,630 are the ¥3,300 fare plus the ordinary limited express charge for 101 to 150 km.",
+    "ゆふいんの森、ゆふ的指定席在繁忙期加 200、最繁忙期加 400 日圓，哪幾天屬於繁忙期、最繁忙期。": "Reserved seats on the Yufuin no Mori and the Yufu cost ¥200 more in busy periods and ¥400 more in peak periods; which dates count as busy or peak isn't confirmed yet.",
+    "ゆふいんの森 2027 年 3 月以後的運行日，官方預定 2027 年 1 月中旬公布。": "Yufuin no Mori operating days from March 2027 onward aren't out yet; JR Kyushu plans to announce them in mid-January 2027.",
+    "九州ネットきっぷ 5,600 日圓的購買條件與退改規定。": "The purchase conditions and change and refund rules for the ¥5,600 Kyushu Net Kippu aren't confirmed yet.",
+    "高速巴士ゆふいん号能不能刷 IC 卡，還沒確認。": "Whether IC cards are accepted on the Yufuin-go highway bus isn't confirmed yet.",
+    "とりっぷきっぷゆふいん的有效期間與售票處。": "How long the Torippu Kippu Yufuin is valid and where it's sold aren't confirmed yet.",
+    "JR 九州鐵路周遊券在哪裡買、怎麼取票。": "Where to buy the JR KYUSHU RAIL PASS and how to pick it up aren't confirmed yet.",
+    "名古屋～高山的 JR 乘車券運賃（ひだ只列特急券價格）。": "The JR fare from Nagoya to Takayama isn't listed; for the Hida, only the limited express ticket price is given.",
+    "ひだ自由席特急券的價格還沒確認。": "The price of an unreserved limited express ticket on the Hida isn't confirmed yet.",
+    "ひだ的乘車券部分能不能刷 TOICA 等交通 IC 卡搭到高山，還沒確認。": "Whether you can pay the fare part on the Hida to Takayama with TOICA or another transit IC card isn't confirmed yet.",
+    "高速巴士高山～名古屋線能不能刷 IC 卡，還沒確認。": "Whether IC cards are accepted on the Takayama to Nagoya highway bus isn't confirmed yet.",
+    "JR 東海冬季加開的臨時ひだ班次。": "Extra Hida trains that JR Central adds in winter aren't listed."
   },
   "conflicts": {
     "富士回遊最快車程": {
@@ -172,6 +238,10 @@
     "千曲線車程": {
       "what": "Chikuma Line journey time",
       "text": "The Chikuma Line's official page gives journey times of 3 hours 42 minutes and 3 hours 38 minutes without saying between which stops; the timetable on the same page works out at about 2 hours 57 minutes to 3 hours 3 minutes from Ikebukuro to Karuizawa Station. This page goes by the timetable."
+    },
+    "高速あさひかわ号車程": {
+      "what": "Kosoku Asahikawa-go journey time",
+      "text": "The timetable is marked as updated on July 1, 2026 (summer timetable) and gives 125 minutes from Sapporo Station-mae to Asahikawa Station-mae; the journey times on the same page say about 2 hours 5 minutes in summer and about 2 hours 25 minutes in winter. The tables use the winter time, about 2 hours 25 minutes."
     }
   },
   "upcoming": {
@@ -180,7 +250,12 @@
     "季節加開的富士回遊 93、94 號（平日）運行，1/4～1/8 平日停駛": "seasonal Fuji Excursion 93 and 94 run on weekdays (not on the weekdays from Jan 4 to Jan 8)",
     "季節加開的富士回遊 81、78 號（假日）運行": "seasonal Fuji Excursion 81 and 78 run on weekends and holidays",
     "東武巴士世界遺產巡迴巴士部分路線變更（週六、週日、國定假日、部分週一與年末年始），到 2027/3/31": "some World Heritage Sightseeing Bus routes change on Saturdays, Sundays, national holidays, some Mondays and over the New Year period, until Mar 31, 2027",
-    "東武特急的特急券在繁忙期加 200 円：12/5、6、12、13、19、20、26～31，2027 年 1/1～4；2027 年 1/5～7 等閑散期減 200 円": "Tobu limited express tickets cost ¥200 more on busy days (Dec 5, 6, 12, 13, 19, 20 and 26 to 31, and Jan 1 to 4, 2027) and ¥200 less on quiet days such as Jan 5 to 7, 2027"
+    "東武特急的特急券在繁忙期加 200 円：12/5、6、12、13、19、20、26～31，2027 年 1/1～4；2027 年 1/5～7 等閑散期減 200 円": "Tobu limited express tickets cost ¥200 more on busy days (Dec 5, 6, 12, 13, 19, 20 and 26 to 31, and Jan 1 to 4, 2027) and ¥200 less on quiet days such as Jan 5 to 7, 2027",
+    "JR 北海道 12/30～1/3 改用假日時刻": "JR Hokkaido runs its weekend and holiday timetable from Dec 30 to Jan 3",
+    "旭山動物園線冬季時刻（平日 18 班、週末與國定假日 20 班）": "the Asahiyama Zoo bus runs its winter timetable (18 buses on weekdays, 20 on weekends and national holidays)",
+    "ゆふいんの森 3、4 號停駛，同一時段改由特急ゆふ 73、74 號行駛（ゆふいんの森 1、2、5、6 號照常）": "Yufuin no Mori 3 and 4 don't run, and Limited Express Yufu 73 and 74 run in the same slots instead (Yufuin no Mori 1, 2, 5 and 6 run as usual)",
+    "2027/1/13～15、1/18～21 ゆふいんの森 3、4 號停駛，改由特急ゆふ 73、74 號行駛；1、2、5、6 號照常，改用第一代車廂": "on Jan 13 to 15 and Jan 18 to 21, 2027, Yufuin no Mori 3 and 4 don't run and Limited Express Yufu 73 and 74 run instead; nos. 1, 2, 5 and 6 run as usual, using the first-generation train",
+    "特急ひだ全車對號座到 2027/1/5（不賣自由席特急券；指定席客滿時發售數量有限的立席特急券，價格同自由席特急券，えきねっと、e5489 買不到）": "the Limited Express Hida is all-reserved until Jan 5, 2027 (no unreserved limited express tickets; when reserved seats are full, a limited number of standing limited express tickets are sold at the unreserved price, not on Eki-net or e5489)"
   },
   "to_shrine": {
     "name": "World Heritage Sightseeing Bus (Tobu Bus)",
@@ -926,6 +1001,304 @@
           "who": "Foreign tourists entering Japan with Temporary Visitor status (you need the Temporary Visitor stamp or sticker when you enter; the automated immigration gates don't give you one); or Japanese nationals who have lived abroad for 10 or more consecutive years and meet the conditions (sold only outside Japan)",
           "valid": "7, 14 or 21 consecutive days; covers the JR Yokosuka Line and Shonan-Shinjuku Line, but not the Enoden, Odakyu or the Shonan Monorail",
           "note": "Not worth it for a single trip to Kamakura; it suits itineraries that also use the Shinkansen in the same period."
+        }
+      }
+    },
+    "sapporo-asahikawa": {
+      "options": {
+        "jr_ltd": {
+          "name": "JR Limited Express Lilac / Kamui",
+          "short": "JR Limited Express",
+          "seat": "All seats reserved (since March 14, 2026, no JR Hokkaido limited express has unreserved seats); you can also buy a seat-unspecified ticket (zaseki mishitei-ken) at the same price and take any empty seat, but you have to give it up if someone with a reservation for that seat turns up",
+          "ic_note": "the fare part can be paid with Kitaca or another transit IC card (Sapporo to Asahikawa is within one IC card area), but you always need a separate reserved-seat limited express ticket.",
+          "freq": "From Sapporo to Asahikawa: 21 Lilac and Kamui trains a day (6:29 to 22:00), plus 2 Okhotsk and 1 Soya that also stop at Asahikawa; from Asahikawa to Sapporo: 21 a day (6:00 to 22:00), plus 2 Okhotsk and 1 Soya.",
+          "buy": "JR Hokkaido ticket offices, reserved-seat ticket machines, Eki-net; for the Lilac and Kamui there's also a ticketless limited express ticket (for travel from Dec 1, 2026)",
+          "reserve": "Booking a seat is recommended; when reserved seats are full, a seat-unspecified ticket only lets you stand in the aisle or by the doors of the reserved cars.",
+          "notes": "The S-kippu unreserved return ticket stopped being sold on March 9, 2026. Eki-net members can get Tokudane discounts, which combine the fare and a reserved-seat limited express ticket at a price that changes with when you book. Seat-unspecified tickets can't be bought on Eki-net."
+        },
+        "jr_local": {
+          "name": "JR local trains (Hakodate Main Line)",
+          "short": "JR local trains",
+          "seat": "Commuter-style seating (no reservations)",
+          "ic_note": "fare only; Sapporo to Asahikawa is within one IC card area, so you can tap in with Kitaca or another transit IC card.",
+          "buy": "Regular ticket machines, or tap in with an IC card",
+          "reserve": "No booking needed",
+          "notes": "Change at Iwamizawa; some trains also need a change at Takikawa."
+        },
+        "bus_asahikawa": {
+          "name": "Highway bus Kosoku Asahikawa-go",
+          "short": "Highway bus",
+          "seat": "No seat reservations; when the bus is full, you may have to sit on a fold-down seat or take the next bus",
+          "ic_note": "transit IC cards are accepted from Dec 1, 2026 (tap when you get on and when you get off); SAPICA can't be used on buses run by Dohoku Bus. Contactless credit cards are accepted too.",
+          "freq": "From Sapporo Station-mae to Asahikawa: 31 to 34 buses a day (7:00 to 21:30; the 8:00 runs only on Fridays, Saturdays, Sundays and national holidays, the 14:15 and 18:45 only on Fridays, and the 14:45 and 19:50 only on Saturdays, Sundays and national holidays); from Asahikawa to Sapporo, 6:00 to 21:30.",
+          "buy": "Pay when you get off, in cash, by IC card or by contactless credit card; return tickets and coupon tickets are sold separately",
+          "reserve": "When the bus is full, you may be asked to sit on a fold-down seat or take the next bus.",
+          "notes": "Run jointly by Hokkaido Chuo Bus, JR Hokkaido Bus and Dohoku Bus. Adults ¥2,500 one way, ¥4,700 return. Toilet, 4 seats across and free Wi-Fi on board, no rest stop; 140 km in all. The other boarding point in Sapporo is Sapporo Bus Terminal (buses leave there about 5 minutes earlier than from Station-mae)."
+        },
+        "zoo_bus": {
+          "name": "Asahikawa Denki Kido bus to Asahiyama Zoo (routes 41, 42, 47)",
+          "short": "Asahiyama Zoo bus",
+          "seat": "Regular local bus",
+          "ic_note": "only the local Asaca card and DoCARD are accepted; Kitaca, Suica and other transit IC cards can't be used.",
+          "freq": "Winter timetable (Nov 11, 2026 to Apr 7, 2027): from Asahikawa Station-mae to the zoo, 18 buses on weekdays and 20 on weekends and national holidays (8:40 to 14:40); back from the zoo, 11:40 to 16:10.",
+          "buy": "Take a numbered ticket when you get on; pay in cash or by Asaca or DoCARD when you get off",
+          "reserve": "No booking needed",
+          "notes": "Board at stop 6 outside Asahikawa Station. Route 41 runs via 4-jo-dori and route 47 via 10-jo-dori; route 42 starts from 7-jo Showa-dori, and its 10:35 and 11:35 buses run only on weekends and national holidays. When the zoo is closed or outside opening hours, buses only go as far as the Asahiyama Park entrance. There's also route 78 from Asahikawa Airport to the zoo (about 35 minutes, weekends and national holidays only, no booking needed)."
+        }
+      },
+      "routes": {
+        "sapporo|jr_ltd|Asahikawa": {
+          "from": "Sapporo",
+          "to": "Asahikawa",
+          "fn": "Fare ¥3,080 (IC cards accepted) + reserved-seat limited express ticket ¥2,360"
+        },
+        "sapporo|jr_local|Asahikawa": {
+          "from": "Sapporo",
+          "to": "Asahikawa",
+          "fn": "Fare only",
+          "tn": "Change at Iwamizawa; some trains also change at Takikawa"
+        },
+        "sapporo_bus|bus_asahikawa|Asahikawa Station-mae": {
+          "from": "Sapporo Station-mae",
+          "to": "Asahikawa Station-mae",
+          "fn": "Adult one way; ¥4,700 return"
+        },
+        "sapporo|jr_ltd|Asahiyama Zoo": {
+          "from": "Sapporo",
+          "to": "Asahiyama Zoo",
+          "fn": "JR ¥5,440 (fare ¥3,080 + reserved-seat limited express ticket ¥2,360) + zoo bus ¥670",
+          "tn": "Change at stop 6 outside Asahikawa Station to Asahikawa Denki Kido bus 41, 42 or 47; the bus takes about 30 to 47 minutes"
+        },
+        "sapporo_bus|bus_asahikawa|Asahiyama Zoo": {
+          "from": "Sapporo Station-mae",
+          "to": "Asahiyama Zoo",
+          "fn": "Highway bus ¥2,500 + zoo bus ¥670",
+          "tn": "Change at stop 6 outside Asahikawa Station to Asahikawa Denki Kido bus 41, 42 or 47; the bus takes about 30 to 47 minutes"
+        }
+      },
+      "discounts": {
+        "Sapporo-Furano Area Pass": {
+          "price_text": "Bought in advance: adults ¥11,000, children ¥5,500; bought in Japan: adults ¥12,000, children ¥6,000",
+          "who": "Anyone traveling on a non-Japanese passport; you have to show your original, valid passport to pick it up or buy it (a residence card or a copy of your passport won't do)",
+          "valid": "4 consecutive days",
+          "where": "Designated ticket offices at New Chitose Airport, Sapporo and Asahikawa stations; you can also reserve it in advance on JR-EAST Train Reservation",
+          "note": "The area includes Sapporo to Asahikawa, and you can ride limited expresses in ordinary-car reserved seats; every JR Hokkaido limited express is all-reserved, so get a seat reservation before you board."
+        },
+        "Hokkaido Rail Pass": {
+          "price_text": "5 days ¥22,000, 7 days ¥28,000, 10 days ¥37,000 (bought in advance; ¥1,000 more each if bought in Japan)",
+          "who": "Anyone traveling on a non-Japanese passport; you have to show your original, valid passport to pick it up or buy it (a residence card or a copy of your passport won't do)",
+          "valid": "5, 7 or 10 consecutive days",
+          "where": "Designated ticket offices at New Chitose Airport, Sapporo and other stations; you can also reserve it in advance on JR-EAST Train Reservation, or buy an exchange order from a travel agency outside Japan",
+          "note": "Covers ordinary-car reserved seats on every JR Hokkaido limited express; get a seat reservation before you board."
+        },
+        "高速あさひかわ号 回數券": {
+          "name": "Kosoku Asahikawa-go coupon tickets",
+          "price_text": "4 tickets ¥9,000 (BUSMO mobile tickets) or ¥9,200 (paper); 10 tickets ¥21,700 or ¥22,100; 20 tickets ¥40,000 or ¥42,000",
+          "who": "Anyone",
+          "valid": "6 months from the date of purchase",
+          "where": "BUSMO mobile tickets or paper coupon tickets",
+          "note": "A single ticket is ¥2,500; with the 4-ticket set you save about ¥250 a ticket."
+        }
+      }
+    },
+    "fukuoka-dazaifu": {
+      "options": {
+        "nishitetsu": {
+          "name": "Nishitetsu Tenjin Omuta Line and Dazaifu Line",
+          "short": "Nishitetsu train",
+          "seat": "Regular seating (no reservations)",
+          "ic_note": "you can use nimoca and nationwide transit IC cards such as Suica, ICOCA and SUGOCA.",
+          "freq": "Most trains need a change to the Dazaifu Line at Nishitetsu Futsukaichi; on weekday and weekend mornings, direct Express trains leave Tenjin for Dazaifu every 30 minutes from 9:18 to 11:48.",
+          "buy": "Ticket machines at each station, or tap in with a transit IC card",
+          "reserve": "No booking needed",
+          "notes": "After the fare revision on April 1, 2026, Tenjin to Dazaifu is ¥480 for adults. Every train from Dazaifu Station goes only as far as Futsukaichi or Ogori, so on the way back you always change at Futsukaichi."
+        },
+        "tabito": {
+          "name": "Nishitetsu Dazaifu Liner Bus Tabito",
+          "short": "Tabito bus",
+          "seat": "Regular seating (no reservations)",
+          "ic_note": "the bus has been fully cashless on a trial basis since Oct 1, 2025: pay with nimoca, SUGOCA, Suica, ICOCA or another transit IC card, a contactless credit card or a ticket; paying by IC card or credit card is ¥20 cheaper.",
+          "freq": "From Hakata Bus Terminal to Dazaifu about every 15 to 30 minutes (weekdays 8:00 to 16:40, weekends and national holidays 8:00 to 17:10); some buses go via Fukuoka Airport International Terminal (you can't get off at the airport).",
+          "buy": "Tap an IC card or contactless credit card when you board",
+          "reserve": "No booking needed",
+          "notes": "Board at platform 11 on the 1st floor of Hakata Bus Terminal. Hakata Bus Terminal to Dazaifu is ¥800, or ¥780 by IC card or credit card; Fukuoka Airport International Terminal to Dazaifu is ¥700. Cash is taken only when there's no other way to pay."
+        },
+        "jr_bus": {
+          "name": "JR Kagoshima Main Line to Futsukaichi, then Nishitetsu bus",
+          "short": "JR and bus via Futsukaichi",
+          "seat": "No reservations on JR local and rapid trains; the bus is a regular local bus",
+          "reserve": "No booking needed",
+          "notes": "JR Hakata to Futsukaichi takes about 16 to 28 minutes by rapid or local train. From outside JR Futsukaichi Station, take Nishitetsu bus 1-2 to Dazaifu (¥430, about once an hour, about 27 to 33 minutes)."
+        }
+      },
+      "routes": {
+        "tenjin|nishitetsu|Dazaifu": {
+          "from": "Nishitetsu Fukuoka (Tenjin)",
+          "to": "Dazaifu",
+          "fn": "Adult one way",
+          "tn": "Most trains change to the Dazaifu Line at Nishitetsu Futsukaichi; direct Express trains from 9:18 to 11:48 in the morning need no change"
+        },
+        "hakata_bt|tabito|Dazaifu": {
+          "from": "Hakata Bus Terminal",
+          "to": "Dazaifu",
+          "fn": "¥780 by IC card or contactless credit card"
+        },
+        "hakata_jr|jr_bus|Dazaifu": {
+          "from": "JR Hakata",
+          "to": "Dazaifu",
+          "fn": "Nishitetsu bus from JR Futsukaichi to Dazaifu ¥430; the JR fare from Hakata to Futsukaichi is extra",
+          "tn": "Change at JR Futsukaichi Station to Nishitetsu bus 1-2; the bus takes about 27 to 33 minutes"
+        }
+      },
+      "discounts": {
+        "太宰府散策きっぷ": {
+          "name": "Dazaifu Sansaku Ticket",
+          "price_text": "Paper: adults ¥1,040, children ¥600; mobile ticket (my route): adults ¥1,000, children ¥580",
+          "who": "Anyone",
+          "valid": "Use within 1 month of purchase; valid for 2 days from first use",
+          "where": "Paper tickets at Nishitetsu Fukuoka (Tenjin) Station; mobile tickets in the my route app",
+          "note": "Includes a round-trip train ticket between Tenjin and Dazaifu, one umegae-mochi voucher and discount coupons for places around Dazaifu. On the way you can leave the station only at Tofuromae, Nishitetsu Futsukaichi, Nishitetsu Gojo and Dazaifu, and you have to go through a staffed gate."
+        },
+        "太宰府・柳川観光きっぷ": {
+          "name": "Dazaifu & Yanagawa Sightseeing Ticket",
+          "price_text": "Paper: adults ¥3,730, children ¥1,870; mobile ticket: adults ¥3,620, children ¥1,810",
+          "who": "Anyone; mobile tickets can be bought in a browser on Paymul, and registration is open regardless of country",
+          "valid": "Paper: 1 month from purchase; mobile: 30 days from purchase; valid for 2 days from first use",
+          "where": "Paper tickets at Nishitetsu Fukuoka (Tenjin) and Yakuin stations; mobile tickets on Paymul or my route",
+          "note": "Includes train tickets from Tenjin (or Yakuin) to Dazaifu, on to Yanagawa and back to Tenjin, a Yanagawa river boat ticket and discount coupons. On the way you can leave the station only at Dazaifu and Nishitetsu Yanagawa."
+        },
+        "FUKUOKA 1DAY PASS": {
+          "price_text": "Adults ¥2,980, children ¥1,490",
+          "who": "Anyone",
+          "valid": "The day you scratch off",
+          "where": "Nishitetsu Fukuoka (Tenjin), Yakuin, Nishitetsu Futsukaichi and other stations, Hakata Bus Terminal, Tenjin Expressway Bus Terminal, the Tenjin tourist information center and other outlets",
+          "note": "Unlimited rides for one day on Nishitetsu trains between Tenjin and Yanagawa and on the Dazaifu and Amagi lines, plus Nishitetsu local buses in the Fukuoka, Kurume, Saga and Chikuho areas. It's a scratch card, so go through a staffed gate."
+        }
+      }
+    },
+    "fukuoka-yufuin": {
+      "options": {
+        "yufuinnomori": {
+          "name": "JR Limited Express Yufuin no Mori",
+          "short": "Yufuin no Mori",
+          "seat": "All seats reserved (no unreserved seats)",
+          "freq": "3 round trips a day: from Hakata at 9:17, 10:11 and 14:38; from Yufuin to Hakata at 12:01, 15:56 and 17:17. On some days nos. 3 and 4 don't run and the Limited Express Yufu runs in the same slots instead.",
+          "buy": "JR Kyushu Train Reservation online (register as a JR Kyushu Web member first)",
+          "reserve": "On sale from 10:00, one month before the travel date",
+          "notes": "Times from the March 14, 2026 timetable revision. The Yufuin no Mori reserved-seat limited express charge is ¥500 more than on ordinary limited expresses; it's ¥200 more in busy periods and ¥400 more in peak periods, and JR Kyushu conventional lines have no quiet-period discount. The online-only Kyushu Net Kippu from Hakata to Yufuin is ¥5,600. If the Yufuin no Mori is cancelled, a Limited Express Yufu runs at the same times instead."
+        },
+        "yufu": {
+          "name": "JR Limited Express Yufu",
+          "short": "Yufu",
+          "seat": "Reserved and unreserved seats (Yufu 73 and 74 are all-reserved)",
+          "freq": "From Hakata to Yufuin: 3 trains a day (7:43, 12:14, 18:30); from Yufuin to Hakata: 3 a day (9:08, 14:15, 19:27). Yufu 73 and 74 run only on days when Yufuin no Mori 3 and 4 don't.",
+          "buy": "JR Kyushu station ticket offices, reserved-seat ticket machines, JR Kyushu Train Reservation online",
+          "reserve": "No booking needed for unreserved seats; reserved seats can be booked in advance",
+          "notes": "Ordinary limited express charges for 101 to 150 km: reserved seat ¥2,330 (regular season), unreserved ¥1,800."
+        },
+        "bus_yufuin": {
+          "name": "Highway bus Yufuin-go",
+          "short": "Highway bus",
+          "seat": "Reserved seats; booking required",
+          "freq": "14 round trips a day; from Hakata Bus Terminal to Yufuin 8:48 to 16:48, from Yufuin to Fukuoka 8:00 to 17:00. Same times on weekdays and holidays.",
+          "buy": "Book on highwaybus.com or by phone on 092-734-2727",
+          "reserve": "Booking opens at 8:00 on the same date one month before travel, and you can book up to the day of travel",
+          "notes": "Run jointly by Nishi-Nippon Railroad, Hita Bus and Kamenoi Bus; it also stops at Fukuoka Airport, and there's free Wi-Fi on board. Fukuoka to Yufuin Station-mae Bus Center is ¥3,250 for adults, half price for children; the Web Hayawari 7 early-booking fare is ¥2,880 (online booking and card payment only, on some buses and for a limited number of seats, paid at least 8 days before travel). At Hakata Bus Terminal, board at platform 34 on the 3rd floor."
+        }
+      },
+      "routes": {
+        "hakata|yufuinnomori|Yufuin": {
+          "from": "Hakata",
+          "to": "Yufuin",
+          "fn": "Fare ¥3,300 + reserved-seat limited express ticket ¥2,830 (regular season)"
+        },
+        "hakata|yufu|Yufuin": {
+          "from": "Hakata",
+          "to": "Yufuin",
+          "fn": "Fare ¥3,300 + unreserved limited express ticket ¥1,800; a reserved seat makes it ¥5,630 (regular season)"
+        },
+        "hakata_bt|bus_yufuin|Yufuin Station-mae Bus Center": {
+          "from": "Hakata Bus Terminal",
+          "to": "Yufuin Station-mae Bus Center",
+          "fn": "Adult one way; ¥2,880 with the Web Hayawari 7 early-booking fare"
+        },
+        "tenjin_bt|bus_yufuin|Yufuin Station-mae Bus Center": {
+          "from": "Nishitetsu Tenjin Expressway Bus Terminal",
+          "to": "Yufuin Station-mae Bus Center",
+          "fn": "Adult one way; ¥2,880 with the Web Hayawari 7 early-booking fare",
+          "tn": "No change (via Hakata Bus Terminal)"
+        }
+      },
+      "discounts": {
+        "JR 九州鐵路周遊券（北九州）": {
+          "name": "JR KYUSHU RAIL PASS (Northern Kyushu Area)",
+          "price_text": "3 days: adults ¥15,000, children ¥7,500; 5 days: adults ¥17,000, children ¥8,500",
+          "who": "Foreign nationals visiting Japan for sightseeing with Temporary Visitor status, holding a non-Japanese passport and living outside Japan",
+          "valid": "3 or 5 consecutive days",
+          "note": "The Yufuin no Mori and the Yufu are both covered. The Northern Kyushu pass includes up to 6 free seat reservations, made at JR Kyushu ticket offices or reserved-seat ticket machines; booking a D&S (Design & Story) sightseeing train such as the Yufuin no Mori online in advance costs ¥1,500 extra per journey (children half price)."
+        },
+        "とりっぷきっぷゆふいん": {
+          "name": "Yufuin highway bus return ticket (Torippu Kippu Yufuin)",
+          "price_text": "¥7,200",
+          "who": "Anyone",
+          "note": "A return ticket on the Fukuoka to Yufuin highway bus, plus an exchange voucher for a 2-day My Beppu Free pass."
+        }
+      }
+    },
+    "nagoya-takayama": {
+      "options": {
+        "hida": {
+          "name": "JR Limited Express Hida (HC85)",
+          "short": "Hida",
+          "seat": "Reserved and unreserved ordinary-car seats, plus a Green Car; all seats reserved from Dec 25, 2026 to Jan 5, 2027",
+          "freq": "From Nagoya to Takayama: 10 trains a day (7:43 to 20:17); from Takayama to Nagoya: 10 a day (6:45 to 18:48). Hida 5 is coupled at Gifu with Hida 25 from Osaka.",
+          "buy": "JR ticket offices and reserved-seat ticket machines; ticketless limited express tickets (ordinary reserved seats and Green Car) on e5489",
+          "reserve": "Reserved-seat limited express tickets go on sale at 10:00 on the same date one month before travel",
+          "notes": "Ticketless limited express ticket from Nagoya to Takayama: ordinary reserved seat adults ¥2,730, children ¥1,360; Green Car adults ¥5,000, children ¥3,900 (limited express ticket only; you buy the fare ticket separately). These are regular-season prices: ¥200 less in quiet periods, ¥200 more in busy periods and ¥400 more in peak periods."
+        },
+        "bus_takayama": {
+          "name": "Highway bus Takayama to Nagoya (Nohi Bus and partners)",
+          "short": "Highway bus",
+          "seat": "All seats reserved; booking required",
+          "freq": "From Meitetsu Bus Center to Takayama: 12 buses a day (7:00 to 20:30); from Takayama to Nagoya: 12 a day (6:30 to 19:00); some stop at Gujo-Hachiman IC.",
+          "buy": "highwaybus.com (website and app), Nohi Bus reservation center 0577-32-1688 (9:00 to 17:00), Meitetsu Highway Bus reservation center 0570-08-0489 (9:00 to 18:00)",
+          "reserve": "Bookings open one month before the travel date (the same date in the previous month); online bookings must be paid within 3 days of booking and by midnight the day before departure, or they're cancelled automatically",
+          "notes": "Run jointly by Nohi Bus, Meitetsu Bus and JR Tokai Bus. Nagoya (Meitetsu Bus Center or JR Nagoya Station) to Takayama Nohi Bus Center: adults ¥3,600 one way, ¥3,300 online. Return tickets aren't sold on board. When it's full, you can take the Gifu to Takayama route instead."
+        }
+      },
+      "routes": {
+        "nagoya|hida|Takayama": {
+          "from": "Nagoya",
+          "to": "Takayama",
+          "fn": "Limited express ticket (ordinary reserved seat, regular season) ¥2,730; the fare is extra"
+        },
+        "meitetsu_bc|bus_takayama|Takayama Nohi Bus Center": {
+          "from": "Meitetsu Bus Center",
+          "to": "Takayama Nohi Bus Center",
+          "fn": "Adult one way; ¥3,300 online"
+        },
+        "nagoya_bus|bus_takayama|Takayama Nohi Bus Center": {
+          "from": "JR Nagoya Station (bus stop)",
+          "to": "Takayama Nohi Bus Center",
+          "fn": "Adult one way; ¥3,300 online"
+        }
+      },
+      "discounts": {
+        "高山・北陸エリア周遊きっぷ": {
+          "name": "Takayama-Hokuriku Area Tourist Pass",
+          "price_text": "Adults ¥19,800, children ¥9,900",
+          "who": "Only foreign visitors holding a passport issued by a country other than Japan, with a Temporary Visitor entry stamp or sticker in it (shown when the pass is issued)",
+          "valid": "5 consecutive days",
+          "where": "Order on the official website and pick it up at a designated location, or buy an exchange order (MCO) from a designated travel agency. Seat reservations online on JR-WEST ONLINE TRAIN RESERVATION, from 10:00 one month before the travel date",
+          "note": "Unlimited rides in unreserved seats on JR limited expresses and local trains between Nagoya and Toyama (via the Tokaido and Takayama lines), with up to 6 free reserved-seat bookings on JR limited expresses and the Hokuriku Shinkansen; it also covers the Hokuriku Shinkansen between Toyama and Tsuruga (unreserved), JR lines around Osaka, and Nohi Bus routes including Shirakawa-go. From Dec 25, 2026 to Jan 5, 2027 the Hida is all-reserved, so get a free reserved-seat ticket before you board (it counts toward the 6)."
+        },
+        "JAPAN RAIL PASS（全國版）": {
+          "name": "JAPAN RAIL PASS",
+          "price_text": "Ordinary: 7 days ¥50,000, 14 days ¥80,000, 21 days ¥100,000 (official website prices; children half price); Green: 7 days ¥70,000",
+          "who": "Foreign tourists entering Japan with Temporary Visitor status (you need the Temporary Visitor stamp or sticker in your passport); also Japanese nationals living abroad who meet the conditions",
+          "valid": "7, 14 or 21 consecutive days",
+          "where": "The official JAPAN RAIL PASS website, or designated travel agencies outside Japan (exchange orders cost more)",
+          "note": "Covers JR limited expresses including the Hida, with free seat reservations."
         }
       }
     }

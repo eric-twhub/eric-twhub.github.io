@@ -4,9 +4,13 @@
 # page: /osaka/kyoto-osaka-to-nara/ | Kyoto and Osaka to Nara: Kintetsu or JR | Trains and getting around
 # page: /tokyo/tokyo-to-karuizawa/ | Tokyo to Karuizawa: Shinkansen or highway bus | Trains and getting around
 # page: /tokyo/tokyo-to-kamakura/ | Tokyo to Kamakura and Enoshima: JR, Odakyu or Enoden | Trains and getting around
-# 城市之間怎麼去六頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
+# page: /sapporo/sapporo-to-asahikawa/ | Sapporo to Asahikawa and Asahiyama Zoo: JR or highway bus | Trains and getting around
+# page: /fukuoka/fukuoka-to-dazaifu/ | Fukuoka to Dazaifu: Nishitetsu train or Tabito bus | Trains and getting around
+# page: /fukuoka/fukuoka-to-yufuin/ | Fukuoka to Yufuin: Yufuin no Mori, Yufu or highway bus | Trains and getting around
+# page: /nagoya/nagoya-to-takayama/ | Nagoya to Takayama: Limited Express Hida or highway bus | Trains and getting around
+# 城市之間怎麼去十頁的英文版。資料同 corridors.json：車資、時間、首末班、優惠票價格、upcoming 日期都直接讀 json，
 # 結論句與 FAQ 裡的數字也當場拿（算法照 gen.py「城市之間怎麼去」區段的 _cr_page）；中文頁結論句寫死的數字
-# （巴士每天幾班、網路價、特急券差價、到站時間、江之電車程車資、綠色車廂價等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
+# （巴士每天幾班、網路價、特急券差價、到站時間、江之電車程車資、綠色車廂價、動物園巴士與太宰府巴士段票價、散策きっぷ差價等）這裡改從 json 的文字欄位用正規式抓，抓不到那一句就不放。
 # 顯示的文字在 en_pages/data/corridors-en.json：corridors 底下 options 以 key、routes 以「from|opt|dest_station_en」、
 # discounts 以中文 name；首末班站名、時間補充、首末班補充、unverified、upcoming 以中文原文、conflicts 以中文 what 對應。
 # 少一項就印「英文版待更新」、那一項英文頁先不放（不會印出中文）。
@@ -979,6 +983,316 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
                   f'the last direct Shonan-Shinjuku Line train to Shinjuku leaves at {_ecr_last(c["FL"](K, "jr_shonan_shinjuku", "鎌倉"))}.'))
         return q
 
+    # ---- Sapporo to Asahikawa (Asahiyama Zoo) ----
+    def _ecr_as_nums(c):
+        K = 'sapporo-asahikawa'
+        nb = _ecr_re(r'每天 ([\d～]+) 班', c['O'](K, 'bus_asahikawa').get('freq'))
+        zf = c['FL'](K, 'zoo_bus', '旭川')
+        ap = c['disc'](K, 'Furano')
+        return dict(
+            jr=c['R'](K, 'jr_ltd', 'sapporo', 'asahikawa'), bs=c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'asahikawa_bus'),
+            loc=c['R'](K, 'jr_local', 'sapporo', 'asahikawa'),
+            njr=_ecr_n(r'每天 (\d+) 班', c['O'](K, 'jr_ltd').get('freq')),
+            nbs=nb.replace('～', ' to ') if nb else None,
+            zb=_ecr_n(r'動物園線巴士 ([\d,]+) 日圓', (c['R'](K, 'jr_ltd', 'sapporo', 'zoo') or {}).get('fare_note')),
+            zf=zf, zback=_ecr_re(r'回程動物園末班 (\d+:\d+)', (zf or {}).get('last_note')),
+            zwinter='冬季' in ((zf or {}).get('last_note') or ''),
+            znoic='不能用' in (c['O'](K, 'zoo_bus').get('ic_note') or ''),
+            ap=ap if ap and ap.get('price') else None, apd=_ecr_n(r'連續 (\d+) 天', (ap or {}).get('valid')),
+            ap_adv='事先購買' in ((ap or {}).get('price_text') or ''),
+        )
+
+    def _ecr_as_lede(c):
+        return ('There are three ways from Sapporo to Asahikawa: a JR limited express, a highway bus or local trains. For '
+                'Asahiyama Zoo, go to Asahikawa first and change to the zoo bus outside Asahikawa Station. Every number comes '
+                "from the operator's own site or official timetable.")
+
+    def _ecr_as_picks(c):
+        K = 'sapporo-asahikawa'
+        n = _ecr_as_nums(c)
+        jr, bs, loc = n['jr'], n['bs'], n['loc']
+        out = [
+            f'<b>Fastest</b>: JR Limited Express Lilac or Kamui, {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")} (fare plus reserved-seat '
+            f'limited express ticket), {c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}'
+            + (f', {n["njr"]} trains a day' if n['njr'] else '') + '; all seats are reserved.',
+            f'<b>Cheapest</b>: the highway bus Kosoku Asahikawa-go, {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}, '
+            f'{c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}' + (f', {n["nbs"]} buses a day' if n['nbs'] else '')
+            + '; board outside Sapporo Station, no seat reservations.',
+            f'<b>Local trains</b> cost only the fare, {c["fare"](K, "jr_local", "sapporo", "asahikawa")}, but take '
+            f'{c["mins"](K, "jr_local", "sapporo", "asahikawa")} with a change at Iwamizawa; '
+            + (f'that\'s {_ecr_yen(loc["fare"] - bs["fare"])} more than the bus, and slower.'
+               if loc and bs and loc.get('fare') and bs.get('fare') and loc['fare'] > bs['fare'] else 'they take much longer.'),
+        ]
+        if n['zb']:
+            zf = n['zf']
+            out.append(f'<b>On to Asahiyama Zoo</b>: change at stop 6 outside Asahikawa Station to the Asahikawa Denki Kido bus, '
+                       f'{_ecr_yen(n["zb"])}'
+                       + ((f'; {"in winter " if n["zwinter"] else ""}it leaves Asahikawa Station {_ecr_last(zf, "first")} to {_ecr_last(zf)}')
+                          if zf else '')
+                       + (f', and the last bus back from the zoo is at {n["zback"]}' if n['zback'] else '') + '.'
+                       + (' Suica and Kitaca can\'t be used on this bus.' if n['znoic'] else ''))
+        out.append(f'<b>Last trains</b>: the last JR limited express from Sapporo to Asahikawa leaves at '
+                   f'{_ecr_last(c["FL"](K, "jr_ltd", "札幌"))}, and from Asahikawa back to Sapporo at {_ecr_last(c["FL"](K, "jr_ltd", "旭川"))}; '
+                   f'the last highway bus from Asahikawa to Sapporo leaves at {_ecr_last(c["FL"](K, "bus_asahikawa", "旭川"))}.')
+        if n['ap'] and jr and jr.get('fare'):
+            p, rt = n['ap']['price'], jr['fare'] * 2
+            out.append(f'<b>Visiting Japan on a non-Japanese passport</b>: the Sapporo-Furano Area Pass is {_ecr_yen(p)}'
+                       + (' bought in advance' if n['ap_adv'] else '') + (f' ({n["apd"]} consecutive days)' if n['apd'] else '')
+                       + f'; a JR limited express return trip is {_ecr_yen(rt)}'
+                       + (', so one return trip already covers it.' if rt >= p else
+                          ', so one return trip alone doesn\'t cover it; it pays off if you also ride another leg, to Furano for example.'))
+        return out
+
+    def _ecr_as_faq(c):
+        K = 'sapporo-asahikawa'
+        z1, z2 = c['R'](K, 'jr_ltd', 'sapporo', 'zoo'), c['R'](K, 'bus_asahikawa', 'sapporo_bus', 'zoo')
+        CO = _ecr_E['corridors'][K]['options']
+        q = [
+            ('How long does it take from Sapporo to Asahikawa?',
+             f'JR limited express {c["mins"](K, "jr_ltd", "sapporo", "asahikawa")}; highway bus Kosoku Asahikawa-go '
+             f'{c["mins"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}, longer when snow slows traffic; local trains '
+             f'{c["mins"](K, "jr_local", "sapporo", "asahikawa")}.'),
+            ('What is the cheapest way from Sapporo to Asahikawa?',
+             f'The highway bus Kosoku Asahikawa-go, {c["fare"](K, "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}. The JR limited '
+             f'express is {c["fare"](K, "jr_ltd", "sapporo", "asahikawa")} and local trains {c["fare"](K, "jr_local", "sapporo", "asahikawa")}.'),
+        ]
+        if z1 and z2 and z1.get('fare') and z2.get('fare'):
+            q.append(('How do I get from Sapporo to Asahiyama Zoo?',
+                      f'Go to Asahikawa first, then change to the zoo bus outside Asahikawa Station. JR limited express plus the bus is '
+                      f'{_ecr_yen(z1["fare"])} in total; highway bus plus the zoo bus is {_ecr_yen(z2["fare"])}. The total time depends on '
+                      'how long you wait for the zoo bus at Asahikawa Station.'))
+        if c['O'](K, 'zoo_bus').get('ic_note') and (CO.get('zoo_bus') or {}).get('ic_note'):
+            q.append(('Can I use Suica on the Asahiyama Zoo bus?', _ecr_cap(CO['zoo_bus']['ic_note'])))
+        if c['O'](K, 'bus_asahikawa').get('ic_note') and (CO.get('bus_asahikawa') or {}).get('ic_note'):
+            q.append(('Can I use an IC card on the Kosoku Asahikawa-go?', _ecr_cap(CO['bus_asahikawa']['ic_note'])))
+        q.append(('What time is the last train or bus from Asahikawa back to Sapporo?',
+                  f'The last JR limited express leaves at {_ecr_last(c["FL"](K, "jr_ltd", "旭川"))}; the last highway bus leaves at '
+                  f'{_ecr_last(c["FL"](K, "bus_asahikawa", "旭川"))}.'))
+        return q
+
+    # ---- Fukuoka to Dazaifu ----
+    def _ecr_dz_nums(c):
+        K = 'fukuoka-dazaifu'
+        sk = c['disc'](K, '散策')
+        dp = c['disc'](K, '1DAY')
+        tn = c['O'](K, 'tabito').get('notes')
+        return dict(
+            nt=c['R'](K, 'nishitetsu', 'tenjin'), tb=c['R'](K, 'tabito', 'hakata_bt'),
+            jb=_ecr_n(r'太宰府段 ([\d,]+) 日圓', (c['R'](K, 'jr_bus', 'hakata_jr') or {}).get('fare_note')),
+            fl=_ecr_n(r'博多巴士總站 (\d+) 樓 \d+ 號乘車處', tn), pf=_ecr_n(r'博多巴士總站 \d+ 樓 (\d+) 號乘車處', tn),
+            sk=sk if sk and sk.get('price') else None, dp=dp if dp and dp.get('price') else None,
+            tbw=c['FL'](K, 'tabito', '博多'), tbe=c['FL'](K, 'tabito', '博多', '土休日'),
+            ic=c['O'](K, 'nishitetsu').get('ic_ok') == 'yes',
+        )
+
+    _ecr_LAB = {'seat': 'Seats: ', 'buy': 'Where to buy: '}
+
+    def _ecr_low(t):
+        # 標籤後面接的句子首字改小寫（JR、ICOCA 這類全大寫開頭的不動）
+        return t[:1].lower() + t[1:] if len(t) > 1 and t[1].islower() else t
+
+    def _ecr_ord(n):
+        return f'{n}{"st" if n == 1 else "nd" if n == 2 else "rd" if n == 3 else "th"}'
+
+    def _ecr_dz_lede(c):
+        return ("Which way to Dazaifu depends on where you're staying: near Tenjin, take the Nishitetsu train; near Hakata, take "
+                'the direct Tabito bus. The bus runs only in the daytime, so in the evening the train is the only way back. Every '
+                "number comes from the operator's own site or official timetable.")
+
+    def _ecr_dz_picks(c):
+        K = 'fukuoka-dazaifu'
+        n = _ecr_dz_nums(c)
+        tb, tbw, tbe, nt = n['tb'], n['tbw'], n['tbe'], n['nt']
+        out = [
+            f'<b>From Tenjin</b>: the Nishitetsu train, {c["fare"](K, "nishitetsu", "tenjin")}, {c["mins"](K, "nishitetsu", "tenjin")}; most '
+            'trains need a change to the Dazaifu Line at Nishitetsu Futsukaichi'
+            + ('. Suica and other transit IC cards are accepted.' if n['ic'] else '.'),
+            f'<b>From Hakata</b>: the direct Tabito bus, {c["fare"](K, "tabito", "hakata_bt")}'
+            + (f' ({_ecr_yen(tb["fare_ic"])} by IC card or contactless credit card)' if tb and tb.get('fare_ic') else '')
+            + f', {c["mins"](K, "tabito", "hakata_bt")}, no change; board at '
+            + (f'platform {n["pf"]} on the {_ecr_ord(n["fl"])} floor of ' if n['fl'] and n['pf'] else '') + 'Hakata Bus Terminal. '
+            + (f'It runs only in the daytime: on weekdays from {_ecr_last(tbw, "first")} to {_ecr_last(tbw)}'
+               + (f', on weekends and holidays until {_ecr_last(tbe)}' if tbe else '') + '.' if tbw else 'It runs only in the daytime.'),
+        ]
+        if n['jb']:
+            out.append(f'<b>With a JR Pass</b>: take the JR Kagoshima Main Line to Futsukaichi, then a Nishitetsu bus '
+                       f'({_ecr_yen(n["jb"])} for the bus).')
+        out.append(f'<b>Last trips back</b>: the last Nishitetsu train from Dazaifu to Tenjin leaves at '
+                   f'{_ecr_last(c["FL"](K, "nishitetsu", "太宰府"))} on weekdays; the last Tabito back to Hakata leaves at '
+                   f'{_ecr_last(c["FL"](K, "tabito", "太宰府"))} on weekdays and {_ecr_last(c["FL"](K, "tabito", "太宰府", "土休日"))} '
+                   'on weekends and holidays.')
+        if n['sk'] and nt and nt.get('fare'):
+            p, rt = n['sk']['price'], nt['fare'] * 2
+            out.append(f'<b>Dazaifu Sansaku Ticket</b>, {_ecr_yen(p)}: a round-trip train ticket between Tenjin and Dazaifu plus an '
+                       f'umegae-mochi voucher; '
+                       + (f'that\'s {_ecr_yen(p - rt)} more than buying the return trip separately ({_ecr_yen(rt)}).' if p > rt else
+                          f'that\'s {_ecr_yen(rt - p)} less than buying the return trip separately ({_ecr_yen(rt)}).' if p < rt else
+                          f'the same as buying the return trip separately ({_ecr_yen(rt)}).'))
+        return out
+
+    def _ecr_dz_faq(c):
+        K = 'fukuoka-dazaifu'
+        n = _ecr_dz_nums(c)
+        CO = _ecr_E['corridors'][K]
+        nt, sk, dp = n['nt'], n['sk'], n['dp']
+        q = [
+            ('How do I get from Hakata to Dazaifu?',
+             f'From Hakata Bus Terminal, take the direct Tabito bus: {c["fare"](K, "tabito", "hakata_bt")}, '
+             f'{c["mins"](K, "tabito", "hakata_bt")}, no change. Or go to Tenjin and take the Nishitetsu train: '
+             f'{c["fare"](K, "nishitetsu", "tenjin")}, {c["mins"](K, "nishitetsu", "tenjin")}.'),
+            ('Do I need to change trains from Tenjin to Dazaifu?',
+             ((CO['options'].get('nishitetsu') or {}).get('freq') if c['O'](K, 'nishitetsu').get('freq') else '')
+             or 'Most trains need a change at Nishitetsu Futsukaichi.'),
+            ('What time is the last train or bus from Dazaifu back to Fukuoka?',
+             f'On weekdays the last Nishitetsu train leaves at {_ecr_last(c["FL"](K, "nishitetsu", "太宰府"))} (change at Futsukaichi); '
+             f'the last Tabito bus leaves at {_ecr_last(c["FL"](K, "tabito", "太宰府"))} on weekdays, so in the evening the train is the '
+             'only way back.'),
+            ('Can I use Suica on the Nishitetsu train?',
+             (_ecr_cap(CO['options']['nishitetsu']['ic_note']) if c['O'](K, 'nishitetsu').get('ic_note')
+              and (CO['options'].get('nishitetsu') or {}).get('ic_note') else "This isn't confirmed yet.")),
+        ]
+        if sk and nt and nt.get('fare'):
+            p, rt = sk['price'], nt['fare'] * 2
+            q.append(('What does the Dazaifu Sansaku Ticket include?',
+                      f'It costs {_ecr_yen(p)} and includes a round-trip train ticket between Tenjin and Dazaifu, one umegae-mochi '
+                      f'voucher and discount coupons for places around Dazaifu. Buying the return trip separately is {_ecr_yen(rt)}, '
+                      + (f'a difference of {_ecr_yen(p - rt)}.' if p > rt else
+                         f'so the Sansaku Ticket is {_ecr_yen(rt - p)} cheaper.' if p < rt else 'the same price.')))
+        dpt = (CO.get('discounts') or {}).get((dp or {}).get('name'), {})
+        if dp and dpt.get('note') and dp.get('note'):
+            q.append(('Does the FUKUOKA 1DAY PASS cover Dazaifu?', f'Yes, it costs {_ecr_yen(dp["price"])}. {dpt["note"]}'))
+        return q
+
+    # ---- Fukuoka to Yufuin ----
+    def _ecr_yf_nums(c):
+        K = 'fukuoka-yufuin'
+        rp = c['disc'](K, 'KYUSHU') or c['disc'](K, '九州鐵路')
+        return dict(
+            yn=_ecr_n(r'每天 (\d+) 往返', c['O'](K, 'yufuinnomori').get('freq')),
+            yfs=_ecr_n(r'坐指定席是 ([\d,]+) 日圓', (c['R'](K, 'yufu', 'hakata') or {}).get('fare_note')),
+            bn=_ecr_n(r'每天 (\d+) 往返', c['O'](K, 'bus_yufuin').get('freq')),
+            bw=_ecr_n(r'WEB 早割 7 是 ([\d,]+) 日圓', (c['R'](K, 'bus_yufuin', 'hakata_bt') or {}).get('fare_note')),
+            rp=rp if rp and rp.get('price') else None,
+            rpd=_ecr_n(r'(\d+) 天大人', (rp or {}).get('price_text')),
+            rpfee=_ecr_n(r'每段另收 ([\d,]+) 日圓', (rp or {}).get('note')),
+            ym=c['R'](K, 'yufuinnomori', 'hakata'),
+        )
+
+    def _ecr_yf_lede(c):
+        return ('There are three ways from Hakata to Yufuin: the Yufuin no Mori sightseeing train, the regular Limited Express '
+                'Yufu and a highway bus. Both the Yufuin no Mori and the bus need booking. Every number comes from the '
+                "operator's own site or official timetable.")
+
+    def _ecr_yf_picks(c):
+        K = 'fukuoka-yufuin'
+        n = _ecr_yf_nums(c)
+        out = [
+            f'<b>For the sightseeing train</b>: Limited Express Yufuin no Mori, {c["fare"](K, "yufuinnomori", "hakata")}, '
+            f'{c["mins"](K, "yufuinnomori", "hakata")}' + (f', {n["yn"]} round trips a day' if n['yn'] else '')
+            + '; all seats are reserved, so book ahead.',
+            f'<b>Regular limited express</b>: the Yufu, {c["fare"](K, "yufu", "hakata")} unreserved'
+            + (f' or {_ecr_yen(n["yfs"])} reserved' if n['yfs'] else '') + f', {c["mins"](K, "yufu", "hakata")}.',
+            f'<b>Cheapest</b>: the highway bus Yufuin-go, {c["fare"](K, "bus_yufuin", "hakata_bt")}'
+            + (f' ({_ecr_yen(n["bw"])} with the Web Hayawari 7 early-booking fare)' if n['bw'] else '')
+            + f', {c["mins"](K, "bus_yufuin", "hakata_bt")}' + (f', {n["bn"]} round trips a day' if n['bn'] else '')
+            + '; booking required.',
+            f'<b>Last trips back</b>: from Yufuin, the last Yufuin no Mori leaves at {_ecr_last(c["FL"](K, "yufuinnomori", "由布院"))}, '
+            f'the last Yufu at {_ecr_last(c["FL"](K, "yufu", "由布院"))} and the last highway bus at '
+            f'{_ecr_last(c["FL"](K, "bus_yufuin", "由布院"))}.',
+        ]
+        ym = n['ym']
+        if n['rp'] and ym and ym.get('fare'):
+            p, rt = n['rp']['price'], ym['fare'] * 2
+            out.append(f'<b>Visiting Japan as a short-term tourist</b>: the JR KYUSHU RAIL PASS (Northern Kyushu Area) is {_ecr_yen(p)}'
+                       + (f' for {n["rpd"]} days' if n['rpd'] else '') + f'; a Yufuin no Mori return trip is {_ecr_yen(rt)}'
+                       + (', so one return trip already covers it' if rt >= p else '')
+                       + '. Booking the Yufuin no Mori online in advance costs '
+                       + (f'{_ecr_yen(n["rpfee"])} extra per journey' if n['rpfee'] else 'an extra fee per journey')
+                       + '; see Discount tickets below.')
+        return out
+
+    def _ecr_yf_faq(c):
+        K = 'fukuoka-yufuin'
+        CO = _ecr_E['corridors'][K]['options']
+
+        def both(key, a, b):
+            o, t = c['O'](K, key), CO.get(key) or {}
+            ps = [_ecr_LAB[f] + _ecr_low(t[f].rstrip('.')) for f in (a, b) if o.get(f) and t.get(f)]
+            return ('. '.join(ps) + '.') if ps else "This isn't confirmed yet."
+        return [
+            ('How do I get from Hakata to Yufuin?',
+             f'JR Limited Express Yufuin no Mori {c["fare"](K, "yufuinnomori", "hakata")}, Limited Express Yufu unreserved '
+             f'{c["fare"](K, "yufu", "hakata")}, or the highway bus Yufuin-go {c["fare"](K, "bus_yufuin", "hakata_bt")}.'),
+            ('How do I book the Yufuin no Mori?', both('yufuinnomori', 'buy', 'seat')),
+            ('What time is the last train or bus from Yufuin back to Hakata?',
+             f'The last Limited Express Yufu leaves at {_ecr_last(c["FL"](K, "yufu", "由布院"))}, the last Yufuin no Mori at '
+             f'{_ecr_last(c["FL"](K, "yufuinnomori", "由布院"))} and the last highway bus at {_ecr_last(c["FL"](K, "bus_yufuin", "由布院"))}.'),
+            ('Do I need to book the Yufuin-go highway bus?', both('bus_yufuin', 'seat', 'buy')),
+        ]
+
+    # ---- Nagoya to Takayama ----
+    def _ecr_ty_nums(c):
+        K = 'nagoya-takayama'
+        tp = c['disc'](K, '高山・北陸')
+        return dict(
+            hx=_ecr_n(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note')),
+            hn=_ecr_n(r'名古屋往高山每天 (\d+) 班', c['O'](K, 'hida').get('freq')),
+            bn=_ecr_n(r'往高山每天 (\d+) 班', c['O'](K, 'bus_takayama').get('freq')),
+            bw=_ecr_n(r'網路價 ([\d,]+) 日圓', (c['R'](K, 'bus_takayama', 'meitetsu_bc') or {}).get('fare_note')),
+            tp=tp if tp and tp.get('price') else None, tpd=_ecr_n(r'連續 (\d+) 天', (tp or {}).get('valid')),
+            tp_skg='白川鄉' in ((tp or {}).get('note') or ''),
+        )
+
+    def _ecr_ty_lede(c):
+        return ('There are two ways from Nagoya to Takayama, the JR Limited Express Hida and a highway bus, and neither needs a '
+                'change. The bus is cheaper but needs booking; the Hida is faster. Every number comes from the operator\'s own '
+                'site or official timetable.')
+
+    def _ecr_ty_picks(c):
+        K = 'nagoya-takayama'
+        n = _ecr_ty_nums(c)
+        out = [
+            f'<b>By train</b>: JR Limited Express Hida, {c["mins"](K, "hida", "nagoya")}' + (f', {n["hn"]} trains a day' if n['hn'] else '')
+            + (f'; the reserved-seat limited express ticket is {_ecr_yen(n["hx"])}, and the fare is extra' if n['hx'] else '') + '.',
+            f'<b>By bus</b>: the Takayama to Nagoya highway bus, {c["fare"](K, "bus_takayama", "meitetsu_bc")}'
+            + (f' ({_ecr_yen(n["bw"])} online)' if n['bw'] else '')
+            + f', {c["mins"](K, "bus_takayama", "meitetsu_bc")} from Meitetsu Bus Center' + (f', {n["bn"]} buses a day' if n['bn'] else '')
+            + '; all seats are reserved, so book ahead.',
+            f'<b>Last trips back</b>: the last Hida from Takayama to Nagoya leaves at {_ecr_last(c["FL"](K, "hida", "高山"))}; the last '
+            f'highway bus at {_ecr_last(c["FL"](K, "bus_takayama", "高山"))}.',
+        ]
+        if n['tp']:
+            out.append(f'<b>Visiting Japan as a short-term tourist</b>: the Takayama-Hokuriku Area Tourist Pass is {_ecr_yen(n["tp"]["price"])}'
+                       + (f' ({n["tpd"]} consecutive days)' if n['tpd'] else '')
+                       + (' and also covers Nohi Bus routes to Shirakawa-go' if n['tp_skg'] else '')
+                       + '; if you\'re going on to Shirakawa-go or Kanazawa, see Discount tickets below.')
+        return out
+
+    def _ecr_ty_faq(c):
+        K = 'nagoya-takayama'
+        n = _ecr_ty_nums(c)
+        CO = _ecr_E['corridors'][K]['options']
+        bo, bt = c['O'](K, 'bus_takayama'), CO.get('bus_takayama') or {}
+        ho, ht = c['O'](K, 'hida'), CO.get('hida') or {}
+        bk = [_ecr_LAB[f] + _ecr_low(bt[f].rstrip('.')) for f in ('seat', 'buy') if bo.get(f) and bt.get(f)]
+        q = [
+            ('How long does it take from Nagoya to Takayama?',
+             f'JR Limited Express Hida {c["mins"](K, "hida", "nagoya")}; highway bus {c["mins"](K, "bus_takayama", "meitetsu_bc")} from '
+             f'Meitetsu Bus Center and {c["mins"](K, "bus_takayama", "nagoya_bus")} from JR Nagoya Station, and possibly longer in snow.'),
+            ('How much is it from Nagoya to Takayama?',
+             f'The highway bus is {c["fare"](K, "bus_takayama", "meitetsu_bc")}. On the Hida, '
+             + (f'the reserved-seat limited express ticket is {_ecr_yen(n["hx"])}, and ' if n['hx'] else '')
+             + 'you pay the fare on top.'),
+            ('What time is the last train or bus from Takayama back to Nagoya?',
+             f'The last Hida leaves at {_ecr_last(c["FL"](K, "hida", "高山"))}; the last highway bus leaves at '
+             f'{_ecr_last(c["FL"](K, "bus_takayama", "高山"))}.'),
+            ('Do I need to book the highway bus?',
+             ('. '.join(bk) + '.') if bk else "This isn't confirmed yet."),
+        ]
+        if ho.get('seat') and ht.get('seat'):
+            q.append(('Does the Hida have unreserved seats?', 'Seats: ' + _ecr_low(ht['seat'].rstrip('.')) + '.'))
+        return q
+
     def _ecr_see(*parts):
         return lambda: ' '.join(p for p in (f() for f in parts) if p)
 
@@ -1083,6 +1397,57 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
              see_also=_ecr_see(_ecr_s1('More trips from Tokyo: ', [('/tokyo/tokyo-to-karuizawa/', 'Tokyo to Karuizawa'),
                                                                    ('/tokyo/tokyo-to-nikko/', 'Tokyo to Nikko'),
                                                                    ('/tokyo/tokyo-to-kawaguchiko/', 'Tokyo to Kawaguchiko')]))),
+        dict(url='/sapporo/sapporo-to-asahikawa/', corridors=['sapporo-asahikawa'],
+             title='Sapporo to Asahikawa (2026): JR Limited Express vs Highway Bus, Fares, Times, Last Trains and the Bus to Asahiyama Zoo',
+             h1='Sapporo to Asahikawa and Asahiyama Zoo: JR limited express or highway bus?',
+             desc=lambda c: (f'Sapporo to Asahikawa: JR Limited Express Lilac or Kamui {c["fare"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}, '
+                             f'{c["mins"]("sapporo-asahikawa", "jr_ltd", "sapporo", "asahikawa")}; highway bus Kosoku Asahikawa-go '
+                             f'{c["fare"]("sapporo-asahikawa", "bus_asahikawa", "sapporo_bus", "asahikawa_bus")}. The bus from Asahikawa '
+                             'Station to Asahiyama Zoo, first and last trains and rail passes.'),
+             lede=_ecr_as_lede, main_to={'asahikawa', 'asahikawa_bus'},
+             groups=[('sapporo-asahikawa', 'From Sapporo', {'sapporo', 'sapporo_bus'})],
+             picks=_ecr_as_picks, faq=_ecr_as_faq,
+             see_also=_ecr_see(_ecr_s1('For the zoo itself, including opening hours and the penguin walk, see ',
+                                       [('/japan-asahiyama-zoo/', 'Asahiyama Zoo')]),
+                               _ecr_s1('Flying in? See ', [('/sapporo/new-chitose-airport-to-city/', 'New Chitose Airport to Sapporo')]))),
+        dict(url='/fukuoka/fukuoka-to-dazaifu/', corridors=['fukuoka-dazaifu'],
+             title='Fukuoka to Dazaifu (2026): Nishitetsu Train vs Tabito Bus, Fares, Times, Last Trains and the Dazaifu Sansaku Ticket',
+             h1='Fukuoka to Dazaifu: Nishitetsu from Tenjin or the direct bus from Hakata',
+             desc=lambda c: (f'Fukuoka to Dazaifu: Nishitetsu train from Tenjin {c["fare"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}, '
+                             f'{c["mins"]("fukuoka-dazaifu", "nishitetsu", "tenjin")}; direct Tabito bus from Hakata Bus Terminal '
+                             f'{c["fare"]("fukuoka-dazaifu", "tabito", "hakata_bt")}. First and last trains, the Dazaifu Sansaku Ticket '
+                             'and the FUKUOKA 1DAY PASS.'),
+             lede=_ecr_dz_lede, main_to={'dazaifu', 'dazaifu_bus'},
+             groups=[('fukuoka-dazaifu', 'From Tenjin', {'tenjin'}),
+                     ('fukuoka-dazaifu', 'From Hakata', {'hakata_bt', 'hakata_jr'})],
+             picks=_ecr_dz_picks, faq=_ecr_dz_faq,
+             see_also=_ecr_see(_ecr_s1('Another popular trip from Fukuoka: ', [('/fukuoka/fukuoka-to-yufuin/', 'Fukuoka to Yufuin')]),
+                               _ecr_s1('Flying in? See ', [('/fukuoka/fukuoka-airport-to-city/', 'Fukuoka Airport to Hakata and Tenjin')]))),
+        dict(url='/fukuoka/fukuoka-to-yufuin/', corridors=['fukuoka-yufuin'],
+             title='Fukuoka to Yufuin (2026): Yufuin no Mori, Limited Express Yufu or Highway Bus, Fares, Times and Last Trains',
+             h1='Fukuoka to Yufuin: Yufuin no Mori, Limited Express Yufu or highway bus?',
+             desc=lambda c: (f'Hakata to Yufuin: Yufuin no Mori {c["fare"]("fukuoka-yufuin", "yufuinnomori", "hakata")}, Limited Express '
+                             f'Yufu unreserved {c["fare"]("fukuoka-yufuin", "yufu", "hakata")}, highway bus '
+                             f'{c["fare"]("fukuoka-yufuin", "bus_yufuin", "hakata_bt")}. Times, departures, last trips back and the '
+                             'JR KYUSHU RAIL PASS.'),
+             lede=_ecr_yf_lede, main_to={'yufuin', 'yufuin_bc'},
+             groups=[('fukuoka-yufuin', 'From Hakata', {'hakata', 'hakata_bt'}),
+                     ('fukuoka-yufuin', 'From Tenjin (highway bus)', {'tenjin_bt'})],
+             picks=_ecr_yf_picks, faq=_ecr_yf_faq,
+             see_also=_ecr_see(_ecr_s1('Another popular trip from Fukuoka: ', [('/fukuoka/fukuoka-to-dazaifu/', 'Fukuoka to Dazaifu')]),
+                               _ecr_s1('Flying in? See ', [('/fukuoka/fukuoka-airport-to-city/', 'Fukuoka Airport to Hakata and Tenjin')]))),
+        dict(url='/nagoya/nagoya-to-takayama/', corridors=['nagoya-takayama'],
+             title='Nagoya to Takayama (2026): Limited Express Hida vs Highway Bus, Times, Fares, Last Trains and Rail Passes',
+             h1='Nagoya to Takayama: Limited Express Hida or highway bus?',
+             desc=lambda c: (f'Nagoya to Takayama: JR Limited Express Hida {c["mins"]("nagoya-takayama", "hida", "nagoya")}; highway bus '
+                             f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}, '
+                             f'{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}. First and last trains, all-reserved Hida '
+                             'over the New Year and the Takayama-Hokuriku Area Tourist Pass.'),
+             lede=_ecr_ty_lede, main_to={'takayama', 'takayama_bc'},
+             groups=[('nagoya-takayama', 'From Nagoya', {'nagoya', 'meitetsu_bc', 'nagoya_bus'})],
+             picks=_ecr_ty_picks, faq=_ecr_ty_faq,
+             see_also=_ecr_see(_ecr_s1('Going on to Shirakawa-go? See ', [('/japan-takayama-shirakawago-bus/', 'Takayama to Shirakawa-go bus')]),
+                               _ecr_s1('Flying in? See ', [('/nagoya/chubu-airport-to-city/', 'Chubu Centrair Airport to Nagoya')]))),
     ]
     for _ecr_P in _ECR_PAGES:
         if all(i in _ECR for i in _ecr_P['corridors']):
