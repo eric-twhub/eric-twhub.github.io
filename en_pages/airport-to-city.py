@@ -1,14 +1,20 @@
 # page: /tokyo/narita-airport-to-city/ | Narita Airport to Tokyo: Skyliner, N'EX or bus | Trains and getting around
 # page: /tokyo/haneda-airport-to-city/ | Haneda Airport to central Tokyo: Keikyu, Monorail or bus | Trains and getting around
 # page: /osaka/kansai-airport-to-city/ | Kansai Airport to Osaka and Kyoto: Haruka, rapi:t or bus | Trains and getting around
-# 成田、羽田、關西三個機場到市區的英文版。資料同 airport-city.json：車資、時間、換車次數、優惠票價格、upcoming 日期都直接讀 json，
+# page: /sapporo/new-chitose-airport-to-city/ | New Chitose Airport to Sapporo: JR or airport bus | Trains and getting around
+# page: /nagoya/chubu-airport-to-city/ | Chubu Centrair Airport to Nagoya: μSKY, Meitetsu or bus | Trains and getting around
+# page: /fukuoka/fukuoka-airport-to-city/ | Fukuoka Airport to Hakata and Tenjin: bus or subway | Trains and getting around
+# page: /okinawa/naha-airport-to-city/ | Naha Airport to the city: Yui Rail or bus | Trains and getting around
+# 成田、羽田、關西、新千歲、中部、福岡、那霸七個機場到市區的英文版。資料同 airport-city.json：車資、時間、換車次數、優惠票價格、upcoming 日期都直接讀 json，
 # 結論句與 FAQ 的數字跟中文頁一樣當場拿（算法照 gen.py「機場進市區怎麼選」區段的 _apc_page）。
 # 顯示的文字在 en_pages/data/airport-city-en.json：options 以 key、routes 以「to|opt」、discounts 以「opt|中文 name」、
 # 售票處／unverified／suspended 以中文原文、時間補充（mins_kind 括號）以中文、upcoming 與 conflicts 以中文 what 對應；
 # 少一項就印「英文版待更新」、那一項英文頁先不放（不會印出中文）。
 # airport-city-en.json 的 _of 是翻譯當時 airport-city.json（不含 _ 開頭與 checked）的雜湊：中文改了建置會印「英文版待更新」，
 # 對照改完英文後把 _of 換成建置印出的新雜湊。中文頁寫死在 gen.py 的結論句、FAQ 也照翻在這個檔，改中文那段要記得一起改。
-# 英文頁拿掉的：台灣護照的說法（改照 who 原文寫資格）、「台灣廉航多半在第3航廈」、城市麵包屑；只寫 ¥，沒有 Klook／平台商品。
+# 英文頁拿掉的：台灣護照的說法（改照 who 原文寫資格）、「台灣廉航多半在第3航廈」「從台灣飛…降落在國際線」「台灣虎航」這類句子（改成一般敘述）、
+# 城市麵包屑（札幌、名古屋、福岡、沖繩也還沒有英文城市頁）；只寫 ¥，沒有 Klook／平台商品。
+# 新千歲、中部、福岡、那霸的結論句裡中文頁寫死的數字（直通班數、uシート 加價、站牌號碼、末班時間、μチケット）用正規式從資料文字欄位抓，抓不到那句就不放。
 # 全部全域變數用 _eap_ 開頭，json 一律重新從檔案讀（不靠中文區段留下的 APC 與 _apc_ 函式）。
 if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport-city-en.json'):
     _eap_D = json.load(open('airport-city.json', encoding='utf-8'))
@@ -23,7 +29,9 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
     _eap_chk = _eap_D['checked']
     _eap_chk_txt = f'{_EN_MON[int(_eap_chk[5:7]) - 1]} {int(_eap_chk[8:10])}, {_eap_chk[:4]}'
     _EAP_PAGE = {'NRT': '/tokyo/narita-airport-to-city/', 'HND': '/tokyo/haneda-airport-to-city/',
-                 'KIX': '/osaka/kansai-airport-to-city/'}
+                 'KIX': '/osaka/kansai-airport-to-city/', 'CTS': '/sapporo/new-chitose-airport-to-city/',
+                 'NGO': '/nagoya/chubu-airport-to-city/', 'FUK': '/fukuoka/fukuoka-airport-to-city/',
+                 'OKA': '/okinawa/naha-airport-to-city/'}
     _EAP_ICON = {'train': '🚆', 'bus': '🚌', 'ferry': '⛴️', 'taxi': '🚕'}
     _EAP_IC = {'yes': 'Yes', 'no': 'No', 'partial': 'Partly', 'unknown': 'Not stated by the operator'}
     _eap_cjk = re.compile(r'[぀-ヿ㐀-鿿！-～]')
@@ -59,12 +67,15 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
     def _eap_cap(s):
         return s[:1].upper() + s[1:]
 
+    def _eap_low(s):
+        return s[:1].lower() + s[1:]
+
     def _eap_mk(r):
         # mins_kind 括號裡的補充（從哪個航廈出發、一天幾班），日期與檢索方式拿掉；同中文頁 _apc_mk
         m = re.search(r'（(.*)）', r.get('mins_kind') or '')
         if not m:
             return ''
-        s = re.sub(r'\d{4}-\d{2}-\d{2}[，、]?', '', m.group(1)).strip('，、 ')
+        s = re.sub(r'\d{4}-\d{2}(-\d{2})?( ?起| ?時刻表| ?改正)?[，、]?', '', m.group(1)).strip('，、 ')
         if s in ('', '自由席', '京急路線檢索', '機場官網'):
             return ''
         return _eap_tr(_eap_E['mk'], s, '時間補充') or ''
@@ -124,6 +135,10 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
             cheap = min(priced, key=lambda r: r['fare']) if priced else None
             fast = min(timed, key=lambda r: _eap_min(r)) if timed else None
             sm = []
+            if cheap and fast and cheap is fast and len(priced) > 1 and len(timed) > 1:
+                sm.append(f'Cheapest and fastest: {_eap_es(oshort(cheap["opt"]))} ({_eap_yen(cheap["fare"])}, '
+                          f'{_eap_mins(fast).replace("fastest ", "")})')
+                cheap = fast = None
             if cheap and len(priced) > 1:
                 sm.append(f'Cheapest: {_eap_es(oshort(cheap["opt"]))} ({_eap_yen(cheap["fare"])})')
             if fast and len(timed) > 1:
@@ -156,6 +171,8 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
             rows = []
             for lab, f in (('Seats', 'seat'), ('Frequency', 'freq'), ('IC cards', None), ('Where to buy', 'buy'), ('Luggage', 'luggage')):
                 if f is None:
+                    if not (o.get('ic_ok') or o.get('ic_note')):
+                        continue
                     if o.get('ic_note') and not t.get('ic_note'):
                         _en_todo.append(f'機場到市區：{code} {o["key"]} 的 ic_note 沒有英文')
                     rows.append((lab, ic + (': ' + t['ic_note'] if o.get('ic_note') and t.get('ic_note') else '')))
@@ -196,7 +213,7 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                     + '</dl>' + (f'<p class="wnn">{_eap_es(t["note"])}</p>' if x.get('note') and t.get('note') else '')
                     + f'<p class="lk"><a href="{_eap_es(x["src"])}" target="_blank" rel="nofollow noopener">Official site</a></p></div>')
 
-        ups = [u for u in _eap_D['upcoming'] if code in u.get('airports', [])]
+        ups = sorted((u for u in _eap_D['upcoming'] if code in u.get('airports', [])), key=lambda u: u['date'])
         up_next = [u for u in ups if u['date'] >= _eap_today[:len(u['date'])]]
         up_past = [u for u in ups if u['date'] < _eap_today[:len(u['date'])] and u['date'] > _eap_chk[:len(u['date'])]]
         nxt = ''
@@ -339,6 +356,242 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                  'Yes, on both Keikyu and the Tokyo Monorail, and Keikyu also takes contactless credit cards. The Limousine Bus ticket '
                  'machines at the airport take IC cards.'),
             ]
+        elif code in ('CTS', 'NGO', 'FUK', 'OKA'):
+            def _rx(to, opt, pat, field='transfer_note'):
+                r = R(to, opt)
+                m = re.search(pat, (r or {}).get(field) or '')
+                return m.group(1) if m else None
+
+            def _ot(k, f):
+                return oen.get(k, {}).get(f) or ''
+
+            def _dt(x, f):
+                return (E['discounts'].get(f'{x["opt"]}|{x["name"]}') or {}).get(f) or ''
+            _tx = _ot('taxi', 'notes') if opts.get('taxi', {}).get('notes') else ''
+            _src = "every number comes from the operator's own site or timetable."
+            if code == 'CTS':
+                _otn = _rx('otaru', 'airport_rapid', r'直通小樽每天 (\d+) 班')
+                _us = _rx('sapporo', 'airport_rapid', r'uシート 加 ([\d,]+)')
+                _usx = _rx('sapporo', 'airport_rapid', r'えきねっと ([\d,]+)')
+                _stp = re.search(r'往札幌市區的巴士在國際線 (\d+) 號乘車處', a.get('terminal_note') or '')
+                _sn = next((x for x in a['discounts'] if '登別' in x['name']), None)
+                _snd = re.search(r'連續 (\d+) 天', (_sn or {}).get('valid') or '')
+                _bup = next((u for u in up_next if '巴士' in u['what']), None)
+                _jr, _bs = R('sapporo', 'airport_rapid'), R('sapporo', 'airport_bus')
+                _jr_best = bool(_jr and _bs and _jr.get('fare') and _bs.get('fare') and _jr['fare'] < _bs['fare']
+                                and _eap_min(_jr) and _eap_min(_bs) and _eap_min(_jr) < _eap_min(_bs))
+                title = 'New Chitose Airport to Sapporo: JR Rapid Airport vs Airport Bus (Fares and Times)'
+                h1 = 'New Chitose Airport to Sapporo Station, Odori, Susukino and Otaru: JR or airport bus?'
+                desc = (f"Every way from New Chitose Airport into Sapporo: JR Rapid Airport to Sapporo {fare('sapporo', 'airport_rapid')} "
+                        f"({mins('sapporo', 'airport_rapid')}), the airport bus to Sapporo Station, Odori and Susukino "
+                        f"{fare('susukino', 'airport_bus')}, JR through trains to Otaru {fare('otaru', 'airport_rapid')}. Getting from the "
+                        'international terminal, whether Suica works, whether taxis have fixed fares'
+                        + (f", and the airport bus timetable change on {_eap_ud(_bup['date'])}." if _bup else '.'))
+                lede = ('International flights arrive at the international terminal. '
+                        + ('For Sapporo Station, JR is both the fastest and the cheapest; ' if _jr_best else 'For Sapporo Station there is JR; ')
+                        + 'for hotels around Odori, Susukino and Nakajima Park, the airport bus drops you nearby. '
+                        "Find where you're staying, then check the tables below; " + _src)
+                picks = [
+                    f"Staying near <b>Sapporo Station</b>: JR Rapid Airport is {'the cheapest and the fastest, ' if _jr_best else ''}"
+                    f"{fare('sapporo', 'airport_rapid')}, {mins('sapporo', 'airport_rapid')}."
+                    + ((f' To be sure of a seat, the u-Seat reserved car (car 4) is ¥{_us} extra'
+                        + (f' (¥{_usx} booked ticketless on Eki-net)' if _usx else '') + '.') if _us else ''),
+                    f"<b>Odori, Susukino or Nakajima Park</b>: the airport bus takes you close to the hotels, {mins('odori', 'airport_bus')} "
+                    f"to Odori and {mins('susukino', 'airport_bus')} to Susukino, both {fare('susukino', 'airport_bus')}, "
+                    'with no dragging your luggage onto the subway.',
+                    f"<b>Straight to Otaru</b>: JR through trains to Otaru, {fare('otaru', 'airport_rapid')}, {mins('otaru', 'airport_rapid')}"
+                    + (f', {_otn} through trains a day' if _otn else '')
+                    + '. Take a train showing Otaru as its destination; trains for Teine or Hoshimi don\'t go to Otaru.',
+                    'Arriving at the <b>international terminal</b>: New Chitose Airport Station is on B1F of the domestic terminal; from the '
+                    'international terminal, walk there through the connecting facility (with moving walkways).'
+                    + (f' Buses into Sapporo leave from stop {_stp.group(1)} at the international terminal.' if _stp else ''),
+                ]
+                if _sn and _sn.get('price'):
+                    picks.append(f"Visiting <b>Sapporo, Otaru and Noboribetsu</b>: the {_eap_es(_sn['en'])} for non-Japanese passport "
+                                 f"holders costs from {_eap_yen(_sn['price'])}"
+                                 + (f', valid for {_snd.group(1)} consecutive days,' if _snd else ',')
+                                 + ' and covers JR from the airport to Sapporo and Otaru.')
+                faq = [
+                    ('New Chitose Airport to Sapporo: JR or bus?',
+                     f"To Sapporo Station take JR: {fare('sapporo', 'airport_rapid')} and {mins('sapporo', 'airport_rapid')}"
+                     + (', cheaper and faster than the bus. ' if _jr_best else '. ')
+                     + f"If you're staying around Odori, Susukino or Nakajima Park, take the airport bus: {fare('susukino', 'airport_bus')}, "
+                     f"{mins('susukino', 'airport_bus')} to Susukino, and you get off right in the hotel area."),
+                    ('Can I just tap in with Suica?',
+                     (_eap_cap(_ot('airport_rapid', 'ic_note')) + ' Airport bus: ' + _eap_cap(_ot('airport_bus', 'ic_note')))
+                     if _ot('airport_rapid', 'ic_note') and _ot('airport_bus', 'ic_note') else ''),
+                    ('Do I need to change trains to get to Otaru?',
+                     'Not always. ' + (f'JR runs {_otn} through trains a day to Otaru' if _otn else 'Some JR trains run through to Otaru')
+                     + f", {fare('otaru', 'airport_rapid')} and {mins('otaru', 'airport_rapid')}; at other times change at Sapporo. "
+                     'Before boarding, check that the destination shown is Otaru.'),
+                    ('Do taxis have a fixed fare?', _tx),
+                    ('What if heavy snow stops JR?',
+                     'When JR Hokkaido suspends services it suggests the airport bus or a taxi instead; buses may also be suspended or heavily '
+                     'delayed when expressways close. On snowy days, check the service information on the JR Hokkaido and bus company '
+                     'websites before you set off.'),
+                ]
+                _rp = [x for x in a['discounts'] if x['opt'] == 'airport_rapid' and _dt(x, 'price_text')]
+                if _sn and _rp:
+                    faq.append(('Are there discount tickets for foreign visitors?',
+                                "Yes, JR Hokkaido's passes all cover New Chitose Airport Station: "
+                                + '; '.join(f'{x["en"]}, {_dt(x, "price_text")}' for x in _rp) + '. Who can buy them: '
+                                + _eap_low(_dt(_sn, 'who'))))
+            elif code == 'NGO':
+                _lmn = re.search(r'每天 (\d+) 班', opts.get('centrair_limousine', {}).get('freq') or '')
+                _mtm = re.search(r'μチケット（特別車両券）([\d,]+)', opts.get('musky', {}).get('ic_note') or '')
+                _mt = f'¥{_mtm.group(1)}' if _mtm else ''
+                _t2 = re.search(r'步行約 (\d+) 分鐘', a.get('terminal_note') or '')
+                _nl = re.search(r'（(0:\d{2})', opts.get('nagoya_bus_liner', {}).get('freq') or '')
+                title = 'Chubu Centrair Airport to Nagoya: Meitetsu μSKY vs Limited Express vs Bus (Fares and Times)'
+                h1 = 'Chubu Centrair International Airport to Nagoya Station, Kanayama and Sakae: μSKY, Meitetsu Limited Express or bus?'
+                desc = (f"From Chubu Centrair into Nagoya: Meitetsu μSKY to Meitetsu Nagoya {fare('nagoya', 'musky')} "
+                        f"({mins('nagoya', 'musky')}), the Meitetsu Limited Express in a regular car {fare('nagoya', 'meitetsu_ltd_exp')}, "
+                        f"the Centrair Limousine bus to Sakae {fare('sakae', 'centrair_limousine')}. Getting from Terminal 2, taxi fares "
+                        'and the late-night bus.')
+                lede = ('From Centrair into Nagoya almost everyone takes Meitetsu; the difference is whether you pay extra for a μ-ticket '
+                        "and a reserved seat. Find the station nearest where you're staying, then check the tables below; every number "
+                        "comes from the operator's own site or the airport's.")
+                picks = [
+                    f"Staying near <b>Nagoya Station</b>: the regular cars of the Meitetsu Limited Express are the cheapest, "
+                    f"{fare('nagoya', 'meitetsu_ltd_exp')}, {mins('nagoya', 'meitetsu_ltd_exp')}; the all-reserved μSKY is "
+                    f"{fare('nagoya', 'musky')}, {mins('nagoya', 'musky')}" + (f'; the difference is the {_mt} μ-ticket.' if _mt else '.'),
+                    f"<b>Kanayama</b>: both stop there, the Limited Express {fare('kanayama', 'meitetsu_ltd_exp')} and the μSKY "
+                    f"{fare('kanayama', 'musky')}.",
+                    f"<b>Sakae or Fushimi</b>: the Centrair Limousine goes straight to Sakae, {fare('sakae', 'centrair_limousine')}, "
+                    f"{mins('sakae', 'centrair_limousine')}"
+                    + (f', but there are only {_lmn.group(1)} buses a day' if _lmn else '') + ", and it doesn't pick up at Terminal 2.",
+                    "Flying into <b>Terminal 2</b>: there's no station there; walk to Meitetsu's Central Japan International Airport Station"
+                    + (f' (about {_t2.group(1)} minutes)' if _t2 else '') + ', or take the free terminal shuttle bus.',
+                ]
+                if R('nagoya', 'nagoya_bus_liner') and _nl:
+                    picks.append(f"<b>Landing after midnight</b>: the Nagoya Bus Airport Liner leaves at {_nl.group(1)} for Nagoya Station "
+                                 f"West Exit, {fare('nagoya', 'nagoya_bus_liner')}"
+                                 + (', cash only.' if opts['nagoya_bus_liner'].get('ic_ok') == 'no' else '.'))
+                faq = [
+                    ('μSKY or the Meitetsu Limited Express?',
+                     f"The μSKY is all reserved seats: {mins('nagoya', 'musky')} to Meitetsu Nagoya, {fare('nagoya', 'musky')}"
+                     + (f' (the fare plus a {_mt} μ-ticket)' if _mt else ' (the fare plus a μ-ticket)')
+                     + f". The regular cars of the Limited Express are unreserved: {fare('nagoya', 'meitetsu_ltd_exp')}, "
+                     f"{mins('nagoya', 'meitetsu_ltd_exp')}; sitting in the Special Cars (cars 1 and 2) also needs a μ-ticket. "
+                     'To save money take a regular car on the Limited Express; to be sure of a seat take the μSKY.'),
+                    ('Can I pay for Meitetsu with an IC card or a credit card?', _eap_cap(_ot('musky', 'ic_note'))),
+                    ('Flying into Terminal 2: how do I get to the train?', tnote),
+                    ('How much is a taxi from Centrair to Nagoya?', _tx),
+                    ('Are there discount tickets for foreign visitors?',
+                     "Meitetsu's own page of discount tickets lists no airport ticket only for foreign visitors. Travel booking platforms "
+                     'sell a Meitetsu airport ticket marked as for foreign passport holders only; its price and conditions are whatever '
+                     'the platform states.'),
+                ]
+            elif code == 'FUK':
+                def _ic(to, opt):
+                    r = R(to, opt)
+                    return f' (IC {_eap_yen(r["fare_ic"])})' if r and r.get('fare_ic') and r['fare_ic'] != r.get('fare') else ''
+                _tbl = _rx('dazaifu', 'tabito', r'末班 ([\d:]+)')
+                _tcp = next((x for x in a['discounts'] if 'TOURIST CITY' in x['name']), None)
+                _shm = re.search(r'車程約 (\d+) 分鐘', opts.get('shuttle', {}).get('notes') or '')
+                _sh = f' (about {_shm.group(1)} minutes)' if _shm else ''
+                _dsm = re.search(r'國際線 ([\d、]+) 號站牌', opts.get('nishitetsu_direct', {}).get('notes') or '')
+                _ds = (' from stop' + ('s ' if '、' in _dsm.group(1) else ' ') + ' and '.join(_dsm.group(1).split('、'))
+                       + ' at the international terminal') if _dsm else ' from the international terminal'
+                _aem = re.search(r'國際線 (\d+) 號站牌', opts.get('airport_express', {}).get('notes') or '')
+                _ae = f' from stop {_aem.group(1)}' if _aem else ''
+                title = 'Fukuoka Airport to Hakata and Tenjin: Direct Bus vs Subway vs Airport Express (Fares and Times)'
+                h1 = 'Fukuoka Airport international terminal to Hakata Station, Tenjin, Dazaifu and Yufuin: bus or subway?'
+                desc = (f"Fukuoka Airport's international terminal has no subway station. To Hakata Station, the Nishitetsu direct bus is "
+                        f"{fare('hakata', 'nishitetsu_direct')} ({mins('hakata', 'nishitetsu_direct')}); to Tenjin, the Airport Express is "
+                        f"{fare('tenjin', 'airport_express')}; or take the free shuttle bus to the subway, {fare('hakata', 'subway')}. "
+                        'Plus direct buses to Dazaifu and Yufuin, taxis and passes.')
+                lede = ('International flights arrive at the international terminal, but the subway station is at the domestic terminal on the '
+                        'other side of the airport. To ride the subway you first take a free shuttle bus; if you would rather not change, '
+                        'direct buses to Hakata, Tenjin, Dazaifu and Yufuin leave from right outside the international terminal. '
+                        + _eap_cap(_src))
+                picks = [
+                    f"Staying near <b>Hakata Station</b>: the Nishitetsu direct bus{_ds}, {fare('hakata', 'nishitetsu_direct')}"
+                    f"{_ic('hakata', 'nishitetsu_direct')}, {mins('hakata', 'nishitetsu_direct')}, with no change. For the subway, first take "
+                    f"the free shuttle bus to the domestic terminal{_sh}; the subway then takes {mins('hakata', 'subway')}, "
+                    f"{fare('hakata', 'subway')}.",
+                    f"<b>Tenjin</b>: the Airport Express{_ae} goes straight to Tenjin, {fare('tenjin', 'airport_express')}"
+                    f"{_ic('tenjin', 'airport_express')}, {mins('tenjin', 'airport_express')}, and <mark>takes only IC cards and cash</mark>; "
+                    f"the shuttle bus and subway to Tenjin is {fare('tenjin', 'subway')}.",
+                    f"<b>Straight to Dazaifu</b>: the direct bus Tabito, {fare('dazaifu', 'tabito')}, {mins('dazaifu', 'tabito')}"
+                    + (f'; the last bus from the international terminal leaves around {_tbl}, so there is nothing later in the afternoon'
+                       if _tbl else '') + '.',
+                    f"<b>Straight to Yufuin</b>: the highway bus Yufuin-go, {fare('yufuin', 'yufuin_go')}, {mins('yufuin', 'yufuin_go')}; "
+                    'all seats are reserved, so book ahead.',
+                ]
+                if _tcp and _tcp.get('price'):
+                    picks.append(f"<b>Getting around the city all day</b>: the FUKUOKA TOURIST CITY PASS for foreign visitors, from "
+                                 f"{_eap_yen(_tcp['price'])}, gives a day of unlimited rides on the subway and city buses.")
+                faq = [
+                    ('How do I get to the subway from the international terminal?', tnote),
+                    ('International terminal to Hakata Station: bus or subway?',
+                     f"The Nishitetsu direct bus goes from the international terminal straight to the Chikushi Exit of Hakata Station, "
+                     f"{fare('hakata', 'nishitetsu_direct')} and {mins('hakata', 'nishitetsu_direct')}, with no change. The subway itself "
+                     f"is only {mins('hakata', 'subway')} and {fare('hakata', 'subway')} to Hakata, but you first take the free shuttle bus "
+                     f"to the domestic terminal{_sh}. With lots of luggage, take the direct bus."),
+                    ('Can I use Suica?',
+                     ('Subway: ' + _eap_cap(_ot('subway', 'ic_note')) + ' Nishitetsu direct bus: ' + _eap_cap(_ot('nishitetsu_direct', 'ic_note'))
+                      + ' Airport Express: ' + _eap_cap(_ot('airport_express', 'ic_note')))
+                     if _ot('subway', 'ic_note') and _ot('nishitetsu_direct', 'ic_note') and _ot('airport_express', 'ic_note') else ''),
+                    ('Can I take a bus straight from Fukuoka Airport to Dazaifu or Yufuin?',
+                     f"Yes, both leave from the international terminal. For Dazaifu take Tabito, {fare('dazaifu', 'tabito')} and "
+                     f"{mins('dazaifu', 'tabito')}; it only runs from the morning to the early afternoon. For Yufuin take the Yufuin-go, "
+                     f"{fare('yufuin', 'yufuin_go')} and {mins('yufuin', 'yufuin_go')}; all seats are reserved, so book ahead."),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
+            else:
+                _t5 = re.search(r'每天 (\d+) 班', opts.get('tk05', {}).get('freq') or '')
+                _yb = re.search(r'每天 (\d+) 班', opts.get('yanbaru_express', {}).get('freq') or '')
+                _lm1 = re.search(r'A 區[^；，]*?每天只有 (\d+) 班', opts.get('limousine', {}).get('freq') or '')
+                _d1 = next((x for x in a['discounts'] if '1 日乘車券' in x['name']), None)
+                _d2 = next((x for x in a['discounts'] if '2 日乘車券' in x['name']), None)
+                _bp = next((x for x in a['discounts'] if '周遊券' in x['name']), None)
+                title = 'Naha Airport to Kokusai-dori, American Village and Senagajima: Yui Rail vs Airport Bus (Fares and Times)'
+                h1 = 'Naha Airport to Kokusai-dori, American Village, Senagajima, Churaumi Aquarium and the outlet mall: monorail or bus?'
+                desc = (f"From Naha Airport: the Yui Rail to Kenchomae at the end of Kokusai-dori {fare('kokusai', 'yui_rail')} "
+                        f"({mins('kokusai', 'yui_rail')}), the direct bus to American Village in Chatan {fare('chatan', 'tk05')}, "
+                        f"Senagajima {fare('senaga', 'tk02')}, Churaumi Aquarium {fare('churaumi', 'yanbaru_express')}. Whether Suica "
+                        'works, day passes and taxis.')
+                lede = ("The Yui Rail (Okinawa's monorail) takes you into central Naha; for Chatan, Senagajima, the outlet mall and Churaumi "
+                        'Aquarium there are direct buses from the airport. Decide where you are heading first, then check the tables below; '
+                        + _src)
+                picks = [
+                    f"Staying on <b>Kokusai-dori</b>: the Yui Rail to Kenchomae Station at the west end, {fare('kokusai', 'yui_rail')}, "
+                    f"{mins('kokusai', 'yui_rail')}; to Makishi Station at the east end, {fare('makishi', 'yui_rail')}, "
+                    f"{mins('makishi', 'yui_rail')}; Miebashi Station in between is {fare('miebashi', 'yui_rail')}."
+                    + (' Suica and other transport IC cards work.' if opts.get('yui_rail', {}).get('ic_ok') == 'yes' else ''),
+                    f"<b>American Village in Chatan</b>: the TK05 goes straight to Chatan Gateway, {fare('chatan', 'tk05')}, "
+                    f"{mins('chatan', 'tk05')}" + (f', but there are only {_t5.group(1)} buses a day' if _t5 else '') + '.',
+                    f"<b>Senagajima or Outlet Mall Ashibinaa</b>: the TK02 Umikaji Liner, {fare('senaga', 'tk02')} and "
+                    f"{mins('senaga', 'tk02')} to Senagajima, {fare('ashibinaa', 'tk02')} and {mins('ashibinaa', 'tk02')} to the outlet mall"
+                    + ("; it doesn't take transport IC cards" if opts.get('tk02', {}).get('ic_ok') == 'no' else '')
+                    + ("; the last two buses of the evening don't stop at the outlet mall" if '最後兩班不停' in (opts.get('tk02', {}).get('notes') or '') else '')
+                    + '.',
+                    f"<b>Straight to Churaumi Aquarium</b>: the Yanbaru Express Bus to Kinen Koen Mae, {fare('churaumi', 'yanbaru_express')}, "
+                    f"{mins('churaumi', 'yanbaru_express')}" + (f', {_yb.group(1)} buses a day' if _yb else '') + '.',
+                ]
+                _dp = [x for x in (_d1, _d2) if x and x.get('price') and _dt(x, 'valid')]
+                faq = [
+                    ('How do I get from Naha Airport to Kokusai-dori?',
+                     f"Take the Yui Rail. The west end of Kokusai-dori is at Kenchomae Station ({fare('kokusai', 'yui_rail')}, "
+                     f"{mins('kokusai', 'yui_rail')}) and the east end at Makishi Station ({fare('makishi', 'yui_rail')}, "
+                     f"{mins('makishi', 'yui_rail')}); get off at whichever end your hotel is nearer."),
+                    ('Can I use Suica on the Yui Rail?', _eap_cap(_ot('yui_rail', 'ic_note'))),
+                    ('Does the Yui Rail have a day pass?',
+                     ('Yes, open to anyone: ' + '; '.join(f'{x["en"]}, {_eap_yen(x["price"])}, {_eap_low(_dt(x, "valid"))}' for x in _dp) + '.')
+                     if _dp else ''),
+                    ('How do I get from Naha Airport to American Village?',
+                     f"The TK05 Chatan direct shuttle to Chatan Gateway, {fare('chatan', 'tk05')} and {mins('chatan', 'tk05')}"
+                     + (f', {_t5.group(1)} buses a day' if _t5 else '')
+                     + ('; the Airport Limousine Bus (zone A) also goes to Chatan Gateway, but only '
+                        + ('once a day' if _lm1.group(1) == '1' else f'{_lm1.group(1)} times a day') + ' at the moment.' if _lm1 else '.')),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
+                if _bp and _dt(_bp, 'valid') and _dt(_bp, 'who'):
+                    _bpp = (f'from {_eap_yen(_bp["price"])}' if (_bp.get('price_text') or '').endswith('起') and _bp.get('price')
+                            else _eap_low(_dt(_bp, 'price_text')))
+                    faq.append(('Can I use the Okinawa Bus Pass on airport buses?',
+                                f'The {_bp["en"]} costs {_bpp}. {_dt(_bp, "valid")}. Who can buy it: {_eap_low(_dt(_bp, "who"))}'))
         else:
             title = 'Kansai Airport to Osaka and Kyoto: Haruka vs rapi:t vs Bus (Fares and Times)'
             h1 = 'Kansai Airport to Namba, Umeda, Kyoto, Kobe and Nara: Haruka, rapi:t or bus?'
@@ -397,12 +650,16 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                          'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}}
                                         for q, x in faq]}, ensure_ascii=False)
         other_names = {'NRT': 'Narita Airport to Tokyo', 'HND': 'Haneda Airport to central Tokyo',
-                       'KIX': 'Kansai Airport to Osaka and Kyoto'}
+                       'KIX': 'Kansai Airport to Osaka and Kyoto', 'CTS': 'New Chitose Airport to Sapporo',
+                       'NGO': 'Chubu Centrair Airport to Nagoya', 'FUK': 'Fukuoka Airport to Hakata and Tenjin',
+                       'OKA': 'Naha Airport to the city'}
         others = [(c, EN_PAGES[u]) for c, u in _EAP_PAGE.items() if c != code and EN_PAGES.get(u)]
         _lt = EN_PAGES.get('/japan-airport-last-train/')
         conf = ''
         for c in _eap_D['conflicts']:
-            if (code == 'NRT' and '京成' in c['what']) or (code == 'HND' and '京急' in c['what']) or (code == 'KIX' and '關西' in c['what']):
+            if ((code in c['airports']) if c.get('airports') else
+                    ((code == 'NRT' and '京成' in c['what']) or (code == 'HND' and '京急' in c['what'])
+                     or (code == 'KIX' and '關西' in c['what']))):
                 t = _eap_tr(_eap_E['conflicts'], c['what'], '官方寫法不一致')
                 if t:
                     conf += f'<li><b>{_eap_es(t["what"])}</b>: {_eap_es(t["text"])}</li>'
