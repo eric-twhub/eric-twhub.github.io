@@ -1,159 +1,632 @@
 {
-  "_說明": "/japan-esim-chatgpt/ 的資料。AI 開放地區只收官方清單；eSIM 只收商品頁上賣家自己寫的 IP／網路類型原文。商品頁會改，每月回查一次（Trip.com 的「資源類型／IP 地址」欄位、KKday 的描述），AI 清單每季回查。",
-  "checked": "2026-12-03",
-  "regions": [["jp", "日本"], ["tw", "台灣"], ["hk", "香港"], ["mo", "澳門"], ["sg", "新加坡"]],
-  "ai": [
-    {"name": "ChatGPT", "sub": "網頁、App 同一份清單，也適用 OpenAI API",
-     "jp": 1, "tw": 1, "hk": 0, "mo": 0, "sg": 1,
-     "src": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-     "src_name": "OpenAI 說明中心：ChatGPT and OpenAI API supported countries and territories"},
-    {"name": "Claude", "sub": "網頁、App、Claude Code、API 同一份清單",
-     "jp": 1, "tw": 1, "hk": 0, "mo": 0, "sg": 1,
-     "src": "https://www.anthropic.com/legal/supported-regions",
-     "src_name": "Anthropic：Supported Regions Policy"},
-    {"name": "Gemini 網頁版", "sub": "gemini.google.com",
-     "jp": 1, "tw": 1, "hk": 1, "mo": 1, "sg": 1,
-     "src": "https://support.google.com/gemini/answer/13575153?hl=zh-Hant",
-     "src_name": "Gemini 說明：Gemini 網頁應用程式的服務範圍"},
-    {"name": "Google AI Studio／Gemini API", "sub": "寫程式、開發者用的那一個",
-     "jp": 1, "tw": 1, "hk": 0, "mo": 0, "sg": 1,
-     "src": "https://aistudio.google.com/docs/available-regions",
-     "src_name": "Google AI Studio：Available regions for Google AI Studio and Gemini API"}
+ "_說明": "/japan-esim-ai/ 總覽與各 AI 專頁（/japan-esim-<slug>/）的資料。AI 開放地區只收官方清單（tools 每個地區：1 開放、0 清單上沒有、null 官方沒寫）；eSIM 只收商品頁上賣家自己寫的 IP／網路類型原文。專頁只列判斷得出能用的商品（IP 出口都在該 AI 的開放地區），不列不能用或看不出來的。pick 是沒有官方清單時只收的地區。商品頁每月回查，AI 清單每季回查。",
+ "checked": "2026-12-03",
+ "regions": [
+  [
+   "jp",
+   "日本"
   ],
-  "ai_nolist": [
-    {"name": "Microsoft Copilot", "says": "官方寫在全球 170 多個市場提供，例外是中國（不含香港特別行政區）與受禁運的市場。沒有逐國清單。",
-     "src": "https://support.microsoft.com/en-us/topic/26de43a1-c176-4908-bef7-29c8c37ac7ce", "src_name": "Microsoft 支援：Supported languages for Microsoft Copilot"},
-    {"name": "Perplexity", "says": "查不到官方的開放國家清單，服務條款只寫不保證在特定地區可用。",
-     "src": "https://www.perplexity.ai/hub/legal/terms-of-service", "src_name": "Perplexity 服務條款"},
-    {"name": "DeepSeek", "says": "查不到官方的開放國家清單，使用條款只寫不保證在特定司法管轄區可用。",
-     "src": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html", "src_name": "DeepSeek 使用條款"},
-    {"name": "Grok、Meta AI", "says": "查不到官方的逐國清單。", "src": null, "src_name": null}
+  [
+   "tw",
+   "台灣"
   ],
-  "ai_app_note": "Gemini 的手機 App 另有清單：網頁版說明頁寫「行動應用程式可能有不同的服務範圍」，Android 從 Play 商店下載的清單有香港、澳門，但「從 Google 助理切換到 Gemini」那份清單沒有。",
-  "ai_app_src": "https://support.google.com/gemini/answer/14579026",
-
-  "trip_src_note": "Trip.com 的 eSIM 商品頁在價格上方有兩個固定欄位：「資源類型」（本地或漫遊）和「IP 地址」。下表照欄位原文抄，順序是 Trip.com 日本上網分類頁的推薦順序。",
-  "trip": [
-    {"id": "116063167", "name": "日本 DOCOMO 原生 5G eSIM｜本地IP・All AI & TikTok", "type": "本地", "ip": "日本"},
-    {"id": "37658069", "name": "日本 SoftBank 5G 原生網路 eSIM｜日本IP・All AI & TikTok", "type": "本地", "ip": "日本"},
-    {"id": "45999298", "name": "日本 5G eSIM｜支持 Google Maps/ChatGPT", "type": "漫遊", "ip": "香港/新加坡"},
-    {"id": "53364471", "name": "日本 docomo 原生 5G eSIM｜支援 Google Maps / TikTok / ChatGPT", "type": "本地", "ip": "日本"},
-    {"id": "60668384", "name": "日本KDDI(au)原生網路5G eSIM｜可使用ChatGPT", "type": "本地", "ip": "日本"},
-    {"id": "65888019", "name": "日本 5G eSIM｜雙網・可用ChatGPT", "type": "漫遊", "ip": "香港/新加坡"},
-    {"id": "87433725", "name": "日本 DOCOMO IIJmio 5G 原生 eSIM｜日本IP・All AI & TikTok", "type": "本地", "ip": "日本"},
-    {"id": "54439224", "name": "日本 au KDDI 5G eSIM｜原生網路｜可用 AI & TikTok", "type": "本地", "ip": "日本"},
-    {"id": "90813962", "name": "日本 5G eSIM｜雙網・可用ChatGPT｜日租型/總量型", "type": "漫遊", "ip": "香港/新加坡", "rule": "china"},
-    {"id": "50656609", "name": "日本 5G eSIM｜雙網·支援ChatGPT & Google Maps", "type": "漫遊", "ip": "香港/新加坡", "rule": "gpt"},
-    {"id": "96410548", "name": "日本 KDDI 5G 本地eSIM｜支援All AI/TikTok", "type": "本地", "ip": "日本"},
-    {"id": "57492468", "name": "日本 SoftBank 5G eSIM｜全面支援 AI 與 TikTok", "type": "本地", "ip": "日本"},
-    {"id": "89609826", "name": "日本 Docomo 5G eSIM｜可用TikTok & ChatGPT", "type": "本地", "ip": "日本"},
-    {"id": "110214554", "name": "【日本】5G eSIM｜可用Google Maps/Chat GPT", "type": "漫遊", "ip": "香港", "flag": "標題寫可用 ChatGPT，IP 欄位卻只寫香港，而 OpenAI 的開放清單沒有香港"},
-    {"id": "87027462", "name": "【日本KDDI】5G eSIM｜100GB/天原生網絡｜可用TikTok & ChatGPT", "type": "本地", "ip": null, "ip_text": "沒有 IP 欄位，內文寫「日本本地IP，非漫遊服務」", "ip_inferred": "日本"},
-    {"id": "57469493", "name": "日本 5G/4G eSIM｜三網覆蓋", "type": "漫遊", "ip": "香港/新加坡"},
-    {"id": "69300542", "name": "日本 docomo 5G eSIM｜全面支援 AI 與 TikTok", "type": "本地", "ip": "日本"},
-    {"id": "97731298", "name": "日本 5G eSIM｜每日方案｜每日 1GB", "type": "漫遊", "ip": "香港"},
-    {"id": "88307332", "name": "【日本】4G｜eSIM上網卡", "type": "漫遊", "ip": null},
-    {"id": "111666445", "name": "日本 4G/5G eSIM 資料方案｜每日 500MB–5GB", "type": "漫遊", "ip": null}
+  [
+   "hk",
+   "香港"
   ],
-  "trip_rules": {
-    "china": {"quote": "eSIM會根據您正在使用的應用程式自動調整其IP地址。使用中國大陸應用程式時自動切換至香港IP；使用非中國大陸應用程式時自動切換至新加坡IP",
-              "read": "ChatGPT、Claude 不是中國大陸的 App，照這段說法會走新加坡，而新加坡在兩家的開放清單上。"},
-    "gpt": {"quote": "eSIM會根據您使用的應用程式自動調整其IP位址。使用TikTok、ChatGPT將自動使用新加坡IP，使用其他應用程式將自動使用香港IP",
-            "read": "明寫 ChatGPT 走新加坡。沒點名的 App 走香港，所以 Claude 會分到哪一邊，這段沒有說。"}
-  },
-  "trip_jp_ip_warn": {"quote": "This eSIM uses a Japanese local IP address. Some banking, streaming, and other apps may be subject to overseas access or regional restrictions.",
-                      "where": "Trip.com 日本 DOCOMO 原生 5G eSIM（116063167）英文版商品頁",
-                      "src": "https://www.trip.com/things-to-do/detail/116063167/"},
-
-  "kkday": [
-    {"id": "579625", "name": "日本原生 5G eSIM｜無限流量｜AI & TikTok 可用", "kind": "jp_ip", "quote": "日本三大電信商原生線路，本地 IP"},
-    {"id": "163781", "name": "Docomo/Softbank 日本原生 eSIM｜支援ChatGPT", "kind": "jp_ip", "quote": "Nippon SIM 所有 SIM/eSIM 皆為日本 IP 原生卡，可正常使用 ChatGPT"},
-    {"id": "615662", "name": "SoftBank 原生5G/4G 日本 eSIM｜支援各AI工具", "kind": "jp_ip", "quote": "Nippon SIM 所有SIM/eSIM 皆為日本IP 原生卡，可正常使用ChatGPT"},
-    {"id": "243815", "name": "KDDI 5G 高速原生日本eSIM｜支援ChatGPT", "kind": "native", "quote": "此eSIM由日本KDDI(au)直接提供原生網路服務，非漫遊上網"},
-    {"id": "530339", "name": "KDDI (au)日本 eSIM｜5G 高速上網", "kind": "native", "quote": "電信商 KDDI，網路類型：本地"},
-    {"id": "149025", "name": "日本 eSIM｜SoftBank 5G 高速無限流量｜日本原生網路支援 ChatGPT 及 Gemini", "kind": "native", "quote": "採用日本 SoftBank 電信原生網路，支援ChatGPT及 Gemini"},
-    {"id": "121004", "name": "日本 eSIM 無限流量 Softbank / KDDI", "kind": "roam_op", "quote": "本eSIM電信數據漫遊服務由China Mobile International Limited(中國移動國際有限公司)提供"},
-    {"id": "137689", "name": "日本 eSIM｜Docomo / KDDI / SoftBank / Rakuten｜支援ChatGPT 及 Gemini", "kind": "roam_op", "quote": "電信數據漫遊服務由Hutchison Telecommunications Hong Kong Holdings Limited(和記電訊香港控股有限公司)提供；此商品採用國際漫遊IP"},
-    {"id": "154783", "name": "日本 KDDI/Softbank 5G eSIM(加贈1日)", "kind": "roam_op", "quote": "由SmarTone Telecommunications Holdings Limited(數碼通電訊集團)提供"},
-    {"id": "283944", "name": "日本eSIM｜KDDI、SoftBank 5G 每日/總量型 eSIM", "kind": "roam_op", "quote": "本eSIM電信數據漫遊服務由China Mobile International Limited(中國移動國際有限公司)提供"},
-    {"id": "770658", "name": "日本eSIM｜每日高速用量＋無限數據｜SoftBank／KDDI｜SIMSQ 閃卡", "kind": "roam_op", "quote": "由 China Unicom (Hong Kong) Operations Limited（中國聯通（香港）運營有限公司）提供"},
-    {"id": "146851", "name": "日本eSIM卡｜無限流量不降速 KDDI/Softbank 漫遊資源（支援ChatGPT）", "kind": "roam", "quote": "KDDI/Softbank 漫遊資源（支援ChatGPT）"},
-    {"id": "165135", "name": "日本 Softbank/KDDI eSIM", "kind": "roam", "quote": "使用Softbank/KDDI電信漫遊資源"}
+  [
+   "mo",
+   "澳門"
   ],
-  "kkday_kind": {
-    "jp_ip": ["寫明日本 IP", "win", "IP 在日本，ChatGPT、Claude、Gemini 都在開放清單上。"],
-    "native": ["寫明原生／本地網路，沒寫 IP", "", "原生網路是日本電信商自己的服務，結構上 IP 不會繞到國外，但商品頁沒有直接寫 IP 在哪。"],
-    "roam_op": ["漫遊，寫了由哪家業者提供", "lose", "提供漫遊的是香港的電信業者，IP 落在哪一國商品頁沒寫。香港 IP 的話，ChatGPT、Claude 不在開放清單上。"],
-    "roam": ["漫遊，沒寫業者與 IP", "lose", "只知道是漫遊，IP 在哪一國看不出來。"]
-  },
-  "kkday_warn": {"quote": "部分應用程式（如行動支付、網銀、影音串流、短影音或 AI 應用）會依區域 IP 或安全規範進行限制，屬應用程式端機制，非網路連線故障",
-                 "where": "KKday 日本 5G eSIM｜KDDI／SoftBank（135545）商品頁"},
-
-  "others": [
-    {"what": "台灣門號直接漫遊（中華電信、遠傳、台灣大哥大）",
-     "says": "三家官網都查不到漫遊時 IP 會顯示在哪一國的說法。遠傳新聞稿只寫資料傳輸「不繞道」，沒講 IP。",
-     "read": "台灣在 ChatGPT、Claude、Gemini 的開放清單上，但漫遊時 IP 在哪官方沒寫，到了日本照下面的兩步驗一次。",
-     "link": "/japan-roaming-vs-esim/", "link_text": "漫遊和 eSIM 的價格比較"},
-    {"what": "povo 旅客 eSIM（Japan SIM、MyJapan+）",
-     "says": "KDDI 自家的服務，官方只寫「本服務僅限於日本境內使用」，沒寫 IP。",
-     "read": "日本電信商自己的門號，不是漫遊，但官方沒有直接寫 IP。",
-     "link": "/japan-povo-esim/", "link_text": "povo 旅客 eSIM 的三種買法"},
-    {"what": "Sakura Mobile",
-     "says": "官方部落格寫是日本當地網路、沒有國際漫遊（local network, no international roaming），並教讀者自己查 IP 是不是顯示日本。",
-     "read": "賣家自己說不是漫遊，IP 一樣沒直接寫。",
-     "src": "https://www.sakuramobile.jp/blog/japan-sim/local-japan-esim-vs-international-a-travelers-guide"}
-  ],
-
-  "cautions": [
-    {"t": "「可用 ChatGPT」是賣家的標題，不是 OpenAI 的保證",
-     "b": "Trip.com 有一個商品標題寫「可用Google Maps/Chat GPT」，同一頁的 IP 欄位只寫香港，而 OpenAI 的開放清單沒有香港。標題和欄位對不上的時候，看欄位。"},
-    {"t": "「香港／新加坡」不是隨機，是照 App 分流",
-     "b": "寫「香港/新加坡」的五個 Trip.com 商品，只有兩個寫出怎麼分，兩個都寫 ChatGPT 會走新加坡。另外三個沒說明，買之前問客服或到了日本自己驗。"},
-    {"t": "出國時登入出問題，回國後也可能延續",
-     "b": "OpenAI 官方寫，在支援地區註冊的帳號，到不支援的地區旅行時可能登入不了或用不了；在不支援地區連過網路，回國後也可能還看到錯誤，官方建議清除瀏覽器的快取與 Cookie、換瀏覽器或用無痕視窗。",
-     "src": "https://help.openai.com/en/articles/9131992-chatgpt-and-api-services-in-unsupported-countries-and-territories",
-     "src_name": "OpenAI 說明中心：ChatGPT and API services in unsupported countries and territories"},
-    {"t": "在不開放的地區使用，OpenAI 寫可能停權",
-     "b": "OpenAI 的開放清單頁寫，在清單以外的國家或地區存取服務，可能導致帳號被封鎖或停權。Anthropic 的政策寫的是人實際在哪裡（physically located），在不支援地區建立帳號是停權理由之一。人在日本，日本在兩家的清單上；IP 跑到香港會怎麼被判斷，兩家都沒寫。",
-     "src": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-     "src_name": "OpenAI 說明中心：ChatGPT and OpenAI API supported countries and territories"},
-    {"t": "不要靠 VPN 繞",
-     "b": "OpenAI 說明中心把 VPN 列為被擋的原因之一：VPN 會遮住原本的 IP，可能被判成可疑連線，官方建議先關掉 VPN 再試。",
-     "src": "https://help.openai.com/en/articles/7967834",
-     "src_name": "OpenAI 說明中心：Why am I getting \"Sorry, you have been blocked\" Error?"},
-    {"t": "在日本註冊 Claude 要台灣或日本的電話號碼",
-     "b": "Anthropic 寫只收支援地區的電話號碼、這一步不能跳過；免費版和 Pro 也都只給人在支援地區的使用者。台灣與日本都在清單上，人在日本註冊或付費都沒有地區問題。",
-     "src": "https://support.claude.com/en/articles/8287232-verify-your-phone-number",
-     "src_name": "Claude 說明中心：Verify your phone number"},
-    {"t": "Gemini 不能一概而論",
-     "b": "Gemini 網頁版的清單有香港、澳門，所以香港 IP 不影響網頁版；但同屬 Google 的 AI Studio／Gemini API 沒有香港。手機 App 另有一份清單。"},
-    {"t": "日本 IP 也有代價",
-     "b": "IP 在日本，換成台灣的網銀、串流這類服務可能把你當成海外連線。Trip.com 的原生 eSIM 商品頁自己寫了這一點，KKday 的漫遊商品也提醒 AI、網銀、串流可能依區域 IP 限制。要同時用台灣網銀和 AI，台灣門號留著收簡訊驗證碼，比換一張 eSIM 實際。",
-     "link": "/japan-sms-roaming/", "link_text": "台灣門號在日本收簡訊"},
-    {"t": "商品頁會改",
-     "b": "資源類型、IP 欄位、業者名稱都是賣家自己填的，下單前以當下的商品頁為準。"}
-  ],
-
-  "check_steps": [
-    {"what": "看 IP 落在哪一國", "how": "連上 eSIM 的行動網路（先關 Wi-Fi），用瀏覽器搜尋「my ip」之類的查詢服務，看它判斷你在哪個國家。"},
-    {"what": "對上面那張表", "how": "日本、台灣、新加坡：ChatGPT、Claude、Gemini 都在開放清單上。香港、澳門：ChatGPT、Claude 不在清單上，Gemini 網頁版在。"},
-    {"what": "打不開時看錯誤訊息", "how": "ChatGPT 的地區限制訊息是「OpenAI's services are not available in your country.」；Gemini 是「Gemini is currently not supported in your location」。看到這類訊息，問題在 IP 的地區，不是你的網路斷了。"}
-  ],
-
-  "unverified": [
-    {"what": "各家 AI 用什麼判斷你在哪", "why": "OpenAI 寫的是在不支援地區「連上網路」，Anthropic 寫的是人實際在哪裡，Google 沒寫。三家都沒有明寫只看 IP。"},
-    {"what": "台灣三家電信漫遊時的 IP", "why": "查不到中華電信、遠傳、台灣大哥大的官方說法。"},
-    {"what": "povo、IIJ、Sakura Mobile 的 IP", "why": "都是日本業者自己的服務，但官方沒有直接寫 IP 在日本。"},
-    {"what": "KKday 漫遊商品的 IP 國家", "why": "商品頁寫了提供漫遊的香港業者，沒寫 IP 落在哪一國，也沒寫有沒有照 App 分流。"},
-    {"what": "Gemini iOS App 的開放地區", "why": "Android 有清單，iOS 的清單沒有查到。"}
-  ],
-
-  "faq": [
-    ["日本 eSIM 可以用 ChatGPT 嗎？", "看 eSIM 連上後 IP 落在哪一國。IP 在日本、台灣、新加坡，都在 OpenAI 的開放清單上；IP 在香港、澳門就不在。Trip.com 的日本 eSIM 商品頁有「IP 地址」欄位可以直接看，寫「日本」的就沒有這個問題。"],
-    ["IP 在香港，哪些 AI 不能用？", "照各家官方清單，ChatGPT（含 OpenAI API）與 Claude 都沒有香港、澳門。Gemini 網頁版的清單反而有香港、澳門，但開發者用的 Google AI Studio／Gemini API 沒有。Copilot 官方寫中國不開放但不含香港。"],
-    ["商品寫 IP「香港／新加坡」是什麼意思？", "代表這張 eSIM 會照你用的 App 分到香港或新加坡出去。Trip.com 有兩個商品寫了規則：一個寫中國大陸的 App 走香港、其他走新加坡；一個寫 TikTok、ChatGPT 走新加坡、其他走香港。兩個都讓 ChatGPT 走新加坡。其他寫「香港／新加坡」的商品沒說明怎麼分。"],
-    ["標題寫「支援 ChatGPT」就一定能用嗎？", "不一定。那是賣家寫的。Trip.com 有一個商品標題寫可用 ChatGPT，同一頁的 IP 欄位只寫香港，而 OpenAI 的開放清單沒有香港。標題跟 IP 欄位對不上時，以 IP 欄位和 OpenAI 的清單為準。"],
-    ["用台灣門號漫遊可以用 ChatGPT 嗎？", "台灣在 ChatGPT、Claude、Gemini 的開放清單上，但中華電信、遠傳、台灣大哥大的官網都沒寫漫遊時 IP 會顯示在哪一國。到了日本先查一次自己的 IP 在哪就知道。"],
-    ["ChatGPT 在日本打不開怎麼辦？", "先查 IP 在哪一國。在香港的話，換一張 IP 寫日本的 eSIM，或回到 Wi-Fi。OpenAI 官方也寫，旅行後回國還看到錯誤，可以清除瀏覽器的快取與 Cookie、換瀏覽器或用無痕視窗；用 VPN 可能反而被擋，官方建議先關掉。"]
+  [
+   "sg",
+   "新加坡"
   ]
+ ],
+ "ai_nolist": [
+  {
+   "name": "Perplexity",
+   "says": "查不到官方的開放國家清單，服務條款只寫不保證在特定地區可用。",
+   "src": "https://www.perplexity.ai/hub/legal/terms-of-service",
+   "src_name": "Perplexity 服務條款"
+  },
+  {
+   "name": "DeepSeek",
+   "says": "查不到官方的開放國家清單，使用條款只寫不保證在特定司法管轄區可用。",
+   "src": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html",
+   "src_name": "DeepSeek 使用條款"
+  },
+  {
+   "name": "Meta AI",
+   "says": "官方只寫在 200 多個國家與地區提供，沒有逐國清單。",
+   "src": "https://ai.meta.com/get-meta-ai/",
+   "src_name": "Meta AI 官網"
+  }
+ ],
+ "trip_src_note": "Trip.com 的 eSIM 商品頁在價格上方有兩個固定欄位：「資源類型」（本地或漫遊）和「IP 地址」。下表照欄位原文抄，順序是 Trip.com 日本上網分類頁的推薦順序。",
+ "trip": [
+  {
+   "id": "116063167",
+   "name": "日本 DOCOMO 原生 5G eSIM｜本地IP・All AI & TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "37658069",
+   "name": "日本 SoftBank 5G 原生網路 eSIM｜日本IP・All AI & TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "45999298",
+   "name": "日本 5G eSIM｜支持 Google Maps/ChatGPT",
+   "type": "漫遊",
+   "ip": "香港/新加坡"
+  },
+  {
+   "id": "53364471",
+   "name": "日本 docomo 原生 5G eSIM｜支援 Google Maps / TikTok / ChatGPT",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "60668384",
+   "name": "日本KDDI(au)原生網路5G eSIM｜可使用ChatGPT",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "65888019",
+   "name": "日本 5G eSIM｜雙網・可用ChatGPT",
+   "type": "漫遊",
+   "ip": "香港/新加坡"
+  },
+  {
+   "id": "87433725",
+   "name": "日本 DOCOMO IIJmio 5G 原生 eSIM｜日本IP・All AI & TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "54439224",
+   "name": "日本 au KDDI 5G eSIM｜原生網路｜可用 AI & TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "90813962",
+   "name": "日本 5G eSIM｜雙網・可用ChatGPT｜日租型/總量型",
+   "type": "漫遊",
+   "ip": "香港/新加坡",
+   "rule": "china"
+  },
+  {
+   "id": "50656609",
+   "name": "日本 5G eSIM｜雙網·支援ChatGPT & Google Maps",
+   "type": "漫遊",
+   "ip": "香港/新加坡",
+   "rule": "gpt"
+  },
+  {
+   "id": "96410548",
+   "name": "日本 KDDI 5G 本地eSIM｜支援All AI/TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "57492468",
+   "name": "日本 SoftBank 5G eSIM｜全面支援 AI 與 TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "89609826",
+   "name": "日本 Docomo 5G eSIM｜可用TikTok & ChatGPT",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "110214554",
+   "name": "【日本】5G eSIM｜可用Google Maps/Chat GPT",
+   "type": "漫遊",
+   "ip": "香港",
+   "flag": "標題寫可用 ChatGPT，IP 欄位卻只寫香港，而 OpenAI 的開放清單沒有香港"
+  },
+  {
+   "id": "87027462",
+   "name": "【日本KDDI】5G eSIM｜100GB/天原生網絡｜可用TikTok & ChatGPT",
+   "type": "本地",
+   "ip": null,
+   "ip_text": "沒有 IP 欄位，內文寫「日本本地IP，非漫遊服務」",
+   "ip_inferred": "日本"
+  },
+  {
+   "id": "57469493",
+   "name": "日本 5G/4G eSIM｜三網覆蓋",
+   "type": "漫遊",
+   "ip": "香港/新加坡"
+  },
+  {
+   "id": "69300542",
+   "name": "日本 docomo 5G eSIM｜全面支援 AI 與 TikTok",
+   "type": "本地",
+   "ip": "日本"
+  },
+  {
+   "id": "97731298",
+   "name": "日本 5G eSIM｜每日方案｜每日 1GB",
+   "type": "漫遊",
+   "ip": "香港"
+  },
+  {
+   "id": "88307332",
+   "name": "【日本】4G｜eSIM上網卡",
+   "type": "漫遊",
+   "ip": null
+  },
+  {
+   "id": "111666445",
+   "name": "日本 4G/5G eSIM 資料方案｜每日 500MB–5GB",
+   "type": "漫遊",
+   "ip": null
+  }
+ ],
+ "trip_rules": {
+  "china": {
+   "quote": "eSIM會根據您正在使用的應用程式自動調整其IP地址。使用中國大陸應用程式時自動切換至香港IP；使用非中國大陸應用程式時自動切換至新加坡IP",
+   "read": "ChatGPT、Claude 不是中國大陸的 App，照這段說法會走新加坡，而新加坡在兩家的開放清單上。",
+   "read_tool": "賣家寫非中國大陸的 App 會走新加坡 IP"
+  },
+  "gpt": {
+   "quote": "eSIM會根據您使用的應用程式自動調整其IP位址。使用TikTok、ChatGPT將自動使用新加坡IP，使用其他應用程式將自動使用香港IP",
+   "read": "明寫 ChatGPT 走新加坡。沒點名的 App 走香港，所以 Claude 會分到哪一邊，這段沒有說。",
+   "read_tool": {
+    "chatgpt": "賣家寫 ChatGPT 會走新加坡 IP",
+    "*": "賣家寫沒點名的 App 會走香港 IP"
+   }
+  }
+ },
+ "trip_jp_ip_warn": {
+  "quote": "This eSIM uses a Japanese local IP address. Some banking, streaming, and other apps may be subject to overseas access or regional restrictions.",
+  "where": "Trip.com 日本 DOCOMO 原生 5G eSIM（116063167）英文版商品頁",
+  "src": "https://www.trip.com/things-to-do/detail/116063167/"
+ },
+ "kkday": [
+  {
+   "id": "579625",
+   "name": "日本原生 5G eSIM｜無限流量｜AI & TikTok 可用",
+   "kind": "jp_ip",
+   "quote": "日本三大電信商原生線路，本地 IP"
+  },
+  {
+   "id": "163781",
+   "name": "Docomo/Softbank 日本原生 eSIM｜支援ChatGPT",
+   "kind": "jp_ip",
+   "quote": "Nippon SIM 所有 SIM/eSIM 皆為日本 IP 原生卡，可正常使用 ChatGPT"
+  },
+  {
+   "id": "615662",
+   "name": "SoftBank 原生5G/4G 日本 eSIM｜支援各AI工具",
+   "kind": "jp_ip",
+   "quote": "Nippon SIM 所有SIM/eSIM 皆為日本IP 原生卡，可正常使用ChatGPT"
+  },
+  {
+   "id": "243815",
+   "name": "KDDI 5G 高速原生日本eSIM｜支援ChatGPT",
+   "kind": "native",
+   "quote": "此eSIM由日本KDDI(au)直接提供原生網路服務，非漫遊上網"
+  },
+  {
+   "id": "530339",
+   "name": "KDDI (au)日本 eSIM｜5G 高速上網",
+   "kind": "native",
+   "quote": "電信商 KDDI，網路類型：本地"
+  },
+  {
+   "id": "149025",
+   "name": "日本 eSIM｜SoftBank 5G 高速無限流量｜日本原生網路支援 ChatGPT 及 Gemini",
+   "kind": "native",
+   "quote": "採用日本 SoftBank 電信原生網路，支援ChatGPT及 Gemini"
+  },
+  {
+   "id": "121004",
+   "name": "日本 eSIM 無限流量 Softbank / KDDI",
+   "kind": "roam_op",
+   "quote": "本eSIM電信數據漫遊服務由China Mobile International Limited(中國移動國際有限公司)提供"
+  },
+  {
+   "id": "137689",
+   "name": "日本 eSIM｜Docomo / KDDI / SoftBank / Rakuten｜支援ChatGPT 及 Gemini",
+   "kind": "roam_op",
+   "quote": "電信數據漫遊服務由Hutchison Telecommunications Hong Kong Holdings Limited(和記電訊香港控股有限公司)提供；此商品採用國際漫遊IP"
+  },
+  {
+   "id": "154783",
+   "name": "日本 KDDI/Softbank 5G eSIM(加贈1日)",
+   "kind": "roam_op",
+   "quote": "由SmarTone Telecommunications Holdings Limited(數碼通電訊集團)提供"
+  },
+  {
+   "id": "283944",
+   "name": "日本eSIM｜KDDI、SoftBank 5G 每日/總量型 eSIM",
+   "kind": "roam_op",
+   "quote": "本eSIM電信數據漫遊服務由China Mobile International Limited(中國移動國際有限公司)提供"
+  },
+  {
+   "id": "770658",
+   "name": "日本eSIM｜每日高速用量＋無限數據｜SoftBank／KDDI｜SIMSQ 閃卡",
+   "kind": "roam_op",
+   "quote": "由 China Unicom (Hong Kong) Operations Limited（中國聯通（香港）運營有限公司）提供"
+  },
+  {
+   "id": "146851",
+   "name": "日本eSIM卡｜無限流量不降速 KDDI/Softbank 漫遊資源（支援ChatGPT）",
+   "kind": "roam",
+   "quote": "KDDI/Softbank 漫遊資源（支援ChatGPT）"
+  },
+  {
+   "id": "165135",
+   "name": "日本 Softbank/KDDI eSIM",
+   "kind": "roam",
+   "quote": "使用Softbank/KDDI電信漫遊資源"
+  }
+ ],
+ "kkday_kind": {
+  "jp_ip": [
+   "寫明日本 IP",
+   "win",
+   "IP 在日本，ChatGPT、Claude、Gemini 都在開放清單上。"
+  ],
+  "native": [
+   "寫明原生／本地網路，沒寫 IP",
+   "",
+   "原生網路是日本電信商自己的服務，結構上 IP 不會繞到國外，但商品頁沒有直接寫 IP 在哪。"
+  ],
+  "roam_op": [
+   "漫遊，寫了由哪家業者提供",
+   "lose",
+   "提供漫遊的是香港的電信業者，IP 落在哪一國商品頁沒寫。香港 IP 的話，ChatGPT、Claude 不在開放清單上。"
+  ],
+  "roam": [
+   "漫遊，沒寫業者與 IP",
+   "lose",
+   "只知道是漫遊，IP 在哪一國看不出來。"
+  ]
+ },
+ "kkday_warn": {
+  "quote": "部分應用程式（如行動支付、網銀、影音串流、短影音或 AI 應用）會依區域 IP 或安全規範進行限制，屬應用程式端機制，非網路連線故障",
+  "where": "KKday 日本 5G eSIM｜KDDI／SoftBank（135545）商品頁"
+ },
+ "others": [
+  {
+   "what": "台灣門號直接漫遊（中華電信、遠傳、台灣大哥大）",
+   "says": "三家官網都查不到漫遊時 IP 會顯示在哪一國的說法。遠傳新聞稿只寫資料傳輸「不繞道」，沒講 IP。",
+   "read": "台灣在 ChatGPT、Claude、Gemini 的開放清單上，但漫遊時 IP 在哪官方沒寫，到了日本照下面的兩步驗一次。",
+   "link": "/japan-roaming-vs-esim/",
+   "link_text": "漫遊和 eSIM 的價格比較"
+  },
+  {
+   "what": "povo 旅客 eSIM（Japan SIM、MyJapan+）",
+   "says": "KDDI 自家的服務，官方只寫「本服務僅限於日本境內使用」，沒寫 IP。",
+   "read": "日本電信商自己的門號，不是漫遊，但官方沒有直接寫 IP。",
+   "link": "/japan-povo-esim/",
+   "link_text": "povo 旅客 eSIM 的三種買法"
+  },
+  {
+   "what": "Sakura Mobile",
+   "says": "官方部落格寫是日本當地網路、沒有國際漫遊（local network, no international roaming），並教讀者自己查 IP 是不是顯示日本。",
+   "read": "賣家自己說不是漫遊，IP 一樣沒直接寫。",
+   "src": "https://www.sakuramobile.jp/blog/japan-sim/local-japan-esim-vs-international-a-travelers-guide"
+  }
+ ],
+ "cautions": [
+  {
+   "tools": "*",
+   "t": "標題寫「支援 ChatGPT」「All AI」是賣家的說法",
+   "b": "這頁只看同一頁的「IP 地址」欄位或商品說明裡寫的網路與 IP，不看標題。標題和欄位對不上的時候，看欄位。"
+  },
+  {
+   "tools": [
+    "chatgpt",
+    "claude",
+    "notebooklm"
+   ],
+   "t": "「香港/新加坡」的商品只列有寫分流規則的",
+   "b": "寫「香港/新加坡」的商品會照 App 分到其中一邊。香港不在這個 AI 的開放清單上，所以只列賣家寫明這個 AI 會走新加坡的商品；沒寫怎麼分的不列。"
+  },
+  {
+   "tools": [
+    "gemini",
+    "copilot"
+   ],
+   "t": "「香港/新加坡」分到哪一邊都可以",
+   "b": "寫「香港/新加坡」的商品會照 App 分到其中一邊，香港和新加坡都在這個 AI 的開放範圍裡，所以這類商品都列進來。"
+  },
+  {
+   "tools": [
+    "chatgpt"
+   ],
+   "t": "出國時登入出問題，回國後也可能延續",
+   "b": "OpenAI 官方寫，在支援地區註冊的帳號，到不支援的地區旅行時可能登入不了或用不了；在不支援地區連過網路，回國後也可能還看到錯誤，官方建議清除瀏覽器的快取與 Cookie、換瀏覽器或用無痕視窗。",
+   "src": "https://help.openai.com/en/articles/9131992-chatgpt-and-api-services-in-unsupported-countries-and-territories",
+   "src_name": "OpenAI 說明中心：ChatGPT and API services in unsupported countries and territories"
+  },
+  {
+   "tools": [
+    "chatgpt"
+   ],
+   "t": "在不開放的地區使用，OpenAI 寫可能停權",
+   "b": "OpenAI 的開放清單頁寫，在清單以外的國家或地區存取服務，可能導致帳號被封鎖或停權。",
+   "src": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+   "src_name": "OpenAI 說明中心：ChatGPT and OpenAI API supported countries and territories"
+  },
+  {
+   "tools": [
+    "chatgpt",
+    "*hub"
+   ],
+   "t": "不要靠 VPN 繞",
+   "b": "OpenAI 說明中心把 VPN 列為被擋的原因之一：VPN 會遮住原本的 IP，可能被判成可疑連線，官方建議先關掉 VPN 再試。",
+   "src": "https://help.openai.com/en/articles/7967834",
+   "src_name": "OpenAI 說明中心：Why am I getting \"Sorry, you have been blocked\" Error?"
+  },
+  {
+   "tools": [
+    "claude"
+   ],
+   "t": "Anthropic 看的是人在哪裡",
+   "b": "Anthropic 的政策寫的是人實際在哪裡（physically located），在不支援地區建立帳號是停權理由之一。人在日本，日本在清單上；IP 跑到香港會怎麼被判斷，官方沒寫。",
+   "src": "https://www.anthropic.com/legal/supported-regions",
+   "src_name": "Anthropic：Supported Regions Policy"
+  },
+  {
+   "tools": [
+    "claude"
+   ],
+   "t": "註冊 Claude 要台灣或日本的電話號碼",
+   "b": "Anthropic 寫只收支援地區的電話號碼、這一步不能跳過；免費版和 Pro 也都只給人在支援地區的使用者。旅遊 eSIM 多半只有數據沒有號碼，帳號在台灣先開好比較省事。",
+   "src": "https://support.claude.com/en/articles/8287232-verify-your-phone-number",
+   "src_name": "Claude 說明中心：Verify your phone number"
+  },
+  {
+   "tools": [
+    "gemini"
+   ],
+   "t": "寫程式用的 AI Studio 和網頁版不是同一份清單",
+   "b": "Gemini 網頁版和 Android App 的清單都有香港、澳門，但同屬 Google 的 AI Studio／Gemini API 沒有香港、澳門，NotebookLM 也沒有。要用 AI Studio，看 IP 寫日本的那幾張。",
+   "src": "https://aistudio.google.com/docs/available-regions",
+   "src_name": "Google AI Studio：Available regions"
+  },
+  {
+   "tools": [
+    "notebooklm"
+   ],
+   "t": "和 Gemini 網頁版的清單不一樣",
+   "b": "Gemini 網頁版和 Android App 的清單有香港、澳門，NotebookLM 的清單沒有。同樣是 Google 帳號登入，香港 IP 的 eSIM 開得了 Gemini 不代表開得了 NotebookLM。"
+  },
+  {
+   "tools": [
+    "copilot"
+   ],
+   "t": "澳門沒有被提到",
+   "b": "Microsoft 寫的例外是「中國（不含香港特別行政區）」，沒有提到澳門。這頁沒有 IP 寫澳門的商品，但遇到時以 Microsoft 的回覆為準。"
+  },
+  {
+   "tools": [
+    "grok"
+   ],
+   "t": "沒有清單，就只列 IP 在日本的",
+   "b": "xAI 沒有公布開放國家清單，香港、新加坡出口的商品能不能用，沒有官方資料可以對，所以不列。到了日本打不開時，先查 IP 在哪一國。"
+  },
+  {
+   "tools": "*",
+   "t": "日本 IP 也有代價",
+   "b": "IP 在日本，換成台灣的網銀、串流這類服務可能把你當成海外連線。Trip.com 的原生 eSIM 商品頁自己寫了這一點，KKday 的商品也提醒 AI、網銀、串流可能依區域 IP 限制。要同時用台灣網銀和 AI，台灣門號留著收簡訊驗證碼，比換一張 eSIM 實際。",
+   "link": "/japan-sms-roaming/",
+   "link_text": "台灣門號在日本收簡訊"
+  },
+  {
+   "tools": "*",
+   "t": "商品頁會改",
+   "b": "資源類型、IP 欄位、業者名稱都是賣家自己填的，下單前以當下的商品頁為準。"
+  }
+ ],
+ "check_steps": [
+  {
+   "what": "看 IP 落在哪一國",
+   "how": "連上 eSIM 的行動網路（先關 Wi-Fi），用瀏覽器搜尋「my ip」之類的查詢服務，看它判斷你在哪個國家。"
+  },
+  {
+   "what": "對照官方開放地區",
+   "how": "{allow}在{name}的官方開放清單上。"
+  },
+  {
+   "what": "打不開時看錯誤訊息",
+   "how": "看到地區限制的錯誤訊息，問題在 IP 的地區，不是你的網路斷了。換回 Wi-Fi 或換一張 IP 寫日本的 eSIM。"
+  }
+ ],
+ "unverified": [
+  {
+   "what": "各家 AI 用什麼判斷你在哪",
+   "why": "OpenAI 寫的是在不支援地區「連上網路」，Anthropic 寫的是人實際在哪裡，Google 沒寫。三家都沒有明寫只看 IP。"
+  },
+  {
+   "what": "台灣三家電信漫遊時的 IP",
+   "why": "查不到中華電信、遠傳、台灣大哥大的官方說法。"
+  },
+  {
+   "what": "povo、IIJ、Sakura Mobile 的 IP",
+   "why": "都是日本業者自己的服務，但官方沒有直接寫 IP 在日本。"
+  },
+  {
+   "what": "KKday 漫遊商品的 IP 國家",
+   "why": "商品頁寫了提供漫遊的香港業者，沒寫 IP 落在哪一國，也沒寫有沒有照 App 分流。"
+  },
+  {
+   "what": "Gemini iOS App 的開放地區",
+   "why": "Android 有清單，iOS 的清單沒有查到。"
+  }
+ ],
+ "tools": [
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "emoji": "💬",
+   "sub": "網頁、App 同一份清單，也適用 OpenAI API",
+   "jp": 1,
+   "tw": 1,
+   "hk": 0,
+   "mo": 0,
+   "sg": 1,
+   "src": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+   "src_name": "OpenAI 說明中心：ChatGPT and OpenAI API supported countries and territories",
+   "err": "OpenAI's services are not available in your country."
+  },
+  {
+   "slug": "claude",
+   "name": "Claude",
+   "emoji": "✳️",
+   "sub": "網頁、App、Claude Code、API 同一份清單",
+   "jp": 1,
+   "tw": 1,
+   "hk": 0,
+   "mo": 0,
+   "sg": 1,
+   "src": "https://www.anthropic.com/legal/supported-regions",
+   "src_name": "Anthropic：Supported Regions Policy"
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini",
+   "emoji": "✨",
+   "sub": "網頁版與 Android App（兩份清單都有香港、澳門）",
+   "jp": 1,
+   "tw": 1,
+   "hk": 1,
+   "mo": 1,
+   "sg": 1,
+   "src": "https://support.google.com/gemini/answer/13575153?hl=zh-Hant",
+   "src_name": "Gemini 說明：Gemini 網頁應用程式的服務範圍",
+   "src2": "https://support.google.com/gemini/answer/14579026?hl=en",
+   "src2_name": "Gemini Apps Help：Gemini mobile app availability",
+   "err": "Gemini is currently not supported in your location"
+  },
+  {
+   "slug": "copilot",
+   "name": "Microsoft Copilot",
+   "emoji": "🪁",
+   "sub": "官方寫 170 多個市場，例外是中國（不含香港）與禁運市場",
+   "jp": 1,
+   "tw": 1,
+   "hk": 1,
+   "mo": null,
+   "sg": 1,
+   "src": "https://support.microsoft.com/en-us/Microsoft-Copilot/supported-regions-and-languages-in-microsoft-copilot",
+   "src_name": "Microsoft 支援：Supported languages for Microsoft Copilot",
+   "read": "Microsoft 沒有逐國清單，寫的是「全球 170 多個市場，例外是中國（不含香港特別行政區）與禁運市場」。日本、台灣、新加坡不在例外裡，香港被明寫排除在例外之外；澳門沒有被提到，所以這頁不把澳門算進去。"
+  },
+  {
+   "slug": "notebooklm",
+   "name": "NotebookLM",
+   "emoji": "📓",
+   "sub": "Google 說明中心現在叫 Gemini Notebook",
+   "jp": 1,
+   "tw": 1,
+   "hk": 0,
+   "mo": 0,
+   "sg": 1,
+   "src": "https://support.google.com/notebooklm/answer/16164461?hl=en",
+   "src_name": "Gemini Notebook Help：Learn about Gemini Notebook（supported countries & territories）"
+  },
+  {
+   "slug": "grok",
+   "name": "Grok",
+   "emoji": "🌀",
+   "sub": "xAI 沒有公布開放國家清單",
+   "jp": null,
+   "tw": null,
+   "hk": null,
+   "mo": null,
+   "sg": null,
+   "pick": [
+    "jp"
+   ],
+   "src": "https://x.ai/legal/faq",
+   "src_name": "xAI Consumer FAQ",
+   "read": "xAI 的常見問題只寫「依你所在的地區」提供免費或付費方案，沒有列出哪些國家；使用政策另外寫不可以在 xAI 沒有提供服務的地區使用。沒有清單可以對，這頁只列 IP 在日本的商品（IP 欄位或商品說明寫日本，或寫日本電信商的原生網路）：IP 和你人所在的國家一致。香港、新加坡出口的商品沒列，不是確定不能用，是沒有官方資料可以判斷。"
+  }
+ ],
+ "ai_extra": [
+  {
+   "name": "Google AI Studio／Gemini API",
+   "sub": "寫程式、開發者用的那一個",
+   "jp": 1,
+   "tw": 1,
+   "hk": 0,
+   "mo": 0,
+   "sg": 1,
+   "src": "https://aistudio.google.com/docs/available-regions",
+   "src_name": "Google AI Studio：Available regions for Google AI Studio and Gemini API"
+  }
+ ],
+ "hub_faq": [
+  [
+   "日本 eSIM 能用哪些 AI？",
+   "看 eSIM 連上後 IP 落在哪一國。IP 在日本、台灣、新加坡，ChatGPT、Claude、Gemini、Copilot、NotebookLM 都在官方開放清單上；IP 在香港，ChatGPT、Claude、NotebookLM 不在清單上，Gemini 和 Copilot 可以。"
+  ],
+  [
+   "IP 在香港，哪些 AI 能用？",
+   "照官方資料，Gemini 網頁版與 Android App 的清單有香港、澳門；Microsoft 寫 Copilot 的例外是中國但不含香港。ChatGPT（含 OpenAI API）、Claude、NotebookLM、Google AI Studio 的清單都沒有香港。"
+  ],
+  [
+   "商品寫 IP「香港/新加坡」是什麼意思？",
+   "代表這張 eSIM 會照你用的 App 分到香港或新加坡出去。Trip.com 有兩個商品寫了規則：一個寫中國大陸的 App 走香港、其他走新加坡；一個寫 TikTok、ChatGPT 走新加坡、其他走香港。"
+  ],
+  [
+   "Grok、Perplexity、DeepSeek 有開放清單嗎？",
+   "查不到官方的逐國清單。Grok 的專頁只列 IP 在日本的商品；Perplexity、DeepSeek、Meta AI 官方也沒有清單可以對。"
+  ],
+  [
+   "用台灣門號漫遊可以用 AI 嗎？",
+   "台灣在這幾家的開放清單上，但中華電信、遠傳、台灣大哥大的官網都沒寫漫遊時 IP 會顯示在哪一國。到了日本先查一次自己的 IP 在哪就知道。"
+  ]
+ ],
+ "tool_faq": {
+  "chatgpt": [
+   [
+    "ChatGPT 在日本打不開怎麼辦？",
+    "先查 IP 在哪一國。在香港的話，換一張 IP 寫日本的 eSIM，或回到 Wi-Fi。OpenAI 官方也寫，旅行後回國還看到錯誤，可以清除瀏覽器的快取與 Cookie、換瀏覽器或用無痕視窗；用 VPN 可能反而被擋，官方建議先關掉。"
+   ]
+  ],
+  "claude": [
+   [
+    "在日本可以註冊 Claude 嗎？",
+    "日本在 Anthropic 的開放清單上，人在日本註冊沒有地區問題，但要用台灣或日本的電話號碼驗證。旅遊 eSIM 多半只有數據沒有號碼，出發前用台灣門號開好帳號比較省事。"
+   ]
+  ],
+  "gemini": [
+   [
+    "Gemini 用香港 IP 可以嗎？",
+    "網頁版可以，Android App 的清單也有。Gemini 網頁版與 Android App 的官方清單都有香港、澳門。但寫程式用的 Google AI Studio／Gemini API 沒有香港、澳門，NotebookLM 也沒有。"
+   ]
+  ],
+  "copilot": [
+   [
+    "Copilot 用香港 IP 可以嗎？",
+    "Microsoft 寫的例外是「中國（不含香港特別行政區）」與禁運市場，香港不在例外裡。"
+   ]
+  ],
+  "notebooklm": [
+   [
+    "NotebookLM 和 Gemini 的地區一樣嗎？",
+    "不一樣。Gemini 網頁版與 Android App 的清單有香港、澳門，NotebookLM 的清單沒有。"
+   ]
+  ],
+  "grok": [
+   [
+    "Grok 有開放國家清單嗎？",
+    "查不到。xAI 的常見問題只寫依所在地區提供免費或付費方案，使用政策寫不可以在 xAI 沒有提供服務的地區使用，但沒有列出是哪些地區。"
+   ]
+  ]
+ }
 }
