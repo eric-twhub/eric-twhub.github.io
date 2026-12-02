@@ -5,7 +5,11 @@
 # page: /nagoya/chubu-airport-to-city/ | Chubu Centrair Airport to Nagoya: μSKY, Meitetsu or bus | Trains and getting around
 # page: /fukuoka/fukuoka-airport-to-city/ | Fukuoka Airport to Hakata and Tenjin: bus or subway | Trains and getting around
 # page: /okinawa/naha-airport-to-city/ | Naha Airport to the city: Yui Rail or bus | Trains and getting around
-# 成田、羽田、關西、新千歲、中部、福岡、那霸七個機場到市區的英文版。資料同 airport-city.json：車資、時間、換車次數、優惠票價格、upcoming 日期都直接讀 json，
+# page: /sendai/sendai-airport-to-city/ | Sendai Airport to Sendai Station: Access Line train, Matsushima and Zao | Trains and getting around
+# page: /hiroshima/hiroshima-airport-to-city/ | Hiroshima Airport to the city: Limousine Bus or JR via Shiraichi | Trains and getting around
+# page: /hakodate/hakodate-airport-to-city/ | Hakodate Airport to Hakodate Station: airport shuttle or Hakodate Bus | Trains and getting around
+# page: /kagoshima/kagoshima-airport-to-city/ | Kagoshima Airport to Kagoshima-Chuo and Tenmonkan: airport bus | Trains and getting around
+# 成田、羽田、關西、新千歲、中部、福岡、那霸、仙台、廣島、函館、鹿兒島十一個機場到市區的英文版。資料同 airport-city.json：車資、時間、換車次數、優惠票價格、upcoming 日期都直接讀 json，
 # 結論句與 FAQ 的數字跟中文頁一樣當場拿（算法照 gen.py「機場進市區怎麼選」區段的 _apc_page）。
 # 顯示的文字在 en_pages/data/airport-city-en.json：options 以 key、routes 以「to|opt」、discounts 以「opt|中文 name」、
 # 售票處／unverified／suspended 以中文原文、時間補充（mins_kind 括號）以中文、upcoming 與 conflicts 以中文 what 對應；
@@ -15,6 +19,8 @@
 # 英文頁拿掉的：台灣護照的說法（改照 who 原文寫資格）、「台灣廉航多半在第3航廈」「從台灣飛…降落在國際線」「台灣虎航」這類句子（改成一般敘述）、
 # 城市麵包屑（札幌、名古屋、福岡、沖繩也還沒有英文城市頁）；只寫 ¥，沒有 Klook／平台商品。
 # 新千歲、中部、福岡、那霸的結論句裡中文頁寫死的數字（直通班數、uシート 加價、站牌號碼、末班時間、μチケット）用正規式從資料文字欄位抓，抓不到那句就不放。
+# 仙台、廣島、函館、鹿兒島同樣照中文頁的正規式抓（班數、班距、末班、藏王巴士期間、乘合計程車每人價、首末班），抓不到那句就不放；
+# 「比較快／比較便宜」「車程比進市區短」這類比較句改成當場比資料，不成立就換一般敘述。
 # 全部全域變數用 _eap_ 開頭，json 一律重新從檔案讀（不靠中文區段留下的 APC 與 _apc_ 函式）。
 if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport-city-en.json'):
     _eap_D = json.load(open('airport-city.json', encoding='utf-8'))
@@ -31,7 +37,9 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
     _EAP_PAGE = {'NRT': '/tokyo/narita-airport-to-city/', 'HND': '/tokyo/haneda-airport-to-city/',
                  'KIX': '/osaka/kansai-airport-to-city/', 'CTS': '/sapporo/new-chitose-airport-to-city/',
                  'NGO': '/nagoya/chubu-airport-to-city/', 'FUK': '/fukuoka/fukuoka-airport-to-city/',
-                 'OKA': '/okinawa/naha-airport-to-city/'}
+                 'OKA': '/okinawa/naha-airport-to-city/', 'SDJ': '/sendai/sendai-airport-to-city/',
+                 'HIJ': '/hiroshima/hiroshima-airport-to-city/', 'HKD': '/hakodate/hakodate-airport-to-city/',
+                 'KOJ': '/kagoshima/kagoshima-airport-to-city/'}
     _EAP_ICON = {'train': '🚆', 'bus': '🚌', 'ferry': '⛴️', 'taxi': '🚕'}
     _EAP_IC = {'yes': 'Yes', 'no': 'No', 'partial': 'Partly', 'unknown': 'Not stated by the operator'}
     _eap_cjk = re.compile(r'[぀-ヿ㐀-鿿！-～]')
@@ -356,7 +364,7 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                  'Yes, on both Keikyu and the Tokyo Monorail, and Keikyu also takes contactless credit cards. The Limousine Bus ticket '
                  'machines at the airport take IC cards.'),
             ]
-        elif code in ('CTS', 'NGO', 'FUK', 'OKA'):
+        elif code in ('CTS', 'NGO', 'FUK', 'OKA', 'SDJ', 'HIJ', 'HKD', 'KOJ'):
             def _rx(to, opt, pat, field='transfer_note'):
                 r = R(to, opt)
                 m = re.search(pat, (r or {}).get(field) or '')
@@ -369,6 +377,17 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                 return (E['discounts'].get(f'{x["opt"]}|{x["name"]}') or {}).get(f) or ''
             _tx = _ot('taxi', 'notes') if opts.get('taxi', {}).get('notes') else ''
             _src = "every number comes from the operator's own site or timetable."
+            _own = "Every number comes from the operator's own site or the airport's."
+
+            def _ox(k, pat, field='freq'):
+                m = re.search(pat, opts.get(k, {}).get(field) or '')
+                return m.group(1) if m else None
+
+            def _rv(to, opt, k='fare'):
+                return (R(to, opt) or {}).get(k)
+
+            def _per(n, one, many):
+                return f', {n} {one if n == "1" else many} a day' if n else ''
             if code == 'CTS':
                 _otn = _rx('otaru', 'airport_rapid', r'直通小樽每天 (\d+) 班')
                 _us = _rx('sapporo', 'airport_rapid', r'uシート 加 ([\d,]+)')
@@ -539,7 +558,7 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                      f"{fare('yufuin', 'yufuin_go')} and {mins('yufuin', 'yufuin_go')}; all seats are reserved, so book ahead."),
                     ('Do taxis have a fixed fare?', _tx),
                 ]
-            else:
+            elif code == 'OKA':
                 _t5 = re.search(r'每天 (\d+) 班', opts.get('tk05', {}).get('freq') or '')
                 _yb = re.search(r'每天 (\d+) 班', opts.get('yanbaru_express', {}).get('freq') or '')
                 _lm1 = re.search(r'A 區[^；，]*?每天只有 (\d+) 班', opts.get('limousine', {}).get('freq') or '')
@@ -592,6 +611,191 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
                             else _eap_low(_dt(_bp, 'price_text')))
                     faq.append(('Can I use the Okinawa Bus Pass on airport buses?',
                                 f'The {_bp["en"]} costs {_bpp}. {_dt(_bp, "valid")}. Who can buy it: {_eap_low(_dt(_bp, "who"))}'))
+            elif code == 'SDJ':
+                _n = _ox('access_line', r'每天 (\d+) 班')
+                _iv = _ox('access_line', r'白天每 (\d+) 分鐘一班')
+                _ss = (_ox('access_line', r'往松島海岸的末班車 (\d+:\d+) 從仙台發車', 'notes')
+                       or _rx('matsushima', 'access_line', r'往松島海岸的末班車 (\d+:\d+)'))
+                _yn = _ox('yamagata_bus', r'每天 (\d+) 班')
+                _zp = re.search(r'(\d{4})-(\d{2})-(\d{2})～(\d{4})-(\d{2})-(\d{2})', opts.get('zao_bus', {}).get('freq') or '')
+                _sap = next((x for x in a['discounts'] if 'Sendai Area' in x['name']), None)
+                _jep = next((x for x in a['discounts'] if 'JR EAST PASS' in x['name']), None)
+                _sic = _rv('sendai', 'access_line', 'fare_ic')
+                title = ('Sendai Airport to Sendai Station: Sendai Airport Access Line Fares, Times and Trains '
+                         '(plus Matsushima, Yamagata and Zao Onsen)')
+                h1 = 'Sendai Airport to Sendai Station, Matsushima and Yamagata'
+                desc = (f"From Sendai Airport into Sendai: the Sendai Airport Access Line runs straight to JR Sendai Station, "
+                        f"{fare('sendai', 'access_line')} ({mins('sendai', 'access_line')}). How to change for Matsushima-Kaigan, buses to "
+                        'Yamagata and Zao Onsen, whether Suica works, and the JR EAST PASS and Sendai Area Pass.')
+                lede = ('From Sendai Airport, the Sendai Airport Access Line runs straight to JR Sendai Station with no change. The scheduled '
+                        "buses listed on the airport's site only go to Yamagata, Natori, Iwanuma and, in winter, the ski resorts. " + _own)
+                picks = [
+                    f"<b>Sendai Station</b>: the Sendai Airport Access Line, {fare('sendai', 'access_line')}"
+                    + (f' (IC {_eap_yen(_sic)})' if _sic and _sic != _rv('sendai', 'access_line') else '')
+                    + f", {mins('sendai', 'access_line')}" + _per(_n, 'train', 'trains')
+                    + (f', every {_iv} minutes during the day' if _iv else '')
+                    + ('; just tap in with Suica.' if opts.get('access_line', {}).get('ic_ok') == 'yes' else '.'),
+                    f"<b>Matsushima-Kaigan</b>: change at Sendai Station to the JR Senseki Line; the two legs add up to "
+                    f"{mins('matsushima', 'access_line')}, not counting the change"
+                    + (f'; the last train from Sendai to Matsushima-Kaigan leaves at {_ss}' if _ss else '') + '.',
+                ]
+                if R('yamagata', 'yamagata_bus'):
+                    picks.append(f"<b>Yamagata</b>: the Yamako Bus runs direct, {fare('yamagata', 'yamagata_bus')}, "
+                                 f"{mins('yamagata', 'yamagata_bus')}" + _per(_yn, 'bus', 'buses').replace(', ', ', only ', 1) + '.')
+                if R('zao', 'zao_bus') and _zp:
+                    picks.append(f"<b>Zao Onsen in winter</b>: a direct bus runs from {_EN_MON[int(_zp.group(2)) - 1]} {int(_zp.group(3))} "
+                                 f"to {_EN_MON[int(_zp.group(5)) - 1]} {int(_zp.group(6))}, {fare('zao', 'zao_bus')}, "
+                                 f"{mins('zao', 'zao_bus')}; booking required.")
+                if _sap and _sap.get('price') and _rv('sendai', 'access_line'):
+                    picks.append(f"<b>Non-Japanese passport holders</b>: the Sendai Area Pass is {_eap_yen(_sap['price'])} for one day and "
+                                 f"covers the Sendai Airport Access Line; a return trip from the airport to Sendai Station is "
+                                 f"{_eap_yen(_rv('sendai', 'access_line') * 2)}."
+                                 + (f" Where to buy: {_eap_low(_dt(_sap, 'where'))}." if _dt(_sap, 'where') else ''))
+                faq = [
+                    ('How long does it take from Sendai Airport to Sendai Station, and how much is it?',
+                     f"The Sendai Airport Access Line is {fare('sendai', 'access_line')} and {mins('sendai', 'access_line')}; every train "
+                     'runs through to Sendai Station, with no change on the way.'),
+                    ('Can I use Suica on the Sendai Airport Access Line?', _eap_cap(_ot('access_line', 'ic_note'))),
+                    ('Is there a bus from Sendai Airport to Sendai Station?',
+                     "The scheduled buses listed on the airport's site only go to Yamagata, Natori, Iwanuma and the ski resorts in winter; "
+                     'to get into Sendai, take the Sendai Airport Access Line.'),
+                    ('How do I get from Sendai Airport to Matsushima?',
+                     f"Take the Sendai Airport Access Line to Sendai Station and change to the JR Senseki Line for Matsushima-Kaigan; the two "
+                     f"legs add up to {mins('matsushima', 'access_line')}, plus time to change."),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
+                if _jep and _jep.get('price') and _dt(_jep, 'valid') and _dt(_jep, 'who'):
+                    faq.append(('Does the JR EAST PASS cover the Sendai Airport Access Line?',
+                                f"{_jep['en']}: {_eap_low(_dt(_jep, 'valid'))}. Who can buy it: {_eap_low(_dt(_jep, 'who'))}"))
+            elif code == 'HIJ':
+                _n1 = _ox('limo_station', r'每天 (\d+) 班')
+                _sx = re.search(r'每人 ([\d,]+)～([\d,]+) 円', (R('miyajimaguchi', 'miyajima_taxi') or {}).get('transfer_note')
+                                or opts.get('miyajima_taxi', {}).get('notes') or '')
+                _sxt = f'¥{_sx.group(1)}–{_sx.group(2)} per person' if _sx else ''
+                _ls, _hk = _rv('hiroshima_st', 'limo_station'), _rv('hiroshima_st', 'hakuichi_bus')
+                title = 'Hiroshima Airport to Hiroshima Station: Limousine Bus vs JR via Shiraichi, plus Miyajimaguchi (Fares and Times)'
+                h1 = 'Hiroshima Airport to Hiroshima Station, Kamiyacho and Miyajimaguchi'
+                desc = (f"From Hiroshima Airport into the city: the Limousine Bus to Hiroshima Station {fare('hiroshima_st', 'limo_station')} "
+                        f"({mins('hiroshima_st', 'limo_station')}) and to Hiroshima Bus Center in Kamiyacho {fare('kamiyacho', 'limo_bc')}; "
+                        'the bus to Shiraichi Station for JR, the shared taxi to Miyajimaguchi, and whether Suica works.')
+                lede = ('Hiroshima Airport has no rail link, so most people take the Hiroshima Airport Limousine Bus into the city. It runs on '
+                        'two routes: one to Hiroshima Station and one to Hiroshima Bus Center (Kamiyacho). ' + _own)
+                picks = [
+                    f"Staying around <b>Hiroshima Station</b>: the Limousine Bus, {fare('hiroshima_st', 'limo_station')}, "
+                    f"{mins('hiroshima_st', 'limo_station')}" + _per(_n1, 'bus', 'buses') + '.',
+                    f"<b>Kamiyacho, Peace Memorial Park or Hatchobori</b>: take a bus for Hiroshima Bus Center, {fare('kamiyacho', 'limo_bc')}, "
+                    f"{mins('kamiyacho', 'limo_bc')}.",
+                ]
+                if _ls and _hk and _hk < _ls:
+                    picks.append(f"<b>To save a little</b>: the bus to Shiraichi Station, then the JR Sanyo Line to Hiroshima Station, "
+                                 f"{fare('hiroshima_st', 'hakuichi_bus')}, {_eap_yen(_ls - _hk)} less than the Limousine Bus; but you change "
+                                 f"trains, and it takes {mins('hiroshima_st', 'hakuichi_bus')}.")
+                if R('miyajimaguchi', 'miyajima_taxi'):
+                    picks.append('<b>Straight to Miyajima</b>: the Miyajimaguchi shared taxi, '
+                                 + (_sxt or fare('miyajimaguchi', 'miyajima_taxi'))
+                                 + f", {mins('miyajimaguchi', 'miyajima_taxi')}; booking required.")
+                if opts.get('limo_station', {}).get('ic_ok') == 'yes':
+                    picks.append('The Limousine Bus takes Suica and other transport IC cards, and contactless credit cards too.')
+                faq = [
+                    ('How long does it take from Hiroshima Airport to Hiroshima Station, and how much is it?',
+                     f"The Limousine Bus is {fare('hiroshima_st', 'limo_station')} and {mins('hiroshima_st', 'limo_station')}, with no change."),
+                    ('Which bus goes to Peace Memorial Park?',
+                     f"Take a Limousine Bus for Hiroshima Bus Center, {fare('kamiyacho', 'limo_bc')} and {mins('kamiyacho', 'limo_bc')}; the "
+                     'Bus Center is in Kamiyacho, the closest stop to Peace Memorial Park.'),
+                    ('Can I use Suica on the Limousine Bus?', _eap_cap(_ot('limo_station', 'ic_note'))),
+                    ('How do I get from Hiroshima Airport to Miyajima?',
+                     'The Miyajimaguchi shared taxi goes direct' + (f', {_sxt}' if _sxt else '')
+                     + f", {mins('miyajimaguchi', 'miyajima_taxi')}; booking required. Or take the bus to Shiraichi Station and change to the "
+                     f"JR Sanyo Line, {mins('miyajimaguchi', 'hakuichi_bus')}; on some trains you change again at Hiroshima Station."),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
+            elif code == 'HKD':
+                _tn = _ox('teisan', r'每天 (\d+) 班')
+                _n96 = _ox('hakobus_96', r'每天 (\d+) 班')
+                _nop = '函館市電、函館巴士的 1 日券不能搭' in (opts.get('teisan', {}).get('ic_note') or '')
+                _ts, _hb = R('hakodate_st', 'teisan'), R('hakodate_st', 'hakobus_96')
+                _cmp = bool(_ts and _hb and _ts.get('fare') and _hb.get('fare') and _ts['fare'] > _hb['fare']
+                            and _eap_min(_ts) and _eap_min(_hb) and _eap_min(_ts) < _eap_min(_hb))
+                title = ('Hakodate Airport to Hakodate Station: Airport Shuttle vs Hakodate Bus, plus Yunokawa Onsen and Goryokaku '
+                         '(Fares and Times)')
+                h1 = 'Hakodate Airport to Hakodate Station, Yunokawa Onsen and Goryokaku'
+                desc = (f"From Hakodate Airport into the city: the airport shuttle bus to Hakodate Station {fare('hakodate_st', 'teisan')} "
+                        f"({mins('hakodate_st', 'teisan')}), Hakodate Bus Route 96 {fare('hakodate_st', 'hakobus_96')}; which bus to take "
+                        'for Yunokawa Onsen and Goryokaku, and whether Suica works.')
+                lede = ('Hakodate Airport has no rail link, so you take a bus into the city: '
+                        + ('the Hakodate Teisan Bus airport shuttle is faster, and the regular Hakodate Bus routes are cheaper. ' if _cmp
+                           else 'either the Hakodate Teisan Bus airport shuttle or a regular Hakodate Bus route. ')
+                        + 'Yunokawa Onsen is on the way from the airport into the city. ' + _own)
+                picks = [
+                    f"<b>Hakodate Station</b>: the airport shuttle, {fare('hakodate_st', 'teisan')}, {mins('hakodate_st', 'teisan')}"
+                    + _per(_tn, 'bus', 'buses')
+                    + f"; Hakodate Bus Route 96, {fare('hakodate_st', 'hakobus_96')}, {mins('hakodate_st', 'hakobus_96')}"
+                    + _per(_n96, 'bus', 'buses')
+                    + (', and it takes Suica and other transport IC cards' if opts.get('hakobus_96', {}).get('ic_ok') == 'yes' else '') + '.',
+                    f"Staying at <b>Yunokawa Onsen</b>: Hakodate Bus, {fare('yunokawa', 'hakobus_96')}, {mins('yunokawa', 'hakobus_96')}; "
+                    f"the airport shuttle, {fare('yunokawa', 'teisan')}.",
+                    f"<b>Goryokaku</b>: Hakodate Bus Route 5 to Goryokaku Tower, {fare('goryokaku', 'hakobus_5')}, "
+                    f"{mins('goryokaku', 'hakobus_5')}.",
+                ]
+                if _nop:
+                    picks.append("The airport shuttle doesn't take the Hakodate tram or Hakodate Bus 1-day passes; you can pay with a "
+                                 'contactless credit card.')
+                faq = [
+                    ('How much is it from Hakodate Airport to Hakodate Station?',
+                     f"The airport shuttle is {fare('hakodate_st', 'teisan')} and {mins('hakodate_st', 'teisan')}; Hakodate Bus Route 96 is "
+                     f"{fare('hakodate_st', 'hakobus_96')} and {mins('hakodate_st', 'hakobus_96')}."),
+                    ('Can I use Suica on the buses at Hakodate Airport?',
+                     ('Hakodate Bus: ' + _eap_cap(_ot('hakobus_96', 'ic_note')) + ' Airport shuttle: ' + _eap_cap(_ot('teisan', 'ic_note')))
+                     if _ot('hakobus_96', 'ic_note') and _ot('teisan', 'ic_note') else ''),
+                    ('How do I get from Hakodate Airport to Yunokawa Onsen?',
+                     f"Hakodate Bus Routes 96 and 7 both stop at Yunokawa Onsen, {fare('yunokawa', 'hakobus_96')} and "
+                     f"{mins('yunokawa', 'hakobus_96')}; the airport shuttle stops there too, {fare('yunokawa', 'teisan')}."),
+                    ('How do I get from Hakodate Airport to Goryokaku?',
+                     f"Hakodate Bus Route 5 to Goryokaku Tower, {fare('goryokaku', 'hakobus_5')} and {mins('goryokaku', 'hakobus_5')}; Route 7 "
+                     f"to Goryokaku Koen Iriguchi, {fare('goryokaku', 'hakobus_7')}."),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
+            elif code == 'KOJ':
+                _n = _ox('limousine', r'每天 (\d+) 班')
+                _iv = _ox('limousine', r'大約每 (\d+) 分鐘一班')
+                _fl = re.search(r'(\d+:\d+)～(\d+:\d+)', opts.get('limousine', {}).get('freq') or '')
+                _km = [_eap_min(r) for r in routes if r['to'] == 'kirishima_onsen' and _eap_min(r) is not None]
+                _cm = _eap_min(R('chuo', 'limousine') or {})
+                _lic = _ot('limousine', 'ic_note')
+                title = ('Kagoshima Airport to Kagoshima-Chuo Station and Tenmonkan: Airport Bus Fares and Times, '
+                         'plus Kirishima Onsen and Kirishima Jingu')
+                h1 = 'Kagoshima Airport to Kagoshima-Chuo Station, Tenmonkan and Kirishima Onsen'
+                desc = (f"From Kagoshima Airport into the city: the airport bus to Kagoshima-Chuo Station {fare('chuo', 'limousine')} "
+                        f"({mins('chuo', 'limousine')}), {mins('tenmonkan', 'limousine')} to Tenmonkan; buses and the 1-day pass for "
+                        'Kirishima Onsen and Kirishima Jingu, and how to pay.')
+                lede = ('Kagoshima Airport has no rail link; into the city you take the airport bus, which stops at Kagoshima-Chuo Station '
+                        'first and then Tenmonkan. Separate buses go to Kirishima Onsen and Kirishima Jingu'
+                        + ('; the ride to Kirishima Onsen is shorter than the ride into the city. ' if _km and _cm and max(_km) < _cm else '. ')
+                        + _own)
+                picks = [
+                    f"Staying near <b>Kagoshima-Chuo Station</b>: the airport bus, {fare('chuo', 'limousine')}, {mins('chuo', 'limousine')}"
+                    + _per(_n, 'bus', 'buses') + (f', about every {_iv} minutes' if _iv else '') + '.',
+                    f"<b>Tenmonkan</b>: stay on the same bus, {fare('tenmonkan', 'limousine')}, {mins('tenmonkan', 'limousine')}.",
+                    f"<b>Kirishima Onsen</b>: the Kirishima Line, {fare('kirishima_onsen', 'kirishima_line')}, "
+                    f"{mins('kirishima_onsen', 'kirishima_line')}; the Kirishima Jingu Access Bus needs a 1-day pass, "
+                    f"{fare('kirishima_jingu', 'kirishima_jingu_bus')}, and takes {mins('kirishima_jingu', 'kirishima_jingu_bus')} to "
+                    'Kirishima Jingu.',
+                ]
+                if _fl:
+                    picks.append(f"<b>First and last buses</b>: airport buses into the city leave between {_fl.group(1)} and "
+                                 f"{_fl.group(2)}.")
+                faq = [
+                    ('How long does it take from Kagoshima Airport to Kagoshima-Chuo Station, and how much is it?',
+                     f"The airport bus is {fare('chuo', 'limousine')} and {mins('chuo', 'limousine')}, with no change."),
+                    ('Can I pay for the airport bus with an IC card?',
+                     (_eap_cap(_lic) + (' Whether transport IC cards such as Suica work is not stated by the operator.'
+                                        if opts['limousine'].get('ic_ok') == 'unknown' else '')) if _lic else ''),
+                    ('How do I get from Kagoshima Airport to Kirishima Onsen?',
+                     f"Take the Kirishima Line, {fare('kirishima_onsen', 'kirishima_line')} and {mins('kirishima_onsen', 'kirishima_line')} "
+                     f"to Maruo; or the Kirishima Jingu Access Bus (1-day pass {fare('kirishima_jingu', 'kirishima_jingu_bus')}), "
+                     f"{mins('kirishima_onsen', 'kirishima_jingu_bus')} to Maruo."),
+                    ('Do taxis have a fixed fare?', _tx),
+                ]
         else:
             title = 'Kansai Airport to Osaka and Kyoto: Haruka vs rapi:t vs Bus (Fares and Times)'
             h1 = 'Kansai Airport to Namba, Umeda, Kyoto, Kobe and Nara: Haruka, rapi:t or bus?'
@@ -652,7 +856,9 @@ if os.path.exists('airport-city.json') and os.path.exists('en_pages/data/airport
         other_names = {'NRT': 'Narita Airport to Tokyo', 'HND': 'Haneda Airport to central Tokyo',
                        'KIX': 'Kansai Airport to Osaka and Kyoto', 'CTS': 'New Chitose Airport to Sapporo',
                        'NGO': 'Chubu Centrair Airport to Nagoya', 'FUK': 'Fukuoka Airport to Hakata and Tenjin',
-                       'OKA': 'Naha Airport to the city'}
+                       'OKA': 'Naha Airport to the city', 'SDJ': 'Sendai Airport to Sendai Station',
+                       'HIJ': 'Hiroshima Airport to the city', 'HKD': 'Hakodate Airport to Hakodate Station',
+                       'KOJ': 'Kagoshima Airport to the city'}
         others = [(c, EN_PAGES[u]) for c, u in _EAP_PAGE.items() if c != code and EN_PAGES.get(u)]
         _lt = EN_PAGES.get('/japan-airport-last-train/')
         conf = ''

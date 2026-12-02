@@ -1,6 +1,6 @@
 {
-  "_說明": "airport-city.json 的英文對照（/en/tokyo/narita-airport-to-city/ 等七頁，en_pages/airport-to-city.py 用）。機場以 code 分；options 以 key、routes 以「to|opt」、discounts 以「opt|中文 name」、ticket counters 與 unverified 與 suspended 以中文原文、mk 以中文時間補充、upcoming 與 conflicts 以中文 what 對應。_of 是翻譯當時 airport-city.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "0cc785e6",
+  "_說明": "airport-city.json 的英文對照（/en/tokyo/narita-airport-to-city/ 等十一頁，en_pages/airport-to-city.py 用）。機場以 code 分；options 以 key、routes 以「to|opt」、discounts 以「opt|中文 name」、ticket counters 與 unverified 與 suspended 以中文原文、mk 以中文時間補充、upcoming 與 conflicts 以中文 what 對應。_of 是翻譯當時 airport-city.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
+  "_of": "2b9289fc",
   "mk": {
     "機場第2大樓站出發": "from Airport Terminal 2·3 Station",
     "成田機場站出發": "from Narita Airport Station (Terminal 1)",
@@ -40,7 +40,19 @@
     "機場出發，每天 5 班": "from the airport; 5 buses a day",
     "機場 14:10 出發，每天 1 班": "14:10 departure from the airport; 1 bus a day",
     "機場出發": "from the airport",
-    "機場出發，每天 8 班 10:10～19:40": "from the airport; 8 buses a day, 10:10–19:40"
+    "機場出發，每天 8 班 10:10～19:40": "from the airport; 8 buses a day, 10:10–19:40",
+    "仙台空港站出發，多數 25 分": "from Sendai Airport Station; most trains 25 min",
+    "兩段車程相加，不含仙台站換車": "the two legs added together, not counting the change at Sendai",
+    "機場出發，每天 2 班": "from the airport; 2 buses a day",
+    "冬季每天 3 班，需預約": "winter only; 3 buses a day, booking required",
+    "含白市站換車": "including the change at Shiraichi",
+    "機場出發，經中筋站": "from the airport, via Nakasuji Station",
+    "機場出發，需預約": "from the airport; booking required",
+    "機場出發，每天 29 班": "from the airport; 29 buses a day",
+    "經五稜郭塔": "via Goryokaku Tower",
+    "只算巴士到湯の川溫泉電停": "bus only, as far as the Yunokawa Onsen tram stop",
+    "機場出發直達；經吉野的 2 班 55 分": "non-stop from the airport; 55 min on the 2 buses via Yoshino",
+    "機場出發，先經鹿兒島中央站": "from the airport, calling at Kagoshima-Chuo Station first"
   },
   "upcoming": {
     "利木津巴士京王廣場飯店（新宿）上下車地點變更": "Airport Limousine Bus: the pick-up and drop-off point at the Keio Plaza Hotel (Shinjuku) moves",
@@ -49,7 +61,10 @@
     "京成運賃改定（已申請）：京成上野～成田機場 本線經由 1,050→1,230、成田機場線經由 1,280→1,500；廢除無障礙加價；機場加算運賃不變": "Keisei fare revision (applied for, not yet approved): Keisei-Ueno to Narita Airport via the Main Line ¥1,050 to ¥1,230, via the Narita Sky Access Line ¥1,280 to ¥1,500; the accessibility surcharge is abolished; the airport surcharge stays the same",
     "新千歲機場聯絡巴士札幌都心線改版：分成「札幌站前・薄野」與「札幌都心飯店巡迴」兩條，新設只往機場方向的「薄野發機場直達」，全線增班；票價不變": "The New Chitose Airport bus to central Sapporo is revised: it splits into a Sapporo Station / Susukino route and a city-center hotel loop, adds a direct airport-bound bus from Susukino, and runs more buses on every route; fares stay the same",
     "千歲、札幌地區計程車冬季加成 2 成開始（到 2027-03-26）": "The 20% winter surcharge on taxis in the Chitose and Sapporo areas starts (until Mar 26, 2027)",
-    "西鐵巴士福岡地區一般路線車資 2027-02-27 起每段加 30 円（用 IC 或無現金付款折 30 円，實付不變），目前正在申請認可；高速巴士不在內": "Nishitetsu bus fares on regular routes in the Fukuoka area go up ¥30 (paying by IC card or another cashless method takes ¥30 off, so what you actually pay stays the same); the change is awaiting approval, and highway buses are not included"
+    "西鐵巴士福岡地區一般路線車資 2027-02-27 起每段加 30 円（用 IC 或無現金付款折 30 円，實付不變），目前正在申請認可；高速巴士不在內": "Nishitetsu bus fares on regular routes in the Fukuoka area go up ¥30 (paying by IC card or another cashless method takes ¥30 off, so what you actually pay stays the same); the change is awaiting approval, and highway buses are not included",
+    "仙台空港～山形藏王溫泉冬季巴士開始行駛（到 2027/3/31，需預約）": "The Sendai Airport to Zao Onsen winter bus starts running (until Mar 31, 2027; booking required)",
+    "函館帝產巴士機場連絡巴士（函館站前線）改用新時刻表，配合航班時刻公布（目前公布的時刻表到 1/4 為止）": "The Hakodate Teisan Bus airport shuttle (Hakodate Station route) switches to a new timetable fitted to flight times (the timetable published so far runs until Jan 4)",
+    "廣島機場利木津巴士改用新時刻表（目前公布的時刻表到 1/31 為止）": "The Hiroshima Airport Limousine Bus switches to a new timetable (the timetable published so far runs until Jan 31)"
   },
   "conflicts": {
     "京成票價": {
@@ -87,6 +102,14 @@
     "TK05 北谷直行接駁上車站牌": {
       "what": "Where the TK05 Chatan shuttle stops",
       "text": "Tokyo Bus's TK05 timetable says stop 1 on the 1st floor of the domestic terminal; Naha Airport's site lists TK05 at stop 5. This page follows the airport's site."
+    },
+    "函館機場官網與函館巴士的 5 系統資料": {
+      "what": "Route 5 on Hakodate Airport's site and on Hakodate Bus's",
+      "text": "Hakodate Airport's site gives Route 5 as about 50 min and ¥310 towards Hakodate Station, and about 34 min and ¥300 towards Goryokaku; Hakodate Bus's own site gives 41 min and ¥500 to Hakodate Station, and 23 min and ¥400 to Goryokaku Tower. For Route 96, the airport's site says about 33 min and Hakodate Bus says 32 min. The tables use Hakodate Bus's figures."
+    },
+    "鹿兒島交通霧島線時刻表的版本": {
+      "what": "Which version of the Kirishima Line timetable",
+      "text": "Kagoshima Kotsu's site labels its link to the Kirishima Line timetable as revised on Oct 1, 2025, but the file itself says it was revised on Jun 1, 2023. The times and fares in the tables are from the file."
     }
   },
   "NRT": {
@@ -973,6 +996,353 @@
       "機場利木津巴士能不能用 IC、座位與行李規定；A 區 12 月起只剩 1 班是不是暫時性的。": "Whether the Airport Limousine Bus takes IC cards, and its seating and luggage rules; whether the cut to 1 bus a day in zone A from December is temporary.",
       "TK02、TK05、やんばる急行、117 號的座位與行李規定。": "Seating and luggage rules on the TK02, the TK05, the Yanbaru Express Bus and Route 117.",
       "英文站名 Kenchomae、Miebashi、Makishi、Kinen Koen Mae、Chatan Gateway 是照羅馬拼音或直譯，官方英文名稱還沒確認。": "The English names Kenchomae, Miebashi, Makishi, Kinen Koen Mae and Chatan Gateway are romanized or translated from the Japanese; their official English names are not yet confirmed."
+    }
+  },
+  "SDJ": {
+    "terminal_note": "Sendai Airport Station is linked to the 2nd floor of the terminal by a bridge. From domestic arrivals, head towards the convenience store, turn right in front of it and take the escalator up to 2F; from international arrivals, head towards the bank, cross the central plaza with the fountain and take the escalator ahead on the left up to 2F. The bridge is at the top, and the ticket gates are about 2 minutes' walk. Buses leave from the route bus stops on 1F: the buses to Yamagata and, in winter, to Zao Onsen both leave from stop 2.",
+    "counters": {
+      "仙台空港站售票機、剪票口窗口": {
+        "name": "Sendai Airport Station ticket machines and ticket gate window",
+        "place": "Sendai Airport Station (sells the Sendai Marugoto Pass, only for use starting the same day)"
+      },
+      "JR 東日本旅行服務中心": {
+        "name": "JR EAST Travel Service Center",
+        "place": "JR Sendai Station, 3F (sells the Sendai Area Pass, which isn't sold at the airport)"
+      }
+    },
+    "options": {
+      "access_line": {
+        "name": "Sendai Airport Access Line (SENAT)",
+        "short": "Sendai Airport Access Line",
+        "ic_note": "11 kinds work: Kitaca, icsca, Suica, PASMO, manaca, TOICA, ICOCA, PiTaPa, SUGOCA, nimoca and Hayakaken; PiTaPa can't be used as postpay, so top it up first. Suica cards aren't sold at the stations.",
+        "freq": "44 trains a day from Sendai Airport Station towards Sendai, 5:31–23:23, all running through to JR Sendai Station and stopping at every station; every 20 minutes during the day",
+        "buy": "Regular ticket machines, or tap in with an IC card",
+        "notes": "Trains join the JR Tohoku Line at Natori and run through to Sendai Station, with no change on the way."
+      },
+      "yamagata_bus": {
+        "name": "Yamako Bus (Yamagata to Sendai Airport line)",
+        "short": "Yamako Bus",
+        "seat": "No booking needed, though some seats can be reserved",
+        "freq": "2 buses a day from the airport, 9:45 and 16:30 (from Dec 1, 2026)",
+        "notes": "Board at stop 2; stops at Yamagata Kencho-mae (Prefectural Office) and Yamagata Station; children ¥1,000, no return discount."
+      },
+      "zao_bus": {
+        "name": "Sendai Airport to Zao Onsen Winter Bus (Sendai Bus)",
+        "short": "Zao Onsen winter bus",
+        "seat": "Booking required (by 18:00, 7 days before you travel)",
+        "freq": "Dec 19, 2026 to Mar 31, 2027: 3 buses a day from the airport, 10:20, 12:20 and 15:40",
+        "buy": "Book online",
+        "notes": "Winter only; board at stop 2; children ¥2,000."
+      },
+      "taxi": {
+        "name": "Taxi",
+        "short": "taxi",
+        "seat": "Private hire",
+        "buy": "Airport taxi rank; the fixed-fare plan has to be booked",
+        "notes": "The airport's site only lists the phone numbers of 4 taxi companies. Sendai Chuo Taxi has a fixed-fare plan you book in advance: ¥6,500 from the airport to the central Sendai area, ¥8,900 to the area around Sendai Station (on toll roads); standard 4-seat cars only, 20% extra from 22:00 to 5:00; book online at least 2 days ahead, or by phone at least 1 hour ahead."
+      }
+    },
+    "routes": {
+      "sendai|access_line": {
+        "station": "Sendai Station"
+      },
+      "matsushima|access_line": {
+        "station": "Matsushima-Kaigan Station",
+        "note": "change at Sendai to the JR Senseki Line, 38–43 min from Sendai to Matsushima-Kaigan; the last train for Matsushima-Kaigan leaves Sendai at 22:52. ¥680 from the airport to Sendai, plus the Senseki Line fare"
+      },
+      "yamagata|yamagata_bus": {
+        "station": "Yamagata Station"
+      },
+      "zao|zao_bus": {
+        "station": "Zao Onsen"
+      }
+    },
+    "discounts": {
+      "access_line|JR 東日本鐵路周遊券（JR EAST PASS）": {
+        "price_text": "From ¥35,000 (5 days)",
+        "who": "Holders of a non-Japanese passport (Temporary Visitor status isn't required for this pass).",
+        "valid": "5 consecutive days ¥35,000 (children ¥17,500), 10 consecutive days ¥50,000 (children ¥25,000); valid on all JR East lines and the whole Sendai Airport Access Line",
+        "where": "JR East's online booking site, travel agents outside Japan, and JR ticket offices in Japan (buy in person, showing your passport)"
+      },
+      "access_line|Sendai Area Pass（仙台地區周遊券）": {
+        "who": "Visitors holding a valid non-Japanese passport, both when buying and when using the pass.",
+        "valid": "Unlimited rides for 1 day on JR between Sendai, Matsushima, Matsushima-Kaigan, Yamadera and Shiroishi, the whole Sendai Airport Access Line, Loople Sendai, Sendai City buses and subway, Miyagi Kotsu buses between Sendai Station and Akiu Otaki, and the Abukuma Express between Tsukinoki and Abukuma (children ¥720)",
+        "where": "Only at Sendai Station: the JR EAST Travel Service Center on 3F, and reserved-seat ticket machines with a passport reader"
+      },
+      "access_line|仙台まるごとパス": {
+        "who": "All passengers (not limited to foreign visitors).",
+        "valid": "2 consecutive days, same area as the Sendai Area Pass (children ¥1,470)",
+        "where": "Ticket machines at Sendai Airport Station (only for use starting the same day), and ticket offices and reserved-seat ticket machines at major JR East stations",
+        "note": "Prices from Mar 14, 2026."
+      }
+    },
+    "unverified": {
+      "機場到松島海岸的車資（仙石線段）。": "The fare from the airport to Matsushima-Kaigan (the Senseki Line part).",
+      "往仙台站與松島的機場巴士：機場官網的巴士路線只有山形、名取、岩沼與冬季滑雪場路線。": "Airport buses to Sendai Station or Matsushima: the bus routes on the airport's site only go to Yamagata, Natori, Iwanuma and the ski resorts in winter.",
+      "仙台機場線列車的座位形式與行李規定。": "Seating and luggage rules on Sendai Airport Access Line trains.",
+      "山交巴士山形線能不能用交通系 IC、怎麼付款；藏王溫泉冬季巴士的付款方式。": "Whether the Yamako Bus to Yamagata takes transport IC cards and how to pay; how to pay on the Zao Onsen winter bus.",
+      "原本的 JR 東日本鐵路周遊券（東北地區）還有沒有在賣：JR 東日本官網該頁現在導向新的 JR EAST PASS。": "Whether the earlier JR East Pass (Tohoku area) is still sold: JR East's page for it now leads to the new JR EAST PASS.",
+      "計程車：機場官網沒有定額車資；仙台中央計程車的定額方案是業者自己的預約制方案，其他車行沒有確認。": "Taxis: the airport's site has no fixed fares; Sendai Chuo Taxi's fixed fares are the company's own pre-booked plan, and other companies' fares are not yet confirmed."
+    }
+  },
+  "HIJ": {
+    "terminal_note": "There's no rail link at the airport, so you take a bus into the city. The bus stops are outside the arrivals hall on 1F: stop 1 for Hiroshima Bus Center (via Nakasuji Station) and Kure; stop 2 for Hiroshima Station Shinkansen Entrance, Bus Center buses that run via Hiroshima Station, and Miyajimaguchi; stop 3 for Fukuyama, Mihara and Onomichi; stop 4 for JR Shiraichi and Saijo stations; stop 5 is the taxi rank.",
+    "counters": {},
+    "options": {
+      "limo_station": {
+        "name": "Hiroshima Airport Limousine Bus (to Hiroshima Station Shinkansen Entrance)",
+        "short": "Limousine Bus",
+        "seat": "No seat reservations; when the bus is full, wait for the next one",
+        "ic_note": "all nationwide transport IC cards work (except PiTaPa on buses run by Hiroshima Electric Railway and Geiyo Bus), and so do contactless credit cards; you can also buy a one-way ticket in advance on the MOBIRY TRAVEL or Basumori! app (credit card only).",
+        "freq": "57 buses a day from the airport, 7:20–22:30 (not counting extra buses; Oct 25, 2026 to Jan 31, 2027)",
+        "buy": "Pay on board, or buy a ticket in advance on an app",
+        "notes": "Board at stop 2; 7 of these buses continue past Hiroshima Station to Hiroshima Bus Center. Departure times may be adjusted to fit flight arrivals."
+      },
+      "limo_bc": {
+        "name": "Hiroshima Airport Limousine Bus (to Hiroshima Bus Center)",
+        "short": "Limousine Bus",
+        "seat": "No seat reservations; when the bus is full, wait for the next one",
+        "ic_note": "same as the Hiroshima Station route: nationwide transport IC cards and contactless credit cards both work.",
+        "freq": "45 buses a day from the airport, 8:35–22:25; 6 of them run via Hiroshima Station Shinkansen Entrance and skip Nakasuji Station (Oct 25, 2026 to Jan 31, 2027)",
+        "buy": "Pay on board, or buy a ticket in advance on an app",
+        "notes": "Board at stop 1; runs via Nakasuji Station on the Astram Line to Hiroshima Bus Center (3F of Sogo Hiroshima, the closest stop to the Prefectural Office and Peace Memorial Park); buses via Hiroshima Station leave from stop 2."
+      },
+      "hakuichi_bus": {
+        "name": "Geiyo Bus to Shiraichi Station, then JR",
+        "short": "Bus to Shiraichi + JR",
+        "ic_note": "all nationwide transport IC cards work (except PiTaPa), but you can't top up on board; MOBIRY DAYS also works.",
+        "freq": "21 buses a day from the airport, 7:20–22:25 (the 7:20 bus doesn't run on weekends and holidays)",
+        "buy": "Pay on board",
+        "notes": "Board at stop 4; runs via the Kochi interchange or Ouchibara to JR Shiraichi Station, 13–15 min; the bus is ¥490, then change to the JR Sanyo Line for Hiroshima or Miyajimaguchi."
+      },
+      "miyajima_taxi": {
+        "name": "Miyajimaguchi Shared Taxi (Hiroden Mobility Service)",
+        "short": "Miyajimaguchi shared taxi",
+        "seat": "9 seats, booking required",
+        "freq": "7 a day from the airport, 8:55–15:20",
+        "buy": "Book online at least 30 minutes before departure (Hassha Orai Net)",
+        "notes": "¥3,900–4,000 per person, same price for adults and children; when booked, the 13:30 departure also stops at inns around Miyajimaguchi."
+      },
+      "taxi": {
+        "name": "Taxi",
+        "short": "taxi",
+        "seat": "Private hire",
+        "buy": "Taxi rank at stop 5",
+        "notes": "The airport's site only lists the phone numbers of the 4 companies in the Hiroshima Airport taxi association, with no fixed fares."
+      }
+    },
+    "routes": {
+      "hiroshima_st|limo_station": {
+        "station": "Hiroshima Station (Shinkansen Entrance)"
+      },
+      "hiroshima_st|hakuichi_bus": {
+        "station": "Hiroshima Station",
+        "note": "change at Shiraichi to the JR Sanyo Line; bus ¥490 + JR Shiraichi to Hiroshima ¥770"
+      },
+      "kamiyacho|limo_bc": {
+        "station": "Hiroshima Bus Center",
+        "note": "65 min on the 6 buses via Hiroshima Station"
+      },
+      "miyajimaguchi|miyajima_taxi": {
+        "station": "Miyajimaguchi",
+        "note": "¥3,900–4,000 per person"
+      },
+      "miyajimaguchi|hakuichi_bus": {
+        "station": "Miyajimaguchi Station",
+        "note": "change at Shiraichi to the JR Sanyo Line, and on some trains again at Hiroshima Station; bus ¥490, plus the JR fare"
+      }
+    },
+    "discounts": {},
+    "unverified": {
+      "計程車定額車資：機場官網沒有列，車行也沒有公布定額方案。": "Fixed taxi fares: none on the airport's site, and the taxi companies haven't published a fixed-fare plan.",
+      "機場內有沒有利木津巴士售票櫃台或售票機。": "Whether there's a Limousine Bus ticket counter or ticket machine in the airport.",
+      "外國旅客可用的優惠票（例如觀光周遊券）能不能搭利木津巴士。": "Whether discount tickets for foreign visitors (such as sightseeing passes) are valid on the Limousine Bus.",
+      "利木津巴士時刻表上 ◎ 記號的意思（廣島站線 19:40 以後與巴士中心線 19:25 以後的部分班次）。": "What the ◎ mark on the Limousine Bus timetable means (on some buses after 19:40 on the Hiroshima Station route and after 19:25 on the Bus Center route).",
+      "JR 白市到宮島口的車資。": "The JR fare from Shiraichi to Miyajimaguchi.",
+      "利木津巴士、白市站連絡巴士、宮島口乘合計程車的行李規定；乘合計程車的付款方式。": "Luggage rules on the Limousine Bus, the bus to Shiraichi Station and the Miyajimaguchi shared taxi; how to pay for the shared taxi."
+    }
+  },
+  "HKD": {
+    "terminal_note": "There's no rail link at the airport, so you take a bus into the city. The bus terminal is right outside the exit next to the arrivals hall: Hakodate Bus leaves from stop 1 (to the Yunokawa Onsen tram stop and Goryokaku Koen Iriguchi) and stop 2 (to Yunokawa Onsen, Hakodate Station and Goryokaku Tower), and the Hakodate Teisan Bus airport shuttle from stop 3.",
+    "counters": {},
+    "options": {
+      "teisan": {
+        "name": "Hakodate Teisan Bus Airport Shuttle (Hakodate Station route)",
+        "short": "airport shuttle",
+        "ic_note": "you can pay with a contactless credit card, or buy an e-ticket online in advance; ¥2,000 and larger notes aren't accepted on board; Hakodate tram and Hakodate Bus 1-day passes aren't valid.",
+        "freq": "29 buses a day from the airport, 7:10–20:20 (Dec 1, 2026 to Jan 4, 2027), timed to meet every domestic arrival",
+        "buy": "Pay when you get off, or buy an e-ticket online in advance",
+        "notes": "Board at stop 3; runs via Yunokawa Onsen to Hakodate Station, then on to the Bay Area and Horaicho; ¥300 to Yunokawa Onsen, ¥700 to Hakodate Station and the Bay Area."
+      },
+      "teisan_goryokaku": {
+        "name": "Hakodate Teisan Bus Airport Shuttle (Goryokaku Park route)",
+        "short": "airport shuttle (Goryokaku)",
+        "ic_note": "you can pay with a contactless credit card, or buy an e-ticket online in advance.",
+        "freq": "2 buses a day from the airport, 9:45 and 12:50 (Dec 1, 2026 to Jan 31, 2027)",
+        "buy": "Pay when you get off, or buy an e-ticket online in advance",
+        "notes": "Runs via Yunokawa Onsen and the Yunokawa Hanabishi Hotel to Goryokaku Koen Iriguchi; from the airport you can only get off at these stops."
+      },
+      "hakobus_96": {
+        "name": "Hakodate Bus Route 96",
+        "short": "Route 96",
+        "ic_note": "all nationwide transport IC cards work (Hakodate's own ICAS nimoca too).",
+        "freq": "7 buses a day from the airport to Hakodate Station, 8:50–19:00 (same on weekdays and weekends)",
+        "buy": "Pay on board",
+        "notes": "Board at stop 2; runs via Yunokawa Onsen to Hakodate Station."
+      },
+      "hakobus_8": {
+        "name": "Hakodate Bus Route 8 (Rapid)",
+        "short": "Route 8 (Rapid)",
+        "ic_note": "all nationwide transport IC cards work.",
+        "freq": "4 buses a day from the airport to Hakodate Station: 9:00, 10:05, 11:25 and 13:15 (same on weekdays and weekends)",
+        "buy": "Pay on board",
+        "notes": "Rapid buses only call at some stops; runs via the Tropical Botanical Garden, Yunokawa Onsen and Takuboku Park to Hakodate Station."
+      },
+      "hakobus_5": {
+        "name": "Hakodate Bus Routes 5 and 5A (via Goryokaku Tower)",
+        "short": "Route 5",
+        "ic_note": "all nationwide transport IC cards work.",
+        "freq": "7 buses a day from the airport via Goryokaku Tower to Hakodate Station, 9:30–15:19 (same on weekdays and weekends)",
+        "buy": "Pay on board",
+        "notes": "Board at stop 2; ¥400 to Goryokaku Tower, ¥500 to Hakodate Station. Some buses only go as far as the Trappistine Convent."
+      },
+      "hakobus_7": {
+        "name": "Hakodate Bus Routes 7A and 7B",
+        "short": "Route 7",
+        "ic_note": "all nationwide transport IC cards work.",
+        "freq": "From the airport, 11 buses on weekdays 7:17–20:20, and 10 on weekends and holidays 7:43–20:20",
+        "buy": "Pay on board",
+        "notes": "Board at stop 1; to change to the tram, get off at the Yunokawa Onsen tram stop; it also goes to Goryokaku Koen Iriguchi."
+      },
+      "taxi": {
+        "name": "Taxi",
+        "short": "taxi",
+        "seat": "Private hire",
+        "buy": "Airport taxi rank",
+        "notes": "The airport's site only lists taxi companies' phone numbers, with no fixed fares; Hakodate Taxi's fixed fares only cover Shin-Hakodate-Hokuto Station to central Hakodate, and for the airport there's only a reference fare."
+      }
+    },
+    "routes": {
+      "hakodate_st|teisan": {
+        "station": "Hakodate Station"
+      },
+      "hakodate_st|hakobus_8": {
+        "station": "Hakodate Station"
+      },
+      "hakodate_st|hakobus_96": {
+        "station": "Hakodate Station"
+      },
+      "hakodate_st|hakobus_5": {
+        "station": "Hakodate Station"
+      },
+      "hakodate_st|hakobus_7": {
+        "station": "Hakodate-ekimae tram stop",
+        "note": "change at the Yunokawa Onsen tram stop to the Hakodate tram for Hakodate-ekimae: bus ¥280 + tram ¥290; the time is for the bus only"
+      },
+      "yunokawa|teisan": {
+        "station": "Yunokawa Onsen",
+        "note": "journey time not stated by the operator"
+      },
+      "yunokawa|hakobus_96": {
+        "station": "Yunokawa Onsen"
+      },
+      "yunokawa|hakobus_7": {
+        "station": "Yunokawa Onsen tram stop"
+      },
+      "goryokaku|hakobus_5": {
+        "station": "Goryokaku Tower"
+      },
+      "goryokaku|hakobus_7": {
+        "station": "Goryokaku Koen Iriguchi (Goryokaku Park entrance)"
+      },
+      "goryokaku|teisan_goryokaku": {
+        "station": "Goryokaku Koen Iriguchi (Goryokaku Park entrance)"
+      }
+    },
+    "discounts": {},
+    "unverified": {
+      "計程車定額車資：機場官網沒有列；函館計程車的定額方案不含機場。": "Fixed taxi fares: none on the airport's site, and Hakodate Taxi's fixed fares don't include the airport.",
+      "函館帝產巴士能不能用交通系 IC；從機場到湯の川溫泉的車程。": "Whether the Hakodate Teisan Bus takes transport IC cards; its journey time from the airport to Yunokawa Onsen.",
+      "函館巴士「カンパス」1 日券（11/9 起 1,200 円）、函館巴士・市電共通 1 日券（1,600 円）的「指定區域」有沒有包含機場。": "Whether the area covered by Hakodate Bus's Kanpasu 1-day pass (¥1,200 from Nov 9) and the Hakodate Bus and tram 1-day pass (¥1,600) includes the airport.",
+      "市電湯の川溫泉到函館站前的車程。": "The tram journey time from Yunokawa Onsen to Hakodate-ekimae.",
+      "函館巴士 5 系統到湯の川溫泉的車程與車資：官網寫 9 分、300 円，和同一頁 96 系統的 16 分、280 円差很多。": "The journey time and fare on Hakodate Bus Route 5 to Yunokawa Onsen: the official site says 9 min and ¥300, a long way from the 16 min and ¥280 it gives for Route 96 on the same page.",
+      "各路線的行李規定。": "Luggage rules on each route."
+    }
+  },
+  "KOJ": {
+    "terminal_note": "There's no rail link at the airport, so you take a bus into the city. Airport buses to central Kagoshima (Kagoshima-Chuo Station and Tenmonkan) leave from stop 8, and buses to Kirishima Onsen and Kirishima Jingu from stop 9; stops 2 to 5 are for taxis and rental cars.",
+    "counters": {
+      "巴士售票機": {
+        "name": "Bus ticket machines",
+        "place": "At the bus stops outside the terminal (see the stop map on the airport's site)"
+      }
+    },
+    "options": {
+      "limousine": {
+        "name": "Kagoshima Airport Limousine Bus (Kagoshima City Line)",
+        "short": "airport bus",
+        "seat": "No booking; when the bus is full, wait for the next one",
+        "ic_note": "you can pay with a contactless credit card (tap once when you get on); the discounts for paying with RapiCa or by contactless card have ended.",
+        "freq": "68 buses a day from the airport, 8:40–21:30, about every 10 minutes (timetable from Apr 1, 2026)",
+        "buy": "Pay on board",
+        "notes": "Board at stop 8; run jointly by Nangoku Kotsu and Kagoshima Kotsu. Non-stop buses call at Kagoshima-Chuo Station first, then Tenmonkan and Shiyakusho-mae (City Hall), and some continue to the high-speed ferry terminal. Buses from 20:45 wait for late flights (up to flights arriving at 22:10)."
+      },
+      "kirishima_jingu_bus": {
+        "name": "Kirishima Jingu Access Bus (Kirishima City)",
+        "short": "Kirishima Jingu Access Bus",
+        "ic_note": "you can only ride with the Kirishima Nottari Oritari My Plan 1-day bus pass, which is sold on board, also with a contactless credit card.",
+        "freq": "3 buses a day from the airport at 9:30, 12:30 and 14:30, plus 17:20 on weekends and holidays",
+        "buy": "Buy the 1-day pass on board",
+        "notes": "Board at stop 9; runs via Kareigawa, Maruo (Kirishima Onsen) and Kirishima Jingu to JR Kirishima-Jingu Station with no change; operated by Kagoshima Kotsu."
+      },
+      "kirishima_line": {
+        "name": "Kagoshima Kotsu Kirishima Line",
+        "short": "Kirishima Line",
+        "freq": "From the airport at 11:10, 12:50, 16:35 and 17:40; 2 of these don't run on weekends and holidays",
+        "notes": "Board at stop 9; runs via Kareigawa and Maruo to the Kirishima Iwasaki Hotel (¥950)."
+      },
+      "taxi": {
+        "name": "Taxi",
+        "short": "taxi",
+        "seat": "Private hire",
+        "buy": "Airport taxi rank",
+        "notes": "The airport's site only gives reference journey times (about 40 min to Kagoshima-Chuo Station, about 30 min to Maruo in Kirishima Onsen) and the phone numbers of 4 taxi companies, with no fixed fares."
+      }
+    },
+    "routes": {
+      "chuo|limousine": {
+        "station": "Kagoshima-Chuo Station"
+      },
+      "tenmonkan|limousine": {
+        "station": "Tenmonkan",
+        "note": "the 12:35 and 16:20 buses via Yoshino skip Kagoshima-Chuo Station and take 50 min to Tenmonkan"
+      },
+      "kirishima_onsen|kirishima_jingu_bus": {
+        "station": "Maruo",
+        "note": "the fare is the 1-day pass price (children ¥750)"
+      },
+      "kirishima_onsen|kirishima_line": {
+        "station": "Maruo"
+      },
+      "kirishima_jingu|kirishima_jingu_bus": {
+        "station": "Kirishima Jingu",
+        "note": "the fare is the 1-day pass price (children ¥750)"
+      }
+    },
+    "discounts": {
+      "kirishima_jingu_bus|霧島のったりおりたりマイプラン（巴士 1 日乘車券）": {
+        "valid": "The only ticket valid on the Kirishima Jingu Access Bus (children ¥750)",
+        "where": "On board the Kirishima Jingu Access Bus",
+        "note": "Price from Oct 1, 2025."
+      }
+    },
+    "unverified": {
+      "計程車定額車資：機場官網只有車程參考，沒有定額車資。": "Fixed taxi fares: the airport's site only gives reference journey times, with no fixed fares.",
+      "轉 JR（嘉例川站、隼人站）的官方路線：機場官網巴士路線表沒有列；霧島線與霧島神宮接駁巴士都停「嘉例川」站，離 JR 嘉例川站多遠還沒確認。": "An official way to change to JR (Kareigawa or Hayato stations): not in the bus route table on the airport's site; the Kirishima Line and the Kirishima Jingu Access Bus both stop at Kareigawa, but how far that stop is from JR Kareigawa Station is not yet confirmed.",
+      "機場巴士能不能用交通系 IC（官網只寫信用卡感應與ラピカ）。": "Whether the airport bus takes transport IC cards (the official site only mentions contactless credit cards and RapiCa).",
+      "霧島線哪 2 班週六日與假日停駛；霧島線現行票價（時刻表版本見上方「兩個官方頁面寫的不一樣」）。": "Which 2 Kirishima Line buses don't run on weekends and holidays; the current Kirishima Line fare (for the timetable version, see \"Where the official sources disagree\" above).",
+      "「霧島のったりおりたりマイプラン」1 日券的可搭範圍與購買資格。": "What the Kirishima Nottari Oritari My Plan 1-day pass covers, and who can buy it.",
+      "各路線的行李規定。": "Luggage rules on each route."
     }
   }
 }
