@@ -1649,6 +1649,7 @@ details.recd>ul{margin:0 15px 10px}
 /* 總表在手機也要維持表格：.tw 預設不換行，最長那格（「已售完」）會把表撐出容器、被攤成卡片 */
 .qk th,.qk td{white-space:normal;padding:9px 10px}
 .qk td:nth-child(2){white-space:nowrap}
+.qk.qw td:nth-child(2){white-space:normal}
 .qk th{background:#fbe6d4;color:var(--ink)}
 .qk td.xpay{color:#c2410c;font-weight:700}
 .xdot{color:#16a34a;font-size:.8em}
@@ -4154,7 +4155,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<a href="{U("/japan-zao-juhyo/")}">纜車票價、夜間點燈哪幾天、宮城側雪怪車怎麼訂、從仙台怎麼去</a>'
                      f'（官網原文整理：夜間雪上車 7 天前開賣、山形站回程末班比點燈結束早）。</p>')
         for _xr in _xny_regions():
-            if _xr['crumbs'][-1][1] == f'/{slug}/':
+            if slug in _xr.get('cities', [_xr['crumbs'][-1][1].strip('/')]):
                 _xp = _xr['pages']
                 body += (f'<p class="lede">聖誕節和跨年去{_xr["name"]}？'
                          + '、'.join(f'<a href="{U("/" + _xp[k]["path"])}">{t}</a>' for k, t in
@@ -31966,6 +31967,7 @@ if os.path.exists('tokyo-xmas.json'):
 # 每一項都引主辦、場地、市區公所或鐵道公司的官方頁面，status 分三態：
 #   2026 = 今年官方已公布；last_year = 只找到去年版（頁面寫「還沒公布」並附去年日期）；
 #   not_held = 官方明確公告今年不辦。查不到的寫進 unverified，不寫成「沒有」。
+#   nh：not_held 的標籤文字（預設「今年不辦」；休館、廢止等寫「元旦休業」「已廢止」）。
 # 每天會變的在這裡算（日本時間）：今天有哪些、幾號開始、已結束；12/24、12/25、12/31、1/1 各有哪些。
 _XNY_CATS = [('illum', '🎄', '聖誕燈飾'), ('market', '🎁', '聖誕市集'), ('xmas', '🎅', '聖誕節活動'),
              ('countdown', '🎆', '跨年倒數'), ('joya', '🔔', '除夜之鐘'), ('hatsumode', '⛩️', '新年參拜（初詣）'),
@@ -31997,7 +31999,7 @@ def _xny_state(x):
     # 回傳 (排序群組, 徽章 HTML)：0 今天有、1 還沒開始、2 沒有日期或每年固定、3 去年資料、4 已結束、5 今年不辦
     st = x.get('status', '2026')
     if st == 'not_held':
-        return 5, '<span class="xbadge">今年不辦</span>'
+        return 5, f'<span class="xbadge">{html.escape(x.get("nh") or "今年不辦")}</span>'
     if st == 'last_year':
         return 3, '<span class="xbadge">今年還沒公布</span>'
     if st == 'annual':
@@ -32100,7 +32102,7 @@ def _xny_page(key, R, kind):
               and x['from'] <= d <= (x.get('to') or x['from']) and d not in x.get('off', [])]
         if on:
             rows += f'<tr><td>{lab}</td><td>{html.escape("、".join(on))}</td></tr>'
-    keytab = ('<div class="tw qk"><table><thead><tr><th>日子</th><th>有開或有活動的</th></tr></thead><tbody>'
+    keytab = ('<div class="tw qk qw"><table><thead><tr><th>日子</th><th>有開或有活動的</th></tr></thead><tbody>'
               + rows + '</tbody></table></div>') if rows else ''
     _keynote = '只列官方已公布今年日期、或官網寫每年固定同一天的。只有去年資料、今年還沒公布的不算進來。'
     if kind == 'xmas':
