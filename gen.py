@@ -33931,6 +33931,12 @@ if os.path.exists('corridors.json'):
         return q
 
     # ---- 名古屋到高山 ----
+    def _cr_ny_resv():
+        # ひだ過年全車對號座的期間從 seat 欄抓，過了結束日就不在 desc 提
+        o = next((o for o in _CR['nagoya-takayama']['options'] if o['key'] == 'hida'), {})
+        m = re.search(r'～(\d{4})/(\d+)/(\d+) 全車對號座', o.get('seat') or '')
+        return bool(m) and _cr_today <= f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}'
+
     def _cr_ty_picks(c):
         K = 'nagoya-takayama'
         hx = _crx(r'特急券（普通車指定席，通常期）([\d,]+) 日圓', (c['R'](K, 'hida', 'nagoya') or {}).get('fare_note'))
@@ -34112,7 +34118,7 @@ if os.path.exists('corridors.json'):
              h1='名古屋到高山怎麼去：特急ひだ還是高速巴士',
              desc=lambda c: (f'名古屋到高山：JR 特急ひだ {c["mins"]("nagoya-takayama", "hida", "nagoya")}；高速巴士 '
                              f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}、{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}。'
-                             '首末班、過年全車對號座、高山・北陸周遊券。'),
+                             '首末班、' + ('過年全車對號座、' if _cr_ny_resv() else '') + '高山・北陸周遊券。'),
              lede='名古屋到高山有 JR 特急ひだ和高速巴士兩種，都不用換車。巴士便宜但要預約，ひだ比較快。'
                   '每個數字都引業者自己的官網或官方時刻表。',
              main_to={'takayama', 'takayama_bc'},

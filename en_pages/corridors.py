@@ -31,6 +31,12 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
     _ecr_chk = _ecr_D['checked']
     _ecr_chk_txt = f'{_EN_MON[int(_ecr_chk[5:7]) - 1]} {int(_ecr_chk[8:10])}, {_ecr_chk[:4]}'
     _ECR = {c['id']: c for c in _ecr_D['corridors']}
+
+    def _ecr_ny_resv():
+        # Hida all-reserved New Year period, read from the seat field; dropped after its end date
+        o = next((o for o in _ECR['nagoya-takayama']['options'] if o['key'] == 'hida'), {})
+        m = re.search(r'～(\d{4})/(\d+)/(\d+) 全車對號座', o.get('seat') or '')
+        return bool(m) and _ecr_today <= f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}'
     _ECR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗'}
     _ECR_IC = {'yes': 'Yes', 'no': 'No', 'partial': 'Partly', 'unknown': 'Not stated by the operator'}
     _ecr_cjk = re.compile(r'[぀-ヿ㐀-鿿！-～]')
@@ -1441,8 +1447,8 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
              h1='Nagoya to Takayama: Limited Express Hida or highway bus?',
              desc=lambda c: (f'Nagoya to Takayama: JR Limited Express Hida {c["mins"]("nagoya-takayama", "hida", "nagoya")}; highway bus '
                              f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}, '
-                             f'{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}. First and last trains, all-reserved Hida '
-                             'over the New Year and the Takayama-Hokuriku Area Tourist Pass.'),
+                             f'{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}. First and last trains, '
+                             + ('all-reserved Hida over the New Year, ' if _ecr_ny_resv() else '') + 'and the Takayama-Hokuriku Area Tourist Pass.'),
              lede=_ecr_ty_lede, main_to={'takayama', 'takayama_bc'},
              groups=[('nagoya-takayama', 'From Nagoya', {'nagoya', 'meitetsu_bc', 'nagoya_bus'})],
              picks=_ecr_ty_picks, faq=_ecr_ty_faq,
