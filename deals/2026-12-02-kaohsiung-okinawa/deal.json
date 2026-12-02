@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-kaohsiung-okinawa",
- "generated": "2026-12-02 16:09",
+ "generated": "2026-12-02 16:16",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "okinawa",
@@ -12,8 +12,8 @@
   "airname": "台灣虎航",
   "cls": "lcc",
   "price": 2925,
-  "dep": "2026-12-29",
-  "ret": "2027-01-08",
+  "dep": "2026-12-17",
+  "ret": "2027-01-15",
   "dept": "17:30",
   "rett": "10:30",
   "rt": true,
@@ -21,7 +21,7 @@
   "dur": 195,
   "dur_to": 85,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-29&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-17&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
@@ -30,25 +30,6 @@
  "med": 4897,
  "n_rt": 13,
  "others": [
-  {
-   "o": "KHH",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 2925,
-   "dep": "2026-12-17",
-   "ret": "2027-01-15",
-   "dept": "17:30",
-   "rett": "10:30",
-   "rt": true,
-   "tr": 0,
-   "dur": 195,
-   "dur_to": 85,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2026-12-17&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "KHH",
    "d": "OKA",
@@ -85,6 +66,25 @@
    "dur_to": 85,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "KHH",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 2925,
+   "dep": "2027-01-12",
+   "ret": "2027-01-15",
+   "dept": "17:30",
+   "rett": "10:30",
+   "rt": true,
+   "tr": 0,
+   "dur": 195,
+   "dur_to": 85,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-12&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]
