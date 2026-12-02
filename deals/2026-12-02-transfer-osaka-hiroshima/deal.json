@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-transfer-osaka-hiroshima",
- "generated": "2026-12-02 01:21",
+ "generated": "2026-12-02 11:08",
  "kind": "transfer",
  "city": "hiroshima",
  "via": "osaka",
@@ -12,9 +12,9 @@
   "air": "MM",
   "airname": "樂桃航空",
   "cls": "lcc",
-  "price": 6730,
-  "dep": "2026-12-23",
-  "ret": "2027-01-20",
+  "price": 6715,
+  "dep": "2026-12-27",
+  "ret": "2027-01-06",
   "dept": "13:40",
   "rett": "07:15",
   "rt": true,
@@ -22,7 +22,7 @@
   "dur": 360,
   "dur_to": 150,
   "gate": "Farera",
-  "url": "https://www.aviasales.com/search/TPE2312KIX20011?t=MM17980332001798045800000150TPEKIX18004293001800438300000210KIXTPE_8c6d51f0fa5ff4e278bc0d07288e2c81_16760&search_date=27112026&expected_price_uuid=01a21efe-5f93-8031-26a9-66505f18a7bb&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x0WBBwNtQDc_DOmm55smfQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6730&marker=775639"
+  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=MM17983788001798391400000150TPEKIX17992197001799228700000210KIXTPE_23a55d0995adf3068c52e00529ddd9d8_16902&search_date=02122026&expected_price_uuid=01a2346d-b62f-8040-af5a-03aa6efab995&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4QeEqoP1M62zqPtkBA06w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6715&marker=775639"
  },
  "fare_rt": true,
  "jpy_text": "¥10,210",
@@ -39,6 +39,6 @@
  "route": "新大阪 → 廣島",
  "mode": "山陽新幹線",
  "tm": "約 1.5 小時",
- "total": 11004,
- "save": 4514
+ "total": 10989,
+ "save": 4529
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-taipei-kanazawa",
- "generated": "2026-12-02 01:21",
+ "generated": "2026-12-02 11:08",
  "kind": "fare",
  "origin": "taipei",
  "city": "kanazawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5957,
+  "price": 5942,
   "dep": "2026-12-27",
   "ret": "2027-01-07",
   "dept": "12:00",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 14952,
+ "med": 14269,
  "n_rt": 4,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6957,
+   "price": 6442,
    "dep": "2026-12-31",
    "ret": "2027-01-07",
    "dept": "11:50",
@@ -48,6 +48,24 @@
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-31&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
+  },
+  {
+   "o": "TPE",
+   "d": "KMQ",
+   "air": "BR",
+   "airname": "長榮航空",
+   "cls": "fsc",
+   "price": 22097,
+   "dep": "2026-12-27",
+   "ret": "2027-01-07",
+   "dept": "13:30",
+   "rett": "07:35",
+   "rt": true,
+   "tr": 2,
+   "dur": 985,
+   "dur_to": 240,
+   "gate": "Turna.com",
+   "url": "https://www.aviasales.com/search/TSA2712KMQ07011?t=NH17983782001798407600000430TSAHNDKMQ17993073001799337000000555KMQHNDTSA_2620ebb0f190e9ae327505d6275716dc_55621&search_date=02122026&expected_price_uuid=01a23494-84af-8040-2f84-ef835cead4f4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=mnK-kUvP1dwsRsSzhmWR9Q&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22097&marker=775639"
   },
   {
    "o": "TPE",
@@ -66,24 +84,6 @@
    "dur_to": 370,
    "gate": "Mytrip.com",
    "url": "https://www.aviasales.com/search/TSA3112KMQ07011?t=NH17987358001798806300001115TSAHNDFUKKMQ17993316001799411400001390KMQCTSHNDTSA_c482a314af9f58a9abb070180bb9080d_57189&search_date=29112026&expected_price_uuid=01a226c2-ad52-8040-6dde-b5ef747b67ca&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0wvzSVk6YNbGJ2VzheSuUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22948&marker=775639"
-  },
-  {
-   "o": "TPE",
-   "d": "KMQ",
-   "air": "NH",
-   "airname": "全日空",
-   "cls": "fsc",
-   "price": 23911,
-   "dep": "2026-12-27",
-   "ret": "2027-01-07",
-   "dept": "13:30",
-   "rett": "07:35",
-   "rt": true,
-   "tr": 2,
-   "dur": 985,
-   "dur_to": 240,
-   "gate": "Wingie",
-   "url": "https://www.aviasales.com/search/TSA2712KMQ07011?t=NH17983782001798407600000430TSAHNDKMQ17993073001799337000000555KMQHNDTSA_2620ebb0f190e9ae327505d6275716dc_59824&search_date=01122026&expected_price_uuid=01a22f47-1930-8040-2946-1b41826cc861&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=mnK-kUvP1dwsRsSzhmWR9Q&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=23911&marker=775639"
   }
  ]
 }
