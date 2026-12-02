@@ -2125,6 +2125,7 @@ def topnav(cur=''):
 
     shop = (link('/japan-worth-buying/', '💰 買什麼划算')
             + link('/japan-store-points/', '🎴 不退稅改拿點數')
+            + link('/japan-secondhand-shop/', '♻️ 日本二手店怎麼買')
             + link('/japan-medicine-limit/', '💊 藥妝能帶多少')
             + link('/tokyo/street-fashion/', '👕 東京潮牌選物店')
             + link('/japan-coupon/', '🏷️ 購物折扣總覽')
@@ -3558,7 +3559,7 @@ _STK_PREFIX = sorted({
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -39544,6 +39545,108 @@ if os.path.exists('poker.json'):
     pages.append(('/japan-poker/', 0.6))
     print('   撲克頁：', len(_po_shops), '家店、商品', len(_po_pr), '個、取締案例', len(PO['cases']), '則')
 
+
+# ---------- 日本二手店：HARD OFF、2nd STREET、BOOKOFF、Treasure Factory、KOMEHYO、Mandarake ----------
+# 資料在 secondhand.json（2026-12-02 查，只收店家官網與公司新聞稿）。2026-12-02 使用者看到雄獅旅遊 Threads 留言提到
+# Hard Off，選「新增二手店頁」。st 三態：yes 寫有／寫明、no 寫沒有、unstated 官網沒寫（畫面標「官網沒寫」，不寫成「沒有」）。
+# 免稅一律以 11/1 新制為準；只有舊制說明的店照實寫「沒寫新制」。
+if os.path.exists('secondhand.json'):
+    SHD = json.load(open('secondhand.json', encoding='utf-8'))
+    _sh_lk = lambda u, t='官網': f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(t)}</a>'
+    _sh_st = {'yes': '', 'no': '', 'unstated': '<b>官網沒寫：</b>'}
+    _sh_shops = SHD['shops']
+
+    def _sh_items(xs):
+        return '<ul class="xl">' + ''.join(
+            f'<li><div class="xh"><span class="xn">{html.escape(x["k"])}</span></div>'
+            f'<div class="xt">{_sh_st[x["st"]]}{html.escape(x["t"])}</div>'
+            f'<div class="xw">{_sh_lk(x["src"], "出處")}</div></li>' for x in xs) + '</ul>'
+
+    def _sh_stores(xs):
+        return '<ul class="xl">' + ''.join(
+            f'<li><div class="xh"><span class="xn">{html.escape(x["name"])}</span><span class="xw">{html.escape(x["area"])}</span></div>'
+            f'<div class="xt">{html.escape(x["addr"])}・{html.escape(x["hours"])}</div>'
+            f'<div class="xw">{_sh_lk(x["src"], "店舖頁")}</div></li>' for x in xs) + '</ul>'
+
+    _sh_tbl = ('<div class="tw"><table><thead><tr><th>店</th><th>賣什麼</th><th>免稅</th><th>免稅手續費</th>'
+               '<th>交通 IC 卡</th><th>寄國外</th><th>台灣有沒有</th></tr></thead><tbody>'
+               + ''.join(f'<tr><td><a href="#{s["key"]}">{html.escape(s["name"])}</a><br><small>{html.escape(s["ja"])}</small></td>'
+                         f'<td>{html.escape(s["kind"])}</td><td>{html.escape(s["tbl"]["tax"])}</td><td>{html.escape(s["tbl"]["fee"])}</td>'
+                         f'<td>{html.escape(s["tbl"]["ic"])}</td><td>{html.escape(s["tbl"]["ship"])}</td><td>{html.escape(s["tbl"]["tw"])}</td></tr>'
+                         for s in _sh_shops)
+               + '</tbody></table></div>')
+    # 按地區找：從各店 stores 的 area 彙整
+    _sh_area = collections.OrderedDict()
+    for _s in _sh_shops:
+        for _x in _s['stores']:
+            _sh_area.setdefault(_x['area'], []).append(_x['name'])
+    _sh_area_h = '<ul class="pick">' + ''.join(
+        f'<li><b>{html.escape(a)}</b>：{html.escape("、".join(ns))}</li>' for a, ns in _sh_area.items()) + '</ul>'
+    _sh_akb = '、'.join(_sh_area.get('秋葉原', []))
+    _sh_faq = [
+        ('日本二手店可以免稅嗎？',
+         '要看店。Mandarake 官網寫全店都辦，KOMEHYO 寫全國的 KOMEHYO 店都辦（LINK SMILE、USED MARKET 除外）；'
+         '2nd STREET、BOOKOFF 是部分店，官網可以查哪幾家；Treasure Factory 部分店舖頁標免稅；HARD OFF 系列官網只看到 Hobby OFF 秋葉原店標示。'
+         '條件和一般免稅一樣：同一天、同一家店、未稅滿 5,000 円，帶護照本人辦。'),
+        ('11/1 新制以後，二手店的免稅怎麼退？',
+         '結帳先付含稅價，登記之後在 90 天內出境時，託運行李前讓海關確認，才退消費稅。'
+         '2nd STREET 是用收據上的 QR Code 登記退款帳戶，Mandarake 是到 JP Refund 網站登記；其他幾家官網還沒寫新制的流程。'),
+        ('二手店辦免稅要手續費嗎？',
+         '2nd STREET、BOOKOFF 官網寫要收，退的是稅額扣掉手續費，但都沒寫費率；HARD OFF、Treasure Factory、KOMEHYO、Mandarake 官網沒寫手續費。'),
+        ('日本二手家電帶回台灣能用嗎？',
+         '日本家用電壓是 100V，台灣是 110V。買之前看機身或變壓器上的輸入電壓標示，寫 100-240V 才是全球電壓，只寫 100V 就是日本國內規格。'
+         'HARD OFF、BOOKOFF 官網都沒有提醒這件事。'),
+        ('日本二手店買的東西可以退嗎？',
+         'HARD OFF、BOOKOFF 官網寫自己的原因不能退；HARD OFF 的電器有中古保證書，但保固要帶收據回原購買店。'
+         'Mandarake 只有店家疏失的瑕疵、3 天內可以換。辦了免稅、出境時海關審查沒過的，2nd STREET 寫明不會因此讓你退貨。'),
+        ('日本二手店可以用 Suica 付款嗎？',
+         'BOOKOFF（部分店）、Treasure Factory（每筆上限 2 萬円）、Mandarake 官網寫可以用交通 IC 卡；KOMEHYO 的店舖頁沒有列；'
+         'HARD OFF、2nd STREET 官網沒寫。'),
+        ('秋葉原有哪些二手店？',
+         f'本頁收的有 {_sh_akb}，營業時間和地址在「按地區找」。'),
+    ]
+    _sh_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _sh_faq]},
+                        ensure_ascii=False)
+    write('japan-secondhand-shop/index.html',
+      head('日本二手店怎麼買：HARD OFF、2nd STREET、BOOKOFF、Mandarake、KOMEHYO 免稅新制、手續費、保固與付款',
+           '去日本逛二手店（中古、古着）先看這篇：HARD OFF、2nd STREET、BOOKOFF、Treasure Factory、KOMEHYO、Mandarake 六家，'
+           '11/1 免稅新制後誰還能免稅、手續費、能不能刷交通卡、壞了能不能退、能不能寄回台灣，以及秋葉原、上野、新宿、心齋橋等觀光區的店。',
+           'japan-secondhand-shop/',
+           '<script type="application/ld+json">' + _sh_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本二手店', None)])
+      + '<h1>日本二手店怎麼買：免稅、手續費、保固與觀光區的店</h1>'
+      + '<p class="lede">日本的二手店（中古、古着）從電器、樂器、相機到名牌包、動漫周邊都有，連鎖店在觀光區就有好幾家。'
+        f'下面整理 {len(_sh_shops)} 家連鎖店官網寫的免稅、付款、保固與寄送規定，查證於 {SHD["checked"]}。'
+        '「官網沒寫」是找不到，不代表沒有，到店裡直接問最準。</p>'
+      + '<div class="today"><div class="tday">先看這一條</div><div class="tans">免稅要同一天、同一家店、未稅滿 5,000 円</div>'
+        '<div class="tsub">11/1 起先付含稅價，90 天內出境時在託運前讓海關確認才退稅。辦不辦免稅、收不收手續費，每家二手店不一樣。</div></div>'
+      + '<div class="tldr"><ul>'
+        '<li><b>免稅看店</b>：Mandarake、KOMEHYO 寫全店；2nd STREET、BOOKOFF 官網可查哪幾家；HARD OFF 官網只看到一家標示。</li>'
+        '<li><b>手續費</b>：2nd STREET、BOOKOFF 寫要扣，沒寫費率。</li>'
+        '<li><b>自己的原因多半不能退</b>：HARD OFF、BOOKOFF 寫明；電器保固要帶收據回原店。</li>'
+        '<li><b>電器先看電壓</b>：只寫 100V 的是日本國內規格。</li>'
+        '</ul></div>'
+      + f'<h2>{len(_sh_shops)} 家店比一比</h2>' + _sh_tbl
+      + '<p class="disc">「官網沒寫」是官網找不到，不代表沒有。各店賣的東西不同，以店頭為準。</p>'
+      + '<h2>免稅新制怎麼辦</h2><p>11/1 起日本的免稅改成退稅制：結帳付含稅價、登記退款資料，出境時讓海關確認後才退。'
+        f'完整流程看 <a href="{U("/japan-tax-free-2026/")}">11/1 免稅新制</a>；各家店收不收手續費，'
+        f'百貨與藥妝店的整理在 <a href="{U("/japan-store-points/")}">不退稅改拿點數</a>。</p>'
+      + ''.join(f'<h2 id="{s["key"]}">{html.escape(s["name"])}（{html.escape(s["ja"])}）</h2>'
+                f'<p>{html.escape(s["kind"])}・{_sh_lk(s["url"])}</p>'
+                + _sh_items(s['items'])
+                + '<h3>觀光區的店</h3>' + _sh_stores(s['stores'])
+                + (f'<p class="disc">{html.escape(s["note"])}</p>' if s.get('note') else '') for s in _sh_shops)
+      + '<h2>按地區找</h2>' + _sh_area_h
+      + '<h2>電器帶回台灣</h2><p>日本家用電壓是 100V，台灣是 110V。買之前看機身或變壓器上的輸入電壓標示：寫 100-240V 才是全球電壓，只寫 100V 就是日本國內規格。'
+        f'吹風機、吸塵器這類的差別，<a href="{U("/japan-dyson-price/")}">日本買 Dyson</a> 有整理。</p>'
+      + '<h2>官網沒寫的事</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in SHD['unknown']) + '</ul>'
+      + faq_visible(_sh_faq)
+      + f'<p class="disc">店家資訊以各店官網為準，整理可能有疏漏，查證於 {SHD["checked"]}。之後官網若有更改，本頁不一定跟上。</p>'
+      + foot())
+    pages.append(('/japan-secondhand-shop/', 0.6))
+    print('   二手店頁：', len(_sh_shops), '家、店舖', sum(len(s['stores']) for s in _sh_shops), '間')
+
 # ---------- 日本優惠券懶人包（每家一張券圖） ----------
 # 2026-12-01 使用者要求：把 9/28 Threads 兩則券圖貼文的店家整理成一頁，過期的換新版、券圖存下來。
 # 資料在 coupon-gallery.json，券圖在 japan-coupon/all/img/（原檔另存私人倉庫 cards/threads/coupons-2026-12/）。
@@ -42001,6 +42104,14 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 二手店
+    ['二手', '二手店', '中古', '中古店', '古着', '古著', '二手衣', 'リサイクルショップ', 'リユース'],
+    ['hard off', 'hardoff', 'ハードオフ', '海德沃福', 'hobby off', 'off house', 'mode off'],
+    ['2nd street', '2ndstreet', 'second street', 'セカンドストリート', '二手街'],
+    ['bookoff', 'book off', 'ブックオフ'],
+    ['mandarake', 'まんだらけ', '曼陀羅'],
+    ['komehyo', 'コメ兵', '米兵'],
+    ['treasure factory', 'トレジャーファクトリー', 'トレファク', '寶物工廠'],
     # 返利平台
     ['shopback', 'shop back', '回饋網', '返利', '返利網', '現金回饋網', '回饋平台'],
     ['line pay', 'linepay', 'line支付', 'line 支付'],
