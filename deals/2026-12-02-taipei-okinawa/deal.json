@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-02-taipei-okinawa",
- "generated": "2026-12-02 12:25",
+ "generated": "2026-12-02 16:09",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -12,7 +12,7 @@
   "airname": "台灣虎航",
   "cls": "lcc",
   "price": 2125,
-  "dep": "2027-01-05",
+  "dep": "2026-12-28",
   "ret": "2027-01-09",
   "dept": "18:20",
   "rett": "09:45",
@@ -21,14 +21,14 @@
   "dur": 175,
   "dur_to": 80,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "這條航線平常最低落在 NT$2,525–NT$6,285，這張是近期 32 筆紀錄中第 1 低"
+  "12 月出發的票，每天最便宜的平均要 NT$5,221（9 天有紀錄），這張低 59%"
  ],
- "med": 10683,
+ "med": 12368,
  "n_rt": 32,
  "others": [
   {
@@ -38,7 +38,7 @@
    "airname": "台灣虎航",
    "cls": "lcc",
    "price": 2525,
-   "dep": "2026-12-28",
+   "dep": "2027-01-05",
    "ret": "2027-01-09",
    "dept": "18:20",
    "rett": "09:45",
@@ -47,7 +47,7 @@
    "dur": 175,
    "dur_to": 80,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
@@ -56,7 +56,26 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2579,
+   "price": 2925,
+   "dep": "2026-12-13",
+   "ret": "2026-12-17",
+   "dept": "18:20",
+   "rett": "09:45",
+   "rt": true,
+   "tr": 0,
+   "dur": 175,
+   "dur_to": 80,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-13&inbound=OKA-TPE&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "TPE",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 2979,
    "dep": "2027-01-05",
    "ret": "2027-01-15",
    "dept": "18:20",
@@ -67,25 +86,6 @@
    "dur_to": 80,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "TPE",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 2979,
-   "dep": "2027-01-07",
-   "ret": "2027-01-11",
-   "dept": "18:20",
-   "rett": "09:45",
-   "rt": true,
-   "tr": 0,
-   "dur": 175,
-   "dur_to": 80,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-07&inbound=OKA-TPE&returnDate=2027-01-11&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]
