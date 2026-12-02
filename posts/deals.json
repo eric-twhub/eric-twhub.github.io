@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$5,380（9 天有紀錄），這張低 61%"
+   "12 月出發的票，每天最便宜的平均要 NT$5,387（9 天有紀錄），這張低 61%"
   ],
   "med": 12372,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 12
   },
   "mbase": {
-   "avg": 5380,
+   "avg": 5387,
    "days": 9,
    "month": 12
   },
@@ -89,7 +89,7 @@
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4834,
+   "lo": 4397,
    "hi": 9821,
    "days": 37
   },
@@ -202,6 +202,39 @@
   "n": 4
  },
  {
+  "slug": "2026-12-02-taipei-fukuoka",
+  "title": "台北飛福岡 NT$6,364 來回含稅｜台灣虎航 12/28 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 6364,
+  "air": "台灣虎航",
+  "dep": "2026-12-28",
+  "ret": "2027-01-01",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "12 月出發的票，每天最便宜的平均要 NT$8,920（6 天有紀錄），這張低 29%"
+  ],
+  "med": 16902,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 6622,
+   "hi": 8899,
+   "days": 9
+  },
+  "mbase": {
+   "avg": 8920,
+   "days": 6,
+   "month": 12
+  },
+  "rank": 1,
+  "n": 24
+ },
+ {
   "slug": "2026-12-02-taipei-okayama",
   "title": "台北飛岡山 NT$6,568 來回含稅｜台灣虎航 12/08 出發",
   "o": "台北",
@@ -229,39 +262,6 @@
   "mbase": null,
   "rank": 1,
   "n": 16
- },
- {
-  "slug": "2026-12-02-taipei-fukuoka",
-  "title": "台北飛福岡 NT$6,622 來回含稅｜台灣虎航 12/03 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 6622,
-  "air": "台灣虎航",
-  "dep": "2026-12-03",
-  "ret": "2026-12-07",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$8,943（6 天有紀錄），這張低 26%"
-  ],
-  "med": 16902,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-03&inbound=FUK-TPE&returnDate=2026-12-07&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 6622,
-   "hi": 8899,
-   "days": 9
-  },
-  "mbase": {
-   "avg": 8943,
-   "days": 6,
-   "month": 12
-  },
-  "rank": 2,
-  "n": 24
  },
  {
   "slug": "2026-12-02-kaohsiung-tokyo",
