@@ -203,5 +203,28 @@
    "area": "東京、大阪、名古屋、福岡、札幌等",
    "note": "單程點對點，東京巨蛋、K Arena 橫濱、京瓷巨蛋大阪、福岡 PayPay 巨蛋、札幌巨蛋等場館；22:00 後另收夜間費。"
   }
+ ],
+ "pay": [
+  {
+   "name": "在 Weverse 結帳：切 Chill刷 5%",
+   "end": "2026-12-31",
+   "text": "台新 Richart 卡 Chill刷的「應援追星」5% 名單有 WEVERSE（另有 K-MONSTAR、微樂客、五大唱片、仙女樹、FANME、NOL）。日本場如果是在 Weverse 結帳，當天切 Chill刷是 5%，比玩旅刷的海外 3.3% 高。條款沒寫限台灣，也沒寫外幣交易算不算，依帳單上的商店名稱認定；公告只是導到日本售票網付款的，就是那家售票網的交易。活動到 2026/12/31。",
+   "src": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20260708095300794/index.html"
+  },
+  {
+   "name": "在ぴあ、ローチケ、イープラス結帳：切玩旅刷 3.3%",
+   "text": "三家日本售票網不在 Chill刷、好饗刷的名單裡。玩旅刷寫的是「海外消費（含實體及線上）」3.3%，在日本售票網刷卡算這一類。",
+   "src": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20260708095300794/index.html"
+  },
+  {
+   "name": "台灣場的拓元、KKTIX 是好饗刷，不是 Chill刷",
+   "text": "拓元、KKTIX、年代、寬宏、OPENTIX 列在好饗刷「購票娛樂」，回饋 3.3%，不在 Chill刷的 5% 名單。",
+   "src": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20260708095300794/index.html"
+  },
+  {
+   "name": "兩個條件：自動扣繳、當天先切",
+   "text": "5% 和 3.3% 都要先設定台新帳戶自動扣繳卡費，沒設定只有 1.3%。每人每天只能用一個方案，要在刷卡當天先在 Richart Life App 切好，事後補切無效。",
+   "src": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20260708095300794/index.html"
+  }
  ]
 }

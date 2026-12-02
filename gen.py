@@ -35303,6 +35303,8 @@ if os.path.exists('concert.json'):
             f'<div class="xw">{_ct_lk(x["src"])}' + (f'・{_ct_lk(x["src2"], "出處 2")}' if x.get('src2') else '')
             + '</div></li>' for x in xs) + '</ul>'
 
+    # 刷卡方案有活動期限：end 過了就不出現
+    _ct_pay = [x for x in CT.get('pay') or [] if not x.get('end') or x['end'] >= datetime.date.today().isoformat()]
     _v = CT['vendors']
     # 「官方沒寫」用淡色，讀者一眼分得出哪些是查到的、哪些是沒寫
     _ct_cell = lambda s: (f'<small style="color:var(--dim)">{html.escape(s)}</small>' if s == '官方沒寫' else html.escape(s))
@@ -35324,6 +35326,10 @@ if os.path.exists('concert.json'):
          'チケットぴあ、ローチケ、イープラス三家都要註冊會員並完成電話認證，官方都沒寫台灣或其他海外門號能不能完成認證。'
          'ぴあ寫明沒有通話合約的手機打不出認證電話，所以只有上網功能的旅遊 eSIM 不能用。'
          '有些演出會另外開「海外居住者受付」，只收信用卡、到日本 7-11 取票，要看主辦方或藝人官網的公告。'),
+        *([('搶日本演唱會門票，台新 Richart 卡要切哪個方案？',
+         '在 Weverse 結帳可以切 Chill刷，「應援追星」名單有 WEVERSE，回饋 5%（活動到 2026/12/31，條款沒寫外幣交易算不算）；'
+         '在ぴあ、ローチケ、イープラス結帳算玩旅刷的海外消費 3.3%。兩者都要先設定台新帳戶自動扣繳，刷卡當天先切好方案。')]
+          if any(x.get('end') for x in _ct_pay) else []),  # Chill刷 過期就拿掉這題
         ('抽選中了什麼時候扣款？',
          'ぴあ與ローチケ都寫：信用卡付款的話，在受付結束到結果公布之間扣款。ぴあ寫中選後不能取消。e+ 的扣款時點官方沒寫。'),
         ('入場會檢查護照嗎？',
@@ -35363,6 +35369,7 @@ if os.path.exists('concert.json'):
       + '<h2>三家售票網比一比</h2>' + _ct_tab
       + '<p class="disc">' + '、'.join(_ct_lk(u, n) for n, u in _v['srcs']) + '。</p>'
       + '<h2>不用日本門號的管道：海外居住者受付</h2>' + _ct_list(CT['overseas'])
+      + ('<h2>刷卡回饋：台新 Richart 卡切哪個方案</h2>' + _ct_list(_ct_pay) if _ct_pay else '')
       + '<h2>抽選是什麼、什麼時候扣款</h2>' + _ct_list(CT['lottery'])
       + '<h2>電子票 App：電話與 SIM 卡的限制</h2>' + _ct_list(CT['apps'])
       + '<h2>入場會不會查證件</h2>' + _ct_list(CT['idcheck'])
