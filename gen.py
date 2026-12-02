@@ -2004,6 +2004,9 @@ def topnav(cur=''):
             + '<hr><b>訂房與交通</b>'
             + link('/hotel-price-check/', '🏨 訂房比價')
             + link('/japan-airport-last-train/', '🚉 機場末班車')
+            + link('/tokyo/narita-airport-to-city/', '🚆 成田機場到市區怎麼選')
+            + link('/tokyo/haneda-airport-to-city/', '🚆 羽田機場到市區怎麼選')
+            + link('/osaka/kansai-airport-to-city/', '🚆 關西機場到大阪、京都怎麼選')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2141,6 +2144,9 @@ _AD_KIND = {
 _AD_MAP = [
     ('japan-driving', 'car'), ('japan-rentacar', 'car'),
     ('japan-airport-last-train', 'transfer'),
+    ('tokyo/narita-airport-to-city', 'transfer'), ('tokyo/haneda-airport-to-city', 'transfer'),
+    ('osaka/kansai-airport-to-city', 'transfer'),
+    ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
     ('japan-pokemon-cafe', 'esim'),
     ('japan-fujiko-museum', 'esim'),
@@ -3455,6 +3461,7 @@ _STK_PREFIX = sorted({
     '/japan-ginzan-onsen/': 'st/ginzan', '/japan-tsurunoyu/': 'st/rotenburo',
     '/japan-ryuhyo-monogatari/': 'st/icebreaker', '/sapporo/snow-festival/': 'st/snowman',
     '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
+    '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
     '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -32278,6 +32285,334 @@ if os.path.exists('winter.json'):
       + foot())
     pages.append(('/japan-snow-day-trip/', 0.7))
 
+# ---------- 機場進市區怎麼選：成田、羽田、關西 ----------
+# 資料在 airport-city.json（2026-12-02 查，每個數字引業者或機場官網）。三頁共用一個產生函式，
+# 結論句裡的車資與時間都從資料當場拿，資料改了句子跟著變。upcoming 的日期過了而資料還沒重查，建置時會提醒。
+if os.path.exists('airport-city.json'):
+    APC = json.load(open('airport-city.json', encoding='utf-8'))
+    _apc_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _APC_PAGE = {'NRT': '/tokyo/narita-airport-to-city/', 'HND': '/tokyo/haneda-airport-to-city/',
+                 'KIX': '/osaka/kansai-airport-to-city/'}
+    _APC_ICON = {'train': '🚆', 'bus': '🚌', 'ferry': '⛴️', 'taxi': '🚕'}
+    _APC_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
+    _apc_url_re = re.compile(r'（https?://[^）]*）')
+
+    def _apc_t(s):
+        return html.escape(_apc_url_re.sub('', s or ''))
+
+    def _apc_min(r):
+        m = r.get('mins')
+        if m is None:
+            return None
+        if isinstance(m, int):
+            return m
+        n = re.search(r'\d+', str(m))
+        return int(n.group()) if n else None
+
+    def _apc_mins(r):
+        m = r.get('mins')
+        if m is None:
+            return '官網沒寫' if '沒寫' in (r.get('transfer_note') or '') else '還沒確認'
+        k = r.get('mins_kind') or ''
+        s = str(m).replace('約 ', '約')
+        if s.startswith('約'):
+            return '約 ' + s[1:] + ' 分'
+        if '最短' in k or '最快' in k:
+            return '最快 ' + s + ' 分'
+        if k.startswith('約'):
+            return '約 ' + s + ' 分'
+        return s + ' 分'
+
+    def _apc_mk(r):
+        # mins_kind 括號裡的補充（從哪個航廈出發、一天幾班），日期與「路線檢索」這類字拿掉
+        m = re.search(r'（(.*)）', r.get('mins_kind') or '')
+        if not m:
+            return ''
+        s = re.sub(r'\d{4}-\d{2}-\d{2}[，、]?', '', m.group(1)).strip('，、 ')
+        return '' if s in ('', '自由席', '京急路線檢索', '機場官網') else s
+
+    def _apc_fare(r, short=False):
+        f = r.get('fare')
+        if f is None:
+            return '還沒確認'
+        s = f'{f:,} 円'
+        if r.get('fare_ic') and r['fare_ic'] != f and not short:
+            s += f'<small>（IC {r["fare_ic"]:,}）</small>'
+        return s
+
+    def _apc_who(x):
+        w = x.get('who') or ''
+        if '沒寫' in w:
+            return ''
+        if '任何人' in w or '不限外國人' in w:
+            return '任何人都能買'
+        if '日本以外' in w or '外國' in w:
+            return '拿台灣護照來觀光的可以買'
+        return '購買條件官網沒寫清楚'
+
+    def _apc_page(a):
+        code = a['code']
+        url = _APC_PAGE[code]
+        opts = {o['key']: o for o in a['options']}
+        routes = a['routes']
+
+        def R(to, opt):
+            return next((r for r in routes if r['to_name'] == to and r['opt'] == opt), None)
+
+        def oname(k):
+            return opts[k]['name'] if k in opts else k
+
+        def fare(to, opt):
+            r = R(to, opt)
+            return _apc_fare(r, True) if r else '還沒確認'
+
+        def mins(to, opt):
+            r = R(to, opt)
+            return _apc_mins(r) if r else '還沒確認'
+
+        dests = []
+        for r in routes:
+            if r['to_name'] not in dests:
+                dests.append(r['to_name'])
+
+        def _dest_sec(i, to):
+            rs = [r for r in routes if r['to_name'] == to]
+            priced = [r for r in rs if r.get('fare')]
+            timed = [r for r in rs if _apc_min(r) is not None and not r.get('mins_partial')]  # 只算一段的（高速船不含 Port Liner）不比
+            cheap = min(priced, key=lambda r: r['fare']) if priced else None
+            fast = min(timed, key=lambda r: _apc_min(r)) if timed else None
+            sm = []
+            if cheap and len(priced) > 1:
+                sm.append(f'最便宜：{html.escape(oname(cheap["opt"]))}（{cheap["fare"]:,} 円）')
+            if fast and len(timed) > 1:
+                sm.append(f'最快：{html.escape(oname(fast["opt"]))}（{_apc_mins(fast)}）')
+            rows = ''
+            for r in sorted(rs, key=lambda r: (r.get('fare') is None, r.get('fare') or 0)):
+                o = opts.get(r['opt'], {})
+                tn = r.get('transfer_note') or ''
+                sub = html.escape(r['dest_station']) + (f'・{_apc_t(tn)}' if tn else '')
+                ic = (f'<small>IC {r["fare_ic"]:,} 円</small>' if r.get('fare') and r.get('fare_ic') and r['fare_ic'] != r['fare'] else '')
+                rows += (f'<div class="apr"><div class="apm">{_APC_ICON.get(o.get("kind"), "")} <b>{html.escape(oname(r["opt"]))}</b>'
+                         f'<small>到 {sub}</small></div>'
+                         f'<div class="apv" data-l="車資"><b>{_apc_fare(r, True)}</b>{ic}</div>'
+                         f'<div class="apv" data-l="時間">{_apc_mins(r)}{"<small>" + html.escape(_apc_mk(r)) + "</small>" if _apc_mk(r) else ""}</div>'
+                         f'<div class="apv" data-l="換車">{"直達" if not r.get("transfers") else "換 " + str(r["transfers"]) + " 次"}</div></div>')
+            return (f'<h3 id="to-{i}">到{html.escape(to)}{"站" if to == "東京" else ""}</h3>'
+                    + (f'<p class="apsm">{"；".join(sm)}</p>' if sm else '')
+                    + f'<div class="aprs">{rows}</div>')
+
+        def _opt_card(o):
+            rows = [('座位', o.get('seat')), ('班次', o.get('freq')),
+                    ('IC 卡', (_APC_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else '')),
+                    ('哪裡買', o.get('buy')), ('行李', o.get('luggage'))]
+            return (f'<div class="memo"><b class="mt">{_APC_ICON.get(o.get("kind"), "")} {html.escape(o["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_apc_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_apc_t(o["notes"])}</p>' if o.get('notes') else '')
+                    + (f'<p class="lk"><a href="{html.escape(o["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if o.get('src') else '')
+                    + '</div>')
+
+        def _disc_card(x):
+            rows = [('價格', html.escape(x['price_text']) if x.get('price_text') else f'{x["price"]:,} 円' if x.get('price') else '官網沒寫'),
+                    ('誰能買', (_apc_who(x) + '。' if _apc_who(x) else '') + (x.get('who') or '')),
+                    ('內容', x.get('valid')), ('哪裡買', x.get('where'))]
+            return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{v if k == "價格" else _apc_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_apc_t(x["note"])}</p>' if x.get('note') else '')
+                    + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p></div>')
+
+        ups = [u for u in APC['upcoming'] if code in u.get('airports', [])]
+        up_next = [u for u in ups if u['date'] >= _apc_today[:len(u['date'])]]
+        up_past = [u for u in ups if u['date'] < _apc_today[:len(u['date'])] and u['date'] > APC['checked'][:len(u['date'])]]
+        for u in up_past:
+            print(f'  ⚠ {url} 的「{u["what"][:20]}…」{u["date"]} 已生效，airport-city.json 要重查')
+
+        def _ud(u):
+            d = u['date']
+            return (f'{int(d[:4])}/{int(d[5:7])}/{int(d[8:])}' if len(d) == 10 else f'{int(d[:4])} 年 {int(d[5:7])} 月')
+
+        def dprice(opt, kw):
+            x = next((x for x in a['discounts'] if x['opt'] == opt and kw in x['name']), None)
+            return f'{x["price"]:,}' if x and x.get('price') else '？'
+        _sk1, _nx, _kt = dprice('skyliner', '單程'), dprice('nex', '去回'), dprice('rapit', 'トク割')
+        _hkx = next((x for x in a['discounts'] if x['opt'] == 'haruka'), None)
+        _hkm = re.search(r'京都 ([\d,]+)', _hkx['valid']) if _hkx else None
+        _hk = _hkm.group(1) if _hkm else '？'
+
+        # 每個機場的標題、開場、結論、FAQ
+        if code == 'NRT':
+            title = '成田機場到市區怎麼選：Skyliner、N\'EX、Access 特急、巴士的車資與時間（2026）'
+            h1 = '成田機場到上野、東京站、新宿、淺草怎麼去：Skyliner、N\'EX 還是巴士'
+            desc = (f'成田機場進東京市區的每一種方法：Skyliner 到上野 {fare("上野", "skyliner")}、N\'EX 到東京站 {fare("東京", "nex")}、'
+                    f'京成本線 {fare("上野", "keisei_main")}、TYO-NRT 巴士 {fare("東京", "tyo_nrt")}，依目的地比車資、時間、要不要換車，外國旅客優惠票誰能買。')
+            lede = ('成田離東京市區遠，同樣到上野，最快和最慢的電車差了 40 分鐘以上。先看你住哪一站附近，再看下面的表；'
+                    '每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>上野、日暮里</b>：Skyliner 最快，到上野 {mins("上野", "skyliner")}、{fare("上野", "skyliner")}；'
+                f'外國旅客買優惠票單程 {_sk1} 円。只想省錢就搭京成本線，{fare("上野", "keisei_main")}，但要 {mins("上野", "keisei_main")}。',
+                f'住<b>淺草</b>：Access 特急直達淺草不用換車，{fare("淺草", "access_express")}、{mins("淺草", "access_express")}。',
+                f'住<b>東京站、銀座</b>：最便宜是 TYO-NRT 巴士 {fare("東京", "tyo_nrt")}（{mins("東京", "tyo_nrt")}）；'
+                f'不想塞車就搭 N\'EX，{fare("東京", "nex")}、{mins("東京", "nex")}。',
+                f'住<b>新宿、澀谷、池袋</b>：N\'EX 到新宿、澀谷 {fare("新宿", "nex")}，不用換車；'
+                f'Skyliner 到日暮里轉 JR 到新宿 {fare("新宿", "skyliner")}、{mins("新宿", "skyliner")}；利木津巴士到新宿站西口 {fare("新宿", "limousine")}。',
+                '搭<b>第3航廈</b>（台灣廉航多半在這）：第3航廈沒有車站，要走到第2航廈的「空港第2ビル駅」，約 10 分鐘。',
+            ]
+            faq = [
+                ('Skyliner 和 N\'EX 怎麼選？',
+                 f'看你住哪。Skyliner 走京成線到日暮里、上野，到上野 {mins("上野", "skyliner")}、{fare("上野", "skyliner")}；'
+                 f'N\'EX 是 JR，到東京站 {fare("東京", "nex")}、{mins("東京", "nex")}，到新宿、澀谷、品川 {fare("新宿", "nex")}，都不用換車。'
+                 f'外國旅客 Skyliner 單程優惠票 {_sk1} 円；N\'EX 東京去回車票 {_nx} 円（14 天內來回）。'),
+                ('成田到上野最便宜怎麼搭？',
+                 f'京成本線，{fare("上野", "keisei_main")}，但要 {mins("上野", "keisei_main")}。'
+                 f'趕時間就搭 Skyliner（{mins("上野", "skyliner")}）。'),
+                ('第3航廈怎麼去搭電車？', _apc_url_re.sub('', a['terminal_note'])),
+                ('可以直接刷 Suica、PASMO 進站嗎？',
+                 'Access 特急、京成本線、JR 總武線快速可以直接刷 IC 卡進站。Skyliner 的車資可以用 IC 卡付，但要另外買 Skyliner 特急券，'
+                 '沒買特急券就上車要多付 300 円。N\'EX 可以用 Suica 搭配特急券搭。巴士各家規定不一樣，看下面每一種方式的說明。'),
+                ('利木津巴士要先預約嗎？',
+                 '利木津是對號座，網路預約一個月前開放，機場售票櫃台也能買當天的票。'
+                 'TYO-NRT 巴士在航廈內的櫃台買指定時段的車票，目前不接受事前預約。'),
+            ]
+        elif code == 'HND':
+            title = '羽田機場到市區怎麼選：京急、單軌電車、利木津巴士的車資與時間（2026）'
+            h1 = '羽田機場到品川、新宿、澀谷、淺草怎麼去：京急、單軌電車還是巴士'
+            desc = (f'羽田機場第3航廈進東京市區：京急到品川 {fare("品川", "keikyu")}、單軌電車到濱松町 {fare("濱松町", "monorail")}、'
+                    f'利木津巴士到新宿 {fare("新宿", "limousine")}，依目的地比車資、時間、要不要換車，還有深夜班次與優惠票。')
+            lede = ('羽田離市區近，搭哪一種都不貴，差別在要不要換車、行李多不多。'
+                    '先看你住哪一站附近，再看下面的表；每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>品川、淺草、橫濱</b>：京急最方便，到品川 {fare("品川", "keikyu")}、{mins("品川", "keikyu")}；'
+                f'直通都營淺草線到淺草 {fare("淺草", "keikyu")}、不用換車；到橫濱 {fare("橫濱", "keikyu")}。',
+                f'住<b>新宿、澀谷、池袋</b>：電車是京急到品川轉 JR，到新宿 {fare("新宿", "keikyu")}、{mins("新宿", "keikyu")}；'
+                f'行李多就搭利木津巴士，到新宿站西口 {fare("新宿", "limousine")}、{mins("新宿", "limousine")}，不用換車。',
+                f'住<b>濱松町、東京鐵塔一帶</b>：單軌電車到濱松町 {fare("濱松町", "monorail")}、機場快速 {mins("濱松町", "monorail")}。',
+                f'住<b>東京站、上野</b>：京急到品川轉 JR，到東京站 {fare("東京", "keikyu")}、到上野 {fare("上野", "keikyu")}。',
+            ]
+            faq = [
+                ('京急和單軌電車怎麼選？',
+                 f'京急到品川 {fare("品川", "keikyu")}、{mins("品川", "keikyu")}，還直通都營淺草線到淺草、押上、新橋不用換車；'
+                 f'往東京、新宿、澀谷、池袋、上野要在品川轉 JR。單軌電車只到濱松町（{fare("濱松町", "monorail")}，機場快速 {mins("濱松町", "monorail")}），'
+                 '再轉 JR 山手線。'),
+                ('到新宿搭電車還是巴士？',
+                 f'京急到品川轉 JR，{fare("新宿", "keikyu")}、{mins("新宿", "keikyu")}；利木津巴士到新宿站西口 {fare("新宿", "limousine")}、'
+                 f'{mins("新宿", "limousine")}，不用換車，第3航廈出發班次很多。行李多、不想在品川拖著行李換車就搭巴士。'),
+                ('半夜到羽田還有車嗎？',
+                 '利木津巴士有深夜早朝班次，第3航廈 0:20、1:00、1:40、2:20 開往新宿駅西口、Busta 新宿、東新宿、池袋駅東口，2,800 円。'
+                 '電車的末班時間另外整理在本站的機場末班車頁。'),
+                ('有優惠票嗎？',
+                 '本頁整理的兩種都不限外國人。京急羽得＆東京地鐵券 1,600 円起（羽田⇔泉岳寺來回加地鐵 24 小時），只能透過 ANA、JAL 的 App 或晴空塔套票買，機場現場不賣；'
+                 '單軌電車週末與假日有到山手線各站 590 円的優惠車票，售票機就買得到。'),
+                ('可以直接刷 Suica、PASMO 嗎？',
+                 '京急、單軌電車都可以直接刷 IC 卡進站，京急還能用信用卡感應搭車。利木津巴士在機場的自動售票機可以用 IC 卡付款。'),
+            ]
+        else:
+            title = '關西機場到大阪、京都怎麼選：HARUKA、rapi:t、南海、利木津巴士的車資與時間（2026）'
+            h1 = '關西機場到難波、梅田、京都、神戶、奈良怎麼去：HARUKA、rapi:t 還是巴士'
+            desc = (f'關西機場進市區的每一種方法：南海空港急行到難波 {fare("難波", "nankai_airport_exp")}、rapi:t {fare("難波", "rapit")}、'
+                    f'HARUKA 到京都 {fare("京都", "haruka")}、利木津巴士到京都 {fare("京都", "kate_bus")}，依目的地比車資、時間、要不要換車，'
+                    'HARUKA 外國旅客單程票 11/1 漲價後的價格。')
+            lede = ('往難波搭南海最直接，往梅田、京都是 JR，往神戶、奈良有直達巴士。'
+                    '先看你住哪一站附近，再看下面的表；每個數字都引業者自己的官網或機場官網。')
+            picks = [
+                f'住<b>難波、心齋橋</b>：南海空港急行 {fare("難波", "nankai_airport_exp")}、{mins("難波", "nankai_airport_exp")}；'
+                f'rapi:t 全車對號座 {fare("難波", "rapit")}（關空トク割 {_kt} 円），{mins("難波", "rapit")}。',
+                f'住<b>梅田（大阪站）</b>：JR 關空快速不用換車，{fare("大阪（梅田）", "kanku_rapid")}、{mins("大阪（梅田）", "kanku_rapid")}；'
+                f'HARUKA 自由席 {fare("大阪（梅田）", "haruka")}、{mins("大阪（梅田）", "haruka")}；巴士 {fare("大阪（梅田）", "kate_bus")}。',
+                f'住<b>京都</b>：HARUKA 自由席 {fare("京都", "haruka")}、{mins("京都", "haruka")}；外國旅客單程優惠票到京都 {_hk} 円，'
+                f'但<mark>日本國內買不到</mark>，要出發前在網路上買。巴士到京都站八條口 {fare("京都", "kate_bus")}。',
+                f'住<b>神戶三宮、奈良</b>：利木津巴士直達，神戶三宮 {fare("神戶三宮", "kate_bus")}、JR 奈良站 {fare("奈良", "kate_bus")}。',
+                '搭 <b>Peach</b>（第2航廈）：第2航廈沒有車站，要先搭免費聯絡巴士到 Aeroplaza（約 7～9 分鐘）。',
+            ]
+            faq = [
+                ('到難波搭 rapi:t 還是空港急行？',
+                 f'空港急行 {fare("難波", "nankai_airport_exp")}、{mins("難波", "nankai_airport_exp")}，不用買特急券；'
+                 f'rapi:t {fare("難波", "rapit")}、{mins("難波", "rapit")}，全車對號座，買「關空トク割」是 {_kt} 円。'
+                 '想確定有座位再選 rapi:t。'),
+                ('到京都搭 HARUKA 還是巴士？',
+                 f'HARUKA 自由席 {fare("京都", "haruka")}、{mins("京都", "haruka")}；利木津巴士到京都站八條口 {fare("京都", "kate_bus")}、'
+                 f'{mins("京都", "kate_bus")}，不用換車。外國旅客的 HARUKA 單程優惠票到京都 {_hk} 円（2026/11/1 起的價格），'
+                 '日本國內買不到，要在 JR-WEST 網站或海外旅行社先買。'),
+                ('HARUKA 外國旅客單程票在機場買得到嗎？',
+                 '買不到。官網寫只能在日本以外透過旅行社 E-TICKET，或 JR-WEST ONLINE TRAIN RESERVATION 信用卡預付，'
+                 '有 IC 晶片的護照可以在售票機取票。2026/11/1 起購買的價格調漲：天王寺 1,600、大阪與新大阪 1,900、京都 2,700、神戶 2,300、奈良 2,200 円。'),
+                ('ICOCA & HARUKA 還有賣嗎？',
+                 'JR 西日本官網的介紹頁目前打不開，選單上還留著名稱，有沒有在賣、多少錢本頁還沒確認。'
+                 '官網目前寫明的外國旅客票是上面的 HARUKA 單程優惠票。'),
+                ('搭 Peach 在第2航廈，怎麼去搭電車？', _apc_url_re.sub('', a['terminal_note'])),
+                ('到梅田不想換車怎麼搭？',
+                 f'JR 關空快速經天王寺繞大阪環狀線到大阪站，{fare("大阪（梅田）", "kanku_rapid")}、{mins("大阪（梅田）", "kanku_rapid")}，不用換車；'
+                 f'利木津巴士到大阪站前 {fare("大阪（梅田）", "kate_bus")}、{mins("大阪（梅田）", "kate_bus")}。'),
+            ]
+
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q,
+                                         "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a_)}}
+                                        for q, a_ in faq]}, ensure_ascii=False)
+        city_crumb = ('東京', '/tokyo/') if url.startswith('/tokyo/') else ('大阪', '/osaka/')
+        others = [(c, u) for c, u in _APC_PAGE.items() if c != code]
+        other_names = {'NRT': '成田機場到市區', 'HND': '羽田機場到市區', 'KIX': '關西機場到大阪、京都'}
+        body = (
+            f'<h1>{html.escape(h1)}</h1>'
+            f'<p class="by">更新於 {APC["checked"]}・資料來自各業者與機場官網</p>'
+            f'<p class="ap">{lede}</p>'
+            '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul></div>'
+            '<nav class="atoc"><b>這篇有</b><ol>'
+            '<li><a href="#dest">依目的地比</a></li><li><a href="#opts">每一種方式怎麼搭</a></li>'
+            + ('<li><a href="#disc">優惠票</a></li>' if a['discounts'] else '')
+            + ('<li><a href="#next">接下來會變的</a></li>' if up_next or up_past or a.get('suspended') else '')
+            + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+            '<h2 id="dest">依目的地比：車資、時間、要不要換車</h2>'
+            '<p class="ap">車資是大人單程；IC 卡比車票便宜一點的，括號裡另寫。時間是官網或時刻表寫的，'
+            '「最快」是最快的班次，範圍是不同班次的差距。</p>'
+            + '<p class="lk">' + ''.join(f'<a href="#to-{i}">{html.escape(to)}{"站" if to == "東京" else ""}</a>' for i, to in enumerate(dests)) + '</p>'
+            + ''.join(_dest_sec(i, to) for i, to in enumerate(dests))
+            + '<h2 id="opts">每一種方式怎麼搭</h2>'
+            f'<p class="ap">{_apc_t(a["terminal_note"])}</p>'
+            '<div class="memos">' + ''.join(_opt_card(o) for o in a['options']) + '</div>'
+            + (('<h3>在機場哪裡買票</h3><ul>' + ''.join(
+                f'<li><b>{html.escape(t["name"])}</b>：{_apc_t(t.get("place") or "")}</li>' for t in a['ticket_counters']) + '</ul>')
+               if a.get('ticket_counters') else '')
+            + (('<h2 id="disc">優惠票</h2><div class="memos">' + ''.join(_disc_card(x) for x in a['discounts']) + '</div>')
+               if a['discounts'] else '')
+            + (('<h2 id="next">接下來會變的</h2><ul>'
+                + ''.join(f'<li><b>{_ud(u)} 起</b>：{_apc_t(u["what"])}</li>' for u in up_next)
+                + ''.join(f'<li><b>{_ud(u)} 起已生效</b>：{_apc_t(u["what"])}。上面表格的數字是調整前的。</li>' for u in up_past)
+                + ''.join(f'<li><b>停駛中</b>：{_apc_t(s["what"])}</li>' for s in a.get('suspended') or [])
+                + '</ul>') if up_next or up_past or a.get('suspended') else '')
+            + f'<p class="ap">晚上才落地，先看<a href="{U("/japan-airport-last-train/")}">機場末班車</a>。另外兩個機場：'
+            + '、'.join(f'<a href="{U(u)}">{other_names[c]}</a>' for c, u in others) + '。</p>'
+            + '<div id="faq"></div>' + faq_visible(faq)
+            + (('<details class="more"><summary>兩個官方頁面寫的不一樣</summary><ul>'
+                + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_apc_t(c["text"])}</li>' for c in APC['conflicts']
+                          if (code == 'NRT' and '京成' in c['what']) or (code == 'HND' and '京急' in c['what'])
+                          or (code == 'KIX' and '關西' in c['what']))
+                + '</ul></details>'))
+            + (('<details class="more"><summary>還沒確認的</summary><ul>'
+                + ''.join(f'<li>{_apc_t(u)}</li>' for u in a['unverified']) + '</ul></details>') if a['unverified'] else '')
+            + '<details class="more"><summary>資料來源</summary><ul>'
+            + ''.join(f'<li>{html.escape(o["name"])}：<a href="{html.escape(o["src"])}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(o["src"].split("//")[1].split("/")[0])}</a></li>' for o in a['options'] if o.get('src'))
+            + '</ul></details>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {APC["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        )
+        write(url.strip('/') + '/index.html',
+              head(title, desc, url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
+              + topnav() + crumbs([('首頁', '/'), city_crumb, (a['name'] + '到市區', None)])
+              + _apc_css + '<article class="art">' + body + '</article>' + foot())
+        pages.append((url, 0.7))
+
+    _apc_css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+                '.apr{display:grid;grid-template-columns:minmax(0,1fr) 8.5em 6.5em 4.5em;gap:2px 12px;'
+                'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+                '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+                '.apv{font-size:.95rem}'
+                '@media(max-width:600px){.apr{grid-template-columns:repeat(3,minmax(0,1fr))}.apm{grid-column:1/-1}'
+                '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+                '.apsm{margin:.2em 0 .5em;font-size:.9rem;color:var(--dim)}'
+                '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+    for _a in APC['airports']:
+        _apc_page(_a)
+
+
 # 觀景台登記表：東京、關西、九州三個區塊各自把每一處登記進來，城市頁與用途頁（在九州區塊後面）從這裡挑。
 OBS = []
 # 觀景台「附近順便去」：資料在 deck-nearby.json（{地區: {段落 id: [{name, ja, how, src, page?}]}}），只收官網或觀光局寫到的鄰近關係。
@@ -38686,6 +39021,16 @@ SEARCH_SYN = [
     ['樹冰', '雪怪'],
     ['點燈', '燈飾', '燈海', '光雕', 'illumination', 'イルミネーション', 'イルミ', 'light up', 'lightup'],
     ['看雪', '玩雪', '雪地', '雪橇', '堆雪人', '打雪仗', 'snow'],
+    ['成田', '成田機場', '成田空港', 'narita', 'nrt'],
+    ['羽田', '羽田機場', '羽田空港', 'haneda', 'hnd'],
+    ['關西機場', '關西空港', '関西空港', '關空', '関空', 'kix', 'kansai airport'],
+    ['skyliner', 'スカイライナー', 'sky liner', '京成skyliner'],
+    ["n'ex", 'nex', '成田特快', '成田エクスプレス', 'narita express'],
+    ['haruka', 'はるか', '關空特急', '関空特急'],
+    ['利木津', '利木津巴士', 'リムジンバス', 'limousine', '機場巴士', '機場大巴'],
+    ['rapi:t', 'rapit', 'ラピート', '南海特急'],
+    ['單軌電車', '東京單軌', 'モノレール', 'monorail'],
+    ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
     ['銀山溫泉', 'ginzan'],
     ['溫泉', 'onsen'],
     ['鶴之湯', '鶴の湯', 'tsurunoyu'],
