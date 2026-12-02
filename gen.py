@@ -2008,6 +2008,10 @@ def topnav(cur=''):
             + link('/tokyo/narita-airport-to-city/', '🚆 成田機場到市區怎麼選')
             + link('/tokyo/haneda-airport-to-city/', '🚆 羽田機場到市區怎麼選')
             + link('/osaka/kansai-airport-to-city/', '🚆 關西機場到大阪、京都怎麼選')
+            + link('/osaka/osaka-to-kyoto/', '🚃 大阪到京都怎麼去')
+            + link('/osaka/kyoto-osaka-to-nara/', '🦌 京都、大阪到奈良怎麼去')
+            + link('/tokyo/tokyo-to-kawaguchiko/', '🗻 東京到河口湖怎麼去')
+            + link('/tokyo/tokyo-to-nikko/', '⛩️ 東京到日光怎麼去')
             + link('/japan-jr-pass/', '🚄 JR Pass 劃位與希望號')
             + link('/japan-shinkansen-luggage/', '🧳 新幹線帶大行李箱')
             + link('/japan-smart-ex/', '🎫 smart EX 網路訂新幹線')
@@ -2147,6 +2151,8 @@ _AD_MAP = [
     ('japan-airport-last-train', 'transfer'),
     ('tokyo/narita-airport-to-city', 'transfer'), ('tokyo/haneda-airport-to-city', 'transfer'),
     ('osaka/kansai-airport-to-city', 'transfer'),
+    ('osaka/osaka-to-kyoto', 'activity2'), ('osaka/kyoto-osaka-to-nara', 'activity2'),
+    ('tokyo/tokyo-to-kawaguchiko', 'activity2'), ('tokyo/tokyo-to-nikko', 'activity2'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-new-year-hours', 'activity2'),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
@@ -3465,6 +3471,7 @@ _STK_PREFIX = sorted({
     '/japan-winter-illumination/': 'st/lights', '/japan-snow-day-trip/': 'st/snowman',
     '/japan-new-year-hours/': 'st/calendar',
     '/tokyo/narita-airport-to-city/': 'st/luggage', '/tokyo/haneda-airport-to-city/': 'st/luggage', '/osaka/kansai-airport-to-city/': 'st/luggage',
+    '/osaka/osaka-to-kyoto/': 'st/shinkansen', '/osaka/kyoto-osaka-to-nara/': 'st/shinkansen', '/tokyo/tokyo-to-kawaguchiko/': 'st/shinkansen', '/tokyo/tokyo-to-nikko/': 'st/shinkansen',
     '/japan-zao-juhyo/': 'st/juhyo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
@@ -32616,6 +32623,547 @@ if os.path.exists('airport-city.json'):
         _apc_page(_a)
 
 
+# ---------- 城市之間怎麼去：東京到河口湖、東京到日光、大阪到京都、京都與大阪到奈良 ----------
+# 資料在 corridors.json（2026-12-02 查，每個數字引業者官網或官方時刻表）。四頁共用一個產生函式，
+# 結論句與 FAQ 裡的車資、時間、首末班都從資料當場拿，資料改了句子跟著變。
+# upcoming 的 kind：on＝只有那天、from＝那天起、until＝到那天為止；from 的日期過了而資料沒重查，建置時會提醒。
+if os.path.exists('corridors.json'):
+    CRD = json.load(open('corridors.json', encoding='utf-8'))
+    _CR = {c['id']: c for c in CRD['corridors']}
+    _cr_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _CR_ICON = {'train': '🚆', 'bus': '🚌', 'car': '🚗'}
+    _CR_IC = {'yes': '可以', 'no': '不行', 'partial': '部分可以', 'unknown': '官網沒寫'}
+
+    def _cr_t(s):
+        s = re.sub(r'（https?://[^）]*）', '', s or '')
+        s = re.sub(r'(\d) ?日圓', r'\1 円', s).replace('只需車資', '不用另買特急券')
+        return html.escape(s)
+
+    def _cr_min(r):
+        n = re.search(r'\d+', str(r.get('mins') or ''))
+        return int(n.group()) if n else None
+
+    def _cr_mins(r):
+        m = r.get('mins')
+        if m is None:
+            return '還沒確認'
+        k = r.get('mins_kind') or ''
+        s = str(m).replace('約 ', '約')
+        if s.startswith('約'):
+            return '約 ' + s[1:] + ' 分'
+        if '最短' in k or '最快' in k:
+            return '最快 ' + s + ' 分'
+        if k.startswith('官方寫約'):
+            return '約 ' + s + ' 分'
+        return s + ' 分'
+
+    def _cr_mk(r):
+        # mins_kind 括號裡的補充（哪一種車、哪一班），日期、時段與「路線檢索」這類字拿掉
+        m = re.search(r'（(.*)）', r.get('mins_kind') or '')
+        if not m:
+            return ''
+        s = re.sub(r'\d{4}-\d{2}-\d{2}( \d+ 時台)?[，、；]?', '', m.group(1)).strip('，、； ')
+        return s
+
+    def _cr_fare(r):
+        f = r.get('fare')
+        return f'{f:,} 円' if f is not None else '還沒確認'
+
+    def _cr_who(x):
+        w = x.get('who') or ''
+        if '不限' in w or '任何人' in w:
+            return '任何人都能買'
+        if '外國' in w or '非日本' in w or '短期' in w or 'visitors' in w or '訪日' in w:
+            return '拿台灣護照來觀光的可以買'
+        return ''
+
+    def _cr_hm(t):
+        return re.sub(r'^0(\d):', r'\1:', t) if t else t
+
+    def _cr_ud(d):
+        return f'{int(d[:4])}/{int(d[5:7])}/{int(d[8:])}'
+
+    def _cr_page(P):
+        url = P['url']
+        cs = [_CR[i] for i in P['corridors']]
+        opts = {}
+        for c in cs:
+            for o in c['options']:
+                opts.setdefault(o['key'], o)
+
+        def R(cid, opt, frm=None, to=None):
+            return next((r for r in _CR[cid]['routes'] if r['opt'] == opt and (frm is None or r['from'] == frm)
+                         and (to is None or r['to'] == to)), None)
+
+        def fare(cid, opt, frm=None, to=None):
+            r = R(cid, opt, frm, to)
+            return _cr_fare(r) if r else '還沒確認'
+
+        def mins(cid, opt, frm=None, to=None):
+            r = R(cid, opt, frm, to)
+            return _cr_mins(r) if r else '還沒確認'
+
+        def FL(cid, opt, frm_kw, day='平日'):
+            return next((x for x in _CR[cid]['first_last'] if x['opt'] == opt and frm_kw in x['from_station']
+                         and x['day'] in (day, '每天')), None)
+
+        def disc(cid, kw):
+            return next((x for x in _CR[cid]['discounts'] if kw in x['name']), None)
+
+        ctx = dict(R=R, fare=fare, mins=mins, FL=FL, disc=disc, C=_CR)
+
+        def _grp(i, label, cid, keys):
+            rs = [r for r in _CR[cid]['routes'] if r['from'] in keys]
+            if not rs:
+                return ''
+            # 最便宜、最快只在主要目的地之間比（中途站如稻荷、富士山站不算），而且要有兩種以上的方式
+            main = [r for r in rs if not P.get('main_to') or r['to'] in P['main_to']]
+            priced = [r for r in main if r.get('fare') is not None]
+            timed = [r for r in main if _cr_min(r) is not None]
+            sm = []
+            ch = min(priced, key=lambda r: r['fare']) if len({r['opt'] for r in priced}) > 1 else None
+            fa = min(timed, key=_cr_min) if len({r['opt'] for r in timed}) > 1 else None
+            bus_note = '；巴士是照時刻表的時間，塞車會更久' if fa and opts.get(fa['opt'], {}).get('kind') == 'bus' else ''
+            if ch and fa and ch is fa:
+                sm.append(f'最便宜也最快：{html.escape(opts[ch["opt"]]["name"])}（{ch["fare"]:,} 円、{_cr_mins(ch)}{bus_note}）')
+            else:
+                if ch:
+                    sm.append(f'最便宜：{html.escape(opts[ch["opt"]]["name"])}（{ch["fare"]:,} 円，到{html.escape(ch["dest_station"])}）')
+                if fa:
+                    sm.append(f'最快：{html.escape(opts[fa["opt"]]["name"])}（{_cr_mins(fa)}，到{html.escape(fa["dest_station"])}{bus_note}）')
+            rows = ''
+            for r in sorted(rs, key=lambda r: (r.get('fare') is None, r.get('fare') or 0)):
+                o = opts.get(r['opt'], {})
+                sub = html.escape(r['from_station']) + ' → ' + html.escape(r['dest_station'])
+                fn = r.get('fare_note') or ''
+                if fn in ('只需車資', '只付運賃，不用特急券'):
+                    fn = '不用另買特急券'
+                elif fn == '同上':
+                    fn = ''
+                tn = r.get('transfer_note') or ''
+                ic = (f'<small>IC {r["fare_ic"]:,} 円</small>' if r.get('fare') and r.get('fare_ic') and r['fare_ic'] != r['fare'] else '')
+                tr = r.get('transfers')
+                trs = '還沒確認' if tr is None else ('直達' if not tr else f'換 {tr} 次')
+                mk = _cr_mk(r)
+                rows += (f'<div class="apr"><div class="apm">{_CR_ICON.get(o.get("kind"), "")} <b>{html.escape(o.get("name", r["opt"]))}</b>'
+                         f'<small>{sub}</small>' + (f'<small>{_cr_t(fn)}</small>' if fn else '') + '</div>'
+                         f'<div class="apv" data-l="車資"><b>{_cr_fare(r)}</b>{ic}</div>'
+                         f'<div class="apv" data-l="時間">{_cr_mins(r)}' + (f'<small>{html.escape(mk)}</small>' if mk else '') + '</div>'
+                         f'<div class="apv" data-l="換車">{trs}' + (f'<small>{_cr_t(tn)}</small>' if tn and tn != '不用換車' else '') + '</div></div>')
+            return (f'<h3 id="g-{i}">{html.escape(label)}</h3>'
+                    + (f'<p class="apsm">{"；".join(sm)}</p>' if sm else '')
+                    + f'<div class="aprs">{rows}</div>')
+
+        def _fl_sec(c):
+            byk = {}
+            for x in c['first_last']:
+                byk.setdefault((x['opt'], x['from_station'], x['to_station']), []).append(x)
+            rows = ''
+            for (opt, f, t), xs in byk.items():
+                wd = next((x for x in xs if x['day'] in ('平日', '每天')), None)
+                we = next((x for x in xs if x['day'] == '土休日'), None)
+
+                def cell(x):
+                    if not x:
+                        return '—'
+                    a, b = _cr_hm(x.get('first')), _cr_hm(x.get('last'))
+                    if a and b and a == b:
+                        return a
+                    return f'{a or "還沒確認"}～{b or "還沒確認"}'
+                same = wd and we and cell(wd) == cell(we)
+                notes = []
+                nw = (wd or {}).get('last_note') or ''
+                ne = (we or {}).get('last_note') or ''
+                if nw and ne and nw != ne and wd['day'] != '每天':
+                    notes = ['平日：' + nw, '週末假日：' + ne]
+                else:
+                    notes = [n for n in (nw or ne,) if n]
+                o = opts.get(opt, {})
+                rows += (f'<div class="apr flr"><div class="apm">{_CR_ICON.get(o.get("kind"), "")} <b>{html.escape(o.get("name", opt))}</b>'
+                         f'<small>{html.escape(f)} → {html.escape(t)}</small>'
+                         + ''.join(f'<small>{_cr_t(n)}</small>' for n in notes) + '</div>'
+                         + (f'<div class="apv fl2" data-l="平日、假日都是">{cell(wd)}</div>' if same else
+                            f'<div class="apv" data-l="平日">{cell(wd)}</div><div class="apv" data-l="週末、假日">{cell(we)}</div>')
+                         + '</div>')
+            return rows
+
+        def _opt_card(o):
+            rows = [('座位', o.get('seat')), ('班次', o.get('freq')),
+                    ('IC 卡', (_CR_IC.get(o.get('ic_ok')) or '官網沒寫') + ('：' + o['ic_note'] if o.get('ic_note') else '')
+                     if o.get('kind') != 'car' else None),
+                    ('預約', o.get('reserve')), ('哪裡買', o.get('buy'))]
+            return (f'<div class="memo"><b class="mt">{_CR_ICON.get(o.get("kind"), "")} {html.escape(o["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{_cr_t(v)}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_cr_t(o["notes"])}</p>' if o.get('notes') else '')
+                    + (f'<p class="lk"><a href="{html.escape(o["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p>' if o.get('src') else '')
+                    + '</div>')
+
+        def _disc_card(x):
+            w = _cr_who(x)
+            rows = [('價格', html.escape(x['price_text']) if x.get('price_text') else (f'{x["price"]:,} 円' if x.get('price') else '官網沒寫')),
+                    ('誰能買', _cr_t((w + '。' if w else '') + (x.get('who') or ''))),
+                    ('有效', _cr_t(x.get('valid'))), ('哪裡買', _cr_t(x.get('where')))]
+            return (f'<div class="memo"><b class="mt">{html.escape(x["name"])}</b><dl>'
+                    + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows if v)
+                    + '</dl>' + (f'<p class="wnn">{_cr_t(x["note"])}</p>' if x.get('note') else '')
+                    + f'<p class="lk"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方網站</a></p></div>')
+
+        ups = []
+        for c in cs:
+            for u in c.get('upcoming') or []:
+                d, k = u['date'], u.get('kind', 'from')
+                if k in ('on', 'until') and d < _cr_today:
+                    continue
+                if k == 'from' and CRD['checked'] < d <= _cr_today:
+                    print(f'  ⚠ {url} 的「{u["what"][:20]}…」{d} 已生效，corridors.json 要重查')
+                ups.append(u)
+        ups.sort(key=lambda u: u['date'])
+
+        def _up(u):
+            d, k = _cr_ud(u['date']), u.get('kind', 'from')
+            lab = {'on': d, 'until': f'到 {d}', 'from': f'{d} 起'}[k]
+            return f'<li><b>{lab}</b>：{_cr_t(u["what"])}</li>'
+
+        discs = [x for c in cs for x in c['discounts']]
+        seen = set()
+        discs = [x for x in discs if not (x['name'] in seen or seen.add(x['name']))]
+        picks = P['picks'](ctx)
+        faq = P['faq'](ctx)
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                         "mainEntity": [{"@type": "Question", "name": q,
+                                         "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in faq]},
+                        ensure_ascii=False)
+        gi = 0
+        dest_html = ''
+        for cid, label, keys in P['groups']:
+            dest_html += _grp(gi, label, cid, keys)
+            gi += 1
+        links = ''.join(f'<a href="#g-{i}">{html.escape(g[1])}</a>' for i, g in enumerate(P['groups']))
+        conf = [x for c in cs for x in c.get('conflicts') or []]
+        unv = []
+        for c in cs:
+            for u in c.get('unverified') or []:
+                if u not in unv:
+                    unv.append(u)
+        srcs = []
+        for o in opts.values():
+            if o.get('src') and o['src'] not in [s for _, s in srcs]:
+                srcs.append((o['name'], o['src']))
+        body = (
+            f'<h1>{html.escape(P["h1"])}</h1>'
+            f'<p class="by">更新於 {CRD["checked"]}・資料來自各業者官網與官方時刻表</p>'
+            f'<p class="ap">{P["lede"]}</p>'
+            '<div class="pick"><b>先講結論</b><ul>' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul></div>'
+            '<nav class="atoc"><b>這篇有</b><ol>'
+            '<li><a href="#dest">依出發地比</a></li><li><a href="#firstlast">首班、末班</a></li>'
+            '<li><a href="#opts">每一種方式怎麼搭</a></li>'
+            + (f'<li><a href="#extra">{html.escape(P["extra_title"])}</a></li>' if P.get('extra') else '')
+            + ('<li><a href="#disc">優惠票</a></li>' if discs else '')
+            + ('<li><a href="#next">接下來會變的</a></li>' if ups else '')
+            + '<li><a href="#faq">常見問題</a></li></ol></nav>'
+            '<h2 id="dest">依出發地比：車資、時間、要不要換車</h2>'
+            '<p class="ap">車資是大人單程，要另買特急券或付費座位的已經加進去，下面小字拆開寫。'
+            '時間是官網寫的或照官方時刻表算的，範圍是不同班次的差距。</p>'
+            + f'<p class="lk apj">{links}</p>' + dest_html
+            + '<h2 id="firstlast">首班、末班</h2>'
+            '<p class="ap">一般平日與週末假日的時刻；12/31～1/3 各家多半另有臨時時刻，請看各業者公告。</p>'
+            + ''.join((f'<h3>{html.escape(c["from"])} ↔ {html.escape(c["to"])}</h3>' if len(cs) > 1 else '')
+                      + f'<div class="aprs">{_fl_sec(c)}</div>' for c in cs)
+            + '<h2 id="opts">每一種方式怎麼搭</h2>'
+            '<div class="memos">' + ''.join(_opt_card(o) for o in opts.values()) + '</div>'
+            + (f'<h2 id="extra">{html.escape(P["extra_title"])}</h2>' + P['extra'](ctx) if P.get('extra') else '')
+            + (('<h2 id="disc">優惠票</h2><div class="memos">' + ''.join(_disc_card(x) for x in discs) + '</div>') if discs else '')
+            + (('<h2 id="next">接下來會變的</h2><ul>' + ''.join(_up(u) for u in ups) + '</ul>') if ups else '')
+            + f'<p class="ap">{P["see_also"]}</p>'
+            + '<div id="faq"></div>' + faq_visible(faq)
+            + (('<details class="more"><summary>兩個官方頁面寫的不一樣</summary><ul>'
+                + ''.join(f'<li><b>{html.escape(x["what"])}</b>：{_cr_t(x["text"])}</li>' for x in conf)
+                + '</ul></details>') if conf else '')
+            + (('<details class="more"><summary>還沒確認的</summary><ul>'
+                + ''.join(f'<li>{_cr_t(u)}</li>' for u in unv) + '</ul></details>') if unv else '')
+            + '<details class="more"><summary>資料來源</summary><ul>'
+            + ''.join(f'<li>{html.escape(n)}：<a href="{html.escape(s)}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(s.split("//")[1].split("/")[0])}</a></li>' for n, s in srcs)
+            + '</ul></details>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {CRD["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        )
+        write(url.strip('/') + '/index.html',
+              head(P['title'], P['desc'](ctx), url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
+              + topnav() + crumbs([('首頁', '/'), P['crumb'], (P['crumb_name'], None)])
+              + _cr_css + '<article class="art">' + body + '</article>' + foot())
+        pages.append((url, 0.7))
+
+    _cr_css = ('<style>.lk.apj{display:flex;flex-wrap:wrap;row-gap:4px}.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
+               '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 7em 7.5em;gap:2px 12px;'
+               'padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
+               '.apr.flr{grid-template-columns:minmax(0,1fr) 9em 9em}.apr .fl2{grid-column:2/-1}'
+               '.apr small{display:block;color:var(--dim);font-size:.78rem;font-weight:400;line-height:1.45}'
+               '.apv{font-size:.95rem}'
+               '@media(max-width:600px){.apr{grid-template-columns:repeat(3,minmax(0,1fr))}.apr.flr{grid-template-columns:repeat(2,minmax(0,1fr))}'
+               '.apr .fl2{grid-column:1/-1}.apm{grid-column:1/-1}'
+               '.apv::before{content:attr(data-l);display:block;color:var(--dim);font-size:.74rem}}'
+               '.apsm{margin:.2em 0 .5em;font-size:.9rem;color:var(--dim)}'
+               '.wnn{font-size:.86rem;color:var(--dim);margin:.4em 0 0}</style>')
+
+    def _crf(x, k='last'):
+        return _cr_hm((x or {}).get(k)) or '還沒確認'
+
+    # ---- 東京到河口湖 ----
+    def _cr_kw_picks(c):
+        K = 'tokyo-kawaguchiko'
+        bs = c['R'](K, 'bus_shinjuku')
+        tw = c['disc'](K, 'TOKYO Wide')
+        fl_up = c['FL'](K, 'fuji_excursion', '河口湖')
+        fl_bus = c['FL'](K, 'bus_shinjuku', '河口湖')
+        return [
+            f'<b>最便宜、班次最多</b>：Busta 新宿的高速巴士到河口湖站 {c["fare"](K, "bus_shinjuku")}（網路付款 2,000 円），'
+            f'{c["mins"](K, "bus_shinjuku")}，每天 55 班；週末、連假會塞車。',
+            f'<b>不想塞車</b>：JR 特急「富士回遊」從新宿直達河口湖，{c["fare"](K, "fuji_excursion", to="kawaguchiko")}、'
+            f'{c["mins"](K, "fuji_excursion", to="kawaguchiko")}，但每天只有 4 班定期車（新宿 7:30～10:30 發），'
+            '<mark>乘車日 1 個月前上午 10 點開賣</mark>，假日早點訂。',
+            f'<b>富士回遊客滿</b>：搭「あずさ」「かいじ」到大月轉富士急，{c["fare"](K, "chuo_ltd_transfer")}起。',
+            f'<b>東京站、澀谷、羽田出發</b>：都有直達巴士，東京站 {c["fare"](K, "bus_tokyo")}、澀谷 {c["fare"](K, "bus_shibuya")}、'
+            f'羽田機場 {c["fare"](K, "bus_haneda")}，成田機場 6,000 円起、每天只有 2 班。',
+            f'<b>回程末班</b>：富士回遊河口湖 {_crf(fl_up)} 發；Busta 新宿方向巴士河口湖站 {_crf(fl_bus)} 發。',
+            f'<b>拿台灣護照</b>：JR TOKYO Wide Pass（{tw["price"]:,} 円，3 天）富士回遊的 JR 段和富士急段都能搭，不用另付。'
+            if tw else '',
+        ]
+
+    def _cr_kw_faq(c):
+        K = 'tokyo-kawaguchiko'
+        fl_up = c['FL'](K, 'fuji_excursion', '河口湖')
+        fl_bus = c['FL'](K, 'bus_shinjuku', '河口湖')
+        tw = c['disc'](K, 'TOKYO Wide')
+        return [
+            ('東京到河口湖搭富士回遊還是高速巴士？',
+             f'巴士比較便宜、班次多：Busta 新宿到河口湖站 {c["fare"](K, "bus_shinjuku")}、{c["mins"](K, "bus_shinjuku")}，每天 55 班，但會塞車。'
+             f'富士回遊 {c["fare"](K, "fuji_excursion", to="kawaguchiko")}、{c["mins"](K, "fuji_excursion", to="kawaguchiko")}，不塞車，'
+             '只是每天定期車只有 4 班，要早點訂。'),
+            ('富士回遊怎麼訂？什麼時候開賣？',
+             '指定席特急券在乘車日 1 個月前上午 10 點開賣，可以在 JR 東日本的綠色窗口、指定席售票機、えきねっと、'
+             '外國旅客用的 JR-EAST Train Reservation 買；富士急的河口湖、富士山等站窗口也有賣。'
+             '全車對號座，沒有自由座；客滿時可以買同價的座席未指定券坐空位。'),
+            ('富士回遊可以刷 Suica 嗎？',
+             '車資可以用 Suica、PASMO 等交通 IC 卡付，但特急券一定要另外買。'
+             '只用 IC 卡直通大月不出站時，JR 和富士急兩段怎麼扣款官方沒有寫清楚，最保險是買好車票。'),
+            ('東京到河口湖要多久？',
+             f'富士回遊新宿到河口湖 {c["mins"](K, "fuji_excursion", to="kawaguchiko")}；高速巴士 Busta 新宿 {c["mins"](K, "bus_shinjuku")}、'
+             f'東京站 {c["mins"](K, "bus_tokyo")}，塞車會更久。'),
+            ('從河口湖回東京最晚幾點？',
+             f'富士回遊回新宿的末班是河口湖 {_crf(fl_up)} 發（{(fl_up or {}).get("last_note") or ""}）。'
+             f'高速巴士往 Busta 新宿的末班是河口湖站 {_crf(fl_bus)} 發。'),
+            ('JR Pass 可以搭富士回遊嗎？',
+             (f'JR TOKYO Wide Pass（{tw["price"]:,} 円，3 天，只賣持非日本護照的旅客）可以搭富士回遊普通車指定席，JR 段和富士急段都不用另付。' if tw else '')
+             + '全國版 JR Pass 能搭到哪裡、富士急段要不要補錢，本頁還沒確認。'),
+        ]
+
+    # ---- 東京到日光 ----
+    def _cr_nk_picks(c):
+        K = 'tokyo-nikko'
+        wh = c['disc'](K, 'world heritage')
+        fk = c['FL'](K, 'kegon', '東武日光')
+        return [
+            f'<b>最簡單</b>：淺草搭東武特急直達東武日光，けごん、リバティけごん {c["fare"](K, "kegon", "asakusa", "tobu_nikko")}、'
+            f'SPACIA X 標準座 {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}，{c["mins"](K, "kegon", "asakusa", "tobu_nikko")}，不用換車。',
+            f'<b>最省錢</b>：搭東武普通車轉乘，只付車資 {c["fare"](K, "tobu_local")}，不用特急券，但要換車。',
+            '<b>住新宿、池袋</b>：JR 直通特急「スペーシア日光」每天 1 班，JR 新宿 9:34 發、東武日光 11:31 到；<mark>不能刷 IC 卡</mark>，要先買票。',
+            (f'<b>拿台灣護照</b>：NIKKO PASS world heritage area {wh["price"]:,} 円（2 天），含淺草～下今市來回一次和日光市區的東武巴士，'
+             '特急券另外買。' if wh else ''),
+            f'<b>回程</b>：東武特急每天都開的末班是東武日光 {_crf(fk)} 發、淺草 20:35 到；更晚可以搭 JR 日光線到宇都宮轉新幹線。',
+            '<b>12 月底到新年</b>：東武特急券繁忙期每張加 200 円，日期見下面「接下來會變的」。',
+        ]
+
+    def _cr_nk_faq(c):
+        K = 'tokyo-nikko'
+        wh, al = c['disc'](K, 'world heritage'), c['disc'](K, 'all area')
+        fk = c['FL'](K, 'kegon', '東武日光')
+        ts = _CR[K].get('to_shrine') or {}
+        omote = next((f['fare'] for f in ts.get('fares', []) if f['stop'] == '表參道'), None)
+        return [
+            ('東京到日光怎麼去最方便？',
+             f'從淺草或北千住搭東武特急直達東武日光，けごん {c["fare"](K, "kegon", "asakusa", "tobu_nikko")}、'
+             f'SPACIA X 標準座 {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}，淺草出發 {c["mins"](K, "kegon", "asakusa", "tobu_nikko")}。'
+             '住新宿、池袋的可以搭 JR 直通特急，每天 1 班。'),
+            ('SPACIA X 和けごん差在哪？',
+             f'車資一樣都是 1,400 円，差在特急券：けごん、リバティけごん 1,650 円，SPACIA X 標準座 1,940 円、Premium Seat 2,520 円，'
+             '另有包廂等特別座位。SPACIA X 往東武日光每天定期 4 班，班次比けごん少。特急券都是乘車日 1 個月前上午 9 點開賣。'),
+            ('JR Pass 可以去日光嗎？',
+             'JR TOKYO Wide Pass 可以搭 JR 直通東武的特急（スペーシア日光、きぬがわ），也能搭東北新幹線到宇都宮轉 JR 日光線；'
+             '起訖都在東武站的東武特急（SPACIA X、けごん）不能用。全國版 JR Pass 能不能搭直通特急，本頁還沒確認。'),
+            ('NIKKO PASS 要買哪一種？',
+             (f'只去東照宮、輪王寺這些世界遺產：world heritage area {wh["price"]:,} 円，2 天；' if wh else '')
+             + (f'要去中禪寺湖、華嚴瀑布、湯元：all area {al["price"]:,} 円，4 天。' if al else '')
+             + '兩種都只賣外國旅客，搭特急要另買特急券，神社寺廟門票不含。'),
+            ('從車站到東照宮怎麼去？',
+             '東武日光站和 JR 日光站前都有東武巴士的世界遺產巡迴巴士，'
+             + (f'到表參道 {omote} 円，' if omote else '')
+             + '當天一日券 600 円。'),
+            ('從日光回東京最晚幾點？',
+             f'東武特急每天都開的末班是東武日光 {_crf(fk)} 發，淺草 20:35 到。'
+             'JR 日光線日光 21:52 發，到宇都宮轉 22:54 的やまびこ 72 號，東京 23:44 到。'),
+        ]
+
+    def _cr_nk_extra(c):
+        ts = _CR['tokyo-nikko'].get('to_shrine')
+        if not ts:
+            return ''
+        return ('<p class="ap">東武日光站和 JR 日光站前都可以搭' + html.escape(ts['name']) + '，車資從車站算：</p><ul>'
+                + ''.join(f'<li>{html.escape(f["stop"])}：{f["fare"]:,} 円</li>' for f in ts['fares'])
+                + '</ul>' + (f'<p class="wnn">{_cr_t(ts["notes"])}</p>' if ts.get('notes') else '')
+                + f'<p class="lk"><a href="{html.escape(ts["src"])}" target="_blank" rel="nofollow noopener">東武巴士官網</a></p>')
+
+    # ---- 大阪到京都 ----
+    def _cr_ok_picks(c):
+        K = 'osaka-kyoto'
+        mp = c['disc'](K, '迷你')
+        return [
+            f'<b>到京都站</b>：JR 新快速從大阪站直達，{c["fare"](K, "jr_special_rapid")}、{c["mins"](K, "jr_special_rapid")}，不用另買特急券。',
+            f'<b>到河原町、祇園</b>：阪急從大阪梅田到京都河原町 {c["fare"](K, "hankyu_kyoto", to="kawaramachi_gion")}、'
+            f'{c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}；京阪從淀屋橋到祇園四條 {c["fare"](K, "keihan_main", "yodoyabashi", "kawaramachi_gion")}，'
+            '到祇園、清水寺一帶最方便。',
+            f'<b>從新大阪</b>：新幹線到京都 {c["fare"](K, "jr_shinkansen")}（自由席）、{c["mins"](K, "jr_shinkansen")}，'
+            '要先到新大阪。',
+            '<b>週末</b>：阪急的觀光列車「京とれいん 雅洛」只在週末、假日開，每天 4 個來回，只收一般車資。',
+            f'<b>末班</b>：JR 大阪往京都 {_crf(c["FL"](K, "jr_special_rapid", "大阪"))} 發、阪急大阪梅田 {_crf(c["FL"](K, "hankyu_kyoto", "大阪梅田"))} 發、'
+            f'京阪淀屋橋 {_crf(c["FL"](K, "keihan_main", "淀屋橋"))} 發。',
+            (f'<b>拿台灣護照</b>：JR 關西迷你周遊券 {mp["price"]:,} 円（3 天），大阪、京都、奈良、神戶之間的 JR 都能搭，不含新幹線。' if mp else ''),
+        ]
+
+    def _cr_ok_faq(c):
+        K = 'osaka-kyoto'
+        jr_l, hk_l, kh_l = c['FL'](K, 'jr_special_rapid', '大阪'), c['FL'](K, 'hankyu_kyoto', '大阪梅田'), c['FL'](K, 'keihan_main', '淀屋橋')
+        jr_b, hk_b, kh_b = c['FL'](K, 'jr_special_rapid', '京都'), c['FL'](K, 'hankyu_kyoto', '京都河原町'), c['FL'](K, 'keihan_main', '祇園')
+        return [
+            ('大阪到京都最便宜怎麼搭？',
+             f'阪急大阪梅田到京都河原町 {c["fare"](K, "hankyu_kyoto", to="kawaramachi_gion")} 最便宜；'
+             f'京阪淀屋橋到祇園四條 {c["fare"](K, "keihan_main", "yodoyabashi", "kawaramachi_gion")}；'
+             f'JR 大阪到京都 {c["fare"](K, "jr_special_rapid")}。三種都不用另買特急券。'),
+            ('大阪到京都要多久？',
+             f'JR 新快速大阪到京都 {c["mins"](K, "jr_special_rapid")}；阪急特急大阪梅田到京都河原町 {c["mins"](K, "hankyu_kyoto", to="kawaramachi_gion")}；'
+             f'新幹線新大阪到京都 {c["mins"](K, "jr_shinkansen")}。'),
+            ('大阪到京都最晚的班次幾點？',
+             f'平日 JR 大阪往京都末班 {_crf(jr_l)}；阪急大阪梅田往京都河原町末班 {_crf(hk_l)}；京阪淀屋橋末班 {_crf(kh_l)}。'
+             f'反方向：JR 京都往大阪末班 {_crf(jr_b)}、阪急京都河原町往大阪梅田 {_crf(hk_b)}、京阪祇園四條往淀屋橋 {_crf(kh_b)}。'),
+            ('大阪到京都最早的班次幾點？',
+             f'平日 JR 大阪往京都首班 {_crf(jr_l, "first")}、阪急大阪梅田 {_crf(hk_l, "first")}、京阪淀屋橋 {_crf(kh_l, "first")}。'),
+            ('雅洛號什麼時候開？要加錢嗎？',
+             '阪急的「京とれいん 雅洛」只在週末、假日行駛，每天 4 個來回，大阪梅田到京都河原町，只收一般車資不用加錢。'),
+            ('京阪プレミアムカー、阪急 PRiVACE 要多少？',
+             '京阪プレミアムカー淀屋橋到京都段 500 円；阪急 PRiVACE 500 円，14 天前 0 點開放網路訂位。都是車資以外另付。'),
+        ]
+
+    # ---- 京都、大阪到奈良 ----
+    def _cr_na_picks(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        return [
+            '<b>先決定到哪一站</b>：去奈良公園、東大寺、春日大社，近鐵奈良站比 JR 奈良站近。',
+            f'<b>京都出發</b>：近鐵急行到近鐵奈良 {c["fare"](KN, "kintetsu_express")}、{c["mins"](KN, "kintetsu_express")}；'
+            f'近鐵特急 {c["fare"](KN, "kintetsu_ltd")}、{c["mins"](KN, "kintetsu_ltd")}。很多急行開往天理、橿原神宮前，要在大和西大寺換車，上車前看終點。',
+            f'<b>順路逛伏見稻荷</b>：搭 JR 奈良線，京都到稻荷 {c["fare"](KN, "jr_nara_line", "kyoto_st", "inari")}、{c["mins"](KN, "jr_nara_line", "kyoto_st", "inari")}，'
+            f'逛完再從稻荷到 JR 奈良 {c["fare"](KN, "jr_nara_line", "inari", "jr_nara")}。',
+            f'<b>大阪難波出發</b>：近鐵快速急行到近鐵奈良 {c["fare"](ON, "kintetsu_nara_line")}、{c["mins"](ON, "kintetsu_nara_line")}，不用換車。',
+            f'<b>大阪站（梅田）出發</b>：JR 大和路快速到 JR 奈良 {c["fare"](ON, "jr_yamatoji", "osaka_jr")}、{c["mins"](ON, "jr_yamatoji", "osaka_jr")}；'
+            f'回程奈良直達大阪站的末班是 {_crf(c["FL"](ON, "jr_yamatoji", "奈良"))}，之後要在天王寺等站換車。',
+            f'<b>觀光特急「あをによし」</b>：京都到近鐵奈良 {c["fare"](KN, "aoniyoshi")}，原則上週四以外每天開，要先訂位。',
+        ]
+
+    def _cr_na_faq(c):
+        KN, ON = 'kyoto-nara', 'osaka-nara'
+        kn_l = c['FL'](KN, 'kintetsu_express', '近鐵奈良')
+        jn_l = c['FL'](KN, 'jr_nara_line', '奈良')
+        on_l = c['FL'](ON, 'kintetsu_nara_line', '近鐵奈良')
+        kp = c['disc'](KN, '近鐵')
+        return [
+            ('京都到奈良搭近鐵還是 JR？',
+             f'要去奈良公園、東大寺選近鐵，近鐵奈良站比較近：急行 {c["fare"](KN, "kintetsu_express")}、{c["mins"](KN, "kintetsu_express")}。'
+             f'想順路逛伏見稻荷選 JR 奈良線，到 JR 奈良 {c["fare"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}、{c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}，中途停稻荷站。'),
+            ('京都到奈良要多久？',
+             f'近鐵特急 {c["mins"](KN, "kintetsu_ltd")}、近鐵急行 {c["mins"](KN, "kintetsu_express")}、JR みやこ路快速 {c["mins"](KN, "jr_nara_line", "kyoto_st", "jr_nara")}。'),
+            ('觀光特急あをによし要多少錢？',
+             f'京都到近鐵奈良 {c["fare"](KN, "aoniyoshi")}（車資 760＋特急券 520＋特別車両券 210），'
+             f'大阪難波到近鐵奈良 {c["fare"](ON, "aoniyoshi")}。原則上週四以外每天行駛，停駛日看近鐵的行駛日曆。'),
+            ('大阪到奈良最便宜怎麼搭？',
+             f'近鐵大阪難波到近鐵奈良 {c["fare"](ON, "kintetsu_nara_line")}，不用特急券；JR 大阪站到奈良 {c["fare"](ON, "jr_yamatoji", "osaka_jr")}、'
+             f'天王寺到奈良 {c["fare"](ON, "jr_yamatoji", "tennoji")}。'),
+            ('從奈良回京都、大阪最晚幾點？',
+             f'平日近鐵奈良直達京都的末班 {_crf(kn_l)}（之後要在大和西大寺換車）；JR 奈良往京都末班 {_crf(jn_l)}。'
+             f'近鐵奈良往大阪難波末班 {_crf(on_l)}；JR 奈良直達大阪站末班 {_crf(c["FL"](ON, "jr_yamatoji", "奈良"))}，之後的車多開往 JR 難波。'),
+            ('有什麼優惠票？',
+             (f'近鐵周遊券 1 日 {kp["price"]:,} 円，只賣短期入境的觀光旅客。' if kp else '')
+             + 'JR 關西迷你周遊券 3,000 円（3 天）可搭 JR 奈良線、大和路線，也只賣短期滯在的外國旅客。'),
+        ]
+
+    _CR_PAGES = [
+        dict(url='/tokyo/tokyo-to-kawaguchiko/', corridors=['tokyo-kawaguchiko'],
+             title='東京到河口湖怎麼去：富士回遊、高速巴士的車資、時間、末班與訂票（2026）',
+             h1='東京到河口湖怎麼去：富士回遊還是高速巴士',
+             desc=lambda c: (f'東京到河口湖每一種方法：Busta 新宿高速巴士 {c["fare"]("tokyo-kawaguchiko", "bus_shinjuku")}、'
+                             f'富士回遊 {c["fare"]("tokyo-kawaguchiko", "fuji_excursion", to="kawaguchiko")}，比車資、時間、班次，'
+                             '富士回遊怎麼訂、什麼時候開賣，回程末班與外國旅客周遊券。'),
+             lede='去河口湖只有兩條路：搭巴士直達，或搭電車走中央線再進富士急行線。巴士便宜班次多但會塞車，富士回遊不塞車但一天只有 4 班。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kawaguchiko'},
+             groups=[('tokyo-kawaguchiko', '新宿出發', {'shinjuku_jr', 'busta'}),
+                     ('tokyo-kawaguchiko', '東京站出發', {'tokyo'}),
+                     ('tokyo-kawaguchiko', '澀谷出發', {'shibuya'}),
+                     ('tokyo-kawaguchiko', '羽田、成田機場出發', {'hnd', 'nrt'})],
+             picks=_cr_kw_picks, faq=_cr_kw_faq, crumb=('東京', '/tokyo/'), crumb_name='東京到河口湖',
+             see_also=(f'住河口湖哪裡，看<a href="{U("/kawaguchiko-hotel-case/")}">河口湖住宿</a>；'
+                       f'還沒決定從哪個機場進來，看<a href="{U("/tokyo/narita-airport-to-city/")}">成田</a>、'
+                       f'<a href="{U("/tokyo/haneda-airport-to-city/")}">羽田</a>到市區怎麼搭。東京近郊另一條：'
+                       f'<a href="{U("/tokyo/tokyo-to-nikko/")}">東京到日光</a>。')),
+        dict(url='/tokyo/tokyo-to-nikko/', corridors=['tokyo-nikko'],
+             title='東京到日光怎麼去：SPACIA X、けごん、JR 的車資、時間、末班與 NIKKO PASS（2026）',
+             h1='東京到日光怎麼去：東武特急、JR 直通特急還是新幹線',
+             desc=lambda c: (f'東京到日光每一種方法：淺草搭東武特急けごん {c["fare"]("tokyo-nikko", "kegon", "asakusa", "tobu_nikko")}、'
+                             f'SPACIA X {c["fare"]("tokyo-nikko", "spacia_x", "asakusa", "tobu_nikko")}，JR 直通特急、新幹線轉乘，'
+                             '比車資、時間、首末班，NIKKO PASS 與 JR 周遊券能不能用，從車站到東照宮。'),
+             lede='去日光主要搭東武，從淺草、北千住直達；住新宿、池袋可以搭 JR 直通特急，拿 JR 周遊券的可以走新幹線轉 JR 日光線。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'tobu_nikko', 'jr_nikko'},
+             groups=[('tokyo-nikko', '淺草出發（東武）', {'asakusa'}),
+                     ('tokyo-nikko', '北千住出發（東武）', {'kitasenju'}),
+                     ('tokyo-nikko', '新宿、池袋出發（JR 直通特急）', {'shinjuku', 'ikebukuro'}),
+                     ('tokyo-nikko', '東京站出發（新幹線）', {'tokyo'})],
+             picks=_cr_nk_picks, faq=_cr_nk_faq, extra=_cr_nk_extra, extra_title='從車站到東照宮',
+             crumb=('東京', '/tokyo/'), crumb_name='東京到日光',
+             see_also=(f'東京近郊另一條：<a href="{U("/tokyo/tokyo-to-kawaguchiko/")}">東京到河口湖</a>。'
+                       f'1 月還想看燈飾，看<a href="{U("/japan-winter-illumination/")}">冬季點燈</a>。')),
+        dict(url='/osaka/osaka-to-kyoto/', corridors=['osaka-kyoto'],
+             title='大阪到京都怎麼去：JR 新快速、阪急、京阪、新幹線的車資、時間、首末班（2026）',
+             h1='大阪到京都怎麼去：JR、阪急、京阪還是新幹線',
+             desc=lambda c: (f'大阪到京都每一種方法：JR 新快速 {c["fare"]("osaka-kyoto", "jr_special_rapid")}、'
+                             f'阪急到京都河原町 {c["fare"]("osaka-kyoto", "hankyu_kyoto", to="kawaramachi_gion")}、'
+                             f'京阪到祇園四條 {c["fare"]("osaka-kyoto", "keihan_main", "yodoyabashi", "kawaramachi_gion")}，'
+                             '依出發地比車資、時間，最早與最晚班次，雅洛號與付費座位。'),
+             lede='大阪到京都有三家鐵路，差別在終點：JR 到京都站，阪急到四條河原町，京阪到祇園、三條、出町柳。'
+                  '先看你要去京都哪一帶，再看下面的表；每個數字都引業者自己的官網或官方時刻表。',
+             groups=[('osaka-kyoto', '從梅田（大阪站）', {'osaka_umeda'}),
+                     ('osaka-kyoto', '從新大阪', {'shin_osaka'}),
+                     ('osaka-kyoto', '從淀屋橋、京橋（京阪）', {'yodoyabashi', 'kyobashi'})],
+             picks=_cr_ok_picks, faq=_cr_ok_faq, crumb=('大阪', '/osaka/'), crumb_name='大阪到京都',
+             see_also=(f'接著去奈良，看<a href="{U("/osaka/kyoto-osaka-to-nara/")}">京都、大阪到奈良</a>；'
+                       f'從關西機場直接去京都，看<a href="{U("/osaka/kansai-airport-to-city/")}">關西機場到市區</a>。')),
+        dict(url='/osaka/kyoto-osaka-to-nara/', corridors=['kyoto-nara', 'osaka-nara'],
+             title='京都、大阪到奈良怎麼去：近鐵、JR 的車資、時間、末班與あをによし（2026）',
+             h1='京都、大阪到奈良怎麼去：近鐵還是 JR',
+             desc=lambda c: (f'京都到奈良：近鐵急行 {c["fare"]("kyoto-nara", "kintetsu_express")}、JR 奈良線 {c["fare"]("kyoto-nara", "jr_nara_line", "kyoto_st", "jr_nara")}；'
+                             f'大阪難波到奈良 {c["fare"]("osaka-nara", "kintetsu_nara_line")}，比車資、時間、首末班，順路伏見稻荷，觀光特急あをによし。'),
+             lede='去奈良有近鐵和 JR 兩條路，近鐵奈良站離奈良公園、東大寺比較近，JR 奈良線可以順路停伏見稻荷。'
+                  '每個數字都引業者自己的官網或官方時刻表。',
+             main_to={'kintetsu_nara', 'jr_nara'},
+             groups=[('kyoto-nara', '京都出發', {'kyoto_st'}),
+                     ('kyoto-nara', '伏見稻荷（稻荷站）出發', {'inari'}),
+                     ('osaka-nara', '大阪難波出發（近鐵）', {'namba'}),
+                     ('osaka-nara', '大阪站、天王寺出發（JR）', {'osaka_jr', 'tennoji'})],
+             picks=_cr_na_picks, faq=_cr_na_faq, crumb=('大阪', '/osaka/'), crumb_name='京都、大阪到奈良',
+             see_also=f'大阪和京都之間怎麼搭，看<a href="{U("/osaka/osaka-to-kyoto/")}">大阪到京都</a>。'),
+    ]
+    for _P in _CR_PAGES:
+        _P['picks'] = (lambda f: (lambda c: [p for p in f(c) if p]))(_P['picks'])
+        _cr_page(_P)
+
+
 # ---------- 跨年 2026～27 營業時間：百貨、電車跨夜、銀行 ATM、景點 ----------
 # 資料在 newyear.json（2026-12-02 查，只收業者自己的 2026-27 公告或官網常設規定）。只做營業時間與班次；
 # 倒數、初詣、除夜之鐘、初日出、燈飾歸主線的各地聖誕跨年頁（xmas-ny.json）。#rail 錨點主線那幾頁會連過來，不要改名。
@@ -39214,6 +39762,18 @@ SEARCH_SYN = [
     ['rapi:t', 'rapit', 'ラピート', '南海特急'],
     ['單軌電車', '東京單軌', 'モノレール', 'monorail'],
     ['進市區', '到市區', '去市區', '機場交通', '機場到市區'],
+    ['河口湖', 'kawaguchiko', '富士五湖', 'fuji five lakes'],
+    ['富士回遊', '富士回遊號', 'fuji excursion', 'ふじかいゆう'],
+    ['日光', 'nikko', '東照宮', 'toshogu'],
+    ['spacia x', 'spaciax', 'スペーシアx', 'スペーシア x', 'spacia'],
+    ['けごん', 'kegon', '華嚴號', 'リバティけごん'],
+    ['近鐵', '近鉄', 'kintetsu'],
+    ['阪急', 'hankyu'],
+    ['京阪', 'keihan'],
+    ['新快速', 'special rapid'],
+    ['あをによし', 'aoniyoshi', '青丹吉'],
+    ['雅洛', '京とれいん', 'kyo-train', '京trains'],
+    ['怎麼去', '交通', '怎麼搭', '要多久', 'how to get'],
     ['跨年', '年末年始', '元旦', '新年', '正月', '過年', 'new year', 'newyear'],
     ['通宵', '終夜運転', '跨夜', '末班車延長'],
     ['銀山溫泉', 'ginzan'],
