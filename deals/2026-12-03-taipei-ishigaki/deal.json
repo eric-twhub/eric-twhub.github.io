@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-ishigaki",
- "generated": "2026-12-03 10:07",
+ "generated": "2026-12-03 12:20",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 13140,
+ "med": 13133,
  "n_rt": 6,
  "others": [
   {
@@ -74,7 +74,7 @@
    "air": "NH",
    "airname": "全日空",
    "cls": "fsc",
-   "price": 22282,
+   "price": 22268,
    "dep": "2027-01-01",
    "ret": "2027-01-08",
    "dept": "13:30",
@@ -84,7 +84,7 @@
    "dur": 2760,
    "dur_to": 380,
    "gate": "Vayama",
-   "url": "https://www.aviasales.com/search/TSA0101ISG08011?t=NH17988102001798889700001265TSAHNDISG17994237001799509800001495ISGHNDTSA_8ed54ef55f6f893198bb334a355bba36_56061&search_date=03122026&expected_price_uuid=01a2396e-4b21-8040-2cfe-e353d2e0c659&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qt60z6bnjrTKkxJVmorFxQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22282&marker=775639"
+   "url": "https://www.aviasales.com/search/TSA0101ISG08011?t=NH17988102001798889700001265TSAHNDISG17994237001799509800001495ISGHNDTSA_8ed54ef55f6f893198bb334a355bba36_56061&search_date=03122026&expected_price_uuid=01a2396e-4b21-8040-2cfe-e353d2e0c659&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qt60z6bnjrTKkxJVmorFxQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22268&marker=775639"
   }
  ]
 }

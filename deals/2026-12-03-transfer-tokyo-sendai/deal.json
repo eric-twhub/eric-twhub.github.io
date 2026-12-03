@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-transfer-tokyo-sendai",
- "generated": "2026-12-03 10:07",
+ "generated": "2026-12-03 12:20",
  "kind": "transfer",
  "city": "sendai",
  "via": "tokyo",
@@ -12,9 +12,9 @@
   "air": "GK",
   "airname": "捷星日本",
   "cls": "lcc",
-  "price": 8762,
-  "dep": "2026-12-12",
-  "ret": "2026-12-15",
+  "price": 8507,
+  "dep": "2026-12-10",
+  "ret": "2026-12-17",
   "dept": "14:00",
   "rett": "09:25",
   "rt": true,
@@ -22,7 +22,7 @@
   "dur": 485,
   "dur_to": 210,
   "gate": "City.Travel",
-  "url": "https://www.aviasales.com/search/KHH1212NRT15121?t=GK17970840001797100200000210KHHNRT17973267001797339600000275NRTKHH_baa39e691f10dc8c3d4b405a460503d5_21975&search_date=30112026&expected_price_uuid=01a229fe-371d-8031-6b3f-80121ce1426e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=npBKYxXNlG6unsrV4Ef-eg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8762&marker=775639"
+  "url": "https://www.aviasales.com/search/KHH1012NRT17121?t=GK17969112001796927400000210KHHNRT17974995001797512400000275NRTKHH_742a7a2f12dd0c8b34554342e8a4aed5_21438&search_date=03122026&expected_price_uuid=01a239af-8e3f-8030-ebb0-071abad9ff92&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PtjMkGitjDYX2DDS5OR8Ng&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8507&marker=775639"
  },
  "fare_rt": true,
  "jpy_text": "約 ¥11,400",
@@ -39,6 +39,6 @@
  "route": "東京 → 仙台",
  "mode": "東北新幹線",
  "tm": "約 1.5 小時",
- "total": 13524,
- "save": 1159
+ "total": 13269,
+ "save": 1414
 }

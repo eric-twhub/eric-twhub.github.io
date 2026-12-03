@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-fukuoka",
- "generated": "2026-12-03 10:07",
+ "generated": "2026-12-03 12:20",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6368,
+  "price": 6068,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "dept": "06:45",
@@ -25,10 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$9,380（5 天有紀錄），這張低 32%"
+  "12 月出發的票，每天最便宜的平均要 NT$9,316（5 天有紀錄），這張低 35%"
  ],
  "med": 16902,
- "n_rt": 24,
+ "n_rt": 26,
  "others": [
   {
    "o": "TPE",
@@ -51,25 +51,6 @@
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 6616,
-   "dep": "2027-01-02",
-   "ret": "2027-01-06",
-   "dept": "06:45",
-   "rett": "10:55",
-   "rt": true,
-   "tr": 0,
-   "dur": 300,
-   "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-02&inbound=FUK-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "TPE",
-   "d": "FUK",
    "air": "AK",
    "airname": "馬來西亞亞航",
    "cls": "lcc",
@@ -84,6 +65,25 @@
    "dur_to": 140,
    "gate": "Farera",
    "url": "https://www.aviasales.com/search/TPE2812FUK09011?t=AK17984592001798471200000140TPEFUK17995116001799518200000170FUKTPE_d0b05fc72c7e95d03a85db910446ee34_16893&search_date=30112026&expected_price_uuid=01a22d61-b41f-8040-a17a-5d2d13bb8ad9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SfY4HMXHUAJSX5Kx5u9-yw&expected_price_source=share&expected_price_currency=twd&expected_price=6735&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6768,
+   "dep": "2026-12-27",
+   "ret": "2027-01-01",
+   "dept": "06:45",
+   "rett": "10:55",
+   "rt": true,
+   "tr": 0,
+   "dur": 300,
+   "dur_to": 135,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-27&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }
