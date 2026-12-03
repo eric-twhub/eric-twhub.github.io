@@ -970,7 +970,7 @@ def span_of(fs):
     a, b = ds[0], ds[-1]
     return f"{a[5:7].lstrip('0')}/{a[8:10].lstrip('0')}–{b[5:7].lstrip('0')}/{b[8:10].lstrip('0')}"
 
-def faq_block(name, fs, codes):
+def faq_block(name, fs, codes, slug=''):
     """由現有票價資料自動生成常見問題，並輸出 FAQPage 結構化資料。
     每個答案都必須是資料能支撐的事實，且標明樣本來源，不作無根據推論。"""
     # 沒有票價紀錄的城市（神戶、稚內…），官方航線表有結論時仍回答「有沒有直飛」
@@ -1056,7 +1056,10 @@ def faq_block(name, fs, codes):
         parts = []
         if lcc: parts.append(f'廉價航空有{"、".join(lcc)}')
         if fsc: parts.append(f'一般航空有{"、".join(fsc)}')
-        extra = [a for a in alla if a not in lcc + fsc]
+        # 直飛表上有的航空公司不能再說成「經第三地轉機」（2026-12-03 健檢：仙台、佐賀的虎航
+        # 票價紀錄剛好都是轉機票，常見問題就把有直飛的虎航寫成轉機）
+        _drair = {r.get('airline') for r in dr_routes(slug)} if slug else set()
+        extra = [a for a in alla if a not in lcc + fsc and a not in _drair]
         if extra: parts.append(f'另有經第三地轉機的{"、".join(extra[:4])}')
         qa.append((f'哪些航空公司飛{name}？', '。'.join(parts) + '。'))
 
@@ -1064,7 +1067,9 @@ def faq_block(name, fs, codes):
     bym = {}
     for x in fs:
         if x['rt']: bym.setdefault(x['dep'][:7], []).append(x['price'])
-    if len(bym) >= 2:
+    # 頁面上有「幾月去X比較便宜」表時，那張表用的資料比較完整，這題不再用快照另給一個答案
+    # （2026-12-03 健檢：東京常見問題說 12 月最低，月份表說 5 月最低）
+    if len(bym) >= 2 and not (slug and month_table(slug, name, fs)):
         rank = sorted(((k, min(v), len(v)) for k, v in bym.items()), key=lambda t: t[1])
         best = rank[0]
         if best[2] >= 3:
@@ -2606,7 +2611,14 @@ def _ad_city(path):
     u = path[:-len('index.html')].strip('/') if path.endswith('index.html') else path
     slug = u.rsplit('/', 1)[-1]
     c = CITY.get(slug)
+    if not c and u.strip('/') in _AD_HOTEL_CITY:
+        return _AD_HOTEL_CITY[u.strip('/')]
     return (c[1], c[4]) if c else None
+
+# 訂房相關頁的中段放泛稱住宿版位（城市搜尋結果，不列特定飯店；ads.json「hotel 維持泛稱」）。
+# 2026-12-03 健檢 12，使用者選「中段放泛稱住宿版位」。三頁的實測與樣本都是東京。
+_AD_HOTEL_CITY = {'hotel-price-check': ('東京', '東京'), 'tokyo/hostel': ('東京', '東京'),
+                  'tokyo/budget-hotel': ('東京', '東京')}
 
 def _ad_kind_for(path):
     """這一頁該配哪一種廣告。沒對到的不放，不要硬塞。"""
@@ -2794,7 +2806,9 @@ def adbox(kind, path, slot='foot', page=False):
         sub = '在地一日遊、景點票與體驗，出發前先看有什麼'
     if kind == 'hotel' and city and not _own:
         title = f'找{city[0]}的住宿'
-        sub = '看完機票就是訂房。比價後再決定要不要現在訂。'
+        sub = ('整個城市的住宿列表，比完價再決定要不要現在訂。'
+               if (path[:-len('index.html')] if path.endswith('index.html') else path).strip('/') in _AD_HOTEL_CITY
+               else '看完機票就是訂房。比價後再決定要不要現在訂。')
     try:
         if kind == 'hotel' and city:
             href = plink('hotel', city[1], sub=track)
@@ -2850,7 +2864,8 @@ def adbox(kind, path, slot='foot', page=False):
                 + (f'到 {html.escape(brand)} 看{html.escape(_g.get("go") or "這張票")}'
                    if len(_g.get('items') or []) == 1 or _g.get('go') else
                    f'看 {html.escape(brand)} 上全部的{html.escape(title)}'
-                   if prods else f'到 {html.escape(brand)} 看')
+                   if prods else f'到 {html.escape(brand)} 看'
+                   + (f'{html.escape(city[0])}的住宿' if kind == 'hotel' and city else ''))
                 + f'<s>價格與供應狀況以該平台為準</s></span>'
                   '<span class="aga">→</span></a></div>')
     return (
@@ -3268,7 +3283,7 @@ def alt_calc(slug):
         out.append((aslug,b,twd,(b['price']+twd*2) if twd else None,route,mode,tm,fare))
     return out
 
-def alt_block(slug,name,hotelcity,own_min=None,tiger=None):
+def alt_block(slug,name,hotelcity,own_min=None,tiger=None,own_tr=0):
     alts=alt_calc(slug)
     _dbdir = [x for x in (by_city.get(slug) or []) if x['tr'] == 0]
     if not alts: return ''
@@ -3296,7 +3311,8 @@ def alt_block(slug,name,hotelcity,own_min=None,tiger=None):
     cheaper=[a for a in alts if a[3] and own_min and a[3]<own_min]
     if cheaper:
         bestalt=min(cheaper,key=lambda a:a[3])
-        _dw = '直飛' if (dr_routes(slug) or _dbdir) else f'直接買{name}機票'
+        # 最低價那張是轉機票時不能叫「直飛」（2026-12-03 健檢：廣島、仙台把虎航轉機票寫成直飛價）
+        _dw = '直飛' if ((dr_routes(slug) or _dbdir) and not own_tr) else f'直接買{name}機票'
         hd=(f'<h2>飛{CITY[bestalt[0]][1]}再轉乘，比{_dw}便宜 {money(own_min-bestalt[3])}</h2>'
             f'<p class="lede">{_dw}{"" if _dw != "直飛" else name}最低 {money(own_min)}，但飛到{CITY[bestalt[0]][1]}'
             f'（{money(bestalt[1]["price"])} {"來回" if bestalt[1]["rt"] else "單程"}）'
@@ -3309,7 +3325,7 @@ def alt_block(slug,name,hotelcity,own_min=None,tiger=None):
         # 有直飛就不能寫「飛不到」（2026-12-03 健檢：8 頁標題寫飛不到、常見問題又說有直飛）
         _who = dr_who(slug) or '、'.join(_dr_uniq(x['airname'] for x in _dbdir))
         hd=(f'<h2>直飛日期對不上？從鄰近機場轉乘</h2>'
-            f'<p class="lede">直飛{name}的有{html.escape(_who)}，班次不多。日期排不進去時，'
+            f'<p class="lede">直飛{name}的有{html.escape(_who)}（班次見上面的直飛表）。日期排不進去時，'
             f'可以飛到下列機場再轉乘日本國內交通。</p>')
     elif dr_status(slug) == 'none':
         hd=(f'<h2>飛不到{name}？從鄰近機場轉乘</h2>'
@@ -3625,11 +3641,10 @@ def _ad_other(used):
 _AD2_SKIP_H2 = ('整理成圖片', '常見問題', '資料來源', '這一頁', '其他選擇',
                 '延伸閱讀', '出處', '更新紀錄', '相關頁面')
 
-# 不放中段版位的頁。eSIM 頁與住宿比價頁的內文本身就是 eSIM／住宿的商品連結，
-# 輪到的第二種版位（門票、eSIM）和主題無關；目前也沒有住宿類的商品群組可以配。
-# 配不上就不放，不要硬塞（2026-12-03 健檢）。
-_AD2_OFF = ('japan-esim', 'japan-sms-roaming', 'japan-povo-esim', 'japan-roaming-vs-esim',
-            'hotel-price-check', 'tokyo/hostel', 'tokyo/budget-hotel')
+# 不放中段版位的頁。eSIM 頁的內文本身就是 eSIM 的商品連結，輪到的第二種版位
+# （門票、eSIM）和主題無關，配不上就不放，不要硬塞（2026-12-03 健檢）。
+# 訂房三頁原本也在這裡，12/3 改成中段固定配泛稱住宿版位（見 _AD_HOTEL_CITY）。
+_AD2_OFF = ('japan-esim', 'japan-sms-roaming', 'japan-povo-esim', 'japan-roaming-vs-esim')
 
 def _ad_second(path, content, used):
     """長頁面的第二個版位，插在內容過半後的第一個 h2 之前。
@@ -3652,6 +3667,8 @@ def _ad_second(path, content, used):
     k2 = _AD2_PAIR.get(used[0]) or _ad_other(used)
     if not k2 or k2 in used:
         k2 = _ad_other(used)
+    if _u2 in _AD_HOTEL_CITY:
+        k2 = 'hotel'
     if k2 in _KLOOK_KINDS and _no_klook(path):
         k2 = _ad_other(used + list(_KLOOK_KINDS))
     if not k2:
@@ -4385,8 +4402,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
                 intro += (f'<b>目前沒有 Trip.com 的{pt}紀錄可以對照</b>，'
                           f'點下方按鈕可查當日實際票價。')
         if lccs: intro+=f'飛{name}的廉價航空有 {"、".join(lccs[:4])}。'
-        if len(oris)>1:
-            intro+=f'{"、".join(ORI[o] for o in oris)} 都有航班。'
+        # 出發地要把直飛表的也算進去，不然熊本、高松導言只寫兩地、直飛表卻有台中、台南（2026-12-03 健檢）
+        _oall = list(dict.fromkeys(list(oris) + [r.get('o') for r in dr_routes(slug) if r.get('o') in ORI]))
+        if len(_oall)>1:
+            intro+=f'{"、".join(ORI[o] for o in _oall)} 都有航班。'
     elif not _tgd:
         intro+=f'點下方可以查台灣飛{name}今天的即時價格與班次。'
     intro+='</p>'
@@ -4420,7 +4439,8 @@ for slug,name,codes,reg,hotelcity in CITIES:
             _bagnote = (f'<p class="lede">票價差 <b>{money(_gap)}</b>，但廉航的最低票價'
                         f'<b>不含託運行李</b>：那是只能帶手提行李的價格。'
                         f'加購來回 {BAG["ref"]["kg"]}kg 要 {money(BAG_RT)}，'
-                        f'價差就縮到 {money(_left)}。'
+                        + (f'價差就縮到 {money(_left)}。' if _left > 0
+                           else f'加完反而比一般航空貴 {money(-_left)}。') +
                         f'<a href="{U("/japan-flight-baggage/")}">各家行李費怎麼算</a>。</p>')
         else:
             _bagnote = (f'<p class="lede">差 <b>{money(_gap)}</b>。'
@@ -4525,7 +4545,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
     _alts = alt_calc(slug)
     _cheaper = any(a[3] and own_min and a[3] < own_min for a in _alts)
     if len(fs) < ROUTE_MIN or _cheaper:
-        body += alt_block(slug,name,hotelcity,own_min,tiger=_tgd)
+        body += alt_block(slug,name,hotelcity,own_min,tiger=_tgd,own_tr=(anchor or {}).get('tr') or 0)
     # 有專屬班表頁的航線，從城市頁導過去。城市頁答不了「幾點飛、哪幾天有」
     if slug in AIRLINE_SCHED:
         _as = AIRLINE_SCHED[slug]
@@ -4720,7 +4740,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
             body += (f'<p class="lede">白天想看表演？'
                      f'<a href="{U("/tokyo/samurai-restaurant/")}">新宿武士餐廳 SAMURAI RESTAURANT 的場次與每天票價</a>'
                      f'（官網原文整理：白天三場、含便當或兩杯飲料、未滿 18 歲不能進）。</p>')
-    body+=faq_block(name,fs,codes)
+    body+=faq_block(name,fs,codes,slug)
     body+=klook_tours(slug,name)
     # 門票走 KKday 不走 Trip.com：Trip.com 的門票與演出只有 1.5%，
     # 是整個費率表最低的一項，KKday 門票 3.5%。行程與交通票仍維持 Trip.com。
