@@ -2087,6 +2087,13 @@ def _ev_more(ev, path, desc, fees=None):
     if not offs and d.get('isAccessibleForFree'):
         offs = [{"@type": "Offer", "price": 0, "priceCurrency": "JPY", "url": d.get('url') or f'{SITE}{BASE}{path}'}]
     if offs:
+        # GSC 2026-12-03 來信：offers 缺 availability、validFrom。這幾頁的費用都是活動期間的入場費、協力金或當季行程，
+        # validFrom 用活動開始日（票從哪天起能用，schema.org 的定義）；availability 標 InStock，
+        # 沒有查證過的售完資訊，不標 SoldOut 或 PreOrder。
+        for o in offs:
+            o['availability'] = 'https://schema.org/InStock'
+            if d.get('startDate'):
+                o['validFrom'] = d['startDate']
         d['offers'] = offs
     return json.dumps(d, ensure_ascii=False)
 
