@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-ishigaki",
- "generated": "2026-12-04 01:29",
+ "generated": "2026-12-04 01:40",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -11,9 +11,9 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3636,
-  "dep": "2027-01-12",
-  "ret": "2027-01-16",
+  "price": 3398,
+  "dep": "2027-01-02",
+  "ret": "2027-01-06",
   "dept": "06:35",
   "rett": "09:25",
   "rt": true,
@@ -21,7 +21,7 @@
   "dur": 130,
   "dur_to": 60,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-02&inbound=ISG-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
@@ -36,9 +36,9 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 3836,
-   "dep": "2027-01-02",
-   "ret": "2027-01-06",
+   "price": 3636,
+   "dep": "2027-01-12",
+   "ret": "2027-01-16",
    "dept": "06:35",
    "rett": "09:25",
    "rt": true,
@@ -46,7 +46,7 @@
    "dur": 130,
    "dur_to": 60,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-02&inbound=ISG-TPE&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
