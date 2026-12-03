@@ -2374,6 +2374,11 @@ _AD_MAP = [
     ('osaka/osaka-to-kobe', 'activity2'), ('kyoto/kyoto-to-arashiyama', 'activity2'),
     ('japan-winter-illumination', 'activity2'), ('japan-snow-day-trip', 'activity2'),
     ('japan-new-year-hours', 'activity2'),
+    # AI 專頁不放版位：頁尾 Klook eSIM 推的是這幾頁因 IP 查不到而沒收的商品，中段門票又和主題無關。
+    # 頁面開頭已經有照 IP 篩過的 Trip.com 推薦按鈕。要放在 'japan-esim' 之前，否則前綴先對到。
+    ('japan-esim-ai', None), ('japan-esim-chatgpt', None), ('japan-esim-claude', None),
+    ('japan-esim-gemini', None), ('japan-esim-copilot', None), ('japan-esim-notebooklm', None),
+    ('japan-esim-grok', None),
     ('japan-esim', 'esim'), ('japan-sms', 'esim'), ('japan-povo-esim', 'esim'), ('japan-roaming-vs-esim', 'esim'),
     ('japan-pokemon-cafe', 'esim'),
     ('japan-fujiko-museum', 'esim'),
@@ -2503,7 +2508,10 @@ _NO_AD_OK = {'/japan-hotel-check/', '/kawaguchiko-hotel-case/',
              # 同上：Lawson 官方售票站與 JTB 巴士團就是頁面本身
              '/japan-ghibli-museum/',
              # 頁面寫明「這頁的連結都沒有分潤」，而且是在教讀者繞去返利平台，掛 Trip.com／KKday 版位會互相矛盾
-             '/japan-cashback/'}
+             '/japan-cashback/',
+             # eSIM 能用哪些 AI：開頭有照 IP 篩過的商品按鈕，版位推的商品會和頁面結論矛盾（見 _AD_MAP）
+             '/japan-esim-ai/', '/japan-esim-chatgpt/', '/japan-esim-claude/', '/japan-esim-gemini/',
+             '/japan-esim-copilot/', '/japan-esim-notebooklm/', '/japan-esim-grok/'}
 
 def u_region(path):
     """地區頁回地區名，其餘回空字串。"""
@@ -8331,10 +8339,10 @@ if EAI:
     _eai_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
                 if k in ('Allianceid', 'SID', 'trip_sub3')}
 
-    def _eai_trip(pid, slug):
+    def _eai_trip(pid, slug, pos=''):
         q = {'locale': 'zh-TW', 'curr': 'TWD'}
         q.update(_eai_aff)
-        q['trip_sub1'] = f'esim-{slug}_{pid}'
+        q['trip_sub1'] = f'esim-{slug}_{pid}' + (f'_{pos}' if pos else '')
         return f'https://tw.trip.com/things-to-do/detail/{pid}/?' + urllib.parse.urlencode(q)
 
     def _eai_route(r, slug):
@@ -8393,6 +8401,31 @@ if EAI:
         return trip, kk
 
     _eai_sel = {t['slug']: _eai_pick(t) for t in EAI['tools']}
+
+    # 開頭的推薦按鈕：同一個 5 天情境比價（esim-ai.json 的 s5），三種用量各挑最便宜的一個。
+    # 價格區間（1 天最小流量～最多天吃到飽）沒辦法拿來比，所以另外抓固定情境的價格。
+    _EAI_S5 = (('d1', '每天 1GB，用 5 天'), ('t5', '5 天共用 5GB'), ('u', '每天 100GB，用 5 天'))
+
+    def _eai_top(items, slug):
+        """items 是 [(商品, IP 出口集合)]。回傳按鈕＋聯盟標示，沒有資料回空字串。"""
+        out = ''
+        for k, what in _EAI_S5:
+            c = [(r['s5'][k][0], 0 if rt == {'jp'} else 1, r, rt) for r, rt in items if (r.get('s5') or {}).get(k)]
+            if not c:
+                continue
+            p, _, r, rt = min(c, key=lambda x: (x[0], x[1]))
+            nm = r['name'].split('｜')[0].strip()
+            out += (f'<a class="cta" href="{html.escape(_eai_trip(r["id"], slug, "top"))}" target="_blank" '
+                    f'rel="nofollow noopener sponsored"><span class="ci">📱</span>'
+                    f'<span class="ct"><b>{what}：NT${p:,}</b>'
+                    f'<s>{html.escape(nm)}｜IP 在{html.escape(_eai_names([x for x, _ in _eai_rg if x in rt]))}｜'
+                    f'方案「{html.escape(r["s5"][k][1])}」</s></span><span class="ca">→</span></a>')
+        if not out:
+            return ''
+        return ('<p class="disc">廣告／聯盟連結：下面的按鈕連到 Trip.com 商品頁，經由連結訂購本站可能獲得分潤，不影響你的價格。</p>'
+                + out
+                + f'<p class="disc">價格是 {EAI.get("s5_checked") or EAI["checked"]} Trip.com 台灣站 5 天方案的新台幣售價，'
+                  '含當時的限時折扣，會隨時變動，以下單頁為準。「每天 1GB」用完當天降速、隔天重置；「共用 5GB」整趟用完就降速。</p>')
 
     def _eai_ct_for(slug):
         out = ''
@@ -8509,15 +8542,21 @@ if EAI:
           + f'<div class="today"><div class="tday">{html.escape(name)} 官方資料與 Trip.com、KKday 商品頁原文，查證於 {EAI["checked"]}</div>'
             f'<div class="tans">{ans}</div>'
             f'<div class="tsub">Trip.com {len(trip)} 個、KKday {len(kk)} 個，其中 <b>{n_jp} 個寫明 IP 在日本</b>，最不用猜。</div></div>'
+          + (f'<h2>5 天行程，照用量各挑最便宜的</h2>'
+             f'<p class="lede">下面幾個都在下方的清單裡，IP 出口落在 {html.escape(name)} 開放的地區。</p>'
+             + _top if (_top := _eai_top([(r, rt) for r, rt, _ in trip], slug)) else '')
           + f'<h2>{html.escape(name)} 開放哪些地區</h2>' + rule_p
           + f'<p class="disc">出處：{_eai_src(t)}</p>'
           + f'<h2>Trip.com：IP 欄位對得上的 {len(trip)} 個</h2>'
           + f'<p class="lede">{html.escape(EAI["trip_src_note"])}</p>'
-          + f'<p class="lede">{html.escape(EAI["billing_note"])}</p>' + trip_tbl
+          + f'<p class="lede">{html.escape(EAI["billing_note"])}</p>'
+          + ('<p class="disc">廣告／聯盟連結：表中商品名稱連到 Trip.com 商品頁，經由連結訂購本站可能獲得分潤，不影響你的價格。</p>' if trip else '')
+          + trip_tbl
           + f'<p class="disc">{html.escape(EAI["price_note"])}</p>'
           + (f'<h2>KKday：商品說明寫得出來的 {len(kk)} 個</h2>'
              '<p class="lede">KKday 的商品頁沒有固定的 IP 欄位，下表抄的是商品說明裡的原文。'
-             '只寫「原生網路」的，IP 不會繞到國外的機會高，但商品頁沒直接寫 IP。</p>' + kk_tbl
+             '只寫「原生網路」的，IP 不會繞到國外的機會高，但商品頁沒直接寫 IP。</p>'
+             '<p class="disc">廣告／聯盟連結：表中商品名稱連到 KKday 商品頁，經由連結訂購本站可能獲得分潤，不影響你的價格。</p>' + kk_tbl
              + f'<p class="disc">{html.escape(EAI["price_note"])}</p>' if kk else '')
           + '<h2>到了日本，三步自己驗</h2>' + steps
           + '<h2>注意事項</h2>' + _eai_ct_for(slug)
@@ -8569,6 +8608,9 @@ if EAI:
       + f'<div class="today"><div class="tday">{_eai_nt} 個 AI 的官方資料與 Trip.com、KKday 商品頁原文，查證於 {EAI["checked"]}</div>'
         '<div class="tans">IP 在日本、台灣、新加坡，表上有清單的 AI 都開放；<b>IP 在香港，ChatGPT、Claude、NotebookLM 不在清單上</b></div>'
         '<div class="tsub">Gemini 網頁版與 Android App、Copilot 反而有香港，所以「香港 IP 不能用 AI」只對一部分服務成立。</div></div>'
+      + (('<h2>IP 在日本的 5 天方案，照用量各挑最便宜的</h2>'
+          '<p class="lede">IP 欄位寫日本的商品，下面那張表上的 AI 都開放，不用再對清單。</p>' + _hub_top)
+         if (_hub_top := _eai_top([(r, {'jp'}) for r in EAI['trip'] if r.get('ip') == '日本'], 'ai')) else '')
       + '<h2>各家 AI 官方開放哪些地區</h2>'
       + '<p class="lede">下表只列旅遊 eSIM 常見的 IP 出口。「沒列」是官方清單上沒有這個地區，「沒寫」是官方沒有逐國清單可以對。'
         '點 AI 的名字，看能用的 eSIM 有哪些。</p>' + _eai_tbl
