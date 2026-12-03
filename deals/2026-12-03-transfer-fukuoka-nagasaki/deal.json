@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-transfer-fukuoka-nagasaki",
- "generated": "2026-12-03 14:04",
+ "generated": "2026-12-03 14:53",
  "kind": "transfer",
  "city": "nagasaki",
  "via": "fukuoka",
@@ -32,10 +32,10 @@
  "rate_at": "2026-12-02 08:02",
  "fare_gate": "Tigerair Taiwan",
  "tc_alt": {
-  "price": 30373,
+  "price": 30380,
   "airname": "日本航空",
   "dep": "2026-12-27",
-  "total": 32863
+  "total": 32870
  },
  "route": "博多 → 長崎",
  "mode": "特急接力海鷗＋西九州新幹線",

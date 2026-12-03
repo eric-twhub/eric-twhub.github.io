@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-kaohsiung-fukuoka",
- "generated": "2026-12-03 14:04",
+ "generated": "2026-12-03 14:53",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "fukuoka",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 7579,
+ "med": 7329,
  "n_rt": 6,
  "others": [
   {
@@ -74,7 +74,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 8527,
+   "price": 8027,
    "dep": "2027-01-05",
    "ret": "2027-01-08",
    "dept": "15:25",
