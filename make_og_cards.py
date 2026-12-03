@@ -120,19 +120,30 @@ def main():
     jobs = [(i["slug"], i["h1"] or i["title"]) for i in M["items"]]
     jobs.append(("default", "台灣飛日本，今天的票價與行前要知道的事"))
 
+    # 每輪最多重產幾張。改 DESIGN 會讓全部五百多張一起過期，CI 這一步限時 6 分鐘，
+    # 一次重產會超時（2026-12-03 改平衡斷行時整輪失敗）。沒有圖的新頁優先，
+    # 其餘舊圖留著、雜湊記舊值，下一輪再接著換。--force 不設上限（本機用）。
+    cap = None if force else int(os.environ.get("OG_MAX", "120"))
+    jobs.sort(key=lambda j: os.path.exists(os.path.join(OUT, f"{j[0]}.png")))
+    deferred = 0
     for slug, h1 in jobs:
         # 網址也算進去，搬家才會重產
         key = hashlib.sha1((DESIGN + "|" + site + "|" + h1).encode("utf-8")).hexdigest()[:16]
         png = os.path.join(OUT, f"{slug}.png")
         if old.get(slug) == key and os.path.exists(png):
             new[slug] = key; kept += 1; continue
+        if cap is not None and len(made) >= cap and os.path.exists(png):
+            if slug in old:
+                new[slug] = old[slug]
+            deferred += 1; continue
         if shot(chrome, page(h1, site), png):
             new[slug] = key; made.append(slug)
         else:
             failed.append(slug)
 
     json.dump(new, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"✅ og 圖卡：新產 {len(made)} 張、沿用 {kept} 張 → {OUT}/")
+    print(f"✅ og 圖卡：新產 {len(made)} 張、沿用 {kept} 張"
+          + (f"、留到下一輪 {deferred} 張" if deferred else "") + f" → {OUT}/")
     for s in made[:12]:
         print(f"   {s}.png  {os.path.getsize(os.path.join(OUT, s + '.png')) // 1024} KB")
     if len(made) > 12:
