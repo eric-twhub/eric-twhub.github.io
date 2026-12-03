@@ -299,7 +299,16 @@ def _ews_page(D, E, T, cfg):
                                      "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a)}}
                                     for q, a in faq]}, ensure_ascii=False)
 
-    def _ev(S, name, loc, reg, place):
+    def _ev_fees(S, ST):
+        """offers 的適用對象換成英文；沒有英文翻譯的那一項頁面上也不放，結構化資料一樣拿掉"""
+        out = []
+        for f in (S.get('fees') or []):
+            t = (ST.E.get('fees') or {}).get(f.get('who'))
+            if t and t.get('who'):
+                out.append(dict(f, who=t['who']))
+        return out
+
+    def _ev(S, name, loc, reg, place, ST):
         return _ev_more(json.dumps({"@context": "https://schema.org", "@type": "Event", "name": name,
                            "startDate": S['season']['start'], "endDate": S['season']['end'],
                            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -307,14 +316,14 @@ def _ews_page(D, E, T, cfg):
                            "location": {"@type": "Place", "name": place,
                                         "address": {"@type": "PostalAddress", "addressLocality": loc,
                                                     "addressRegion": reg, "addressCountry": "JP"}}},
-                          ensure_ascii=False), en_url, cfg['desc'](D), S.get('fees'))
+                          ensure_ascii=False), en_url, cfg['desc'](D), _ev_fees(S, ST))
     evs = []
     if multi:
-        for S, e in zip(sites, cfg.get('events') or []):
+        for S, ST, e in zip(sites, Ts, cfg.get('events') or []):
             if e and S['season'].get('start') and S['season'].get('end'):
-                evs.append(_ev(S, e[0], e[1], e[2], S.get('name_en') or e[0]))
+                evs.append(_ev(S, e[0], e[1], e[2], S.get('name_en') or e[0], ST))
     elif cfg.get('event') and D['season'].get('start') and D['season'].get('end'):
-        evs.append(_ev(D, cfg['event'], cfg['locality'], cfg['region'], D.get('name_en') or cfg['event']))
+        evs.append(_ev(D, cfg['event'], cfg['locality'], cfg['region'], D.get('name_en') or cfg['event'], T))
 
     conf = ''
     unv = ''

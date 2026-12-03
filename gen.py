@@ -2082,10 +2082,13 @@ def _ev_more(ev, path, desc, fees=None):
     d = json.loads(ev)
     d['description'] = re.sub('<[^>]+>', '', desc)
     d['image'] = [_og_img(path)]
-    offs = [{"@type": "Offer", "price": f['price'], "priceCurrency": "JPY", "url": f['src']}
+    # name 標適用對象（fees 的 who；英文頁由呼叫端先換成英文），不然同一活動好幾個價格看不出是給誰的
+    offs = [{"@type": "Offer", **({"name": f['who']} if f.get('who') else {}),
+             "price": f['price'], "priceCurrency": "JPY", "url": f['src']}
             for f in (fees or []) if isinstance(f.get('price'), (int, float)) and f.get('src')]
     if not offs and d.get('isAccessibleForFree'):
-        offs = [{"@type": "Offer", "price": 0, "priceCurrency": "JPY", "url": d.get('url') or f'{SITE}{BASE}{path}'}]
+        offs = [{"@type": "Offer", "name": 'Everyone (free)' if path.startswith('/en/') else '所有人（免費）',
+                 "price": 0, "priceCurrency": "JPY", "url": d.get('url') or f'{SITE}{BASE}{path}'}]
     if offs:
         # GSC 2026-12-03 來信：offers 缺 availability、validFrom。這幾頁的費用都是活動期間的入場費、協力金或當季行程，
         # validFrom 用活動開始日（票從哪天起能用，schema.org 的定義）；availability 標 InStock，
