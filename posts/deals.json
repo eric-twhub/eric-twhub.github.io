@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$5,598（8 天有紀錄），這張低 62%"
+   "12 月出發的票，每天最便宜的平均要 NT$5,527（8 天有紀錄），這張低 62%"
   ],
   "med": 12854,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 11
   },
   "mbase": {
-   "avg": 5598,
+   "avg": 5527,
    "days": 8,
    "month": 12
   },
@@ -48,7 +48,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$5,910（6 天有紀錄），這張低 50%"
+   "1 月出發的票，每天最便宜的平均要 NT$5,838（6 天有紀錄），這張低 50%"
   ],
   "med": 4900,
   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
@@ -60,7 +60,7 @@
    "days": 9
   },
   "mbase": {
-   "avg": 5910,
+   "avg": 5838,
    "days": 6,
    "month": 1
   },
@@ -82,19 +82,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,313（29 天有紀錄），這張低 59%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,315（29 天有紀錄），這張低 59%"
   ],
   "med": 8940,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4836,
+   "lo": 4381,
    "hi": 9821,
    "days": 41
   },
   "mbase": {
-   "avg": 8313,
+   "avg": 8315,
    "days": 29,
    "month": 12
   },
@@ -117,7 +117,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11992,
+  "med": 13140,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-12&inbound=ISG-TPE&returnDate=2027-01-16&type=return&adult=1&language=zh-TW",
   "hotelcity": "石垣島",
   "cslug": "ishigaki",
@@ -153,12 +153,12 @@
  },
  {
   "slug": "2026-12-03-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,580 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,780 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5580,
+  "price": 5780,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -167,7 +167,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12243,
+  "med": 12342,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -310,7 +310,7 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,206（28 天有紀錄），這張低 13%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,260（28 天有紀錄），這張低 13%"
   ],
   "med": 14603,
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639",
@@ -322,12 +322,12 @@
    "days": 39
   },
   "mbase": {
-   "avg": 11206,
+   "avg": 11260,
    "days": 28,
    "month": 12
   },
   "rank": 6,
-  "n": 221
+  "n": 219
  },
  {
   "slug": "2026-12-03-transfer-tokyo-sendai",
