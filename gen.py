@@ -8553,7 +8553,7 @@ if EAI:
         return s + '</div>'
 
     _eai_more = ('<h2>順便看看</h2><div class="cities">'
-      + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b><s>232 個方案的每日單價</s></a>'
+      + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b><s>Klook、Trip.com 的每日單價</s></a>'
       + f'<a class="ct" href="{U("/japan-esim-native-roaming/")}"><b>📱 原生還是漫遊</b><s>會不會變成香港的網路</s></a>'
       + f'<a class="ct" href="{U("/japan-roaming-vs-esim/")}"><b>📡 漫遊 vs eSIM 比價</b><s>三家電信和 eSIM 逐天算</s></a>'
       + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b><s>不買漫遊方案，三家答案不一樣</s></a></div>')
@@ -8854,7 +8854,7 @@ if RS2:
       + '<h2>常見問題</h2>' + rs_html
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b>'
-        f'<s>232 個方案的每日單價</s></a>'
+        f'<s>Klook、Trip.com 的每日單價</s></a>'
       + f'<a class="ct" href="{U("/japan-esim-native-roaming/")}"><b>📱 原生還是漫遊</b>'
         f'<s>會不會變成香港的網路</s></a>'
       + f'<a class="ct" href="{U("/japan-roaming-vs-esim/")}"><b>📡 漫遊 vs eSIM 比價</b>'
@@ -9050,7 +9050,7 @@ if PV:
       + f'<a class="ct" href="{U("/japan-sms-roaming/")}"><b>✉️ 台灣門號收簡訊</b>'
         f'<s>註冊 Japan SIM 也要收得到</s></a>'
       + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b>'
-        f'<s>232 個方案的每日單價</s></a>'
+        f'<s>Klook、Trip.com 的每日單價</s></a>'
       + f'<a class="ct" href="{U("/japan-esim-native-roaming/")}"><b>📱 原生還是漫遊</b>'
         f'<s>會不會變成香港的網路</s></a>'
       + f'<a class="ct" href="{U("/japan-credit-card/")}"><b>💳 日本刷哪張卡</b>'
@@ -20485,7 +20485,7 @@ if os.path.exists('card-insurance.json'):
 
 # ---------- eSIM：方案比較與每日單價計算 ----------
 # 「NT$X 起」的起字是 1 天最小流量的價格。實際要用的天數與流量，價差 10 倍起跳。
-# 232 個方案的價格是從 Klook 商品 API 取的台幣價（日期在 esim.json 的 prices_checked），會變動，頁面上要講清楚。
+# Klook 五個商品的方案價格是從 Klook 商品 API 取的台幣價（日期在 esim.json 的 prices_checked），會變動，頁面上要講清楚。
 if EG and _ES.get('products') and any(p.get('plans') for p in _ES['products']):
     EP = _ES['products']
     _ESM = '<br><small style="color:var(--dim)">'
@@ -20498,8 +20498,30 @@ if EG and _ES.get('products') and any(p.get('plans') for p in _ES['products']):
                          _q['gb'] or 0, _q['price']])
     _pnames = [{'id': p['id'], 'name': p['name'], 'url': klook(p['url'], 'esim_page'),
                 'clue': p['profile_clue'], 'w': p['clue_weight'],
-                'hot': bool(p.get('hotspot')),
+                'hot': bool(p.get('hotspot')), 'p': 'Klook', 'tag': '',
                 'rating': p.get('rating'), 'reviews': p.get('reviews')} for p in EP]
+
+    # Trip.com 的商品一起進計算機（2026-12-03 健檢：標題寫 232 個方案，其實只比 Klook）。
+    # 資料在 esim-trip.json，商品清單與「資源類型」「IP 地址」跟 eSIM AI 專頁同一份。
+    # 只進計算機；底下的商品對照、條款、評價分析都是逐頁查過的 Klook 五個，不混進去。
+    _ET = (json.load(open('esim-trip.json', encoding='utf-8'))
+           if os.path.exists('esim-trip.json') else {'products': []})
+    _ET_AT = _ET.get('prices_checked', '')
+    _et_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+               if k in ('Allianceid', 'SID', 'trip_sub3')}
+    _ET_P = [p for p in _ET['products'] if p.get('plans')]
+    for _p in _ET_P:
+        _i = len(_pnames)
+        for _q in _p['plans']:
+            _pjs.append([_i, _MODE[_q['mode']], _q['days'], _q['gb'], _q['price'],
+                         {'限速 10Mbps': 1, '不限速': 2}.get(_q.get('speed'), 0)])
+        _eq = {'locale': 'zh-TW', 'curr': 'TWD', **_et_aff, 'trip_sub1': f'esim-calc_{_p["id"]}'}
+        _pnames.append({'id': _p['id'], 'name': _p['name'],
+                        'url': f'https://tw.trip.com/things-to-do/detail/{_p["id"]}/?' + urllib.parse.urlencode(_eq),
+                        'hot': False, 'p': 'Trip.com',
+                        'tag': '・'.join(x for x in ((_p.get('type') or '') and f'資源類型：{_p["type"]}',
+                                                      (_p.get('ip') or '') and f'IP：{_p["ip"]}') if x)})
+    _EN_N = len(_pnames)
 
     _ep_lo = min((q['price'], p['id'], q['days'], q['label'])
                  for p in EP for q in p['plans'])
@@ -20599,32 +20621,34 @@ if EG and _ES.get('products') and any(p.get('plans') for p in _ES['products']):
         for q, a in ep_faq]}, ensure_ascii=False)
 
     _EJS = ('<script>const EP=' + json.dumps(_pjs, separators=(',', ':'))
-            + ',EN=' + json.dumps(_pnames, ensure_ascii=False, separators=(',', ':')) + ';'
+            + ',EN=' + json.dumps(_pnames, ensure_ascii=False, separators=(',', ':')) + ',ETOP=10;'
             + r"""
 function epick(d,need){
  var best={};
  for(var i=0;i<EP.length;i++){
-  var r=EP[i],pi=r[0],mode=r[1],days=r[2],gb=r[3],price=r[4];
+  var r=EP[i],pi=r[0],mode=r[1],days=r[2],gb=r[3],price=r[4],sp=r[5]||0;
   if(days<d) continue;
   if(mode===1 && gb<need) continue;
   if(mode===0 && gb<need*d) continue;
-  if(!best[pi]||price<best[pi].price) best[pi]={price:price,mode:mode,days:days,gb:gb,pi:pi};
+  if(!best[pi]||price<best[pi].price) best[pi]={price:price,mode:mode,days:days,gb:gb,pi:pi,sp:sp};
  }
  return Object.keys(best).map(function(k){return best[k];}).sort(function(a,b){return a.price-b.price;});
 }
 function espec(b){
  var mn=['總流量','每日流量','吃到飽'];
- return mn[b.mode]+(b.mode===2?'':' '+(b.gb>=1?b.gb+'GB':Math.round(b.gb*1024)+'MB'))+'　'+b.days+' 天';
+ return mn[b.mode]+(b.mode===2?'':' '+(b.gb>=1?b.gb+'GB':Math.round(b.gb*1024)+'MB'))
+   +(b.sp===1?'（限速 10Mbps）':b.sp===2?'（不限速）':'')+'　'+b.days+' 天';
 }
 function etable(rows,d,per,head){
  var h='<div class="tw narrow"><table><thead><tr><th>'+head+'</th><th>商品</th>'
    +'<th>方案</th><th>總價</th></tr></thead><tbody>';
  rows.forEach(function(b,i){
   var n=EN[b.pi];
-  h+='<tr><td class="'+(i===0?'win':'')+'"><b>NT$'+Math.round(b.price/per)+'</b>'
+  h+='<tr><td data-l="'+head+'" class="'+(i===0?'win':'')+'"><b>NT$'+Math.round(b.price/per)+'</b>'
     +(i===0?' <em class="pw">最低</em>':'')+'</td>'
-    +'<td class="nm"><a href="'+n.url+'" rel="sponsored nofollow noopener" target="_blank">'+n.name+'</a></td>'
-    +'<td>'+espec(b)+'</td><td>NT$'+b.price+'</td></tr>';
+    +'<td class="nm"><a href="'+n.url+'" rel="sponsored nofollow noopener" target="_blank">'+n.name+'</a>'
+    +'<br><small style="color:var(--dim)">'+n.p+(n.tag?'・'+n.tag:'')+'</small></td>'
+    +'<td data-l="方案">'+espec(b)+'</td><td data-l="總價">NT$'+b.price+'</td></tr>';
  });
  return h+'</tbody></table></div>';
 }
@@ -20634,12 +20658,19 @@ function erun(){
      n=+document.getElementById('en').value||1;
  var box=document.getElementById('eout');
  if(d<1){box.innerHTML='<p class="lede">請輸入天數。</p>';return;}
- var solo=epick(d,g);
- if(!solo.length){box.innerHTML='<p class="lede">這個天數與用量，五個商品都沒有對應的方案。'
+ var all=epick(d,g),solo=all.slice(0,ETOP);
+ if(!solo.length){box.innerHTML='<p class="lede">這個天數與用量，這些商品都沒有對應的方案。'
    +'試著把每日用量調低，或改用吃到飽。</p>';return;}
  var h='';
  if(n>1) h+='<h3>做法 A：每人各買一張</h3>';
  h+=etable(solo,d,d,'每人每天');
+ if(all.length>solo.length){
+  var ki=-1; for(var j=0;j<all.length;j++){ if(EN[all[j].pi].p==='Klook'){ki=j;break;} }
+  h+='<p class="disc">共 '+all.length+' 個商品有符合的方案，這裡列最便宜的 '+solo.length+' 個。'
+   +(ki>=solo.length?'Klook 的商品裡最便宜的是「<a href="'+EN[all[ki].pi].url+'" rel="sponsored nofollow noopener" target="_blank">'
+     +EN[all[ki].pi].name+'</a>」'+espec(all[ki])+'，NT$'+all[ki].price+'（每天約 NT$'+Math.round(all[ki].price/d)+'），排第 '+(ki+1)+' 名。':'')
+   +'</p>';
+ }
  if(n>1){
   var soloTotal=solo[0].price*n;
   h+='<p class="disc">'+n+' 個人各買一張，總共 NT$'+soloTotal+'。</p>';
@@ -20662,7 +20693,7 @@ function erun(){
     +'「Sakura Mobile」那個商品的頁面就直接寫「熱點分享將導致降速及設備發熱」。</li></ul></div>';
   }
  }else{
-  var sp=solo[solo.length-1].price/solo[0].price;
+  var sp=all[all.length-1].price/all[0].price;
   if(sp>1.2) h+='<p class="disc">同樣的天數與用量，最貴的比最便宜的多花 '+sp.toFixed(1)+' 倍。</p>';
  }
  box.innerHTML=h;
@@ -20711,9 +20742,11 @@ document.addEventListener('DOMContentLoaded',function(){
     _ra_cards = '<div class="cmp">' + ''.join(_ra_card(it) for it in _ra_items) + '</div>'
     _ra_concl = ''.join('<li>' + html.escape(x) + '</li>' for x in (_RA.get('_結論') or []))
 
-    ep_title = '日本 eSIM 怎麼選：232 個方案的每日單價比較（含吃到飽的真相）'
+    _ep_nkl = sum(len(p['plans']) for p in EP)
+    ep_title = (f'日本 eSIM 怎麼選：Klook、Trip.com {_EN_N} 個商品的每日單價比較（含吃到飽的真相）'
+                if _ET_P else f'日本 eSIM 怎麼選：{_ep_nkl} 個方案的每日單價比較（含吃到飽的真相）')
     ep_desc = (f'「NT${_ep_lo[0]} 起」的起字是 1 天最小流量的價格，跟 5 天吃到飽差 {_ep_mult} 倍。'
-               '這頁把 Klook 上五個日本 eSIM 商品、232 個方案的價格拆成每日單價，'
+               f'這頁把 Klook 五個' + (f'、Trip.com {len(_ET_P)} 個' if _ET_P else '') + '日本 eSIM 商品的方案拆成每日單價，'
                '輸入天數與每日用量就排序。另外說明總流量型為什麼天數幾乎不加價。')
 
     # 分享圖卡。和本頁同一份 esim.json，由 make_esim_cards.py 產生。
@@ -20937,14 +20970,15 @@ document.addEventListener('DOMContentLoaded',function(){
       + ESHERO
       + f'<h1>日本 eSIM 的「NT${_ep_lo[0]} 起」，起的是什麼？</h1>'
       + f'<p class="lede">{html.escape(_ES["_頁面設計"]["主張"])}</p>'
-      + f'<div class="today"><div class="tday">五個商品、232 個方案的台幣價，'
+      + f'<div class="today"><div class="tday">Klook 五個商品、{_ep_nkl} 個方案的台幣價，'
         f'{_EP_AT} 一次抓下來</div>'
-        f'<div class="tans">最低價 NT${_ep_lo[0]} 是 <b>{_ep_lo[2]} 天 {html.escape(_ep_lo[3])}</b>'
+        f'<div class="tans">這五個裡最低價 NT${_ep_lo[0]} 是 <b>{_ep_lo[2]} 天 {html.escape(_ep_lo[3])}</b>'
         + (f'，同商品的 5 天吃到飽 NT${_ep_un5[0]}，差 <b>{_ep_mult} 倍</b>' if _ep_un5 else '')
         + '</div>'
-        f'<div class="tsub">三種計價方式的每日單價差距很大：同樣是 5 天，'
+        f'<div class="tsub">三種計價方式的每日單價差距很大：同樣是 5 天，Klook 這五個'
         f'總流量型最低每天約 NT${round(_ep5["total"] / 5)}，吃到飽最低每天約 NT${round(_ep5["unlimited"] / 5)}。'
-        f'下面輸入你的天數與每日用量，算的是你真正要付的錢。</div>'
+        f'下面輸入你的天數與每日用量，算的是你真正要付的錢'
+        + (f'，Trip.com 的 {len(_ET_P)} 個商品也一起比' if _ET_P else '') + '。</div>'
         f'<div class="tbuf">另外一件幾乎沒人講的事：<b>總流量型的天數只是效期，幾乎不影響價格</b>。'
         + (f'同一個商品的總流量 5GB，{_tot_line}。{_tot_note}' if _tot_line else '')
         + '用量小的人買長天期反而安心。</div></div>'
@@ -20957,7 +20991,10 @@ document.addEventListener('DOMContentLoaded',function(){
       + '<p class="disc">計算方式：每個商品挑出「天數夠、流量夠」之中最便宜的一個方案，'
         '再除以天數得到每日單價。總流量型是用「每日用量 × 天數」判斷夠不夠，'
         '每日流量型是看單日額度夠不夠，吃到飽不看流量。'
-        f'價格查證於 {_EP_AT}，會變動，實際金額以商品頁為準。</p>'
+        f'價格查證於 {_EP_AT}（Klook）' + (f'、{_ET_AT}（Trip.com）' if _ET_P else '') + '，會變動，實際金額以商品頁為準。'
+        + ('Trip.com 的價格含當時的限時折扣，有些折扣限制每筆訂單的數量；「資源類型」「IP」照 Trip.com 商品頁的欄位原文。'
+           '每日 100GB 的方案照原文標限速或不限速。' if _ET_P else '')
+        + '表中的商品連結是聯盟連結（廣告），經由連結訂購本站可能獲得分潤，不影響你的價格。</p>'
       + '<h2>五個商品的基本資料</h2>'
       + '<div class="tw"><table><thead><tr><th>商品</th><th>原生還是漫遊</th>'
         '<th>線索</th></tr></thead><tbody>' + _ep_rows + '</tbody></table></div>'
@@ -21244,7 +21281,7 @@ if RP and _ES.get('products') and PV:
       + '<h2>常見問題</h2>' + rv_html
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b>'
-        f'<s>232 個方案的每日單價</s></a>'
+        f'<s>Klook、Trip.com 的每日單價</s></a>'
       + f'<a class="ct" href="{U("/japan-povo-esim/")}"><b>📶 povo 旅客 eSIM</b>'
         f'<s>三種買法價差很大</s></a>'
       + f'<a class="ct" href="{U("/japan-esim-ai/")}"><b>🤖 eSIM 能用哪些 AI</b>'
@@ -30882,6 +30919,26 @@ if PC:
         f'<td class="{_ST.get(p["state"], "")}"><b>{html.escape(p["state"])}</b></td>'
         f'<td>{html.escape(p["detail"])}</td></tr>' for p in PC['platforms']['rows'])
 
+    # 本頁按鈕的聯盟參數實測（2026-12-03 健檢 7：Trip.com 同價、Agoda 可能少掉自動折扣碼）
+    _AT = PC.get('aff_test') or {}
+    _pc_at = ''.join(
+        f'<tr><td><b>{html.escape(p["name"])}</b></td>'
+        f'<td class="{ {"有差": "lose", "無差": "win"}.get(p["state"], "") }"><b>{html.escape(p["state"])}</b></td>'
+        f'<td>{html.escape(p["detail"])}</td></tr>' for p in _AT.get('rows', []))
+    # 按鈕跟著讀者要去的城市走，不再固定東京（健檢 7）。
+    # 有 Trip.com 城市 ID 的給 Trip.com＋Agoda，沒有的 plink 會自己退到 Agoda。
+    _PCX_CITIES = [('東京', 'tokyo'), ('大阪', 'osaka'), ('京都', 'kyoto'), ('福岡', 'fukuoka'),
+                   ('札幌', 'sapporo'), ('那霸', 'okinawa'), ('名古屋', 'nagoya')]
+    def _pcx_links(c, s):
+        out = []
+        u = plink('hotel', c, sub=s)
+        if 'trip.com' in u:
+            out.append(('Trip.com', u))
+        a = agoda_url(c)
+        if a:
+            out.append(('Agoda', a))
+        return out
+
     _CH = PC['channels']
     _pc_ch_lo = min(r['total'] for r in _CH['rows'])
     _pc_ch = ''.join(
@@ -30938,6 +30995,11 @@ if PC:
       '而且要退房之後才發。更要注意的是那些活動連結帶著聯盟參數，'
       f'本站實測同一間房會從 {money(_pc_mech["no_aid"])} 變成 {money(_pc_mech["with_aid"])}。'
       '拿確定的價差去換延後入帳又只能在平台內花掉的點數，多數情況不划算。'),
+     *([('從本頁的按鈕去訂，會比較貴嗎？',
+        f'{_AT["checked"]} 用桌機實測：Trip.com 帶不帶聯盟參數同價；Agoda 不帶參數時，'
+        '有些房源會自動套用折扣碼（這次測到每晚折 NT$237～484），帶參數就不一定有，每晚可能貴 1～4%。'
+        '所以用按鈕找到房之後，直接開 Agoda 再搜一次同一間房，比結帳頁的總金額再決定。')]
+       if _AT else []),
      ('為什麼回饋基數要乘 0.83？',
       f'{_pc_r["why_083"]}'),
      ('官網訂房最便宜嗎？',
@@ -31087,11 +31149,28 @@ if PC:
       + sb_ref_box('算過值得繞、還沒有 ShopBack 帳號？')
       + _pcg_cards
       + '<h2>怎麼比才不會白花錢</h2>' + _pc_chk
-      + '<p class="disc">廣告／聯盟連結：下面兩個按鈕連到 Trip.com、Agoda，網址帶有聯盟參數，經由連結訂購本站可能獲得分潤。'
-        '上面測到「帶聯盟參數會回到桌機價」的是 Booking.com，Trip.com 與 Agoda 沒有測到結果。'
-        '用按鈕查到想訂的房之後，可以再自己直接搜一次同一間房，比結帳頁的總金額，哪邊便宜就訂哪邊。</p>'
-      + cta('hotel', '東京', '東京', '知道怎麼比了，去查你的房價',
-            f'到 {P["hotel"]["brand"]} 看房價，繁體中文、台幣計價', track='price-check')
+      + (('<h2>帶聯盟參數會不會變貴</h2>'
+          f'<p class="lede">{html.escape(_AT["_說明"])}</p>'
+          f'<div class="today"><div class="tday">查證於 {_AT["checked"]}'
+          f'　·　樣本 {html.escape(_AT["sample"])}</div></div>'
+          '<div class="tw"><table><thead><tr><th>平台</th><th>結果</th>'
+          '<th>說明</th></tr></thead><tbody>' + _pc_at + '</tbody></table></div>'
+          f'<div class="tldr"><ul><li><b>{html.escape(_AT["reading"])}</b></li></ul></div>')
+         if _AT else '')
+      + '<p class="disc">廣告／聯盟連結：下面的城市按鈕連到 Trip.com 或 Agoda，網址帶有聯盟參數，經由連結訂購本站可能獲得分潤。'
+        + ('上一段的實測：Trip.com 帶參數同價，Agoda 帶參數可能少掉自動套用的折扣碼。' if _AT else '')
+        + '用按鈕查到想訂的房之後，再自己直接開 App 或官網搜一次同一間房，比結帳頁的總金額，哪邊便宜就訂哪邊。</p>'
+      + '<h3>你要去哪個城市</h3>'
+      + '<style>.pcx{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 18px}'
+        '.pcx div{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px}'
+        '.pcx b{display:block;font-size:1rem;margin-bottom:4px}'
+        '.pcx a{display:block;margin-top:6px;padding:7px 10px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none;font-size:.86rem;font-weight:700;box-shadow:0 2px 0 #9a3412}'
+        '@media(max-width:720px){.pcx{grid-template-columns:repeat(2,1fr)}}</style>'
+      + '<div class="pcx">' + ''.join(
+          f'<div><b>{html.escape(_c)}</b>'
+          + ''.join(f'<a href="{html.escape(_u)}" target="_blank" rel="{_rel(_u)}">{_n} →</a>'
+                    for _n, _u in _pcx_links(_c, _s))
+          + '</div>' for _c, _s in _PCX_CITIES) + '</div>'
       + '<h2>常見問題</h2>' + _pc_html
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/tokyo/hostel/")}"><b>🛏️ 東京平價住宿</b>'
@@ -43338,10 +43417,21 @@ if _noad:
           + ('…' if len(_noad) > 6 else ''))
 # og 圖卡清單：只列內容頁。票價頁的標題每天帶著當日最低價，
 # 每天重產只會讓 repo 一直長出二進位檔，那些統一用預設卡。
+# 城市頁例外：標題天天帶價格，但 H1（「大阪機票」）不帶，用固定的一句做卡，
+# 分享出去才不會每個城市都是同一張預設圖（2026-12-03 健檢）。卡上的字不放數字，
+# 標題不變就不重產。
 _og_items = []
+_og_city = {f'/{c}/' for c in CITY}
 for _u, _p in pages:
     _m = PAGE_META.get(_page_file(_u))
-    if not _m or _m['fare']:
+    if not _m:
+        continue
+    if _m['fare']:
+        if _u not in _og_city or not _m['h1'].endswith('機票') or re.search(r'\d', _m['h1']):
+            continue
+        _og_items.append({'slug': _og_slug(_u), 'url': _u,
+                          'h1': f'台灣飛{_m["h1"][:-2]}機票，票價每天更新',
+                          'title': _m['title']})
         continue
     _og_items.append({'slug': _og_slug(_u), 'url': _u,
                       'h1': _m['h1'], 'title': _m['title']})
