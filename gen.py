@@ -4346,7 +4346,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
     if _tgd:
         intro += _tiger_sentence(name, _tgd)
     if anchor:
-        lccs=[a for a in airs if a in LCC.values()]
+        # 只列有直飛紀錄的廉航。熊本頁原本把只有經首爾轉機紀錄的德威航空也寫成
+        # 「飛熊本的廉價航空」，同一頁常見問題卻把它歸在「經第三地轉機」，兩處打架。
+        _dir_air = {x['airname'] for x in fs if x['tr'] == 0}
+        lccs=[a for a in airs if a in LCC.values() and a in _dir_air]
         intro+=f'台灣飛{name}目前最低 <b>{money(anchor["price"])}</b>（{pt}含稅，{anchor["airname"]}，{anchor["dep"]} 出發）。'
         # 只要這個數字不是 Trip.com 的，就要講清楚。不論 Trip.com 是貴是便宜，
         # 或根本沒有可對照的紀錄。讀者點進去對不到價，是這個網站最不該犯的錯。
@@ -4521,8 +4524,9 @@ for slug,name,codes,reg,hotelcity in CITIES:
             _hsub = f'直接查 {_ci[5:].replace("-","/")}–{_co[5:].replace("-","/")} 這幾晚的{hotelcity}房價'
         else:
             _hsub = f'到 {_hb} 查{hotelcity}房價，繁體中文、台幣計價'
+        # trip_sub1 原本和行程按鈕共用城市 slug，後台分不出是住宿還是行程帶來的點擊（12/3 健檢）
         body+=cta('hotel',name,hotelcity,f'看好機票了？接著找{name}的住宿',
-                  _hsub, track=slug, ci=_ci, co=_co)
+                  _hsub, track=f'{slug}.hotel', ci=_ci, co=_co)
         # 買完機票、訂好住宿，下一步是落地怎麼進市區（2026-12-03 健檢：這 11 頁會連回城市頁，城市頁卻沒連過去）
         _apl = CITY_AIRPORT_PAGES.get(slug) or []
         if _apl:
@@ -4706,11 +4710,11 @@ for slug,name,codes,reg,hotelcity in CITIES:
     if (TICKETS.get('cities') or {}).get(slug):
         body+=cta('activity',name,name,f'門票以外，{name}還想找一日遊',
                   f'到 {P["activity"]["brand"]} 看{name}的一日遊、包車與在地行程',
-                  track=slug)
+                  track=f'{slug}.act')
     else:
         body+=cta('activity',name,name,f'機票住宿都有了，{name}要玩什麼',
                   f'到 {P["activity"]["brand"]} 看{name}的門票與一日遊，繁體中文、台幣計價',
-                  track=slug)
+                  track=f'{slug}.act')
     if slug not in URBAN:
         body+=cta('car',name,hotelcity,f'{name}自駕比較方便',
                   f'到 {P["car"]["brand"]} 比較租車方案', track=slug)
@@ -30311,6 +30315,8 @@ if BH:
     for r in sorted(_bh_cl['rows'], key=_bh_tk):
         _w = (f'{_BSM}⚠️ {html.escape(r["warn"])}</small>' if r.get('warn') else '')
         _o = (f'{_BSM}官網 {money(r["official_twd"])}</small>' if r.get('official_twd') else '')
+        # 按鈕連 Trip.com、價格卻是 Booking 查的那幾家，標出價格來源，讀者點過去對不到價才知道為什麼
+        _o += (f'{_BSM}{html.escape(r["total_src"])} 查的價</small>' if r.get('total_src') else '')
         _bh_crows += (
             f'<tr><td><b>{html.escape(r["name"])}</b>{_BSM}{html.escape(r["room"])}・'
             f'{html.escape(r["near"])}</small></td>'
@@ -30322,7 +30328,7 @@ if BH:
     _bh_orows = ''
     for r in sorted(BH['others']['rows'], key=_bh_tk):
         _w = (f'{_BSM}⚠️ {html.escape(r["warn"])}</small>' if r.get('warn') else '')
-        _sr = (f'{_BSM}{html.escape(r["total_src"])}</small>' if r.get('total_src') else '')
+        _sr = (f'{_BSM}{html.escape(r["total_src"])} 查的價</small>' if r.get('total_src') else '')
         _bh_orows += (
             f'<tr><td><b>{html.escape(r["name"])}</b>{_BSM}{html.escape(r["room"])}</small></td>'
             f'<td>{html.escape(r["area"])}</td>'
@@ -30466,8 +30472,13 @@ if BH:
         f'<s>不浪費假期的班次</s></a></div>'
       + f'<p class="disc">房價與評分由各平台即時調整，本頁數字查證於 {BH["checked"]}，'
         f'訂房前請以訂房頁顯示的為準。表中連到 Trip.com 的按鈕為聯盟行銷連結，'
-        f'透過連結完成訂購時本站可獲得分潤，不影響你的價格；'
-        f'連到 Booking 的按鈕是查價來源，本站沒有分潤。</p>'
+        f'透過連結完成訂購時本站可獲得分潤，不影響你的價格。'
+        + ('價格下方標「Booking 查的價」的，數字是在 Booking 查到的，'
+           '按鈕連到的 Trip.com 價格可能不同，以結帳頁為準。'
+           if any(r.get('trip_id') and r.get('total_src') == 'Booking' for r in _bh_all) else '')
+        + ('連到 Booking 的按鈕是查價來源，本站沒有分潤。'
+           if any(not r.get('trip_id') and r.get('url') for r in _bh_all) else '')
+        + '</p>'
       + jp_runs_block(4, '住宿會跳價的日子：日本連假')
       + f'<p class="disc">台灣與日本同時放假的那幾天更兇，'
         f'<a href="{U("/japan-holiday-calendar/")}">台日中韓連假撞期日曆</a>'

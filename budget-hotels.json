@@ -7,7 +7,7 @@
   "checkout": "2027-01-21",
   "nights": 4,
   "adult": 1,
-  "note": "單人、4 晚總價、含稅。全部是私人房（非床位、非膠囊），衛浴除另註明外皆為共用。Booking 是桌機版未登入的價格"
+  "note": "單人、4 晚總價、含稅。都是私人房、不收床位（Sugoi 例外，見該列），衛浴除另註明外皆為共用。Booking 是桌機版未登入的價格"
  },
  "benchmark": {
   "_說明": "對照組：六本木站旁、附私人衛浴的商務飯店，同一組日期在 Booking 的最低房價。9 月查 10 月初的日期，同一家要 NT$14,287。",
@@ -46,7 +46,9 @@
     "sub": "整潔 8.9・服務 9.6・CP 值 9.3・位置 8.4",
     "note": "Booking 評分在這一區最高。有小浴場與共用廚房，Agoda 94% 房客願意推薦",
     "weak": "隔音差。住客反覆寫「建議跟櫃台索取耳塞，有人趕早班機會很早起來整理行李」。房間只放得下一張單人床加摺疊桌，二樓無電梯",
-    "desk": "櫃檯 08:00–23:30，入住 15:00 起"
+    "desk": "櫃檯 08:00–23:30，入住 15:00 起",
+    "trip_id": "686610",
+    "total_src": "Booking"
    },
    {
     "name": "加優酒店",
@@ -64,7 +66,9 @@
     "sub": "服務 9.1・CP 值 9.0・整潔 8.4・位置 7.9",
     "note": "全館個室 70 間，有電梯。1F 有咖啡館",
     "weak": "整潔 8.4，比明月的 8.9 低。共用廁所、浴室、吹風機的空間完全分開，用起來不順；沒有可泡澡的浴池",
-    "desk": "櫃檯 07:30–23:30，門禁 23:30，之後按密碼進門"
+    "desk": "櫃檯 07:30–23:30，門禁 23:30，之後按密碼進門",
+    "trip_id": "688078",
+    "total_src": "Booking"
    },
    {
     "name": "日本宮殿飯店",
@@ -106,7 +110,9 @@
     "reviews": 911,
     "total": 2054,
     "url": "https://www.booking.com/hotel/jp/hostel-hideaway-dong-jing.zh-tw.html",
-    "warn": "全表最便宜，但 7.3 分配 911 則是穩定的普通，不是樣本不足"
+    "warn": "全表最便宜，但 7.3 分配 911 則是穩定的普通，不是樣本不足",
+    "trip_id": "47051433",
+    "total_src": "Booking"
    },
    {
     "name": "ZAITO 錦糸町 Economy Inn",
@@ -117,18 +123,22 @@
     "reviews": 338,
     "total": null,
     "url": "https://www.booking.com/hotel/jp/zaito-skytree-economy-inn.zh-tw.html",
-    "warn": "這組日期 Booking 上沒有可訂的房型，換日期再查"
+    "warn": "這組日期 Booking 上沒有可訂的房型，換日期再查",
+    "trip_id": "61834050"
    },
    {
     "name": "Sugoi Sauna & Stay 麻布十番",
-    "room": "標準單人房・男性",
+    "room": "標準單人房・男性專用",
     "area": "東京鐵塔 0.6km",
     "score": 8.3,
     "src": "Booking",
     "reviews": 267,
     "total": 5341,
     "url": "https://www.booking.com/hotel/jp/sugoisauna-amp-suteima-bu-shi-fan-yi-qian-gang-qu.zh-tw.html",
-    "note": "港區唯一在預算內的私人房，附桑拿"
+    "note": "附桑拿。港區在預算內的只找到這間",
+    "trip_id": "131705994",
+    "total_src": "Booking",
+    "warn": "男性專用。Booking 把這間歸類為膠囊旅館，「單人房」沒標坪數，訂之前先看房型照片確認是房間還是膠囊艙"
    },
    {
     "name": "可米旅館 Kimi Ryokan",
@@ -150,7 +160,9 @@
     "src": "Booking",
     "reviews": 1302,
     "total": 6162,
-    "url": "https://www.booking.com/hotel/jp/house-ikebukuro.zh-tw.html"
+    "url": "https://www.booking.com/hotel/jp/house-ikebukuro.zh-tw.html",
+    "trip_id": "686633",
+    "total_src": "Booking"
    },
    {
     "name": "OCICA 東京押上",
@@ -173,7 +185,9 @@
     "reviews": 2546,
     "total": 7123,
     "url": "https://www.booking.com/hotel/jp/tokyo-ueno-new-izu.zh-tw.html",
-    "warn": "七千多買共用衛浴的單人房，是南千住同等級的兩倍"
+    "warn": "七千多買共用衛浴的單人房，是南千住同等級的兩倍",
+    "trip_id": "688244",
+    "total_src": "Booking"
    }
   ]
  },
@@ -212,5 +226,6 @@
    "q": "有沒有電梯",
    "a": "加優有電梯，嗨卡里在 Trip.com 的設施清單也列了電梯。明月的客房在二樓、無電梯，有住客寫「帶大行李下樓很擔心摔死」。其他幾家查不到，行李重的話先問。這一項比房價重要。"
   }
- ]
+ ],
+ "_trip_id_說明": "2026-12-03 原本連 Booking（無分潤）的 7 家在 Trip.com 找到同一間（英文名逐一對上）改連 Trip.com；價格仍是 Booking 查的，total_src 標 Booking"
 }
