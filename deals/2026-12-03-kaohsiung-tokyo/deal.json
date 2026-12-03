@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-kaohsiung-tokyo",
- "generated": "2026-12-03 15:40",
+ "generated": "2026-12-03 16:12",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -71,7 +71,7 @@
    "air": "GK",
    "airname": "捷星日本",
    "cls": "lcc",
-   "price": 9368,
+   "price": 9367,
    "dep": "2026-12-10",
    "ret": "2026-12-15",
    "dept": "14:00",
@@ -81,7 +81,7 @@
    "dur": 485,
    "dur_to": 210,
    "gate": "City.Travel",
-   "url": "https://www.aviasales.com/search/KHH1012NRT15121?t=GK17969112001796927400000210KHHNRT17973267001797339600000275NRTKHH_9b906bd9cd401a59d148ecf4c7f8def3_23586&search_date=03122026&expected_price_uuid=01a23987-d76a-8030-e4fe-56a49538b56e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yJSy11REnMvZQ3-UXfVyoA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9368&marker=775639"
+   "url": "https://www.aviasales.com/search/KHH1012NRT15121?t=GK17969112001796927400000210KHHNRT17973267001797339600000275NRTKHH_9b906bd9cd401a59d148ecf4c7f8def3_23586&search_date=03122026&expected_price_uuid=01a23987-d76a-8030-e4fe-56a49538b56e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yJSy11REnMvZQ3-UXfVyoA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9367&marker=775639"
   }
  ]
 }

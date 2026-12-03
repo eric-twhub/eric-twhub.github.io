@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-tokyo",
- "generated": "2026-12-03 15:40",
+ "generated": "2026-12-03 16:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -26,8 +26,8 @@
  "reasons": [
   "12 月出發的票，每天最便宜的平均要 NT$10,919（6 天有紀錄），這張低 13%"
  ],
- "med": 15576,
- "n_rt": 34,
+ "med": 15489,
+ "n_rt": 37,
  "others": [
   {
    "o": "TPE",
@@ -53,6 +53,24 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
+   "price": 9239,
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "dept": "18:20",
+   "rett": "16:25",
+   "rt": true,
+   "tr": 2,
+   "dur": 2675,
+   "dur_to": 230,
+   "gate": "eSky",
+   "url": "https://www.aviasales.com/search/TPE1401NRT20011?t=MM17999508001800046800001540TPEOKANRT18004623001800526800001135NRTOKATPE_3824697553cfc776dd9ad52c49b5cbd1_23332&search_date=03122026&expected_price_uuid=01a23ae7-3e14-8040-a9de-b99a8173e37d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=99nzO8vIhNPTZxQoTdcNnQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9239&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "TYO",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
    "price": 9492,
    "dep": "2026-12-14",
    "ret": "2026-12-21",
@@ -64,24 +82,6 @@
    "dur_to": 225,
    "gate": "eSky",
    "url": "https://www.aviasales.com/search/TPE1412NRT21121?t=MM17972724001797328500000875TPEOKANRT17978703001797929700001050NRTOKATPE_83e4a074823c9b22255df18b83b1c074_23848&search_date=02122026&expected_price_uuid=01a2356e-35f3-8040-2e06-50243f70c7c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aQ7fbN_UEw6iIJnss4H4EQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9492&marker=775639"
-  },
-  {
-   "o": "TPE",
-   "d": "TYO",
-   "air": "FD",
-   "airname": "泰國亞洲航空",
-   "cls": "lcc",
-   "price": 9790,
-   "dep": "2026-12-05",
-   "ret": "2026-12-13",
-   "dept": "13:30",
-   "rett": "22:25",
-   "rt": true,
-   "tr": 1,
-   "dur": 720,
-   "dur_to": 225,
-   "gate": "Vayama",
-   "url": "https://www.aviasales.com/search/TPE0512NRT13121?t=GK17964774001796509500000475TPEOKANRT17972007001797211800000245NRTTPE_df26ca040e438bd817db19757357659f_24625&search_date=03122026&expected_price_uuid=01a2396e-ed83-8030-ec85-93cf94999828&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vYA1wfjCh2rrlOYran8iYQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9790&marker=775639"
   }
  ]
 }
