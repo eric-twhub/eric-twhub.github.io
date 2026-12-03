@@ -155,8 +155,8 @@
     {"name": "什麼行為違法", "text": "未經主辦同意、以營業方式用高於售價轉賣；為了轉賣而買進也禁止。文化庁的問答寫，只轉賣一次，如果看得出有反覆轉賣的意思，也可能被認定是營業。違反可處 1 年以下拘禁刑或 100 萬日圓以下罰金，或兩者併科。", "src": "https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/pdf/ticket-resale-qa-customer.pdf", "src2": "https://laws.e-gov.go.jp/law/430AC1000000103"},
     {"name": "買到轉賣票的風險", "text": "文化庁的問答寫，在轉賣網站買票可能被拒絕入場、中途請出場，或被要求賠償。去不了的話，用主辦方提供的官方轉售。", "src": "https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/pdf/ticket-resale-qa-customer.pdf"}
   ],
-  "kkday": [
-    {"id": 187357, "name": "甲子園歷史館入館券", "area": "兵庫西宮", "note": "就在甲子園球場旁；2026 年這個商品另有阪神主場比賽門票加歷史館的套票方案，季後已售罄"},
-    {"id": 770575, "name": "王貞治棒球博物館 89 Park 門票", "area": "福岡", "note": "在福岡巨蛋旁，只含 89 Park 體驗區，不含王貞治歷史區"}
+  "_kkday_說明": "只放不在 KKday 1% 清單的商品（建置會檢查）。王貞治棒球博物館 89 Park 770575 在 2026-12-03 聯盟網清單擴充時掉進 1% 清單，拿掉了；清單哪天移除它再放回來。",
+ "kkday": [
+    {"id": 187357, "name": "甲子園歷史館入館券", "area": "兵庫西宮", "note": "就在甲子園球場旁；2026 年這個商品另有阪神主場比賽門票加歷史館的套票方案，季後已售罄"}
   ]
 }

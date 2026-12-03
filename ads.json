@@ -2,7 +2,7 @@
  "_說明": "廣告版位要放的實際商品。泛稱「日本上網卡與 eSIM」讀者不知道會看到什麼，點擊率低；列出實際商品名與評價就明確得多。",
  "_為什麼不標價格": "Klook 搜尋頁的價格是最低規格的起價，而且變動很快：2026-10-15 同一支商品前後兩次查分別是 NT$11 與 NT$14。寫進靜態頁隔天就錯，所以只放變動慢的欄位（商品名、評分、累計人數），價格讓讀者到平台上看。",
  "_怎麼更新": "Klook 搜尋頁是前端算繪，curl 抓不到，要用瀏覽器開 https://www.klook.com/zh-TW/search/?query=<關鍵字> 等 5 秒，再從 a.card-item 取 .card-title／.review-star／.review-booked。下架的商品連結會失效，每季回查一次。",
- "checked": "2026-10-15",
+ "checked": "2026-12-03",
  "groups": {
   "esim": {
    "title": "日本上網卡與 eSIM",
@@ -13,7 +13,7 @@
     {
      "id": "109393",
      "name": "日本 eSIM 原生網路｜吃到飽，不穩就退",
-     "note": "Softbank 5G／DOCOMO 4G LTE",
+     "note": "Softbank 5G／IIJ（docomo 網路）4G LTE",
      "star": "4.6",
      "booked": "2M+",
      "url": "https://www.klook.com/zh-TW/activity/109393-japan-esim-high-speed-internet-qr-code-voucher/"
@@ -86,17 +86,15 @@
   },
   "transfer": {
    "title": "日本機場接送",
-   "sub": "深夜抵達也有車，先訂好不用現場排",
+   "sub": "深夜抵達也有車；輸入航班時間、下車地點和人數，就列出可選車型與價格",
    "brand": "KKday",
-   "search": "https://www.kkday.com/zh-tw/product/productlist?keyword=%E6%97%A5%E6%9C%AC%20%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81",
+   "go": "接送的車型與價格",
+   "search": "https://www.kkday.com/zh-tw/trans/airport_transfer",
    "items": [
     {
-     "id": "129909",
-     "name": "關西機場至大阪、京都、奈良、神戶",
-     "note": "可選接機或送機",
-     "star": "4.9",
-     "booked": "20K+",
-     "url": "https://www.kkday.com/zh-tw/product/129909",
+     "id": "kix",
+     "name": "關西機場接送（大阪、京都、神戶）",
+     "url": "https://www.kkday.com/zh-tw/trans/airport_transfer/airport/kix-kansai-international-airport",
      "cities": [
       "osaka",
       "kobe",
@@ -105,40 +103,41 @@
      ]
     },
     {
-     "id": "151505",
-     "name": "東京成田・羽田・迪士尼・市區接送",
-     "note": "可選中文或日文司機",
-     "star": "4.8",
-     "booked": "10K+",
-     "url": "https://www.kkday.com/zh-tw/product/151505",
+     "id": "nrt",
+     "name": "成田機場接送（東京市區及近郊）",
+     "url": "https://www.kkday.com/zh-tw/trans/airport_transfer/airport/nrt-narita-international-airport",
      "cities": [
       "tokyo"
      ]
     },
     {
-     "id": "138060",
-     "name": "沖繩那霸機場至沖繩全島",
-     "note": "含 JUNGLIA 接送",
-     "star": "4.9",
-     "booked": "2K+",
-     "url": "https://www.kkday.com/zh-tw/product/138060",
+     "id": "oka",
+     "name": "那霸機場接送（那霸、恩納、北谷及沖繩各地）",
+     "url": "https://www.kkday.com/zh-tw/trans/airport_transfer/airport/oka-naha-airport",
      "cities": [
       "okinawa"
      ]
     },
     {
-     "id": "268770",
-     "name": "關西機場・大阪伊丹機場接送",
-     "note": "KIX／ITM 往返大阪",
-     "star": "4.8",
-     "booked": "5K+",
-     "url": "https://www.kkday.com/zh-tw/product/268770",
+     "id": "cts",
+     "name": "新千歲機場接送（札幌市區及北海道主要觀光地）",
+     "url": "https://www.kkday.com/zh-tw/trans/airport_transfer/airport/cts-new-chitose-airport",
      "cities": [
-      "osaka"
+      "sapporo",
+      "otaru"
+     ]
+    },
+    {
+     "id": "ngo",
+     "name": "中部機場接送（名古屋市區及中部地區）",
+     "url": "https://www.kkday.com/zh-tw/trans/airport_transfer/airport/ngo-chubu-centrair-international-airport",
+     "cities": [
+      "nagoya"
      ]
     }
    ],
-   "_cities": "cities：這個商品服務哪些城市（網址裡的城市代稱）。網址帶城市的頁面只放該城市的商品，一個都沒有就不放接送版位；不分城市的頁面全部列出。2026-12-03 健檢：熊本、松山等城市頁原本出現關西、成田、那霸的接送。"
+   "_cities": "cities：這個商品服務哪些城市（網址裡的城市代稱）。網址帶城市的頁面只放該城市的商品，一個都沒有就不放接送版位；不分城市的頁面全部列出。2026-12-03 健檢：熊本、松山等城市頁原本出現關西、成田、那霸的接送。",
+   "_2026-12-03": "原本的四支商品（129909、151505、138060、268770）網址都被 KKday 轉到新的機場接送頁 /trans/airport_transfer/airport/<機場>，那是依機場、下車地點、人數比價的表單，不是單一商品，所以拿掉評分與人數，改連各機場頁。KKday 只有成田、關西、中部、新千歲、那霸五個機場有頁（羽田猜的網址會退回總覽）。這種頁面算不算聯盟分潤沒有在後台查證；舊商品連結本來就會轉過去，狀況和之前一樣。"
   },
   "activity2": {
    "title": "日本行程與門票",
@@ -175,7 +174,6 @@
      "name": "天橋立一日遊",
      "note": "京都伊根舟屋與遊船",
      "star": "4.8",
-     "booked": "10K+",
      "url": "https://www.kkday.com/zh-tw/product/25439"
     }
    ]
@@ -250,7 +248,7 @@
      "id": "598904",
      "name": "六本木 Super Spark Tokyo VIP 沉浸式娛樂秀門票",
      "note": "含兩杯飲料",
-     "star": "5.0",
+     "star": "4.6",
      "url": "https://www.kkday.com/zh-tw/product/598904"
     }
    ],
@@ -267,7 +265,7 @@
      "name": "Churasun 6 沖繩（ちゅらさん6）表演觀賞門票預約",
      "note": "那霸・表演",
      "star": "4.9",
-     "booked": "6K+",
+     "booked": "7K+",
      "url": "https://www.kkday.com/zh-tw/product/181495"
     }
    ],
@@ -285,7 +283,6 @@
      "name": "日本富士山經典景點一日遊",
      "note": "新倉山淺間公園・河口湖・忍野八海，東京每日出發",
      "star": "4.6",
-     "booked": "3K+",
      "url": "https://www.kkday.com/zh-tw/product/35701"
     },
     {
@@ -293,7 +290,6 @@
      "name": "富士山河口湖全景纜車一日遊",
      "note": "天上山公園含纜車・大石公園",
      "star": "5.0",
-     "booked": "200+",
      "url": "https://www.kkday.com/zh-tw/product/570685"
     },
     {
@@ -372,7 +368,6 @@
      "name": "北海道札幌國際滑雪場一日遊｜札幌出發",
      "note": "可選滑雪裝備租借與教練",
      "star": "4.5",
-     "booked": "200+",
      "url": "https://www.kkday.com/zh-tw/product/152445"
     },
     {
@@ -396,7 +391,6 @@
      "name": "日本琵琶湖山谷滑雪一日遊｜大阪／京都出發",
      "note": "琵琶湖バレイ不在本頁的 33 個雪場裡",
      "star": "4.5",
-     "booked": "5K+",
      "url": "https://www.kkday.com/zh-tw/product/4035"
     }
    ],
@@ -428,14 +422,13 @@
      "name": "京都嵐山半日遊｜小火車・保津川遊船・京馬車",
      "note": "一人成團方案",
      "star": "4.7",
-     "booked": "6K+",
      "url": "https://www.kkday.com/zh-tw/product/12189"
     },
     {
      "id": "573958",
      "name": "東京 京王線一日券",
      "note": "本頁的高尾山走這條線。訂購數少，評價僅 1 則",
-     "star": "3.0",
+     "star": "4.0",
      "booked": "75+",
      "url": "https://www.kkday.com/zh-tw/product/573958"
     }
@@ -533,6 +526,6 @@
   }
  },
  "_頁面專屬商品": "pages 覆寫 groups：某些頁面講的就是某一支商品，放通用清單等於答非所問。63 ANGEL 沒有列在這裡，那一頁本來就有票券比較區塊（兩家對照、附價格比較），廣告版位再放一次是重複。富士山頁放的不是單一商品而是主題商品組（一日遊、河口湖巴士、樂園門票），因為那頁講的是搭飛機看富士山，讀者的下一步是到當地。pages 底下可以放自己的 checked，日期跟著那一組走，不要套全域日期。另一種用法是 use：指向既有的 groups，只覆寫標題與圖示，商品清單仍維護一份。japan-payment 用這種方式把上網卡提到上版位，因為那頁講掃碼付款，而掃碼要有網路，輪替預設配到的機場接送跟主題搭不上。2026-10-26 拿掉上版位後，專屬商品原本指定的 top 版位不存在了，兩週沒有出現在任何一頁；2026-11-09 改放中版位，頁面沒有中版位的改放頁尾那個。札幌、北海道與飛札幌的兩條航線頁放旭山動物園一日遊（594340，四頁共用 groups 裡的 hokkaido-tour），因為 KKday 上有台灣限定的買一送一方案（一份訂單為一組、一組可兩人同行，方案描述寫「限時」但沒有寫到哪天）。go 是單一商品時按鈕上的說法，沒寫就是「這張票」。",
- "_kkday_1pct驗證": "598904、181495 都已對 kkday-1pct.json 驗過不在 1% 特殊商品清單上（清單查證 2026-09-24）。富士山頁的 35701、570685、901924、20133 於 2026-10-16 驗過，同樣不在清單上，都是 3.5%。交通卡頁的 7913、18940、19691、575327 於 2026-10-17 驗過，同樣不在清單上。北海道一日遊 594340 於 2026-11-09 驗過，不在清單上。",
+ "_kkday_1pct驗證": "598904、181495 都已對 kkday-1pct.json 驗過不在 1% 特殊商品清單上（清單查證 2026-09-24）。富士山頁的 35701、570685、901924、20133 於 2026-10-16 驗過，同樣不在清單上，都是 3.5%。交通卡頁的 7913、18940、19691、575327 於 2026-10-17 驗過，同樣不在清單上。北海道一日遊 594340 於 2026-11-09 驗過，不在清單上。 2026-12-03 季度回查：聯盟網清單擴充到 44,847 筆，版位裡的 KKday 商品只有本來就知道的 5989（東京地鐵券，銀杏頁）在清單上，其餘都不在。",
  "_買一送一回查": "594340 的「台灣限定買一送一」是限時方案，商品頁沒有寫結束日期，副標寫了買一送一，方案一下架那句就是錯的。回查方法：瀏覽器開商品頁，選方案區要看得到「台灣限定買一送一」，點下去數量單位是「組數」、方案描述寫一組可供 2 人同行。不在了就把副標改掉或整組拿掉。2026-11-23 回查：買一送一方案已下架（只剩「聖誕跨年主題爆品」按每人計價），副標已改成不提買一送一。社群上流傳的折扣碼是別人的分潤碼，不要放。"
 }

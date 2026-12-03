@@ -5,7 +5,7 @@
 # 英文頁不放「台灣球員在哪一隊」那一段與那一題 FAQ（讀者不是台灣人）；購票入口裡提到台灣售票網的部分也拿掉。
 if os.path.exists('npb.json'):
     _ENB = json.load(open('npb.json', encoding='utf-8'))
-    _ENB_OF = 'a9869f14'
+    _ENB_OF = 'fa7dce6f'  # 12/3 只拿掉 1% 清單的 89 Park（英文版本來就會跳過 1% 商品）
     _enb_src = {k: v for k, v in _ENB.items() if k != 'checked'}
     _enb_src['teams'] = [{k: v for k, v in t.items() if k not in ('tw', 'tw_src')} for t in _ENB['teams']]
     _enb_h = hashlib.sha1(json.dumps(_enb_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
