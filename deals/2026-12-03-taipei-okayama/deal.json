@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-okayama",
- "generated": "2026-12-03 09:34",
+ "generated": "2026-12-03 09:51",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -59,7 +59,7 @@
    "dep": "2026-12-27",
    "ret": "2026-12-31",
    "dept": "11:10",
-   "rett": "15:25",
+   "rett": "17:55",
    "rt": true,
    "tr": 0,
    "dur": 330,

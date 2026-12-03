@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-kaohsiung-tokyo",
- "generated": "2026-12-03 09:34",
+ "generated": "2026-12-03 09:51",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$11,213（28 天有紀錄），這張低 13%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,206（28 天有紀錄），這張低 13%"
  ],
  "med": 14603,
- "n_rt": 223,
+ "n_rt": 221,
  "others": [
   {
    "o": "KHH",
@@ -53,6 +53,24 @@
    "air": "GK",
    "airname": "捷星日本",
    "cls": "lcc",
+   "price": 9367,
+   "dep": "2026-12-10",
+   "ret": "2026-12-15",
+   "dept": "14:00",
+   "rett": "09:25",
+   "rt": true,
+   "tr": 0,
+   "dur": 485,
+   "dur_to": 210,
+   "gate": "City.Travel",
+   "url": "https://www.aviasales.com/search/KHH1012NRT15121?t=GK17969112001796927400000210KHHNRT17973267001797339600000275NRTKHH_9b906bd9cd401a59d148ecf4c7f8def3_23586&search_date=03122026&expected_price_uuid=01a23987-d76a-8030-e4fe-56a49538b56e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yJSy11REnMvZQ3-UXfVyoA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9367&marker=775639"
+  },
+  {
+   "o": "KHH",
+   "d": "TYO",
+   "air": "GK",
+   "airname": "捷星日本",
+   "cls": "lcc",
    "price": 9540,
    "dep": "2026-12-25",
    "ret": "2027-01-01",
@@ -64,24 +82,6 @@
    "dur_to": 210,
    "gate": "City.Travel",
    "url": "https://www.aviasales.com/search/KHH2512NRT01011?t=GK17982114001798227600000210KHHNRT17987955001798808400000275NRTKHH_8881a3eb0b488e6795440cd0d164717a_23968&search_date=02122026&expected_price_uuid=01a23530-9e7e-8030-e572-9e39fd366b90&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gkwRPE7nY1rNXyb99wc9EQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9540&marker=775639"
-  },
-  {
-   "o": "KHH",
-   "d": "TYO",
-   "air": "GK",
-   "airname": "捷星日本",
-   "cls": "lcc",
-   "price": 9553,
-   "dep": "2026-12-10",
-   "ret": "2026-12-13",
-   "dept": "14:00",
-   "rett": "09:25",
-   "rt": true,
-   "tr": 0,
-   "dur": 485,
-   "dur_to": 210,
-   "gate": "City.Travel",
-   "url": "https://www.aviasales.com/search/KHH1012NRT13121?t=GK17969112001796927400000210KHHNRT17971539001797166800000275NRTKHH_7b884818d72703c3575d532c5e0cd01b_24033&search_date=03122026&expected_price_uuid=01a23956-d0cc-8030-e8bc-d34d4104bbd4&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=npBKYxXNlG6unsrV4Ef-eg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9553&marker=775639"
   }
  ]
 }
