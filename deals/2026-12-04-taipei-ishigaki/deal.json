@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-ishigaki",
- "generated": "2026-12-04 01:40",
+ "generated": "2026-12-04 03:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 17672,
+ "med": 17680,
  "n_rt": 8,
  "others": [
   {
@@ -74,7 +74,7 @@
    "air": "NU",
    "airname": "日本越洋航空",
    "cls": "fsc",
-   "price": 13714,
+   "price": 13720,
    "dep": "2026-12-10",
    "ret": "2026-12-13",
    "dept": "19:40",
@@ -84,7 +84,7 @@
    "dur": 1895,
    "dur_to": 155,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE1012ISG13121?t=NU17969316001796977200000700TPEOKAISG17971716001797239700001195ISGOKATPE_382cad509a4459d517ab2d86630bb769_34500&search_date=03122026&expected_price_uuid=01a23c4b-3c3b-8040-aca6-2233cfa6c740&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=NbCuGxd951ze9iyLhgKTxA&expected_price_source=share&expected_price_currency=twd&expected_price=13714&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1012ISG13121?t=NU17969316001796977200000700TPEOKAISG17971716001797239700001195ISGOKATPE_382cad509a4459d517ab2d86630bb769_34500&search_date=03122026&expected_price_uuid=01a23c4b-3c3b-8040-aca6-2233cfa6c740&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=NbCuGxd951ze9iyLhgKTxA&expected_price_source=share&expected_price_currency=twd&expected_price=13720&marker=775639"
   }
  ]
 }

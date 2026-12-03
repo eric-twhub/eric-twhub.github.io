@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-tokyo",
- "generated": "2026-12-04 01:40",
+ "generated": "2026-12-04 03:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -53,7 +53,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 9231,
+   "price": 9235,
    "dep": "2027-01-14",
    "ret": "2027-01-20",
    "dept": "18:20",
@@ -63,7 +63,7 @@
    "dur": 2675,
    "dur_to": 230,
    "gate": "eSky",
-   "url": "https://www.aviasales.com/search/TPE1401NRT20011?t=MM17999508001800046800001540TPEOKANRT18004623001800526800001135NRTOKATPE_3824697553cfc776dd9ad52c49b5cbd1_23332&search_date=03122026&expected_price_uuid=01a23ae7-3e14-8040-a9de-b99a8173e37d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=99nzO8vIhNPTZxQoTdcNnQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9231&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1401NRT20011?t=MM17999508001800046800001540TPEOKANRT18004623001800526800001135NRTOKATPE_3824697553cfc776dd9ad52c49b5cbd1_23332&search_date=03122026&expected_price_uuid=01a23ae7-3e14-8040-a9de-b99a8173e37d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=99nzO8vIhNPTZxQoTdcNnQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9235&marker=775639"
   },
   {
    "o": "TPE",
