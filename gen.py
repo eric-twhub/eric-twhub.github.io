@@ -1138,11 +1138,15 @@ def search_form(title, note, def_o='TPE', def_d='TYO'):
 </form>
 <p class="disc">將前往 Trip.com 繁體中文頁面查詢即時票價（TWD 計價）。本站可能獲得分潤，不影響你的價格。</p>'''
 
+# trip_sub1 前面加頁面名稱（和 _trip_sub1_page 同規則：osaka.kix）。2026-12-04：12/2 兩筆
+# 機票成交的 trip_sub1 只有 kix，因為這個表單用 JS 組網址，_trip_sub1_page 只改得到 href，分不出頁面。
 SF_JS = ('<script>function sfGo(f){var o=f.o.value.toLowerCase(),d=f.d.value.toLowerCase(),'
          'a=f.dep.value,b=f.ret.value,t=b?"rt":"ow",'
+         'k=location.pathname.replace(/(^|\\/)index\\.html$/,"").replace(/\\.html$/,"")'
+         '.replace(/^\\/+|\\/+$/g,"").replace(/\\//g,"-")||"home",'
          'u="https://tw.trip.com/flights/showfarefirst?dcity="+o+"&acity="+d+"&ddate="+a'
          '+(b?"&rdate="+b:"")+"&triptype="+t+"&class=y&quantity=1&locale=zh-TW&curr=TWD"'
-         '+"' + AFF_Q + '&trip_sub1="+d;'
+         '+"' + AFF_Q + '&trip_sub1="+encodeURIComponent((k+"."+d).slice(0,100));'
          'window.open(u,"_blank","noopener");return false;}</script>')
 
 # details 原生不會互斥、也不會因為點別處而收起來；沒有這段，
