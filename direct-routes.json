@@ -1,0 +1,696 @@
+{
+ "checked": "2026-12-03",
+ "_說明": "台灣直飛日本各城市的航線。以日本機場官網國際線時刻表、縣市政府公告、台灣端機場官方資料（高雄機場出境 JSON、臺中機場時刻表）為準，航空公司官網只當輔助。routes 的 kind 為 charter 是包機（每週固定班次、可在航空公司官網個人訂票，例如神戶機場國際線全是國際チャーター便），頁面標「包機」。status：direct 有直飛；none 至少兩個獨立官方來源都沒有台灣航線；unknown 不下結論。upcoming 過了 start 自動算進 routes。東京、大阪、沖繩、福岡、名古屋、札幌六城沒收（直飛班次多、頁面不靠這份表）。桃園機場航班 API 有 Cloudflare 驗證，沒用。冬季班表約到 2027-03-27，3 月下旬整份重查夏季班表。",
+ "cities": {
+  "sendai": {
+   "airport": "SDJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR117（仙台發）",
+     "days": "每日",
+     "period": "2026年12月（月間）",
+     "src": "https://www.sendai-airport.co.jp/flight/intl-monthly.html",
+     "src_name": "仙台空港 国際線 今月のフライト情報"
+    },
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX863（仙台發）",
+     "days": "每日",
+     "period": "2026年12月（月間）",
+     "src": "https://www.sendai-airport.co.jp/flight/intl-monthly.html",
+     "src_name": "仙台空港 国際線 今月のフライト情報"
+    },
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT254／IT255",
+     "days": "週二、週四、週日（仙台發 IT255）",
+     "period": "2026年12月（月間）",
+     "src": "https://www.sendai-airport.co.jp/flight/intl-monthly.html",
+     "src_name": "仙台空港 国際線 今月のフライト情報"
+    },
+    {
+     "o": "KHH",
+     "airline": "台灣虎航",
+     "flights": "IT772／IT773",
+     "days": "週一、週三、週六（仙台發 IT773）",
+     "period": "2026年12月（月間）",
+     "src": "https://www.sendai-airport.co.jp/flight/intl-monthly.html",
+     "src_name": "仙台空港 国際線 今月のフライト情報"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "仙台空港月間頁為 JS 算繪，用內建瀏覽器讀出發分頁（OAG 資料）；回程班號 BR、JX 未在出發頁出現。高雄官方出境資料 12/2（三）、12/5（六）有 IT772→SDJ，與運航日一致。"
+  },
+  "hakodate": {
+   "airport": "HKD",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT236／IT237",
+     "days": "週一至週五、週日；週六另一時刻（等於每日）",
+     "period": "2026-10-25～2026-11-30、2026-12-01～2026-12-31",
+     "src": "https://www.hokkaido-airports.com/ja/hakodate/airport/time/inter/",
+     "src_name": "函館空港（北海道エアポート）フライトスケジュール（国際線）"
+    },
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX860／JX861",
+     "days": "每日",
+     "period": "2026-10-25～2026-12-31",
+     "src": "https://www.hokkaido-airports.com/ja/hakodate/airport/time/inter/",
+     "src_name": "函館空港（北海道エアポート）フライトスケジュール（国際線）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "hakodate-airport.jp 網域查無 DNS，官網在北海道エアポート站內。國際線另有濟州航空首爾線。"
+  },
+  "kobe": {
+   "airport": "UKB",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR133／BR134",
+     "days": "週一、週三、週五",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便2026年冬期スケジュール",
+     "kind": "charter"
+    },
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR175／BR176",
+     "days": "每日",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便2026年冬期スケジュール",
+     "kind": "charter"
+    },
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX834／JX835",
+     "days": "週二、週四、週六、週日",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便2026年冬期スケジュール",
+     "kind": "charter"
+    },
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX1834／JX1835",
+     "days": "2026-10-25～12-31 週一、三、四、五、日；2027-01-01～03-26 週一、三、五（時刻不同）",
+     "period": "2026-10-25～2027-03-26",
+     "src": "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便2026年冬期スケジュール",
+     "kind": "charter"
+    },
+    {
+     "o": "RMQ",
+     "airline": "星宇航空",
+     "flights": "JX306／JX307",
+     "days": "每日",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便2026年冬期スケジュール",
+     "kind": "charter"
+    }
+   ],
+   "upcoming": [
+    {
+     "o": "KHH",
+     "airline": "星宇航空",
+     "start": "2027-01-01",
+     "flights": "JX360／JX361",
+     "days": "每日",
+     "src": "https://www.city.kobe.lg.jp/a11380/843220492998.html",
+     "src_name": "神戸市 記者発表 神戸空港 国際チャーター便「神戸-台湾・高雄線」の新規就航決定（2026-08-21）",
+     "kind": "charter"
+    }
+   ],
+   "none_srcs": [],
+   "note": "神戶機場國際線全部是「国際チャーター便」（神戶市公告原文），以政府許可為前提，但每日運航、可個人訂票。依規則不算定期直飛，status 用 charter 標示，請主線決定頁面怎麼呈現。神戶機場官網（kobe-airport.jp 查無 DNS、kairport.co.jp 回 403）沒讀到。台中機場官方航班表 12/3 有 JX306→神戶，與市公告一致。高雄線 KHH 起飛時刻 JX360 高雄 08:25 發。"
+  },
+  "kanazawa": {
+   "airport": "KMQ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR157／BR158（NH5819／NH5820 共掛）",
+     "days": "每日",
+     "period": "2026年12月時刻表（每月1日時點）",
+     "src": "https://www.komatsuairport.jp/flight/taipei.html",
+     "src_name": "小松空港 [国際線] 小松⇔台北"
+    },
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT252／IT253",
+     "days": "週四、週日",
+     "period": "2026年12月時刻表（每月1日時點）",
+     "src": "https://www.komatsuairport.jp/flight/taipei.html",
+     "src_name": "小松空港 [国際線] 小松⇔台北"
+    },
+    {
+     "o": "KHH",
+     "airline": "台灣虎航",
+     "flights": "IT294／IT295",
+     "days": "週四、週日",
+     "period": "2026年12月時刻表（每月1日時點）",
+     "src": "https://www.komatsuairport.jp/flight/kaohsiung.html",
+     "src_name": "小松空港 [国際線] 小松⇔高雄"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "小松頁航空公司以 logo（alt=EVA／TTW）標示。高雄官方出境資料 12/3（四）有 IT294→KMQ。"
+  },
+  "toyama": {
+   "airport": "TOY",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "中華航空",
+     "flights": "CI170／CI171（週一）、CI370／CI371（週四）",
+     "days": "週一、週四",
+     "period": "2026-10-25 起",
+     "src": "https://www.toyama-airport.jp/flight/taipei",
+     "src_name": "富山空港 台北便（台湾桃園国際空港）時刻表"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "首頁寫「台北定期便運航再開」。另有中華航空包機 CI2170／CI2171（富山空港 チャーター便 R8 年度頁，2027 年 1～2 月多個日期），不算定期。首頁本日航班 12/3（四）有 CI371。"
+  },
+  "niigata": {
+   "airport": "KIJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT228／IT229",
+     "days": "週一、週五",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.niigata-airport.gr.jp/flight/timetable/?aid=14",
+     "src_name": "新潟空港 台北（桃園）時刻表"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "航空公司以 logo（alt=TTW、連到 tigerairtw.com）標示，班號欄只寫 228／229，經路檢索連結寫 IT229。"
+  },
+  "shizuoka": {
+   "airport": "FSZ",
+   "status": "none",
+   "routes": [],
+   "upcoming": [],
+   "none_srcs": [
+    {
+     "src": "https://www.mtfuji-shizuokaairport.jp/airport/inter-timetable/",
+     "src_name": "富士山静岡空港 国際線 フライトスケジュール",
+     "what": "國際線只列首爾、上海（停航）、青島（停航）、釜山、河內"
+    },
+    {
+     "src": "https://www.mtfuji-shizuokaairport.jp/media/w2026web.pdf",
+     "src_name": "富士山静岡空港 2026年冬ダイヤ総合時刻表 PDF（2026/10/25～2027/3/27）",
+     "what": "就航路線圖與國際線時刻表只有首爾、釜山、河內、上海（停航）、青島（停航），沒有台灣"
+    },
+    {
+     "src": "https://www.mtfuji-shizuokaairport.jp/airport/airlines/",
+     "src_name": "富士山静岡空港 航空会社一覧",
+     "what": "沒有任何台灣航空公司"
+    }
+   ],
+   "note": "PDF 是圖片檔，用 PDFKit 轉圖後目視讀取。チャーター便頁目前沒有列出任何包機。"
+  },
+  "hiroshima": {
+   "airport": "HIJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "中華航空",
+     "flights": "CI112／CI113（JL、KL 共掛）",
+     "days": "週二至週日（週一不飛；週六時刻不同）",
+     "period": "2026-10-25～2027-01-31",
+     "src": "https://www.hij.airport.jp/flight/kokusai/taipei.html",
+     "src_name": "広島空港 国際定期便時刻表（台北）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "國際線時刻表總覽 https://www.hij.airport.jp/flight/diagram/ 也列台北。2027-02-01 以後的時刻表尚未公布。"
+  },
+  "okayama": {
+   "airport": "OKJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT214／IT215（每日）、IT714／IT715（週四、週日）",
+     "days": "每日＋週四、週日加班",
+     "period": "2026-10-25～2027-01-31",
+     "src": "https://www.okayama-airport.org/timetable/taipei",
+     "src_name": "岡山桃太郎空港 時刻表 台北（桃園）"
+    },
+    {
+     "o": "KHH",
+     "airline": "台灣虎航",
+     "flights": "IT262／IT263",
+     "days": "週一、週三、週五",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.okayama-airport.org/timetable/kaohsiung",
+     "src_name": "岡山桃太郎空港 時刻表 高雄【連続チャーター便】",
+     "kind": "charter"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "IT715 在 1/7、1/14、1/21 不飛。高雄線機場官網明寫「連続チャーター便」，依規則不算定期直飛，但高雄官方出境資料 12/2、12/4 有 IT262 實際起飛，可個人訂票（虎航時刻表有列到 2027 夏季）。"
+  },
+  "yonago": {
+   "airport": "YGJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT724／IT725",
+     "days": "週一、週五",
+     "period": "2026-10-25～2027-03-27",
+     "src": "https://www.yonago-air.com/flight/taiwan/",
+     "src_name": "米子鬼太郎空港 台湾線時刻表"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "頁面寫米子－台北 2025-05-29 起運航。チャーター便頁目前沒有台灣包機。"
+  },
+  "takamatsu": {
+   "airport": "TAK",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "中華航空",
+     "flights": "CI178／CI179（週一二三四六日）、CI278／CI279（週五）",
+     "days": "每日（週五班號與時刻不同）",
+     "period": "2026年12月（12/1～12/31）",
+     "src": "https://www.takamatsu-airport.com/timetable/int.php",
+     "src_name": "高松空港 国際線時刻表"
+    },
+    {
+     "o": "RMQ",
+     "airline": "星宇航空",
+     "flights": "JX300／JX301",
+     "days": "週一、週三、週四、週五、週日",
+     "period": "2026年12月（12/1～12/31）",
+     "src": "https://www.takamatsu-airport.com/timetable/int.php",
+     "src_name": "高松空港 国際線時刻表"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "台中機場官方航班表 12/3 有 JX300→高松。高雄官方出境資料 12/3、12/5 有 CI7760 KHH→TAK（06:55 發），但高松空港 12 月國際線時刻表沒有高雄線；班號是 CI 四位數 7xxx，推測是包機，未查到官方說明，需複核。"
+  },
+  "matsuyama": {
+   "airport": "MYJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR109／BR110",
+     "days": "週三、週四、週日",
+     "period": "",
+     "src": "https://www.matsuyama-air-int.jp/timetable/",
+     "src_name": "松山空港国際線（愛媛県・空港公式国際線サイト）運航ダイヤ"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "愛媛松山機場（不是台北松山）。國際線首頁寫「台北線（週３便）」；松山空港ビル首頁本日到著 12/3（四）有台北來的 110 班。時刻表頁沒寫期間。"
+  },
+  "kochi": {
+   "airport": "KCZ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT250／IT251",
+     "days": "週三、週六",
+     "period": "2026-10-28～2027-03-27",
+     "src": "https://www.pref.kochi.lg.jp/press1/2026061600063/",
+     "src_name": "高知県 行事等のお知らせ 高知-台湾 定期チャーター便冬ダイヤの運航決定",
+     "kind": "charter"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "高知龍馬空港官網 kochiap.co.jp 連線逾時、內建瀏覽器也打不開，沒讀到機場時刻表。縣府公告寫「定期チャーター便」，一般售票 52 席、在虎航官網可訂。虎航時刻表列出 2027/03/28～10/30 的 IT250／IT251；媒體（訪日ラボ）稱縣府 10/1 發表 2027 夏季起改定期便，但縣府該則公告沒找到，未確認。 2027 夏季（3/28 起）只在虎航官網時刻表看到 IT250／251，縣府定期便化公告沒找到，未列 upcoming。"
+  },
+  "akita": {
+   "airport": "AXT",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT256／IT257",
+     "days": "週四、週日",
+     "period": "2026-10-25～2027-03-25",
+     "src": "https://www.pref.akita.lg.jp/uploads/public/archive_0000078222_00/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/080610_%E5%8F%B0%E6%B9%BE%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BF%E3%83%BC%E4%BE%BF%E9%81%8B%E8%88%AA%E7%B6%99%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+     "src_name": "秋田県 Press Release 台湾チャーター便の運航継続について（令和8年6月10日）",
+     "kind": "charter"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "秋田空港 出發／到著便案內（https://www.akita-airport.com/pages/flight-departure、/pages/flight-arrival，JS 算繪）列 IT257、IT256，寫「台湾便は木曜日・日曜日のみの運航です」，沒標包機；但秋田縣公告明寫チャーター便，可在虎航官網個人訂票。虎航時刻表另列 2027/03/28～10/30，是否續包機未見官方公告。"
+  },
+  "kitakyushu": {
+   "airport": "KKJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "星悅航空（StarFlyer）",
+     "flights": "7G800／7G801",
+     "days": "台北發 7G800：一、四、六（2027/1/22～2/10 每天）；北九州發 7G801：日、三、五（2027/1/21～2/9 每天）",
+     "period": "2026/10/25～2027/3/27",
+     "src": "https://www.kitakyu-air.jp/rev-boarding/timetable.php",
+     "src_name": "北九州空港 航空機時刻表（国際線時刻表）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "日本籍的星悅航空（スターフライヤー）飛，深夜出發、清晨抵達（北九州 23:50 發、台北 03:00 發）。北九州機場國際線時刻表只列這條台灣航線，沒有高雄、台中出發。"
+  },
+  "saga": {
+   "airport": "HSG",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT246／IT247",
+     "days": "二、四、日",
+     "period": "2026/10/25～2027/3/25",
+     "src": "https://www.pref.saga.lg.jp/airport/kiji00362079/index.html",
+     "src_name": "九州佐賀国際空港 時刻表・運航状況 台北（桃園）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "佐賀機場國際線選單裡台灣只有「台北」一條。"
+  },
+  "kumamoto": {
+   "airport": "KMJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "中華航空",
+     "flights": "CI194／CI195、CI394／CI395",
+     "days": "CI194/195：一、二、四、五、日；CI394/395：三、六（合計每天）",
+     "period": "2026/12/1～12/31（機場當月時刻表）",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    },
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX846／JX847",
+     "days": "每天",
+     "period": "2026/12/1～12/31（機場當月時刻表）",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    },
+    {
+     "o": "KHH",
+     "airline": "中華航空",
+     "flights": "CI198／CI199",
+     "days": "一、三、六、日",
+     "period": "2026/12/1～12/31（機場當月時刻表）",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    },
+    {
+     "o": "KHH",
+     "airline": "台灣虎航",
+     "flights": "IT766／IT767",
+     "days": "二、五",
+     "period": "2026/12/1～12/31（機場當月時刻表）",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    },
+    {
+     "o": "TNN",
+     "airline": "台灣虎航",
+     "flights": "IT794／IT795",
+     "days": "二、五",
+     "period": "2026/12/1～12/31（機場當月時刻表）",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    },
+    {
+     "o": "RMQ",
+     "airline": "星宇航空",
+     "flights": "JX316／JX317",
+     "days": "每天",
+     "period": "2026/12/1～12/31（機場當月時刻表）；台中機場 12/3～12/9 七天都有 JX316",
+     "src": "https://www.kumamoto-airport.co.jp/timetable-int/",
+     "src_name": "阿蘇くまもと空港 国際線 路線別時刻表（12月1日〜12月31日）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "熊本時刻表的航空公司欄是三字碼：CAL＝中華航空、SJX＝星宇、TTW＝台灣虎航；JX846/847 與 ETD（阿提哈德）5174/5175 共掛。台灣端交叉比對：高雄機場官方出境資料 12/2、12/5 有 CI198、12/4 有 IT766 飛 KMJ；臺中機場航班時刻表（https://www.tca.gov.tw/index.php?code=list&ids=13）12/3～12/9 每天都有 JX316 熊本。台南出發（IT794）沒有台南端資料可交叉比對，只有熊本機場這一份。"
+  },
+  "oita": {
+   "airport": "OIT",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT750／IT751",
+     "days": "三、六",
+     "period": "2026/12/1～2027/1/4（機場當期時刻表）；機場公告冬季班表 2026/10/25～2027/3/27 維持每週 2 往返",
+     "src": "https://www.oita-airport.jp/timetable?airport_id=10",
+     "src_name": "大分空港 時刻表 台北（桃園）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "機場公告（https://www.oita-airport.jp/news/detail/787，2026/10/8）寫冬季班表 10/25～2027/3/27「タイガーエアー台湾 引き続き週２往復４便」。國際線選單台灣只有台北（桃園）。"
+  },
+  "miyazaki": {
+   "airport": "KMI",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT742／IT743",
+     "days": "一、五",
+     "period": "頁面標題寫「令和8年3月29日～」，台北線沒寫結束日",
+     "src": "https://www.miyazaki-airport.co.jp/flight/int_dep",
+     "src_name": "宮崎ブーゲンビリア空港 国際線出発便（到着便頁 https://www.miyazaki-airport.co.jp/flight/int_arr 同樣列 IT742 一、五）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "宮崎機場的航空公司一覽（/flight/airlines）仍列「チャイナエアライン」聯絡電話，但國際線出發／到著時刻表沒有任何中華航空班次，只有虎航 IT742/743。時刻表標題是夏季起算日（令和8年3月29日～），頁面可能沒換成冬季版，建議再用虎航官網或台灣端資料複核冬季是否照飛。"
+  },
+  "kagoshima": {
+   "airport": "KOJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "中華航空",
+     "flights": "CI118／CI119",
+     "days": "二、四、六",
+     "period": "2026/12/1～2027/1/4（11/25 時點資料）",
+     "src": "https://www.koj-ab.co.jp/flight/monthly/tpe_d.html",
+     "src_name": "鹿児島空港 月間時刻表（出発）台北行（到着頁 tpe_a.html 同樣列 CI118 二、四、六）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "鹿兒島機場月間時刻表有「高雄」頁，但 https://www.koj-ab.co.jp/flight/monthly/khh_a.html 寫「現在運航はありません」（12/1～1/4），高雄線目前停航中、頁面沒寫哪家航空與復航日。CI118/119 與日本航空共同運航。此站時刻表要 JavaScript 算繪，以內建瀏覽器讀全文。"
+  },
+  "nagasaki": {
+   "airport": "NGS",
+   "status": "none",
+   "routes": [],
+   "upcoming": [],
+   "none_srcs": [
+    {
+     "src": "https://nagasaki-airport.jp/flight/timetable/",
+     "src_name": "長崎空港 月間時刻表（国際線）2026/12/01～2027/01/04（11/25 更新）",
+     "what": "國際線只列首爾（仁川）、上海（浦東，12～1 月全部取消）、釜山（停航中），沒有台灣"
+    },
+    {
+     "src": "https://nagasaki-airport.jp/flight/rootmap/",
+     "src_name": "長崎空港 就航路線図",
+     "what": "國際線只列上海（浦東）、首爾（仁川）"
+    },
+    {
+     "src": "https://www.tca.gov.tw/index.php?code=list&ids=13",
+     "src_name": "臺中國際機場 航班時刻表（12/3～12/9）",
+     "what": "目的地選單沒有長崎"
+    }
+   ],
+   "note": "兩份長崎機場官方頁（時刻表、就航路線圖）＋臺中機場七天時刻表都沒有台灣航線；高雄機場 12/2～12/5 出境資料也沒有 NGS。桃園端沒有可用的官方資料（Cloudflare 驗證），桃園出發只能靠長崎端判斷。首頁也沒有台灣包機或新航線公告。"
+  },
+  "ishigaki": {
+   "airport": "ISG",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT736／IT737",
+     "days": "二、三、五、六",
+     "period": "機場時刻表 2026/11/1～2027/1/31 兩期都列",
+     "src": "https://www.ishigaki-airport.co.jp/fly/timetable/index.html?f=i&m=l",
+     "src_name": "南ぬ島 石垣空港 路線別時刻表（国際線）"
+    },
+    {
+     "o": "KHH",
+     "airline": "台灣虎航",
+     "flights": "IT762／IT763",
+     "days": "三、日",
+     "period": "機場時刻表 2026/11/1～2027/1/31 兩期都列",
+     "src": "https://www.ishigaki-airport.co.jp/fly/timetable/index.html?f=i&m=l",
+     "src_name": "南ぬ島 石垣空港 路線別時刻表（国際線）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "航空公司欄是圖片，alt 文字為「Tigerair Taiwan」。高雄機場官方出境資料 12/2（三）有 IT762 飛 ISG，吻合。時刻表註明不含臨時班與包機。"
+  },
+  "miyakojima": {
+   "airport": "MMY+SHI",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "星宇航空",
+     "flights": "JX886／JX887",
+     "days": "一、三、六",
+     "period": "2026/10/25～2027/3/27",
+     "src": "https://shimojishima.jp/flight_top/timetable/",
+     "src_name": "みやこ下地島空港ターミナル 路線別時刻表（国際線・冬季ダイヤ）"
+    },
+    {
+     "o": "RMQ",
+     "airline": "星宇航空",
+     "flights": "JX308／JX309",
+     "days": "三、六",
+     "period": "2026/10/25～2027/3/27；台中機場 12/3～12/9 時刻表在 12/5（六）、12/9（三）有 JX308 下地島",
+     "src": "https://shimojishima.jp/flight_top/timetable/",
+     "src_name": "みやこ下地島空港ターミナル 路線別時刻表（国際線・冬季ダイヤ）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "兩條都飛下地島機場（SHI）。宮古機場（MMY）官網（miyako-airport.co.jp 等網域）連不上，沒查到 MMY 是否有台灣航線，但城市狀態已由 SHI 確定。下地島時刻表是 JS 切換分頁，以內建瀏覽器讀全文。"
+  },
+  "aomori": {
+   "airport": "AOJ",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "長榮航空",
+     "flights": "BR121／BR122",
+     "days": "",
+     "period": "2026/12/1～2027/1/4",
+     "src": "https://www.aomori-airport.co.jp/flight/departures",
+     "src_name": "青森空港 出発時刻表（台北（桃園）行き；到着頁 /flight/arrivals 列 BR122）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "時刻表沒寫運航日（只寫期間），所以 days 留空；首頁本日航班 12/3（四）有 BR122 台北 14:20 抵達。航空公司欄是圖片，alt＝エバー航空。"
+  },
+  "morioka": {
+   "airport": "HNA",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT258／IT259",
+     "days": "三、六",
+     "period": "2026/10/25～2027/3/27",
+     "src": "https://www.hna-terminal.co.jp/international-flight/",
+     "src_name": "いわて花巻空港 航空ダイヤ（国際定期便）"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "官網網域是 hna-terminal.co.jp（hanamaki-airport.jp 連不上）。國際包機頁（https://www.hna-terminal.co.jp/charter-flight/）寫「現在、国際チャーター便はございません」。上海線目前無班次。"
+  },
+  "fukushima": {
+   "airport": "FKS",
+   "status": "direct",
+   "routes": [
+    {
+     "o": "TPE",
+     "airline": "台灣虎航",
+     "flights": "IT752／IT753",
+     "days": "二、五",
+     "period": "2026/4/1～2027/3/26",
+     "src": "https://airport.pref.fukushima.lg.jp/soratabi/charter-taiwan/",
+     "src_name": "福島県 福島空港「台湾チャーター便」頁",
+     "kind": "charter"
+    }
+   ],
+   "upcoming": [],
+   "none_srcs": [],
+   "note": "沒有定期航班，但有台灣虎航每週二、五往返的直飛包機（福島縣官方頁寫「直行チャーター便」，期間 2026/4/1～2027/3/26）。福島機場大樓時刻表（https://fks-ab.co.jp/flight_schedule/）把它放在「台湾便」分頁、不是「チャーター」分頁，列 IT752 桃園 10:30→福島 14:30、IT753 福島 16:00→桃園 19:10、火金；機場頁也寫機票可在虎航官網買。依規則包機不算定期直飛，所以 status 不標 direct，也不能標 none（確實有直飛班），請人工決定頁面怎麼寫。"
+  },
+  "wakkanai": {
+   "airport": "WKJ",
+   "status": "none",
+   "routes": [],
+   "upcoming": [],
+   "none_srcs": [
+    {
+     "src": "https://www.hokkaido-airports.com/ja/wakkanai/airport/",
+     "src_name": "稚内空港（北海道エアポート）フライト 出発・到着 2026/11/29～12/12",
+     "what": "出發只有 ANA572 東京、ANA4842/4844 札幌；抵達只有 ANA571、ANA4841/4843，沒有任何國際線"
+    },
+    {
+     "src": "https://www.tca.gov.tw/index.php?code=list&ids=13",
+     "src_name": "臺中國際機場 航班時刻表（12/3～12/9）",
+     "what": "目的地選單沒有稚內"
+    }
+   ],
+   "note": "稚內機場航班頁是 JS 算繪，以內建瀏覽器讀出發與抵達兩個分頁。高雄機場 12/2～12/5 出境資料也沒有 WKJ。北海道機場集團總站（hokkaido-airports.com/ja/）回 403，沒能讀路線總覽；桃園端無官方資料可用，桃園出發只靠稚內端一份兩週航班表。"
+  }
+ }
+}

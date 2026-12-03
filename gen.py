@@ -802,6 +802,85 @@ KLOOK_CITY = {
  'wakkanai':32,
 }
 
+# ---------- 台灣直飛航線表（direct-routes.json） ----------
+# 2026-12-03 健檢：小城市頁的「有沒有直飛」原本從票價資料庫推，資料庫沒抓到就寫「飛不到」，
+# 神戶（星宇有飛）、高知等 9 頁因此答錯或前後矛盾。這份表是日本機場官網國際線時刻表
+# 與台灣機場官方資料查的，標題、常見問題、轉乘段落的「有沒有直飛」以它為準，
+# 票價資料庫只負責價格。none 要兩個獨立官方來源都沒有才寫；unknown 不下結論。
+DR = (json.load(open('direct-routes.json', encoding='utf-8'))
+      if os.path.exists('direct-routes.json') else {'cities': {}})
+
+def dr_city(slug):
+    return (DR.get('cities') or {}).get(slug) or {}
+
+def dr_routes(slug):
+    """目前有飛的直飛航線。upcoming 過了開航日就算進來。"""
+    c = dr_city(slug)
+    out = list(c.get('routes') or [])
+    out += [dict(u, upcoming_started=True) for u in (c.get('upcoming') or [])
+            if u.get('start') and u['start'] <= TODAY]
+    return out
+
+def dr_upcoming(slug):
+    return [u for u in (dr_city(slug).get('upcoming') or [])
+            if u.get('start') and u['start'] > TODAY]
+
+def dr_status(slug):
+    if dr_routes(slug):
+        return 'direct'
+    return dr_city(slug).get('status')
+
+def _dr_uniq(xs):
+    out = []
+    for x in xs:
+        if x and x not in out:
+            out.append(x)
+    return out
+
+def dr_who(slug):
+    return '、'.join(_dr_uniq(r.get('airline') for r in dr_routes(slug)))
+
+def dr_oris(slug):
+    return '、'.join(_dr_uniq(ORI.get(r.get('o'), r.get('o')) for r in dr_routes(slug)))
+
+def dr_srcs(slug, key='routes'):
+    c = dr_city(slug)
+    rs = dr_routes(slug) if key == 'routes' else (c.get(key) or [])
+    return _dr_uniq((r.get('src_name'), r.get('src')) for r in rs if r.get('src'))
+
+def _dr_src_html(pairs):
+    return '、'.join(f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(n or u)}</a>'
+                     for n, u in pairs)
+
+def dr_table(slug, name):
+    """城市頁的「台灣直飛航線」小表。沒有官方資料的城市不出現。"""
+    rs = dr_routes(slug)
+    up = dr_upcoming(slug)
+    if not rs and not up:
+        return ''
+    out = f'<h2>台灣直飛{name}的航線</h2>'
+    if rs:
+        rows = ''.join(
+            f'<tr><td>{html.escape(ORI.get(r.get("o"), r.get("o", "")))}</td>'
+            f'<td>{html.escape(r.get("airline", ""))}</td>'
+            f'<td>{html.escape(r.get("flights", "") or "—")}'
+            + ('<br><small style="color:var(--dim)">包機，可在航空公司官網訂</small>' if r.get('kind') == 'charter' else '')
+            + '</td>'
+            f'<td>{html.escape(r.get("days", "") or "官方頁沒寫")}'
+            + (f'<br><small style="color:var(--dim)">{html.escape(r["period"])}</small>' if r.get('period') else '')
+            + '</td></tr>' for r in rs)
+        out += ('<div class="tw"><table><thead><tr><th>出發地</th><th>航空公司</th><th>班號</th>'
+                f'<th>運航日</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    if up:
+        out += ('<p class="lede">即將開航：'
+                + '；'.join(f'{html.escape(ORI.get(u.get("o"), u.get("o", "")))}出發的{html.escape(u.get("airline", ""))}，'
+                            f'{u["start"][:4]}/{int(u["start"][5:7])}/{int(u["start"][8:10])} 起'
+                            for u in up) + '。</p>')
+    _src = dr_srcs(slug) + [(u.get('src_name'), u.get('src')) for u in up if u.get('src')]
+    out += (f'<p class="disc">出處：{_dr_src_html(_dr_uniq(_src))}，{DR.get("checked", "")} 查。'
+            '班表會隨季節調整、也可能臨時停飛，訂票前以航空公司官網為準。</p>')
+    return out
+
 def span_of(fs):
     """這批票價實際涵蓋的出發日區間。「近期紀錄」不說期間等於沒說"""
     ds = sorted(x['dep'] for x in fs if x.get('dep'))
@@ -813,14 +892,41 @@ def span_of(fs):
 def faq_block(name, fs, codes):
     """由現有票價資料自動生成常見問題，並輸出 FAQPage 結構化資料。
     每個答案都必須是資料能支撐的事實，且標明樣本來源，不作無根據推論。"""
-    if not fs: return ''
+    # 沒有票價紀錄的城市（神戶、稚內…），官方航線表有結論時仍回答「有沒有直飛」
+    if not fs and dr_status((CITY_OF.get(codes[0]) or ('',))[0]) not in ('direct', 'none'):
+        return ''
     qa = []
     direct = [x for x in fs if x['tr'] == 0]
     lcc = sorted({x['airname'] for x in direct if x['cls'] == 'lcc'})
     fsc = sorted({x['airname'] for x in direct if x['cls'] == 'fsc'})
 
-    # 1 有沒有直飛
-    if direct:
+    # 1 有沒有直飛：官方航線表優先（direct-routes.json），票價資料庫補充
+    _slug = (CITY_OF.get(codes[0]) or ('',))[0]
+    _drs = dr_status(_slug)
+    if _drs == 'direct':
+        _rs = dr_routes(_slug)
+        _parts = []
+        for _o in _dr_uniq(r.get('o') for r in _rs):
+            _al = _dr_uniq(r.get('airline') for r in _rs if r.get('o') == _o)
+            _parts.append(f'{ORI.get(_o, _o)}有{"、".join(_al)}')
+        _ans = (f'有。依機場官方時刻表（{DR.get("checked", "")} 查），' + '；'.join(_parts) + f'直飛{name}。')
+        _chs = _dr_uniq(r.get('airline') for r in _rs if r.get('kind') == 'charter')
+        if _chs:
+            _ans += (('全部' if len(_chs) == len(_dr_uniq(r.get('airline') for r in _rs)) and all(r.get('kind') == 'charter' for r in _rs)
+                      else '其中' + '、'.join(_chs) + '的部分航班')
+                     + '是包機，每週固定班次，可以在航空公司官網訂票。')
+        if direct:
+            _ans += f'{span_of(fs)} 出發的票價紀錄中也有 {len(direct)} 筆直飛。'
+        else:
+            _ans += '比價網站的紀錄常查不到這類航線，要直接到航空公司官網查。'
+        _ans += '班表會隨季節調整，訂票前以航空公司官網為準。'
+        qa.append((f'台灣有直飛{name}的班機嗎？', _ans))
+    elif _drs == 'none' and not direct:
+        _ns = dr_srcs(_slug, 'none_srcs')
+        qa.append((f'台灣有直飛{name}的班機嗎？',
+                   f'目前沒有定期直飛。{"、".join(n for n, u in _ns)}（{DR.get("checked", "")} 查）'
+                   f'都沒有台灣航線。可以飛鄰近機場再轉乘日本國內交通。'))
+    elif direct:
         who = '、'.join(lcc + fsc) or '多家航空'
         qa.append((f'台灣有直飛{name}的班機嗎？',
                    f'有。{span_of(fs)} 出發的票價紀錄中，共有 {len(direct)} 筆直飛{name}，'
@@ -3075,6 +3181,7 @@ def alt_calc(slug):
 
 def alt_block(slug,name,hotelcity,own_min=None,tiger=None):
     alts=alt_calc(slug)
+    _dbdir = [x for x in (by_city.get(slug) or []) if x['tr'] == 0]
     if not alts: return ''
     rows=''
     for aslug,b,twd,total_v,route,mode,tm,fare in alts:
@@ -3100,17 +3207,27 @@ def alt_block(slug,name,hotelcity,own_min=None,tiger=None):
     cheaper=[a for a in alts if a[3] and own_min and a[3]<own_min]
     if cheaper:
         bestalt=min(cheaper,key=lambda a:a[3])
-        hd=(f'<h2>飛{CITY[bestalt[0]][1]}再轉乘，比直飛便宜 {money(own_min-bestalt[3])}</h2>'
-            f'<p class="lede">直飛{name}最低 {money(own_min)}，但飛到{CITY[bestalt[0]][1]}'
+        _dw = '直飛' if (dr_routes(slug) or _dbdir) else f'直接買{name}機票'
+        hd=(f'<h2>飛{CITY[bestalt[0]][1]}再轉乘，比{_dw}便宜 {money(own_min-bestalt[3])}</h2>'
+            f'<p class="lede">{_dw}{"" if _dw != "直飛" else name}最低 {money(own_min)}，但飛到{CITY[bestalt[0]][1]}'
             f'（{money(bestalt[1]["price"])} {"來回" if bestalt[1]["rt"] else "單程"}）'
             f'再搭{bestalt[5]}（{bestalt[6]}），'
             f'總計約 <b>{money(bestalt[3])}</b>。</p>')
-    elif tiger:
+    elif tiger and not dr_routes(slug):
         hd=(f'<h2>虎航日期對不上？從鄰近機場轉乘</h2>'
             f'<p class="lede">直飛{name}只有台灣虎航，班次不多。日期排不進去時，可以飛到下列機場再轉乘日本國內交通。</p>')
-    else:
+    elif dr_routes(slug) or _dbdir:
+        # 有直飛就不能寫「飛不到」（2026-12-03 健檢：8 頁標題寫飛不到、常見問題又說有直飛）
+        _who = dr_who(slug) or '、'.join(_dr_uniq(x['airname'] for x in _dbdir))
+        hd=(f'<h2>直飛日期對不上？從鄰近機場轉乘</h2>'
+            f'<p class="lede">直飛{name}的有{html.escape(_who)}，班次不多。日期排不進去時，'
+            f'可以飛到下列機場再轉乘日本國內交通。</p>')
+    elif dr_status(slug) == 'none':
         hd=(f'<h2>飛不到{name}？從鄰近機場轉乘</h2>'
-            f'<p class="lede">台灣目前沒有直飛{name}的便宜票，可以飛到下列機場再轉乘日本國內交通。</p>')
+            f'<p class="lede">台灣目前沒有直飛{name}的定期航班，可以飛到下列機場再轉乘日本國內交通。</p>')
+    else:
+        hd=(f'<h2>從鄰近機場轉乘到{name}</h2>'
+            f'<p class="lede">目前查到的{name}票價紀錄沒有直飛班次，可以飛到下列機場再轉乘日本國內交通。</p>')
     return (hd +
             f'<table><thead><tr><th>替代機場</th><th>轉乘路線</th><th>時間</th>'
             f'<th>單程交通費</th><th>估算總計</th></tr></thead><tbody>{rows}</tbody></table>{note}'
@@ -4102,12 +4219,19 @@ for slug,name,codes,reg,hotelcity in CITIES:
     elif _altb:
         _pt=('來回' if anchor['rt'] else '單程')
         _via=CITY[_altb[0]][1]
-        title=f'{name}機票｜直飛要 {money(anchor["price"])}，飛{_via}轉乘只要 {money(_altb[3])}'
+        # 最低那筆是轉機票時不能叫「直飛要」（長崎：官方時刻表沒有台灣直飛，資料庫最低是轉機）
+        _aw = '直飛要' if anchor.get('tr') == 0 else f'飛{name}要'
+        title=f'{name}機票｜{_aw} {money(anchor["price"])}，飛{_via}轉乘只要 {money(_altb[3])}'
         desc=(f'台灣飛{name}目前最低 {money(anchor["price"])}（{_pt}含稅），'
               f'但改飛{_via}再搭{_altb[5]}（{_altb[6]}）總計約 {money(_altb[3])}，'
               f'省下 {money(anchor["price"]-_altb[3])}。本頁同時提供直飛票價與轉乘方案試算，每日更新。')
+    elif dr_status(slug) == 'direct':
+        _dw = dr_who(slug)
+        title=f'{name}機票｜{_dw}直飛，班次與鄰近機場轉乘方案'
+        desc=(f'{dr_oris(slug)}有{_dw}直飛{name}（依機場官方時刻表）。'
+              f'本頁整理直飛班次、即時票價查詢與鄰近機場轉乘方案。')
     else:
-        title=(f'{name}機票｜台灣沒有直飛？鄰近機場轉乘方案'
+        title=(f'{name}機票｜台灣沒有直飛' + ('，' if dr_status(slug) == 'none' else '？') + '鄰近機場轉乘方案'
                + ('與費用試算' if _alt_cost else '與交通時間'))
         a=ALT.get(slug) or []
         via='、'.join(CITY[x[0]][1] for x in a if CITY.get(x[0]))
@@ -4230,6 +4354,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<span class="ct"><b>{html.escape(f"機票之外，{name}住宿也一起查")}</b>'
                      f'<s>{html.escape(_tlbl.replace("房價", "房價（Agoda）"))}</s></span>'
                      f'<span class="ca">→</span></a>')
+        body += dr_table(slug, name)
         body+=(f'<h2 id="ref">近期行情參考</h2><p class="lede">'
                f'以下是 {NOWS} 從各訂票通路蒐集到的<b>近期最低紀錄</b>，用來判斷目前價格算不算便宜。'
                f'紀錄來源平台已標示於每張卡片上；<b>這些價格不代表現在仍可訂購</b>，'
@@ -4275,6 +4400,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                f'<p><a class="plink" style="display:inline-block;flex:none" '
                f'href="{html.escape(plink("flight",o="tpe",d=codes[0].lower(),dep="",ret="",tt="rt"))}" target="_blank" '
                f'rel="nofollow noopener sponsored">✈️ 到 {P["flight"]["brand"]} 查詢{name}機票</a></p>')
+        body += dr_table(slug, name)
 
     own_min = anchor['price'] if anchor else None
     _alts = alt_calc(slug)
