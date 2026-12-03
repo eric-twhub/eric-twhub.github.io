@@ -3530,6 +3530,12 @@ def _ad_other(used):
 _AD2_SKIP_H2 = ('整理成圖片', '常見問題', '資料來源', '這一頁', '其他選擇',
                 '延伸閱讀', '出處', '更新紀錄', '相關頁面')
 
+# 不放中段版位的頁。eSIM 頁與住宿比價頁的內文本身就是 eSIM／住宿的商品連結，
+# 輪到的第二種版位（門票、eSIM）和主題無關；目前也沒有住宿類的商品群組可以配。
+# 配不上就不放，不要硬塞（2026-12-03 健檢）。
+_AD2_OFF = ('japan-esim', 'japan-sms-roaming', 'japan-povo-esim', 'japan-roaming-vs-esim',
+            'hotel-price-check', 'tokyo/hostel', 'tokyo/budget-hotel')
+
 def _ad_second(path, content, used):
     """長頁面的第二個版位，插在內容過半後的第一個 h2 之前。
 
@@ -3540,6 +3546,9 @@ def _ad_second(path, content, used):
         return html.unescape(re.sub(r'<[^>]+>', '', re.sub(
             r'<(script|style|nav)[^>]*>.*?</\1>', '', x, flags=re.S)))
 
+    _u2 = path[:-len('index.html')].strip('/') if path.endswith('index.html') else path.strip('/')
+    if any(_u2 == x or _u2.startswith(x) for x in _AD2_OFF):
+        return content
     hs = [(m.start(), _plain(m.group(1)))
           for m in re.finditer(r'<h2[ >][^>]*>(.*?)</h2>', content, re.S)]
     total = len(_plain(content.split('<body', 1)[-1]))
@@ -20640,7 +20649,7 @@ document.addEventListener('DOMContentLoaded',function(){
     ]
     _es_cards = (
       '<h2>整理成圖片</h2>'
-      f'<p class="lede">同一份資料做成 {len(_ES_CARD)} 張圖，最後三張掃 QR 可以直接開各店的官方發券頁，存下來或轉發都可以，不用註明出處。'
+      f'<p class="lede">同一份資料做成 {len(_ES_CARD)} 張圖，存下來或轉發都可以，不用註明出處。'
       '點圖放大，可以左右翻下一張。</p>'
       '<style>'
       '.esk{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}'
@@ -30977,6 +30986,9 @@ if PC:
       + sb_ref_box('算過值得繞、還沒有 ShopBack 帳號？')
       + _pcg_cards
       + '<h2>怎麼比才不會白花錢</h2>' + _pc_chk
+      + '<p class="disc">廣告／聯盟連結：下面兩個按鈕連到 Trip.com、Agoda，網址帶有聯盟參數，經由連結訂購本站可能獲得分潤。'
+        '上面測到「帶聯盟參數會回到桌機價」的是 Booking.com，Trip.com 與 Agoda 沒有測到結果。'
+        '用按鈕查到想訂的房之後，可以再自己直接搜一次同一間房，比結帳頁的總金額，哪邊便宜就訂哪邊。</p>'
       + cta('hotel', '東京', '東京', '知道怎麼比了，去查你的房價',
             f'到 {P["hotel"]["brand"]} 看房價，繁體中文、台幣計價', track='price-check')
       + '<h2>常見問題</h2>' + _pc_html
