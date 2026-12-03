@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-kaohsiung-tokyo",
- "generated": "2026-12-03 06:43",
+ "generated": "2026-12-03 09:34",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$11,080（27 天有紀錄），這張低 12%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,213（28 天有紀錄），這張低 13%"
  ],
- "med": 14472,
- "n_rt": 224,
+ "med": 14603,
+ "n_rt": 223,
  "others": [
   {
    "o": "KHH",
@@ -71,17 +71,17 @@
    "air": "GK",
    "airname": "捷星日本",
    "cls": "lcc",
-   "price": 9769,
-   "dep": "2026-12-12",
-   "ret": "2026-12-17",
+   "price": 9553,
+   "dep": "2026-12-10",
+   "ret": "2026-12-13",
    "dept": "14:00",
-   "rett": "19:00",
+   "rett": "09:25",
    "rt": true,
-   "tr": 1,
-   "dur": 1385,
+   "tr": 0,
+   "dur": 485,
    "dur_to": 210,
    "gate": "City.Travel",
-   "url": "https://www.aviasales.com/search/KHH1212NRT17121?t=GK17970840001797100200000210KHHNRT17975340001797600900001175NRTOKAKHH_be37c80067dd629b217e02239db642f3_24559&search_date=30112026&expected_price_uuid=01a22a61-5260-8031-290d-5257be448a91&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X7Leh-sa0wGV_J7neCEL_A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9769&marker=775639"
+   "url": "https://www.aviasales.com/search/KHH1012NRT13121?t=GK17969112001796927400000210KHHNRT17971539001797166800000275NRTKHH_7b884818d72703c3575d532c5e0cd01b_24033&search_date=03122026&expected_price_uuid=01a23956-d0cc-8030-e8bc-d34d4104bbd4&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=npBKYxXNlG6unsrV4Ef-eg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9553&marker=775639"
   }
  ]
 }

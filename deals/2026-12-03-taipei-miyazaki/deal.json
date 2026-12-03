@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-miyazaki",
- "generated": "2026-12-03 06:43",
+ "generated": "2026-12-03 09:34",
  "kind": "fare",
  "origin": "taipei",
  "city": "miyazaki",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5576,
+  "price": 5580,
   "dep": "2026-12-14",
   "ret": "2026-12-21",
   "dept": "06:20",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 12202,
+ "med": 12242,
  "n_rt": 2,
  "others": [
   {
@@ -36,17 +36,17 @@
    "air": "NH",
    "airname": "全日空",
    "cls": "fsc",
-   "price": 18828,
+   "price": 18904,
    "dep": "2026-12-14",
    "ret": "2026-12-21",
-   "dept": "13:30",
+   "dept": "16:50",
    "rett": "08:15",
    "rt": true,
    "tr": 2,
-   "dur": 890,
-   "dur_to": 285,
+   "dur": 1400,
+   "dur_to": 280,
    "gate": "Turna.com",
-   "url": "https://www.aviasales.com/search/TSA1412KMI21121?t=NH17972550001797281100000375TSAHNDKMI17978409001797868200000515KMIHNDTSA_4755fcfee3bcca9e5da2c9427fc5137f_47361&search_date=01122026&expected_price_uuid=01a23362-cfb4-8040-2de6-6fb8e6b6310f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=G12jiCenabiBft4vEC44NA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=18828&marker=775639"
+   "url": "https://www.aviasales.com/search/TSA1412KMI21121?t=NH17972670001797323700000885TSAHNDKMI17978409001797868200000515KMIHNDTSA_a9f310f6c2a19ace9100363a536b051e_47580&search_date=02122026&expected_price_uuid=01a2392d-0ab0-8040-65e5-54c199350b12&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1cRapnAXUN0WGlRU_4htSA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=18904&marker=775639"
   }
  ]
 }

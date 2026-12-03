@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-tokyo",
- "generated": "2026-12-03 06:43",
+ "generated": "2026-12-03 09:34",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/TPE1612NRT20121?t=IT17974311001797445800000185TPENRT17977659001797777900000260NRTTPE_3700afdefec33f2234d766cd79899cca_23765&search_date=01122026&expected_price_uuid=01a23214-808b-8040-a5b1-8b95631e7643&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5T9iicVNSA_-ps0yUyjl3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9445&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$10,886（6 天有紀錄），這張低 13%"
+  "12 月出發的票，每天最便宜的平均要 NT$10,919（6 天有紀錄），這張低 13%"
  ],
- "med": 15489,
- "n_rt": 33,
+ "med": 15576,
+ "n_rt": 34,
  "others": [
   {
    "o": "TPE",
@@ -68,20 +68,20 @@
   {
    "o": "TPE",
    "d": "TYO",
-   "air": "VZ",
-   "airname": "泰越捷航空",
+   "air": "FD",
+   "airname": "泰國亞洲航空",
    "cls": "lcc",
-   "price": 9592,
+   "price": 9789,
    "dep": "2026-12-05",
    "ret": "2026-12-13",
-   "dept": "14:45",
-   "rett": "12:10",
+   "dept": "13:30",
+   "rett": "22:25",
    "rt": true,
    "tr": 1,
-   "dur": 640,
+   "dur": 720,
    "dur_to": 225,
-   "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE0512NRT13121?t=TR17964819001796509500000400TPEOKANRT17971638001797174600000240NRTTPE_03ef43b45de72e6e5a5b6bc4d39c8631_24061&search_date=30112026&expected_price_uuid=01a22d36-f513-8040-6146-ded42a3c268f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MHi4qSzsZ5XwKvV3sDRFCg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9592&marker=775639"
+   "gate": "Vayama",
+   "url": "https://www.aviasales.com/search/TPE0512NRT13121?t=GK17964774001796509500000475TPEOKANRT17972007001797211800000245NRTTPE_df26ca040e438bd817db19757357659f_24625&search_date=03122026&expected_price_uuid=01a2396e-ed83-8030-ec85-93cf94999828&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vYA1wfjCh2rrlOYran8iYQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9789&marker=775639"
   }
  ]
 }

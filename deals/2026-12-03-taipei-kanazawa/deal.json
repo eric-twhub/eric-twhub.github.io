@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-kanazawa",
- "generated": "2026-12-03 06:43",
+ "generated": "2026-12-03 09:34",
  "kind": "fare",
  "origin": "taipei",
  "city": "kanazawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5942,
+  "price": 5945,
   "dep": "2026-12-27",
   "ret": "2027-01-07",
   "dept": "12:00",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 13552,
+ "med": 13553,
  "n_rt": 4,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6442,
+   "price": 6445,
    "dep": "2026-12-31",
    "ret": "2027-01-07",
    "dept": "11:50",
@@ -55,7 +55,7 @@
    "air": "NH",
    "airname": "全日空",
    "cls": "fsc",
-   "price": 20663,
+   "price": 20662,
    "dep": "2026-12-27",
    "ret": "2027-01-07",
    "dept": "13:30",
@@ -65,7 +65,7 @@
    "dur": 1770,
    "dur_to": 235,
    "gate": "Turna.com",
-   "url": "https://www.aviasales.com/search/TSA2712KMQ07011?t=NH17983782001798454700001215TSAHNDKMQ17993073001799337000000555KMQHNDTSA_3f68648b9b078d7c1fbf2f94daa9f615_52012&search_date=02122026&expected_price_uuid=01a238a4-f0df-8040-6c0c-2fafc177b855&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Qbt02FA7aHXow4dhWIiLfg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=20663&marker=775639"
+   "url": "https://www.aviasales.com/search/TSA2712KMQ07011?t=NH17983782001798454700001215TSAHNDKMQ17993073001799337000000555KMQHNDTSA_3f68648b9b078d7c1fbf2f94daa9f615_52012&search_date=02122026&expected_price_uuid=01a238a4-f0df-8040-6c0c-2fafc177b855&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Qbt02FA7aHXow4dhWIiLfg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=20662&marker=775639"
   },
   {
    "o": "TPE",
