@@ -68,6 +68,13 @@ jobs:
         continue-on-error: true
         run: python3 scan_months.py
 
+      - name: 抓取各城市逐月票價（城市頁「幾月去比較便宜」）
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        # 補充資料，抓不到就沿用 repo 裡的 fares-city-months.json
+        continue-on-error: true
+        run: python3 scan_city_months.py
+
       - name: 抓取虎航官網票價
         # 票價資料庫收的是 OTA 報價，虎航主要自己賣，OTA 拿到的是加價後的票，
         # 比對下來官網便宜中位數 24%。抓不到就沿用 repo 裡上一版，gen.py 會

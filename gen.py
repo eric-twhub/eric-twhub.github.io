@@ -852,6 +852,79 @@ def _dr_src_html(pairs):
     return '、'.join(f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(n or u)}</a>'
                      for n, u in pairs)
 
+# ---------- 城市頁：幾月去比較便宜 ----------
+# 2026-12-03 健檢：33 個城市頁除了數字幾乎是同一個範本。每個城市各月份的最低票價
+# 是各頁真的不一樣的內容，讀者也真的在問「幾月去便宜」。
+# 近兩個月用主掃描（當天的資料，和標題的最低價同一份），之後的月份用
+# scan_city_months.py 抓的各月最低（/v1/prices/monthly，資料庫快取）。
+# 兩份不混用在同一個月份，免得表上某個月比標題的「最低」還低卻是另一份資料。
+CM = {}
+for _f in ('/tmp/scan_city_months.json', 'fares-city-months.json'):
+    if os.path.exists(_f):
+        CM = json.load(open(_f, encoding='utf-8'))
+        break
+_CM_ONAME = {'TPE': '台北', 'TSA': '台北', 'RMQ': '台中', 'KHH': '高雄', 'TNN': '台南'}
+
+def _cm_months(n=12):
+    t = datetime.date.fromisoformat(TODAY).replace(day=1)
+    out = []
+    for _ in range(n):
+        out.append(t.strftime('%Y-%m'))
+        t = (t.replace(day=28) + datetime.timedelta(days=7)).replace(day=1)
+    return out
+
+def month_table(slug, name, fs):
+    """各月份出發最便宜的一張來回票。有報價的月份少於 3 個就不出表。"""
+    ms = _cm_months()
+    near = set(ms[:2])          # scan_all.py 抓的是本月與下個月
+    rows = {}
+    for x in fs:
+        m = (x.get('dep') or '')[:7]
+        if x['rt'] and m in near and (m not in rows or x['price'] < rows[m]['price']):
+            rows[m] = dict(x, _src='scan')
+    for m, x in ((CM.get('cities') or {}).get(slug) or {}).items():
+        if m in ms and m not in near:
+            rows[m] = {'price': x['price'], 'o': x['o'], 'd': x['d'], 'dep': x['dep'],
+                       'ret': x['ret'], 'rt': True, 'tr': x.get('tr') or 0,
+                       'air': x.get('air') or '', '_src': 'cm'}
+    if len(rows) < 3:
+        return ''
+    lo_m = min(rows, key=lambda m: rows[m]['price'])
+    near_lo = min((rows[m]['price'] for m in rows if m in near), default=None)
+    trs, empty = '', []
+    for m in ms:
+        x = rows.get(m)
+        ml = f'{int(m[:4])} 年 {int(m[5:])} 月'
+        if not x:
+            # 空的月份不各佔一列：手機上表格是一月一張卡片，12 張裡一半是空的會很長
+            empty.append(f'{int(m[5:])} 月')
+            continue
+        an = x.get('airname') or LCC.get(x['air']) or FSC.get(x['air']) or x['air'] or ''
+        note = '、'.join(v for v in (an, '轉機' if x.get('tr') else '') if v)
+        u = flight_url({'o': x['o'], 'd': x['d'], 'dep': x['dep'], 'ret': x['ret'], 'rt': True})
+        _win = ' class="win"' if m == lo_m else ''
+        trs += (f'<tr><td>{ml}</td>'
+                f'<td{_win}><a href="{html.escape(u)}" target="_blank" '
+                f'rel="{_rel(u)}"><b>{money(x["price"])}</b></a></td>'
+                f'<td>{_CM_ONAME.get(x["o"], x["o"])}出發，{x["dep"][5:].replace("-", "/")}–{x["ret"][5:].replace("-", "/")}</td>'
+                f'<td>{html.escape(note)}</td></tr>')
+    lo = rows[lo_m]
+    lead = (f'有報價的 {len(rows)} 個月裡，<b>{int(lo_m[5:])} 月出發最便宜，{money(lo["price"])}</b>'
+            f'（{_CM_ONAME.get(lo["o"], lo["o"])}出發）。')
+    if near_lo and lo_m not in near and lo['price'] < near_lo:
+        lead += f'比近兩個月的最低紀錄 {money(near_lo)} 還低。'
+    return (f'<h2>幾月去{name}比較便宜</h2>'
+            f'<p class="lede">{lead}下表是票價資料庫裡，每個月出發最便宜的一張來回票。'
+            '最近有人查過的月份才有報價，遠月和冷門航線常常是空的：空白不代表沒有航班，也不代表比較貴。</p>'
+            '<p class="disc">廣告／聯盟連結：價格連到 Trip.com 的同日期搜尋，經由連結訂購本站可能獲得分潤，不影響你的價格。</p>'
+            '<div class="tw"><table><thead><tr><th>出發月份</th><th>來回最低</th><th>出發地與日期</th>'
+            '<th>航空公司</th></tr></thead><tbody>' + trs + '</tbody></table></div>'
+            + (f'<p class="lede">資料庫目前沒有報價的月份：{"、".join(empty)}。</p>' if empty else '')
+            + f'<p class="disc">近兩個月是 {NOWS} 的票價紀錄，之後的月份是資料庫在 '
+            f'{(CM.get("generated") or "")[:10] or "—"} 的快取。都是單人來回含稅的最低紀錄，不代表現在還買得到，'
+            '點價格可以查那組日期現在的票價。</p>')
+
+
 def dr_table(slug, name):
     """城市頁的「台灣直飛航線」小表。沒有官方資料的城市不出現。"""
     rs = dr_routes(slug)
@@ -4201,6 +4274,8 @@ CITY_AIRPORT_PAGES = {
 }
 
 # ---------- 城市頁 ----------
+if CM:   # 下一次讀不到 /tmp 的時候沿用這份
+    write('fares-city-months.json', json.dumps(CM, ensure_ascii=False, indent=1))
 for slug,name,codes,reg,hotelcity in CITIES:
     fs=by_city.get(slug,[])
     br=best(fs,True); bo=best(fs,False)
@@ -4372,6 +4447,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<s>{html.escape(_tlbl.replace("房價", "房價（Agoda）"))}</s></span>'
                      f'<span class="ca">→</span></a>')
         body += dr_table(slug, name)
+        body += month_table(slug, name, fs)
         body+=(f'<h2 id="ref">近期行情參考</h2><p class="lede">'
                f'以下是 {NOWS} 從各訂票通路蒐集到的<b>近期最低紀錄</b>，用來判斷目前價格算不算便宜。'
                f'紀錄來源平台已標示於每張卡片上；<b>這些價格不代表現在仍可訂購</b>，'
@@ -4418,6 +4494,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                f'href="{html.escape(plink("flight",o="tpe",d=codes[0].lower(),dep="",ret="",tt="rt"))}" target="_blank" '
                f'rel="nofollow noopener sponsored">✈️ 到 {P["flight"]["brand"]} 查詢{name}機票</a></p>')
         body += dr_table(slug, name)
+        body += month_table(slug, name, fs)
 
     own_min = anchor['price'] if anchor else None
     _alts = alt_calc(slug)
