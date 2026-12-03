@@ -60,6 +60,14 @@ def gate_info(g):
     if g and any(x in g for x in ('Airlines','Airways','Air ')): return (g,'A')
     return (g or '其他平台','C')
 
+# 導言裡「這筆紀錄來自 X」後面那句，要跟卡片上的分級一致。
+# 以前一律寫「台灣讀者較陌生」，連台灣虎航官網也被這樣標。
+def gate_note(g):
+    _n, _t = gate_info(g)
+    return {'A': f'這筆紀錄來自 {html.escape(_n)}',
+            'B': f'這筆紀錄來自國際訂票平台 {html.escape(_n)}',
+            'C': f'這筆紀錄來自 {html.escape(_n)}，台灣讀者較陌生'}[_t]
+
 URBAN={'tokyo','osaka','nagoya','fukuoka','kobe','kitakyushu'}
 # apple.json 的 quoted_at 是 update_rate.py 寫進去的 RFC-2822 UTC 原字串
 # （Tue, 27 Oct 2026 00:02:31 +0000）。以前四個地方都把它原樣印在頁面上，
@@ -297,16 +305,22 @@ def _agoda_cid(city):
         return None
     return (p.get('city_ids') or {}).get(city)
 
-def agoda_url(city):
+def agoda_url(city, ci='', co=''):
     cid = _agoda_cid(city)
-    return P['hotel2']['template'].replace('{cid}', str(cid)) if cid else ''
+    if not cid:
+        return ''
+    u = P['hotel2']['template'].replace('{cid}', str(cid))
+    # 2026-12-03 實測：partnersearch.aspx 帶 checkin／checkout 會直接帶進搜尋頁的日期，cid 也保留
+    if ci and co:
+        u += f'&checkin={ci}&checkout={co}'
+    return u
 
-def agoda_alt(city, name=''):
+def agoda_alt(city, name='', ci='', co=''):
     """Trip.com 住宿按鈕下面的 Agoda 比價連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」）。
 
     同一個城市給兩個平台，讀者可以比完價再訂。沒有 Agoda 城市 ID 的城市回空字串。
     樣式寫在 style 上，不動全站 CSS（改全站 CSS 會讓三百多頁的 lastmod 一起變）。"""
-    u = agoda_url(city)
+    u = agoda_url(city, ci, co)
     if not u:
         return ''
     nm = name or city
@@ -329,7 +343,11 @@ def plink(kind,city='',**kw):
         if not cid and kind == 'hotel' and _agoda_cid(city):
             # Trip.com 拿不到城市 ID 的 27 城改走 Agoda 聯盟（2026-11-09 接上），
             # 不再退回沒有分潤的關鍵字搜尋
-            return plink('hotel2', city)
+            _au = plink('hotel2', city)
+            # 帶得到日期就帶（2026-12-03 實測 partnersearch.aspx 吃 checkin／checkout）
+            if kw.get('ci') and kw.get('co') and 'agoda.com' in _au and 'checkin=' not in _au:
+                _au += f'&checkin={kw["ci"]}&checkout={kw["co"]}'
+            return _au
         u=u.replace('{cid}',str(cid)) if cid else p['fallback']
     u=u.replace('{q}',urllib.parse.quote(city))
     kw.setdefault('sub','')          # 沒傳就留空，別讓 {sub} 原樣留在網址裡
@@ -2410,8 +2428,11 @@ def _ad_kind_for(path):
     # 才配機場接送，免得版位送出沒有分潤的關鍵字搜尋。
     _c = _ad_city(path)
     if _c:
-        return ('hotel' if (P['hotel'].get('city_ids') or {}).get(_c[1])
-                or _agoda_cid(_c[1]) else 'transfer')
+        if (P['hotel'].get('city_ids') or {}).get(_c[1]) or _agoda_cid(_c[1]):
+            return 'hotel'
+        # 當地沒有接送商品的城市（熊本、松山…）不放別的城市的接送，改放當地行程
+        return ('transfer' if _transfer_city_filter((_ADS.get('groups') or {}).get('transfer') or {}, path)
+                else 'activity2')
     if u in REGNAME:                # 地區頁：還在挑日本哪一區，配當地行程
         return 'activity2'
     if u in ONAME:                  # 出發地頁：從台灣出發，配上網
@@ -2459,6 +2480,24 @@ def _allow_note(vals, allow, what, extra=''):
             f'<a href="{U("/japan-worth-buying/")}">跨品類的對照</a>有並排。'
             + (f'</li><li><b>{extra}' if extra else '')
             + '</li></ul></div>')
+
+def _transfer_city_filter(g, path):
+    """機場接送的商品只放這一頁那個城市的（ads.json 每個商品的 cities）。
+    網址裡沒有任何城市代稱的頁面（末班車、機場停車等）全部列出。
+    回傳 None 表示這一頁有城市、但沒有對應商品，版位就不放。"""
+    items = g.get('items') or []
+    if not items or not any(it.get('cities') for it in items):
+        return g
+    u = path[:-len('index.html')].strip('/') if path.endswith('index.html') else path
+    segs = [x for x in u.split('/') if x]
+    known = {c for it in items for c in (it.get('cities') or [])} | set(CITY) | {'kyoto', 'nara'}
+    here = [x for x in segs if x in known]
+    if not here:
+        return g
+    keep = [it for it in items if set(it.get('cities') or []) & set(here)]
+    if not keep:
+        return None
+    return dict(g, items=keep)
 
 def _ad_group(kind, path, slot='foot', page=False):
     """這一頁這個版位要用哪一組商品。頁面專屬的優先。
@@ -2537,6 +2576,10 @@ def adbox(kind, path, slot='foot', page=False):
     # 接在「看 Klook 上全部的…」後面才通順。
     _g = _ad_group(kind, path, slot, page)
     _own = bool(_ad_page(path)) and (page or slot == _AD_PAGE_SLOT)
+    if kind == 'transfer' and not _own:
+        _g = _transfer_city_filter(_g, path)
+        if _g is None:
+            return ''
     if _g.get('title'):
         title, sub = _g['title'], _g.get('sub') or sub
         # 頁面專屬商品的圖示要跟著商品走。沿用輪替到的那個類型的圖示，
@@ -3003,7 +3046,7 @@ def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
             f'<span class="ci">{p["icon"]}</span>'
             f'<span class="ct"><b>{html.escape(headline)}</b><s>{html.escape(sub)}</s></span>'
             f'<span class="ca">→</span></a>'
-            + (agoda_alt(hotel_city, city_name) if kind == 'hotel' and 'trip.com' in _h else ''))
+            + (agoda_alt(hotel_city, city_name, ci, co) if kind == 'hotel' and 'trip.com' in _h else ''))
 
 def partner_links(city_name, hotel_city, slug=None):
     """保留給尚未改為情境式配置的頁面（航線頁、deal 貼文），至多兩個連結。"""
@@ -3424,6 +3467,8 @@ def _ad_inject(path, content):
     if i < 0:
         return content
     box = adbox(kind, path)
+    # 這個城市沒有接送商品（新千歲、仙台…）就不放。試過改放通用行程，
+    # 結果新千歲那頁出現大阪環球影城，一樣是別的城市的東西。
     if not box:
         return content
     content = content[:i] + box + content[i:]
@@ -4007,6 +4052,20 @@ def _tiger_sentence(name, g):
             f'<a href="{html.escape(tiger_url(g["o"], g["d"], g["dep"], ""))}" target="_blank" rel="nofollow noopener">到虎航官網看這天</a>。'
             f'比價網站常常查不到這條航線，要直接查虎航官網。')
 
+# 城市頁 → 機場進市區頁（頁面本身在後面的 airport-city.json 區塊產生）
+CITY_AIRPORT_PAGES = {
+    'tokyo': [('/tokyo/narita-airport-to-city/', '成田機場到市區'), ('/tokyo/haneda-airport-to-city/', '羽田機場到市區')],
+    'osaka': [('/osaka/kansai-airport-to-city/', '關西機場到大阪、京都')],
+    'sapporo': [('/sapporo/new-chitose-airport-to-city/', '新千歲機場到札幌')],
+    'nagoya': [('/nagoya/chubu-airport-to-city/', '中部機場到名古屋')],
+    'fukuoka': [('/fukuoka/fukuoka-airport-to-city/', '福岡機場到博多、天神')],
+    'okinawa': [('/okinawa/naha-airport-to-city/', '那霸機場到市區')],
+    'sendai': [('/sendai/sendai-airport-to-city/', '仙台機場到仙台站')],
+    'hiroshima': [('/hiroshima/hiroshima-airport-to-city/', '廣島機場到廣島站')],
+    'hakodate': [('/hakodate/hakodate-airport-to-city/', '函館機場到函館站')],
+    'kagoshima': [('/kagoshima/kagoshima-airport-to-city/', '鹿兒島機場到市區')],
+}
+
 # ---------- 城市頁 ----------
 for slug,name,codes,reg,hotelcity in CITIES:
     fs=by_city.get(slug,[])
@@ -4020,6 +4079,16 @@ for slug,name,codes,reg,hotelcity in CITIES:
     _altb = min(_altc, key=lambda a: a[3]) if _altc else None
     # 資料庫裡沒有直飛紀錄（零筆，或只有轉機票）時，看虎航官網有沒有直飛
     _tgd = None if any(x['tr'] == 0 for x in fs) else _tiger_direct(codes)
+    # 描述的出發地照這頁實際有票價的機場寫。以前固定寫「台北、台中、高雄」，
+    # 17 頁根本沒有台中出發的紀錄。
+    _ocity = {'TPE': '台北', 'TSA': '台北', 'RMQ': '台中', 'KHH': '高雄', 'TNN': '台南'}
+    _oseen = []
+    for _oc in ('TPE', 'TSA', 'RMQ', 'KHH', 'TNN'):
+        if any(x['o'] == _oc for x in fs) and _ocity[_oc] not in _oseen:
+            _oseen.append(_ocity[_oc])
+    _ostr = '、'.join(_oseen) if _oseen else '台灣'
+    # 「費用試算」只有在轉乘方案查得到車資時才寫進標題，否則表格只會寫「交通另計」。
+    _alt_cost = any(x[4] for x in (ALT.get(slug) or []))
     if _tgd:
         title=f'{name}機票｜台灣虎航直飛，官網單程最低 {money(_tgd["price"])}（{NOW.year}年更新）'
         desc=(f'台灣虎航有{"、".join(ORI[o] for o in _tgd["oris"])}直飛{name}，'
@@ -4028,7 +4097,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
     elif anchor and not _altb:
         pt=('來回' if anchor['rt'] else '單程')
         title=f'{name}機票｜台灣飛{name}最低 {money(anchor["price"])} {pt}含稅（{NOW.year}年更新）'
-        desc=(f'台北、台中、高雄飛{name}的便宜機票整理，目前最低 {money(anchor["price"])} {pt}含稅，'
+        desc=(f'{_ostr}飛{name}的便宜機票整理，目前最低 {money(anchor["price"])} {pt}含稅，'
               f'由{anchor["airname"]}提供。共 {len(fs)} 筆票價，含航空公司、日期與轉機資訊，每日更新。')
     elif _altb:
         _pt=('來回' if anchor['rt'] else '單程')
@@ -4038,11 +4107,13 @@ for slug,name,codes,reg,hotelcity in CITIES:
               f'但改飛{_via}再搭{_altb[5]}（{_altb[6]}）總計約 {money(_altb[3])}，'
               f'省下 {money(anchor["price"]-_altb[3])}。本頁同時提供直飛票價與轉乘方案試算，每日更新。')
     else:
-        title=f'{name}機票｜台灣沒有直飛？鄰近機場轉乘方案與費用試算'
+        title=(f'{name}機票｜台灣沒有直飛？鄰近機場轉乘方案'
+               + ('與費用試算' if _alt_cost else '與交通時間'))
         a=ALT.get(slug) or []
         via='、'.join(CITY[x[0]][1] for x in a if CITY.get(x[0]))
         desc=(f'台灣目前沒有直飛{name}的便宜機票。'
-              + (f'可改飛{via}再轉乘日本國內交通，本頁提供路線、時間與費用試算。' if via
+              + (f'可改飛{via}再轉乘日本國內交通，本頁提供路線、時間'
+                 + ('與費用試算。' if _alt_cost else '與交通方式。') if via
                  else f'本頁提供{name}機票即時查詢與住宿建議。'))
     airs=collections.Counter(x['airname'] for x in fs)
     oris=collections.Counter(x['o'] for x in fs)
@@ -4064,8 +4135,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
         # 只要這個數字不是 Trip.com 的，就要講清楚。不論 Trip.com 是貴是便宜，
         # 或根本沒有可對照的紀錄。讀者點進去對不到價，是這個網站最不該犯的錯。
         if anchor.get('gate') and anchor['gate'] != 'Trip.com':
-            _gn = gate_info(anchor.get('gate', ''))[0]
-            intro += f'這筆紀錄來自 {html.escape(_gn)}，台灣讀者較陌生；'
+            intro += gate_note(anchor.get('gate', '')) + '；'
             if _tc_best:
                 intro += (f'<b>同樣是{pt}，只看 Trip.com 的最低紀錄是 '
                           f'{money(_tc_best["price"])}</b>'
@@ -4141,6 +4211,25 @@ for slug,name,codes,reg,hotelcity in CITIES:
         ows=sorted([x for x in fs if not x['rt']],key=lambda x:x['price'])[:8]
         body+=search_form(f'查台灣飛{name}的即時票價',
               '選好日期即可查詢目前實際可訂的價格。', 'TPE', codes[0])
+        # 2026-12-03 健檢：住宿按鈕原本只在第 16 屏（整頁約 21 屏），前面是 12 屏的票價卡片。
+        # 唯一一筆成交是從機票連結進 Trip.com 後改訂飯店，這條路有人走，所以查完機票就先給一次。
+        # trip_sub1 用 slug.hotel_top，和下面原本那顆（slug）分開算。
+        _thr = br or bo
+        _tci = _thr['dep'] if _thr else ''
+        _tco = (_thr['ret'] if _thr and _thr['ret'] else '')
+        _tlbl = (f'直接查 {_tci[5:].replace("-","/")}–{_tco[5:].replace("-","/")} 這幾晚的{hotelcity}房價'
+                 if _tci and _tco else '')
+        if hotelcity in ((P['hotel'].get('city_ids') or {})) and _tlbl:
+            body += cta('hotel', name, hotelcity, f'機票之外，{name}住宿也一起查',
+                        _tlbl, track=f'{slug}.hotel_top', ci=_tci, co=_tco)
+        elif _tlbl and agoda_url(hotelcity, _tci, _tco):
+            # 沒有 Trip.com 城市 ID 的 27 城走 Agoda，一樣帶這組日期
+            _tau = agoda_url(hotelcity, _tci, _tco)
+            body += (f'<a class="cta" href="{html.escape(_tau)}" target="_blank" rel="{_rel(_tau)}">'
+                     f'<span class="ci">{P["hotel"]["icon"]}</span>'
+                     f'<span class="ct"><b>{html.escape(f"機票之外，{name}住宿也一起查")}</b>'
+                     f'<s>{html.escape(_tlbl.replace("房價", "房價（Agoda）"))}</s></span>'
+                     f'<span class="ca">→</span></a>')
         body+=(f'<h2 id="ref">近期行情參考</h2><p class="lede">'
                f'以下是 {NOWS} 從各訂票通路蒐集到的<b>近期最低紀錄</b>，用來判斷目前價格算不算便宜。'
                f'紀錄來源平台已標示於每張卡片上；<b>這些價格不代表現在仍可訂購</b>，'
@@ -4214,6 +4303,12 @@ for slug,name,codes,reg,hotelcity in CITIES:
             _hsub = f'到 {_hb} 查{hotelcity}房價，繁體中文、台幣計價'
         body+=cta('hotel',name,hotelcity,f'看好機票了？接著找{name}的住宿',
                   _hsub, track=slug, ci=_ci, co=_co)
+        # 買完機票、訂好住宿，下一步是落地怎麼進市區（2026-12-03 健檢：這 11 頁會連回城市頁，城市頁卻沒連過去）
+        _apl = CITY_AIRPORT_PAGES.get(slug) or []
+        if _apl:
+            body += (f'<p class="lede">落地之後：'
+                     + '、'.join(f'<a href="{U(u)}">{html.escape(t)}怎麼選</a>' for u, t in _apl)
+                     + '（各種交通方式的車資、時間、末班車，數字都查自業者官網）。</p>')
         # 東京另有青旅專頁：清晨回程的最後一晚不能訂市區，那件事在這裡講不完
         if slug == 'tokyo' and HS_MIN:
             body += (f'<p class="lede">想住便宜一點？'
@@ -8491,7 +8586,7 @@ if RS2:
       + _rs_cards
       + '<h2>三條路，看你是哪家電信</h2>' + _rs_routes
       + cta('esim', '日本', '東京', '走 eSIM 這條路的話',
-            '232 個方案比過單價，台灣門號留著收簡訊、上網另外買')
+            '到 Klook 看全部日本 eSIM，台灣門號留著收簡訊、上網另外買')
       + _rs_am
       + '<h2>出國前後的檢查清單</h2>'
       + f'<div class="tldr"><ul>{_rs_check}</ul></div>'
@@ -8685,7 +8780,7 @@ if PV:
         '各家手機的選單名稱不一樣，以官網的圖文步驟為準。</p>'
       + '<h2>三種買法共通的規則</h2>' + _pv_common
       + cta('esim', '日本', '東京', '不想自己註冊、沒有 JCB 卡的話',
-            '旅遊平台的日本 eSIM，232 個方案比過單價')
+            '到 Klook 看全部日本 eSIM，不用註冊也不用 JCB 卡')
       + '<h2>這頁查不到的部分</h2>'
       + f'<ul class="lede">{_pv_un}</ul>'
       + '<h2>常見問題</h2>' + pv_html
@@ -20720,8 +20815,11 @@ if RP and _ES.get('products') and PV:
                 if q['mode'] == 'daily' and (q['gb'] or 0) < U:
                     continue
                 lab = {'total': '總流量', 'daily': '每日', 'unlimited': '吃到飽'}[q['mode']]
+                # 第三欄是商品頁：表上挑出來的那個方案要能直接點過去（2026-12-03 健檢：
+                # 綠色最便宜那格原本沒有連結，讀者看完表沒有下一步）
                 cand = (q['price'], f'「{_RV_SHORT.get(p["id"], p["name"][:12])}」{q["days"]} 天'
-                        f'{"" if q["mode"] == "unlimited" else " " + q["label"]}（{lab}）')
+                        f'{"" if q["mode"] == "unlimited" else " " + q["label"]}（{lab}）',
+                        klook(p['url'], 'esim_page'))
                 if best is None or cand[0] < best[0]:
                     best = cand
         return best
@@ -20751,7 +20849,11 @@ if RP and _ES.get('products') and PV:
     def _rv_cell(r, lo):
         if not r:
             return '<td style="color:var(--dim)">—</td>'
-        return (f'<td class="{"win" if r[0] == lo else ""}"><b>NT${r[0]:,}</b>'
+        _p = f'<b>NT${r[0]:,}</b>'
+        if len(r) > 2 and r[2]:
+            _p = (f'<a href="{html.escape(r[2])}" target="_blank" '
+                  f'rel="nofollow noopener sponsored">{_p}</a>')
+        return (f'<td class="{"win" if r[0] == lo else ""}">{_p}'
                 f'<br><small style="color:var(--dim)">{html.escape(r[1])}</small></td>')
 
     def _rv_u(U):
@@ -20856,7 +20958,8 @@ if RP and _ES.get('products') and PV:
       + f'<p class="disc">每一格是那家（或那個通路）在這個情境下最便宜的方案，綠色是同一列最便宜的。'
         f'漫遊只算月租型門號、單買一個方案；定量包要在效期內、總量夠用。'
         f'povo 與 MyJapan+ 是日圓價，用 1 日圓 = {JPY} 元換算，刷卡另有國外交易手續費。'
-        f'「—」是沒有符合這個情境的單一方案。{_rv_end_txt}</p>'
+        f'「—」是沒有符合這個情境的單一方案。Klook eSIM 那一欄的價格可以點，'
+        f'連到該方案的 Klook 商品頁，是聯盟連結。{_rv_end_txt}</p>'
       + '<h2>三家漫遊方案的差別</h2>'
       + '<div class="tw"><table><thead><tr><th>電信</th><th>計日型的降速</th><th>定量包用完</th>'
         '<th>從什麼時候開始算</th></tr></thead><tbody>' + _rv_cmp + '</tbody></table></div>'
@@ -20879,7 +20982,7 @@ if RP and _ES.get('products') and PV:
         f'<a href="{U("/japan-povo-esim/")}">買法與兌換碼的規則在這裡</a>。</li>'
         '</ul></div>'
       + cta('esim', '日本', '東京', '走 eSIM 這條路的話',
-            '五個 Klook 商品、232 個方案的每日單價')
+            '到 Klook 看全部日本 eSIM 方案')
       + '<h2>常見問題</h2>' + rv_html
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-esim/")}"><b>📱 日本 eSIM 比較</b>'
@@ -21252,16 +21355,16 @@ for cslug in CITY:
                          if x.get('gate') == 'Trip.com'], ab['rt'])
             if _tcb:
                 _t2 = _tcb['price'] + twd * 2
-                _disc = (f'<p class="disc">飛{aname}的這筆 {money(ab["price"])} 來自 '
-                         f'{html.escape(_gn)}，台灣讀者較陌生。同樣是{_ablbl}，'
+                _disc = (f'<p class="disc">飛{aname}最低 {money(ab["price"])}，'
+                         + gate_note(_abg) + f'。同樣是{_ablbl}，'
                          f'只看 Trip.com 的最低是 <b>{money(_tcb["price"])}</b>'
                          f'（{html.escape(_tcb["airname"])}，{_tcb["dep"]} 出發），'
                          f'這樣總計約 {money(_t2)}'
                          + (f'，仍比直飛省 {money(own - _t2)}。'
                             if _t2 < own else '，就不比直飛便宜了。') + '</p>')
             else:
-                _disc = (f'<p class="disc">飛{aname}的這筆 {money(ab["price"])} 來自 '
-                         f'{html.escape(_gn)}，台灣讀者較陌生；目前沒有 Trip.com 的'
+                _disc = (f'<p class="disc">飛{aname}最低 {money(ab["price"])}，'
+                         + gate_note(_abg) + f'；目前沒有 Trip.com 的'
                          f'{_ablbl}紀錄可以對照，實際票價請點連結確認。</p>')
         desc=(f'直飛{cname}最低 {money(own)}，改飛{aname}（{money(ab["price"])} {_ablbl}）'
               f'再搭{mode}（{tm}），總計約 {money(total_v)}，省下 {money(own-total_v)}。')
@@ -29856,6 +29959,15 @@ BH = (json.load(open('budget-hotels.json', encoding='utf-8'))
       if os.path.exists('budget-hotels.json') else None)
 if BH:
     _bh_s = BH['sample']; _bh_n = _bh_s['nights']
+    # 價格是 checked 那天查的那幾晚，文字照實寫那幾晚；但連結不能帶已經過去的日期
+    # （2026-12-03 健檢：6 個 Trip.com 連結都還帶 10/4–10/8）。過期就改帶約一個月後的
+    # 週日起算同樣晚數，對齊到週日，頁面一週才變一次。
+    _bh_ci, _bh_co = _bh_s['checkin'], _bh_s['checkout']
+    if datetime.date.fromisoformat(_bh_ci) <= NOW.date() + datetime.timedelta(days=3):
+        _bh_d = NOW.date() + datetime.timedelta(days=30)
+        _bh_d += datetime.timedelta(days=(6 - _bh_d.weekday()) % 7)
+        _bh_ci = _bh_d.isoformat()
+        _bh_co = (_bh_d + datetime.timedelta(days=_bh_n)).isoformat()
     _bh_cl = BH['cluster']; _bh_bm = BH['benchmark']
     _BSM = '<br><small style="color:var(--dim)">'
 
@@ -29865,7 +29977,7 @@ if BH:
 
     def _bh_trip(hid, sub):
         q = {'cityId': BH['city_id'], 'hotelId': hid,
-             'checkIn': _bh_s['checkin'], 'checkOut': _bh_s['checkout'],
+             'checkIn': _bh_ci, 'checkOut': _bh_co,
              'adult': _bh_s['adult'], 'children': 0, 'crn': 1,
              'curr': 'TWD', 'locale': 'zh-TW'}
         q.update(_bh_aff)
@@ -29982,7 +30094,7 @@ if BH:
     _bh_list = (f'https://tw.trip.com/hotels/list?cityId={BH["city_id"]}&countryId=78'
                 f'&cityName={urllib.parse.quote("東京")}'
                 f'&destName={urllib.parse.quote("東京")}&searchType=CT'
-                f'&checkin={_bh_s["checkin"]}&checkout={_bh_s["checkout"]}'
+                f'&checkin={_bh_ci}&checkout={_bh_co}'
                 f'&crn=1&adult={_bh_s["adult"]}&listFilters=17~3*17*3'
                 f'&curr=TWD&locale=zh-TW'
                 + ''.join(f'&{k}={v}' for k, v in _bh_aff.items())

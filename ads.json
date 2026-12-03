@@ -96,7 +96,13 @@
      "note": "可選接機或送機",
      "star": "4.9",
      "booked": "20K+",
-     "url": "https://www.kkday.com/zh-tw/product/129909"
+     "url": "https://www.kkday.com/zh-tw/product/129909",
+     "cities": [
+      "osaka",
+      "kobe",
+      "kyoto",
+      "nara"
+     ]
     },
     {
      "id": "151505",
@@ -104,7 +110,10 @@
      "note": "可選中文或日文司機",
      "star": "4.8",
      "booked": "10K+",
-     "url": "https://www.kkday.com/zh-tw/product/151505"
+     "url": "https://www.kkday.com/zh-tw/product/151505",
+     "cities": [
+      "tokyo"
+     ]
     },
     {
      "id": "138060",
@@ -112,7 +121,10 @@
      "note": "含 JUNGLIA 接送",
      "star": "4.9",
      "booked": "2K+",
-     "url": "https://www.kkday.com/zh-tw/product/138060"
+     "url": "https://www.kkday.com/zh-tw/product/138060",
+     "cities": [
+      "okinawa"
+     ]
     },
     {
      "id": "268770",
@@ -120,9 +132,13 @@
      "note": "KIX／ITM 往返大阪",
      "star": "4.8",
      "booked": "5K+",
-     "url": "https://www.kkday.com/zh-tw/product/268770"
+     "url": "https://www.kkday.com/zh-tw/product/268770",
+     "cities": [
+      "osaka"
+     ]
     }
-   ]
+   ],
+   "_cities": "cities：這個商品服務哪些城市（網址裡的城市代稱）。網址帶城市的頁面只放該城市的商品，一個都沒有就不放接送版位；不分城市的頁面全部列出。2026-12-03 健檢：熊本、松山等城市頁原本出現關西、成田、那霸的接送。"
   },
   "activity2": {
    "title": "日本行程與門票",
