@@ -315,6 +315,13 @@ def agoda_url(city, ci='', co=''):
         u += f'&checkin={ci}&checkout={co}'
     return u
 
+def agoda_tip(style=''):
+    """Agoda 連結旁的短提醒（2026-12-03 訂房比價頁實測：帶合作參數時，有些房源少了自動套用的折扣碼）。"""
+    st = f' style="{style}"' if style else ''
+    return (f'<p class="disc"{st}>Agoda 連結帶合作參數，實測有些房源會少掉自動套用的折扣碼；'
+            '查到房之後，建議直接開 Agoda 再搜一次同一間房比總價'
+            f'（<a href="{U("/hotel-price-check/")}">實測</a>）。</p>')
+
 def agoda_alt(city, name='', ci='', co=''):
     """Trip.com 住宿按鈕下面的 Agoda 比價連結（2026-12-01 使用者：「多放一些 Agoda 訂房連結」）。
 
@@ -326,7 +333,8 @@ def agoda_alt(city, name='', ci='', co=''):
     nm = name or city
     return (f'<a class="cta2" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}" '
             'style="display:block;margin:-4px 0 16px;text-align:right;font-size:.86rem;font-weight:700">'
-            f'也到 Agoda 比一下{html.escape(nm)}的住宿 →</a>')
+            f'也到 Agoda 比一下{html.escape(nm)}的住宿 →</a>'
+            + agoda_tip('margin:-12px 0 16px;text-align:right'))
 
 def plink(kind,city='',**kw):
     p=P[kind]; t=p.get('template','')
@@ -3426,6 +3434,9 @@ def _links_disc(hrefs):
     free = list(dict.fromkeys(_host_brand(html.unescape(h)) or '其他網站'
                               for h in hrefs if not _AFF_RE.search(h)))
     if not free:
+        if any('agoda.com' in h for h in hrefs):
+            return ('<p class="disc">以上連結會前往合作訂票平台完成預訂，本站可能獲得分潤。</p>'
+                    + agoda_tip())
         return '<p class="disc">以上連結會前往合作訂票平台完成預訂，本站可能獲得分潤，不影響你的價格。</p>'
     names = '、'.join(free)
     if not any(_AFF_RE.search(h) for h in hrefs):
@@ -3466,6 +3477,17 @@ def _trim_note(content):
             msg = ('這一頁只有 ShopBack 的註冊連結是本站的推薦連結，用它註冊並達到條件時本站會拿到推薦獎勵金，'
                    '不影響你的回饋；其他連結都沒有分潤。<br>\n')
         content = content[:a] + msg + content[b:]
+    # 有 Agoda 連結的頁，頁尾不能再說「不影響你的價格」（2026-12-03 實測帶合作參數可能少掉自動折扣碼）
+    if 'agoda.com/' in body:
+        # 同一頁有好幾個 Agoda 連結時，提醒只留第一個
+        _tips = list(re.finditer(r'<p class="disc"[^>]*>Agoda 連結帶合作參數.*?</p>', content))
+        for m in reversed(_tips[1:]):
+            content = content[:m.start()] + content[m.end():]
+        j = content.find('<p class="note">')
+        content = content[:j] + content[j:].replace(
+            '本站可獲得分潤，不影響你的價格。',
+            '本站可獲得分潤。' if (_tips or '少掉自動折扣碼' in body) else
+            '本站可獲得分潤。Agoda 連結實測可能少掉 Agoda 自動套用的折扣碼，查到房後建議直接開 Agoda 再比一次。')
     return (content.replace('<!--f-->', '').replace('<!--/f-->', '')
                    .replace('<!--a-->', '').replace('<!--/a-->', ''))
 
@@ -4044,7 +4066,7 @@ def _agoda_spot(path, content):
            '<span class="ci">🏨</span>'
            f'<span class="ct"><b>住{html.escape(sp[0])}</b><s>到 Agoda 看{html.escape(sp[0])}的住宿，連過去是整個城市的列表</s></span>'
            '<span class="ca">→</span></a>'
-           '<p class="disc">這是 Agoda 的合作連結，透過它訂房本站可能獲得分潤，不影響你的價格。</p>')
+           '<p class="disc">這是 Agoda 的合作連結，透過它訂房本站可能獲得分潤。</p>' + agoda_tip())
     # 這時 _toc 已經幫 h2 加了 id，所以用 regex 找，不能找字面上的 <h2>常見問題
     for mk in (r'<h2[^>]*>常見問題', r'<h2[^>]*>順便看看'):
         m = re.search(mk, content)
@@ -4448,7 +4470,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<span class="ci">{P["hotel"]["icon"]}</span>'
                      f'<span class="ct"><b>{html.escape(f"機票之外，{name}住宿也一起查")}</b>'
                      f'<s>{html.escape(_tlbl.replace("房價", "房價（Agoda）"))}</s></span>'
-                     f'<span class="ca">→</span></a>')
+                     f'<span class="ca">→</span></a>' + agoda_tip())
         body += dr_table(slug, name)
         body += month_table(slug, name, fs)
         body+=(f'<h2 id="ref">近期行情參考</h2><p class="lede">'
@@ -41074,7 +41096,7 @@ def _fd_hotels(F, slug, checked, city):
             f'<s>價格與供應狀況以該平台為準</s></span><span class="aga">→</span></a>'
             + (f'<a class="adgo" href="{html.escape(agoda_url(_FD_CITY[city][0]))}" target="_blank" rel="nofollow noopener sponsored">'
                f'<span class="agi">🏨</span><span class="agt">也到 Agoda 比一下{html.escape(_FD_CITY[city][0])}的住宿'
-               f'<s>Agoda 沒辦法只看單一車站周邊，連過去是整個城市</s></span><span class="aga">→</span></a>'
+               f'<s>Agoda 沒辦法只看單一車站周邊，連過去是整個城市；實測帶合作參數有些房源會少掉自動折扣碼，查到房後建議直接開 Agoda 再比一次</s></span><span class="aga">→</span></a>'
                if agoda_url(_FD_CITY[city][0]) else '')
             + '</div>'
             f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {checked}，'
