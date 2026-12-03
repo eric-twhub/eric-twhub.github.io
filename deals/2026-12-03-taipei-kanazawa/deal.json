@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-03-taipei-kanazawa",
- "generated": "2026-12-03 12:20",
+ "generated": "2026-12-03 12:30",
  "kind": "fare",
  "origin": "taipei",
  "city": "kanazawa",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 13803,
+ "med": 14053,
  "n_rt": 4,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6945,
+   "price": 7445,
    "dep": "2026-12-31",
    "ret": "2027-01-07",
    "dept": "11:50",
