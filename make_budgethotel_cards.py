@@ -53,7 +53,10 @@ def build(d):
           f'{d["sample"]["nights"]} 晚單人含稅，查證於 {d["checked"]}')
     cl, ot, bm = d['cluster'], d['others'], d['benchmark']
     allr = cl['rows'] + ot['rows']
-    lo = min(allr, key=lambda r: r['total'])
+    # total 是 None：那組日期沒有可訂的房型，照樣列、排最後
+    lo = min((r for r in allr if r.get('total')), key=lambda r: r['total'])
+    tk = lambda r: r.get('total') or 10 ** 9
+    mm = lambda r: _m(r['total']) if r.get('total') else '沒空房'
     # 代表家只從「Booking 評分 ＋ 樣本夠厚」的挑，跟頁面同一套規則。
     # 直接取最高分會挑到 Trip.com 的 9.4／107 則，那正是這一頁自己
     # 在警告的「樣本薄，分數要打折看」，拿它當招牌會自相矛盾；
@@ -63,6 +66,7 @@ def build(d):
     best = max(solid or cl['rows'],
                key=lambda r: (r['score'], r.get('reviews') or 0))
     nights = d['sample']['nights']
+    pct = round(best['total'] / bm['total'] * 100)
     pend = []
     LABELS.clear()
 
@@ -75,7 +79,7 @@ def build(d):
         '<h1>有自己一間房，<br><em>但衛浴共用</em></h1>'
         '<div class="sub">不想睡床位，也不想付商務飯店的錢。'
         f'這中間有一層很少人寫的選擇：{nights} 晚單人含稅 '
-        f'{_m(best["total"])} 上下，是同級商務飯店的四分之一。</div>'
+        f'{_m(best["total"])} 上下，約同級商務飯店的 {pct}%。</div>'
         '<div class="stat">'
         f'<div><b>{len(allr)}</b><span>家實查<br>逐家看評論</span></div>'
         f'<div><b>{_m(lo["total"])}</b><span>最便宜<br>{nights} 晚總價</span></div>'
@@ -88,9 +92,10 @@ def build(d):
 
     # ── 跟商務飯店比 ──
     gap = bm['total'] - best['total']
-    dsc = abs(best['score'] - bm['score'])
+    dsc = best['score'] - bm['score']
+    _hd = (f'分數還高 {dsc:.1f}，' if dsc >= 0 else f'差 {-dsc:.1f} 分，')
     add('<div class="kick">省下多少</div>'
-        f'<h1>差 {dsc:.1f} 分，<br><em>{_m(gap)}</em></h1>'
+        f'<h1>{_hd}<br><em>省 {_m(gap)}</em></h1>'
         '<div class="sub">兩邊都是 Booking 的分數，同一段日期、同樣是單人。'
         '你多付的那筆，買的主要是房間裡那間廁所。</div>'
         '<div class="list">'
@@ -112,18 +117,18 @@ def build(d):
         f'<div class="v z">{_m(lo["total"])}<small>{nights} 晚</small></div></div>'
         '</div>'
         f'<div class="note">{E(bm["_說明"])}</div>',
-        '', '跟商務飯店比一次', f'差 {dsc:.1f} 分，價差 {_m(gap)}')
+        '', '跟商務飯店比一次', f'{_hd}價差 {_m(gap)}')
 
     # ── 南千住那一群 ──
     rows = ''.join(
         f'<div class="row"><div class="nm">{E(r["name"])}'
         f'<s>{E(r["room"])}・{E(r["near"])}<br>{_sc(r)[1]}</s></div>'
-        f'<div class="v">{_m(r["total"])}<small>{_sc(r)[0]} 分</small></div></div>'
-        for r in sorted(cl['rows'], key=lambda x: x['total']))
+        f'<div class="v">{mm(r)}<small>{_sc(r)[0]} 分</small></div></div>'
+        for r in sorted(cl['rows'], key=tk))
     add(f'<div class="kick">{E(cl["name"])}</div>'
         '<h1>便宜的私人房，<br><em>幾乎全在這一區</em></h1>'
         '<div class="legend">舊稱山谷，戰後的簡易旅館區。房間小、衛浴共用、'
-        '位置分偏低，換來的是商務飯店三分之一的價格。'
+        f'位置分偏低，換來的是同級商務飯店約 {pct}% 的價格。'
         '日比谷線直達上野 3 站、銀座不用轉車。</div>'
         f'<div class="list">{rows}</div>',
         '', f'{cl["name"]}那一群', f'{len(cl["rows"])} 家，依價格排')
@@ -167,8 +172,8 @@ def build(d):
     rows = ''.join(
         f'<div class="row"><div class="nm">{E(r["name"])}'
         f'<s>{E(r["area"])}・{E(r["room"])}<br>{_sc(r)[1]}</s></div>'
-        f'<div class="v">{_m(r["total"])}<small>{_sc(r)[0]} 分</small></div></div>'
-        for r in sorted(ot['rows'], key=lambda x: x['total']))
+        f'<div class="v">{mm(r)}<small>{_sc(r)[0]} 分</small></div></div>'
+        for r in sorted(ot['rows'], key=tk))
     add(f'<div class="kick">{E(cl["name"])}以外</div>'
         '<h1>價格跳<em>一個級距</em></h1>'
         f'<div class="legend">{E(ot["_說明"].split("。", 1)[-1])}</div>'

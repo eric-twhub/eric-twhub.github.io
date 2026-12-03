@@ -30253,7 +30253,12 @@ if BH:
         return f'{r["score"]}{_n}'
 
     _bh_all = _bh_cl['rows'] + BH['others']['rows']
-    _bh_lo = min(_bh_all, key=lambda r: r['total'])
+    # total 是 None：那組日期沒有可訂的房型。照樣列出來（拿掉一列也是一種斷言），排最後
+    _bh_has = [r for r in _bh_all if r.get('total')]
+    _bh_lo = min(_bh_has, key=lambda r: r['total'])
+    _bh_tk = lambda r: r.get('total') or 10 ** 9
+    _bh_money = lambda r: (f'<b>{money(r["total"])}</b>' if r.get('total')
+                           else '<span class="dimcell">這組日期沒空房</span>')
     # 代表家只從「Booking 評分 ＋ 樣本夠厚」的挑。本頁自己的論點就是 Trip.com 分數
     # 偏高、小樣本要打折，拿 Trip.com 的 9.4／107 則當招牌會自相矛盾；
     # 跟商務飯店對比時也才是同一個平台的分數，比得過去。
@@ -30262,6 +30267,10 @@ if BH:
     _bh_best = max(_bh_solid or _bh_cl['rows'],
                    key=lambda r: (r['score'], r.get('reviews') or 0))
     _bh_save = _bh_bm['total'] - _bh_best['total']
+    # 「是同級商務飯店的四分之一」原本寫死，1 月淡季商務飯店變便宜就不成立了，改用算的
+    _bh_pct = round(_bh_best['total'] / _bh_bm['total'] * 100)
+    _bh_dsc = _bh_best['score'] - _bh_bm['score']
+    _bh_jy = next((r for r in _bh_cl['rows'] if r.get('official_twd')), None)
 
     # 分享圖卡。張數與標題由 make_budgethotel_cards.py 隨資料產生。
     _bhi = 'tokyo/budget-hotel/cards/index.json'
@@ -30299,26 +30308,26 @@ if BH:
             '訂房前請以訂房頁顯示的為準。</p>')
 
     _bh_crows = ''
-    for r in sorted(_bh_cl['rows'], key=lambda r: r['total']):
+    for r in sorted(_bh_cl['rows'], key=_bh_tk):
         _w = (f'{_BSM}⚠️ {html.escape(r["warn"])}</small>' if r.get('warn') else '')
         _o = (f'{_BSM}官網 {money(r["official_twd"])}</small>' if r.get('official_twd') else '')
         _bh_crows += (
             f'<tr><td><b>{html.escape(r["name"])}</b>{_BSM}{html.escape(r["room"])}・'
             f'{html.escape(r["near"])}</small></td>'
             f'<td>{_bh_score(r)}</td>'
-            f'<td><b>{money(r["total"])}</b>{_o}</td>'
+            f'<td>{_bh_money(r)}{_o}</td>'
             f'<td>{html.escape(r.get("note", ""))}{_w}</td>'
             f'<td>{_bh_btn(r)}</td></tr>')
 
     _bh_orows = ''
-    for r in sorted(BH['others']['rows'], key=lambda r: r['total']):
+    for r in sorted(BH['others']['rows'], key=_bh_tk):
         _w = (f'{_BSM}⚠️ {html.escape(r["warn"])}</small>' if r.get('warn') else '')
         _sr = (f'{_BSM}{html.escape(r["total_src"])}</small>' if r.get('total_src') else '')
         _bh_orows += (
             f'<tr><td><b>{html.escape(r["name"])}</b>{_BSM}{html.escape(r["room"])}</small></td>'
             f'<td>{html.escape(r["area"])}</td>'
             f'<td>{_bh_score(r)}</td>'
-            f'<td><b>{money(r["total"])}</b>{_sr}</td>'
+            f'<td>{_bh_money(r)}{_sr}</td>'
             f'<td>{html.escape(r.get("note", ""))}{_w}</td>'
             f'<td>{_bh_btn(r)}</td></tr>')
 
@@ -30359,17 +30368,20 @@ if BH:
       f'本站在 {BH["checked"]} 查 {_bh_s["checkin"]} – {_bh_s["checkout"]} 這 {_bh_n} 晚、'
       f'單人含稅的實際可訂價格，共用衛浴的私人房從 {money(_bh_lo["total"])} 起，'
       f'評分站得住腳的大約 {money(_bh_best["total"])}。'
-      f'同期間附私人衛浴的商務飯店（{_bh_bm["name"]}，{_bh_bm["score"]} 分）最低要 '
+      f'同一組日期，附私人衛浴的商務飯店（{_bh_bm["name"]}，{_bh_bm["score"]} 分）要 '
       f'{money(_bh_bm["total"])}，差了 {money(_bh_save)}。'),
      ('為什麼便宜的旅館都集中在南千住？',
       f'{_bh_cl["_說明"]}'),
      ('共用衛浴會很不方便嗎？',
       '看旅館怎麼配置。明月酒店的住客普遍說衛浴「很乾淨也很大間」，還有小浴場；'
-      '加優酒店則是廁所、浴室、吹吹風機的空間完全分開，用起來比較麻煩。'
+      '加優酒店則是廁所、浴室、吹風機的空間完全分開，用起來比較麻煩。'
       '這件事房價看不出來，要去翻評論。'),
      ('官網會比訂房網便宜嗎？',
       f'{_OF["rule"]}加優酒店官網住 3 晚以上每晚 ¥3,400，4 晚約 '
-      f'{money(3591 - 751)}，比 Booking 便宜 22%；但明月酒店的官網直接把訂房導去 Booking，'
+      f'{money(_bh_jy["official_twd"])}，'
+      + (f'比 Booking 的 {money(_bh_jy["total"])} 便宜 {round((_bh_jy["total"] - _bh_jy["official_twd"]) / _bh_jy["total"] * 100)}%'
+         if _bh_jy["official_twd"] < _bh_jy["total"] else f'沒有比 Booking 的 {money(_bh_jy["total"])} 便宜')
+      + '；但明月酒店的官網直接把訂房導去 Booking，'
       'OCICA 押上的官網反而是全部通路裡最貴的。'),
      ('清晨落地的紅眼班機，這些旅館進得去嗎？',
       '多半不行。加優櫃檯 07:30 開、明月 08:00 開，算是這群裡最友善的；'
@@ -30388,7 +30400,7 @@ if BH:
     write('tokyo/budget-hotel/index.html',
       head(f'東京便宜旅館｜共用衛浴的私人房，{_bh_n} 晚 {money(_bh_lo["total"])} 起',
            f'不想睡床位、也不想付商務飯店的錢？東京有一整區的廉價旅館提供共用衛浴的私人房，'
-           f'{_bh_n} 晚單人含稅 {money(_bh_best["total"])} 上下，是同級商務飯店的四分之一。'
+           f'{_bh_n} 晚單人含稅 {money(_bh_best["total"])} 上下，約同級商務飯店的 {_bh_pct}%。'
            f'{BH["checked"]} 實查 {len(_bh_all)} 家，附每一家的弱點與官網比價。',
            'tokyo/budget-hotel/',
            '<script type="application/ld+json">' + _bh_ld + '</script>')
@@ -30396,11 +30408,11 @@ if BH:
       + '<h1>東京便宜旅館：有自己一間房，但衛浴共用</h1>'
       + f'<p class="lede">不想睡床位，也不想付商務飯店的錢。這中間有一層很少人寫的選擇：'
         f'<b>共用衛浴的私人房</b>。{_bh_n} 晚 {money(_bh_best["total"])} 上下，'
-        f'是同級商務飯店的四分之一。代價是衛浴要共用，而且幾乎全部集中在同一區。</p>'
+        f'約同級商務飯店的 {_bh_pct}%。代價是衛浴要共用，而且幾乎全部集中在同一區。</p>'
       + f'<div class="today"><div class="tday">查證於 {BH["checked"]}'
         f'　·　樣本 {_bh_s["checkin"]} – {_bh_s["checkout"]}，{_bh_n} 晚單人含稅</div>'
         f'<div class="tans">{len(_bh_all)} 家實查，{money(_bh_lo["total"])} – '
-        f'{money(max(r["total"] for r in _bh_all))}</div>'
+        f'{money(max(r["total"] for r in _bh_has))}</div>'
         f'<div class="tsub">{html.escape(_bh_s["note"])}。'
         f'評分以 Booking 為準，樣本太小或 Booking 沒收的才用 Trip.com 並標明。'
         f'房價每天變動，本頁是查價當天的快照。</div></div>'
@@ -30416,7 +30428,8 @@ if BH:
         f'<td>{money(_bh_bm["total"])}</td></tr>'
       + '</tbody></table></div>'
       + f'<p class="disc">{html.escape(_bh_bm["_說明"])}兩邊都是 Booking 的分數，'
-        f'只差 {abs(_bh_best["score"] - _bh_bm["score"]):.1f} 分，價差 {money(_bh_save)}，'
+        + (f'旅館的分數還高 {_bh_dsc:.1f} 分' if _bh_dsc >= 0 else f'只差 {-_bh_dsc:.1f} 分')
+        + f'，價差 {money(_bh_save)}，'
         f'你多付的那筆，買的主要是房間裡那間廁所。</p>'
       + f'<h2>便宜的私人房，幾乎全在{html.escape(_bh_cl["name"])}</h2>'
       + f'<p class="lede">{html.escape(_bh_cl["_說明"])}</p>'
