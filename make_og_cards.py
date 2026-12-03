@@ -21,7 +21,7 @@ import html as htm
 W, H = 1200, 630
 # 版面改過就換這個字串，所有卡片的指紋會跟著變，CI 下一次跑會全部重產。
 # 不在本機 --force 重跑是因為字型不同：CI 裝的是 Noto，本機會變成蘋方。
-DESIGN = "2026-11-17 改名日本旅遊小卡，圖示換富士小卡"
+DESIGN = "2026-11-17 改名日本旅遊小卡，圖示換富士小卡｜2026-12-03 標題平衡斷行（不讓最後一個字掉到下一行）"
 OUT = "og"
 MANIFEST = "og-manifest.json"
 STATE = os.path.join(OUT, ".hash.json")
@@ -57,7 +57,7 @@ body{background:#141210;color:#f5f2ee;
  display:flex;align-items:center;gap:17px}
 .brand svg{display:block;flex:0 0 auto}
 .h{font-size:%dpx;font-weight:800;line-height:1.22;letter-spacing:-.02em;
- position:relative;max-width:1020px}
+ position:relative;max-width:1020px;text-wrap:balance}
 .foot{display:flex;align-items:center;gap:18px;position:relative}
 .bar{width:54px;height:5px;background:#fb923c;border-radius:3px}
 .site{font-size:25px;color:#8a837c;letter-spacing:.02em}
