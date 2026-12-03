@@ -2189,6 +2189,7 @@ def topnav(cur=''):
             + link('/japan-flight-fuji/', '🗻 看富士山坐哪邊')
             + link('/japan-ski-baggage/', '🎿 雪具託運')
             + link('/japan-ski-lift-ticket/', '🎟️ 雪票早鳥')
+            + link('/japan-ski/', '⛷️ 雪場纜車票怎麼買')
             + link('/japan-burton-rental/', '🏂 Burton 租雪板'))
 
     # 訂完票之後才會看的東西。同一層放太多會找不到，所以分兩組小標。
@@ -2588,7 +2589,9 @@ _AD_MAP = [
     ('hotel-price-check', 'transfer'), ('threads-japan', 'activity2'),
     ('japan-flight-good-times', 'activity2'),
 ]
-_AD_SKIP = ('deals/', 'cards/', 'posts/')
+_AD_SKIP = ('deals/', 'cards/', 'posts/',
+            # 雪場纜車票頁自己帶三個版位（纜車票、交通、附近活動），自動版位不要再疊
+            'japan-ski/')
 
 # 刻意不放廣告的頁。這兩頁談的是別人的死亡，把版位掛上去會變成另一回事。
 # 列在這裡是為了和「新頁面忘了加進 _AD_MAP」區分開，否則建置時的提醒會一直跳，
@@ -3864,7 +3867,7 @@ _STK_PREFIX = sorted({
     '/japan-tokyo-tower/': 'xmas/tower', '/japan-skytree/': 'xmas/skytree', '/japan-chiikawa-park/': 'xmas/gift',
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
-    '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier',
+    '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier', '/japan-ski/': 'st/skier',
     '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
@@ -7381,6 +7384,7 @@ if os.path.exists('ski.json'):
           + fare_cta('sapporo', '札幌現在多少錢')) if _skfare else '')
       + '<h2>常見問題</h2>' + sk_html
       + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b>'
         f'<s>折扣、截止日與気象庁 的降雪預報</s></a>'
       + f'<a class="ct" href="{U("/japan-flight-baggage/")}"><b>🧳 廉航行李費</b>'
@@ -7788,6 +7792,7 @@ if os.path.exists('ski-ticket.json'):
       + f'<ul class="lede">{_unver}</ul>'
 
       + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-resort/")}"><b>🏔 雪場官網現場價</b>'
         f'<s>早鳥票不一定比較便宜，33 個雪場逐一對過</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🎿 雪具託運</b>'
@@ -31705,6 +31710,7 @@ if os.path.exists('skiresort.json'):
       + f'<div class="tldr"><ul>{_sr_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b>'
         f'<s>24 個雪場的折扣、截止日與降雪預報</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🎿 雪具託運</b>'
@@ -31719,6 +31725,219 @@ if os.path.exists('skiresort.json'):
         f'本站與文中任何售票通路沒有合作關係。</p>'
       + foot())
     pages.append(('/japan-ski-resort/', 0.8))
+
+# ---------- 雪場纜車票怎麼買：每個雪場一頁＋總覽 ----------
+# 2026-12-04 使用者：「整理全日本滑雪場，每個雪場研究怎麼買纜車票比較便宜，列出購買方式和連結，
+# 廣告放雪場附近的相關活動，有賣雪場門票最好」。先試做 10 個。
+# 資料在 ski-resorts.json：官網票價全部照官網抄、每個數字附出處；日本通路查不到寫「查不到」不寫「沒有」。
+# 平台商品（KKday／Klook）只放商品名與副標，不寫價格（ad-slots 規則）；KKday 每支都再對 1% 清單。
+# 這些頁面自己帶三個版位，_AD_SKIP 有 'japan-ski/'，自動版位不會再疊一次。
+if os.path.exists('ski-resorts.json'):
+    SKR = json.load(open('ski-resorts.json', encoding='utf-8'))
+    if _KK1 is None:
+        _KK1 = {str(x) for x in json.load(open('kkday-1pct.json', encoding='utf-8'))['ids']}
+    _sk_lk = lambda u, t='出處': (f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{t}</a>'
+                                 if u else '')
+
+    def _sk_src(src):
+        """出處可以是一個網址或一串網址；一串就編號。"""
+        if not src:
+            return ''
+        if isinstance(src, str):
+            return _sk_lk(src)
+        return '・'.join(_sk_lk(u, f'出處 {i}') for i, u in enumerate(src, 1))
+
+    def _sk_p(v):
+        """價格欄：數字加 ¥ 與千分位，字串（「官網沒寫」之類）照抄並用淡色。"""
+        if v is None or v == '':
+            return '<small style="color:var(--dim)">官網沒寫</small>'
+        if isinstance(v, (int, float)):
+            return f'¥{int(v):,}'
+        s = str(v)
+        if re.fullmatch(r'[\d,]+', s):
+            return f'¥{int(s.replace(",", "")):,}'
+        if any(k in s for k in ('沒寫', '查不到', '讀不到', '未公布', '未查到')):
+            return f'<small style="color:var(--dim)">{html.escape(s)}</small>'
+        return html.escape(s)
+
+    def _sk_items(R, slot):
+        """版位商品：KKday 的對 1% 清單，掉進去就整個建置停下來，免得默默變 1%。"""
+        box = (R.get('ads') or {}).get(slot) or {}
+        out = []
+        for it in box.get('items') or []:
+            pv = it['provider']
+            if pv == 'kkday':
+                if str(it['id']) in _KK1:
+                    raise SystemExit(f'ski-resorts.json {R["slug"]} {slot} 的 KKday {it["id"]} 在 1% 清單裡，換一支')
+                url = f'https://www.kkday.com/zh-tw/product/{it["id"]}'
+            else:
+                url = f'https://www.klook.com/zh-TW/activity/{it["id"]}/'
+            out.append({'provider': pv, 'url': url, 'name': it['name'], 'area': it.get('area', ''),
+                        'note': it.get('note', '')})
+        return box, out
+
+    def _sk_ad(R, slot):
+        box, items = _sk_items(R, slot)
+        if not items:
+            return ''
+        return adbox_tickets(items, f'ski-{R["slug"]}-{slot}', box['title'], box.get('sub', ''),
+                             box.get('note', ''))
+
+    _SK_ALL = [SKR['resorts'][s] for s in SKR['order']]
+    _sk_names = {R['slug']: R['zh'] for R in _SK_ALL}
+
+    for R in _SK_ALL:
+        sl = R['slug']
+        # 一日券表
+        _day = ''.join(
+            f'<tr><td class="nm"><b>{html.escape(r["period"])}</b></td>'
+            f'<td>{_sk_p(r.get("window"))}</td><td>{_sk_p(r.get("online"))}</td>'
+            f'<td class="nm"><small>{_sk_src(r.get("src"))}</small></td></tr>'
+            for r in R.get('day_adult') or [])
+        _oth = ''.join(
+            f'<tr><td class="nm"><b>{html.escape(r["name"])}</b></td><td>{_sk_p(r.get("price"))}</td>'
+            f'<td class="nm"><small>{_sk_src(r.get("src"))}</small></td></tr>'
+            for r in R.get('other_tickets') or [])
+        _ways = '<ul class="xl">' + ''.join(
+            f'<li><div class="xh"><span class="xn">{html.escape(w["way"])}</span></div>'
+            f'<div class="xt">{html.escape(w["detail"])}</div>'
+            f'<div class="xw">{_sk_src(w.get("src"))}</div></li>'
+            for w in R.get('cheap_ways') or []) + '</ul>'
+        _chan = ''.join(
+            f'<tr><td class="nm"><b>{html.escape(c["channel"])}</b></td>'
+            f'<td class="nm">' + (f'<b>{html.escape(c["status"])}</b>' if c['status'].startswith('有賣')
+                                  else f'<small style="color:var(--dim)">{html.escape(c["status"])}</small>') + '</td>'
+            f'<td>{_sk_p(c.get("price")) if c["status"].startswith("有賣") and c.get("price") else ""}</td>'
+            f'<td>{html.escape(c.get("cond") or "")}'
+            + (f' {_sk_lk(c.get("url"), "通路頁面")}' if c.get('url') else '') + '</td></tr>'
+            for c in R.get('jp_channels') or [])
+        _acc = ''.join(
+            f'<tr><td class="nm"><b>{html.escape(a["from"])}</b></td><td>{html.escape(a["how"])}</td>'
+            f'<td class="nm">{html.escape(str(a.get("time") or ""))}</td><td>{_sk_p(a.get("price"))}</td>'
+            f'<td>{html.escape(a.get("reserve") or "")}</td>'
+            f'<td class="nm"><small>{_sk_src(a.get("src"))}</small></td></tr>'
+            for a in R.get('access') or [])
+        _tips = '<div class="tldr"><ul>' + ''.join(
+            f'<li>{html.escape(t["text"])} {_sk_src(t.get("src"))}</li>' for t in R.get('tips') or []) + '</ul></div>'
+        _unv = ''.join(f'<li>{html.escape(x)}</li>' for x in R.get('unverified') or [])
+        _faq = R.get('faq') or []
+        _ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                          "mainEntity": [{"@type": "Question", "name": q,
+                                          "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _faq]},
+                         ensure_ascii=False)
+        _sib = [o for o in _SK_ALL if o['slug'] != sl and o['region'] == R['region']]
+        _title = f'{R["zh"]}纜車票怎麼買比較便宜：官網、預購、套票與通路比較（{SKR["season"]} 雪季）'
+        _desc = R['desc']
+        write(f'japan-ski/{sl}/index.html',
+          head(_title, _desc, f'japan-ski/{sl}/',
+               '<script type="application/ld+json">' + _ld + '</script>' if _faq else '')
+          + topnav() + crumbs([('首頁', '/'), ('日本雪場纜車票', '/japan-ski/'), (R['zh'], None)])
+          + f'<h1>{html.escape(R["zh"])}纜車票怎麼買比較便宜</h1>'
+          + f'<p class="lede">{html.escape(R["lede"])}</p>'
+          + f'<div class="today"><div class="tday">{html.escape(R["jp"])}・{html.escape(R["region"])}'
+            f'　·　官網查證於 {html.escape(R["checked"])}</div>'
+            f'<div class="tans">{html.escape(R["answer"])}</div>'
+            f'<div class="tsub">雪季：{html.escape(R["season"]["text"])} {_sk_src(R["season"].get("src"))}</div></div>'
+
+          + '<h2>成人一日券：窗口價和網路預購價</h2>'
+          + (f'<p class="lede">{html.escape(R["day_note"])}</p>' if R.get('day_note') else '')
+          + '<div class="tw"><table><thead><tr><th>期間</th><th>窗口（現場）</th><th>網路預購</th><th>出處</th>'
+            '</tr></thead><tbody>' + _day + '</tbody></table></div>'
+          + (('<h3>其他票種</h3><div class="tw"><table><thead><tr><th>票種</th><th>價格</th><th>出處</th>'
+              '</tr></thead><tbody>' + _oth + '</tbody></table></div>') if _oth else '')
+
+          + '<h2>比較便宜的買法</h2>' + _ways
+          + _sk_ad(R, 'top')
+
+          + '<h2>日本的售票通路有沒有賣</h2>'
+          + '<p class="lede">日本人常用的預購通路。「查不到」是本站在通路上搜尋不到，不代表一定沒有，'
+            '雪季中通路會陸續上架。</p>'
+          + '<div class="tw"><table><thead><tr><th>通路</th><th>狀態</th><th>價格</th><th>條件</th>'
+            '</tr></thead><tbody>' + _chan + '</tbody></table></div>'
+
+          + '<h2>IC 卡押金、兒童與長者</h2><div class="tldr"><ul>'
+          + f'<li><b>IC 卡押金。</b>{html.escape(R["deposit"]["text"])} {_sk_src(R["deposit"].get("src"))}</li>'
+          + f'<li><b>兒童、學生、長者。</b>{html.escape(R["kids_senior"]["text"])} '
+            f'{_sk_src(R["kids_senior"].get("src"))}</li>'
+          + f'<li><b>跨雪場通票。</b>{html.escape(R["passes"]["text"])} {_sk_src(R["passes"].get("src"))}</li>'
+          + '</ul></div>'
+
+          + '<h2>怎麼去</h2>'
+          + '<div class="tw"><table><thead><tr><th>從哪裡</th><th>怎麼去</th><th>時間</th><th>價格</th>'
+            '<th>預約</th><th>出處</th></tr></thead><tbody>' + _acc + '</tbody></table></div>'
+          + _sk_ad(R, 'mid')
+
+          + '<h2>台灣旅客要注意的事</h2>' + _tips
+          + _sk_ad(R, 'foot')
+
+          + ('<h2>這一頁查不到的</h2>'
+             '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+             f'<div class="tldr"><ul>{_unv}</ul></div>' if _unv else '')
+
+          + '<h2>順便看看</h2><div class="cities">'
+          + f'<a class="ct" href="{U("/japan-ski/")}"><b>🎿 日本雪場纜車票總覽</b>'
+            f'<s>{len(_SK_ALL)} 個雪場的官網價與最便宜買法</s></a>'
+          + ''.join(f'<a class="ct" href="{U("/japan-ski/" + o["slug"] + "/")}"><b>⛷️ {html.escape(o["zh"])}</b>'
+                    f'<s>同在{html.escape(o["region"])}</s></a>' for o in _sib[:4])
+          + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b><s>各雪場的早鳥折扣與截止日</s></a>'
+          + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🧳 雪具託運</b><s>板子怎麼帶上飛機</s></a>'
+          + '</div>'
+          + (faq_visible(_faq) if _faq else '')
+          + f'<p class="disc">{html.escape(R.get("tax", ""))}票價與營業期間引自{html.escape(R["jp"])}官網與各售票通路，查證於 {html.escape(R["checked"])}。'
+            f'價格一律照官網標的日圓，不換算台幣（匯率每天在變）；含不含稅以官網標示為準。'
+            f'雪場會依積雪調整營業與票價，出發前請以官網為準。KKday、Klook 商品的內容與價格以平台頁面為準。</p>'
+          + foot())
+        pages.append((f'/japan-ski/{sl}/', 0.6))
+
+    # 總覽
+    _ov = ''.join(
+        f'<tr><td class="nm"><a href="{U("/japan-ski/" + R["slug"] + "/")}"><b>{html.escape(R["zh"])}</b></a>'
+        f'{_SM3}{html.escape(R["jp"])}</small></td>'
+        f'<td class="nm">{html.escape(R["region"])}</td>'
+        f'<td>{html.escape(R["ov"]["price"])}</td>'
+        f'<td>{html.escape(R["ov"]["how"])}</td>'
+        f'<td class="nm">{html.escape(R["ov"]["plat"])}</td></tr>'
+        for R in _SK_ALL)
+    _ovf = SKR.get('faq') or []
+    _ovld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+                        "mainEntity": [{"@type": "Question", "name": q,
+                                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _ovf]},
+                       ensure_ascii=False)
+    _regs = []
+    for R in _SK_ALL:
+        if R['region'] not in _regs:
+            _regs.append(R['region'])
+    write('japan-ski/index.html',
+      head(f'日本滑雪場纜車票怎麼買比較便宜：{len(_SK_ALL)} 個雪場逐一查官網（{SKR["season"]} 雪季）',
+           SKR['desc'], 'japan-ski/',
+           '<script type="application/ld+json">' + _ovld + '</script>' if _ovf else '')
+      + topnav() + crumbs([('首頁', '/'), ('日本雪場纜車票', None)])
+      + '<h1>日本滑雪場纜車票怎麼買比較便宜</h1>'
+      + f'<p class="lede">{html.escape(SKR["lede"])}</p>'
+      + f'<div class="today"><div class="tday">官網查證於 {SKR["checked"]}　·　{SKR["season"]} 雪季</div>'
+        f'<div class="tans">{html.escape(SKR["answer"])}</div></div>'
+      + '<h2>買纜車票的幾種方式</h2><ul class="xl">' + ''.join(
+          f'<li><div class="xh"><span class="xn">{html.escape(w["way"])}</span></div>'
+          f'<div class="xt">{html.escape(w["detail"])}</div></li>' for w in SKR['ways']) + '</ul>'
+      + f'<h2>{len(_SK_ALL)} 個雪場一覽</h2>'
+      + '<p class="lede">價格是官網成人一日券，各雪場分期間定價，這裡列出最低到最高；點雪場名稱看每個期間與每種買法。</p>'
+      + '<div class="tw"><table><thead><tr><th>雪場</th><th>地區</th><th>官網成人一日券</th>'
+        '<th>比較便宜的買法</th><th>KKday／Klook</th></tr></thead><tbody>' + _ov + '</tbody></table></div>'
+      + ''.join(f'<h3>{html.escape(rg)}</h3><div class="cities">'
+                + ''.join(f'<a class="ct" href="{U("/japan-ski/" + R["slug"] + "/")}"><b>⛷️ {html.escape(R["zh"])}</b>'
+                          f'<s>{html.escape(R["ov"]["how"])}</s></a>' for R in _SK_ALL if R['region'] == rg)
+                + '</div>' for rg in _regs)
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b><s>各雪場的早鳥折扣與截止日</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski-resort/")}"><b>🔍 早鳥真的比較便宜嗎</b><s>33 個雪場官網現場價對照</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🧳 雪具託運</b><s>板子怎麼帶上飛機</s></a>'
+      + '</div>'
+      + (faq_visible(_ovf) if _ovf else '')
+      + f'<p class="disc">票價引自各雪場官網，查證於 {SKR["checked"]}。價格一律日圓，不換算台幣。'
+        f'雪場會依積雪調整營業與票價，出發前請以官網為準。</p>'
+      + foot())
+    pages.append(('/japan-ski/', 0.7))
+    print('   雪場纜車票：', len(_SK_ALL), '個雪場＋總覽')
 
 # ---------- 神宮外苑銀杏並木 ----------
 # 中文介紹多半抄來抄去，連並木到哪裡為止都寫錯（官方寫的終點是外苑中央広場的
@@ -43055,6 +43274,17 @@ SEARCH_SYN = [
     ['藏王', 'zao'],
     ['冰之村', '冰村', '冰之城', '愛絲冰城', 'アイスヴィレッジ', 'ice village', 'icevillage'],
     ['tomamu', 'トマム', '星野tomamu', '星野トマム', '占冠'],
+    # 雪場纜車票頁（2026-12-04）
+    ['二世谷', '二世古', '新雪谷', 'niseko', 'ニセコ', '比羅夫', 'hirafu', 'ひらふ', 'hanazono', '安努普利', 'annupuri', 'アンヌプリ'],
+    ['留壽都', '留寿都', 'rusutsu', 'ルスツ'],
+    ['喜樂樂', 'kiroro', 'キロロ', '喜樂樂度假村'],
+    ['富良野滑雪場', '富良野雪場', 'furano ski', '富良野スキー場'],
+    ['白馬', 'hakuba', '白馬村', '八方尾根', '八方', 'happo', 'happo-one', '白馬八方'],
+    ['野澤溫泉', '野沢温泉', '野澤', '野沢', 'nozawa', 'nozawa onsen'],
+    ['志賀高原', '滋賀高原', 'shiga kogen', 'shigakogen', '燒額山', '焼額山', 'yakebitai'],
+    ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
+    ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
+    ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
     ['霧冰平台', '霧氷テラス', '霧冰', '雲海纜車'],
     ['地獄谷', '野猿公苑', '地獄谷野猿公苑', 'jigokudani'],
     ['雪猴', '猴子泡湯', '猴子泡溫泉', 'snow monkey', 'スノーモンキー', '泡湯猴子'],
@@ -43202,7 +43432,7 @@ SEARCH_SYN = [
     ['駕照譯本', '駕照日文譯本', '日文譯本'],
     ['租車', 'rent a car', 'rentacar', 'レンタカー'],
     ['凶宅', '事故物件', '大島てる'],
-    ['雪票', 'lift ticket', 'リフト券'],
+    ['雪票', 'lift ticket', 'リフト券', '纜車票', '纜車券', '吊椅券', 'lift pass', '滑雪票'],
     ['滑雪', 'ski', 'スキー'],
     ['雪板', '單板', 'snowboard', 'スノーボード'],
     ['吹風機', 'dryer', 'ドライヤー'],

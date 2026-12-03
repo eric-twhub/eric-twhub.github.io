@@ -1,0 +1,2897 @@
+{
+ "_說明": "雪場纜車票頁的資料。官網票價、日本通路、交通全部照官網抄，每個數字附出處；查不到寫查不到。平台商品不寫價格，KKday 每支建置時對 1% 清單。每年 11 月下旬整份重查下一季；每月初回查網路購票開賣狀態（野澤 12/18 開賣、志賀高原與 TOMAMU 網路購票 12/4 還沒上架一般期間）。",
+ "checked": "2026-12-04",
+ "season": "2026-27",
+ "desc": "北海道與長野、新潟 10 個熱門雪場的 2026-27 雪季纜車票：官網窗口價、網路預購價、日本售票通路、巴士套票與免費會員價，逐一查官網並附出處。",
+ "lede": "同一張纜車票，窗口、官網網路、日本售票通路、巴士套票的價格常常不一樣，有時差到三、四千日圓。本站逐一讀 10 個雪場的官網票價頁，把每一種買法列出來。",
+ "answer": "沒有一種買法在每個雪場都最便宜：留壽都差最多（線上比窗口便宜 ¥3,500），白馬八方網路和窗口同價，GALA 湯澤的日本通路反而比官網網路貴。先看你去的那一座。",
+ "ways": [
+  {
+   "way": "窗口現場買",
+   "detail": "最貴，但天氣不好可以臨時不買。部分雪場的長者票、雪季初的票只在窗口賣。"
+  },
+  {
+   "way": "官網網路預購",
+   "detail": "多數雪場便宜幾百到三千多日圓，但買了通常不能退。白馬八方、TOMAMU 網路和窗口幾乎同價。"
+  },
+  {
+   "way": "日本售票通路（SURF&SNOW、asoview! 等）",
+   "detail": "早割常常最便宜，但有販售期限，有的購買當天不能用，要註冊會員、到窗口換票。"
+  },
+  {
+   "way": "巴士＋纜車套票",
+   "detail": "從札幌、新千歲機場當天來回的人很划算（二世谷、喜樂樂、TOMAMU），只限搭車當天。"
+  },
+  {
+   "way": "飯店會員或住客價",
+   "detail": "王子飯店系（富良野、苗場、志賀高原燒額山）加入免費會員在窗口出示就便宜；住客另有加購價。"
+  },
+  {
+   "way": "KKday、Klook",
+   "detail": "多半是纜車＋巴士、纜車＋租借或住宿套票，單買纜車票只有部分雪場有；價格以平台頁面為準。"
+  }
+ ],
+ "faq": [
+  [
+   "日本滑雪場纜車票網路買一定比較便宜嗎？",
+   "不一定。留壽都旺季線上比窗口便宜 3,500 日圓，但白馬八方大人網路新購價和窗口一樣，TOMAMU 只便宜 300 日圓。而且網路票多半買了不能退。"
+  ],
+  [
+   "SURF&SNOW 的早割一定最便宜嗎？",
+   "不一定。富良野、苗場的 SURF&SNOW 比官網便宜，但 GALA 湯澤的 SURF&SNOW 7,500 日圓比官網網路價 7,000 日圓貴；苗場的 SURF&SNOW 票購買當天不能用。"
+  ],
+  [
+   "哪些雪場可以用 Ikon Pass 或 Epic Pass？",
+   "依各雪場官網：二世谷、志賀高原可用 Ikon Pass；留壽都、白馬（HAKUBA VALLEY）Epic Pass 持有人可免費滑 5 天。其他 6 座官網沒提。"
+  ]
+ ],
+ "order": [
+  "niseko",
+  "rusutsu",
+  "kiroro",
+  "furano",
+  "tomamu",
+  "hakuba-happo",
+  "nozawa",
+  "shiga-kogen",
+  "gala-yuzawa",
+  "naeba"
+ ],
+ "resorts": {
+  "niseko": {
+   "jp": "ニセコユナイテッド",
+   "zh": "二世谷",
+   "region": "北海道",
+   "official_url": "https://www.niseko.ne.jp/ja/",
+   "ticket_url": "https://www.niseko.ne.jp/ja/lift/",
+   "desc": "二世谷（Niseko United）2026-27 雪季纜車票：全山共通券五個期間的窗口與網路價、只滑一區的單場券、札幌與新千歲出發的巴士＋全山券套票，逐項附官網出處。",
+   "lede": "二世谷是四座雪場（Grand HIRAFU、HANAZONO、二世谷村、安努普利）連在一起，可以買四場通用的全山共通券，也可以只買其中一兩場。票價分五個期間，旺季和雪季尾差兩倍。",
+   "answer": "只滑一區就買單場券（旺季安努普利一日券 ¥7,800，全山共通窗口 ¥13,500）；從札幌或新千歲搭巴士當天滑全山，買中央巴士的巴士＋全山券套票 ¥17,000。",
+   "season": {
+    "text": "2026/11/28 起，HIRAFU 與安努普利到 2027/5/5，二世谷村到 4/4、HANAZONO 到 4/11",
+    "src": "https://www.niseko.ne.jp/ja/lift/"
+   },
+   "tax": "全山與各場票價頁都沒寫含不含稅。",
+   "day_adult": [
+    {
+     "period": "雪季初（2026/11/28～12/11）",
+     "window": 8800,
+     "online": "全山官網寫網路不賣；HIRAFU 票價表列 ¥8,300（兩頁不一致）",
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    },
+    {
+     "period": "一般（12/12～12/23、2027/3/1～3/22）",
+     "window": 12600,
+     "online": 11900,
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    },
+    {
+     "period": "旺季（12/24～2/28）",
+     "window": 13500,
+     "online": 12800,
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    },
+    {
+     "period": "春季（3/23～4/4）",
+     "window": 8800,
+     "online": 8300,
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    },
+    {
+     "period": "雪季尾（4/5～5/5）",
+     "window": 6300,
+     "online": 5900,
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    }
+   ],
+   "day_note": "這是四場通用的全山共通一日券，大人 16～64 歲。全山官網只寫網路「約便宜 5%」，網路價數字取自 Grand HIRAFU 官網的票價表。",
+   "other_tickets": [
+    {
+     "name": "Grand HIRAFU＋HANAZONO 共通一日券（旺季）",
+     "price": "窗口 ¥12,500；網路 ¥11,800",
+     "src": [
+      "https://hanazononiseko.com/ja/winter/resort/lift-tickets",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    },
+    {
+     "name": "二世谷村單場一日券（旺季）",
+     "price": "¥10,700（官網沒分窗口與網路）",
+     "src": "https://www.niseko-village.com/ja/white/lift-passes/"
+    },
+    {
+     "name": "安努普利單場一日券（旺季）",
+     "price": "¥7,800（官網沒分窗口與網路）",
+     "src": "https://annupuri.info/lift-tickets/"
+    },
+    {
+     "name": "安努普利＋二世谷村共通一日券（旺季）",
+     "price": "¥11,600",
+     "src": [
+      "https://www.niseko-village.com/ja/white/lift-passes/",
+      "https://annupuri.info/lift-tickets/"
+     ]
+    },
+    {
+     "name": "HIRAFU＋HANAZONO 夜滑券 16:00～19:00（旺季）",
+     "price": "窗口 ¥6,900；網路 ¥6,200（全山券沒有夜滑）",
+     "src": [
+      "https://hanazononiseko.com/ja/winter/resort/lift-tickets",
+      "https://www.grand-hirafu.jp/snow/tickets/"
+     ]
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "只滑一區就買單場券",
+     "detail": "旺季一日券：安努普利 ¥7,800、二世谷村 ¥10,700、HIRAFU＋HANAZONO 窗口 ¥12,500，全山共通窗口 ¥13,500。HIRAFU 沒有自己單獨的一日券，只有全山券和 HIRAFU＋HANAZONO 券。",
+     "src": [
+      "https://annupuri.info/lift-tickets/",
+      "https://www.niseko-village.com/ja/white/lift-passes/",
+      "https://hanazononiseko.com/ja/winter/resort/lift-tickets",
+      "https://www.niseko.ne.jp/ja/lift/"
+     ]
+    },
+    {
+     "way": "中央巴士「巴士＋全山券」套票",
+     "detail": "¥17,000＝札幌或新千歲機場⇔二世谷來回巴士＋全山共通一日券（只有大人價），12/12～3/22 賣。分開買是來回巴士 ¥10,000＋旺季窗口 ¥13,500＝¥23,500。要先訂好來回巴士，在札幌站北口、新千歲機場中央巴士櫃台或車上買；英文、中文預約表單不能買套票，要用日文預約網站訂位後現場說要套票。",
+     "src": [
+      "https://teikan.chuo-bus.co.jp/ski_bus/niseko/",
+      "https://www.niseko.ne.jp/ja/otoku/"
+     ]
+    },
+    {
+     "way": "官網網路購票",
+     "detail": "約便宜 5%（旺季 ¥12,800），當天也能買；第一次要另付專用票卡 ¥500（買斷不退，可重複加值）。買了不能取消、退款或改期，天候、交通延誤也一樣。雪季初網路不賣（官網說法），只能刷卡。",
+     "src": "https://www.niseko.ne.jp/ja/online-liftpass/"
+    },
+    {
+     "way": "挑雪季頭尾去",
+     "detail": "全山共通窗口：雪季初與春季 ¥8,800、4/5 起 ¥6,300，旺季 ¥13,500。",
+     "src": "https://www.niseko.ne.jp/ja/lift/"
+    },
+    {
+     "way": "Ikon Pass 親友 75 折",
+     "detail": "朋友有 Ikon Pass 的話，可以把全山共通一日券的親友 75 折給你；不能網路買，要本人到各場售票窗口。",
+     "src": "https://www.niseko.ne.jp/ja/ikonpass/"
+    }
+   ],
+   "deposit": {
+    "text": "網路票的專用票卡 ¥500 是買斷不是保證金，不退。窗口一日券有沒有押金，全山與各場票價頁沒寫。",
+    "src": [
+     "https://www.niseko.ne.jp/ja/online-liftpass/",
+     "https://www.grand-hirafu.jp/snow/tickets/"
+    ]
+   },
+   "kids_senior": {
+    "text": "全山共通旺季一日券窗口：兒童 4～12 歲 ¥8,100、國中生 13～15 歲與長者 65 歲以上 ¥11,500；網路兒童 ¥7,600、國中生與長者 ¥10,900。3 歲以下免費，要帶孩子到窗口領免費券。國中生、長者要出示證件。",
+    "src": [
+     "https://www.niseko.ne.jp/ja/lift/",
+     "https://www.grand-hirafu.jp/snow/tickets/",
+     "https://www.niseko.ne.jp/ja/online-liftpass/"
+    ]
+   },
+   "passes": {
+    "text": "Ikon Pass：可以直接用，適用全山共通券，天數依 Ikon Pass 種類，不用預約（官網該頁標題還寫 2025-26）。Mountain Collective：官網有專頁。Epic Pass 官網沒提。",
+    "src": [
+     "https://www.niseko.ne.jp/ja/ikonpass/",
+     "https://www.niseko.ne.jp/ja/mountain-collective/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "HIRAFU、二世谷村、安努普利的票券頁 12/4 都寫「目前沒有販售中的纜車券」。",
+     "url": "https://surfsnow.jp/guide/htm/r0148tk.htm"
+    },
+    {
+     "channel": "asoview!",
+     "status": "查不到",
+     "price": "",
+     "cond": "HANAZONO 店家頁存在，但沒有販售中的方案。",
+     "url": "https://www.asoview.com/base/155444/"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「ニセコ」都是雪鞋、課程等，沒有纜車票。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「ニセコ」0 件。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%8B%E3%82%BB%E3%82%B3"
+    }
+   ],
+   "access": [
+    {
+     "from": "新千歲機場",
+     "how": "北海道中央巴士 滑雪巴士 千歲⇔二世谷線（國內線 1 樓 8 號乘車處），10:00、13:40、14:40、15:30 發",
+     "time": "到安努普利約 2 小時 56 分、到 HIRAFU 約 3 小時 33 分",
+     "price": "單程 ¥6,000、來回 ¥10,000（兒童半價，含稅）",
+     "reserve": "要預約，到前一天 18:00（中英文表單到前一天 12:00）；12/12～3/22 運行",
+     "src": [
+      "https://teikan.chuo-bus.co.jp/ski_bus/niseko/",
+      "https://www.niseko.ne.jp/ja/getting-to-niseko/"
+     ]
+    },
+    {
+     "from": "札幌",
+     "how": "北海道中央巴士 札幌⇔二世谷線，札幌站北口 7:50、9:20 發",
+     "time": "到 HIRAFU 約 3 小時 6 分",
+     "price": "同上，札幌線與千歲線可混搭來回",
+     "reserve": "要預約",
+     "src": [
+      "https://teikan.chuo-bus.co.jp/ski_bus/niseko/",
+      "https://www.niseko.ne.jp/ja/getting-to-niseko/"
+     ]
+    },
+    {
+     "from": "新千歲機場、札幌（其他業者）",
+     "how": "White Liner、北海道 Resort Liner",
+     "time": "官網沒寫",
+     "price": "官網沒寫",
+     "reserve": "官網寫預約制",
+     "src": "https://www.niseko.ne.jp/ja/getting-to-niseko/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "全山共通券不一定划算：四座雪場雖然連在一起，一天要跑完很累；先決定要滑哪一兩區，再看單場券。",
+     "src": [
+      "https://www.niseko.ne.jp/ja/lift/",
+      "https://annupuri.info/lift-tickets/"
+     ]
+    },
+    {
+     "text": "網路票便宜約 5%，但買了不能退，第一次還要多付 ¥500 卡費；天氣不穩的日子在窗口買比較保險。",
+     "src": "https://www.niseko.ne.jp/ja/online-liftpass/"
+    },
+    {
+     "text": "中央巴士要預約，自由座；用日文預約網站訂的不能線上付款，當天在窗口或車上付現。",
+     "src": "https://teikan.chuo-bus.co.jp/ski_bus/niseko/"
+    }
+   ],
+   "unverified": [
+    "雪季初（11/28～12/11）全山券能不能網路買：全山官網與 HANAZONO 寫不能，HIRAFU 票價表卻列網路價 ¥8,300",
+    "全山網路商店被機器人驗證擋住，網路價取自 HIRAFU 官網表格，沒有看到購物車價格",
+    "二世谷村、安努普利單場券網路有沒有另外的折扣",
+    "所有票價頁都沒寫含不含稅",
+    "中央巴士最後運行日：巴士官網寫 3/22，全山官網寫 3/21"
+   ],
+   "ov": {
+    "price": "¥6,300～¥13,500（全山共通）",
+    "how": "只滑一區買單場；搭巴士當天來回買巴士＋全山券套票",
+    "plat": "Klook 有纜車＋巴士套票"
+   },
+   "faq": [
+    [
+     "二世谷全山共通券多少錢？",
+     "2026-27 雪季大人一日券窗口：雪季初與春季 8,800 日圓、一般期間 12,600 日圓、旺季（12/24～2/28）13,500 日圓、4/5 起 6,300 日圓。官網網路約便宜 5%。"
+    ],
+    [
+     "二世谷只滑一個雪場要買什麼票？",
+     "買單場券比較便宜。旺季一日券安努普利 7,800 日圓、二世谷村 10,700 日圓、Grand HIRAFU＋HANAZONO 窗口 12,500 日圓；全山共通窗口 13,500 日圓。"
+    ],
+    [
+     "從札幌或新千歲機場去二世谷有套票嗎？",
+     "北海道中央巴士有「巴士＋全山券」套票 17,000 日圓，含來回巴士與全山共通一日券，12/12～3/22 賣，只有大人價。要先預約巴士，在札幌站、新千歲機場櫃台或車上買。"
+    ]
+   ],
+   "slug": "niseko",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買二世谷的纜車票",
+     "sub": "平台上有的是「纜車票＋巴士」或「初學者套餐（含纜車券）」，沒有單買的四山共通券。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 98450,
+       "name": "Grand HIRAFU 纜車票（6 小時）＋札幌往返巴士",
+       "area": "Grand HIRAFU・札幌出發",
+       "note": "4.7 分・52 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 615912,
+       "name": "二世古滑雪初學者套餐：私人教練、雪具、課程期間纜車券",
+       "area": "新手",
+       "note": ""
+      },
+      {
+       "provider": "klook",
+       "id": 171919,
+       "name": "二世谷滑雪初學者套餐：私人課程、雪具、纜車票",
+       "area": "新手",
+       "note": "5.0 分・5 則"
+      }
+     ]
+    },
+    "mid": {
+     "title": "去二世谷的巴士與雪具租借",
+     "sub": "新千歲機場、札幌到雪場的接駁巴士，以及在雪場租板、租雪衣。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 82391,
+       "name": "二世古滑雪度假村：新千歲機場＆札幌接駁巴士",
+       "area": "新千歲機場・札幌",
+       "note": "4.8 分・367 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 771715,
+       "name": "北海道度假村巴士：新千歲機場接送",
+       "area": "新千歲機場",
+       "note": ""
+      },
+      {
+       "provider": "klook",
+       "id": 126937,
+       "name": "二世谷 Rhythm 雙板／單板裝備＆服飾租借",
+       "area": "二世谷",
+       "note": "4.7 分・20 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "二世谷附近還能玩什麼",
+     "sub": "不滑雪的那天，洞爺湖一帶的遊船與一日遊。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 130971,
+       "name": "洞爺湖汽船船票",
+       "area": "洞爺湖觀光遊船",
+       "note": "4.6 分・375 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 931337,
+       "name": "頭大佛＆Snow World Toya＆洞爺湖＆登別地獄谷＆留壽都道之驛一日遊",
+       "area": "札幌出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "rusutsu": {
+   "jp": "ルスツリゾート",
+   "zh": "留壽都",
+   "region": "北海道",
+   "official_url": "https://rusutsu.com/",
+   "ticket_url": "https://rusutsu.com/winter-lift-tickets/",
+   "desc": "留壽都 2026-27 雪季纜車票：旺季窗口 16,700 日圓、App 線上 13,200 日圓差 3,500；雪季初只在窗口賣、Epic Pass 免費 5 天、新千歲與札幌接駁巴士，逐項附官網出處。",
+   "lede": "留壽都是北海道窗口價最貴的雪場之一，旺季一日券窗口 ¥16,700。但線上和窗口差很多，同一張票先在 App 買就便宜 ¥3,500。",
+   "answer": "旺季一定要先在「ルスツアプリ」線上買：一日券 ¥13,200（窗口 ¥16,700）。12/11 以前去最便宜，一日券窗口 ¥7,900。",
+   "season": {
+    "text": "2026/11/28（予定）～2027/3/31；夜滑 12 月中旬～3/30，16:00～20:00",
+    "src": "https://rusutsu.com/winter-lift-tickets/"
+   },
+   "tax": "纜車票價頁沒寫含不含稅。",
+   "day_adult": [
+    {
+     "period": "雪季初①（11/28～12/11）",
+     "window": 7900,
+     "online": "只在窗口賣",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "period": "雪季初②（12/12～12/18）",
+     "window": 10500,
+     "online": "只在窗口賣",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "period": "旺季（12/19～2027/3/14）",
+     "window": 16700,
+     "online": 13200,
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "period": "春季（3/15～3/31）",
+     "window": 10500,
+     "online": 10500,
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    }
+   ],
+   "day_note": "大人是 19～64 歲。線上價是官方 App「ルスツアプリ」的價格。",
+   "other_tickets": [
+    {
+     "name": "5 小時券（旺季，連續 5 小時）",
+     "price": "窗口 ¥14,500；線上 ¥11,600",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "name": "25 小時券（以小時計、可跨日，整季有效）",
+     "price": "窗口 ¥39,000；線上 ¥36,000",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "name": "2 日券、3 日券（旺季）",
+     "price": "¥26,000、¥39,000（官網只列一個價）",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "name": "夜滑券（旺季）",
+     "price": "¥4,000",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "用官方 App 線上買",
+     "detail": "旺季一日券 ¥13,200（窗口 ¥16,700，省 ¥3,500）；5 小時券 ¥11,600、25 小時券 ¥36,000。只能刷信用卡，要上傳能證明年齡的證件照；拿 QR 碼到領取箱取票卡，或加值到舊票卡直接過閘門。",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "way": "挑雪季初或春季去",
+     "detail": "11/28～12/11 一日券窗口 ¥7,900、12/12～12/18 ¥10,500、3/15 起 ¥10,500，都比旺季便宜；雪季初只在窗口賣。",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "way": "預售 25 小時券",
+     "detail": "「25 小時＋5」（共 30 小時）販售到 2026/12/10，大人窗口 ¥39,000、線上 ¥36,000，官網算每小時 ¥1,200。",
+     "src": "https://rusutsu.com/advance-lift-tickets/"
+    },
+    {
+     "way": "Epic Pass 免費 5 天",
+     "detail": "Epic Pass、Epic Local Pass、Epic Australia Pass 持有人可連續 5 天免費滑，沒有除外日；帶 pass 和附照片證件到窗口換票。",
+     "src": "https://rusutsu.com/epic-pass/"
+    }
+   ],
+   "deposit": {
+    "text": "官網寫票卡是 IC 卡，不用保證金，用過的卡下次可以線上加值再用。",
+    "src": "https://rusutsu.com/winter-lift-tickets/"
+   },
+   "kids_senior": {
+    "text": "旺季一日券：長者 65 歲以上與 13～18 歲 ¥12,500（線上 ¥9,800）、兒童 4～12 歲 ¥8,300（線上 ¥6,400）；3 歲以下免費。購票要出示能證明年齡的證件。",
+    "src": "https://rusutsu.com/winter-lift-tickets/"
+   },
+   "passes": {
+    "text": "Epic Pass：有，連續 5 天免費（見上面）。Ikon Pass、Mountain Collective 官網沒提。",
+    "src": "https://rusutsu.com/epic-pass/"
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "12/4 票券頁寫「目前沒有販售中的纜車券」。",
+     "url": "https://surfsnow.jp/guide/htm/r0331tk.htm"
+    },
+    {
+     "channel": "asoview!",
+     "status": "查不到",
+     "price": "",
+     "cond": "店家頁存在，方案列表是空的。",
+     "url": "https://www.asoview.com/base/152208/"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「ルスツ」都是課程等，沒有纜車票。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「ルスツ」0 件。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AB%E3%82%B9%E3%83%84"
+    }
+   ],
+   "access": [
+    {
+     "from": "新千歲機場",
+     "how": "留壽都官方接駁巴士（國內線、國際線航廈發），2026/11/28～2027/3/30",
+     "time": "約 120 分",
+     "price": "線上預約 ¥5,000（單程，大人小孩同價）；其他方式 ¥5,500",
+     "reserve": "要預約，線上到乘車日 7 天前；前一天取消收 40%",
+     "src": "https://rusutsu.com/access-shuttle-bus-new-chitose-airport/"
+    },
+    {
+     "from": "札幌",
+     "how": "札幌⇔留壽都付費巴士，札幌 8:00 發，回程 16:40～17:00 發",
+     "time": "約 105 分",
+     "price": "線上預約 ¥3,000（單程，大人小孩同價）",
+     "reserve": "要預約，到乘車前一天 15:00",
+     "src": "https://rusutsu.com/access-shuttle-bus-sapporo/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "旺季窗口和線上差 ¥3,500，先下載 App 註冊、上傳證件照，不要到了窗口才買。",
+     "src": "https://rusutsu.com/winter-lift-tickets/"
+    },
+    {
+     "text": "機場接駁線上要在乘車日 7 天前預約，臨時才訂要 ¥5,500。",
+     "src": "https://rusutsu.com/access-shuttle-bus-new-chitose-airport/"
+    },
+    {
+     "text": "有 Epic Pass 的話不用買票，帶 pass 和護照到窗口換。",
+     "src": "https://rusutsu.com/epic-pass/"
+    }
+   ],
+   "unverified": [
+    "纜車票價頁沒寫含不含稅",
+    "2～5 日券有沒有線上價（官網只列一個價）",
+    "官方住宿＋纜車方案（優惠頁沒列，沒有逐家查）",
+    "雪季初開始日 11/28 官網標「予定」"
+   ],
+   "ov": {
+    "price": "¥7,900～¥16,700",
+    "how": "旺季用官方 App 線上買省 ¥3,500",
+    "plat": "Klook 有纜車＋巴士套票"
+   },
+   "faq": [
+    [
+     "留壽都纜車票線上買比較便宜嗎？",
+     "旺季（12/19～3/14）大人一日券窗口 16,700 日圓，官方 App 線上 13,200 日圓，便宜 3,500 日圓。雪季初只在窗口賣，春季線上和窗口同價。"
+    ],
+    [
+     "留壽都可以用 Epic Pass 嗎？",
+     "可以。官網寫 Epic Pass、Epic Local Pass、Epic Australia Pass 持有人可在留壽都連續 5 天免費滑，沒有除外日，到窗口出示 pass 和附照片證件換票。"
+    ],
+    [
+     "新千歲機場怎麼去留壽都？",
+     "搭留壽都官方接駁巴士，約 120 分鐘，乘車日 7 天前線上預約 5,000 日圓，其他方式 5,500 日圓，要預約。"
+    ]
+   ],
+   "slug": "rusutsu",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 Klook 買留壽都的纜車票",
+     "sub": "平台上的是「纜車一日券＋札幌往返巴士」套票，KKday 查不到單買的纜車票。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 98771,
+       "name": "留壽都纜車 1 日券＋往返巴士（札幌出發）",
+       "area": "札幌出發",
+       "note": "5.0 分・2 則"
+      }
+     ]
+    },
+    "mid": {
+     "title": "去留壽都的巴士與雪具租借",
+     "sub": "新千歲機場、札幌到雪場的接駁巴士，以及雪場租借。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 82518,
+       "name": "留壽都滑雪度假村：新千歲機場－札幌接駁巴士",
+       "area": "新千歲機場・札幌",
+       "note": "4.7 分・31 則"
+      },
+      {
+       "provider": "klook",
+       "id": 80074,
+       "name": "AMUSESPORTS 留壽都雙板／單板裝備租賃",
+       "area": "留壽都",
+       "note": "4.1 分・12 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "留壽都附近還能玩什麼",
+     "sub": "洞爺湖就在附近，遊船與一日遊。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 130971,
+       "name": "洞爺湖汽船船票",
+       "area": "洞爺湖觀光遊船",
+       "note": "4.6 分・375 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 931337,
+       "name": "頭大佛＆Snow World Toya＆洞爺湖＆登別地獄谷＆留壽都道之驛一日遊",
+       "area": "札幌出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "kiroro": {
+   "jp": "キロロリゾート",
+   "zh": "喜樂樂",
+   "region": "北海道",
+   "official_url": "https://www.kiroro.co.jp/ja/",
+   "ticket_url": "https://www.kiroro.co.jp/ja/lift_price/",
+   "desc": "喜樂樂（Kiroro）2026-27 雪季纜車票：官方網路商店便宜 5% 且不用指定日期、asoview! 與 JTB 價格、札幌出發巴士＋纜車套票、500 日圓票卡保證金，逐項附官網出處。",
+   "lede": "喜樂樂在小樽和札幌的山裡，離札幌搭巴士可以當天來回。票價分兩段，在官方網路商店買最便宜，而且一日券不用先指定哪一天。",
+   "answer": "在官方網路商店買最便宜：旺季一日券 ¥8,740（窗口 ¥9,200），不用指定日期。住札幌當天來回的話，巴士＋6 小時纜車票套票 ¥9,800。",
+   "season": {
+    "text": "2026/11/28～2027/5/5（予定）；旺季 12/12～4/11",
+    "src": "https://www.kiroro.co.jp/ja/lift_price/"
+   },
+   "tax": "票價頁沒寫含不含稅；官方網路商店標含稅，原價與窗口價相同。",
+   "day_adult": [
+    {
+     "period": "旺季（2026/12/12～2027/4/11）",
+     "window": 9200,
+     "online": 8740,
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/1day-lift-pass-2"
+     ]
+    },
+    {
+     "period": "雪季初與春季（11/28～12/11、4/12～5/5，予定）",
+     "window": 5800,
+     "online": 5510,
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/1day-low-season-lift-pass"
+     ]
+    }
+   ],
+   "day_note": "網路價是官方網路商店（Webstore）的價格，大人 19～64 歲。網路一日券不用指定日期，期間內任一天都能用。",
+   "other_tickets": [
+    {
+     "name": "4 小時券（旺季）",
+     "price": "窗口 ¥7,800；網路 ¥7,410",
+     "src": "https://www.kiroro.co.jp/ja/lift_price/"
+    },
+    {
+     "name": "2 日券（旺季，可分開日子用）",
+     "price": "窗口 ¥18,400；網路 ¥17,480",
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/2day-lift-pass"
+     ]
+    },
+    {
+     "name": "夜滑券",
+     "price": "窗口 ¥3,000；網路 ¥2,850",
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/high-season-night-lift-pass"
+     ]
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "官方網路商店",
+     "detail": "官網寫網路商店比一般價便宜 5%（季票除外）。一日券不用指定日期，只能刷卡；除了天候導致纜車全停等規約情形，不能取消。",
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/frequently-asked-questions",
+      "https://webstore.kiroro.co.jp/JP/1day-lift-pass-2"
+     ]
+    },
+    {
+     "way": "札幌出發巴士＋纜車套票",
+     "detail": "北海道 Access Network 的套票：札幌市區來回巴士＋6 小時纜車票，大人 ¥9,800、兒童 ¥6,500，只限搭車當天，2026/12/10～2027/4/11；小樽市區出發版 12/19～3/14 大人 ¥9,000。",
+     "src": [
+      "https://www.access-n.jp/winter2026/lift/detail/kiroro_lift_ss.html",
+      "https://www.access-n.jp/winter2026/lift/detail/kiroro_lift6h_oo.html",
+      "https://www.kiroro.co.jp/ja/access-winter/"
+     ]
+    },
+    {
+     "way": "挑雪季頭尾去",
+     "detail": "12/11 以前與 4/12 以後一日券窗口 ¥5,800，大約是旺季的六成。",
+     "src": "https://www.kiroro.co.jp/ja/lift_price/"
+    }
+   ],
+   "deposit": {
+    "text": "官網寫買票都要另付票卡保證金 ¥500，還卡時退；5 歲以下免費搭乘也要卡、也要付保證金。",
+    "src": "https://www.kiroro.co.jp/ja/lift_price/"
+   },
+   "kids_senior": {
+    "text": "旺季一日券：長者 65 歲以上與 13～18 歲 ¥8,000（網路 ¥7,600）、兒童 6～12 歲 ¥5,500；雪季初與春季長者與 13～18 歲 ¥5,400、兒童 ¥3,800。5 歲以下由家長陪同免費。",
+    "src": [
+     "https://www.kiroro.co.jp/ja/lift_price/",
+     "https://webstore.kiroro.co.jp/JP/1day-lift-pass-2"
+    ]
+   },
+   "passes": {
+    "text": "官網沒提 Ikon、Epic、Mountain Collective。頁尾有 Powder Alliance 標誌，但沒寫持卡人優惠。",
+    "src": "https://www.kiroro.co.jp/ja/"
+   },
+   "jp_channels": [
+    {
+     "channel": "asoview!",
+     "status": "有賣",
+     "price": "旺季一日券 ¥9,000（原價 ¥9,200）；雪季初與春季 ¥5,600",
+     "cond": "比官方網路商店 ¥8,740 貴。",
+     "url": "https://www.asoview.com/item/ticket/ticket0000057974/"
+    },
+    {
+     "channel": "JTB 電子票",
+     "status": "有賣",
+     "price": "旺季一日券 ¥9,200",
+     "cond": "和窗口同價，沒有折扣；要智慧型手機，在窗口換票，不能取消。",
+     "url": "https://www.jtb.co.jp/leisure/m/pE1027301/"
+    },
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "北海道雪場列表裡找不到喜樂樂。",
+     "url": "https://surfsnow.jp/search/list/spl_area01.php?areacdl=1"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「キロロ」第一頁沒看到纜車票。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「キロロ」0 件。",
+     "url": "https://l-tike.com/search/?keyword=%E3%82%AD%E3%83%AD%E3%83%AD"
+    }
+   ],
+   "access": [
+    {
+     "from": "札幌",
+     "how": "喜樂樂・札幌 Liner（北海道 Access Network），2026/12/10～2027/4/11 每天",
+     "time": "官網文字沒寫（時刻表是圖片）",
+     "price": "大人 ¥2,800、兒童 ¥1,900（去回分開訂）",
+     "reserve": "全程預約制，前一天 18:00 前有空位才能網路訂",
+     "src": "https://www.access-n.jp/winter2026/skibus/detail/sapporo_kiroro.html"
+    },
+    {
+     "from": "小樽",
+     "how": "喜樂樂 Liner 小樽⇔喜樂樂（12/1～3/14）",
+     "time": "官網文字沒寫",
+     "price": "大人 ¥2,200、兒童 ¥1,600",
+     "reserve": "全程預約制",
+     "src": [
+      "https://www.access-n.jp/winter2026/skibus/detail/otaru_kiroro.html",
+      "https://www.kiroro.co.jp/ja/access-winter/"
+     ]
+    },
+    {
+     "from": "新千歲機場",
+     "how": "官網只寫 JR 快速到小樽築港站，再轉計程車或租車；沒有列機場直達巴士",
+     "time": "官網沒寫",
+     "price": "計程車小樽市區到喜樂樂約 ¥12,000 起、約 40 分",
+     "reserve": "雪場沒有排班計程車，回程要先預約",
+     "src": "https://www.kiroro.co.jp/ja/access-winter/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "同一張旺季一日券：窗口 ¥9,200、asoview! ¥9,000、官方網路商店 ¥8,740，官方最便宜而且不用指定日期。",
+     "src": [
+      "https://www.kiroro.co.jp/ja/lift_price/",
+      "https://webstore.kiroro.co.jp/JP/1day-lift-pass-2",
+      "https://www.asoview.com/item/ticket/ticket0000057974/"
+     ]
+    },
+    {
+     "text": "巴士＋纜車套票只比單買窗口一日券多 ¥600 就含來回巴士，但纜車只有 6 小時、只限搭車當天。",
+     "src": [
+      "https://www.access-n.jp/winter2026/lift/detail/kiroro_lift_ss.html",
+      "https://www.kiroro.co.jp/ja/lift_price/"
+     ]
+    },
+    {
+     "text": "每張票都要另付 ¥500 票卡保證金，回程記得還卡。",
+     "src": "https://www.kiroro.co.jp/ja/lift_price/"
+    }
+   ],
+   "unverified": [
+    "札幌⇔喜樂樂巴士 ¥2,800 是單程還是來回，頁面沒寫明（去回分開預約，推測是單程）",
+    "巴士時刻表是圖片，車程讀不到",
+    "網路商店買的票要不要另付 ¥500 票卡保證金，官網兩處寫法不同"
+   ],
+   "ov": {
+    "price": "¥5,800～¥9,200",
+    "how": "官方網路商店便宜 5%、不用指定日期",
+    "plat": "KKday、Klook 都有"
+   },
+   "faq": [
+    [
+     "喜樂樂纜車票在哪裡買最便宜？",
+     "官方網路商店：旺季大人一日券 8,740 日圓，窗口 9,200 日圓，asoview! 9,000 日圓。網路商店的一日券不用指定日期。"
+    ],
+    [
+     "從札幌當天來回喜樂樂有套票嗎？",
+     "北海道 Access Network 有札幌市區來回巴士加 6 小時纜車票的套票，大人 9,800 日圓，2026/12/10～2027/4/11，只限搭車當天。"
+    ],
+    [
+     "喜樂樂的票卡要押金嗎？",
+     "官網寫買纜車票要另付票卡保證金 500 日圓，還卡時退還；5 歲以下免費搭乘也要卡。"
+    ]
+   ],
+   "slug": "kiroro",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買喜樂樂的纜車票",
+     "sub": "兩個平台都有單買的纜車票，KKday 另有雪上世界（不滑雪的玩雪區）門票。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 138137,
+       "name": "喜樂樂滑雪渡假村纜車票",
+       "area": "Kiroro",
+       "note": "5.0 分・5 則"
+      },
+      {
+       "provider": "klook",
+       "id": 18138,
+       "name": "Kiroro 滑雪場纜車／戲雪樂園門票",
+       "area": "Kiroro",
+       "note": "4.7 分・76 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 152572,
+       "name": "喜樂樂雪上世界門票",
+       "area": "不滑雪也能玩雪",
+       "note": ""
+      }
+     ]
+    },
+    "mid": {
+     "title": "去喜樂樂的巴士與雪具租借",
+     "sub": "札幌出發的接駁巴士，以及雪場租借。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 82393,
+       "name": "札幌－Kiroro 滑雪度假村接駁巴士",
+       "area": "札幌出發",
+       "note": "5.0 分・5 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 152563,
+       "name": "喜樂樂雪上世界：滑雪裝備與雪服租借",
+       "area": "Kiroro",
+       "note": "4.9 分・11 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "喜樂樂附近還能玩什麼",
+     "sub": "小樽在往札幌的路上，可以排一天。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 116473,
+       "name": "Kiroro 雙板滑雪＆雪地體驗與小樽觀光巴士一日遊",
+       "area": "札幌出發",
+       "note": ""
+      },
+      {
+       "provider": "kkday",
+       "id": 891439,
+       "name": "小樽一日遊：天狗山、小樽運河、白色戀人公園、余市蒸餾所",
+       "area": "札幌出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "furano": {
+   "jp": "富良野スキー場",
+   "zh": "富良野",
+   "region": "北海道",
+   "official_url": "https://www.princehotels.co.jp/ski/furano/",
+   "ticket_url": "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+   "desc": "富良野滑雪場 2026-27 雪季纜車票：SURF&SNOW 早割 7,000 日圓到 12/31、王子飯店免費會員 7,500、官網優惠券、住客加購價，逐項附官網出處。",
+   "lede": "富良野滑雪場是王子飯店經營的，窗口價不貴，但便宜的買法很多：免費會員、日本通路早割、官網優惠券、住客加購，各自條件不同。",
+   "answer": "12/31 前在 SURF&SNOW 買早割一日券 ¥7,000，可用到 3/31；過了 12/31 就加入王子飯店免費會員，一般期間一日券 ¥7,500（窗口 ¥9,000）。",
+   "season": {
+    "text": "2026/11/28～2027/5/5",
+    "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+   },
+   "tax": "官網寫含稅。",
+   "day_adult": [
+    {
+     "period": "雪季初（11/28～12/4）",
+     "window": 7500,
+     "online": "官網寫網路便宜 ¥500",
+     "src": [
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/"
+     ]
+    },
+    {
+     "period": "一般（12/5～2027/3/22）",
+     "window": 9000,
+     "online": "官網寫網路便宜 ¥500",
+     "src": [
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/"
+     ]
+    },
+    {
+     "period": "春季（3/23～5/5）",
+     "window": 7500,
+     "online": "官網寫網路便宜 ¥500",
+     "src": [
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/"
+     ]
+    }
+   ],
+   "day_note": "免費會員（Seibu Prince Global Rewards）價：一般期間 ¥7,500、雪季初與春季 ¥6,000，會員本人加同時付款的同行者 4 人都適用。網路購票系統要登入才看得到價格，本站沒讀到。",
+   "other_tickets": [
+    {
+     "name": "4 小時券",
+     "price": "¥8,200",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+    },
+    {
+     "name": "夜滑券 平日（16:00～18:00）",
+     "price": "¥3,100",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+    },
+    {
+     "name": "夜滑券 年末年始與週末（16:00～19:30）",
+     "price": "¥3,900",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+    },
+    {
+     "name": "12 點回數券（季內有效）",
+     "price": "¥10,500",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "SURF&SNOW 早割（到 12/31）",
+     "detail": "大人一日券 ¥7,000，用到 2027/3/31、沒有除外日、可滑夜場；國中生以上，要註冊 SURF&SNOW 會員、到窗口換票，賣完為止。",
+     "src": "https://ec.surfsnow.jp/shopdetail/000000003437/"
+    },
+    {
+     "way": "王子飯店免費會員",
+     "detail": "一般期間一日券 ¥9,000 變 ¥7,500，雪季初與春季 ¥6,000；本人加同行 4 人共 5 人適用。",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+    },
+    {
+     "way": "官網優惠券（12/5～3/22）",
+     "detail": "印出或手機出示：一日券＋溫泉券 ¥9,300（原 ¥10,700）、一日券＋場內 ¥1,000 消費券 ¥9,500、4 小時券＋溫泉券 ¥8,500。",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/coupon.html"
+    },
+    {
+     "way": "住新富良野王子大飯店的加購價",
+     "detail": "從官網訂房，入住前一天 17:00 前加購一日券：一般期間會員 ¥6,500、一般人 ¥7,500；他家網站訂的房不適用。今年沒有附纜車的住宿方案。",
+     "src": "https://www.princehotels.co.jp/shinfurano/informations/202609.ski_option/"
+    },
+    {
+     "way": "官網網路購票",
+     "detail": "官網寫便宜 ¥500，當天發券 15 分鐘前都能買，只能刷卡，付款後不能取消或退款。小學生以下窗口免費，網路買反而收 ¥100 手續費。",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/"
+    }
+   ],
+   "deposit": {
+    "text": "官網票價頁沒寫票卡押金。",
+    "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+   },
+   "kids_senior": {
+    "text": "小學生以下免費（當天在窗口領免費券）；長者 60 歲以上（要證件）一般期間 ¥8,500（會員 ¥7,200）、雪季初與春季 ¥7,000（會員 ¥5,700）。",
+    "src": [
+     "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+     "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/",
+     "https://www.princehotels.co.jp/ski/furano/winter/lift/coupon.html"
+    ]
+   },
+   "passes": {
+    "text": "官網沒提 Ikon、Epic、Mountain Collective。",
+    "src": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣",
+     "price": "早割一日券 ¥7,000（原價 ¥9,000）",
+     "cond": "販售到 2026/12/31（賣完為止），用到 2027/3/31、沒有除外日；國中生以上；要註冊會員、到窗口換票。",
+     "url": "https://ec.surfsnow.jp/shopdetail/000000003437/"
+    },
+    {
+     "channel": "asoview!",
+     "status": "查不到",
+     "price": "",
+     "cond": "店家頁的方案列表是空的。",
+     "url": "https://www.asoview.com/base/159578/"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「富良野スキー場」只有溫泉與租借店。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「富良野」0 件。",
+     "url": "https://l-tike.com/search/?keyword=%E5%AF%8C%E8%89%AF%E9%87%8E"
+    }
+   ],
+   "access": [
+    {
+     "from": "新千歲機場",
+     "how": "北海道 Access Network 滑雪巴士 新千歲機場⇔富良野（12/1～3/30 每天）",
+     "time": "官網文字沒寫（時刻表是圖片）",
+     "price": "大人 ¥6,000、兒童 ¥5,000",
+     "reserve": "要預約",
+     "src": "https://www.access-n.jp/winter2026/skibus/detail/chitose_furano.html"
+    },
+    {
+     "from": "旭川機場",
+     "how": "旭川機場⇔新富良野王子大飯店「薰衣草號」巴士，一天 7 班",
+     "time": "官網沒寫",
+     "price": "官網沒寫",
+     "reserve": "官網沒寫",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/access/"
+    },
+    {
+     "from": "札幌",
+     "how": "JR 札幌→瀧川轉車→富良野約 183 分，富良野站到雪場計程車約 12 分；另有高速巴士「高速ふらの号」一天 7 班，以及 Access Network 滑雪巴士（2027/1/4～3/14）",
+     "time": "JR 約 183 分",
+     "price": "Access Network 大人 ¥6,000；JR 與高速巴士官網沒寫",
+     "reserve": "Access Network 要預約",
+     "src": [
+      "https://www.princehotels.co.jp/ski/furano/winter/access/",
+      "https://www.access-n.jp/winter2026/skibus/detail/sapporo_furano.html"
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text": "SURF&SNOW 早割只賣到 12/31，雪季中才出發也能先買，用到 3/31。",
+     "src": "https://ec.surfsnow.jp/shopdetail/000000003437/"
+    },
+    {
+     "text": "帶小學生以下的孩子，纜車免費，到窗口領就好，別在網路買（會收手續費）。",
+     "src": [
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+      "https://www.princehotels.co.jp/ski/furano/winter/lift/advance_tickets/"
+     ]
+    },
+    {
+     "text": "飛旭川機場的話，有直達新富良野王子大飯店的巴士，比從新千歲近。",
+     "src": "https://www.princehotels.co.jp/ski/furano/winter/access/"
+    }
+   ],
+   "unverified": [
+    "官網網路購票的實際價格（系統要登入、有機器人驗證，沒讀到）",
+    "票卡押金官網沒寫",
+    "機場巴士的車程（時刻表是圖片）",
+    "薰衣草號、高速ふらの号的票價"
+   ],
+   "ov": {
+    "price": "¥7,500～¥9,000",
+    "how": "12/31 前 SURF&SNOW 早割；之後加免費會員",
+    "plat": "查不到纜車票（有巴士、租借）"
+   },
+   "faq": [
+    [
+     "富良野滑雪場纜車票怎麼買最便宜？",
+     "2026/12/31 前在 SURF&SNOW 買早割一日券 7,000 日圓，可用到 2027/3/31。之後可以加入王子飯店免費會員，一般期間一日券 7,500 日圓（窗口 9,000 日圓）。"
+    ],
+    [
+     "富良野滑雪場小孩要買纜車票嗎？",
+     "小學生以下纜車免費，當天在窗口領免費券就好；網路買兒童券反而要收 100 日圓手續費。"
+    ],
+    [
+     "住新富良野王子大飯店有纜車票優惠嗎？",
+     "從官網訂房的住客，入住前一天 17:00 前可加購一日券，一般期間會員 6,500 日圓、一般人 7,500 日圓；他家網站訂的房不適用。"
+    ]
+   ],
+   "slug": "furano",
+   "checked": "2026-12-04",
+   "ads": {
+    "mid": {
+     "title": "去富良野的巴士與雪具租借",
+     "sub": "KKday、Klook 都查不到富良野的纜車票，平台上有的是機場巴士與租借。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 83409,
+       "name": "新千歲機場－富良野滑雪場接駁巴士",
+       "area": "新千歲機場",
+       "note": "4.8 分・135 則"
+      },
+      {
+       "provider": "klook",
+       "id": 128837,
+       "name": "Rhythm Japan 富良野雪具及雪衣租賃",
+       "area": "富良野",
+       "note": ""
+      }
+     ]
+    },
+    "foot": {
+     "title": "富良野附近還能玩什麼",
+     "sub": "旭川的旭山動物園冬天有企鵝散步。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 22061,
+       "name": "旭山動物園門票（官方發售）",
+       "area": "旭川",
+       "note": "4.8 分・809 則"
+      }
+     ]
+    }
+   }
+  },
+  "tomamu": {
+   "jp": "星野リゾート トマム",
+   "zh": "星野 TOMAMU",
+   "region": "北海道",
+   "official_url": "https://www.snowtomamu.jp/winter/",
+   "ticket_url": "https://www.snowtomamu.jp/winter/ski/ticket/",
+   "desc": "星野 TOMAMU 2026-27 雪季纜車票：雪季頭尾一日券 5,000 日圓、網路只便宜 300 且官網建議當天買、札幌與新千歲出發巴士＋纜車套票、住客優待券，逐項附官網出處。",
+   "lede": "TOMAMU 是星野集團的度假村，很多人住在這裡滑好幾天。網路價只比窗口便宜 ¥300，官網甚至建議當天再買；真正省錢的是挑時段和巴士套票。",
+   "answer": "12/1～12/20 或 3/29 以後去，一日券只要 ¥5,000（一般 ¥9,500）。從札幌或新千歲當天來回，巴士＋一日券套票 ¥9,800，只比單買一日券多 ¥300。",
+   "season": {
+    "text": "2026/12/1～2027/4/5（4/1～4/5 只開部分纜車）",
+    "src": [
+     "https://www.snowtomamu.jp/winter/ski/ski-slope/",
+     "https://www.snowtomamu.jp/winter/ski/ticket/"
+    ]
+   },
+   "tax": "官網票價頁沒寫含不含稅；官方網路購票頁寫含消費稅。",
+   "day_adult": [
+    {
+     "period": "雪季初（2026/12/1～12/20）",
+     "window": 5000,
+     "online": 5000,
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "period": "一般（官網沒標期間）",
+     "window": 9500,
+     "online": 9200,
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "period": "春季（2027/3/29～4/5）",
+     "window": 5000,
+     "online": 5000,
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    }
+   ],
+   "day_note": "網路的大人是 12 歲以上；窗口的大人是 12～59 歲，另有長者價。2 日券以上在窗口買，價格是一日券乘天數。",
+   "other_tickets": [
+    {
+     "name": "4 小時券（12/21～3/28）",
+     "price": "窗口 ¥7,500；網路 ¥7,200",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "name": "下午 3 點後券（12/26～3/28 的 15:00～18:00）",
+     "price": "窗口 ¥5,500",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "name": "纜車來回券（觀光）",
+     "price": "窗口 ¥2,500",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "挑雪季頭尾去",
+     "detail": "12/1～12/20 與 3/29～4/5 一日券 ¥5,000，大約是一般期間的一半；但 4/1 起只開部分纜車。",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "way": "當天來回的巴士＋纜車套票",
+     "detail": "札幌或新千歲機場⇔TOMAMU 來回巴士＋一日券：大人 ¥9,800、小學生 ¥8,200；12/2～3/30 每天 1 班，網路預約到前一天 18:00；乘車日 9 天前沒人訂的班次會停開。只限當天來回。",
+     "src": "https://www.snowtomamu.jp/bus_26w/"
+    },
+    {
+     "way": "住客優待券",
+     "detail": "住 Tomamu The Tower 或 RISONARE Tomamu，在窗口買優待券：大人 ¥9,000、兒童 ¥7,000、長者 ¥8,500；雪季初大人 ¥4,500。",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "way": "官網網路購票",
+     "detail": "一日券 ¥9,200（窗口 ¥9,500）。官網寫網路價不會變動，建議當天再買；買了不能退款、取消或改期。網路購票由 asoview! 代收款，12/4 頁面上只上架了雪季初一日券。",
+     "src": [
+      "https://www.snowtomamu.jp/winter/ski/ticket/",
+      "https://www.asoview.com/channel/tickets/XQEtJLqzf7/"
+     ]
+    }
+   ],
+   "deposit": {
+    "text": "官網寫票卡沒有保證金，可以帶回家。",
+    "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+   },
+   "kids_senior": {
+    "text": "兒童 7～11 歲一日券窗口 ¥7,500、網路 ¥7,200，雪季頭尾 ¥2,500；6 歲以下免費（要帶孩子到服務台申請）；長者 60 歲以上窗口 ¥9,000，網路沒有長者價，購票要出示證件。",
+    "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+   },
+   "passes": {
+    "text": "官網沒提 Ikon、Epic、Mountain Collective。",
+    "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+   },
+   "jp_channels": [
+    {
+     "channel": "asoview!（官方網路購票）",
+     "status": "有賣",
+     "price": "雪季初一日券 ¥5,000",
+     "cond": "官網「網路購票」連到這頁；12/4 只上架雪季初一日券與季票，一般期間的 ¥9,200 還沒出現。",
+     "url": "https://www.asoview.com/channel/tickets/XQEtJLqzf7/"
+    },
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "12/4 票券頁寫「目前沒有販售中的纜車券」。",
+     "url": "https://surfsnow.jp/guide/htm/r0274tk.htm"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「トマム」沒看到纜車票。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "關鍵字「トマム」0 件。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%88%E3%83%9E%E3%83%A0"
+    }
+   ],
+   "access": [
+    {
+     "from": "新千歲機場",
+     "how": "TOMAMU 巴士 Liner（北海道 Access Network），國內線 10:00、12:20、14:20、16:20、19:30 發",
+     "time": "約 2 小時（10:00 發，12:00 到 The Tower）",
+     "price": "單程大人 ¥6,000、兒童 ¥5,000",
+     "reserve": "網路預約到前一天 18:00；9 天前沒人訂的班次停開；12/1～3/30",
+     "src": [
+      "https://www.snowtomamu.jp/bus_26w/",
+      "https://www.access-n.jp/winter2026/skibus/detail/chitose_tomamu.html"
+     ]
+    },
+    {
+     "from": "札幌",
+     "how": "同一條巴士，札幌市區 7:50、18:10 發；另有親子優先的 Fami Fami Bus（12/11～3/31，9:10 發）",
+     "time": "約 3 小時（7:50 發，10:55 到 The Tower）",
+     "price": "單程大人 ¥7,000、兒童 ¥6,000",
+     "reserve": "同上",
+     "src": "https://www.snowtomamu.jp/bus_26w/"
+    },
+    {
+     "from": "JR",
+     "how": "JR 到占冠（トマム）站，轉飯店接駁巴士（到 The Tower 約 5 分、RISONARE 約 10 分）",
+     "time": "官網沒寫",
+     "price": "官網沒寫",
+     "reserve": "JR 票先買好",
+     "src": "https://www.snowtomamu.jp/winter/access/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "網路只便宜 ¥300，官網也說不會變價、建議當天買；天氣不穩的話，到了再買就好。",
+     "src": "https://www.snowtomamu.jp/winter/ski/ticket/"
+    },
+    {
+     "text": "當天來回的巴士套票比單程巴士還便宜，但只有一班，9 天前沒人訂會停開，要早點訂。",
+     "src": "https://www.snowtomamu.jp/bus_26w/"
+    },
+    {
+     "text": "雪季初 ¥5,000 很便宜，但 12 月上旬開放的雪道可能不多，出發前看官網的雪道狀況。",
+     "src": [
+      "https://www.snowtomamu.jp/winter/ski/ski-slope/",
+      "https://www.snowtomamu.jp/winter/ski/ticket/"
+     ]
+    }
+   ],
+   "unverified": [
+    "官網原始碼裡有一則隱藏的公告（11/27）說網路購票因系統商遭入侵暫停；頁面上沒顯示，但 12/4 網路購票頁還沒上架一般期間一日券，網路購票是否完全恢復要再查",
+    "網路一日券 ¥9,200 能用的期間官網沒寫",
+    "官方住宿方案有沒有含纜車（沒點開訂房頁）"
+   ],
+   "ov": {
+    "price": "¥5,000～¥9,500",
+    "how": "挑 12/20 前或 3/29 後；當天來回買巴士套票",
+    "plat": "Klook 有纜車＋巴士套票"
+   },
+   "faq": [
+    [
+     "星野 TOMAMU 纜車票多少錢？",
+     "大人一日券一般期間窗口 9,500 日圓、網路 9,200 日圓；2026/12/1～12/20 與 2027/3/29～4/5 是 5,000 日圓。"
+    ],
+    [
+     "TOMAMU 網路買纜車票有比較便宜嗎？",
+     "只便宜 300 日圓。官網寫網路價不會變動，建議當天再買；買了不能退款。"
+    ],
+    [
+     "從札幌去 TOMAMU 當天來回有套票嗎？",
+     "有。札幌或新千歲機場來回巴士加一日券，大人 9,800 日圓、小學生 8,200 日圓，每天 1 班，網路預約到前一天 18:00。"
+    ]
+   ],
+   "slug": "tomamu",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 Klook 買 Tomamu 的纜車票",
+     "sub": "平台上的是「纜車一日券＋往返巴士」套票；KKday 有 The Tower 住宿方案，每晚附霧冰平台纜車券。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 98594,
+       "name": "Tomamu 滑雪場纜車 1 日券及往返巴士",
+       "area": "札幌出發",
+       "note": "4.7 分・9 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 287265,
+       "name": "Tomamu The Tower 住宿（每晚附霧冰平台纜車來回券）",
+       "area": "住宿方案",
+       "note": "4.7 分・36 則"
+      }
+     ]
+    },
+    "mid": {
+     "title": "去 Tomamu 的巴士",
+     "sub": "新千歲機場、札幌到度假村的接駁巴士。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 82816,
+       "name": "Tomamu 度假村：新千歲機場／札幌接駁巴士",
+       "area": "新千歲機場・札幌",
+       "note": "4.8 分・224 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "Tomamu 附近還能玩什麼",
+     "sub": "冬天的愛絲冰城（冰之村）與雪地活動。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 198125,
+       "name": "支笏湖冰濤祭或頭大佛＆星野 Tomamu 愛絲冰城一日遊",
+       "area": "札幌出發",
+       "note": "4.2 分・9 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 929330,
+       "name": "星野 TOMAMU 一日遊：雪景、雪橇、雪地卡丁車",
+       "area": "札幌出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "hakuba-happo": {
+   "jp": "白馬八方尾根スキー場",
+   "zh": "白馬八方尾根",
+   "region": "長野",
+   "official_url": "https://www.happo-one.jp/",
+   "ticket_url": "https://www.happo-one.jp/ticket/",
+   "desc": "白馬八方尾根 2026-27 雪季纜車票：網路預購和窗口同價、只有舊 IC 卡加值便宜 300 日圓；HAKUBA VALLEY 共通券、Epic Pass、長野站與新宿巴士，逐項附官網出處。",
+   "lede": "八方尾根是白馬村最大的雪場。很多雪場網路預購比窗口便宜，八方不是：大人網路新購價和窗口一樣。真正影響票價的是你挑哪一段日子去。",
+   "answer": "想省錢就挑 12/18 以前或 3/23 以後去：一日券 ¥6,400，旺季 ¥9,800。網路預購和窗口同價，只是省排隊。",
+   "season": {
+    "text": "2026/11/21 試營運、11/22 正式開幕；票價期間到 2027/5/5",
+    "src": [
+     "https://www.happo-one.jp/news/36487/",
+     "https://www.happo-one.jp/ticket/"
+    ]
+   },
+   "tax": "八方官網票價頁沒寫含不含稅；官方合作通路 asoview! 寫含消費稅。",
+   "day_adult": [
+    {
+     "period": "雪季初（2026/12/1～12/18）",
+     "window": 6400,
+     "online": "¥6,400（舊 IC 卡加值 ¥6,200）",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "period": "旺季（2026/12/19～2027/3/22）",
+     "window": 9800,
+     "online": "¥9,800（舊 IC 卡加值 ¥9,500）",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "period": "春季（2027/3/23～5/5）",
+     "window": 6400,
+     "online": "¥6,400（舊 IC 卡加值 ¥6,200）",
+     "src": "https://www.happo-one.jp/ticket/"
+    }
+   ],
+   "day_note": "大人是 18～64 歲。「舊 IC 卡加值」要輸入手上八方 IC 票卡的卡號，第一次去的人沒有卡，用不到。",
+   "other_tickets": [
+    {
+     "name": "2 日券（旺季，不必連續）",
+     "price": "窗口與網路 ¥19,600；舊 IC 卡加值 ¥18,900",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "name": "3 日券（旺季，只能用舊 IC 卡在網路加值）",
+     "price": "¥28,200",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "name": "上午券或下午券（旺季窗口，以 12:00 為界）",
+     "price": "¥8,100",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "name": "新手券（旺季窗口，只能搭山腳指定吊椅）",
+     "price": "¥4,900",
+     "src": "https://www.happo-one.jp/ticket/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "挑雪季初或春季去",
+     "detail": "12/1～12/18 與 3/23 起一日券 ¥6,400，比旺季 ¥9,800 少 ¥3,400。這是八方最大的價差，但雪季初開放的雪道比較少。",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "way": "官網網路購票",
+     "detail": "大人新購價和窗口一樣（旺季都是 ¥9,800），好處是不用排隊：買完收 QR 碼，到自動售票機換卡。買了不能取消、改期或退款，天候停駛也不退。",
+     "src": [
+      "https://www.happo-one.jp/ticket/",
+      "https://www.happo-one.jp/ticket/onlineticket"
+     ]
+    },
+    {
+     "way": "舊 IC 卡網路加值",
+     "detail": "手上有八方 IC 票卡的人，網路加值一日券便宜 ¥300（旺季 ¥9,500）。窗口不能加值，只能網路。",
+     "src": "https://www.happo-one.jp/ticket/onlineticket"
+    },
+    {
+     "way": "HAKUBA VALLEY 共通券（想跑好幾座雪場）",
+     "detail": "白馬一帶 10 座雪場共通，一日券 ¥11,100（官網寫含稅），比八方單場旺季多 ¥1,300，但當天可換雪場、搭共通接駁巴士免費。在 HAKUBA VALLEY 官網網路商店買。",
+     "src": "https://www.hakubavalley.com/ticket/"
+    },
+    {
+     "way": "日本個人編號卡折扣（台灣旅客用不到）",
+     "detail": "網路限定的「マイナ」票種要有日本的個人編號卡，部分還限長野等縣居民。",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "way": "早鳥（已結束）",
+     "detail": "早鳥二日券 ¥16,600 等早鳥票種，販售期間已過。",
+     "src": "https://www.happo-one.jp/ticket/"
+    }
+   ],
+   "deposit": {
+    "text": "八方官網沒寫 IC 票卡的保證金或售價。HAKUBA VALLEY 官網寫共通券不收保證金。",
+    "src": [
+     "https://www.happo-one.jp/ticket/onlineticket",
+     "https://www.hakubavalley.com/ticket/onlinewebshop/"
+    ]
+   },
+   "kids_senior": {
+    "text": "兒童（6～17 歲）旺季一日券 ¥4,900；長者（65 歲以上）窗口 ¥9,500，網路不賣長者票，要到窗口買；5 歲以下免費，但要帶孩子和證件到窗口換票。",
+    "src": "https://www.happo-one.jp/ticket/"
+   },
+   "passes": {
+    "text": "Epic Pass：有。持 Epic Pass 可在 HAKUBA VALLEY 免費滑連續 5 天（每人一次，到指定窗口換票，含接駁巴士）。Ikon Pass、Mountain Collective 官網沒提。",
+    "src": [
+     "https://www.happo-one.jp/ticket/",
+     "https://www.hakubavalley.com/epicpass/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "asoview!",
+     "status": "有賣",
+     "price": "雪季初一日券 ¥6,400",
+     "cond": "官網列為合作販售網站；自己的因素不能取消或退款。12/4 頁面上還沒看到旺季商品。",
+     "url": "https://www.asoview.com/channel/tickets/8MW5Ms52e8/"
+    },
+    {
+     "channel": "樂天旅遊 觀光體驗",
+     "status": "有賣",
+     "price": "頁面預設顯示 ¥6,400",
+     "cond": "官網列為合作販售網站；旺季價格沒有確認。",
+     "url": "https://experiences.travel.rakuten.co.jp/experiences/63180"
+    },
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "早鳥纜車票的白馬區有五龍、47、岩岳，沒有八方。",
+     "url": "https://surfsnow.jp/shop/ticket/"
+    },
+    {
+     "channel": "JR 東日本（JR SKISKI）",
+     "status": "查不到",
+     "price": "",
+     "cond": "纜車券套票與當日來回頁面都沒有白馬八方。",
+     "url": "https://www.jre-travel.com/seasonal/ski/lift.html"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "站內搜尋找不到 2026-27 的商品。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket、7-11 等便利商店",
+     "status": "查不到",
+     "price": "",
+     "cond": "以「リフト券」搜尋沒有八方。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8"
+    }
+   ],
+   "access": [
+    {
+     "from": "東京",
+     "how": "北陸新幹線到長野站，轉特急巴士",
+     "time": "最快約 2 小時 50 分",
+     "price": "新幹線官網沒寫",
+     "reserve": "新幹線另訂",
+     "src": "https://www.hakubavalley.com/access/"
+    },
+    {
+     "from": "長野站東口",
+     "how": "Alpico 交通 特急巴士 長野～白馬線，到白馬八方巴士總站",
+     "time": "1 小時 10 分～2 小時 5 分",
+     "price": "單程 ¥3,500，兒童半價",
+     "reserve": "冬季班表（12/12～3/26）要預約，發車 30 分鐘前訂好",
+     "src": [
+      "https://www.alpico.co.jp/traffic/express/nagano_hakuba/",
+      "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/89b93bedcc9c552023565774d2c5f783fdf495ce.pdf"
+     ]
+    },
+    {
+     "from": "新宿（Busta 新宿）",
+     "how": "高速巴士 新宿～白馬線，到白馬八方巴士總站",
+     "time": "白天約 5 小時 13 分、夜車 7 小時 23 分",
+     "price": "平日 ¥6,400 起，週末與旺日較貴；夜車另加 ¥2,000",
+     "reserve": "要預約",
+     "src": "https://www.alpico.co.jp/traffic/express/hakuba_shinjuku/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "第一次去的人網路預購不會比較便宜，只是省排隊，而且買了不能退；天氣不確定的話，當天到窗口買也一樣價。",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "text": "長者票只在窗口賣，網路買不到。",
+     "src": "https://www.happo-one.jp/ticket/"
+    },
+    {
+     "text": "長野站到白馬的冬季特急巴士要先預約，沒預約可能上不了車。",
+     "src": "https://www.alpico.co.jp/traffic/express/nagano_hakuba/"
+    }
+   ],
+   "unverified": [
+    "官網票價頁沒寫含不含稅",
+    "IC 票卡的售價與保證金，官網沒寫",
+    "HAKUBA VALLEY 共通券能不能在雪場窗口買，官網沒寫",
+    "長野～白馬冬季運賃表 PDF 表頭寫 2025/12/13 改定，官網列在今年冬季班表下，沒看到新的改定公告",
+    "夜滑券價格沒有查"
+   ],
+   "ov": {
+    "price": "¥6,400～¥9,800",
+    "how": "挑 12/18 前或 3/23 後；網路與窗口同價",
+    "plat": "八方單場查不到（有白馬其他雪場）"
+   },
+   "faq": [
+    [
+     "白馬八方尾根網路買纜車票比較便宜嗎？",
+     "大人不會。官網網路新購價和窗口價一樣，旺季都是 9,800 日圓；只有手上已有八方 IC 票卡、在網路加值的人便宜 300 日圓。網路預購的好處是省排隊，但買了不能取消或退款。"
+    ],
+    [
+     "八方尾根什麼時候去纜車票最便宜？",
+     "2026/12/1～12/18 與 2027/3/23 起，一日券 6,400 日圓；12/19～3/22 旺季是 9,800 日圓。"
+    ],
+    [
+     "HAKUBA VALLEY 共通券值得買嗎？",
+     "一日券 11,100 日圓，比八方單場旺季貴 1,300 日圓，但白馬一帶 10 座雪場當天都能滑，還能免費搭共通接駁巴士。只滑八方一座的話買單場就好。"
+    ]
+   ],
+   "slug": "hakuba-happo",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買白馬的纜車票",
+     "sub": "八方尾根單買的纜車票兩個平台都查不到；下面是白馬村其他雪場（岩岳、五龍＆47、栂池）的票。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 134921,
+       "name": "白馬岩岳滑雪場吊椅券（可加購雪具租借）",
+       "area": "白馬岩岳",
+       "note": "4.5 分・39 則"
+      },
+      {
+       "provider": "klook",
+       "id": 82217,
+       "name": "白馬五龍與 Hakuba47 吊椅通行券＋雪具租借",
+       "area": "白馬五龍・47",
+       "note": "4.5 分・45 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 931708,
+       "name": "白馬栂池高原：雪具租借與一日券",
+       "area": "栂池高原",
+       "note": ""
+      }
+     ]
+    },
+    "mid": {
+     "title": "去白馬的巴士",
+     "sub": "成田／羽田機場、新宿、長野站到白馬的巴士。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 153935,
+       "name": "成田／羽田機場－白馬滑雪場特快巴士",
+       "area": "成田・羽田",
+       "note": "4.9 分・13 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 569382,
+       "name": "長野站⇔白馬往返巴士 SNOW LINER",
+       "area": "長野站",
+       "note": ""
+      },
+      {
+       "provider": "kkday",
+       "id": 701450,
+       "name": "新宿出發：白馬滑雪場往返接駁巴士（2 日券）",
+       "area": "新宿出發",
+       "note": ""
+      }
+     ]
+    },
+    "foot": {
+     "title": "白馬附近還能玩什麼",
+     "sub": "長野的地獄谷雪猴，冬天才看得到猴子泡溫泉。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 531412,
+       "name": "長野一日遊：地獄谷雪猴、善光寺、清酒工場",
+       "area": "長野車站出發",
+       "note": "5.0 分・19 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 925420,
+       "name": "長野一日遊：地獄谷雪猴、戶隱神社、飯山雪屋",
+       "area": "松本／長野出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "nozawa": {
+   "jp": "野沢温泉スキー場",
+   "zh": "野澤溫泉",
+   "region": "長野",
+   "official_url": "https://nozawaski.com/",
+   "ticket_url": "https://nozawaski.com/winter/lift_price/",
+   "desc": "野澤溫泉滑雪場 2026-27 雪季纜車票：12/18 前一日券 5,600 日圓最便宜、網路限定附午餐券套票、住宿者折扣、從飯山站怎麼去，逐項附官網出處。",
+   "lede": "野澤溫泉是滑雪場和溫泉街連在一起的村子。票價分三段，差最多的是雪季初；網路購票 12/18 才開賣，網路價目前還沒公布。",
+   "answer": "12/18 以前一日券 ¥5,600 最便宜（12/19 起 ¥7,800）；旺季可以看網路限定的「一日券＋¥1,000 午餐券」¥8,300。",
+   "season": {
+    "text": "2026/11/28 起營業（季票期間），到 2027/5/5 雪季結束",
+    "src": [
+     "https://nozawaski.com/winter/lift_price/seasonticket/",
+     "https://nozawaski.com/winter/lift_price/",
+     "https://nozawaski.com/winter/lift_price/specialseason/"
+    ]
+   },
+   "tax": "官網票價頁沒寫含不含稅。",
+   "day_adult": [
+    {
+     "period": "雪季初（營業開始～2026/12/18）",
+     "window": 5600,
+     "online": "官網沒有網路價（網路只賣旺季）",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    },
+    {
+     "period": "一般（2026/12/19～2027/3/28）",
+     "window": 7800,
+     "online": "官網沒寫（網路預定 12/18 開賣）",
+     "src": [
+      "https://nozawaski.com/winter/lift_price/",
+      "https://nozawaski.com/winter/lift_price/icticket/"
+     ]
+    },
+    {
+     "period": "春季（2027/3/29～5/5）",
+     "window": 6100,
+     "online": "官網沒寫",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    }
+   ],
+   "day_note": "一日券只限購買當天，不能滑夜場。",
+   "other_tickets": [
+    {
+     "name": "2 日券（連續 2 天）",
+     "price": "一般 ¥14,500；雪季初 ¥10,400；春季 ¥11,300",
+     "src": [
+      "https://nozawaski.com/winter/lift_price/",
+      "https://nozawaski.com/winter/lift_price/specialseason/"
+     ]
+    },
+    {
+     "name": "3 日券（連續 3 天）",
+     "price": "一般 ¥21,200；雪季初 ¥15,200；春季 ¥16,500",
+     "src": [
+      "https://nozawaski.com/winter/lift_price/",
+      "https://nozawaski.com/winter/lift_price/specialseason/"
+     ]
+    },
+    {
+     "name": "4 小時券",
+     "price": "一般 ¥6,700；雪季初 ¥4,800；春季 ¥5,200",
+     "src": [
+      "https://nozawaski.com/winter/lift_price/",
+      "https://nozawaski.com/winter/lift_price/specialseason/"
+     ]
+    },
+    {
+     "name": "夜滑券（有開夜場的日子）",
+     "price": "¥2,850",
+     "src": "https://nozawaski.com/winter/lift_price/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "挑雪季初或春季去",
+     "detail": "雪季初一日券 ¥5,600、春季 ¥6,100，比一般期間 ¥7,800 少 ¥2,200／¥1,700。雪季初的 2 日券只賣到 12/17、3 日券只賣到 12/16。",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    },
+    {
+     "way": "網路限定套票（一日券＋午餐券）",
+     "detail": "12/19～3/28：一日券加 ¥1,000 午餐券 ¥8,300（只比一日券多 ¥500），週三 ¥7,800；再加溫泉設施入浴券 ¥9,000，週三 ¥8,500。列印或截圖給窗口。12/4 頁面上的按鈕還標「已結束」，出發前要再看一次。",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    },
+    {
+     "way": "官網網路購票",
+     "detail": "預定 2026/12/18 開賣，只賣一般期間的 1～3 日券，限信用卡，買了不能取消或退款。官網沒寫網路比窗口便宜多少。",
+     "src": "https://nozawaski.com/winter/lift_price/icticket/"
+    },
+    {
+     "way": "住宿者折扣",
+     "detail": "12/19～3/28 在野澤溫泉觀光局加盟的住宿買，雪場窗口不賣；金額官網沒列，要問住宿。",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    },
+    {
+     "way": "春假親子套票",
+     "detail": "2027/3/1～3/28：大人 1＋小學或國中生 1 一日券 ¥10,000（原 ¥12,500）；大人 1＋小孩 2 ¥13,700。",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    }
+   ],
+   "deposit": {
+    "text": "1～3 日券、4 小時券、夜滑券用的是不收保證金的 IC 票，不要了還給窗口或回收箱就好；季票、回數券、要硬卡的人收保證金 ¥500，當季還卡退還。",
+    "src": [
+     "https://nozawaski.com/winter/lift_price/icticket/",
+     "https://nozawaski.com/winter/lift_price/"
+    ]
+   },
+   "kids_senior": {
+    "text": "兒童（國中生以下）一般期間一日券 ¥4,700；長者（60 歲以上，要出示證件）¥6,300；未就學兒由大人同行，大人 1 人可帶 1 名免費。",
+    "src": "https://nozawaski.com/winter/lift_price/"
+   },
+   "passes": {
+    "text": "官網沒提（票價頁、季票頁與英文首頁都沒有 Ikon、Epic、Mountain Collective）。",
+    "src": [
+     "https://nozawaski.com/winter/lift_price/",
+     "https://nozawaski.com/en/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣（目前售完）",
+     "price": "北信州 4 雪場一日券組 ¥14,400",
+     "cond": "野澤、戶狩、斑尾、木島平各一天的組合；12/4 顯示售完。",
+     "url": "https://ec.surfsnow.jp/shopdetail/000000003456/"
+    },
+    {
+     "channel": "asoview!",
+     "status": "查不到",
+     "price": "",
+     "cond": "店家頁目前沒有方案。",
+     "url": "https://www.asoview.com/base/155665/"
+    },
+    {
+     "channel": "JR 東日本（JR SKISKI）",
+     "status": "查不到",
+     "price": "",
+     "cond": "纜車券套票與當日來回頁面都沒有野澤溫泉。",
+     "url": "https://www.jre-travel.com/seasonal/ski/lift.html"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "只做了關鍵字搜尋。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket、7-11 等便利商店",
+     "status": "查不到",
+     "price": "",
+     "cond": "以「リフト券」搜尋沒有野澤。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8"
+    }
+   ],
+   "access": [
+    {
+     "from": "東京",
+     "how": "北陸新幹線到飯山站，轉直達巴士「野沢温泉ライナー」",
+     "time": "飯山站到野澤約 25 分",
+     "price": "巴士大人 ¥600、兒童 ¥300",
+     "reserve": "官網沒寫要預約；有些時段新幹線和巴士接不上",
+     "src": [
+      "https://nozawaski.com/winter/access/train-bus/",
+      "https://nozawakanko.jp/access/"
+     ]
+    },
+    {
+     "from": "飯山站",
+     "how": "長電巴士 9 號野沢線（一般路線巴士）",
+     "time": "官網有班表",
+     "price": "時刻表頁沒寫",
+     "reserve": "不用",
+     "src": "https://www.nagadenbus.co.jp/local/diagram_pre/diagram.php?route=IYM01"
+    },
+    {
+     "from": "長野站",
+     "how": "目前查不到直達巴士：Alpico 長野～野澤線寫「現在沒有運行」，長電巴士冬季公告也沒有長野直達野澤",
+     "time": "",
+     "price": "",
+     "reserve": "",
+     "src": [
+      "https://www.alpico.co.jp/traffic/express/nagano_nozawaonsen/",
+      "https://www.nagadenbus.co.jp/news/2026/10/2026-2027-1.php"
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text": "雪季初最便宜，但積雪少、開放的雪道有限（官網 12/3 只開一條）。",
+     "src": "https://nozawaski.com/winter/lift_price/specialseason/"
+    },
+    {
+     "text": "從長野站目前查不到直達巴士，要搭新幹線到飯山再轉巴士。",
+     "src": [
+      "https://nozawakanko.jp/access/",
+      "https://www.alpico.co.jp/traffic/express/nagano_nozawaonsen/"
+     ]
+    },
+    {
+     "text": "網路價 12/18 開賣前沒公布；如果網路價和窗口一樣，旺季就看附午餐券的網路限定套票。",
+     "src": [
+      "https://nozawaski.com/winter/lift_price/icticket/",
+      "https://nozawaski.com/winter/lift_price/specialseason/"
+     ]
+    }
+   ],
+   "unverified": [
+    "官網網路購票價格（12/18 開賣前沒公布）",
+    "網路限定套票與網路購票按鈕都標「已結束」，可能是上季殘留，實際能不能用要再查",
+    "住宿者折扣的金額官網沒列",
+    "官網票價頁沒寫含不含稅",
+    "野沢温泉ライナー要不要預約，官網沒寫"
+   ],
+   "ov": {
+    "price": "¥5,600～¥7,800",
+    "how": "挑 12/18 前；旺季看網路限定午餐券套票",
+    "plat": "查不到纜車票（有課程）"
+   },
+   "faq": [
+    [
+     "野澤溫泉纜車票什麼時候最便宜？",
+     "營業開始到 2026/12/18 的雪季初，一日券 5,600 日圓；12/19 起一般期間 7,800 日圓，3/29 起春季 6,100 日圓。"
+    ],
+    [
+     "野澤溫泉可以網路買纜車票嗎？",
+     "官網寫 2026-27 雪季的網路購票預定 12/18 開賣，只賣一般期間的 1～3 日券，限信用卡，買了不能退。網路價開賣前沒公布。"
+    ],
+    [
+     "從長野站怎麼去野澤溫泉？",
+     "目前查不到長野站直達的巴士。官方建議搭北陸新幹線到飯山站，再轉野沢温泉ライナー（大人 600 日圓，約 25 分）。"
+    ]
+   ],
+   "slug": "nozawa",
+   "checked": "2026-12-04",
+   "ads": {
+    "mid": {
+     "title": "野澤溫泉的滑雪課程",
+     "sub": "KKday、Klook 都查不到野澤溫泉的纜車票，平台上有的是課程。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 531288,
+       "name": "野澤溫泉滑雪場滑雪課程",
+       "area": "野澤溫泉",
+       "note": "5.0 分・7 則"
+      },
+      {
+       "provider": "klook",
+       "id": 175578,
+       "name": "野澤溫泉滑雪課程",
+       "area": "野澤溫泉",
+       "note": "5.0 分・3 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "野澤溫泉附近還能玩什麼",
+     "sub": "長野的地獄谷雪猴，冬天才看得到猴子泡溫泉。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 531412,
+       "name": "長野一日遊：地獄谷雪猴、善光寺、清酒工場",
+       "area": "長野車站出發",
+       "note": "5.0 分・19 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 925420,
+       "name": "長野一日遊：地獄谷雪猴、戶隱神社、飯山雪屋",
+       "area": "松本／長野出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "shiga-kogen": {
+   "jp": "志賀高原スキー場",
+   "zh": "志賀高原",
+   "region": "長野",
+   "official_url": "https://www.shigakogen-ski.or.jp/",
+   "ticket_url": "https://www.shigakogen-ski.or.jp/ticket/index.html",
+   "desc": "志賀高原 2026-27 雪季纜車票：全山共通券網路價比窗口便宜 1,000 日圓、只滑燒額山買單場更便宜、Ikon Pass 直接刷、長野站直達巴士，逐項附官網出處。",
+   "lede": "志賀高原是 18 座雪場連在一起的大雪區，可以買通用全區的共通券，也可以只買其中一區（例如燒額山）的單場券。只滑一區的話，單場券比較便宜。",
+   "answer": "跨區滑就在網路買全山共通券：一日券 ¥8,500（窗口 ¥9,500）。只滑燒額山的話，單場券網路 ¥7,500，日本通路早割 ¥6,500 更便宜。",
+   "season": {
+    "text": "共通券營業 2026/12/5～2027/5/5；燒額山 12/4 先開",
+    "src": [
+     "https://www.shigakogen-ski.or.jp/winter/news/2026/11/2026-2027.html",
+     "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    ]
+   },
+   "tax": "索道協會頁沒寫含不含稅；燒額山（王子飯店）頁面寫含稅。",
+   "day_adult": [
+    {
+     "period": "全山共通：開幕（2026/12/5～12/6）",
+     "window": 5000,
+     "online": 4500,
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "period": "全山共通：雪季初（12/5～12/18）",
+     "window": 7500,
+     "online": 7500,
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "period": "全山共通：一般（12/19～2027/3/31）",
+     "window": 9500,
+     "online": 8500,
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html",
+      "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+     ]
+    },
+    {
+     "period": "全山共通：春季（4/1～5/5）",
+     "window": 7500,
+     "online": 7500,
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "period": "燒額山單場：雪季初（12/4～12/18）",
+     "window": 7000,
+     "online": 6300,
+     "src": "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    },
+    {
+     "period": "燒額山單場：一般（12/19～3/31）",
+     "window": 8500,
+     "online": 7500,
+     "src": "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    },
+    {
+     "period": "燒額山單場：春季（4/1～5/5）",
+     "window": 7000,
+     "online": 6300,
+     "src": "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    }
+   ],
+   "day_note": "全山共通的大人是 18～59 歲。燒額山的網路價是王子飯店官網的網路預售。",
+   "other_tickets": [
+    {
+     "name": "全山共通 2 日券（不必連續）",
+     "price": "窗口 ¥18,500；網路 ¥16,500",
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "name": "全山共通 3 日券（不必連續）",
+     "price": "窗口 ¥27,500；網路 ¥24,500",
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "name": "全山共通 4 小時券（只在窗口賣）",
+     "price": "¥7,500",
+     "src": "https://www.shigakogen-ski.or.jp/ticket/index.html"
+    },
+    {
+     "name": "燒額山夜滑券（指定週六等日子）",
+     "price": "窗口 ¥3,000；網路 ¥2,800",
+     "src": "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "官網網路購票（全山共通券）",
+     "detail": "一般期間一日券 ¥8,500，比窗口省 ¥1,000；2 日券省 ¥2,000、3 日券省 ¥3,000。拿 QR 碼到自動機換卡。官網的購票連結導到 WAmazing，12/4 頁面還是 0 件商品、寫「準備中」，出發前要確認開賣了沒。",
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/online.html",
+      "https://campaign.wamazing.com/language/snow/shiga-kogen_ja.html"
+     ]
+    },
+    {
+     "way": "只滑燒額山就買單場券",
+     "detail": "燒額山一般期間一日券窗口 ¥8,500、網路 ¥7,500，都比全山共通窗口 ¥9,500 便宜，但只能在燒額山用。",
+     "src": "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    },
+    {
+     "way": "日本通路的燒額山早割",
+     "detail": "asoview! 與 SURF&SNOW 的燒額山早割一日券 ¥6,500（原價 ¥8,500），見下面通路表。",
+     "src": "https://www.asoview.com/channel/tickets/cjnPNAcxXQ/"
+    },
+    {
+     "way": "親子套票",
+     "detail": "大人＋小孩一日券窗口 ¥12,000、網路 ¥11,000；大人＋國高中生窗口 ¥14,500、網路 ¥13,500。",
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/index.html",
+      "https://www.shigakogen-ski.or.jp/ticket/online.html"
+     ]
+    },
+    {
+     "way": "兒童免費日",
+     "detail": "12/20、1/17、2/21、3/21、4/18 小學生以下一日券免費。網路親子套票不會自動扣掉，這幾天別買親子套票。",
+     "src": "https://www.shigakogen-ski.or.jp/ticket/online.html"
+    },
+    {
+     "way": "JR 新幹線＋住宿＋纜車套票",
+     "detail": "JR 東日本的志賀高原王子飯店套票（東京⇔長野、含燒額山纜車券），例：2/23 出發、2 人 1 室大人 1 人 ¥75,700（12/3 時點，浮動價格）。",
+     "src": "https://www.jre-travel.com/seasonal/ski/lift.html"
+    }
+   ],
+   "deposit": {
+    "text": "全山共通的票卡不收保證金，用完可以帶回，下次網路加值後直接刷閘門。燒額山也寫票卡保證金已經廢止。",
+    "src": [
+     "https://www.shigakogen-ski.or.jp/ticket/index.html",
+     "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    ]
+   },
+   "kids_senior": {
+    "text": "全山共通一般期間一日券：國高中生 ¥6,500（網路 ¥6,000）、小學生以下 ¥4,000（網路 ¥3,500）、長者 60 歲以上 ¥8,000（網路 ¥7,500，要證件）；未就學兒由付費大人同行 1 名免費。燒額山單場券小學生以下全季免費。",
+    "src": [
+     "https://www.shigakogen-ski.or.jp/ticket/index.html",
+     "https://www.shigakogen-ski.or.jp/ticket/online.html",
+     "https://www.princehotels.co.jp/ski/shiga/winter/lift/"
+    ]
+   },
+   "passes": {
+    "text": "Ikon Pass：有。官網寫 2025/26 雪季起加入，Ikon Pass 可直接刷閘門當全山共通券用，不用預約；親友折扣票在志賀高原不能買。Epic Pass、Mountain Collective 官網沒提。",
+    "src": "https://www.shigakogen-ski.or.jp/ikon-pass/index.html"
+   },
+   "jp_channels": [
+    {
+     "channel": "asoview!（燒額山官方頻道）",
+     "status": "有賣",
+     "price": "燒額山早割一日券 ¥6,500（原價 ¥8,500）",
+     "cond": "只限燒額山一區；大人 19～59 歲。",
+     "url": "https://www.asoview.com/channel/tickets/cjnPNAcxXQ/"
+    },
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣",
+     "price": "燒額山早割一日券 ¥6,500（原價 ¥8,500）",
+     "cond": "只限燒額山一區；沒有全山共通券。",
+     "url": "https://ec.surfsnow.jp/shopdetail/000000003356/"
+    },
+    {
+     "channel": "JTB（便利商店、網路）",
+     "status": "有賣",
+     "price": "中央區一日券 ¥6,500（原價 ¥7,000）；橫手山・澀峠雪季初一日券 ¥5,500",
+     "cond": "單區的票，在便利商店或網路買。",
+     "url": "https://www.jtb.co.jp/cvstkt/ski/"
+    },
+    {
+     "channel": "JR 東日本（JR SKISKI）",
+     "status": "有賣",
+     "price": "新幹線＋住宿＋纜車 ¥75,700 起",
+     "cond": "住宿套票，見上面的買法；浮動價格。",
+     "url": "https://www.jre-travel.com/seasonal/ski/lift.html"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "只做了關鍵字搜尋。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "以「リフト券」搜尋沒有志賀高原。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8"
+    }
+   ],
+   "access": [
+    {
+     "from": "東京",
+     "how": "北陸新幹線到長野站",
+     "time": "1 小時 19 分",
+     "price": "官網沒寫",
+     "reserve": "",
+     "src": "https://www.shigakogen-ski.or.jp/access/index.html"
+    },
+    {
+     "from": "長野站東口",
+     "how": "長電巴士 急行 長野～志賀高原線（直達）",
+     "time": "例：9:10 發，10:28 到志賀高原山之站",
+     "price": "¥3,000，兒童半價",
+     "reserve": "一般班次不用；週五晚的預約制班次要預約",
+     "src": [
+      "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php",
+      "https://www.nagadenbus.co.jp/news/f0a0983aa23d3262936e82a23ed5cb10b2e6f838.pdf"
+     ]
+    },
+    {
+     "from": "長野站（電車＋巴士）",
+     "how": "長野電鐵到湯田中站，轉路線巴士上山",
+     "time": "官網沒寫",
+     "price": "官網沒寫",
+     "reserve": "",
+     "src": "https://www.shigakogen-ski.or.jp/access/index.html"
+    }
+   ],
+   "tips": [
+    {
+     "text": "全山共通券網路價比窗口便宜，但 12/4 官網的購票連結還沒有商品，出發前一週再看一次。",
+     "src": [
+      "https://www.shigakogen-ski.or.jp/ticket/online.html",
+      "https://campaign.wamazing.com/language/snow/shiga-kogen_ja.html"
+     ]
+    },
+    {
+     "text": "18 座雪場很大，一天跑不完；只待一兩區的人先算單場券，常常比全山共通便宜。",
+     "src": [
+      "https://www.princehotels.co.jp/ski/shiga/winter/lift/",
+      "https://www.shigakogen-ski.or.jp/ticket/index.html"
+     ]
+    },
+    {
+     "text": "長野站直達巴士 ¥3,000、一般班次不用預約，山腳的湯田中溫泉一帶有地獄谷野猿公苑（雪猴）。",
+     "src": "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php"
+    }
+   ],
+   "unverified": [
+    "官網網路購票（WAmazing）12/4 還沒有商品，實際開賣日未確認",
+    "大人年齡：日文寫 18～59 歲，英文寫 19～59 歲，兩邊不一致",
+    "燒額山以外的單場券（奧志賀、橫手山、熊之湯、中央區等）官網價格沒有逐一查",
+    "索道協會頁沒寫含不含稅"
+   ],
+   "ov": {
+    "price": "¥7,500～¥9,500（全山共通）",
+    "how": "全區買網路共通券；只滑燒額山買早割單場",
+    "plat": "KKday、Klook 都有"
+   },
+   "faq": [
+    [
+     "志賀高原全山共通券網路買比較便宜嗎？",
+     "一般期間（12/19～3/31）網路一日券 8,500 日圓，窗口 9,500 日圓，便宜 1,000 日圓；雪季初與春季網路和窗口同價。"
+    ],
+    [
+     "志賀高原可以用 Ikon Pass 嗎？",
+     "可以。官網寫志賀高原 2025/26 雪季起加入 Ikon Pass，可直接刷閘門當全山共通券用，不用預約。"
+    ],
+    [
+     "只滑燒額山要買哪一種票？",
+     "買燒額山單場券就好：一般期間窗口 8,500 日圓、網路 7,500 日圓；asoview! 與 SURF&SNOW 的早割一日券 6,500 日圓。全山共通券窗口要 9,500 日圓。"
+    ]
+   ],
+   "slug": "shiga-kogen",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買志賀高原的纜車票",
+     "sub": "兩個平台都有志賀高原的纜車票；KKday 另有新宿出發的巴士＋纜車票套票。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 155359,
+       "name": "志賀高原滑雪場纜車票",
+       "area": "志賀高原",
+       "note": "4.7 分・27 則"
+      },
+      {
+       "provider": "klook",
+       "id": 98082,
+       "name": "志賀高原 18 大滑雪場通用纜車",
+       "area": "志賀高原",
+       "note": "4.8 分・6 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 546616,
+       "name": "志賀高原：來回巴士＋纜車票套裝（新宿出發）",
+       "area": "新宿出發",
+       "note": ""
+      }
+     ]
+    },
+    "mid": {
+     "title": "去志賀高原的巴士",
+     "sub": "成田、羽田機場直達志賀高原的巴士。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 153563,
+       "name": "成田／羽田機場－志賀高原 SNOW LINER 特快巴士",
+       "area": "成田・羽田",
+       "note": "4.2 分・9 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "志賀高原附近還能玩什麼",
+     "sub": "山腳的湯田中溫泉一帶有地獄谷野猿公苑，冬天看得到猴子泡溫泉。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 531412,
+       "name": "長野一日遊：地獄谷雪猴、善光寺、清酒工場",
+       "area": "長野車站出發",
+       "note": "5.0 分・19 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 772273,
+       "name": "龍王滑雪公園・地獄谷野猿公苑・湯田中溫泉 1 泊 3 日巴士之旅",
+       "area": "新宿夜間出發",
+       "note": ""
+      }
+     ]
+    }
+   }
+  },
+  "gala-yuzawa": {
+   "jp": "GALA湯沢スキー場",
+   "zh": "GALA 湯澤",
+   "region": "新潟",
+   "official_url": "https://gala.co.jp/winter/",
+   "ticket_url": "https://gala.co.jp/winter/hours-pricing/",
+   "desc": "GALA 湯澤 2026-27 雪季纜車票：官網網路價 7,000 日圓比窗口便宜 1,000、當天也能買；SURF&SNOW 反而比較貴；JR 新幹線＋纜車日歸套票，逐項附官網出處。",
+   "lede": "GALA 湯澤的新幹線車站就在雪場裡，東京出發最快約 71 分鐘，是台灣旅客最常排的東京近郊雪場。票價整季一個價，比的是在哪裡買。",
+   "answer": "在官網網路買最便宜：一日券 ¥7,000（窗口 ¥8,000），當天開票前 15 分鐘都還能買。",
+   "season": {
+    "text": "2026/12/12～12/18 只開觀光纜車不能滑雪；12/19 起可以滑，到 2027/5/5",
+    "src": "https://gala.co.jp/winter/hours-pricing/"
+   },
+   "tax": "官網票價頁沒寫含不含稅；SURF&SNOW 商品頁寫含稅。",
+   "day_adult": [
+    {
+     "period": "整季（官網不分期間）",
+     "window": 8000,
+     "online": 7000,
+     "src": [
+      "https://gala.co.jp/winter/hours-pricing/",
+      "https://gala.co.jp/winter/tickets/"
+     ]
+    }
+   ],
+   "day_note": "纜車與吊椅通用的一日券。網路價是官網購票系統的價格，買完到現場自動機換票。",
+   "other_tickets": [
+    {
+     "name": "2 日券",
+     "price": "窗口 ¥15,000；網路 ¥12,500",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    },
+    {
+     "name": "4 小時券",
+     "price": "窗口 ¥7,500；網路 ¥6,000",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    },
+    {
+     "name": "觀光用纜車券（不滑雪）",
+     "price": "窗口 ¥6,500；網路 ¥5,500",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    },
+    {
+     "name": "夜滑券（只有 1/15、16、29、30、2/12、13、26、27）",
+     "price": "官網沒寫單買價格",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "官網網路價",
+     "detail": "一日券 ¥7,000，比窗口省 ¥1,000；2 日券省 ¥2,500。當天開票前 15 分鐘都能買，到現場自動機換票。退款規定官網票價頁沒寫。",
+     "src": [
+      "https://gala.co.jp/winter/hours-pricing/",
+      "https://gala.co.jp/winter/tickets/"
+     ]
+    },
+    {
+     "way": "JR 新幹線＋纜車當日來回套票",
+     "detail": "JR 東日本「ワンデーGALA」：東京站來回新幹線＋一日券 ¥18,700；週二、三出發又提前 25 天訂 ¥18,200（都是 12/3 時點的浮動價格）。出發當天去程車開出前都能訂，車票在指定席售票機取。",
+     "src": [
+      "https://www.jre-travel.com/seasonal/ski/gala/",
+      "https://gala.co.jp/winter/tickets/"
+     ]
+    },
+    {
+     "way": "季票",
+     "detail": "大人 ¥70,000；3/1 起 ¥35,000。",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    }
+   ],
+   "deposit": {
+    "text": "官網票價頁與票券頁沒寫 IC 票卡保證金。",
+    "src": [
+     "https://gala.co.jp/winter/hours-pricing/",
+     "https://gala.co.jp/winter/tickets/"
+    ]
+   },
+   "kids_senior": {
+    "text": "小學生一日券窗口 ¥4,000、網路 ¥3,000；未就學兒每位大人可帶 2 名免費，第 3 名起算小學生價。官網沒有長者票。",
+    "src": "https://gala.co.jp/winter/hours-pricing/"
+   },
+   "passes": {
+    "text": "官網沒提（票價頁、票券頁、英文首頁都沒有 Ikon、Epic、Mountain Collective）。",
+    "src": [
+     "https://gala.co.jp/winter/hours-pricing/",
+     "https://gala.co.jp/en/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣",
+     "price": "一日券 ¥7,500（原價 ¥8,000）",
+     "cond": "比官網網路價 ¥7,000 貴 ¥500；國中生以上，要到窗口認證換票。",
+     "url": "https://ec.surfsnow.jp/shopdetail/000000003452/"
+    },
+    {
+     "channel": "JR 東日本（JR SKISKI）",
+     "status": "有賣",
+     "price": "新幹線來回＋一日券 ¥18,700 起",
+     "cond": "見上面的買法；浮動價格。",
+     "url": "https://www.jre-travel.com/seasonal/ski/gala/"
+    },
+    {
+     "channel": "JRE MALL",
+     "status": "有賣（讀不到）",
+     "price": "",
+     "cond": "官網列出可在 JRE MALL 買纜車票、累積 JRE POINT；商品頁從台灣連線被擋，價格讀不到。",
+     "url": "https://gala.co.jp/winter/tickets/"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "找到的是上季方案，點進去顯示找不到。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket、7-11 等便利商店",
+     "status": "查不到",
+     "price": "",
+     "cond": "以「リフト券」搜尋沒有 GALA。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8"
+    }
+   ],
+   "access": [
+    {
+     "from": "東京",
+     "how": "上越新幹線直達 GALA 湯澤站（車站和雪場中心相連）",
+     "time": "最快約 71 分",
+     "price": "官網沒寫",
+     "reserve": "指定席另訂；套票見上面",
+     "src": "https://gala.co.jp/winter/access/"
+    },
+    {
+     "from": "越後湯澤站",
+     "how": "東口搭往 GALA 的接駁巴士",
+     "time": "約 10 分",
+     "price": "12/24～3/22 每趟 ¥100，其他期間免費",
+     "reserve": "不用",
+     "src": "https://gala.co.jp/winter/access/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "SURF&SNOW 的 ¥7,500 比官網網路價 ¥7,000 還貴，別以為通路一定比較便宜。",
+     "src": [
+      "https://gala.co.jp/winter/hours-pricing/",
+      "https://ec.surfsnow.jp/shopdetail/000000003452/"
+     ]
+    },
+    {
+     "text": "12/12～12/18 是觀光營業，只能坐纜車上山，不能滑雪。",
+     "src": "https://gala.co.jp/winter/hours-pricing/"
+    },
+    {
+     "text": "如果搭到越後湯澤站，東口有往 GALA 的接駁巴士，約 10 分鐘，12/24～3/22 每趟 ¥100。",
+     "src": "https://gala.co.jp/winter/access/"
+    }
+   ],
+   "unverified": [
+    "官網營業期間表有幾列沒寫年份，和 5/5 結束互相矛盾，可能是上季殘留",
+    "官網票價頁沒寫含不含稅、網路票的退款規定",
+    "夜滑券單買價格官網沒寫",
+    "JRE MALL 商品頁從台灣連線被擋，價格讀不到",
+    "asoview! 有沒有 GALA 的商品沒有查"
+   ],
+   "ov": {
+    "price": "¥7,000（網路）／¥8,000（窗口）",
+    "how": "官網網路買，當天也行",
+    "plat": "KKday、Klook 都有"
+   },
+   "faq": [
+    [
+     "GALA 湯澤纜車票在哪裡買最便宜？",
+     "官網網路價一日券 7,000 日圓，比窗口 8,000 日圓便宜 1,000 日圓，當天開票前 15 分鐘都還能買。SURF&SNOW 的 7,500 日圓反而比官網網路價貴。"
+    ],
+    [
+     "從東京當天來回 GALA 湯澤，有套票嗎？",
+     "JR 東日本有「ワンデーGALA」，東京站來回新幹線加一日券，2026/12/3 時點 18,700 日圓起，是浮動價格，出發當天也能訂。"
+    ],
+    [
+     "GALA 湯澤 12 月什麼時候開始可以滑雪？",
+     "官網寫 2026/12/12～12/18 是觀光營業，只開纜車不能滑雪；12/19 起才能滑。"
+    ]
+   ],
+   "slug": "gala-yuzawa",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買 GALA 湯澤的纜車票",
+     "sub": "兩個平台都有 GALA 湯澤的纜車券；KKday 另有東京站出發含新幹線指定席的一日遊。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 99585,
+       "name": "GALA 湯澤滑雪場纜車券（可加購裝備租借）",
+       "area": "GALA 湯澤",
+       "note": "4.8 分・512 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 18062,
+       "name": "GALA 湯澤滑雪場纜車 1 日券",
+       "area": "GALA 湯澤",
+       "note": "4.6 分・284 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 262436,
+       "name": "GALA 湯澤一日遊：新幹線指定席＋纜車 1 日券",
+       "area": "東京站出發",
+       "note": "4.5 分・6 則"
+      }
+     ]
+    },
+    "mid": {
+     "title": "湯澤的雪具租借與附近雪場",
+     "sub": "越後湯澤站周邊的租借，以及同一區其他雪場的纜車票＋租借。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 148256,
+       "name": "湯澤雙板／單板裝備租借 1～3 日",
+       "area": "越後湯澤",
+       "note": "4.9 分・23 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 261828,
+       "name": "湯澤中里滑雪場纜車券與裝備租借",
+       "area": "湯澤中里",
+       "note": "4.9 分・22 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 263523,
+       "name": "岩原滑雪場雪票＋雪具",
+       "area": "岩原",
+       "note": "4.7 分・17 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "越後湯澤附近還能玩什麼",
+     "sub": "湯澤高原的空中纜車與雪上樂園、清津峽的光之隧道。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 133954,
+       "name": "湯澤高原：觀光索道及雪山體驗套票",
+       "area": "越後湯澤",
+       "note": "4.5 分・98 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 146035,
+       "name": "清津峽鏡池接駁巴士與溪谷入場券",
+       "area": "清津峽",
+       "note": "4.9 分・108 則"
+      }
+     ]
+    }
+   }
+  },
+  "naeba": {
+   "jp": "苗場スキー場",
+   "zh": "苗場",
+   "region": "新潟",
+   "official_url": "https://www.princehotels.co.jp/ski/naeba/",
+   "ticket_url": "https://www.princehotels.co.jp/ski/naeba/winter/lift/",
+   "desc": "苗場滑雪場 2026-27 雪季纜車票：窗口 9,800 日圓、免費會員 9,000、SURF&SNOW 7,800（當天不能用）；不住王子飯店的日歸交通、Mt.Naeba 共通券，逐項附官網出處。",
+   "lede": "苗場和王子大飯店連在一起，搭 Dragondola 纜車可以通到神樂（かぐら）。票價整季一個價，日歸客最大的問題是交通。",
+   "answer": "前一天以前在 SURF&SNOW 買最便宜：一日券 ¥7,800（窗口 ¥9,800）。當天才買的話，加入王子飯店免費會員，窗口出示是 ¥9,000。",
+   "season": {
+    "text": "2026/12/18～2027/4/4；Dragondola 纜車 12/26～3/22",
+    "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+   },
+   "tax": "官網寫含稅。",
+   "day_adult": [
+    {
+     "period": "苗場區一日券（整季）",
+     "window": 9800,
+     "online": "官網沒寫（網路預購系統從台灣連線被擋）",
+     "src": [
+      "https://www.princehotels.co.jp/ski/naeba/winter/lift/",
+      "https://www.princehotels.co.jp/ski/naeba/winter/lift/advance_tickets/"
+     ]
+    },
+    {
+     "period": "Mt.Naeba 一日券（苗場＋神樂，可搭 Dragondola）",
+     "window": 11800,
+     "online": "官網沒寫",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    }
+   ],
+   "day_note": "免費會員（Seibu Prince Global Rewards）在窗口出示：苗場區一日券 ¥9,000、Mt.Naeba 一日券 ¥10,800。",
+   "other_tickets": [
+    {
+     "name": "連續 8 小時券（不能搭 Dragondola、不能去神樂）",
+     "price": "¥8,300",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    },
+    {
+     "name": "連續 4 小時券（同上）",
+     "price": "¥6,300",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    },
+    {
+     "name": "分次 20 小時券（1 小時×20，可分多天，網路限定）",
+     "price": "第一次含票卡 ¥25,000；之後加值 ¥24,000",
+     "src": "https://www.princehotels.co.jp/ski/naeba/informations/20h_ticket/"
+    },
+    {
+     "name": "Dragondola 來回（觀光）",
+     "price": "¥4,000",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "SURF&SNOW 電子票",
+     "detail": "一日券 ¥7,800，比窗口省 ¥2,000；購買當天不能用，隔天 0:00 起才能換票，所以至少前一天買。18 歲以上，到窗口認證換票。",
+     "src": "https://ec.surfsnow.jp/shopdetail/000000003344/"
+    },
+    {
+     "way": "王子飯店免費會員",
+     "detail": "窗口出示會員：苗場區一日券 ¥9,000（省 ¥800）、Mt.Naeba 一日券 ¥10,800。",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    },
+    {
+     "way": "官網網路預購",
+     "detail": "利用日前一天 23:00 前買，收 QR 碼到自助機換票，只收信用卡，買了不能取消或退款。折扣多少官網沒寫，購票系統從台灣連線被擋，讀不到價格。",
+     "src": [
+      "https://www.princehotels.co.jp/ski/naeba/winter/lift/advance_tickets/",
+      "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+     ]
+    },
+    {
+     "way": "JR 新幹線＋纜車當日來回套票",
+     "detail": "JR 東日本的苗場當日來回：東京站⇔越後湯澤站新幹線＋一日券 ¥16,900（12/18 出發、12/3 時點的浮動價格）。越後湯澤到苗場怎麼接駁，套票頁沒寫。",
+     "src": "https://www.jre-travel.com/seasonal/ski/higaeri.html"
+    },
+    {
+     "way": "JR 新幹線＋住宿＋纜車套票",
+     "detail": "苗場王子大飯店套票，例：1/14 出發、2 人 1 室大人 1 人 ¥51,000（12/3 時點）。住客有免費接駁巴士。",
+     "src": "https://www.jre-travel.com/seasonal/ski/lift.html"
+    }
+   ],
+   "deposit": {
+    "text": "官網票價頁與網路預購頁沒寫 IC 票卡保證金；分次 20 小時券寫退卡不退錢。",
+    "src": [
+     "https://www.princehotels.co.jp/ski/naeba/winter/lift/",
+     "https://www.princehotels.co.jp/ski/naeba/informations/20h_ticket/"
+    ]
+   },
+   "kids_senior": {
+    "text": "小學生以下窗口免費（網路預購收 ¥200 手續費）；大人是國中生以上。官網沒有長者票。",
+    "src": [
+     "https://www.princehotels.co.jp/ski/naeba/winter/lift/",
+     "https://www.princehotels.co.jp/ski/naeba/winter/lift/advance_tickets/"
+    ]
+   },
+   "passes": {
+    "text": "官網沒提（票價頁與網路預購頁沒有 Ikon、Epic、Mountain Collective）。",
+    "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣",
+     "price": "一日券 ¥7,800（原價 ¥9,800）",
+     "cond": "購買當天不能用；18 歲以上；販售到 2027/3/21。同頁另有神樂一日券 ¥7,000。",
+     "url": "https://ec.surfsnow.jp/shopdetail/000000003344/"
+    },
+    {
+     "channel": "JR 東日本（JR SKISKI）",
+     "status": "有賣",
+     "price": "新幹線＋一日券 ¥16,900；住宿套票 ¥51,000 起",
+     "cond": "見上面的買法；浮動價格。",
+     "url": "https://www.jre-travel.com/seasonal/ski/higaeri.html"
+    },
+    {
+     "channel": "asoview!",
+     "status": "查不到",
+     "price": "",
+     "cond": "店家頁在，但 12/4 沒有方案。",
+     "url": "https://www.asoview.com/base/159553/"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "只做了關鍵字搜尋。",
+     "url": ""
+    },
+    {
+     "channel": "Lawson Ticket、7-11 等便利商店",
+     "status": "查不到",
+     "price": "",
+     "cond": "以「リフト券」搜尋沒有苗場。",
+     "url": "https://l-tike.com/search/?keyword=%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8"
+    }
+   ],
+   "access": [
+    {
+     "from": "越後湯澤站",
+     "how": "冬季官網只列「住客專用」免費接駁巴士（要預約）；日歸客的急行巴士、路線巴士官網寫「決定後公布」",
+     "time": "官網沒寫",
+     "price": "住客免費；計程車約 ¥11,000",
+     "reserve": "住客接駁要預約",
+     "src": "https://www.princehotels.co.jp/naeba/access/"
+    },
+    {
+     "from": "池袋",
+     "how": "苗場 White Snow Shuttle（池袋太陽城王子飯店⇔苗場王子大飯店），2026/12/19～2027/3/22",
+     "time": "官網沒寫",
+     "price": "官網沒寫（預約網站顯示服務時間外）",
+     "reserve": "只能事前網路訂票",
+     "src": "https://www.princehotels.co.jp/naeba/access/"
+    },
+    {
+     "from": "成田機場",
+     "how": "高速巴士 成田機場⇔苗場王子大飯店，2026/12/12～2027/3/22",
+     "time": "官網沒寫",
+     "price": "官網沒寫",
+     "reserve": "乘車日 1 個月前起可訂",
+     "src": "https://www.princehotels.co.jp/naeba/access/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "不住苗場王子的日歸客要先想交通：冬季越後湯澤到苗場的一般巴士官網還沒公布，計程車約 ¥11,000。",
+     "src": "https://www.princehotels.co.jp/naeba/access/"
+    },
+    {
+     "text": "想搭 Dragondola 去神樂要買 Mt.Naeba 一日券（¥11,800）；4 小時、8 小時券不能搭。",
+     "src": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+    },
+    {
+     "text": "SURF&SNOW 便宜 ¥2,000，但買的當天不能用，出發前一天以前就要買好。",
+     "src": "https://ec.surfsnow.jp/shopdetail/000000003344/"
+    }
+   ],
+   "unverified": [
+    "官網網路預購的價格與折扣（購票系統從台灣連線被擋）",
+    "冬季越後湯澤～苗場的急行、路線巴士（官網寫決定後公布）",
+    "White Snow Shuttle 與成田線的票價和車程",
+    "IC 票卡保證金官網沒寫"
+   ],
+   "ov": {
+    "price": "¥9,800（窗口）",
+    "how": "前一天以前在 SURF&SNOW 買 ¥7,800",
+    "plat": "有巴士＋纜車、住宿套票"
+   },
+   "faq": [
+    [
+     "苗場纜車票哪裡買最便宜？",
+     "SURF&SNOW 的電子票一日券 7,800 日圓，比窗口 9,800 日圓便宜 2,000 日圓，但購買當天不能用。當天才買的話，加入王子飯店免費會員在窗口出示是 9,000 日圓。"
+    ],
+    [
+     "不住苗場王子大飯店，從越後湯澤站怎麼去苗場？",
+     "官網冬季只列住客專用的免費接駁巴士；日歸客的急行與路線巴士寫「決定後公布」，2026/12/4 還沒公布。計程車約 11,000 日圓。"
+    ],
+    [
+     "苗場的纜車票可以去神樂嗎？",
+     "要買 Mt.Naeba 一日券（11,800 日圓），可以搭 Dragondola 纜車到神樂。苗場區一日券、4 小時與 8 小時券都不能用在神樂。"
+    ]
+   ],
+   "slug": "naeba",
+   "checked": "2026-12-04",
+   "ads": {
+    "top": {
+     "title": "在 KKday、Klook 買苗場的纜車票",
+     "sub": "平台上的是「巴士＋纜車票」或「住宿含纜車券」的套票。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 538796,
+       "name": "苗場：往返巴士＋纜車票套餐（新宿出發）",
+       "area": "新宿出發",
+       "note": ""
+      },
+      {
+       "provider": "klook",
+       "id": 174269,
+       "name": "新宿出發早鳥巴士：苗場滑雪場一日之旅",
+       "area": "新宿出發",
+       "note": ""
+      },
+      {
+       "provider": "kkday",
+       "id": 871952,
+       "name": "苗場王子大飯店 6 號館：含住宿期間纜車券 2 天 1 夜",
+       "area": "住宿方案",
+       "note": ""
+      }
+     ]
+    },
+    "mid": {
+     "title": "去苗場的巴士與雪具租借",
+     "sub": "東京市區、成田機場到苗場的巴士，以及湯澤苗場的租借。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 10220,
+       "name": "苗場王子大飯店接駁車（東京市區出發）",
+       "area": "東京出發",
+       "note": "4.9 分・106 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 546892,
+       "name": "成田機場－苗場高速巴士",
+       "area": "成田機場",
+       "note": "4.7 分・17 則"
+      },
+      {
+       "provider": "klook",
+       "id": 181661,
+       "name": "越後湯澤、苗場雪具租借",
+       "area": "湯澤・苗場",
+       "note": "5.0 分・9 則"
+      }
+     ]
+    },
+    "foot": {
+     "title": "苗場附近還能玩什麼",
+     "sub": "越後湯澤一帶的空中纜車與清津峽。",
+     "items": [
+      {
+       "provider": "kkday",
+       "id": 133954,
+       "name": "湯澤高原：觀光索道及雪山體驗套票",
+       "area": "越後湯澤",
+       "note": "4.5 分・98 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 146035,
+       "name": "清津峽鏡池接駁巴士與溪谷入場券",
+       "area": "清津峽",
+       "note": "4.9 分・108 則"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
