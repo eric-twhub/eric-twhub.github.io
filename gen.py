@@ -3637,7 +3637,7 @@ _AD_ROTATE = ['esim', 'activity2', 'transfer', 'car', 'transport']
 # 5.2(g) 也禁 obscene；Drive 會把頁面上的 Klook／KKday 連結改寫成 Travelpayouts 的，
 # 所以這幾頁連腳本都不載（代價：Travelpayouts 的 Content analytics 看不到這幾頁）。
 # eSIM 版位是 Klook，輪到它時改配下一個。新增同類頁面要加進來。
-_NO_KLOOK = ('tokyo/63angel', 'tokyo/63angel/taiwan', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
+_NO_KLOOK = ('tokyo/63angel', 'tokyo/63angel/taiwan', 'tokyo/63angel/talents', 'tokyo/63angel/taiwan/dancers', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
              'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza', 'osaka/toyo-show',
              'tokyo/samurai-restaurant',
              'osaka/nightlife', 'kyoto/nightlife', 'nagoya/nightlife', 'fukuoka/nightlife',
@@ -17321,6 +17321,30 @@ if A63TW:
                        f'（<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(n)}</a>）</li>'
                        for d, s, u, n in items)
 
+    # 各次來台的舞者（visits[].dancers）。名單照主辦公告，分店家列。
+    _TWD_SHOPS = ['63 ANGEL', 'SUPER SPARK TOKYO', 'CHURASUN6', 'Burlesque Annex YAVAY', 'PARTY ON TOKYO', '']
+    _twd_v = next((v for v in reversed(_twv) if v.get('dancers')), None)
+
+    def _twd_groups(v):
+        it = v['dancers']['items']
+        return [(sh, [x for x in it if x.get('shop', '') == sh]) for sh in _TWD_SHOPS
+                if any(x.get('shop', '') == sh for x in it)]
+
+    def _twd_shopname(sh):
+        return sh or '店家官網查不到的'
+
+    def _twd_summary(v):
+        d = v['dancers']
+        return ('<h3>這次來台的 ' + str(len(d['items'])) + ' 位舞者</h3><ul class="lede">'
+                + ''.join(f'<li><b>{html.escape(_twd_shopname(sh))}（{len(xs)} 位）</b>：'
+                          + '、'.join(html.escape(x['n']) for x in xs) + '</li>'
+                          for sh, xs in _twd_groups(v))
+                + '</ul>'
+                f'<a class="cta" href="{U("/tokyo/63angel/taiwan/dancers/")}">'
+                '<span class="ci">💃</span><span class="ct"><b>每位的 IG、X、TikTok 與官方資料</b>'
+                '<s>生日、出身、興趣、主辦怎麼介紹她</s></span><span class="ca">→</span></a>'
+                f'<p class="disc">名單照主辦的 Instagram 與 Threads 公告，查證於 {d["checked"]}。</p>')
+
     # 這一次（還沒演完才顯示）
     _tw_now = ''
     if _twc:
@@ -17333,7 +17357,8 @@ if A63TW:
             + ''.join(f'<tr><td class="nm"><b>{html.escape(d)}</b></td><td class="nm">{html.escape(s)}</td></tr>'
                       for d, s in v['shows'])
             + '</table></div>'
-            '<h3>票價</h3>'
+            + (_twd_summary(v) if v.get('dancers') else '')
+            + '<h3>票價</h3>'
             '<div class="tw narrow"><table><tr><th>區域</th><th>票價</th><th>說明</th></tr>'
             + ''.join(f'<tr><td class="nm"><b>{html.escape(z)}</b></td><td class="nm">NT${n:,}</td>'
                       f'<td>{html.escape(c)}</td></tr>' for z, n, c in v['prices'])
@@ -17487,6 +17512,102 @@ if A63TW:
       + '</div>'
       + foot())
     pages.append(('/tokyo/63angel/taiwan/', 0.6))
+
+    # 來台舞者一頁：2026-12-04 使用者：「每個人的搜尋量都會變多，整理每個女孩的資料與各社群連結」。
+    # 不放照片；IG 跟表演者頁一樣，滑鼠移上（手機按「看照片」）才在浮層載入官方 embed（_tl_js）。
+    if _twd_v:
+        _dv = _twd_v
+        _dd = _dv['dancers']
+
+        def _twd_card(t):
+            ig = t['ig']
+            lk = [f'<a href="https://www.instagram.com/{html.escape(ig)}/" target="_blank" rel="nofollow noopener">Instagram</a>']
+            if t.get('x'):
+                lk.append(f'<a href="https://x.com/{html.escape(t["x"])}" target="_blank" rel="nofollow noopener">X</a>')
+            if t.get('tt'):
+                lk.append(f'<a href="https://www.tiktok.com/@{html.escape(t["tt"])}" target="_blank" rel="nofollow noopener">TikTok</a>')
+            if t.get('th'):
+                lk.append(f'<a href="https://www.threads.com/@{html.escape(ig)}" target="_blank" rel="nofollow noopener">Threads</a>')
+            if t.get('lit'):
+                lk.append(f'<a href="https://lit.link/{html.escape(t["lit"])}" target="_blank" rel="nofollow noopener">lit.link</a>')
+            if t.get('url'):
+                lk.append(f'<a href="{html.escape(t["url"])}" target="_blank" rel="nofollow noopener">店家官網</a>')
+            tag = (t['shop'] + ('（11/9 畢業）' if t.get('grad') else '')) if t.get('shop') else ''
+            prof = ''
+            if t.get('p'):
+                short = [f'{k} {v}' for k, v in t['p'] if k in ('生日', '身高')]
+                long_ = [f'{k}：{v}' for k, v in t['p'] if k not in ('生日', '身高')]
+                prof = ('<div class="tdp">' + '・'.join(html.escape(x) for x in short)
+                        + ''.join('<br>' + html.escape(x) for x in long_) + '</div>')
+            txt = ' '.join(x for x in (t.get('intro', ''), t.get('note', '')) if x)
+            return ('<div class="tgc" data-ig="' + html.escape(ig) + '"><div class="tgh"><b>'
+                    + html.escape(t['n']) + '</b>' + (f'<span class="tag">{html.escape(tag)}</span>' if tag else '')
+                    + '</div><div class="tgi">@' + html.escape(ig) + '</div>' + prof
+                    + (f'<div class="tdo">{html.escape(txt)}</div>' if txt else '')
+                    + '<div class="tgl">' + '　'.join(lk)
+                    + f'　<button type="button" class="tgp" data-ig="{html.escape(ig)}">看照片</button></div>'
+                    + f'<div class="tds">出處：<a href="{html.escape(t["org"][1])}" target="_blank" rel="nofollow noopener">'
+                    + f'主辦{html.escape(t["org"][0])}</a></div></div>')
+
+        _twd_css = (globals().get('_tl_css', '').replace('</style>', '')
+                    + '.tg{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}'
+                    '.tdp{font-size:.82rem;line-height:1.55;margin:0 0 6px}'
+                    '.tdo{font-size:.8rem;color:var(--dim);line-height:1.5;margin:0 0 7px}'
+                    '.tds{font-size:.74rem;color:var(--dim);margin-top:6px}'
+                    '.tgh .tag{font-size:.7rem}'
+                    '</style>')
+        _twd_sec = ''
+        _twd_link = {'63 ANGEL': '/tokyo/63angel/talents/', 'SUPER SPARK TOKYO': '/tokyo/superspark/',
+                     'CHURASUN6': '/okinawa/churasun6/'}
+        _twd_pg = {'63 ANGEL': '63 ANGEL 全部在籍表演者', 'SUPER SPARK TOKYO': 'SUPER SPARK TOKYO 怎麼訂',
+                   'CHURASUN6': '沖繩ちゅらさん6 怎麼訂'}
+        for sh, xs in _twd_groups(_dv):
+            more = ''
+            if sh in _twd_link and (sh == '63 ANGEL' or os.path.exists(
+                    {'SUPER SPARK TOKYO': 'superspark.json', 'CHURASUN6': 'churasun6.json'}[sh])):
+                more = f'<p class="disc">店家介紹：<a href="{U(_twd_link[sh])}">{_twd_pg[sh]}</a></p>'
+            _twd_sec += (f'<h2>{html.escape(_twd_shopname(sh))}（{len(xs)} 位）</h2>'
+                         + '<div class="tg">' + ''.join(_twd_card(t) for t in xs) + '</div>' + more)
+        _twd_names = '、'.join(x['n'] for x in _dd['items'])
+        _twd_cnt = '、'.join(f'{_twd_shopname(sh)} {len(xs)} 位' for sh, xs in _twd_groups(_dv))
+        twd_title = (f'63 ANGEL 台灣場 {_a63tw_span(_dv)} 來台 {len(_dd["items"])} 位舞者：'
+                     f'IG、X、TikTok 與個人資料')
+        twd_desc = (f'63 ANGEL 第 {_dv["n"]} 次台灣場「{_dv["name"]}」來台的 {len(_dd["items"])} 位舞者，'
+                    f'{_twd_cnt}。每位的 Instagram、X、TikTok、Threads，'
+                    f'官網寫的生日、出身、興趣，以及主辦怎麼介紹她，名單照主辦公告。')
+        write('tokyo/63angel/taiwan/dancers/index.html',
+          head(twd_title, twd_desc, 'tokyo/63angel/taiwan/dancers/', _twd_css)
+          + topnav() + crumbs([('首頁', '/'), ('東京', '/tokyo/'), ('63 ANGEL', '/tokyo/63angel/'),
+                    ('台灣場', '/tokyo/63angel/taiwan/'), ('來台舞者', None)])
+          + f'<h1>63 ANGEL 台灣場：這次來台的 {len(_dd["items"])} 位舞者</h1>'
+          + f'<p class="lede">第 {_dv["n"]} 次台灣場「{html.escape(_dv["name"])}」{_a63tw_span(_dv)}'
+            f'在西門町 {html.escape(_tw["venue"]["name"])}。主辦公告這次共 {len(_dd["items"])} 位舞者，'
+            f'除了 63 ANGEL，也有六本木 SUPER SPARK TOKYO、沖繩ちゅらさん6 等其他店的舞者。'
+            f'下面依店家列出每一位的社群帳號與官網寫的資料。</p>'
+          + '<div class="today">'
+            f'<div class="tday">名單照主辦公告，查證於 {_dd["checked"]}</div>'
+            f'<div class="tans">這次來台 <b>{len(_dd["items"])} 位</b></div>'
+            f'<div class="tsub">{html.escape(_twd_cnt)}。</div></div>'
+          + f'<p class="lede"><b>名單</b>：{html.escape(_twd_names)}。</p>'
+          + '<p class="disc">沒有放照片。電腦上把滑鼠移到卡片上，會在小視窗載入她的 Instagram；'
+            '手機按卡片上的「看照片」。移上去或按下去之前，這頁不會向 Instagram 發出任何請求。</p>'
+          + _twd_sec + globals().get('_tl_js', '')
+          + f'<p class="disc">{html.escape(_dd["_說明"])}'
+            '帳號 2026/12/4 逐一打開確認過；X 與 TikTok 照店家官網列的，沒有逐一確認還在不在。'
+            '生日、出身這些是店家官網寫的，日文翻成中文。</p>'
+          + '<p class="disc">出處：' + '、'.join(
+              f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(n)}</a>'
+              for n, u in _dd['src'])
+          + '，以及各店官網的個人頁（每張卡片的「店家官網」）。實際每場由誰上台，以現場為準。</p>'
+          + '<h2>順便看看</h2><div class="cities">'
+          + f'<a class="ct" href="{U("/tokyo/63angel/taiwan/")}"><b>🎟️ 台灣場整理</b>'
+            f'<s>場次、票價、怎麼買與招待券</s></a>'
+          + f'<a class="ct" href="{U("/tokyo/63angel/talents/")}"><b>💃 63 ANGEL 在籍表演者</b>'
+            f'<s>東京店全部的女孩與社群</s></a>'
+          + f'<a class="ct" href="{U("/tokyo/63angel/")}"><b>🎭 東京 63 ANGEL 訂位</b>'
+            f'<s>票根招待券拿去用之前看</s></a></div>'
+          + foot())
+        pages.append(('/tokyo/63angel/taiwan/dancers/', 0.5))
 
 # ---------- 那霸 ちゅらさん6（Churasun6） ----------
 # 六本木 63 ANGEL 官網自己連過去的沖繩店。跟六本木那頁同一套做法：只引官網，
@@ -43512,6 +43633,7 @@ SEARCH_SYN = [
     ['六本木', 'roppongi'],
     ['63angel', '63 angel', 'rokusan angel', 'ロクサンエンジェル', '63天使', 'burlesque tokyo', 'burlesque東京', 'バーレスク東京'],
     ['台灣場', '台灣公演', '台北場', '來台', '來台灣', '台灣演出', '台湾公演', '台北公演'],
+    ['舞者', '舞孃', '表演者', '陣容', '出演', '演出名單', 'ダンサー', 'キャスト'],
     ['WESTAR', 'TAIPEI WESTAR', '西門WESTAR', '新世界大樓', '西門町新世界大樓'],
     ['burlesque osaka', 'burlesque大阪', 'バーレスク大阪', 'バーレスクosaka'],
     ['東洋ショー劇場', '東洋ショー', '東洋秀劇場', '東洋劇場', '天滿東洋', '天満東洋', '天満東洋ショー劇場', 'toyo show', 'toyoshow', 'toyo show theater', 'toyo show theatre', '大阪脫衣舞', '大阪 脫衣舞', '大阪脱衣舞', '大阪 ストリップ', '大阪ストリップ'],

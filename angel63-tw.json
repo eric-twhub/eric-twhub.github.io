@@ -480,7 +480,963 @@
           "https://www.threads.com/@sincepro.tw/post/DgZbU3Oj9Hp",
           "主辦 Threads"
         ]
-      ]
+      ],
+      "dancers": {
+        "_說明": "名單取自主辦新世博國際的 Instagram 與 Threads：11/3 公告寫這次共 30 位，第一波（10/27）、第二波（11/2）名單是海報圖，舞者名字以主辦在貼文上標記的帳號為準；之後 7 位逐一公布。個人資料與 X、TikTok 取自各店官網的個人頁；Threads 只在她的 IG 主頁有連 Threads 時才列。",
+        "checked": "2026-12-04",
+        "count": 30,
+        "src": [
+          [
+            "主辦 Instagram",
+            "https://www.instagram.com/sincepro.tw/"
+          ],
+          [
+            "主辦 Threads",
+            "https://www.threads.com/@sincepro.tw"
+          ]
+        ],
+        "items": [
+          {
+            "n": "Sora",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/sora/",
+            "ig": "sora_burlesque",
+            "x": "sora_burlesque",
+            "tt": "sora_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "4/28"
+              ],
+              [
+                "出身",
+                "兵庫"
+              ],
+              [
+                "身高",
+                "168cm"
+              ],
+              [
+                "興趣",
+                "跳舞"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Futaba",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/futaba/",
+            "ig": "futaba_burlesque",
+            "x": "futababurlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "3/9"
+              ],
+              [
+                "出身",
+                "岐阜"
+              ],
+              [
+                "身高",
+                "154cm"
+              ],
+              [
+                "興趣",
+                "逛遊樂場、看動畫"
+              ],
+              [
+                "特技",
+                "唱昭和歌謠"
+              ],
+              [
+                "經歷",
+                "官網寫唱過某遊戲的片尾曲與插曲"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Rumi",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/rumi/",
+            "ig": "rumi_burlesque",
+            "x": "rumi_burlesque",
+            "tt": "rumi_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "8/27"
+              ],
+              [
+                "出身",
+                "東京"
+              ],
+              [
+                "身高",
+                "158cm"
+              ],
+              [
+                "興趣",
+                "看影片"
+              ],
+              [
+                "特技",
+                "會裁縫，衣服做得出來"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Ranka",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/ranka/",
+            "ig": "ranka_burlesque",
+            "x": "ranka_blq",
+            "tt": "ranka_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "3/2"
+              ],
+              [
+                "出身",
+                "福島"
+              ],
+              [
+                "身高",
+                "156cm"
+              ],
+              [
+                "興趣",
+                "跟狗玩"
+              ],
+              [
+                "特技",
+                "拍手遊戲「アルプス一万尺」"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ],
+            "note": "63 ANGEL 官網 2026/10/29 公告《日刊SPA!》刊出她的專訪。"
+          },
+          {
+            "n": "Maika",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/maika/",
+            "ig": "maika_burlesque",
+            "x": "maika_burlesque",
+            "tt": "maikasanyazo",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "2/8"
+              ],
+              [
+                "出身",
+                "埼玉"
+              ],
+              [
+                "身高",
+                "158cm"
+              ],
+              [
+                "興趣",
+                "雜學問答"
+              ],
+              [
+                "特技",
+                "手機廣告上那個小小的 ✕ 一次就按得到"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Remi",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/remi/",
+            "ig": "remi_burlesque",
+            "x": "remi_burlesque",
+            "tt": "remi_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "4/21"
+              ],
+              [
+                "出身",
+                "長崎"
+              ],
+              [
+                "身高",
+                "163cm"
+              ],
+              [
+                "興趣",
+                "在海邊游泳"
+              ],
+              [
+                "特技",
+                "英日雙語"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Anzu",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/anzu/",
+            "ig": "anzu_burlesque",
+            "x": "anzu_burlesque",
+            "tt": "anzu_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "5/7"
+              ],
+              [
+                "出身",
+                "兵庫"
+              ],
+              [
+                "身高",
+                "168cm"
+              ],
+              [
+                "興趣",
+                "邊走邊吃、裁縫、做菜"
+              ],
+              [
+                "特技",
+                "臨摹，有範本什麼都畫得出來"
+              ]
+            ],
+            "org": [
+              "第一波名單（10/27）",
+              "https://www.instagram.com/sincepro.tw/p/De_9Bz1k-QO/"
+            ]
+          },
+          {
+            "n": "Puni",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/puni/",
+            "ig": "puni_burlesque",
+            "x": "puni_burlesque",
+            "tt": "puni_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "12/9"
+              ],
+              [
+                "出身",
+                "東京"
+              ],
+              [
+                "身高",
+                "155cm"
+              ],
+              [
+                "興趣",
+                "逛街、唱 KTV、半身浴"
+              ],
+              [
+                "特技",
+                "什麼味道都敢聞"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Misuzu",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/misuzu/",
+            "ig": "misuzu_burlesque",
+            "x": "misuzu_blq",
+            "tt": "misuzublq",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "9/3"
+              ],
+              [
+                "出身",
+                "高知"
+              ],
+              [
+                "身高",
+                "154cm"
+              ],
+              [
+                "興趣",
+                "找好吃的餐廳、旅行"
+              ],
+              [
+                "特技",
+                "畫畫"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Ebi",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/ebi/",
+            "ig": "ebi_burlesque",
+            "x": "ebi_burlesque",
+            "tt": "ebi_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "11/1"
+              ],
+              [
+                "出身",
+                "北海道"
+              ],
+              [
+                "身高",
+                "160cm"
+              ],
+              [
+                "興趣",
+                "吃東西"
+              ],
+              [
+                "特技",
+                "做菜"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Ruu",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/ruu/",
+            "ig": "ruu_burlesque",
+            "x": "ruu_burlesque",
+            "tt": "ruu_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "7/7"
+              ],
+              [
+                "出身",
+                "東京"
+              ],
+              [
+                "身高",
+                "158cm"
+              ],
+              [
+                "興趣",
+                "睡覺"
+              ],
+              [
+                "特技",
+                "跑得快"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Mitsuri",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/mitsuri/",
+            "ig": "mitsuri_burlesque",
+            "x": "mitsuri_blq",
+            "tt": "mitsuri_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "4/5"
+              ],
+              [
+                "出身",
+                "茨城"
+              ],
+              [
+                "身高",
+                "158cm"
+              ],
+              [
+                "興趣",
+                "三溫暖、旅行、兜風"
+              ],
+              [
+                "特技",
+                "到哪都能馬上睡著"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Fuyuka",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/fuyuka/",
+            "ig": "fuyuka_burlesque",
+            "x": "fuyuka_blq",
+            "tt": "fuyuka_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "12/24"
+              ],
+              [
+                "出身",
+                "神奈川"
+              ],
+              [
+                "身高",
+                "162cm"
+              ],
+              [
+                "興趣",
+                "逛街"
+              ],
+              [
+                "特技",
+                "特技動作（翻滾、空翻這類）"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Kana",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/kana/",
+            "ig": "kana_burlesque",
+            "x": "kana_burlesque",
+            "tt": "kana_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "8/21"
+              ],
+              [
+                "出身",
+                "愛知"
+              ],
+              [
+                "身高",
+                "160cm"
+              ],
+              [
+                "興趣",
+                "美容、看搞笑節目"
+              ],
+              [
+                "特技",
+                "記人的長相和名字；喝無酒精飲料也能嗨"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Yui",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/yui/",
+            "ig": "yui_blq",
+            "x": "yui_burlesque__",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "1/27"
+              ],
+              [
+                "出身",
+                "韓國"
+              ],
+              [
+                "身高",
+                "168cm"
+              ],
+              [
+                "興趣",
+                "做菜、動物森友會、逛咖啡廳"
+              ],
+              [
+                "特技",
+                "有毯子到哪都能睡；能用下腰的姿勢走路"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ]
+          },
+          {
+            "n": "Asahi",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/asahi/",
+            "ig": "asahi_burlesque",
+            "x": "asahi_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "5/23"
+              ],
+              [
+                "出身",
+                "神奈川"
+              ],
+              [
+                "身高",
+                "157cm"
+              ],
+              [
+                "興趣",
+                "收集御朱印、剪影片"
+              ],
+              [
+                "特技",
+                "站著下腰；吸氣式的笑法"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/3）",
+              "https://www.instagram.com/sincepro.tw/p/DfTcO7xD66m/"
+            ],
+            "intro": "主辦寫第一次來台。"
+          },
+          {
+            "n": "Yuka",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/yuka/",
+            "ig": "yuka_burlesque",
+            "x": "yuka_burlesque",
+            "tt": "yuka_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "9/3"
+              ],
+              [
+                "出身",
+                "神奈川"
+              ],
+              [
+                "身高",
+                "158cm"
+              ],
+              [
+                "興趣",
+                "逛街、逛咖啡廳"
+              ],
+              [
+                "特技",
+                "穿和服（着付け）"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/6）",
+              "https://www.threads.com/@sincepro.tw/post/DfYjqPJmpTz"
+            ],
+            "intro": "主辦寫她是「2025 日本總選舉第 2 名」，第一次來台。"
+          },
+          {
+            "n": "Shui",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/shui/",
+            "ig": "shui_burlesque",
+            "x": "shui_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "3/28"
+              ],
+              [
+                "出身",
+                "愛知"
+              ],
+              [
+                "身高",
+                "155cm"
+              ],
+              [
+                "興趣",
+                "看韓劇、去大自然、吃麻辣燙"
+              ],
+              [
+                "特技",
+                "眨眼"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/14）",
+              "https://www.threads.com/@sincepro.tw/post/DftOzCOE98F"
+            ],
+            "intro": "主辦寫「再度來台」。"
+          },
+          {
+            "n": "Choco",
+            "shop": "63 ANGEL",
+            "url": "https://rokusanangel.jp/talent/choco/",
+            "ig": "choco_burlesque",
+            "x": "choco_burlesque",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "11/9"
+              ],
+              [
+                "出身",
+                "靜岡"
+              ],
+              [
+                "身高",
+                "156cm"
+              ],
+              [
+                "興趣",
+                "逛巧克力專賣店"
+              ],
+              [
+                "特技",
+                "炸唐揚雞炸得很酥"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/17）",
+              "https://www.threads.com/@sincepro.tw/post/Df0cK72k8rL"
+            ],
+            "intro": "主辦寫她 2026/11/9 從 63 ANGEL 畢業，這是第三次來台，也是這次公布的最後一位。",
+            "grad": true
+          },
+          {
+            "n": "MOKA",
+            "shop": "SUPER SPARK TOKYO",
+            "url": "https://superspark.tokyo/talent/moka/",
+            "ig": "moka_spark",
+            "x": "M_partyon",
+            "tt": "moka_partyon0310",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "3/10"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "SPARK 官網列的 Instagram 是 mokamaru_spark，這個帳號已經打不開；這裡放主辦標記的 moka_spark，她的 IG 簡介寫在 SUPER SPARK TOKYO。X 與 TikTok 照 SPARK 官網列的。"
+          },
+          {
+            "n": "AOI",
+            "shop": "SUPER SPARK TOKYO",
+            "url": "https://superspark.tokyo/talent/aoi/",
+            "ig": "aoi_spark_",
+            "x": "aoi_spark_",
+            "tt": "aoi_spark_",
+            "th": true,
+            "p": [],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "SPARK 官網的個人頁沒有寫生日、身高這些資料。"
+          },
+          {
+            "n": "OSUZU",
+            "shop": "SUPER SPARK TOKYO",
+            "url": "https://superspark.tokyo/talent/osuzu/",
+            "ig": "osuzu_spark",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "6/30"
+              ],
+              [
+                "出身",
+                "愛媛"
+              ],
+              [
+                "興趣",
+                "煮味噌湯"
+              ],
+              [
+                "特技",
+                "忍得住腳底按摩的痛"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "SPARK 官網沒有列她的個人帳號，這裡放主辦標記的 Instagram。她的 IG 簡介寫身高 148cm、是 SPARK 偶像組的成員。"
+          },
+          {
+            "n": "ANNA",
+            "shop": "SUPER SPARK TOKYO",
+            "url": "https://superspark.tokyo/talent/anna/",
+            "ig": "anna_spark_",
+            "x": "anna_spark_",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "2/28"
+              ],
+              [
+                "出身",
+                "靜岡"
+              ],
+              [
+                "身高",
+                "155cm"
+              ],
+              [
+                "興趣",
+                "去迪士尼、逛咖啡廳、一個人吃飯、一個人唱 KTV、看偶像演出"
+              ],
+              [
+                "特技",
+                "會殺魚；硬筆與毛筆書法都是 8 段；很會笑，也說得出馬上就哭"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/8）",
+              "https://www.threads.com/@sincepro.tw/post/DfdyDRNGuxs"
+            ],
+            "intro": "主辦寫她是 SUPER SPARK TOKYO 的人氣舞者，第一次參加台灣場。IG 簡介寫 2025/2/15 出道。"
+          },
+          {
+            "n": "Mii",
+            "shop": "CHURASUN6",
+            "url": "https://churasun6.com/talent/mii/",
+            "ig": "mii_churasun6",
+            "x": "miichan_dayo",
+            "tt": "mii_burlesquechurasun6",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "7/14"
+              ],
+              [
+                "出身",
+                "官網寫「ブルーフォレスト」（藍＋森，青森的文字遊戲）"
+              ],
+              [
+                "身高",
+                "146cm"
+              ],
+              [
+                "興趣",
+                "三溫暖、看電影"
+              ],
+              [
+                "特技",
+                "做菜"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "IG 簡介寫她是沖繩ちゅらさん6 的代表、也唱歌，是 63 ANGEL（舊 Burlesque Tokyo）開幕時的成員。"
+          },
+          {
+            "n": "Rena",
+            "shop": "CHURASUN6",
+            "url": "https://churasun6.com/talent/rena/",
+            "ig": "rena_churasun6",
+            "x": "rena_churasun6",
+            "tt": "rena_churasun6",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "10/22"
+              ],
+              [
+                "出身",
+                "沖繩"
+              ],
+              [
+                "身高",
+                "153cm"
+              ],
+              [
+                "興趣",
+                "遛狗、旅行"
+              ],
+              [
+                "特技",
+                "手肘可以往外反折（猿腕）、吹長笛"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/10）",
+              "https://www.threads.com/@sincepro.tw/post/Dfi4LK2kxDZ"
+            ],
+            "intro": "主辦寫她是ちゅらさん6 的人氣舞者，睽違一年第二次來台。"
+          },
+          {
+            "n": "Tomomi",
+            "shop": "CHURASUN6",
+            "url": "https://churasun6.com/talent/tomomi/",
+            "ig": "tomomi_burlesque",
+            "x": "tomomi_blq",
+            "tt": "tomomi_burlesque",
+            "th": true,
+            "p": [
+              [
+                "生日",
+                "11/30"
+              ],
+              [
+                "出身",
+                "山口"
+              ],
+              [
+                "身高",
+                "157cm"
+              ],
+              [
+                "興趣",
+                "跟貓玩"
+              ],
+              [
+                "特技",
+                "很會睡也很會吃"
+              ]
+            ],
+            "org": [
+              "主辦公布（11/11）",
+              "https://www.threads.com/@sincepro.tw/post/DflVkzckz0H"
+            ],
+            "intro": "主辦寫她第一次來台，以前是日本攀岩國家代表，擅長鋼管舞。IG 簡介同時寫了東京 63 ANGEL 與沖繩ちゅらさん6。"
+          },
+          {
+            "n": "Conan（コナン）",
+            "shop": "Burlesque Annex YAVAY",
+            "url": "https://burlesque-yavay.com/dancers/conan/",
+            "ig": "conan_burlesque_yavay",
+            "tt": "conan_burlesque_yavay",
+            "th": false,
+            "p": [
+              [
+                "生日",
+                "10/25"
+              ],
+              [
+                "出身",
+                "山梨"
+              ],
+              [
+                "身高",
+                "158cm"
+              ]
+            ],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "YAVAY 是六本木的另一家 burlesque 秀場，跟 63 ANGEL 是不同的店。"
+          },
+          {
+            "n": "NENE",
+            "shop": "PARTY ON TOKYO",
+            "ig": "nene__partyon",
+            "th": false,
+            "p": [],
+            "org": [
+              "主辦公布（11/16）",
+              "https://www.threads.com/@sincepro.tw/post/DfydE2ej9z3"
+            ],
+            "intro": "主辦寫她加入不到一年，第一次來台。",
+            "note": "這裡沒有查到店家官網的個人頁。IG 簡介寫 2025/12/17 入店、生日 2/19、之前沒有跳舞經驗。"
+          },
+          {
+            "n": "Sena",
+            "shop": "",
+            "ig": "se_na.017",
+            "th": true,
+            "lit": "sena_burlesque",
+            "p": [],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "主辦標記了她的帳號，但這裡沒有查到她目前在哪家店的官網個人頁，IG 簡介也沒寫店名。"
+          },
+          {
+            "n": "Michiru",
+            "shop": "",
+            "ig": "michiru_1014",
+            "th": false,
+            "p": [],
+            "org": [
+              "第二波名單（11/2）",
+              "https://www.instagram.com/sincepro.tw/p/DfO9bbNGhy5/"
+            ],
+            "note": "IG 簡介寫她在 Burlesque Annex YAVAY 待到 2026/9/5，YAVAY 官網的舞者名單裡已經沒有她。"
+          }
+        ]
+      }
     }
   ],
   "voices": {
