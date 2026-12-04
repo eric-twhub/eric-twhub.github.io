@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-tokyo",
- "generated": "2026-12-04 19:32",
+ "generated": "2026-12-04 20:25",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -26,8 +26,8 @@
  "reasons": [
   "12 月出發的票，每天最便宜的平均要 NT$11,569（5 天有紀錄），這張低 18%"
  ],
- "med": 13509,
- "n_rt": 35,
+ "med": 13408,
+ "n_rt": 34,
  "others": [
   {
    "o": "TPE",
