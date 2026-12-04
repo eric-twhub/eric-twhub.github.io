@@ -1,12 +1,12 @@
 [
  {
   "slug": "2026-12-04-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,523 來回含稅｜台灣虎航 12/28 出發",
+  "title": "台北飛沖繩 NT$2,123 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2523,
+  "price": 2123,
   "air": "台灣虎航",
   "dep": "2026-12-28",
   "ret": "2027-01-09",
@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$5,686（9 天有紀錄），這張低 56%"
+   "12 月出發的票，每天最便宜的平均要 NT$5,641（9 天有紀錄），這張低 62%"
   ],
   "med": 9695,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2026-12-28&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 12
   },
   "mbase": {
-   "avg": 5686,
+   "avg": 5641,
    "days": 9,
    "month": 12
   },
@@ -35,23 +35,23 @@
  },
  {
   "slug": "2026-12-04-kaohsiung-okinawa",
-  "title": "高雄飛沖繩 NT$2,923 來回含稅｜台灣虎航 01/05 出發",
+  "title": "高雄飛沖繩 NT$3,377 來回含稅｜台灣虎航 01/05 出發",
   "o": "高雄",
   "c": "沖繩",
   "_oiata": "KHH",
   "_diata": "OKA",
-  "price": 2923,
+  "price": 3377,
   "air": "台灣虎航",
   "dep": "2027-01-05",
-  "ret": "2027-01-08",
+  "ret": "2027-01-15",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$6,884（7 天有紀錄），這張低 58%"
+   "1 月出發的票，每天最便宜的平均要 NT$6,948（7 天有紀錄），這張低 51%"
   ],
-  "med": 4982,
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
+  "med": 5232,
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
@@ -60,7 +60,7 @@
    "days": 10
   },
   "mbase": {
-   "avg": 6884,
+   "avg": 6948,
    "days": 7,
    "month": 1
   },
@@ -94,23 +94,23 @@
  },
  {
   "slug": "2026-12-04-taichung-okinawa",
-  "title": "台中飛沖繩 NT$3,831 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台中飛沖繩 NT$3,877 來回含稅｜台灣虎航 12/21 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 3831,
+  "price": 3877,
   "air": "台灣虎航",
-  "dep": "2026-12-14",
-  "ret": "2026-12-17",
+  "dep": "2026-12-21",
+  "ret": "2026-12-24",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,740（27 天有紀錄），這張低 56%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,748（27 天有紀錄），這張低 56%"
   ],
   "med": 8943,
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
@@ -119,7 +119,7 @@
    "days": 40
   },
   "mbase": {
-   "avg": 8740,
+   "avg": 8748,
    "days": 27,
    "month": 12
   },
@@ -202,6 +202,36 @@
   "n": 3
  },
  {
+  "slug": "2026-12-04-taipei-fukuoka",
+  "title": "台北飛福岡 NT$5,517 來回含稅｜台灣虎航 12/28 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 5517,
+  "air": "台灣虎航",
+  "dep": "2026-12-28",
+  "ret": "2027-01-01",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000",
+   "這條航線平常最低落在 NT$5,817–NT$11,022，這張是近期 24 筆紀錄中第 1 低"
+  ],
+  "med": 18725,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 5817,
+   "hi": 11022,
+   "days": 9
+  },
+  "mbase": null,
+  "rank": 1,
+  "n": 24
+ },
+ {
   "slug": "2026-12-04-taipei-kanazawa",
   "title": "台北飛金澤・小松 NT$5,939 來回含稅｜台灣虎航 12/27 出發",
   "o": "台北",
@@ -217,7 +247,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 14050,
+  "med": 13800,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMQ&departureDate=2026-12-27&inbound=KMQ-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "金澤",
   "cslug": "kanazawa",
