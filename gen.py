@@ -31786,6 +31786,15 @@ if os.path.exists('ski-resorts.json'):
         return adbox_tickets(items, f'ski-{R["slug"]}-{slot}', box['title'], box.get('sub', ''),
                              box.get('note', ''))
 
+    # 早割、早鳥截止後自動換成下一階段的總覽價格與結論（ski-resorts.json 各雪場的
+    # after：[{"from": "YYYY-MM-DD", "ov": {...}, "answer": ..., "desc": ...}]，台北時間當天起套用）。
+    for _R in SKR['resorts'].values():
+        for _a in sorted(_R.get('after') or [], key=lambda a: a['from']):
+            if TODAY >= _a['from']:
+                _R['ov'] = {**_R['ov'], **(_a.get('ov') or {})}
+                for _k in ('answer', 'desc'):
+                    if _a.get(_k):
+                        _R[_k] = _a[_k]
     _SK_ALL = [SKR['resorts'][s] for s in SKR['order']]
     _sk_names = {R['slug']: R['zh'] for R in _SK_ALL}
 
@@ -43288,6 +43297,28 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['NASPA', 'NASPA 滑雪花園', 'NASPA滑雪場', 'NASPA Ski Garden', 'NASPAスキーガーデン', 'ナスパ', 'ナスパスキーガーデン', '湯澤 NASPA', '越後湯澤 NASPA', 'NASPA 新大谷', 'ナスパニューオータニ'],  # ski:naspa
+    ['上越國際', '上越國際滑雪場', '上越国際', '上越国際スキー場', '上國', '上国', 'Joetsu Kokusai', 'Joetsu Kokusai Ski Resort', 'じょうえつこくさい', '南魚沼上越國際'],  # ski:joetsu-kokusai
+    ['八海山', '八海山滑雪場', '六日町八海山', '六日町八海山滑雪場', 'Hakkaisan', 'Muikamachi Hakkaisan', '六日町八海山スキー場', '八海山スキー場', 'はっかいさん'],  # ski:hakkaisan
+    ['樂天新井', '樂天新井滑雪場', '樂天新井度假村', 'Arai', 'Lotte Arai', 'Lotte Arai Resort', 'Arai Mountain Resort', 'Arai Mountain', 'ロッテアライ', 'ロッテアライリゾート', 'アライマウンテンリゾート', 'アライ', '妙高新井'],  # ski:lotte-arai
+    ['湯澤中里', '湯沢中里', '中里滑雪場', '湯澤中里滑雪場', 'Yuzawa Nakazato', 'Nakazato', '湯沢中里スノーリゾート', '越後中里'],  # ski:nakazato
+    ['神立', '神立滑雪場', '神立雪場', '神立高原', 'Kandatsu', 'KSR', '神立スノーリゾート', 'Kandatsu Snow Resort'],  # ski:kandatsu
+    ['舞子', '舞子滑雪場', '舞子雪場', '舞子度假村', '舞子スノーリゾート', '舞子高原', 'Maiko', 'Maiko Snow Resort', 'まいこ', '南魚沼舞子'],  # ski:maiko
+    ['赤倉溫泉', '赤倉温泉', '赤倉溫泉滑雪場', '赤倉温泉スキー場', '赤倉', 'Akakura Onsen', 'Akakura Onsen Ski Area', 'あかくら', '妙高赤倉', '妙高高原赤倉溫泉'],  # ski:akakura-onsen
+    ['赤倉觀光', '赤倉觀光滑雪場', '赤倉觀光度假村', '赤倉観光', '赤倉観光リゾート', '赤倉観光リゾートスキー場', 'アカカン', 'AKAKAN', 'Akakan', 'Akakura Kanko', 'Akakura Kanko Resort', '赤倉', '妙高赤倉', '妙高高原スカイケーブル'],  # ski:akakura-kanko
+    ['杉之原', '杉之原滑雪場', '杉ノ原', '杉の原', '妙高杉之原', '妙高杉ノ原', '妙高 杉ノ原スキー場', '杉ノ原スキー場', 'Suginohara', 'Myoko Suginohara', 'Myoko Suginohara Ski Resort', 'すぎのはら', '妙高王子'],  # ski:suginohara
+    ['池之平', '池の平', '池之平溫泉', '池の平温泉スキー場', '妙高池の平温泉スキー場', '妙高池之平', '池之平溫泉滑雪場', 'Alpen Blick', 'Alpenblick', 'アルペンブリック', '池の平温泉アルペンブリックスキー場', 'Ikenotaira', 'Ikenotaira Onsen'],  # ski:ikenotaira
+    ['白馬 Cortina', '白馬Cortina', 'Cortina', 'Hakuba Cortina', '白馬科爾蒂納', '科爾蒂納', '白馬コルチナ', 'コルチナ', '白馬コルチナスキー場', '白馬寇蒂娜', 'HAKUBA NORTH'],  # ski:hakuba-cortina
+    ['白馬五竜', '白馬五龍', '五竜', '五龍', '白馬五竜47', '白馬五龍47', '五竜47', 'Hakuba47', 'Hakuba 47', '白馬47', 'エイブル白馬五竜', 'エイブル五竜', '白馬五竜スキー場', 'Hakuba Goryu', 'Goryu', 'Able Hakuba Goryu', 'Goryu 47', 'HAKUBA GORYU 47', 'いいもり', '飯森'],  # ski:hakuba-goryu
+    ['白馬岩岳', '岩岳', '岩岳滑雪場', '白馬岩岳滑雪場', '白馬岩岳スノーフィールド', '白馬岩岳マウンテンリゾート', '岩岳スキー場', '白馬岩岳スキー場', 'いわたけ', 'Iwatake', 'Hakuba Iwatake', 'Iwatake Snow Field', 'Hakuba Iwatake Snow Field', 'Iwatake Mountain Resort', 'Hakuba Iwatake Mountain Resort'],  # ski:hakuba-iwatake
+    ['白馬乘鞍', '白馬乘鞍溫泉', '白馬乘鞍滑雪場', '白馬乗鞍', '白馬乗鞍温泉', 'Hakuba Norikura', 'Hakunori', 'ハクノリ', 'HAKUBA NORTH'],  # ski:hakuba-norikura
+    ['鹿島槍', '鹿島槍滑雪場', '鹿島槍家庭公園', 'Kashimayari', '鹿島槍スキー場', '鹿島槍ファミリーパーク', '鹿島槍スポーツヴィレッジ', 'かしまやり'],  # ski:kashimayari
+    ['戶隱', '戸隠', '戶隱滑雪場', '戸隠スキー場', 'Togakushi', 'Togakushi Ski Resort', 'Togakushi Ski Field', 'とがくし', '戶隱高原'],  # ski:togakushi
+    ['龍王', '竜王', '龍王滑雪場', '龍王滑雪公園', '竜王スキーパーク', 'Ryuoo', 'Ryuo', 'Ryuoo Ski Park', 'SORA terrace', '竜王マウンテンリゾート', '北志賀龍王'],  # ski:ryuoo
+    ['木島平', '木島平滑雪場', '木島平スキー場', 'Kijimadaira', 'ロマンスの神様', 'ロマ神', '浪漫之神', '浪漫的神', 'Romance no Kamisama', 'Snow Resort Romance no Kamisama', 'スノーリゾート ロマンスの神様'],  # ski:kijimadaira
+    ['菅平', '菅平高原', '菅平滑雪場', '菅平高原滑雪場', 'Sugadaira', 'Sugadaira Kogen', '菅平高原スノーリゾート', '菅平スキー場', 'ダボス', 'パインビーク', 'Pine Beak'],  # ski:sugadaira
+    ['車山', '車山高原', '車山高原滑雪場', '車山 SKYPARK', '車山高原SKYPARK', '車山高原スカイパーク', '車山スキー場', 'Kurumayama', 'Kurumayama Skypark', 'くるまやま'],  # ski:kurumayama
+    ['白樺湖', '白樺高原', '白樺高原國際', '白樺高原国際', '白樺高原国際スキー場', '白樺湖滑雪場', 'Shirakaba', 'Shirakaba Kogen', 'Shirakabako', 'しらかば', 'しらかば2in1', '白樺2in1'],  # ski:shirakaba
     ['盤溪', '盤溪滑雪場', '札幌盤溪', '盘溪', '盤渓', 'ばんけい', 'さっぽろばんけい', 'ばんけいスキー場', 'Bankei', 'Sapporo Bankei', 'Ban.K', '盤溪雪場'],  # ski:bankei
     ['藻岩山', '藻岩山滑雪場', '札幌藻岩山', '藻岩山雪場', 'もいわ山', 'もいわやま', '藻岩山スキー場', 'Moiwa', 'Mt. Moiwa', 'Moiwayama', 'Sapporo Moiwa', 'Sapporo Moiwa Snow Square', '藻岩'],  # ski:moiwayama
     ['朝里川溫泉', '朝里川溫泉滑雪場', '朝里川', '朝里', '朝里川温泉スキー場', '朝里川温泉', 'Asarigawa', 'Asarigawa Onsen', 'Asari Ski Resort', 'ASARI SKI RESORT', '小樽滑雪場', '小樽朝里川'],  # ski:asarigawa
