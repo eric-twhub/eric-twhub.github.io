@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-okayama",
- "generated": "2026-12-04 10:41",
+ "generated": "2026-12-04 11:19",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6609,
+  "price": 6109,
   "dep": "2026-12-17",
   "ret": "2027-01-06",
   "dept": "13:05",
