@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-tokyo",
- "generated": "2026-12-04 11:19",
+ "generated": "2026-12-04 15:47",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/TPE1612NRT20121?t=IT17974311001797445800000185TPENRT17977659001797777900000260NRTTPE_3700afdefec33f2234d766cd79899cca_23765&search_date=01122026&expected_price_uuid=01a23214-808b-8040-a5b1-8b95631e7643&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5T9iicVNSA_-ps0yUyjl3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9445&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$10,523（5 天有紀錄），這張低 10%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,569（5 天有紀錄），這張低 18%"
  ],
- "med": 13485,
- "n_rt": 33,
+ "med": 13501,
+ "n_rt": 35,
  "others": [
   {
    "o": "TPE",
