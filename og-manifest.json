@@ -27,7 +27,7 @@
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,363 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$4,909 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -63,7 +63,7 @@
    "slug": "kanazawa",
    "url": "/kanazawa/",
    "h1": "台灣飛金澤・小松機票，票價每天更新",
-   "title": "金澤・小松機票｜台灣飛金澤・小松最低 NT$6,285 來回含稅（2026年更新）"
+   "title": "金澤・小松機票｜台灣飛金澤・小松最低 NT$5,939 來回含稅（2026年更新）"
   },
   {
    "slug": "toyama",
@@ -147,7 +147,7 @@
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣飛宮崎最低 NT$4,285 來回含稅（2026年更新）"
+   "title": "宮崎機票｜台灣飛宮崎最低 NT$4,485 來回含稅（2026年更新）"
   },
   {
    "slug": "kagoshima",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,513，飛福岡轉乘只要 NT$7,845"
+   "title": "長崎機票｜飛長崎要 NT$11,513，飛福岡轉乘只要 NT$7,391"
   },
   {
    "slug": "ishigaki",
@@ -189,7 +189,7 @@
    "slug": "morioka",
    "url": "/morioka/",
    "h1": "台灣飛盛岡・花卷機票，票價每天更新",
-   "title": "盛岡・花卷機票｜台灣飛盛岡・花卷最低 NT$14,358 來回含稅（2026年更新）"
+   "title": "盛岡・花卷機票｜台灣飛盛岡・花卷最低 NT$13,796 來回含稅（2026年更新）"
   },
   {
    "slug": "fukushima",
@@ -710,20 +710,26 @@
   {
    "slug": "deals-2026-12-04-taipei-miyazaki",
    "url": "/deals/2026-12-04-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$4,285 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$4,285 來回含稅｜台灣虎航 12/14 出發"
+   "h1": "台北飛宮崎 NT$4,485 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$4,485 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-04-kaohsiung-fukuoka",
    "url": "/deals/2026-12-04-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,363 來回含稅｜台灣虎航 12/30 出發",
-   "title": "高雄飛福岡 NT$5,363 來回含稅｜台灣虎航 12/30 出發"
+   "h1": "高雄飛福岡 NT$4,909 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$4,909 來回含稅｜台灣虎航 12/30 出發"
   },
   {
    "slug": "deals-2026-12-04-taipei-fukuoka",
    "url": "/deals/2026-12-04-taipei-fukuoka/",
    "h1": "台北飛福岡 NT$5,517 來回含稅｜台灣虎航 12/28 出發",
    "title": "台北飛福岡 NT$5,517 來回含稅｜台灣虎航 12/28 出發"
+  },
+  {
+   "slug": "deals-2026-12-04-taipei-kanazawa",
+   "url": "/deals/2026-12-04-taipei-kanazawa/",
+   "h1": "台北飛金澤・小松 NT$5,939 來回含稅｜台灣虎航 12/27 出發",
+   "title": "台北飛金澤・小松 NT$5,939 來回含稅｜台灣虎航 12/27 出發"
   },
   {
    "slug": "deals-2026-12-04-taipei-okayama",
@@ -734,8 +740,8 @@
   {
    "slug": "deals-2026-12-04-kaohsiung-tokyo",
    "url": "/deals/2026-12-04-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,430 來回含稅｜捷星日本 12/05 出發",
-   "title": "高雄飛東京 NT$9,430 來回含稅｜捷星日本 12/05 出發"
+   "h1": "高雄飛東京 NT$9,427 來回含稅｜捷星日本 12/05 出發",
+   "title": "高雄飛東京 NT$9,427 來回含稅｜捷星日本 12/05 出發"
   },
   {
    "slug": "deals-2026-12-04-taipei-tokyo",
@@ -758,8 +764,8 @@
   {
    "slug": "deals-2026-12-04-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-04-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,668",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,668"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,122",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,122"
   },
   {
    "slug": "apple-japan-price",
@@ -1518,6 +1524,42 @@
    "title": "夕張纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
+   "slug": "japan-ski-sahoro",
+   "url": "/japan-ski/sahoro/",
+   "h1": "佐幌纜車票怎麼買比較便宜",
+   "title": "佐幌纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-hakodate-nanae",
+   "url": "/japan-ski/hakodate-nanae/",
+   "h1": "函館七飯纜車票怎麼買比較便宜",
+   "title": "函館七飯纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-otaru-tenguyama",
+   "url": "/japan-ski/otaru-tenguyama/",
+   "h1": "小樽天狗山纜車票怎麼買比較便宜",
+   "title": "小樽天狗山纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-fus",
+   "url": "/japan-ski/fus/",
+   "h1": "Fu's纜車票怎麼買比較便宜",
+   "title": "Fu's纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-snow-cruise-onze",
+   "url": "/japan-ski/snow-cruise-onze/",
+   "h1": "Snow Cruise ONZE纜車票怎麼買比較便宜",
+   "title": "Snow Cruise ONZE纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-niseko-moiwa",
+   "url": "/japan-ski/niseko-moiwa/",
+   "h1": "二世谷 Moiwa纜車票怎麼買比較便宜",
+   "title": "二世谷 Moiwa纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
    "slug": "japan-ski-zao-onsen",
    "url": "/japan-ski/zao-onsen/",
    "h1": "藏王溫泉纜車票怎麼買比較便宜",
@@ -1614,6 +1656,12 @@
    "title": "天元台高原纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
+   "slug": "japan-ski-ajigasawa",
+   "url": "/japan-ski/ajigasawa/",
+   "h1": "鰺澤纜車票怎麼買比較便宜",
+   "title": "鰺澤纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
    "slug": "japan-ski-karuizawa-prince",
    "url": "/japan-ski/karuizawa-prince/",
    "h1": "輕井澤王子纜車票怎麼買比較便宜",
@@ -1672,6 +1720,30 @@
    "url": "/japan-ski/sayama/",
    "h1": "狹山纜車票怎麼買比較便宜",
    "title": "狹山纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-hodaigi",
+   "url": "/japan-ski/hodaigi/",
+   "h1": "寶台樹纜車票怎麼買比較便宜",
+   "title": "寶台樹纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-norn-minakami",
+   "url": "/japan-ski/norn-minakami/",
+   "h1": "Norn 水上纜車票怎麼買比較便宜",
+   "title": "Norn 水上纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-tenjindaira",
+   "url": "/japan-ski/tenjindaira/",
+   "h1": "谷川岳天神平纜車票怎麼買比較便宜",
+   "title": "谷川岳天神平纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-hunter-mountain",
+   "url": "/japan-ski/hunter-mountain/",
+   "h1": "Hunter Mountain 鹽原纜車票怎麼買比較便宜",
+   "title": "Hunter Mountain 鹽原纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
    "slug": "japan-ski-gala-yuzawa",
@@ -1959,7 +2031,7 @@
    "slug": "japan-ski",
    "url": "/japan-ski/",
    "h1": "日本滑雪場纜車票怎麼買比較便宜",
-   "title": "日本滑雪場纜車票怎麼買比較便宜：87 個雪場逐一查官網（2026-27 雪季）"
+   "title": "日本滑雪場纜車票怎麼買比較便宜：98 個雪場逐一查官網（2026-27 雪季）"
   },
   {
    "slug": "tokyo-ginkgo",

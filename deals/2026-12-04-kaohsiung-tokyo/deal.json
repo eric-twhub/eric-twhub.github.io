@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-kaohsiung-tokyo",
- "generated": "2026-12-04 16:03",
+ "generated": "2026-12-04 16:19",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -11,7 +11,7 @@
   "air": "GK",
   "airname": "捷星日本",
   "cls": "lcc",
-  "price": 9430,
+  "price": 9427,
   "dep": "2026-12-05",
   "ret": "2026-12-12",
   "dept": "14:00",
@@ -21,10 +21,10 @@
   "dur": 490,
   "dur_to": 210,
   "gate": "Trip.com",
-  "url": "https://www.aviasales.com/search/KHH0512NRT12121?t=IT17964792001796495400000210KHHNRT17970747001797087900000280NRTKHH_4275c378162b8096db9663bec6240cfd_23672&search_date=04122026&expected_price_uuid=01a23ed8-ad04-8030-6eb0-802fefc02618&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sAwRoqznB1XKsHwhzz6kgg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9430&marker=775639"
+  "url": "https://www.aviasales.com/search/KHH0512NRT12121?t=IT17964792001796495400000210KHHNRT17970747001797087900000280NRTKHH_4275c378162b8096db9663bec6240cfd_23672&search_date=04122026&expected_price_uuid=01a23ed8-ad04-8030-6eb0-802fefc02618&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sAwRoqznB1XKsHwhzz6kgg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9427&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$10,984（26 天有紀錄），這張低 14%"
+  "12 月出發的票，每天最便宜的平均要 NT$10,983（26 天有紀錄），這張低 14%"
  ],
  "med": 14893,
  "n_rt": 222,
