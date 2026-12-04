@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-transfer-tokyo-sendai",
- "generated": "2026-12-04 10:13",
+ "generated": "2026-12-04 10:41",
  "kind": "transfer",
  "city": "sendai",
  "via": "tokyo",
@@ -31,10 +31,10 @@
  "rate_at": "2026-12-03 08:02",
  "fare_gate": "City.Travel",
  "tc_alt": {
-  "price": 9445,
-  "airname": "酷航",
-  "dep": "2026-12-16",
-  "total": 14193
+  "price": 9409,
+  "airname": "捷星日本",
+  "dep": "2026-12-05",
+  "total": 14157
  },
  "route": "東京 → 仙台",
  "mode": "東北新幹線",

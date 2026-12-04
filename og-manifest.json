@@ -21,7 +21,7 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,123 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,577 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
@@ -51,7 +51,7 @@
    "slug": "hakodate",
    "url": "/hakodate/",
    "h1": "台灣飛函館機票，票價每天更新",
-   "title": "函館機票｜台灣飛函館最低 NT$6,931 單程含稅（2026年更新）"
+   "title": "函館機票｜台灣飛函館最低 NT$6,599 單程含稅（2026年更新）"
   },
   {
    "slug": "kobe",
@@ -63,7 +63,7 @@
    "slug": "kanazawa",
    "url": "/kanazawa/",
    "h1": "台灣飛金澤・小松機票，票價每天更新",
-   "title": "金澤・小松機票｜台灣飛金澤・小松最低 NT$5,939 來回含稅（2026年更新）"
+   "title": "金澤・小松機票｜台灣飛金澤・小松最低 NT$6,285 來回含稅（2026年更新）"
   },
   {
    "slug": "toyama",
@@ -117,7 +117,7 @@
    "slug": "kochi",
    "url": "/kochi/",
    "h1": "台灣飛高知機票，票價每天更新",
-   "title": "高知機票｜台灣飛高知最低 NT$7,609 來回含稅（2026年更新）"
+   "title": "高知機票｜台灣飛高知最低 NT$8,109 來回含稅（2026年更新）"
   },
   {
    "slug": "kitakyushu",
@@ -141,7 +141,7 @@
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣飛大分・別府最低 NT$6,972 來回含稅（2026年更新）"
+   "title": "大分・別府機票｜台灣飛大分・別府最低 NT$6,301 來回含稅（2026年更新）"
   },
   {
    "slug": "miyazaki",
@@ -686,8 +686,8 @@
   {
    "slug": "deals-2026-12-04-taipei-okinawa",
    "url": "/deals/2026-12-04-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,123 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台北飛沖繩 NT$2,123 來回含稅｜台灣虎航 12/28 出發"
+   "h1": "台北飛沖繩 NT$2,577 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台北飛沖繩 NT$2,577 來回含稅｜台灣虎航 12/28 出發"
   },
   {
    "slug": "deals-2026-12-04-kaohsiung-okinawa",
@@ -732,28 +732,22 @@
    "title": "台北飛福岡 NT$5,517 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-04-taipei-kanazawa",
-   "url": "/deals/2026-12-04-taipei-kanazawa/",
-   "h1": "台北飛金澤・小松 NT$5,939 來回含稅｜台灣虎航 12/27 出發",
-   "title": "台北飛金澤・小松 NT$5,939 來回含稅｜台灣虎航 12/27 出發"
-  },
-  {
    "slug": "deals-2026-12-04-taipei-okayama",
    "url": "/deals/2026-12-04-taipei-okayama/",
    "h1": "台北飛岡山 NT$6,609 來回含稅｜台灣虎航 12/17 出發",
    "title": "台北飛岡山 NT$6,609 來回含稅｜台灣虎航 12/17 出發"
   },
   {
+   "slug": "deals-2026-12-04-kaohsiung-tokyo",
+   "url": "/deals/2026-12-04-kaohsiung-tokyo/",
+   "h1": "高雄飛東京 NT$9,409 來回含稅｜捷星日本 12/05 出發",
+   "title": "高雄飛東京 NT$9,409 來回含稅｜捷星日本 12/05 出發"
+  },
+  {
    "slug": "deals-2026-12-04-taipei-tokyo",
    "url": "/deals/2026-12-04-taipei-tokyo/",
    "h1": "台北飛東京 NT$9,445 來回含稅｜酷航 12/16 出發",
    "title": "台北飛東京 NT$9,445 來回含稅｜酷航 12/16 出發"
-  },
-  {
-   "slug": "deals-2026-12-04-kaohsiung-tokyo",
-   "url": "/deals/2026-12-04-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發",
-   "title": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發"
   },
   {
    "slug": "deals-2026-12-04-transfer-tokyo-sendai",
@@ -1494,6 +1488,42 @@
    "title": "神居（Kamui Ski Links）纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
+   "slug": "japan-ski-bankei",
+   "url": "/japan-ski/bankei/",
+   "h1": "盤溪纜車票怎麼買比較便宜",
+   "title": "盤溪纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-moiwayama",
+   "url": "/japan-ski/moiwayama/",
+   "h1": "藻岩山纜車票怎麼買比較便宜",
+   "title": "藻岩山纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-asarigawa",
+   "url": "/japan-ski/asarigawa/",
+   "h1": "朝里川溫泉纜車票怎麼買比較便宜",
+   "title": "朝里川溫泉纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-asahidake",
+   "url": "/japan-ski/asahidake/",
+   "h1": "旭岳纜車票怎麼買比較便宜",
+   "title": "旭岳纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-kurodake",
+   "url": "/japan-ski/kurodake/",
+   "h1": "黑岳纜車票怎麼買比較便宜",
+   "title": "黑岳纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-yubari",
+   "url": "/japan-ski/yubari/",
+   "h1": "夕張纜車票怎麼買比較便宜",
+   "title": "夕張纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
    "slug": "japan-ski-zao-onsen",
    "url": "/japan-ski/zao-onsen/",
    "h1": "藏王溫泉纜車票怎麼買比較便宜",
@@ -1518,6 +1548,60 @@
    "title": "豬苗代纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
+   "slug": "japan-ski-hakkoda",
+   "url": "/japan-ski/hakkoda/",
+   "h1": "八甲田纜車票怎麼買比較便宜",
+   "title": "八甲田纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-hachimantai",
+   "url": "/japan-ski/hachimantai/",
+   "h1": "八幡平纜車票怎麼買比較便宜",
+   "title": "八幡平纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-geto",
+   "url": "/japan-ski/geto/",
+   "h1": "夏油高原纜車票怎麼買比較便宜",
+   "title": "夏油高原纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-amihari",
+   "url": "/japan-ski/amihari/",
+   "h1": "網張溫泉纜車票怎麼買比較便宜",
+   "title": "網張溫泉纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-tazawako",
+   "url": "/japan-ski/tazawako/",
+   "h1": "田澤湖纜車票怎麼買比較便宜",
+   "title": "田澤湖纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-nekoma",
+   "url": "/japan-ski/nekoma/",
+   "h1": "貓魔纜車票怎麼買比較便宜",
+   "title": "貓魔纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-grandeco",
+   "url": "/japan-ski/grandeco/",
+   "h1": "Grandeco纜車票怎麼買比較便宜",
+   "title": "Grandeco纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-gassan",
+   "url": "/japan-ski/gassan/",
+   "h1": "月山纜車票怎麼買比較便宜",
+   "title": "月山纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-sendai-izumi",
+   "url": "/japan-ski/sendai-izumi/",
+   "h1": "仙台泉纜車票怎麼買比較便宜",
+   "title": "仙台泉纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
    "slug": "japan-ski-karuizawa-prince",
    "url": "/japan-ski/karuizawa-prince/",
    "h1": "輕井澤王子纜車票怎麼買比較便宜",
@@ -1528,6 +1612,54 @@
    "url": "/japan-ski/fujiten/",
    "h1": "富士天纜車票怎麼買比較便宜",
    "title": "富士天纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-kawaba",
+   "url": "/japan-ski/kawaba/",
+   "h1": "川場纜車票怎麼買比較便宜",
+   "title": "川場纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-marunuma",
+   "url": "/japan-ski/marunuma/",
+   "h1": "丸沼高原纜車票怎麼買比較便宜",
+   "title": "丸沼高原纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-oze-iwakura",
+   "url": "/japan-ski/oze-iwakura/",
+   "h1": "尾瀨岩鞍纜車票怎麼買比較便宜",
+   "title": "尾瀨岩鞍纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-tambara",
+   "url": "/japan-ski/tambara/",
+   "h1": "玉原纜車票怎麼買比較便宜",
+   "title": "玉原纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-kusatsu",
+   "url": "/japan-ski/kusatsu/",
+   "h1": "草津溫泉纜車票怎麼買比較便宜",
+   "title": "草津溫泉纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-manza",
+   "url": "/japan-ski/manza/",
+   "h1": "萬座溫泉纜車票怎麼買比較便宜",
+   "title": "萬座溫泉纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-yeti",
+   "url": "/japan-ski/yeti/",
+   "h1": "Yeti纜車票怎麼買比較便宜",
+   "title": "Yeti纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
+  },
+  {
+   "slug": "japan-ski-sayama",
+   "url": "/japan-ski/sayama/",
+   "h1": "狹山纜車票怎麼買比較便宜",
+   "title": "狹山纜車票怎麼買比較便宜：官網、預購、套票與通路比較（2026-27 雪季）"
   },
   {
    "slug": "japan-ski-gala-yuzawa",
@@ -1605,7 +1737,7 @@
    "slug": "japan-ski",
    "url": "/japan-ski/",
    "h1": "日本滑雪場纜車票怎麼買比較便宜",
-   "title": "日本滑雪場纜車票怎麼買比較便宜：26 個雪場逐一查官網（2026-27 雪季）"
+   "title": "日本滑雪場纜車票怎麼買比較便宜：49 個雪場逐一查官網（2026-27 雪季）"
   },
   {
    "slug": "tokyo-ginkgo",
