@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taichung-okinawa",
- "generated": "2026-12-04 20:25",
+ "generated": "2026-12-04 21:57",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -26,9 +26,9 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$7,466（12 天有紀錄），這張低 55%"
+  "1 月出發的票，每天最便宜的平均要 NT$7,425（12 天有紀錄），這張低 55%"
  ],
- "med": 8976,
+ "med": 8974,
  "n_rt": 109,
  "others": [
   {
@@ -76,7 +76,7 @@
    "airname": "台灣虎航",
    "cls": "lcc",
    "price": 4393,
-   "dep": "2027-01-18",
+   "dep": "2027-01-08",
    "ret": "2027-01-21",
    "dept": "07:10",
    "rett": "21:05",
@@ -85,7 +85,7 @@
    "dur": 180,
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-18&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-08&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]

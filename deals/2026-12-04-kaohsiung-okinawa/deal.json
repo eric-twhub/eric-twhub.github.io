@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-kaohsiung-okinawa",
- "generated": "2026-12-04 20:25",
+ "generated": "2026-12-04 21:57",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "okinawa",
@@ -11,9 +11,9 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 2577,
-  "dep": "2027-01-12",
-  "ret": "2027-01-15",
+  "price": 2123,
+  "dep": "2027-01-05",
+  "ret": "2027-01-08",
   "dept": "17:30",
   "rett": "10:30",
   "rt": true,
@@ -21,14 +21,14 @@
   "dur": 195,
   "dur_to": 85,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-12&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$6,190（7 天有紀錄），這張低 58%"
+  "1 月出發的票，每天最便宜的平均要 NT$6,196（7 天有紀錄），這張低 66%"
  ],
- "med": 4724,
+ "med": 4885,
  "n_rt": 12,
  "others": [
   {
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2977,
+   "price": 2577,
    "dep": "2027-01-05",
    "ret": "2027-01-15",
    "dept": "17:30",
@@ -56,26 +56,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2977,
-   "dep": "2027-01-05",
-   "ret": "2027-01-08",
-   "dept": "17:30",
-   "rett": "10:30",
-   "rt": true,
-   "tr": 0,
-   "dur": 195,
-   "dur_to": 85,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "KHH",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 2977,
+   "price": 2577,
    "dep": "2027-01-05",
    "ret": "2027-01-11",
    "dept": "17:30",
@@ -86,6 +67,25 @@
    "dur_to": 85,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-11&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "KHH",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 2977,
+   "dep": "2027-01-12",
+   "ret": "2027-01-15",
+   "dept": "17:30",
+   "rett": "10:30",
+   "rt": true,
+   "tr": 0,
+   "dur": 195,
+   "dur_to": 85,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-12&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]
