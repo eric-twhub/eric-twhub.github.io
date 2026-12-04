@@ -43288,6 +43288,29 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['盤溪', '盤溪滑雪場', '札幌盤溪', '盘溪', '盤渓', 'ばんけい', 'さっぽろばんけい', 'ばんけいスキー場', 'Bankei', 'Sapporo Bankei', 'Ban.K', '盤溪雪場'],  # ski:bankei
+    ['藻岩山', '藻岩山滑雪場', '札幌藻岩山', '藻岩山雪場', 'もいわ山', 'もいわやま', '藻岩山スキー場', 'Moiwa', 'Mt. Moiwa', 'Moiwayama', 'Sapporo Moiwa', 'Sapporo Moiwa Snow Square', '藻岩'],  # ski:moiwayama
+    ['朝里川溫泉', '朝里川溫泉滑雪場', '朝里川', '朝里', '朝里川温泉スキー場', '朝里川温泉', 'Asarigawa', 'Asarigawa Onsen', 'Asari Ski Resort', 'ASARI SKI RESORT', '小樽滑雪場', '小樽朝里川'],  # ski:asarigawa
+    ['旭岳', '旭岳滑雪', '旭岳滑雪場', '旭岳纜車', '大雪山旭岳', '大雪山旭岳纜車', '旭岳溫泉', 'Asahidake', 'Asahidake Ropeway', 'Mt. Asahidake', 'Daisetsuzan Asahidake', '旭岳ロープウェイ', '大雪山旭岳ロープウェイ', '旭岳ロープウエイ'],  # ski:asahidake
+    ['黑岳', '黒岳', '黑岳滑雪場', '黒岳スキー場', '大雪山黑岳', '層雲峽', '層雲峡', '層雲峽滑雪', '黑岳纜車', '黒岳ロープウェイ', 'Kurodake', 'Mt. Kurodake', 'Sounkyo', 'くろだけ'],  # ski:kurodake
+    ['夕張', '夕張滑雪場', 'Mount Racey', 'Mt. Racey', 'Mt.Racey', 'マウントレースイ', 'マウントレースイスキー場', '夕張リゾート', 'Yubari', 'Yubari Resort', '夕張度假村', '冷水山'],  # ski:yubari
+    ['八甲田', '八甲田山', '八甲田滑雪場', '八甲田纜車', '八甲田空中纜車', '八甲田樹冰', '青森八甲田', '八甲田ロープウェー', '八甲田ロープウェイ', '八甲田スキー場', 'Hakkoda', 'Mt. Hakkoda', 'Hakkoda Ropeway', 'Hakkoda Ski'],  # ski:hakkoda
+    ['八幡平', '八幡平滑雪場', '八幡平度假村', '岩手八幡平', '八幡平リゾート', '八幡平スキー場', 'パノラマスキー場', 'Panorama 滑雪場', '全景滑雪場', '下倉', '下倉滑雪場', '下倉スキー場', 'Hachimantai', 'Hachimantai Resort', 'Shimokura'],  # ski:hachimantai
+    ['夏油', '夏油高原', '夏油高原滑雪場', '夏油高原スキー場', '夏油高原リゾート', 'Geto', 'Geto Kogen', 'GETO KOGEN', 'げとうこうげん', '北上 滑雪場'],  # ski:geto
+    ['網張', '網張溫泉', '網張温泉', '網張溫泉滑雪場', '網張温泉スキー場', '休暇村岩手網張温泉', '休暇村網張', '岩手網張', 'Amihari', 'Amihari Onsen', 'あみはり'],  # ski:amihari
+    ['田澤湖', '田沢湖', '田澤湖滑雪場', '田沢湖滑雪場', '田沢湖スキー場', 'たざわ湖スキー場', 'たざわ湖', 'Tazawako', 'Tazawako Ski', 'Tazawako Ski Resort', '秋田田澤湖', '秋田滑雪'],  # ski:tazawako
+    ['貓魔', '猫魔', '貓魔滑雪場', '猫魔滑雪場', '貓魔山', 'NEKOMA', 'Nekoma Mountain', 'NEKOMA Mountain', 'ネコマ', 'ネコママウンテン', 'ネコマ マウンテン', '星野リゾート ネコマ マウンテン', '星野貓魔', '星野集團貓魔', '猫魔スキー場', 'アルツ磐梯', 'Alts Bandai', '磐梯滑雪場', '福島貓魔', '磐梯山溫泉', '磐梯山温泉', '磐梯山溫泉飯店', '磐梯山温泉ホテル', 'Bandaisan Onsen', 'Bandaisan Onsen Hotel', '星野磐梯山', '磐梯山溫泉滑雪場', '磐梯山温泉スキー場'],  # ski:nekoma
+    ['Grandeco', 'グランデコ', 'グランデコスノーリゾート', 'EN RESORT Grandeco', 'Grandeco Snow Resort', '裏磐梯 Grandeco'],  # ski:grandeco
+    ['月山', '月山滑雪場', '月山雪場', 'Gassan', 'Gassan Ski Area', '月山スキー場', 'がっさん', '山形月山', '月山春季滑雪', '月山夏季滑雪', '姥澤', '姥沢'],  # ski:gassan
+    ['仙台泉', '仙台泉滑雪場', '泉高原', 'Spring Valley', 'Springvalley', 'Spring Valley Sendai Izumi', 'スプリングバレー', 'スプリングバレー仙台泉', 'スプリングバレー泉高原', '泉ヶ岳', '泉岳', '仙台滑雪場'],  # ski:sendai-izumi
+    ['川場', '川場滑雪場', '川場雪場', '川場スキー場', 'かわば', 'Kawaba', 'Kawaba Ski Resort', '群馬川場', '川場村滑雪'],  # ski:kawaba
+    ['丸沼高原', '丸沼', '丸沼高原滑雪場', '丸沼高原雪場', '丸沼高原スキー場', 'まるぬま', 'Marunuma', 'Marunuma Kogen', 'Marunuma Kogen Ski Resort', '日光白根山滑雪'],  # ski:marunuma
+    ['尾瀨岩鞍', '尾瀬岩鞍', '岩鞍', '尾瀨岩鞍滑雪場', '尾瀬岩鞍スキー場', 'ホワイトワールド尾瀬岩鞍', '四季の森ホワイトワールド尾瀬岩鞍', 'White World Oze Iwakura', 'Oze Iwakura', 'Iwakura', 'おぜいわくら', '片品岩鞍'],  # ski:oze-iwakura
+    ['玉原', '玉原滑雪場', '玉原滑雪公園', '玉原高原', 'たんばら', 'たんばらスキーパーク', 'タンバラ', 'Tambara', 'Tanbara', 'Tambara Ski Park', '沼田 玉原'],  # ski:tambara
+    ['草津', '草津溫泉', '草津温泉', '草津溫泉滑雪場', '草津温泉スキー場', '草津國際滑雪場', '草津国際スキー場', '草津滑雪', 'Kusatsu', 'Kusatsu Onsen', 'Kusatsu Onsen Ski Resort', 'くさつ'],  # ski:kusatsu
+    ['萬座', '万座', '萬座溫泉', '万座温泉', '萬座溫泉滑雪場', '万座温泉スキー場', '萬座王子', '萬座王子飯店', '万座プリンス', '萬座滑雪', 'Manza', 'Manza Onsen', 'Manza Onsen Ski Resort', 'まんざ'],  # ski:manza
+    ['Yeti', '雪人', '雪人滑雪場', 'Yeti 滑雪場', 'イエティ', 'スノーパーク イエティ', 'スノーパークイエティ', 'スノータウン Yeti', 'スノータウンYeti', 'Snow Park Yeti', 'Snow Town Yeti', '富士山 Yeti', '裾野 Yeti'],  # ski:yeti
+    ['狹山', '狭山', '狹山滑雪場', '狭山滑雪場', '狭山スキー場', 'Sayama', 'Sayama Ski', '所沢スキー場'],  # ski:sayama
     ['手稻', '札幌手稻', '手稻滑雪場', '手稲', '札幌手稲', 'テイネ', 'サッポロテイネ', 'Teine', 'Sapporo Teine', '手稻山', '手稲山', 'Teine Highland', '手稻奧林匹亞'],  # ski:sapporo-teine
     ['札幌國際', '札幌國際滑雪場', '札幌国際', '札幌国際スキー場', 'Sapporo Kokusai', 'Sapporo Kokusai Ski Resort', '定山溪滑雪場'],  # ski:sapporo-kokusai
     ['神居', '神居滑雪場', 'Kamui Ski Links', 'カムイスキーリンクス', '旭川神居', '神居スキー場'],  # ski:kamui
