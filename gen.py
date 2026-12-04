@@ -43297,6 +43297,14 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['奧伊吹', '奥伊吹', '奧伊吹滑雪場', '奥伊吹スキー場', 'グランスノー奥伊吹', 'Gran Snow Okuibuki', 'Okuibuki', 'Grand Snow Okuibuki', '奧伊吹雪場'],  # ski:okuibuki
+    ['ハチ高原', 'ハチ北', 'ハチ・ハチ北', '八高原', '八北', '鉢伏高原', 'Hachi Kogen', 'Hachikita', 'Hachi Hachikita', 'ハチ高原スキー場', 'ハチ北高原スキー場', 'Hachi高原', 'Hachi北'],  # ski:hachi
+    ['神鍋', '神鍋高原', '神鍋高原滑雪場', '神鍋滑雪', 'アップかんなべ', 'Up Kannabe', 'UP KANNABE', 'Kannabe', 'かんなべ', 'アップかんなべスキー場', '神鍋高原アップかんなべ'],  # ski:kannabe
+    ['鳥取大山', '大山滑雪場', '大山雪場', '大山マウンテンリゾート', 'Daisen', 'Daisen Mountain Resort', 'だいせんホワイトリゾート', 'Daisen White Resort', '大山白色度假村', '伯耆大山', '大山スキー場', 'だいせん'],  # ski:daisen
+    ['九重', '九重滑雪場', '九重森林公園', '九重森林公園滑雪場', 'くじゅう', 'くじゅうスキー場', '九重森林公園スキー場', '九重スキー場', 'Kuju', 'Kujyu', 'KUJU FOREST PARK SNOW RESORT'],  # ski:kuju
+    ['宮城藏王', '宮城蔵王', '宮城藏王EBOSHI', '宮城藏王 EBOSHI 滑雪場', 'EBOSHI', 'Eboshi', 'えぼし', 'えぼしリゾート', 'みやぎ蔵王えぼしリゾート', '蔵王えぼし', '藏王烏帽子', 'Miyagi Zao Eboshi', 'Miyagi Zao'],  # ski:miyagi-zao
+    ['會津高原', '会津高原', '會津高原高杖', '高杖', '高杖滑雪場', 'たかつえ', 'たかつえスキー場', '会津高原たかつえ', '北日光たかつえ', 'Takatsue', 'Aizu Kogen', 'Aizu Kogen Takatsue', 'Kita Nikko Takatsue'],  # ski:aizu-kogen
+    ['天元台', '天元台高原', '天元台高原滑雪場', 'Tengendai', 'Tengendai Kogen', 'てんげんだい', '米澤天元台', '米沢天元台'],  # ski:tengendai
     ['Dynaland', 'DYNALAND', 'ダイナランド', '達伊那蘭', '戴納蘭', 'Dyna', 'タカスダイナ', '高鷲 Dynaland', '郡上 Dynaland', 'Dynaland 滑雪場', 'Dynaland スキー場'],  # ski:dynaland
     ['鷲岳', '鷲岳滑雪場', '鷲ヶ岳', '鷲ケ岳', '鷲ヶ岳スキー場', '鷲が岳', 'わしがたけ', 'Washigatake', '鷲之岳', 'ワシトピア'],  # ski:washigatake
     ['高鷲', '高鷲雪場', '高鷲滑雪場', '高鷲雪公園', '高鷲スノーパーク', 'Takasu', 'Takasu Snow Park', 'TAKASU SNOW PARK', 'たかす', 'タカス', 'タカスダイナ', '高鷲ダイナ'],  # ski:takasu
