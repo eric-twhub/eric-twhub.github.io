@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-fukuoka",
- "generated": "2026-12-04 03:12",
+ "generated": "2026-12-04 10:03",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5827,
+  "price": 6058,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "dept": "06:45",
@@ -25,10 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "廉航低於 NT$6,000"
+  "這條航線平常最低落在 NT$6,358–NT$11,022，這張是近期 24 筆紀錄中第 1 低"
  ],
- "med": 18829,
- "n_rt": 22,
+ "med": 18725,
+ "n_rt": 24,
  "others": [
   {
    "o": "TPE",
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 5827,
+   "price": 6358,
    "dep": "2026-12-27",
    "ret": "2027-01-01",
    "dept": "06:45",
@@ -73,7 +73,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6661,
+   "price": 6655,
    "dep": "2027-01-03",
    "ret": "2027-01-07",
    "dept": "06:45",

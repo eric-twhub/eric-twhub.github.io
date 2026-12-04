@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-04-taipei-tokyo",
- "generated": "2026-12-04 03:12",
+ "generated": "2026-12-04 10:03",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,11 +24,29 @@
   "url": "https://www.aviasales.com/search/TPE1612NRT20121?t=IT17974311001797445800000185TPENRT17977659001797777900000260NRTTPE_3700afdefec33f2234d766cd79899cca_23765&search_date=01122026&expected_price_uuid=01a23214-808b-8040-a5b1-8b95631e7643&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5T9iicVNSA_-ps0yUyjl3A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9445&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$10,918（6 天有紀錄），這張低 13%"
+  "12 月出發的票，每天最便宜的平均要 NT$10,523（5 天有紀錄），這張低 10%"
  ],
- "med": 15489,
- "n_rt": 37,
+ "med": 13485,
+ "n_rt": 33,
  "others": [
+  {
+   "o": "TPE",
+   "d": "TYO",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 9227,
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "dept": "18:20",
+   "rett": "16:25",
+   "rt": true,
+   "tr": 2,
+   "dur": 2675,
+   "dur_to": 230,
+   "gate": "eSky",
+   "url": "https://www.aviasales.com/search/TPE1401NRT20011?t=MM17999508001800046800001540TPEOKANRT18004623001800526800001135NRTOKATPE_3824697553cfc776dd9ad52c49b5cbd1_23332&search_date=03122026&expected_price_uuid=01a23ae7-3e14-8040-a9de-b99a8173e37d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=99nzO8vIhNPTZxQoTdcNnQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9227&marker=775639"
+  },
   {
    "o": "TPE",
    "d": "TYO",
@@ -46,24 +64,6 @@
    "dur_to": 225,
    "gate": "Kupi.com",
    "url": "https://www.aviasales.com/search/TPE0601NRT11011?t=TR17992596001799315700000875TPEOKANRT17996694001799680500000245NRTTPE_135e0da4ca6eba646ccdd06b14676873_23205&search_date=30112026&expected_price_uuid=01a22a6a-0db0-8030-6881-eb98b56d1f81&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6qg1g8Y7mjxAwGJagtiZA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9231&marker=775639"
-  },
-  {
-   "o": "TPE",
-   "d": "TYO",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 9235,
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "dept": "18:20",
-   "rett": "16:25",
-   "rt": true,
-   "tr": 2,
-   "dur": 2675,
-   "dur_to": 230,
-   "gate": "eSky",
-   "url": "https://www.aviasales.com/search/TPE1401NRT20011?t=MM17999508001800046800001540TPEOKANRT18004623001800526800001135NRTOKATPE_3824697553cfc776dd9ad52c49b5cbd1_23332&search_date=03122026&expected_price_uuid=01a23ae7-3e14-8040-a9de-b99a8173e37d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=99nzO8vIhNPTZxQoTdcNnQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9235&marker=775639"
   },
   {
    "o": "TPE",
