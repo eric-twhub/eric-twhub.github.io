@@ -4798,6 +4798,24 @@ for slug,name,codes,reg,hotelcity in CITIES:
                else '<u style="color:var(--dim);font-weight:400;font-size:.8rem">查詢票價</u>')
             + '</a>' for s,n,_,r,_ in sib)+'</div>')
 
+    # 描述太短時（2026-12 Bing 報表標了 17 頁），補上這頁實際出現的段落。只看頁面上真的有的 h2。
+    if len(desc) < 100:
+        _pg = cmp_block + body
+        _dx = []
+        if '<h2>廉航和一般航空，差多少？</h2>' in _pg:
+            _dx.append('廉航和一般航空差多少（含託運行李）')
+        # 只寫哪個月最便宜、不寫價格：月份表涵蓋遠月，價格會跟描述前面的「目前最低」對不上
+        _mm = re.search(r'<b>(\d+) 月出發最便宜，', _pg)
+        if _mm:
+            _dx.append(f'每個月出發的最低票價（目前 {_mm.group(1)} 月出發最便宜）')
+        if f'<h2>各出發地飛{name}比價</h2>' in _pg:
+            _dx.append('各出發地比價')
+        if '<h2>直飛日期對不上？從鄰近機場轉乘</h2>' in _pg and '轉乘' not in desc:
+            _dx.append('鄰近機場轉乘')
+        if f'<h2>關於{name}機票的常見問題</h2>' in _pg:
+            _dx.append('常見問題')
+        if _dx:
+            desc += '另有' + '、'.join(_dx) + '。'
     write(f'{slug}/index.html', head(title,desc,f'{slug}/')
         + topnav(reg)
         + crumbs([('首頁','/'),(REGNAME[reg],f'/{reg}/'),(f'{name}機票',None)]) + f'<h1>{name}機票</h1>' + intro
@@ -11785,7 +11803,7 @@ if os.path.exists('htb.json'):
     write('nagasaki/huis-ten-bosch/index.html',
       head('豪斯登堡門票價格：哪些日子比較貴、有沒有買一送一、住園區飯店隔天免費、Klook／KKday 差在哪',
            '豪斯登堡 1DAY 護照分一般日、特定日與花火日三種價格。本頁整理官網票價與特定日清單、'
-           '官網網路票能不能退、住官方飯店隔天門票免費、Klook 與 KKday 是不是官方通路、營業時間、煙火與交通。',
+           '官網網路票能不能退、有沒有買一送一、住官方飯店隔天門票免費、Klook 與 KKday 是不是官方通路、營業時間、煙火與交通。',
            'nagasaki/huis-ten-bosch/',
            '<script type="application/ld+json">' + htb_ld + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('長崎', '/nagasaki/'), ('豪斯登堡門票', None)])
@@ -16659,7 +16677,8 @@ if SH:
                 f'逐家回查後有 {len(_sh_fix)} 家對不上')
     sh_desc = ('Threads 上一份被分享一百多次的東京潮牌店清單，本站逐家回查官方頁面。'
                f'{len(_sh_fix)} 家的店名、樓層或區域跟留言寫的不一樣，'
-               f'{len(_sh_no)} 家查不到官方頁。附實際地址、營業時間與按位置重排的分區。')
+               f'{len(_sh_no)} 家查不到官方頁。附實際地址、營業時間與按位置重排的分區，'
+               '查得到的都附官方頁連結。')
 
     write('tokyo/street-fashion/index.html',
       head(sh_title, sh_desc, 'tokyo/street-fashion/',
@@ -21753,7 +21772,9 @@ for oslug,oname,codes in ORIGINS:
                  key=lambda c: sort_key([y for y in fs if CITY_OF[y['d']][0]==c]))
     title=f'{oname}飛日本機票｜{len(dests)} 個航點比價，最低 {money(b["price"])}（{NOW.year}年更新）'
     desc=(f'{oname}出發飛日本 {len(dests)} 個城市的機票整理，最低 {money(b["price"])}'
-          f'（{"來回" if b["rt"] else "單程"}含稅，{b["airname"]}）。共 {len(fs)} 筆票價，每日更新。')
+          f'（{"來回" if b["rt"] else "單程"}含稅，{b["airname"]}）。共 {len(fs)} 筆票價，每日更新。'
+          f'目前最便宜的航點依序是{"、".join(CITY[c][1] for c in dests[:3])}，'
+          '各航點依價格排序，標出來回或單程與票價筆數。')
     cards=''
     for c in dests:
         sub=[x for x in fs if CITY_OF[x['d']][0]==c]
@@ -21779,7 +21800,8 @@ hot=sorted([x for x in deals if x['rt'] and
 allbest=min([x['price'] for x in deals if x['rt']] or [0])
 title=f'日本旅遊小卡｜台灣飛日本便宜機票，{NOW.year}年最低 {money(allbest)} 來回含稅'
 desc=(f'台北、台中、高雄、台南飛日本 {len(CITIES)} 個城市的便宜機票整理，含稅價格、航空公司、'
-      f'日期一次看。目前最低 {money(allbest)} 來回含稅，每日更新。')
+      f'日期一次看。目前最低 {money(allbest)} 來回含稅，每日更新。'
+      '依地區列出各城市目前最低價，另有超值票與依出發地查詢。')
 sections=''
 for reg,rname in REGIONS:
     cs=[c for c in CITIES if c[3]==reg]
@@ -22224,7 +22246,8 @@ if _FS:
 
 write(f'{DEALDIR}/index.html',
   head(f'機票特價｜台灣飛日本便宜機票、999 元秒殺活動整理（{TODAY}）',
-       f'台灣飛日本的機票特價整理，{TODAY} 共 {len(deals_out)} 則，含稅價格、航空公司與出發日期。',
+       f'台灣飛日本的機票特價整理，{TODAY} 共 {len(deals_out)} 則，含稅價格、航空公司與出發日期。'
+       '另整理 Trip.com 999 元、易遊網 1 元這類秒殺活動、往期特價紀錄與接下來的台灣連假。',
        f'{DEALDIR}/')
   + topnav() + crumbs([('首頁','/'),('機票特價',None)])
   + f'<h1>機票特價</h1><p class="lede">低於門檻、或明顯低於該航線平常最低價的票，今日共 <b>{len(deals_out)}</b> 則。</p>'
@@ -24602,6 +24625,8 @@ if os.path.exists('cobrand-cards.json'):
             _d = (f'{A["card_family"]}各卡別比較、{A["short"]}官網購票折扣的實際範圍、'
                   f'不辦聯名卡時名單有{A["short"]}的刷卡活動，以及{A["short"]}官網的付款規定：'
                   '訂位服務費、付款方式、3D 驗證、退款。全部取自發卡行與航空公司官網。')
+            if len(_d) < 100:
+                _d += '另有首刷、續卡與貴賓室的比較。'
         _p = f'japan-airline-card/{A["slug"]}/'
         _srcs = ''.join(
             f'<a href="{A[k]}" rel="nofollow noopener" target="_blank">{html.escape(A[k + "_name"])}</a>、'
@@ -27670,7 +27695,7 @@ if os.path.exists('cards.json'):
     lb_title = f'旅日信用卡小抄：{len(_LBR)} 張可列印的標籤，貼在卡片上'
     lb_desc = (f'{_lb_cards} 張旅日信用卡做成 {len(_LBR)} 張小抄，新戶舊戶與資產等級分開。'
                f'每張寫底％、各層加碼刷到多少就滿、出門前要先做什麼、哪裡會踩空。'
-               f'45.7 × 68.6 mm，可直接列印或存成圖片。')
+               f'45.7 × 68.6 mm，可直接列印或存成圖片。活動到期的加碼層會自動拿掉。')
 
     write('japan-card-labels/index.html',
       head(lb_title, lb_desc, 'japan-card-labels/', _lb_css)
@@ -27889,6 +27914,8 @@ if os.path.exists('cards.json'):
             t_ = c['seo_title'].format(total=c['total'], hit=money(hit) if hit else '')
         if c.get('seo_desc'):
             de = c['seo_desc'].format(total=c['total'], hit=money(hit) if hit else '')
+        if len(de) < 100:
+            de += '另有適合誰、和其他旅日卡刷日幣 10 萬時的實拿比較。'
 
         write(f'japan-credit-card/{c["slug"]}/index.html',
           head(t_, de, f'japan-credit-card/{c["slug"]}/',
@@ -28813,7 +28840,7 @@ if os.path.exists('cards.json'):
 
     write('japan-card-calculator/index.html',
       head('日本刷卡回饋計算機｜最多三張卡並排比，看回饋差多少、上限卡在哪',
-           f'挑 1–3 張信用卡、輸入日幣消費金額，一次比出台幣帳單（含 {_fx["typical"]}% '
+           f'日本刷卡回饋計算機：挑 1–3 張信用卡、輸入日幣消費金額，一次比出台幣帳單（含 {_fx["typical"]}% '
            f'國外交易手續費）、實拿回饋、有效回饋率，以及各卡的加碼上限會在哪個金額卡住。'
            f'收錄 {len(CD["cards"])} 張旅日信用卡，匯率每日更新。', 'japan-card-calculator/',
            '<script type="application/ld+json">' + kc_ld + '</script>')
@@ -39579,7 +39606,7 @@ if OBS:
         _ob_write('/japan-night-observation-decks/',
           f'晚上開到 21 點以後的觀景台：{"、".join(_ob_regions)} {len(_ob_night)} 處看夜景（可以選日期）',
           f'看夜景用：晚上開到 21:00 以後的觀景台 {len(_ob_night)} 處，東京鐵塔、SHIBUYA SKY、梅田空中庭園、神戶港塔、福岡塔、稻佐山等，'
-          '附當地日落時間，可以選日期看當天開到幾點。',
+          '挑的是未來 90 天大部分日子開到 21:00 以後的地方，附當地日落時間，可以選日期看當天開到幾點。',
           [('首頁', '/'), ('夜景觀景台', None)],
           f'晚上開到 21 點以後的觀景台：{len(_ob_night)} 處',
           _ob_hero('kansai'),
