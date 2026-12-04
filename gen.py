@@ -2,6 +2,8 @@
 """日本旅遊小卡 — 多頁 SEO 網站產生器"""
 import json, datetime, html, collections, os, urllib.parse, shutil, re, statistics, hashlib, calendar, math, unicodedata
 import glob
+# 雪場纜車票頁的雪場數（入口卡片「N 個雪場」用；資料在 ski-resorts.json）
+_SK_N = len(json.load(open('ski-resorts.json', encoding='utf-8'))['order']) if os.path.exists('ski-resorts.json') else 0
 # 折價券店家數（購物折扣總覽）。頁面上提到「幾家」都從這裡算，不要寫死：
 # 2026-11-18 補百貨時發現「21 家」「14 家」早就和資料對不上。
 _CPJ_STORES = (json.load(open('coupons.json', encoding='utf-8'))['stores']
@@ -7384,7 +7386,7 @@ if os.path.exists('ski.json'):
           + fare_cta('sapporo', '札幌現在多少錢')) if _skfare else '')
       + '<h2>常見問題</h2>' + sk_html
       + '<h2>順便看看</h2><div class="cities">'
-      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>{_SK_N} 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b>'
         f'<s>折扣、截止日與気象庁 的降雪預報</s></a>'
       + f'<a class="ct" href="{U("/japan-flight-baggage/")}"><b>🧳 廉航行李費</b>'
@@ -7792,7 +7794,7 @@ if os.path.exists('ski-ticket.json'):
       + f'<ul class="lede">{_unver}</ul>'
 
       + '<h2>順便看看</h2><div class="cities">'
-      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>{_SK_N} 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-resort/")}"><b>🏔 雪場官網現場價</b>'
         f'<s>早鳥票不一定比較便宜，33 個雪場逐一對過</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🎿 雪具託運</b>'
@@ -31710,7 +31712,7 @@ if os.path.exists('skiresort.json'):
       + f'<div class="tldr"><ul>{_sr_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
-      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>10 個雪場的官網價與便宜買法</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>{_SK_N} 個雪場的官網價與便宜買法</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b>'
         f'<s>24 個雪場的折扣、截止日與降雪預報</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🎿 雪具託運</b>'
@@ -31728,7 +31730,8 @@ if os.path.exists('skiresort.json'):
 
 # ---------- 雪場纜車票怎麼買：每個雪場一頁＋總覽 ----------
 # 2026-12-04 使用者：「整理全日本滑雪場，每個雪場研究怎麼買纜車票比較便宜，列出購買方式和連結，
-# 廣告放雪場附近的相關活動，有賣雪場門票最好」。先試做 10 個。
+# 廣告放雪場附近的相關活動，有賣雪場門票最好」。先試做 10 個；同日使用者要「比較有人查詢的 100 個」，
+# 依台灣 Google 關鍵字規劃工具的搜尋量區間挑 90 個補上（同區間內以交通方便、外國人買得到票優先）。
 # 資料在 ski-resorts.json：官網票價全部照官網抄、每個數字附出處；日本通路查不到寫「查不到」不寫「沒有」。
 # 平台商品（KKday／Klook）只放商品名與副標，不寫價格（ad-slots 規則）；KKday 每支都再對 1% 清單。
 # 這些頁面自己帶三個版位，_AD_SKIP 有 'japan-ski/'，自動版位不會再疊一次。
@@ -31890,14 +31893,12 @@ if os.path.exists('ski-resorts.json'):
         pages.append((f'/japan-ski/{sl}/', 0.6))
 
     # 總覽
-    _ov = ''.join(
+    _ovrow = lambda R: (
         f'<tr><td class="nm"><a href="{U("/japan-ski/" + R["slug"] + "/")}"><b>{html.escape(R["zh"])}</b></a>'
         f'{_SM3}{html.escape(R["jp"])}</small></td>'
-        f'<td class="nm">{html.escape(R["region"])}</td>'
         f'<td>{html.escape(R["ov"]["price"])}</td>'
         f'<td>{html.escape(R["ov"]["how"])}</td>'
-        f'<td class="nm">{html.escape(R["ov"]["plat"])}</td></tr>'
-        for R in _SK_ALL)
+        f'<td class="nm">{html.escape(R["ov"]["plat"])}</td></tr>')
     _ovf = SKR.get('faq') or []
     _ovld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
                         "mainEntity": [{"@type": "Question", "name": q,
@@ -31921,12 +31922,14 @@ if os.path.exists('ski-resorts.json'):
           f'<div class="xt">{html.escape(w["detail"])}</div></li>' for w in SKR['ways']) + '</ul>'
       + f'<h2>{len(_SK_ALL)} 個雪場一覽</h2>'
       + '<p class="lede">價格是官網成人一日券，各雪場分期間定價，這裡列出最低到最高；點雪場名稱看每個期間與每種買法。</p>'
-      + '<div class="tw"><table><thead><tr><th>雪場</th><th>地區</th><th>官網成人一日券</th>'
-        '<th>比較便宜的買法</th><th>KKday／Klook</th></tr></thead><tbody>' + _ov + '</tbody></table></div>'
-      + ''.join(f'<h3>{html.escape(rg)}</h3><div class="cities">'
-                + ''.join(f'<a class="ct" href="{U("/japan-ski/" + R["slug"] + "/")}"><b>⛷️ {html.escape(R["zh"])}</b>'
-                          f'<s>{html.escape(R["ov"]["how"])}</s></a>' for R in _SK_ALL if R['region'] == rg)
-                + '</div>' for rg in _regs)
+      + '<nav class="toc"><b>依地區</b><div>' + ''.join(
+          f'<a href="#sk-{i}">{html.escape(rg)}（{sum(R["region"] == rg for R in _SK_ALL)}）</a>'
+          for i, rg in enumerate(_regs)) + '</div></nav>'
+      + ''.join(f'<h3 id="sk-{i}">{html.escape(rg)}</h3>'
+                '<div class="tw"><table><thead><tr><th>雪場</th><th>官網成人一日券</th>'
+                '<th>比較便宜的買法</th><th>KKday／Klook</th></tr></thead><tbody>'
+                + ''.join(_ovrow(R) for R in _SK_ALL if R['region'] == rg)
+                + '</tbody></table></div>' for i, rg in enumerate(_regs))
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-ski-lift-ticket/")}"><b>🎟️ 雪票早鳥</b><s>各雪場的早鳥折扣與截止日</s></a>'
       + f'<a class="ct" href="{U("/japan-ski-resort/")}"><b>🔍 早鳥真的比較便宜嗎</b><s>33 個雪場官網現場價對照</s></a>'
@@ -43285,6 +43288,22 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['手稻', '札幌手稻', '手稻滑雪場', '手稲', '札幌手稲', 'テイネ', 'サッポロテイネ', 'Teine', 'Sapporo Teine', '手稻山', '手稲山', 'Teine Highland', '手稻奧林匹亞'],  # ski:sapporo-teine
+    ['札幌國際', '札幌國際滑雪場', '札幌国際', '札幌国際スキー場', 'Sapporo Kokusai', 'Sapporo Kokusai Ski Resort', '定山溪滑雪場'],  # ski:sapporo-kokusai
+    ['神居', '神居滑雪場', 'Kamui Ski Links', 'カムイスキーリンクス', '旭川神居', '神居スキー場'],  # ski:kamui
+    ['藏王', '藏王溫泉', '藏王溫泉滑雪場', '藏王滑雪場', '山形藏王', '山形藏王溫泉', '蔵王', '蔵王温泉', '蔵王温泉スキー場', 'Zao', 'Zao Onsen', 'Zao Onsen Ski Resort', '藏王樹冰'],  # ski:zao-onsen
+    ['安比', '安比高原', '安比高原滑雪場', '安比滑雪場', 'APPI', 'Appi', 'Appi Kogen', 'APPI Resort', '安比高原スキー場', 'APPI安比高原', 'あっぴ', '岩手安比'],  # ski:appi
+    ['雫石', '雫石滑雪場', '雫石王子', '雫石王子滑雪場', '雫石王子大飯店', 'Shizukuishi', 'Shizukuishi Ski Resort', '雫石スキー場', '雫石プリンス', 'しずくいし', '岩手雫石'],  # ski:shizukuishi
+    ['豬苗代', '猪苗代', '豬苗代滑雪場', '猪苗代滑雪場', '絕景豬苗代滑雪場', 'Inawashiro', 'Inawashiro Ski Resort', '猪苗代スキー場', '絶景・猪苗代スキー場', 'いなスキ', 'イナワシロ', '福島豬苗代'],  # ski:inawashiro
+    ['輕井澤王子', '軽井沢王子', '輕井澤王子大飯店滑雪場', '輕井澤滑雪場', '輕井沢王子滑雪場', 'Karuizawa Prince', 'Karuizawa Prince Hotel Ski Resort', '軽井沢プリンスホテルスキー場', '軽井沢プリンス', 'カルスキ', '輕井澤王子滑雪'],  # ski:karuizawa-prince
+    ['富士天', '富士天滑雪場', '富士天雪場', 'ふじてん', 'ふじてんスノーリゾート', 'Fujiten', 'Fujiten Snow Resort', '富士天滑雪度假村', '鳴澤滑雪場'],  # ski:fujiten
+    ['岩原', '岩原滑雪場', '岩原スキー場', 'Iwappara', 'Iwappara Ski Resort', 'いわっぱら', '湯澤岩原', '越後湯澤岩原'],  # ski:iwappara
+    ['石打丸山', '石打', '石打丸山滑雪場', '石打丸山スキー場', 'Ishiuchi Maruyama', 'いしうちまるやま', 'The Veranda 石打丸山', '南魚沼石打'],  # ski:ishiuchi-maruyama
+    ['神樂', '神樂滑雪場', '神楽', '神楽スキー場', 'かぐら', 'かぐらスキー場', 'Kagura', 'Kagura Ski Resort', '神樂三俣', '三俣', 'みつまた', '苗場神樂'],  # ski:kagura
+    ['湯澤高原', '湯沢高原', '湯澤高原滑雪場', '湯沢高原スキー場', '湯沢高原パノラマパーク', '湯澤高原纜車', '湯沢高原ロープウェイ', 'Yuzawa Kogen', 'Yuzawa Kogen Ski Resort', '越後湯澤高原'],  # ski:yuzawa-kogen
+    ['斑尾', '斑尾高原', '斑尾高原滑雪場', '斑尾高原スキー場', 'Madarao', 'MADARAO', 'Madarao Kogen', 'Madarao Mountain Resort', 'まだらお', 'マダラオ', '斑尾山'],  # ski:madarao
+    ['栂池', '栂池高原', '栂池高原滑雪場', '栂池高原スキー場', '梅池', '梅池高原', '白馬栂池', '白馬つがいけ', 'つがいけ', 'ツガイケ', 'つがいけマウンテンリゾート', 'Tsugaike', 'Tsugaike Kogen', 'Hakuba Tsugaike', 'Tsugaike Mountain Resort'],  # ski:tsugaike
+    ['六甲山', '六甲山滑雪場', '六甲山雪樂園', '六甲山雪場', '六甲山スノーパーク', '六甲山滑雪', 'Rokko', 'Rokko Snow Park', 'Mt. Rokko Snow Park'],  # ski:rokko
     ['霧冰平台', '霧氷テラス', '霧冰', '雲海纜車'],
     ['地獄谷', '野猿公苑', '地獄谷野猿公苑', 'jigokudani'],
     ['雪猴', '猴子泡湯', '猴子泡溫泉', 'snow monkey', 'スノーモンキー', '泡湯猴子'],
