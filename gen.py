@@ -3637,7 +3637,7 @@ _AD_ROTATE = ['esim', 'activity2', 'transfer', 'car', 'transport']
 # 5.2(g) 也禁 obscene；Drive 會把頁面上的 Klook／KKday 連結改寫成 Travelpayouts 的，
 # 所以這幾頁連腳本都不載（代價：Travelpayouts 的 Content analytics 看不到這幾頁）。
 # eSIM 版位是 Klook，輪到它時改配下一個。新增同類頁面要加進來。
-_NO_KLOOK = ('tokyo/63angel', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
+_NO_KLOOK = ('tokyo/63angel', 'tokyo/63angel/taiwan', 'tokyo/superspark', 'okinawa/churasun6', 'sapporo/jolijo',
              'osaka/splash', 'osaka/burlesque', 'nagoya/burlesque', 'tokyo/rockza', 'osaka/toyo-show',
              'tokyo/samurai-restaurant',
              'osaka/nightlife', 'kyoto/nightlife', 'nagoya/nightlife', 'fukuoka/nightlife',
@@ -16738,6 +16738,44 @@ if SH:
     print(f'   東京潮牌選物店：{len(_sh_all)} 家（修正 {len(_sh_fix)}、'
           f'相符 {len(_sh_ok)}、查不到 {len(_sh_no)}）')
 
+# ---------- 63 ANGEL 歷次台灣場（angel63-tw.json） ----------
+# 每次來台加一筆到 visits 最後面。東京 63 ANGEL 頁、SUPER SPARK 與ちゅらさん6 頁的
+# 台灣場與招待券提示，以及 /tokyo/63angel/taiwan/ 整頁都讀這份。
+A63TW = (json.load(open('angel63-tw.json', encoding='utf-8'))
+         if os.path.exists('angel63-tw.json') else None)
+
+
+def _a63tw_cur():
+    """還沒演完的最新一次，沒有就 None。"""
+    if not A63TW or not A63TW['visits']:
+        return None
+    v = A63TW['visits'][-1]
+    return v if TODAY <= v['end'] else None
+
+
+def _a63tw_md(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.month}/{d.day}'
+
+
+def _a63tw_ymd(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.year}/{d.month}/{d.day}'
+
+
+def _a63tw_span(v):
+    """2026/12/9～12/13 這種寫法（同年只寫一次年份）。"""
+    a, b = datetime.date.fromisoformat(v['start']), datetime.date.fromisoformat(v['end'])
+    return f'{a.year}/{a.month}/{a.day}～' + (f'{b.month}/{b.day}' if a.year == b.year
+                                              else f'{b.year}/{b.month}/{b.day}')
+
+
+def _a63tw_pp(zone, nt):
+    """包廂票換成一人多少；其他照票面。"""
+    m = re.search(r'（(\d+) 人）', zone)
+    return round(nt / int(m.group(1))) if m else nt
+
+
 # ---------- 六本木 ROKUSAN ANGEL（63 ANGEL） ----------
 # 台灣人去得多，但中文整理多半只抄方案名稱與價格。
 # 真正會讓人吃虧的是取消規定，而官網自己兩頁寫得不一樣，所以那段單獨做。
@@ -16846,37 +16884,36 @@ if os.path.exists('angel63.json'):
           '這頁上方有連到本站整理的 Burlesque 大阪頁'
           + ('，櫻川另有一家不限時間的 Splash' if os.path.exists('splash.json') else '')
           + '。'))
-    # 台灣公演：最後一場結束後整段不顯示。招待券的效期比公演長，但這段是在講「現在去買台灣場」。
-    _agt = AG.get('taiwan')
-    if _agt and TODAY > _agt['end']:
-        _agt = None
+    # 台灣場：整理在 /tokyo/63angel/taiwan/（angel63-tw.json）。這頁只放摘要與連結：
+    # 有還沒演完的那一次就寫場次與票價，沒有就寫來過幾次、最近一次是哪時候。
+    _agt = _a63tw_cur()
     _agt_html = ''
-    if _agt:
-        _agt_html = (
-            '<h2>台灣場：63 ANGEL 15 周年公演</h2>'
-            f'<p class="lede">{html.escape(_agt["venue"])}。{html.escape(_agt["len"])}</p>'
-            '<div class="tw narrow"><table><tr><th>日期</th><th>場次</th></tr>'
-            + ''.join(f'<tr><td class="nm"><b>{html.escape(r[0])}</b></td>'
-                      f'<td class="nm">{html.escape(r[1])}</td></tr>' for r in _agt['shows'])
-            + '</table></div>'
-            '<ul class="lede">'
-            f'<li><b>票價</b>：{html.escape(_agt["price"])}</li>'
-            f'<li><b>買票</b>：{html.escape(_agt["buy"])}</li>'
-            f'<li><b>退票</b>：{html.escape(_agt["refund"])}</li>'
-            f'<li><b>年齡</b>：{html.escape(_agt["age"])}</li>'
-            '</ul>'
-            '<h3>票根可以換日本的招待券</h3>'
-            f'<p class="lede">{html.escape(_agt["voucher"])}</p>'
-            f'<p class="disc">{html.escape(_agt["voucher_rule"])}</p>'
-            f'<a class="cta" href="{html.escape(_agt["url"])}" target="_blank" rel="nofollow noopener">'
-            '<span class="ci">🎭</span><span class="ct"><b>KKTIX 台灣場售票頁</b>'
-            '<s>場次、座位圖與購票說明</s></span><span class="ca">→</span></a>'
-            f'<p class="disc">引 KKTIX 活動頁，查證於 {_agt["checked"]}；本站沒有分潤。</p>')
+    if A63TW:
+        _agv = A63TW['visits']
+        _agl = _agt or _agv[-1]
+        _ag_pp = [_a63tw_pp(z, p) for z, p, _ in _agl['prices'] if '身' not in z]
+        if _agt:
+            _agt_html = (
+                f'<h2>台灣場：第 {_agt["n"]} 次台灣公演</h2>'
+                f'<p class="lede">「{html.escape(_agt["name"])}」{_a63tw_span(_agt)} 在台北 '
+                f'{html.escape(A63TW["venue"]["name"])}（{html.escape(A63TW["venue"]["addr"])}），'
+                f'共 {_agt["count"]} 場，票價一人 NT${min(_ag_pp):,}～{max(_ag_pp):,}。'
+                f'{html.escape(_agt["age"])}票根可以換日本的招待券，'
+                f'{html.escape("、".join(_agt["voucher"]["shops"]))}'
+                f'{"各" if _agt["voucher"]["mode"] == "each" else "任選一家"}免費入場一次，'
+                f'用到 {_a63tw_ymd(_agt["voucher"]["until"])}。</p>')
+        _agt_html += (
+            f'<a class="cta" href="{U("/tokyo/63angel/taiwan/")}">'
+            '<span class="ci">🇹🇼</span><span class="ct"><b>63 ANGEL 台灣場整理</b>'
+            f'<s>歷次 {len(_agv)} 次的場次、票價、買票方式與招待券</s></span><span class="ca">→</span></a>')
         ag_faq.insert(0,
          ('63 ANGEL 會來台灣嗎？',
-          '會。15 周年公演在 ' + _agt['venue'] + '，'
-          + '；'.join(r[0] + ' ' + r[1] for r in _agt['shows']) + '。'
-          + _agt['price'] + _agt['voucher']))
+          (f'會。第 {_agt["n"]} 次台灣公演「{_agt["name"]}」{_a63tw_span(_agt)} 在台北西門町 '
+           f'{A63TW["venue"]["name"]}，共 {_agt["count"]} 場，票價一人 NT${min(_ag_pp):,}～{max(_ag_pp):,}。'
+           if _agt else
+           f'來過 {len(_agv)} 次，都在台北西門町 {A63TW["venue"]["name"]}，'
+           f'最近一次是 {_a63tw_span(_agl)}的「{_agl["name"]}」。下一次官方還沒公布。')
+          + f'第一次來台是 {_agv[0]["start"][:4]} 年 {int(_agv[0]["start"][5:7])} 月。'))
     ag_html = ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>'
                       + html.escape(a) + '</div></details>' for q, a in ag_faq)
     ag_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -16905,8 +16942,9 @@ if os.path.exists('angel63.json'):
            f'每天的陣容與主題都不一樣。'
            f'<a href="{U("/tokyo/63angel/talents/")}">看有哪些女孩與她們的社群</a>。</div>'
            if AG.get('talents') else '')
-        + ('<div class="tbuf"><b>12 月在台北有台灣場</b>，票根還能換東京與沖繩三家店各一次的免費入場，'
-           f'<a href="#{_hid("台灣場：63 ANGEL 15 周年公演")}">看台灣場</a>。</div>' if _agt else '')
+        + (f'<div class="tbuf"><b>{_a63tw_md(_agt["start"])} 起在台北有台灣場</b>，'
+           f'票根還能換日本 {len(_agt["voucher"]["shops"])} 家店的免費入場，'
+           f'<a href="{U("/tokyo/63angel/taiwan/")}">看台灣場整理</a>。</div>' if _agt else '')
         + (f'<div class="tbuf">人在沖繩的話，那霸也有一家 63 ANGEL 官網自己連過去的店：'
            f'<a href="{U("/okinawa/churasun6/")}">ちゅらさん6 的座位方案與取消規定</a>'
            f'（營運公司跟六本木不同，規定要分開看）。</div>'
@@ -17209,33 +17247,261 @@ if os.path.exists('angel63.json'):
           + foot())
         pages.append(('/tokyo/63angel/talents/', 0.5))
 
+# ---------- 63 ANGEL 台灣場整理（/tokyo/63angel/taiwan/） ----------
+# 2026-12-04 使用者：63 ANGEL 每次來台查詢都會變多，做一頁每次來都更新。
+# 資料全在 angel63-tw.json：visits 照時間排，最後一筆還沒演完就當「這一次」整段展開；
+# 演完之後整段收起來，頁首改寫「下一次官方還沒公布」，歷次表格與招待券照常顯示。
+# 官方資料只引 KKTIX 主活動頁；心得段（voices）走 venue_extras，跟官方分開。
+if A63TW:
+    _tw = A63TW
+    _twv = _tw['visits']
+    _twc = _a63tw_cur()
+    _twl = _twv[-1]
+    _, _tw_voice, _ = venue_extras(_tw, 'tokyo/63angel/taiwan')
+
+    def _tw_rng(v):
+        pp = [_a63tw_pp(z, n) for z, n, _ in v['prices'] if '身' not in z]
+        return min(pp), max(pp)
+
+    def _tw_age(v):
+        return '未滿 18 歲不能入場' if '18 歲' in v['age'] else v['age'].rstrip('。')
+
+    def _tw_vshort(v):
+        vc = v['voucher']
+        return (f'{len(vc["shops"])} 家{"任選一家一次" if vc["mode"] == "one" else "各一次"}，'
+                f'用到 {_a63tw_ymd(vc["until"])}')
+
+    # 開賣日到第一場隔幾週（只算活動頁有寫開賣日的那幾次）
+    _tw_lead = []
+    for v in _twv:
+        if v['sale']:
+            m = re.match(r'(\d{4})/(\d+)/(\d+)', v['sale'][0][1])
+            d0 = datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            _tw_lead.append(round((datetime.date.fromisoformat(v['start']) - d0).days / 7))
+    _tw_months = '、'.join(f'{v["start"][:4]} 年 {int(v["start"][5:7])} 月' for v in _twv)
+    _tw_cnt = sorted({v['count'] for v in _twv})
+    _tw_cnt_s = f'{_tw_cnt[0]}' if len(_tw_cnt) == 1 else f'{_tw_cnt[0]}～{_tw_cnt[-1]}'
+    _tw_lead_s = ''
+    if _tw_lead:
+        _tw_lead_s = (f'活動頁有寫開賣日的 {len(_tw_lead)} 次，開賣都在第一場前 '
+                      + (f'{min(_tw_lead)}' if min(_tw_lead) == max(_tw_lead)
+                         else f'{min(_tw_lead)}～{max(_tw_lead)}') + ' 週左右。')
+
+    _twd = datetime.date.fromisoformat
+    if _twc and TODAY < _twc['start']:
+        _tw_ans = (f'第 {_twc["n"]} 次台灣場 <b>{_a63tw_span(_twc)}</b>，'
+                   f'還有 {(_twd(_twc["start"]) - _twd(TODAY)).days} 天')
+    elif _twc:
+        _tw_ans = f'第 {_twc["n"]} 次台灣場<b>正在演</b>，演到 {_a63tw_md(_twc["end"])}'
+    else:
+        _tw_ans = (f'最近一次是第 {_twl["n"]} 次（{_a63tw_span(_twl)}），'
+                   f'<b>下一次官方還沒公布</b>')
+
+    def _tw_news(items):
+        return ''.join(f'<li>{_a63tw_ymd(d) if len(d) == 10 else d.replace("-", "/")}：{html.escape(s)}'
+                       f'（<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(n)}</a>）</li>'
+                       for d, s, u, n in items)
+
+    # 這一次（還沒演完才顯示）
+    _tw_now = ''
+    if _twc:
+        v = _twc
+        _tw_now = (
+            f'<h2>這一次：第 {v["n"]} 次「{html.escape(v["name"])}」</h2>'
+            f'<p class="lede">{_a63tw_span(v)} 在 {html.escape(_tw["venue"]["name"])}'
+            f'（{html.escape(_tw["venue"]["addr"])}），共 {v["count"]} 場。{html.escape(v["len"])}</p>'
+            '<div class="tw narrow"><table><tr><th>日期</th><th>場次</th></tr>'
+            + ''.join(f'<tr><td class="nm"><b>{html.escape(d)}</b></td><td class="nm">{html.escape(s)}</td></tr>'
+                      for d, s in v['shows'])
+            + '</table></div>'
+            '<h3>票價</h3>'
+            '<div class="tw narrow"><table><tr><th>區域</th><th>票價</th><th>說明</th></tr>'
+            + ''.join(f'<tr><td class="nm"><b>{html.escape(z)}</b></td><td class="nm">NT${n:,}</td>'
+                      f'<td>{html.escape(c)}</td></tr>' for z, n, c in v['prices'])
+            + '</table></div>'
+            '<p class="disc">全場對號入座，票價是 KKTIX 活動頁寫的票面價格。</p>'
+            '<h3>怎麼買</h3><ul class="lede">'
+            + ''.join(f'<li><b>{html.escape(a)}</b>：{html.escape(b)}</li>' for a, b in v['sale'])
+            + f'<li><b>張數與管道</b>：{html.escape(v["limit"])}</li>'
+            + (f'<li><b>退票</b>：{html.escape(v["refund"])}</li>' if v.get('refund') else '')
+            + f'<li><b>年齡</b>：{html.escape(v["age"])}</li>'
+            '</ul>'
+            + ('<h3>售票狀況</h3><ul class="lede">' + _tw_news(v['sales_news']) + '</ul>'
+               '<p class="disc">剩餘票數以 KKTIX 購票頁為準。</p>' if v.get('sales_news') else '')
+            + (f'<h3>拍照規定</h3><p class="lede">{html.escape(v["photo"])}</p>' if v['photo'] else '')
+            + ('<h3>座位與其他要注意的</h3><ul class="lede">'
+               + ''.join(f'<li>{html.escape(x)}</li>' for x in v['notes']) + '</ul>' if v['notes'] else '')
+            + '<h3>票根可以換日本的招待券</h3>'
+            f'<p class="lede">{html.escape(v["voucher"]["text"])}</p>'
+            f'<p class="disc">可以用的店：{html.escape("、".join(v["voucher"]["shops"]))}；'
+            f'用到 {_a63tw_ymd(v["voucher"]["until"])}。</p>'
+            f'<a class="cta" href="{html.escape(v["url"])}" target="_blank" rel="nofollow noopener">'
+            '<span class="ci">🎭</span><span class="ct"><b>KKTIX 台灣場售票頁</b>'
+            '<s>場次、座位圖與購票說明</s></span><span class="ca">→</span></a>'
+            f'<p class="disc">引 KKTIX 活動頁，查證於 {_tw["checked"]}；本站沒有分潤。</p>')
+
+    # 歷次一覽
+    _tw_hist = (
+        '<h2>歷次台灣場</h2>'
+        f'<p class="lede">到目前來過 {len(_twv)} 次，都在西門町 {html.escape(_tw["venue"]["name"])}，'
+        f'每次 4～5 天、{_tw_cnt_s} 場。時間是 {_tw_months}。{_tw_lead_s}</p>'
+        '<div class="tw"><table><tr><th>第幾次</th><th>名稱與日期</th><th>場數</th>'
+        '<th>票價（一人）</th><th>年齡</th><th>招待券</th></tr>'
+        + ''.join(
+            f'<tr><td class="nm"><b>第 {v["n"]} 次</b></td>'
+            f'<td><a href="{html.escape(v["url"])}" target="_blank" rel="nofollow noopener">'
+            f'{html.escape(v["name"])}</a><br>{_a63tw_span(v)}</td>'
+            f'<td class="nm">{v["count"]}</td>'
+            f'<td class="nm">NT${_tw_rng(v)[0]:,}～{_tw_rng(v)[1]:,}</td>'
+            f'<td>{html.escape(_tw_age(v))}</td>'
+            f'<td>{html.escape(_tw_vshort(v))}</td></tr>' for v in reversed(_twv))
+        + '</table></div>'
+        '<p class="disc">票價不含身障席；包廂票換算成一人多少。名稱連到各次的 KKTIX 活動頁。</p>'
+        + (''.join(f'<p class="lede"><b>第 {v["n"]} 次的售票狀況</b></p><ul class="lede">{_tw_news(v["sales_news"])}</ul>'
+                   for v in reversed(_twv) if v.get('sales_news') and v is not _twc)))
+    if _tw.get('diffs'):
+        _tw_hist += ('<h3>每次有什麼不一樣</h3><div class="tldr"><ul>'
+                     + ''.join(f'<li><b>{html.escape(a)}。</b>{html.escape(b)}</li>' for a, b in _tw['diffs'])
+                     + '</ul></div>')
+    _tw_media = [(v['n'], m) for v in _twv for m in v.get('media', [])]
+    if _tw_media:
+        _tw_hist += ('<p class="disc">媒體報導：' + '；'.join(
+            f'第 {n} 次 <a href="{html.escape(m[1])}" target="_blank" rel="nofollow noopener">'
+            f'{html.escape(m[0])} {m[2]}</a>（{html.escape(m[3])}）' for n, m in _tw_media) + '。</p>')
+
+    # 跟去六本木看比
+    _tw_vs = ''
+    if 'AG' in globals():
+        _ag_norm = next((x for x in AG['plans'] if x['n'].startswith('ノーマル')), None)
+        _ag_girl = next((x for x in AG['plans'] if x['n'].startswith('女子会')), None)
+        lo, hi = _tw_rng(_twl)
+        _tw_vs = (
+            '<h2>台灣場和去六本木看，差在哪</h2><div class="tldr"><ul>'
+            + (f'<li><b>價格。</b>台灣場最近一次一人 NT${lo:,}～{hi:,}。東京店的普通座'
+               f' ¥{_ag_norm["p"]:,}（{html.escape(_ag_norm["d"].replace(" drink", " 杯飲料"))}），'
+               f'約 NT${round(_ag_norm["p"] * JPY):,}'
+               + (f'；限女生的方案 ¥{_ag_girl["p"]:,}，只有平日特定場次' if _ag_girl else '')
+               + '。東京店的價格、加購與取消規定整理在 63 ANGEL 訂位頁。</li>' if _ag_norm else '')
+            + f'<li><b>年齡。</b>台灣場：{html.escape(_tw_age(_twl))}'
+              + ('（第 1 次是限制級，未滿 18 歲不能入場）' if '18 歲' in _twv[0]['age'] and '18 歲' not in _twl['age'] else '')
+              + f'；東京店{html.escape(AG["age"])}。</li>'
+            + '<li><b>招待券。</b>台灣場的票根可以換日本的招待券，下次去東京或沖繩可以免費進一次店，'
+              '等於台灣場先看一次、去日本再看一次。各次的店家與期限見上面的表格。</li>'
+            + '</ul></div>'
+            f'<p class="lede"><a href="{U("/tokyo/63angel/")}">東京 63 ANGEL 訂位攻略</a>　'
+            f'<a href="{U("/tokyo/63angel/talents/")}">63 ANGEL 有哪些女孩</a></p>')
+
+    _tw_where = (
+        f'<h2>{html.escape(_tw["venue"]["name"])} 在哪裡</h2>'
+        f'<p class="lede">{html.escape(_tw["venue"]["addr"])}，{html.escape(_tw["venue"]["near"])}。'
+        f'<a href="{html.escape(_tw["venue"]["map"])}" target="_blank" rel="nofollow noopener">在 Google 地圖打開</a>。</p>')
+
+    _lo, _hi = _tw_rng(_twl)
+    _vc = _twl['voucher']
+    tw_faq = [
+        ('63 ANGEL 什麼時候來台灣？',
+         (f'第 {_twc["n"]} 次台灣場「{_twc["name"]}」{_a63tw_span(_twc)} 在台北西門町 {_tw["venue"]["name"]}，'
+          f'共 {_twc["count"]} 場。' if _twc else
+          f'最近一次是 {_a63tw_span(_twl)} 的「{_twl["name"]}」，下一次官方還沒公布。')
+         + f'到目前來過 {len(_twv)} 次，時間是 {_tw_months}。'),
+        ('63 ANGEL 台灣場票價多少？',
+         f'第 {_twl["n"]} 次台灣場一人 NT${_lo:,}～{_hi:,}，全場對號入座。'
+         + '、'.join(f'{z} NT${n:,}' for z, n, _ in _twl['prices']) + '。'),
+        ('63 ANGEL 台灣場幾歲可以看？',
+         f'第 {_twl["n"]} 次台灣場{_twl["age"]}'
+         + ('第 1 次台灣場是限制級，未滿 18 歲不能入場。' if '18 歲' in _twv[0]['age'] and _twl is not _twv[0] else '')
+         + f'東京的 63 ANGEL 店是{AG["age"] if "AG" in globals() else "未滿 20 歲不得入場"}。'),
+        ('63 ANGEL 台灣場的票怎麼買？',
+         f'在 KKTIX 或全家 FamiPort 買。{_twl["limit"]}'),
+        ('63 ANGEL 台灣場的招待券怎麼用？',
+         f'第 {_twl["n"]} 次台灣場：{_vc["text"]}可以用的店是{"、".join(_vc["shops"])}，'
+         f'用到 {_a63tw_ymd(_vc["until"])}。'),
+        ('63 ANGEL 台灣場在哪裡？',
+         f'都在 {_tw["venue"]["name"]}，{_tw["venue"]["addr"]}，{_tw["venue"]["near"]}。'),
+    ]
+    tw_faq_html = ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>'
+                          + html.escape(a) + '</div></details>' for q, a in tw_faq)
+    tw_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+        for q, a in tw_faq]}, ensure_ascii=False)
+
+    if _twc:
+        tw_title = f'63 ANGEL 台灣場 {_a63tw_span(_twc)}：場次、票價、怎麼買與招待券（第 {_twc["n"]} 次來台）'
+        tw_desc = (f'63 ANGEL（原 Burlesque Tokyo）第 {_twc["n"]} 次台灣場「{_twc["name"]}」'
+                   f'{_a63tw_span(_twc)} 在西門町 {_tw["venue"]["name"]}，共 {_twc["count"]} 場，'
+                   f'一人 NT${_lo:,}～{_hi:,}。整理 KKTIX 與全家怎麼買、退票、年齡、拍照規定與'
+                   f'票根換的日本招待券，另附歷次 {len(_twv)} 次台灣場比較。')
+    else:
+        tw_title = f'63 ANGEL 台灣場整理：歷次 {len(_twv)} 次的場次、票價與招待券'
+        tw_desc = (f'63 ANGEL（原 Burlesque Tokyo）到目前來台 {len(_twv)} 次，都在西門町 '
+                   f'{_tw["venue"]["name"]}。最近一次 {_a63tw_span(_twl)}，一人 NT${_lo:,}～{_hi:,}；'
+                   f'整理歷次場次、票價、年齡規定與票根換的日本招待券，下一次公布就更新。')
+
+    write('tokyo/63angel/taiwan/index.html',
+      head(tw_title, tw_desc, 'tokyo/63angel/taiwan/',
+           '<script type="application/ld+json">' + tw_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('東京', '/tokyo/'),
+                ('63 ANGEL', '/tokyo/63angel/'), ('台灣場', None)])
+      + '<h1>63 ANGEL 台灣場整理：場次、票價、怎麼買</h1>'
+      + f'<p class="lede">東京六本木的 63 ANGEL（原 Burlesque Tokyo）{_twv[0]["start"][:4]} 年起來台灣演出，'
+        f'到目前 {len(_twv)} 次。這頁把每一次的場次、票價、買票方式和票根換的日本招待券整理在一起，'
+        f'有新的一次就更新。</p>'
+      + '<div class="today">'
+        f'<div class="tday">官方資料引 KKTIX 活動頁，查證於 {_tw["checked"]}</div>'
+        f'<div class="tans">{_tw_ans}</div>'
+        f'<div class="tsub">到目前 {len(_twv)} 次都在西門町 {html.escape(_tw["venue"]["name"])}，'
+        f'時間是 {_tw_months}。{_tw_lead_s}</div></div>'
+      + _tw_now + _tw_hist + _tw_vs + _tw_voice + _tw_where
+      + '<h2>常見問題</h2>' + tw_faq_html
+      + f'<p class="disc">官方資料引自各次 <a href="{_tw["organizer_page"]}" target="_blank" rel="nofollow noopener">'
+        f'KKTIX 活動頁</a>，以活動頁最新公告為準。官方消息也可以看 '
+        f'<a href="{_tw["official_x"]}" target="_blank" rel="nofollow noopener">63 ANGEL 官方 X</a>。</p>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/tokyo/63angel/")}"><b>🎭 東京 63 ANGEL 訂位</b>'
+        f'<s>座位方案、加購與取消規定</s></a>'
+      + f'<a class="ct" href="{U("/tokyo/63angel/talents/")}"><b>💃 有哪些女孩</b>'
+        f'<s>在籍表演者與社群</s></a>'
+      + (f'<a class="ct" href="{U("/tokyo/superspark/")}"><b>✨ SUPER SPARK TOKYO</b>'
+         f'<s>同一棟樓的另一家</s></a>' if os.path.exists('superspark.json') else '')
+      + (f'<a class="ct" href="{U("/okinawa/churasun6/")}"><b>🌺 沖繩ちゅらさん6</b>'
+         f'<s>那霸的姊妹店</s></a>' if os.path.exists('churasun6.json') else '')
+      + '</div>'
+      + foot())
+    pages.append(('/tokyo/63angel/taiwan/', 0.6))
+
 # ---------- 那霸 ちゅらさん6（Churasun6） ----------
 # 六本木 63 ANGEL 官網自己連過去的沖繩店。跟六本木那頁同一套做法：只引官網，
 # 官網自己矛盾的地方並列不選邊。這家的矛盾有兩處，取消規定的中間級距
 # 跟六本木錯在同一個地方，另外多一個 VIP 席要不要另付稅服務費。
-# 63 ANGEL 台灣場的票根可以換「日本演出招待券」，東京兩家與沖繩一家各免費一次。
+# 63 ANGEL 台灣場的票根可以換「日本演出招待券」（讀 angel63-tw.json，取招待券還沒過期的最新一次）。
 # 台灣場結束前寫「去台灣場可以換」，結束後到招待券到期前寫「拿到的人可以用」。
-def _ag_tw_voucher(shop, others):
-    if not os.path.exists('angel63.json'):
+# key 是這家店在招待券店名清單裡的寫法，那一次的招待券不含這家就不顯示。
+def _ag_tw_voucher(shop, others, key):
+    vs = [v for v in (A63TW or {}).get('visits', [])
+          if TODAY <= v['voucher']['until'] and any(key in s for s in v['voucher']['shops'])]
+    if not vs:
         return '', None
-    t = json.load(open('angel63.json', encoding='utf-8')).get('taiwan')
-    if not t or TODAY > t.get('voucher_until', t['end']):
-        return '', None
-    vu = datetime.date.fromisoformat(t['voucher_until'])
+    v = vs[-1]
+    vc = v['voucher']
+    vu = datetime.date.fromisoformat(vc['until'])
     sp = ' ' if shop[-1].isascii() else ''   # 英文店名後面接中文要空一格
     vu_s = f'{vu.year}/{vu.month}/{vu.day}'
-    if TODAY <= t['end']:
-        buf = (f'<div class="tbuf"><b>12 月 63 ANGEL 在台北有台灣場</b>：票根可以換「日本演出招待券」，'
-               f'{shop}{sp}免費入場一次（另外兩家是{others}），用到 {vu_s}。'
-               f'<a href="{U("/tokyo/63angel/")}#{_hid("台灣場：63 ANGEL 15 周年公演")}">看台灣場的場次與條件</a>。</div>')
+    one = vc['mode'] == 'one'
+    alt = ('或改用在' + others) if one else f'另外 {len(vc["shops"]) - 1} 家是' + others
+    if TODAY <= v['end']:
+        buf = (f'<div class="tbuf"><b>{_a63tw_md(v["start"])} 起 63 ANGEL 在台北有台灣場</b>：'
+               f'票根可以換「日本演出招待券」，{shop}{sp}免費入場一次'
+               f'（{alt}），用到 {vu_s}。'
+               f'<a href="{U("/tokyo/63angel/taiwan/")}">看台灣場的場次與條件</a>。</div>')
     else:
-        buf = (f'<div class="tbuf"><b>有去 63 ANGEL 台灣場的話</b>：票根換的「日本演出招待券」'
-               f'可以在{shop}{sp}免費入場一次，用到 {vu_s}。</div>')
+        buf = (f'<div class="tbuf"><b>有去 63 ANGEL 台灣場的話</b>：第 {v["n"]} 次台灣場票根換的'
+               f'「日本演出招待券」可以在{shop}{sp}免費入場一次，用到 {vu_s}。'
+               f'<a href="{U("/tokyo/63angel/taiwan/")}">看招待券條件</a>。</div>')
     faq = (f'63 ANGEL 台灣場的招待券可以用在{shop}{sp}嗎？',
-           f'可以。63 ANGEL 15 周年台灣公演的票根在會場可以換一張「日本演出招待券」，'
-           f'{shop}、{others}三家各免費入場一次，用到 {vu_s}，也可以拿去折抵高價座位'
-           f'（折抵金額是該場次自由席的價格）。招待券限本人使用、不能轉讓。'
-           f'活動頁沒寫含不含飲料、坐哪一種座位，也沒寫要不要先預約，去之前先問店家。')
+           f'可以。63 ANGEL 第 {v["n"]} 次台灣公演「{v["name"]}」的票根在會場可以換一張「日本演出招待券」，'
+           + (f'{shop}和{others}任選一家免費入場一次' if one else
+              f'{shop}、{others} {len(vc["shops"])} 家各免費入場一次')
+           + f'，用到 {vu_s}。' + vc['text'].split('。', 1)[1])
     return buf, faq
 
 if os.path.exists('churasun6.json'):
@@ -17288,7 +17554,7 @@ if os.path.exists('churasun6.json'):
         ('遲到會怎樣？',
          f'官網預約頁寫：{CS["late"]["zh"]}'),
     ]
-    _cs_tw, _cs_twq = _ag_tw_voucher('沖繩的ちゅらさん6', '東京的 63 ANGEL、SUPER SPARK TOKYO')
+    _cs_tw, _cs_twq = _ag_tw_voucher('沖繩的ちゅらさん6', '東京的 63 ANGEL、SUPER SPARK TOKYO', 'CHURASUN6')
     if _cs_twq:
         _cs_faq.append(_cs_twq)
     _cs_ld = json.dumps({
@@ -18741,7 +19007,7 @@ if os.path.exists('superspark.json'):
         ('SUPER SPARK TOKYO 可以取消嗎？',
          f'官網寫{SS["cancel"]["rule"]}。只寫了這一級，沒有寫更早取消要不要付錢。'),
     ]
-    _ssp_tw, _ssp_twq = _ag_tw_voucher('六本木的 SUPER SPARK TOKYO', '同一棟樓的 63 ANGEL、沖繩的ちゅらさん6')
+    _ssp_tw, _ssp_twq = _ag_tw_voucher('六本木的 SUPER SPARK TOKYO', '同一棟樓的 63 ANGEL、沖繩的ちゅらさん6', 'SUPER SPARK')
     if _ssp_twq:
         _ss_faq.append(_ssp_twq)
     _ss_ld = json.dumps({
@@ -43218,6 +43484,8 @@ SEARCH_SYN = [
     ['薄野', 'すすきの', 'ススキノ', 'susukino'],
     ['六本木', 'roppongi'],
     ['63angel', '63 angel', 'rokusan angel', 'ロクサンエンジェル', '63天使', 'burlesque tokyo', 'burlesque東京', 'バーレスク東京'],
+    ['台灣場', '台灣公演', '台北場', '來台', '來台灣', '台灣演出', '台湾公演', '台北公演'],
+    ['WESTAR', 'TAIPEI WESTAR', '西門WESTAR', '新世界大樓', '西門町新世界大樓'],
     ['burlesque osaka', 'burlesque大阪', 'バーレスク大阪', 'バーレスクosaka'],
     ['東洋ショー劇場', '東洋ショー', '東洋秀劇場', '東洋劇場', '天滿東洋', '天満東洋', '天満東洋ショー劇場', 'toyo show', 'toyoshow', 'toyo show theater', 'toyo show theatre', '大阪脫衣舞', '大阪 脫衣舞', '大阪脱衣舞', '大阪 ストリップ', '大阪ストリップ'],
     ['ロック座', '浅草ロック座', '淺草ロック座', 'rockza', 'rock za', 'rock-za', 'rockza浅草', '淺草搖滾座', '浅草搖滾座', '搖滾座', '浅草rockza', '淺草rockza'],
