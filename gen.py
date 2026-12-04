@@ -43297,6 +43297,17 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['寶台樹', '宝台樹', '寶台樹滑雪場', 'ほうだいぎ', 'ホワイトバレー宝台樹', 'Hodaigi', '群馬みなかみほうだいぎ', '水上寶台樹', '寶台樹雪場'],  # ski:hodaigi
+    ['Norn 水上', 'Norn水上', 'ノルン水上', 'ノルンみなかみ', 'Norn Minakami', '諾倫水上', '水上 Norn', 'ノルン'],  # ski:norn-minakami
+    ['谷川岳天神平', '天神平', '谷川岳', '谷川岳滑雪場', 'Mt.T', 'Mt.T by 星野リゾート', '星野谷川岳', '谷川岳ヨッホ', '谷川岳 Joch', 'Tanigawadake', 'Tenjindaira', '谷川岳天神平スキー場', '天神平スキー場', '谷川岳ロープウェイ'],  # ski:tenjindaira
+    ['Hunter Mountain', 'Hunter Mountain 鹽原', 'Hunter Mountain Shiobara', 'ハンターマウンテン', 'ハンターマウンテン塩原', 'ハンタマ', '鹽原滑雪場', '獵人山滑雪場'],  # ski:hunter-mountain
+    ['佐幌', '佐幌滑雪場', '佐幌度假村', '十勝佐幌', 'Sahoro', 'SAHORO', 'Sahoro Resort', 'サホロ', 'サホロリゾート', 'サホロリゾートスキー場', '十勝サホロリゾート', 'Club Med Sahoro', 'Club Med 佐幌', '北海道佐幌'],  # ski:sahoro
+    ['函館七飯', '七飯滑雪場', '函館七飯滑雪場', '函館七飯雪場', '大沼滑雪場', '函館七飯スノーパーク', '七飯スノーパーク', 'Hakodate Nanae', 'Hakodate Nanae Snowpark', 'Nanae Snow Park'],  # ski:hakodate-nanae
+    ['小樽天狗山', '天狗山', '天狗山滑雪場', '小樽天狗山滑雪場', '天狗山雪場', '小樽天狗山スキー場', '天狗山スキー場', 'おたる天狗山', 'Tenguyama', 'Otaru Tenguyama', 'Mt. Tengu', 'Tenguyama Ski'],  # ski:otaru-tenguyama
+    ["Fu's", 'Fus', "Fu's 滑雪場", "Fu's 雪場", "Fu's Snow Area", 'Fus Snow Area', 'フッズ', 'フッズスノーエリア', "Fu'sスノーエリア", '藤野滑雪場', '藤野雪場', '札幌藤野', '藤野野外運動交流設施', '札幌市藤野野外スポーツ交流施設', '藤野スキー場'],  # ski:fus
+    ['ONZE', 'Onze', 'ONZE 滑雪場', 'ONZE 雪場', '小樽 ONZE', 'Snow Cruise ONZE', 'Snow Cruise Onze', 'SnowCruise ONZE', 'オーンズ', 'スノークルーズオーンズ', 'オーンズスキー場', '小樽オーンズ', '春香 ONZE'],  # ski:snow-cruise-onze
+    ['Moiwa', 'Niseko Moiwa', 'NISEKO MOIWA', 'ニセコモイワ', 'ニセコモイワスキーリゾート', 'モイワスキー場', '二世谷Moiwa', '二世谷 Moiwa', 'Moiwa滑雪場'],  # ski:niseko-moiwa
+    ['鰺澤', '鯵澤', '鰺之澤', '鰺ヶ沢', '鯵ヶ沢', '鰺澤滑雪場', '青森 Spring', '青森Spring', '青森春天滑雪場', '青森スプリング', '青森スプリング・スキーリゾート', 'Aomori Spring', 'Aomori Spring Ski Resort', 'Ajigasawa', '鰺ヶ沢スキー場'],  # ski:ajigasawa
     ['奧伊吹', '奥伊吹', '奧伊吹滑雪場', '奥伊吹スキー場', 'グランスノー奥伊吹', 'Gran Snow Okuibuki', 'Okuibuki', 'Grand Snow Okuibuki', '奧伊吹雪場'],  # ski:okuibuki
     ['ハチ高原', 'ハチ北', 'ハチ・ハチ北', '八高原', '八北', '鉢伏高原', 'Hachi Kogen', 'Hachikita', 'Hachi Hachikita', 'ハチ高原スキー場', 'ハチ北高原スキー場', 'Hachi高原', 'Hachi北'],  # ski:hachi
     ['神鍋', '神鍋高原', '神鍋高原滑雪場', '神鍋滑雪', 'アップかんなべ', 'Up Kannabe', 'UP KANNABE', 'Kannabe', 'かんなべ', 'アップかんなべスキー場', '神鍋高原アップかんなべ'],  # ski:kannabe
