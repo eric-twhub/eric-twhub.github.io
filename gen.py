@@ -43297,6 +43297,8 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['恐羅漢', '恐羅漢滑雪場', '恐羅漢雪場', '恐羅漢スノーパーク', '恐羅漢スキー場', 'おそらかん', 'Osorakan', 'Osorakan Snow Park', '廣島滑雪場', '広島 恐羅漢'],  # ski:osorakan
+    ['中山峠', '中山峠滑雪場', '中山峠雪場', '中山峠スキー場', 'なかやまとうげ', 'Nakayama Pass', 'Nakayama Toge', 'Nakayamatoge', '札幌中山峠', '喜茂別 中山峠'],  # ski:nakayamatoge
     ['寶台樹', '宝台樹', '寶台樹滑雪場', 'ほうだいぎ', 'ホワイトバレー宝台樹', 'Hodaigi', '群馬みなかみほうだいぎ', '水上寶台樹', '寶台樹雪場'],  # ski:hodaigi
     ['Norn 水上', 'Norn水上', 'ノルン水上', 'ノルンみなかみ', 'Norn Minakami', '諾倫水上', '水上 Norn', 'ノルン'],  # ski:norn-minakami
     ['谷川岳天神平', '天神平', '谷川岳', '谷川岳滑雪場', 'Mt.T', 'Mt.T by 星野リゾート', '星野谷川岳', '谷川岳ヨッホ', '谷川岳 Joch', 'Tanigawadake', 'Tenjindaira', '谷川岳天神平スキー場', '天神平スキー場', '谷川岳ロープウェイ'],  # ski:tenjindaira

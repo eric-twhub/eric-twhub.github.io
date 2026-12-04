@@ -70,6 +70,7 @@
   "fus",
   "snow-cruise-onze",
   "niseko-moiwa",
+  "nakayamatoge",
   "zao-onsen",
   "appi",
   "shizukuishi",
@@ -147,6 +148,7 @@
   "hachi",
   "kannabe",
   "daisen",
+  "osorakan",
   "kuju"
  ],
  "resorts": {
@@ -6041,6 +6043,216 @@
        "name": "洞爺湖汽船船票",
        "area": "洞爺湖觀光遊船",
        "note": "4.6 分・375 則"
+      }
+     ]
+    }
+   }
+  },
+  "nakayamatoge": {
+   "jp": "中山峠スキー場",
+   "zh": "中山峠",
+   "region": "北海道",
+   "official_url": "https://nakayama-ski.com/",
+   "ticket_url": "https://nakayama-ski.com/price-2",
+   "desc": "中山峠滑雪場 2026-27 只開春季滑雪（2027/4/1～5/9）：成人一日券 ¥5,200、4 小時券 ¥4,400，官網沒有網路價；札幌出發的道南巴士 12/1～3/31 不停中山峠，逐項附官網出處。",
+   "lede": "中山峠滑雪場在札幌往洞爺湖的國道 230 號旁，標高 830 公尺的山口上，官網寫從札幌開車約 60 分鐘。2026-27 雪季冬天不營業，只在 2027 年 4 月初到 5 月初開春季滑雪，一條雙人吊椅、兩條滑道，適合 4 月來北海道還想滑一下的人。票價只有窗口價，官網沒有網路或早鳥折扣。",
+   "answer": "官網只有窗口價：一日券 ¥5,200；只滑半天買 4 小時券 ¥4,400，10 人以上團體一日券 ¥4,600。",
+   "season": {
+    "text": "只開春季滑雪：2027/4/1（四）～5/9（日），9:00～16:00；雪上遊樂區 4/3～5/9，10:00～15:30。冬季（12～3 月）不營業。",
+    "src": "https://nakayama-ski.com/"
+   },
+   "tax": "纜車票價頁沒寫含不含稅；租借頁寫含稅。",
+   "day_adult": [
+    {
+     "period": "春季（2027/4/1～5/9）",
+     "window": 5200,
+     "online": null,
+     "src": "https://nakayama-ski.com/price-2"
+    }
+   ],
+   "day_note": "官網票價頁只有一種一日券，不分平日假日；官網沒有網路購票。",
+   "other_tickets": [
+    {
+     "name": "4 小時券",
+     "price": "¥4,400",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "name": "11 次券",
+     "price": "¥4,900",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "name": "單次券",
+     "price": "¥600",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "name": "團體一日券（10 人以上）",
+     "price": "¥4,600",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "name": "春季季票（只在春季滑雪期間有效，不分年齡）",
+     "price": "¥28,000（要下載申請書填好、附 2 張照片到現場辦）",
+     "src": "https://nakayama-ski.com/price-2"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "只滑半天買 4 小時券",
+     "detail": "4 小時券 ¥4,400，比一日券少 ¥800。",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "way": "10 人以上團體價",
+     "detail": "一日券每人 ¥4,600，比一般價便宜 ¥600；小孩與長者團體價 ¥4,100。",
+     "src": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "way": "春季季票",
+     "detail": "¥28,000，以一日券 ¥5,200 計算，滑到第 6 天才比較划算，適合住札幌、整個 4 月常去的人。",
+     "src": "https://nakayama-ski.com/price-2"
+    }
+   ],
+   "deposit": {
+    "text": "官網票價頁沒寫票卡保證金。",
+    "src": "https://nakayama-ski.com/price-2"
+   },
+   "kids_senior": {
+    "text": "小人與 60 歲以上長者一日券 ¥4,600、4 小時券 ¥3,900；學齡前兒童免費。長者與身障者要帶證明，身障者一日券 ¥3,400。官網沒寫「小人」的年齡範圍。",
+    "src": "https://nakayama-ski.com/price-2"
+   },
+   "passes": {
+    "text": "官網沒提 Ikon、Epic、Mountain Collective。",
+    "src": [
+     "https://nakayama-ski.com/price-2",
+     "https://nakayama-ski.com/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "官網網路購票",
+     "status": "查不到",
+     "price": "",
+     "cond": "官網只列窗口票價，沒有網路購票連結。",
+     "url": "https://nakayama-ski.com/price-2"
+    },
+    {
+     "channel": "SURF&SNOW",
+     "status": "查不到",
+     "price": "",
+     "cond": "SURF&SNOW 的北海道雪場清單裡沒有中山峠。",
+     "url": "https://surfsnow.jp/search/list/spl_area01.php?kencd=10"
+    },
+    {
+     "channel": "asoview!、jalan 遊玩體驗、Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "沒有查。",
+     "url": ""
+    }
+   ],
+   "access": [
+    {
+     "from": "札幌",
+     "how": "開車走國道 230 號，雪場就在國道旁",
+     "time": "約 60 分（小樽約 1 小時 15 分、新千歲機場約 1 小時 30 分、留壽都約 30 分）",
+     "price": "",
+     "reserve": "免費停車場 250 台",
+     "src": "https://nakayama-ski.com/access"
+    },
+    {
+     "from": "札幌站前",
+     "how": "道南巴士札幌洞爺湖線（經中山峠），中山峠下車再走約 15 分。11/30 以前的時刻：札幌站前 7:40、11:30、14:10、16:10 發；回程中山峠 8:25、11:14、14:14、18:34 發",
+     "time": "約 1 小時 23 分",
+     "price": "¥1,700",
+     "reserve": "要預約，到當天首站發車前 2 小時；2026/12/1～2027/3/31 中山峠站暫停上下車，4 月起的時刻官網還沒公布",
+     "src": [
+      "https://www.donanbus.co.jp/topics/r8-12-1%ef%bd%9e%e3%80%80%e6%9c%ad%e5%b9%8c%e6%b4%9e%e7%88%ba%e6%b9%96%e7%b7%9a%e3%80%8c%e4%b8%ad%e5%b1%b1%e5%b3%a0%e3%80%8d%e3%83%90%e3%82%b9%e5%81%9c%e3%81%ae%e5%8f%96%e3%82%8a%e6%89%b1%e3%81%84/",
+      "https://www.donanbus.co.jp/cms/wp-content/uploads/2025/02/%E4%B8%89%E8%A7%92%E8%A1%A8-%E6%9C%AD%E5%B9%8C%E6%B4%9E%E7%88%BA%E6%B9%96%E7%B7%9A%E4%B8%AD%E5%B1%B1%E5%B3%A0%E7%B5%8C%E7%94%B1.pdf",
+      "https://nakayama-ski.com/access"
+     ]
+    },
+    {
+     "from": "定山溪",
+     "how": "同一條道南巴士，定山溪站上車。11/30 以前的時刻：定山溪 8:30、12:20、15:00、17:10 發；回程中山峠 8:25、11:14、14:14、18:34 發",
+     "time": "約 33 分（回程約 18～28 分）",
+     "price": "¥810",
+     "reserve": "要預約；12/1～3/31 中山峠站暫停上下車",
+     "src": [
+      "https://www.donanbus.co.jp/topics/r8-12-1%ef%bd%9e%e3%80%80%e6%9c%ad%e5%b9%8c%e6%b4%9e%e7%88%ba%e6%b9%96%e7%b7%9a%e3%80%8c%e4%b8%ad%e5%b1%b1%e5%b3%a0%e3%80%8d%e3%83%90%e3%82%b9%e5%81%9c%e3%81%ae%e5%8f%96%e3%82%8a%e6%89%b1%e3%81%84/",
+      "https://www.donanbus.co.jp/cms/wp-content/uploads/2025/02/%E4%B8%89%E8%A7%92%E8%A1%A8-%E6%9C%AD%E5%B9%8C%E6%B4%9E%E7%88%BA%E6%B9%96%E7%B7%9A%E4%B8%AD%E5%B1%B1%E5%B3%A0%E7%B5%8C%E7%94%B1.pdf"
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text": "2026-27 雪季只開 2027/4/1～5/9 的春季滑雪，12～3 月來北海道的人要改排其他雪場。",
+     "src": "https://nakayama-ski.com/"
+    },
+    {
+     "text": "道南巴士的中山峠站 2026/12/1～2027/3/31 暫停上下車；4 月雪場開了以後的班次，出發前要再看道南巴士公告。",
+     "src": "https://www.donanbus.co.jp/topics/r8-12-1%ef%bd%9e%e3%80%80%e6%9c%ad%e5%b9%8c%e6%b4%9e%e7%88%ba%e6%b9%96%e7%b7%9a%e3%80%8c%e4%b8%ad%e5%b1%b1%e5%b3%a0%e3%80%8d%e3%83%90%e3%82%b9%e5%81%9c%e3%81%ae%e5%8f%96%e3%82%8a%e6%89%b1%e3%81%84/"
+    },
+    {
+     "text": "道南巴士是預約制，電話受理 9:00～17:00，網站 24 小時都能訂；下車後到雪場還要走約 15 分。",
+     "src": [
+      "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/11/R8.12.1_nakayama.png",
+      "https://nakayama-ski.com/access"
+     ]
+    },
+    {
+     "text": "雪具租借要前一天預約，一日滑雪三件組 ¥6,000、全套（含手套、帽子、雪鏡）¥14,000，租借時間 9:30～15:30。",
+     "src": "https://nakayama-ski.com/rental-2"
+    }
+   ],
+   "unverified": [
+    "官網沒有冬季不營業的說明，只寫 2026-27 營業期間是春季滑雪",
+    "道南巴士 2027/4 以後中山峠站的班次與時刻還沒公布，上面時刻是 11/30 以前的版本",
+    "道南巴士票價表 PDF 是 2025/2 上傳的檔案（運賃頁寫 2026/10/1 現在），¥1,700、¥810 從表上讀出",
+    "纜車票價頁沒寫含不含稅、票卡保證金與「小人」年齡範圍",
+    "asoview!、jalan 遊玩體驗、Lawson Ticket 沒有查"
+   ],
+   "ov": {
+    "price": "¥5,200（窗口，只開春季）",
+    "how": "只有窗口價；半天買 4 小時券 ¥4,400",
+    "plat": "查不到纜車票"
+   },
+   "faq": [
+    [
+     "中山峠滑雪場冬天有開嗎？",
+     "2026-27 雪季冬天不營業，官網只公布春季滑雪：2027/4/1～5/9，9:00～16:00。"
+    ],
+    [
+     "中山峠滑雪場纜車票多少錢？",
+     "成人一日券 5,200 日圓、4 小時券 4,400 日圓；小人與 60 歲以上一日券 4,600 日圓，學齡前免費。10 人以上團體一日券 4,600 日圓。官網沒有網路購票。"
+    ],
+    [
+     "從札幌或定山溪怎麼去中山峠滑雪場？",
+     "開車走國道 230 號，從札幌約 60 分鐘。大眾運輸可搭道南巴士札幌洞爺湖線在中山峠下車再走約 15 分，札幌站前出發約 1 小時 23 分、1,700 日圓，定山溪出發 810 日圓，要預約。但中山峠站 2026/12/1～2027/3/31 暫停上下車，4 月的班次要再看道南巴士公告。"
+    ]
+   ],
+   "slug": "nakayamatoge",
+   "checked": "2026-12-04",
+   "ads": {
+    "foot": {
+     "title": "札幌附近還能玩什麼",
+     "sub": "不滑雪的那天，雪地摩托車或藻岩山夜景。",
+     "items": [
+      {
+       "provider": "klook",
+       "id": 8173,
+       "name": "札幌雪地摩托車樂園體驗（含接送）",
+       "area": "札幌",
+       "note": "4.8 分・533 則"
+      },
+      {
+       "provider": "kkday",
+       "id": 145835,
+       "name": "札幌藻岩山空中纜車＆迷你登山纜車套票",
+       "area": "藻岩山",
+       "note": "4.3 分・232 則"
       }
      ]
     }
@@ -29866,6 +30078,318 @@
      },
      "answer": "WINTER PLUS 的 12 月限定 5 張組已在 12/31 停賣；現在一日券只有窗口價 ¥6,300（另付 IC 保證金），官網沒有網路折扣價。",
      "desc": "大山（大山 Mountain Resort，舊 Daisen White Resort）2026-27 雪季纜車票：一日券窗口 ¥6,300，WINTER PLUS 5 張組已停賣；附大阪出發高速巴士與官網出處。"
+    }
+   ]
+  },
+  "osorakan": {
+   "jp": "恐羅漢スノーパーク",
+   "zh": "恐羅漢",
+   "region": "關西・中國",
+   "official_url": "https://osorakan.co.jp/winter/",
+   "ticket_url": "https://osorakan.co.jp/winter/lift-ticket/",
+   "desc": "恐羅漢 2026-27 雪季纜車票：窗口一日券平日 ¥5,500、假日 ¥6,200；12/31 前在 SURF&SNOW 買早割平日 ¥4,000，每週四女性日 ¥2,000；廣島市區搭巴士轉免費接駁車，逐項附官網出處。",
+   "lede": "恐羅漢在廣島縣最高峰恐羅漢山（1,346 公尺），是全靠天然雪的雪場，開幕日要看下雪。沒有直達的大眾運輸，從廣島巴士中心搭廣電巴士到戶河內交流道，再轉雪場的免費接駁車（要預約）。票價本身不貴，而且開幕期、春季、週四女性日、兒童日都有固定優惠，挑日子去差很多。",
+   "answer": "週四女性日一日券 ¥2,000 最便宜；開幕到 12/18、3/15 起窗口 9 小時券 ¥3,900；其他日子在 12/31 前到 SURF&SNOW 買早割 9 小時券，平日 ¥4,000、全日 ¥4,900，比窗口便宜 ¥1,300～1,500。",
+   "season": {
+    "text": "官網寫 12 月中旬依積雪開幕；官網連到的樂天票券頁寫營業期間 2026/12/19～2027/3/14（預定）。11/22～23 先試營運，11/24 起因積雪不足暫停，等下大雪再開。",
+    "src": [
+     "https://osorakan.co.jp/winter/season-ticket/",
+     "https://leisure.tstar.jp/event/rlosrkn/",
+     "https://osorakan.co.jp/winter/2026/11/23/%e4%b8%80%e6%99%82%e3%82%af%e3%83%ad%e3%83%bc%e3%82%ba%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+    ]
+   },
+   "tax": "官網票價頁的優惠套組區塊、活動頁與季票頁都寫含稅；一般票價表本身沒另外標。SURF&SNOW 商品頁寫含稅。",
+   "day_adult": [
+    {
+     "period": "平日",
+     "window": 5500,
+     "online": null,
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "period": "週六、日、國定假日（12/31～1/3 算假日）",
+     "window": 6200,
+     "online": null,
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    }
+   ],
+   "day_note": "一日券不分旺季淡季，只分平日與假日。官網的網路購票只賣 7 小時券與 3 小時券（見下方），沒有網路版一日券。另外要付 IC 票卡保證金 ¥500，還卡時退。",
+   "other_tickets": [
+    {
+     "name": "7 小時券（只在網路賣）",
+     "price": "平日 ¥5,300；假日 ¥6,000",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "5 小時券",
+     "price": "平日 ¥4,900；假日 ¥5,600",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "3 小時券（只在網路賣）",
+     "price": "平日 ¥4,400；假日 ¥5,100",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "2 日券",
+     "price": "¥10,500（只有成人價）",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "單次券",
+     "price": "¥600",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "不記名 7 日券（可多人輪流用，限量 100 張，賣到 2026/12 底）",
+     "price": "¥32,000",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "name": "成人全日季票（恐羅漢、MEGAHIRA、大佐三場共通，12/1 起一般價）",
+     "price": "¥80,000",
+     "src": "https://osorakan.co.jp/winter/season-ticket/"
+    }
+   ],
+   "cheap_ways": [
+    {
+     "way": "週四女性日",
+     "detail": "每週四女性一日券 ¥2,000（原價平日 ¥5,500），在恐羅漢小屋、廣島燒店、休息站吃 600 日圓以上再送霜淇淋。12/31、2/11 除外。",
+     "src": [
+      "https://osorakan.co.jp/winter/lift-ticket/",
+      "https://osorakan.co.jp/winter/events/"
+     ]
+    },
+    {
+     "way": "開幕優惠、春季優惠",
+     "detail": "開幕到 12/18（五）、3/15（一）到季末，9 小時券成人 ¥3,900、兒童 ¥1,000，直接在現場買。",
+     "src": [
+      "https://osorakan.co.jp/winter/lift-ticket/",
+      "https://osorakan.co.jp/winter/events/"
+     ]
+    },
+    {
+     "way": "SURF&SNOW 早割",
+     "detail": "電子票 9 小時券：全日 ¥4,900（原價 ¥6,200）、平日 ¥4,000（原價 ¥5,500，週末與 12/31～1/3 不能用），賣到 2026/12/31 或賣完，整季有效。要註冊 SURF&SNOW 會員，到窗口認證換票，另付保證金 ¥500。",
+     "src": [
+      "https://surfsnow.jp/guide/htm/r0922tk.htm",
+      "https://ec.surfsnow.jp/shopdetail/000000003151/",
+      "https://ec.surfsnow.jp/shopdetail/000000003152/"
+     ]
+    },
+    {
+     "way": "22 歲以下的青年套組",
+     "detail": "一日券平日 ¥3,900、假日 ¥5,300；加租雪具一套平日 ¥5,500、假日 ¥6,400。要出示有生日的證件（學生證、駕照），在恐羅漢小屋或休息站辦。23 歲以上的一般套組，一日券加雪具平日 ¥8,000、假日 ¥9,600。",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    },
+    {
+     "way": "雪場會員卡",
+     "detail": "會員卡工本費 ¥300，出示可折纜車票 ¥500（一天一次，單次券除外），消費每 100 日圓累積 1 點。只來一天折完實省 ¥200。",
+     "src": [
+      "https://osorakan.co.jp/winter/members-card/",
+      "https://osorakan.co.jp/winter/lift-ticket/"
+     ]
+    },
+    {
+     "way": "帶其他雪場用過的纜車票",
+     "detail": "出示其他雪場用過的票折 ¥300，不能和其他優惠併用。",
+     "src": "https://osorakan.co.jp/winter/events/"
+    }
+   ],
+   "deposit": {
+    "text": "IC 票卡保證金 ¥500，回程還卡退還；單次券也要付。SURF&SNOW、樂天票券買的票也要在現場另付 ¥500。",
+    "src": [
+     "https://osorakan.co.jp/winter/lift-ticket/",
+     "https://ec.surfsnow.jp/shopdetail/000000003151/"
+    ]
+   },
+   "kids_senior": {
+    "text": "兒童票對象是 4 歲到高中生，一日券平日假日都是 ¥2,000；3 歲以下免費但要大人陪同搭吊椅。1、2 月第 1、第 3 個週六是兒童日，高中生以下一日券 ¥1,000。60 歲以上長者一日券平日 ¥4,500、假日 ¥5,200。",
+    "src": [
+     "https://osorakan.co.jp/winter/lift-ticket/",
+     "https://osorakan.co.jp/winter/events/"
+    ]
+   },
+   "passes": {
+    "text": "官網沒提 Ikon、Epic、Mountain Collective。季票是和 MEGAHIRA、芸北高原大佐兩座雪場共通的三場季票。",
+    "src": [
+     "https://osorakan.co.jp/winter/lift-ticket/",
+     "https://osorakan.co.jp/winter/season-ticket/"
+    ]
+   },
+   "jp_channels": [
+    {
+     "channel": "SURF&SNOW",
+     "status": "有賣",
+     "price": "早割 9 小時券全日 ¥4,900、平日 ¥4,000；附餐券套組全日 ¥5,400、平日 ¥4,700",
+     "cond": "賣到 2026/12/31，比窗口便宜 ¥1,300～1,500。附餐券全日套組另有郵寄實體票的版本，不寄海外；電子票版本不用寄送，現場另付保證金 ¥500。",
+     "url": "https://surfsnow.jp/guide/htm/r0922tk.htm"
+    },
+    {
+     "channel": "樂天票券（官網有連結）",
+     "status": "有賣",
+     "price": "附餐券 9 小時券全日 ¥5,400（原價 ¥7,200）、平日 ¥4,700（原價 ¥6,500）",
+     "cond": "賣到 2026/12/31；餐券可換 1,000 日圓以內一道餐點；現場另付保證金 ¥500。和 SURF&SNOW 的附餐券套組同價。",
+     "url": "https://leisure.tstar.jp/event/rlosrkn/"
+    },
+    {
+     "channel": "官網網路購票（Webket）",
+     "status": "查不到",
+     "price": "",
+     "cond": "官網票價表寫 7 小時券、3 小時券只在網路賣，但官網連過去的購票頁 12/4 顯示沒有販售中的商品，頁面說明還停在上季春季活動。",
+     "url": "https://webket.jp/pc/ticket/index?fc=00428&ac=8002"
+    },
+    {
+     "channel": "jalan 遊玩體驗",
+     "status": "查不到",
+     "price": "",
+     "cond": "恐羅漢的方案頁顯示沒有可預約的方案。",
+     "url": "https://www.jalan.net/kankou/spt_34363ca3470057870/activity_plan/"
+    },
+    {
+     "channel": "asoview!、Lawson Ticket",
+     "status": "查不到",
+     "price": "",
+     "cond": "asoview! 以「恐羅漢」搜尋沒有找到商品；Lawson Ticket 沒有查。",
+     "url": ""
+    }
+   ],
+   "access": [
+    {
+     "from": "廣島巴士中心",
+     "how": "廣電巴士三段峽線高速便，8:18 發，到戶河內交流道巴士中心（公路休息站來夢戶河內）",
+     "time": "平日 9:23、週末 9:21 到，約 1 小時",
+     "price": "¥1,610（高速道路經由）",
+     "reserve": "官網沒寫要預約",
+     "src": [
+      "https://www.hiroden.co.jp/bus/route/timetable/n_no74_75.pdf",
+      "https://www.hiroden.co.jp/bus/route/fare/n_no74_75.pdf",
+      "https://osorakan.co.jp/winter/bus/"
+     ]
+    },
+    {
+     "from": "戶河內交流道巴士中心",
+     "how": "雪場免費接駁車，9:40 發、10:30 到恐羅漢小屋；回程 16:00 發、16:50 到",
+     "time": "約 50 分",
+     "price": "免費",
+     "reserve": "要預約，前一天 16:00 前打電話或用官網表單（12/1 起受理）；雪季每天開，天候不佳可能停駛",
+     "src": "https://osorakan.co.jp/winter/bus/"
+    },
+    {
+     "from": "戶河內交流道巴士中心（回廣島）",
+     "how": "廣電巴士三段峽線一般道路便，18:23 發",
+     "time": "平日 20:20、週末 20:17 到廣島巴士中心",
+     "price": "¥1,380",
+     "reserve": "官網沒寫要預約",
+     "src": [
+      "https://www.hiroden.co.jp/bus/route/timetable/n_no74_75.pdf",
+      "https://www.hiroden.co.jp/bus/route/fare/n_no74_75.pdf",
+      "https://osorakan.co.jp/winter/2025/11/29/%e3%83%91%e3%83%b3%e3%83%95%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%b9%e6%99%82%e5%88%bb%e8%a1%a8%e4%bf%ae%e6%ad%a3%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%e3%81%8a%e8%a9%ab%e3%81%b3/"
+     ]
+    },
+    {
+     "from": "廣島機場",
+     "how": "機場利木津巴士到廣島巴士中心，再接上面的路線",
+     "time": "到廣島巴士中心約 55 分",
+     "price": "單程 ¥1,500",
+     "reserve": "不用",
+     "src": "https://www.hiroden.co.jp/bus/airport/hiroshima.html"
+    },
+    {
+     "from": "廣島（滑雪巴士團）",
+     "how": "廣交觀光的廣島出發當日來回滑雪巴士，2026-27 雪季預定 12/19 開跑",
+     "time": "官網還沒公布",
+     "price": "官網還沒公布",
+     "reserve": "要預約，12 月中旬開放",
+     "src": [
+      "https://www.hiroko-group.co.jp/kanko/ski-bus/ski-bus.htm",
+      "https://osorakan.co.jp/winter/bus/"
+     ]
+    },
+    {
+     "from": "開車",
+     "how": "中國自動車道戶河內交流道下，經國道 191 號與大規模林道約 33 公里（廣島交流道到戶河內交流道 42 公里）",
+     "time": "官網沒寫",
+     "price": "",
+     "reserve": "一般輪胎不能上山，兩輪驅動的雪胎車要帶雪鏈；導航直接設雪場會帶到舊路，官網建議用它提供的地圖路線",
+     "src": "https://osorakan.co.jp/winter/access/"
+    }
+   ],
+   "tips": [
+    {
+     "text": "搭大眾運輸一天只接得上一班：廣島巴士中心 8:18 的高速巴士接戶河內 9:40 的免費接駁車。接駁車要在前一天 16:00 前預約，沒訂到就上不了山。",
+     "src": [
+      "https://osorakan.co.jp/winter/bus/",
+      "https://www.hiroden.co.jp/bus/route/timetable/n_no74_75.pdf"
+     ]
+    },
+    {
+     "text": "回程接駁車 16:50 到戶河內，往廣島的巴士 18:23 才開，中間有一個半小時可以在公路休息站吃飯買東西。",
+     "src": [
+      "https://osorakan.co.jp/winter/bus/",
+      "https://osorakan.co.jp/winter/2025/11/29/%e3%83%91%e3%83%b3%e3%83%95%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%b9%e6%99%82%e5%88%bb%e8%a1%a8%e4%bf%ae%e6%ad%a3%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%e3%81%8a%e8%a9%ab%e3%81%b3/"
+     ]
+    },
+    {
+     "text": "天然雪雪場，開幕日看雪況：今年 11/22 試營運兩天後就因雪少暫停。12 月中下旬出發前先看官網公告。",
+     "src": [
+      "https://osorakan.co.jp/winter/2026/11/21/2026-27%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3%e3%83%97%e3%83%ac%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "https://osorakan.co.jp/winter/2026/11/23/%e4%b8%80%e6%99%82%e3%82%af%e3%83%ad%e3%83%bc%e3%82%ba%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+     ]
+    },
+    {
+     "text": "SURF&SNOW 早割是 12/31 截止、整季都能用；如果去的日子剛好是開幕期或 3/15 以後，現場 ¥3,900 反而比早割便宜。",
+     "src": [
+      "https://ec.surfsnow.jp/shopdetail/000000003152/",
+      "https://osorakan.co.jp/winter/lift-ticket/"
+     ]
+    },
+    {
+     "text": "要租雪具的話，先看青年套組或一般套組（一日券＋雪具），比分開買便宜；一家人可看每天限 20 組的家庭套組 ¥10,000。",
+     "src": "https://osorakan.co.jp/winter/lift-ticket/"
+    }
+   ],
+   "unverified": [
+    "營業期間：樂天票券頁寫到 2027/3/14（預定），官網春季優惠卻寫 3/15 起到季末，結束日要以官網公告為準",
+    "官網網路購票（7 小時券、3 小時券）12/4 還沒有上架，網路價買不到",
+    "官網免費接駁車時刻表圖檔名稱是上季的（2025），2026-27 雪季時刻是否相同官網沒另外說明",
+    "廣電巴士時刻表是 2025/4/1 改正版（官網目前掛的版本）；票價表是 2026/2/1 改定版",
+    "廣電過去幾季有推出巴士來回＋雪場優惠的套票（上季 ¥1,500），2026-27 雪季還沒看到公告",
+    "廣交觀光滑雪巴士的時刻、價格、是否附纜車票，官網還沒公布",
+    "一般票價表本身沒寫含不含稅（同頁的套組區塊與活動頁寫含稅）",
+    "Lawson Ticket 沒有查"
+   ],
+   "ov": {
+    "price": "¥4,000～¥4,900（SURF&SNOW 早割）／¥5,500～¥6,200（窗口）",
+    "how": "週四女性日 ¥2,000；開幕期與 3/15 起現場 ¥3,900；其他日子 12/31 前買 SURF&SNOW 早割",
+    "plat": "查不到纜車票"
+   },
+   "faq": [
+    [
+     "恐羅漢纜車票在哪裡買最便宜？",
+     "看日子：每週四女性一日券 2,000 日圓；開幕到 12/18、3/15 起現場 9 小時券 3,900 日圓；其他日子在 2026/12/31 前到 SURF&SNOW 買早割 9 小時券，平日 4,000 日圓、全日 4,900 日圓。窗口一日券平日 5,500 日圓、假日 6,200 日圓，另付 IC 票卡保證金 500 日圓（會退）。"
+    ],
+    [
+     "從廣島市區怎麼去恐羅漢滑雪場？",
+     "從廣島巴士中心搭 8:18 的廣電巴士三段峽線高速便（1,610 日圓），約 9:22 到戶河內交流道巴士中心，再轉 9:40 雪場免費接駁車，10:30 到。接駁車要在前一天 16:00 前用電話或官網表單預約。從廣島機場先搭利木津巴士到廣島巴士中心（約 55 分、1,500 日圓）。"
+    ],
+    [
+     "恐羅漢有從廣島出發的滑雪巴士嗎？",
+     "有。廣交觀光的廣島出發當日來回滑雪巴士，2026-27 雪季預定 12/19 開跑、12 月中旬開放預約，時刻與價格官網還沒公布。不想等也可以搭廣電路線巴士轉雪場免費接駁車。"
+    ]
+   ],
+   "slug": "osorakan",
+   "checked": "2026-12-04",
+   "ads": {},
+   "after": [
+    {
+     "from": "2027-01-01",
+     "ov": {
+      "price": "¥5,500（平日窗口）／¥6,200（假日窗口）；週四女性日 ¥2,000",
+      "how": "週四女性日最便宜；3/15 起現場 9 小時券 ¥3,900"
+     },
+     "answer": "SURF&SNOW 早割已在 12/31 截止；現在週四女性日一日券 ¥2,000 最便宜，平常窗口平日 ¥5,500、假日 ¥6,200（另付 IC 保證金 ¥500），3/15 起春季現場 9 小時券 ¥3,900。",
+     "desc": "恐羅漢 2026-27 雪季纜車票：窗口一日券平日 ¥5,500、假日 ¥6,200，每週四女性日 ¥2,000，3/15 起春季 ¥3,900；廣島市區搭巴士轉免費接駁車，逐項附官網出處。"
     }
    ]
   },
