@@ -43297,6 +43297,14 @@ SEARCH_SYN = [
     ['gala湯澤', 'gala 湯澤', 'gala湯沢', 'ガーラ湯沢', 'gala yuzawa', 'galayuzawa', 'gala'],
     ['越後湯澤', '越後湯沢', 'echigo yuzawa'],
     ['苗場', 'naeba', 'mt.naeba', 'dragondola', '龍之纜車'],
+    ['Dynaland', 'DYNALAND', 'ダイナランド', '達伊那蘭', '戴納蘭', 'Dyna', 'タカスダイナ', '高鷲 Dynaland', '郡上 Dynaland', 'Dynaland 滑雪場', 'Dynaland スキー場'],  # ski:dynaland
+    ['鷲岳', '鷲岳滑雪場', '鷲ヶ岳', '鷲ケ岳', '鷲ヶ岳スキー場', '鷲が岳', 'わしがたけ', 'Washigatake', '鷲之岳', 'ワシトピア'],  # ski:washigatake
+    ['高鷲', '高鷲雪場', '高鷲滑雪場', '高鷲雪公園', '高鷲スノーパーク', 'Takasu', 'Takasu Snow Park', 'TAKASU SNOW PARK', 'たかす', 'タカス', 'タカスダイナ', '高鷲ダイナ'],  # ski:takasu
+    ['明寶', '明宝', '明寶滑雪場', '明宝滑雪場', '明寶雪場', 'めいほう', 'めいほうスキー場', '明宝スキー場', 'Meiho', 'Meiho Ski Resort', 'Meiho Snow Resort', 'MEIHO'],  # ski:meiho
+    ['蛭野高原', '蛭野', '蛭野高原滑雪場', 'ひるがの高原', 'ひるがの', 'ひるがの高原スキー場', 'Hirugano', 'Hirugano Kogen', '蛭ヶ野', '蛭ケ野', '郡上 蛭野'],  # ski:hirugano
+    ['勝山', '勝山滑雪場', 'Ski Jam', 'Ski Jam 勝山', 'Ski Jam Katsuyama', 'スキージャム勝山', 'スキージャム', 'JAM福井勝山', 'JAM 福井勝山', 'JAM福井勝山マウンテンリゾート', '福井勝山', 'Katsuyama', '福井滑雪'],  # ski:katsuyama
+    ['琵琶湖Valley', '琵琶湖 Valley', '琵琶湖谷', '琵琶湖瓦利', '琵琶湖滑雪場', 'Biwako Valley', 'びわ湖バレイ', '琵琶湖バレイ', 'びわ湖テラス', '琵琶湖露台', 'Biwako Terrace'],  # ski:biwako
+    ['箱館山', '箱館山滑雪場', '琵琶湖箱館山', 'Biwako Hakodateyama', 'びわこ箱館山', '箱館山スキー場'],  # ski:hakodateyama
     ['NASPA', 'NASPA 滑雪花園', 'NASPA滑雪場', 'NASPA Ski Garden', 'NASPAスキーガーデン', 'ナスパ', 'ナスパスキーガーデン', '湯澤 NASPA', '越後湯澤 NASPA', 'NASPA 新大谷', 'ナスパニューオータニ'],  # ski:naspa
     ['上越國際', '上越國際滑雪場', '上越国際', '上越国際スキー場', '上國', '上国', 'Joetsu Kokusai', 'Joetsu Kokusai Ski Resort', 'じょうえつこくさい', '南魚沼上越國際'],  # ski:joetsu-kokusai
     ['八海山', '八海山滑雪場', '六日町八海山', '六日町八海山滑雪場', 'Hakkaisan', 'Muikamachi Hakkaisan', '六日町八海山スキー場', '八海山スキー場', 'はっかいさん'],  # ski:hakkaisan
