@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-05-taipei-okayama",
- "generated": "2026-12-05 15:41",
+ "generated": "2026-12-05 17:03",
  "kind": "fare",
  "origin": "taipei",
  "city": "okayama",
@@ -25,7 +25,7 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "這條航線平常最低落在 NT$7,118–NT$8,072，這張是近期 12 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$6,629–NT$8,072，這張是近期 12 筆紀錄中第 1 低"
  ],
  "med": 12665,
  "n_rt": 12,
@@ -36,17 +36,17 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 7118,
-   "dep": "2027-01-06",
-   "ret": "2027-01-10",
+   "price": 6629,
+   "dep": "2026-12-27",
+   "ret": "2026-12-31",
    "dept": "11:10",
-   "rett": "15:25",
+   "rett": "17:55",
    "rt": true,
    "tr": 0,
    "dur": 330,
    "dur_to": 145,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2027-01-06&inbound=OKJ-TPE&returnDate=2027-01-10&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-27&inbound=OKJ-TPE&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
@@ -74,17 +74,17 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 7172,
-   "dep": "2026-12-27",
-   "ret": "2026-12-31",
+   "price": 7574,
+   "dep": "2027-01-06",
+   "ret": "2027-01-10",
    "dept": "11:10",
-   "rett": "17:55",
+   "rett": "15:25",
    "rt": true,
    "tr": 0,
    "dur": 330,
    "dur_to": 145,
    "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2026-12-27&inbound=OKJ-TPE&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKJ&departureDate=2027-01-06&inbound=OKJ-TPE&returnDate=2027-01-10&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]
