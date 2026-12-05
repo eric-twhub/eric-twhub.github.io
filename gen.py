@@ -3333,7 +3333,10 @@ def en_head(title, desc, zh_url, extra=''):
     en_url = EN_PAGES[zh_url]
     # 全站 CSS 用 content 塞的中文（插圖提醒卡的「注意！」）在英文頁換掉；
     # 只加在英文頁，不動全站 CSS，免得三百多頁的內容雜湊與 lastmod 一起變
-    return (head(title, desc, en_url.lstrip('/'), en_alt(zh_url) + '<style>.rem b::before{content:"Note"}</style>' + extra)
+    return (head(title, desc, en_url.lstrip('/'), en_alt(zh_url) + '<style>.rem b::before{content:"Note"}'
+                 # 表格在手機的卡片模式用全形冒號接欄名，英文頁改半形
+                 'table.cardz td[data-l]:not([data-l=""])::before,.cmp2 td[data-l]::before,'
+                 '.tw td[data-l]::before{content:attr(data-l)": "}</style>' + extra)
             .replace('<html lang="zh-Hant">', '<html lang="en">', 1))
 
 def en_topnav(zh_url):
@@ -3351,9 +3354,11 @@ def en_foot(aff=False):
     a = ('Prices on this page are in Japanese yen, as listed by each official source. Boxes marked Ad link to KKday; '
          "if you book through them, this site may earn a commission at no extra cost to you." if aff else
          'Prices are in Japanese yen, as listed by each official source. This page has no affiliate links and no ads.')
+    # 關於本站英文版（en_pages/site-about.py）在的話，每個英文頁尾都連過去
+    ab = f' · <a href="{U("/en/about/")}">About this site</a>' if '/about/' in EN_PAGES else ''
     return f'''<p class="note">
 {a}<br>
-Last updated <!--lm-->{NOWS}<!--/lm-->
+Last updated <!--lm-->{NOWS}<!--/lm-->{ab}
 </p></div>{SF_JS}{NAV_JS}{TBL_JS}{LB_JS}</body></html>'''
 
 def _reg_window(c):
@@ -45440,7 +45445,8 @@ for _f in EN_MODS:
         print(f'   ⚠ 英文頁模組 {_f} 建置失敗，這次跳過：\n' + traceback.format_exc(limit=3))
 if EN_HUB:
     _hub_all = [('Japan after dark', u, t) for u, t in _EN_NAV] + EN_HUB
-    _hub_grp = list(dict.fromkeys(g for g, _, _ in _hub_all))
+    # 「About this site」不是旅遊主題，放在總覽最後（分類順序本來跟著模組檔名排序）
+    _hub_grp = sorted(dict.fromkeys(g for g, _, _ in _hub_all), key=lambda g: g == 'About this site')
     _hub_ok = [(g, u, t) for g, u, t in _hub_all if os.path.exists(u.lstrip('/') + 'index.html')]
     write('en/index.html',
       head('Japan Travel Guides in English: Shows, Tickets, Trains and Seasonal Events',
