@@ -102,6 +102,30 @@
    "quote": "",
    "note": "第一銀行信用卡官網擋下本站的讀取，排除清單讀不到",
    "src": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698492326"
+  },
+  "ubot-m": {
+   "state": "excluded",
+   "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費",
+   "note": "和吉鶴卡同一份聯邦一般消費定義，沒寫只限台灣（LAWSON 不在括號裡）。外幣 3% 要「一般消費」。同一份公告的儲值那一項就寫明「國內外」，超商這一項沒寫地區",
+   "src": "https://card.ubot.com.tw/AnnounceDescription/nofeedback"
+  },
+  "ubot-laidian": {
+   "state": "excluded",
+   "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費",
+   "note": "和吉鶴卡同一份聯邦一般消費定義，沒寫只限台灣（LAWSON 不在括號裡）。外幣 3% LINE POINTS 要「一般消費」。同一份公告的儲值那一項就寫明「國內外」，超商這一項沒寫地區",
+   "src": "https://card.ubot.com.tw/AnnounceDescription/nofeedback"
+  },
+  "scsb-minions": {
+   "state": "system",
+   "quote": "透過『聯合信用卡處理中心』提供之信用卡小額支付特約商店(如便利商店、停車場、以及麥當勞等同性質連鎖速食店)之消費",
+   "note": "排除的是聯合信用卡處理中心的小額支付特約商店，便利商店是括號裡的舉例。另外排除全盈+PAY、icash Pay 在便利商店的消費，那兩個是台灣的支付。日本超商直接刷卡算不算，官網沒有明文",
+   "src": "https://www.scsb.com.tw/content/card/card18.html"
+  },
+  "mega-lido": {
+   "state": "excluded",
+   "quote": "便利商店（如 7-11、全家、萊爾富、OK 超商等）各型態付款",
+   "note": "兆豐的一般消費定義，沒寫只限台灣。國外 2% 與加碼都要一般消費",
+   "src": "https://www.megabank.com.tw/personal/credit-card/rights/general-consumption"
   }
  }
 }

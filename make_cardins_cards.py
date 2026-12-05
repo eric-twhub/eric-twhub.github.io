@@ -44,7 +44,7 @@ def build(d):
              '<div><b>70%</b><span>非健保身分<br>只賠這麼多</span></div></div>'
              '<div class="note">最容易踩的一條：'
              '<b>必須用這張卡付清全部票款</b>。哩程換票只刷機場稅、'
-             '用點數折抵、優惠票未達票面三成，十家一致不理賠。</div>'
+             '用點數折抵、優惠票未達票面三成，條款逐條查過的十家一致不理賠。</div>'
              + foot(1, N, fn))
     out.append(('ci-01.png', page(cover, 'cover')))
 
@@ -68,11 +68,15 @@ def build(d):
                 f'<div class="list">{rows}</div>' + foot(idx, N, fn))
 
     half = (len(has_inc) + 1) // 2
+    # 一頁 8 列以上（2026-12 收到 19 張卡、有不便險的 15 張）列距收一點，
+    # 不然最後一列會壓到頁尾
+    dense = '.row{padding:8px 0}.list{margin-top:16px}' if half >= 8 else ''
     out.append(('ci-02.png', page(table(
         2, has_inc[:half], '有不便險的卡 <em>①</em>',
-        '班機延誤、行李遺失、行程取消，這三項最常用到。'))))
+        '班機延誤、行李遺失、行程取消，這三項最常用到。'), extra_css=dense)))
     out.append(('ci-03.png', page(table(
-        3, has_inc[half:], '有不便險的卡 <em>②</em>', '同一組欄位。'))))
+        3, has_inc[half:], '有不便險的卡 <em>②</em>', '同一組欄位。'),
+        extra_css=dense if len(has_inc) - half >= 8 else '')))
 
     rows = ''.join(f'<div class="row"><div class="nm">{E(c["name"])}'
                    f'<s>{E(c["bank"])}'
@@ -95,7 +99,7 @@ def build(d):
         inner = ('<div class="kick">十家一致的規則</div>'
                  f'<h1>保險生效的<em> {len(items)} 個條件 '
                  f'{"①" if j == 0 else "②"}</em></h1>'
-                 + ('<div class="sub">這些不是單一銀行自訂，是十家都這樣寫。'
+                 + ('<div class="sub">這些不是單一銀行自訂，條款逐條查過的十家都這樣寫。'
                     '任何一條沒滿足，保額再高都用不到。</div>' if j == 0 else '')
                  + f'<div class="list">{rows}</div>' + foot(5 + j, N, fn))
         out.append((f'ci-0{5 + j}.png', page(inner)))

@@ -238,6 +238,25 @@ def over_back(c, bill, mode='shop'):
             x, capped = t['cap'], True
         v += x
     return v, capped
+
+def base_back(c, bill):
+    """基本回饋的金額。多數卡的基本回饋沒有上限，就是 base% × 帳單；
+    少數卡連基本回饋都有上限（上海商銀小小兵回饋卡每期 NT$1,000），
+    cards.json 用 base_cap 標。回傳 (金額, 是否觸頂)。JS 端是 window.jbase，兩邊要一致。
+    base_cap 是每期合計，國內消費也吃同一個上限，這裡只能假設這一期沒有別的消費，
+    頁面上要靠 base_note 把這件事講出來。"""
+    v = c['base'] / 100 * bill
+    cap = c.get('base_cap') or 0
+    if cap and v > cap:
+        return cap, True
+    return v, False
+# 刷卡送的保險那一頁收了幾張卡。旅平險頁的「順便看看」比那一頁先產生，所以在這裡先算一次，
+# 不要寫死（寫死過「15 張」，卡片增加就對不上了）。
+_CI_N_EARLY = (len(json.load(open('card-insurance.json', encoding='utf-8'))['comparison'])
+               if os.path.exists('card-insurance.json') else 0)
+# 旅日信用卡的張數。好幾頁的連結文字要寫「N 張卡」，寫死過「15 張」，加卡就對不上了。
+_N_CARDS = (len(json.load(open('cards.json', encoding='utf-8'))['cards'])
+            if os.path.exists('cards.json') else 0)
 # 東京值得再飛一次那頁的家數。好幾頁的「順便看看」要標它，寫死過一次
 # 就對不上了：那個標籤卡在 45，資料早就是 46。
 _TP_N = (len(json.load(open('tokyo-picks.json', encoding='utf-8'))['stores'])
@@ -6686,6 +6705,19 @@ if os.path.exists('transit.json'):
                     + '</li>'
                     for c in _trun)
                 + '</ul></div>') if _trun else '')
+            # transit_no：官方條款寫明交通卡儲值不給回饋（有寫到國外）。和上面「查不到」
+            # 是不同的兩件事，分開列，不要把明文的「沒有」混進「官網沒寫」。
+            + (('<h3>這幾張官方寫明不給</h3>'
+                '<p class="lede">不回饋項目裡明文寫了國外的儲值，所以 Apple 錢包儲值'
+                ' Suica、PASMO、ICOCA 這一筆沒有回饋。</p><div class="tldr"><ul>'
+                + ''.join(
+                    f'<li><b>{html.escape(c["name"])}</b>：'
+                    f'{html.escape(c["transit_no"])}'
+                    + (f'（<a href="{c["transit_no_src"]}" rel="nofollow noopener" '
+                       f'target="_blank">官方公告</a>）' if c.get('transit_no_src') else '')
+                    + '</li>'
+                    for c in _TRC['cards'] if c.get('transit_no'))
+                + '</ul></div>') if any(c.get('transit_no') for c in _TRC['cards']) else '')
             + '<p class="disc">表上的數字是基本回饋加上加碼。要注意的是，'
               '官方活動頁明文把交通卡儲值列為適用的，是加碼那一層；'
               '基本回饋涵不涵蓋這一筆，各行的一般消費定義沒有單獨說明，'
@@ -6719,7 +6751,7 @@ if os.path.exists('transit.json'):
 
         def _trnet(c):
             ts = _trts(c)
-            v = 0 if any(t.get('no_base') for t in ts) else c['base'] / 100 * _trbill
+            v = 0 if any(t.get('no_base') for t in ts) else base_back(c, _trbill)[0]
             for t in ts:
                 x = t['rate'] / 100 * _trbill
                 if t['cap'] and not t.get('cap_unknown') and x > t['cap']:
@@ -7088,17 +7120,20 @@ if os.path.exists('parking.json'):
       '誤解可能來自官網那句「每日最高上限150元，於每日24時後另計」，'
       '那是日曆日上限、過午夜重新起算，不是停幾天都只收 150。'),
      ('哪張信用卡有免費機場停車？',
-      '本站追蹤的 15 張卡裡只有 5 張確定有：台北富邦 J 卡、聯邦吉鶴卡、永豐幣倍卡、'
-      '第一銀行 iLEO 卡，以及台新 Richart 卡的原三商美邦御璽卡那一版。'
-      '門檻幾乎都要把當次機票或團費刷在那張卡上，單筆 2 萬到 3 萬元；'
-      '只有聯邦吉鶴卡是看一年期的一般消費累積。'),
+      f'本站追蹤的 {_N_CARDS} 張卡裡有 {len(PK["cards"]["have"])} 張確定有：'
+      + '、'.join(n for n, *_ in PK['cards']['have']
+                 if n != '台新 Richart 卡')
+      + '，以及台新 Richart 卡的原三商美邦御璽卡那一版。'
+      '門檻多半要把當次機票或團費刷在那張卡上，單筆 2 萬到 3 萬元；'
+      '聯邦三張（吉鶴卡、M 卡、賴點卡）看的是一年期的一般消費累積 10 萬元，'
+      '上海商銀小小兵回饋卡看的是取車前 3 個月累積消費 3 萬元。'),
      ('日本回饋高的卡有沒有機場停車？',
       '幾乎都沒有，而且有兩張是官網明文排除。玉山熊本熊卡的停車頁逐字寫'
       '「玉山熊本熊卡恕不適用此項優惠」，國泰世華 CUBE 卡的停車頁有兩處註記不適用。'
       '中信 LINE Pay 卡的指定卡別只有邀約制的鼎極卡。所以機票刷哪張、'
       '日本當地刷哪張，實際上是兩個不同的最佳化。'),
      ('松山機場有信用卡免費停車嗎？',
-      '15 張全都沒有，而且這不是查不到。松山在市區，沒有機場外圍接駁停車場這種業態，'
+      f'{_N_CARDS} 張全都沒有，而且這不是查不到。松山在市區，沒有機場外圍接駁停車場這種業態，'
       '所有銀行的合作停車場都只到桃園、台中、高雄。松山官方的解法是走預約，'
       '限第二停車場、每日上限 350 元、最少 3 天共 1,050 元，但每日限額 30 名。'),
      ('民營停車場是把車交給對方開走嗎？',
@@ -7123,8 +7158,8 @@ if os.path.exists('parking.json'):
     write('taiwan-airport-parking/index.html',
       head('機場停車怎麼停最省？四種停法的價差與哪張卡有免費停車',
            '桃園機場航廈停車場每日 490 元，但官方的貨運區停車場只要 250 元還有免費接駁。'
-           '機捷轉乘停車場 150 元但只有 113 格。15 張卡裡只有 5 張有免費停車，'
-           '日本回饋高的那幾張全都沒有。',
+           f'機捷轉乘停車場 150 元但只有 113 格。{_N_CARDS} 張卡裡 {len(PK["cards"]["have"])} 張有免費停車，'
+           '日本回饋高的那幾張多半沒有。',
            'taiwan-airport-parking/',
            '<script type="application/ld+json">' + pk_ld + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('機場停車', None)])
@@ -15605,7 +15640,7 @@ if INS:
       + '<h2>常見問題</h2>' + in_html
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-card-insurance/")}"><b>💳 刷卡送的保險賠什麼</b>'
-        f'<s>15 張卡逐條對照</s></a>'
+        f'<s>{_CI_N_EARLY} 張卡逐條對照</s></a>'
       + f'<a class="ct" href="{U("/japan-credit-card/")}"><b>💳 旅日信用卡比較</b>'
         f'<s>刷哪張回饋最高</s></a>'
       + f'<a class="ct" href="{U("/japan-driving-licence/")}"><b>🚗 駕照日文譯本</b>'
@@ -20701,6 +20736,13 @@ if HOL:
 # 沒有人能用一次搜尋回答「我這張卡受傷看醫生賠多少」。AI 摘要也答不完。
 if os.path.exists('card-insurance.json'):
     CI = json.load(open('card-insurance.json', encoding='utf-8'))
+    # 張數、家數從資料算。生效條件那一段只代表條款逐條核對過的銀行（terms_checked 不是 false 的），
+    # 後來補進來、只核對到保額表的銀行要分開講，不能讓「十家一致」默默變成涵蓋它們。
+    _CI_N = len(CI['comparison'])
+    _CI_NB = len({r['bank'] for r in CI['comparison']})
+    _CI_TEN = [b['name'] for b in CI['banks'].values() if b.get('terms_checked', True)]
+    _CI_UNCHK = [b['name'] for b in CI['banks'].values() if not b.get('terms_checked', True)]
+    _CI_TENZH = '十家' if len(_CI_TEN) == 10 else f'{len(_CI_TEN)} 家'
 
     def _ci_money(v):
         if v == '未查':
@@ -20797,13 +20839,13 @@ if os.path.exists('card-insurance.json'):
 
     ci_faq = [
      ('我刷機票送的保險，在日本生病看醫生會賠嗎？',
-      '不會。十家銀行沒有一家的刷卡送保險含「海外突發疾病醫療」。'
+      f'不會。這 {_CI_N} 張卡沒有一張的刷卡送保險含「海外突發疾病醫療」。'
       '玉山官網寫得最直白：「旅遊平安險未承保疾病／突發疾病醫療保險」。'
       '這些保險賠的是「意外傷害」，定義是非由疾病引起之外來突發事故。'
       '吃壞肚子、感冒、舊疾發作都不在內。'),
      ('那受傷呢？跌倒骨折會賠嗎？',
       '看你哪張卡，而且差距很大。國泰世華 CUBE 卡與第一銀行 iLEO 卡是 100 萬，'
-      '永豐 30 萬，玉山、星展、聯邦、滙豐 10 萬，台新 Richart 5 萬；'
+      '永豐 30 萬，玉山、星展、聯邦、滙豐、上海商銀、兆豐 10 萬，台新 Richart 5 萬；'
       '台北富邦 J 卡、中信 LINE Pay 卡與 uniopen 卡則是完全沒有傷害醫療給付。'
       '但還有兩個折扣：只保在公共運輸工具上與往返機場五小時內，而且非健保身分只賠七成。'),
      ('「非健保身分只賠七成」是什麼意思？',
@@ -20812,7 +20854,8 @@ if os.path.exists('card-insurance.json'):
       '所以那一格保額實際上要先打七折再算。'),
      ('用哩程換的機票有保障嗎？',
       '沒有。滙豐明文把「哩程兌換」寫進不保清單，其他家寫的是「點數、兌換券、優待憑證」抵付票款。'
-      '只刷機場稅或兵險附加費的那種換票方式，十家都明文排除。'),
+      '只刷機場稅或兵險附加費的那種換票方式，' + '、'.join(_CI_TEN) + f'這{_CI_TENZH}都明文排除'
+      + (('；' + '、'.join(_CI_UNCHK) + '的網頁沒寫這一條，要看保險證') if _CI_UNCHK else '') + '。'),
      ('搭捷運去機場的路上出事，算在保障內嗎？',
       '不算。星展、富邦、滙豐都把大眾捷運系統、公車與纜車排除在「公共運輸工具」之外，'
       '中信連計程車都列進不算的清單。台新則是在往返機場的條文裡括號排除機車與腳踏車。'),
@@ -20820,7 +20863,7 @@ if os.path.exists('card-insurance.json'):
       '聯邦的條款寫得最狠：「或由航空業者依約退費導致刷卡交易不存在者亦同」，'
       '退費讓刷卡交易消失，保障就跟著消失。其他家寫的是取消或刷退後不負理賠之責。'),
      ('這頁可以當作投保建議嗎？',
-      '不行。本站不是保險業者也不是保險經紀人。這頁整理的是十家銀行官網公開的保障表與條款原文，'
+      f'不行。本站不是保險業者也不是保險經紀人。這頁整理的是 {_CI_NB} 家銀行官網公開的保障表與條款原文，'
       '用途是讓你知道自己手上那張卡的範圍在哪裡。實際保障以你那張卡當年度的保險證為準，'
       '而且各家每年重新投保、保額會變。'),
     ]
@@ -20830,14 +20873,14 @@ if os.path.exists('card-insurance.json'):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
         for q, a in ci_faq]}, ensure_ascii=False)
 
-    ci_title = '刷卡送的旅平險，15 張卡實際賠什麼？受傷看醫生差到 20 倍'
-    ci_desc = ('十家銀行、十五張旅日信用卡附贈保險的逐條對照。沒有一張賠生病；'
+    ci_title = f'刷卡送的旅平險，{_CI_N} 張卡實際賠什麼？受傷看醫生差到 20 倍'
+    ci_desc = (f'{_CI_NB} 家銀行、{_CI_N} 張旅日信用卡附贈保險的逐條對照。沒有一張賠生病；'
                '傷害醫療從 100 萬到 0 都有；三張卡完全沒有醫療給付。'
-               '另附十家共通的生效條件與兩個少有人知的折扣條款，全部引官網原文。')
+               '另附各家共通的生效條件與兩個少有人知的折扣條款，全部引官網原文。')
 
     # 分享圖卡。由 make_*_cards.py 產生，骨架見 cardkit.py。
     _CIC_CARD = [
-     ('01', '重點不是保額，是它賠不賠', '15 張卡'),
+     ('01', '重點不是保額，是它賠不賠', f'{_CI_N} 張卡'),
      ('02', '有不便險的卡 ①', '延誤、行李、取消'),
      ('03', '有不便險的卡 ②', '同一組欄位'),
      ('04', '沒有旅行不便險的卡', '刷了也沒有'),
@@ -20878,25 +20921,25 @@ if os.path.exists('card-insurance.json'):
       + topnav() + crumbs([('首頁', '/'), ('旅日信用卡', '/japan-credit-card/'),
                 ('刷卡送的保險', None)])
       + '<h1>刷卡送的旅平險，你那張卡實際賠什麼？</h1>'
-      + '<p class="lede">十家銀行把保額散在各自的頁面、各自的卡等分組裡，'
-        '沒有一個地方能回答「我這張卡在日本受傷看醫生賠多少」。這頁把十五張卡拉到同一張表上。</p>'
+      + f'<p class="lede">{_CI_NB} 家銀行把保額散在各自的頁面、各自的卡等分組裡，'
+        f'沒有一個地方能回答「我這張卡在日本受傷看醫生賠多少」。這頁把 {_CI_N} 張卡拉到同一張表上。</p>'
       + '<div class="today">'
-        '<div class="tday">十家銀行官網的保障表與條款原文，查證於' + CI['checked'] + '</div>'
+        f'<div class="tday">{_CI_NB} 家銀行官網的保障表與條款原文，查證於' + CI['checked'] + '</div>'
         '<div class="tans">沒有一張卡賠<b>生病</b></div>'
-        '<div class="tsub">十家都一樣。玉山寫得最直白：「旅遊平安險未承保疾病／突發疾病醫療保險」。'
+        '<div class="tsub">每一張都一樣。玉山寫得最直白：「旅遊平安險未承保疾病／突發疾病醫療保險」。'
         '刷卡送的保險賠的是「意外傷害」。非由疾病引起之外來突發事故。'
         '在日本感冒、腸胃炎、舊疾發作，一毛都沒有。</div>'
         '<div class="tbuf">受傷倒是有賠，但差距大到不合理：'
         '國泰世華 CUBE 與第一銀 iLEO 是 <b>100 萬</b>，台新 Richart 是 <b>5 萬</b>，'
         '富邦 J 卡與中信兩張是 <b>0</b>。而且這個數字還要再打折，見下面兩個共通條款。</div></div>'
-      + '<h2>十五張卡逐條對照</h2>'
+      + f'<h2>{_CI_N} 張卡逐條對照</h2>'
       + '<p class="lede">依「受傷看醫生」那一格由高到低排。'
         '身故失能的數字都很大，但那是最不可能用到的一格。</p>'
       + _ci_tbl
       + '<p class="disc">† 卡等未逐一查證，但該行的鈦金／御璽／晶緻／白金四級保額完全相同，'
         '只要不是金卡或普卡就是這組數字。金額單位為新臺幣，各項皆為實支實付上限而非定額給付。</p>'
       + (('<h2>航空聯名卡：華航、星宇、長榮</h2>'
-          '<p class="lede">這三家的聯名卡回饋的是哩程，所以不跟上面 15 張現金回饋卡排在一起。'
+          f'<p class="lede">這三家的聯名卡回饋的是哩程，所以不跟上面 {_CI_N} 張現金回饋卡排在一起。'
           '保額多半比較高，但有兩個要注意：中信華航的璀璨卡與商務御璽卡在搭乘期間沒有傷害醫療；'
           '而這些卡最常被拿來做的事，用哩程換機票，正好是保險不保的那種票。</p>'
           + _ci_cb_tbl
@@ -20915,7 +20958,10 @@ if os.path.exists('card-insurance.json'):
         '台新另外用括號排除機車與腳踏車。提早一天到機場旁邊住一晚的那段，不在內。</p></div>'
         '</div>'
       + '<h2>生效條件：這些做錯了，保額多少都沒意義</h2>'
-      + '<p class="lede">十家的門檻幾乎一致，而且是條款寫死的，不是可以商量的。</p>'
+      + f'<p class="lede">{"、".join(_CI_TEN)}這{_CI_TENZH}的門檻幾乎一致，而且是條款寫死的，不是可以商量的。'
+      + (f'{"、".join(_CI_UNCHK)}的網頁只寫到全額票款或團費 80%、刷退不賠等幾項，'
+         '其餘條款在保險證裡，下面這些條件沒有逐條對過這兩家。' if _CI_UNCHK else '')
+      + '</p>'
       + _ci_cond
       + _cig_cards
       + '<h2>所以你實際需要的是什麼</h2>'
@@ -20927,7 +20973,7 @@ if os.path.exists('card-insurance.json'):
         '<li><b>會滑雪、潛水、騎車、帶小孩跑跳</b>：受傷的機率才是重點，'
         '那就要看你那張卡的傷害醫療是 100 萬還是 0，差距是實質的。</li>'
         '<li><b>擔心生病</b>：刷卡送的完全沒有這塊，只能另外買含'
-        '「海外突發疾病醫療」的旅平險附約。這是十五張卡一致的空白。</li>'
+        f'「海外突發疾病醫療」的旅平險附約。這是 {_CI_N} 張卡一致的空白。</li>'
         '<li><b>用哩程換票</b>：保障直接歸零，不管你手上是哪張卡。</li>'
         '</ul>'
       + '<h2>這頁查不到的部分</h2>'
@@ -20944,7 +20990,7 @@ if os.path.exists('card-insurance.json'):
         '<s>算你這筆刷哪張</s></a></div>'
       + '<p class="disc">本站不是保險業者也不是保險經紀人，這頁整理的是各行官網公開的保障表與條款原文，'
         '不構成投保建議。各家每年重新投保、保額與承保公司都會變動，'
-        '且保險期間起訖不一致（第一銀行自四月、滙豐自七月起算，其餘七家為曆年制）。'
+        '且保險期間起訖不一致（第一銀行自四月、滙豐自七月起算，其餘為曆年制）。'
         '實際保障以你那張卡當年度的保險證為準。查證於' + CI['checked'] + '。</p>'
       + foot())
     pages.append(('/japan-card-insurance/', 0.7))
@@ -24057,10 +24103,10 @@ if os.path.exists('airline-card.json'):
         f'<td>{html.escape(_ao["foreign"]["reward"])}</td></tr>'
       + '</tbody></table></div>'
       + '<div class="tldr"><ul>'
-        f'<li><b>算國外的話。</b>{html.escape(_ao["foreign"]["_本站有的資料"])}'
+        f'<li><b>算國外的話。</b>{html.escape(_ao["foreign"]["_本站有的資料"].replace("{cards}", str(_N_CARDS)))}'
         f'從<a href="{U("/japan-credit-card/")}">旅日信用卡比較</a>點進任一張卡，'
         f'再進「買機票」那一頁。</li>'
-        f'<li><b>算國內的話。</b>{html.escape(_ao["domestic"]["_本站沒有的資料"])}</li>'
+        f'<li><b>算國內的話。</b>{html.escape(_ao["domestic"]["_本站沒有的資料"].replace("{cards}", str(_N_CARDS)))}</li>'
         '</ul></div>'
 
       + '<h2>各航空公司官網查得到的部分</h2>'
@@ -24087,7 +24133,7 @@ if os.path.exists('airline-card.json'):
         f'<s>國泰世華與美國運通，6 張卡</s></a></div>'
       + '<h2>相關頁面</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-credit-card/")}"><b>💳 旅日信用卡比較</b>'
-        f'<s>15 張卡各有一頁機票頁</s></a>'
+        f'<s>{_N_CARDS} 張卡各有一頁機票頁</s></a>'
       + f'<a class="ct" href="{U("/japan-credit-card/cathay-cube/flights/")}">'
         f'<b>✈️ CUBE 買機票</b><s>唯一逐家列航空費率的卡</s></a>'
       + f'<a class="ct" href="{U("/deals/")}"><b>🔥 今日機票特價</b>'
@@ -24565,7 +24611,8 @@ if os.path.exists('cobrand-cards.json'):
                         for r in rows if r.get('note'))
         # 「十家」指的是保險資料裡查過條款的銀行。不在其中的發卡行（例如美國運通）
         # 要明講沒查到，不然讀者會以為它也確認排除了哩程票。
-        _ten = {b['name'] for b in (_CBI.get('banks') or {}).values()}
+        _ten = {b['name'] for b in (_CBI.get('banks') or {}).values()
+                if b.get('terms_checked', True)}
         _out = sorted({r['bank'] for r in rows if r['bank'] not in _ten})
         _out_txt = ''.join(f'{b}不在這十家裡，它的條款我們沒查到，哩程票保不保不知道。' for b in _out)
         return ('<h2>刷這張卡買機票，送什麼保險</h2>'
@@ -24836,7 +24883,7 @@ if os.path.exists('cobrand-cards.json'):
           + f'<a class="ct" href="{U("/japan-airline-card/")}"><b>🧾 這筆算國內還是國外</b>'
             f'<s>台幣付也可能收 1.5%</s></a>'
           + f'<a class="ct" href="{U("/japan-credit-card/")}"><b>💳 旅日信用卡比較</b>'
-            f'<s>15 張現金回饋卡</s></a></div>'
+            f'<s>{_N_CARDS} 張現金回饋卡</s></a></div>'
 
           + faq_visible(_faq)
           + f'<p class="disc">卡片權益取自發卡行官網，購票優惠與哩程兌換取自'
@@ -26603,7 +26650,7 @@ if os.path.exists('cards.json'):
     # 這裡自己讀一份。先只產幣倍卡，版型確認後再放開。
     _CPS = (json.load(open('coupons.json', encoding='utf-8'))
             if os.path.exists('coupons.json') else {})
-    # 15 張卡全開。版型在幣倍卡那頁確認過，資料是共用的，不必逐張再看一次。
+    # 全部的卡都開。版型在幣倍卡那頁確認過，資料是共用的，不必逐張再看一次。
     _SHOP_PAGES = {c['slug'] for c in CD['cards']}
 
     # 綁消費類別的加碼（cat_scope）在某一家店成不成立，要看那家店在收單機構
@@ -26668,9 +26715,11 @@ if os.path.exists('cards.json'):
         """回饋金額。base 模式只算基本回饋，其餘加上該類型的各層加碼（各自受上限）。"""
         b = _bill(jpy)
         ts = [] if mode == 'base' else _tiers(c, mode)
-        # 標了 no_base 的加碼層不疊基本回饋（例如交通卡儲值不算一般消費）
-        v = 0 if any(t.get('no_base') for t in ts) else c['base'] / 100 * b
-        capped = False
+        # 標了 no_base 的加碼層不疊基本回饋（例如交通卡儲值不算一般消費）；
+        # transit_no 是官方寫明交通卡儲值不給回饋，交通卡情境連基本回饋都沒有
+        nb = (any(t.get('no_base') for t in ts)
+              or (mode == 'transit' and c.get('transit_no')))
+        v, capped = (0, False) if nb else base_back(c, b)
         if mode != 'base':
             for t in ts:
                 x = t['rate'] / 100 * b
@@ -26685,7 +26734,8 @@ if os.path.exists('cards.json'):
         if mode == 'base':
             return c['base']
         ts = _tiers(c, mode)
-        base = 0 if any(t.get('no_base') for t in ts) else c['base']
+        base = (0 if any(t.get('no_base') for t in ts)
+                or (mode == 'transit' and c.get('transit_no')) else c['base'])
         return base + sum(t['rate'] for t in ts)
 
     # 有幾張卡的帳面數字把「新戶加碼」也算進去了，那是核卡後一段期間內的一次性優惠。
@@ -26720,9 +26770,11 @@ if os.path.exists('cards.json'):
             # 不然同一頁的表格和試算器會給出不一樣的數字。
             # sc 是使用者選的情境：即使因為沒有加碼而退回 base 模式，
             # 要不要給基本回饋仍然看那個情境怎麼規定。
-            'window.jnb=function(c,sc){return sc&&sc!=="base"&&c.tiers.some(function(t){'
-            'return jok(t,sc)&&t.no_base;});};'
-            'window.jnbwhy=function(c,sc){var f=c.tiers.filter(function(t){'
+            # tn（cards.json 的 transit_no）：官方寫明交通卡儲值不給回饋，這個情境連基本回饋都沒有
+            'window.jnb=function(c,sc){return sc&&sc!=="base"&&((sc==="transit"&&!!c.tn)||'
+            'c.tiers.some(function(t){return jok(t,sc)&&t.no_base;}));};'
+            'window.jnbwhy=function(c,sc){if(sc==="transit"&&c.tn)return c.tn;'
+            'var f=c.tiers.filter(function(t){'
             'return jok(t,sc)&&t.no_base;})[0];'
             'return f?(f.no_base_why||""):"";};'
             'window.jisnew=function(t){return /新戶|核卡/.test(t.label+(t.cond||""));};'
@@ -26731,9 +26783,12 @@ if os.path.exists('cards.json'):
             'window.jbackold=function(c,y,mode){var c2={};for(var k in c)c2[k]=c[k];'
             'c2.tiers=c.tiers.filter(function(t){return !jisnew(t);});'
             'return jback(c2,y,mode,mode);};'
+            # 基本回饋有上限的卡（bcap，對應 cards.json 的 base_cap），和 Python 的 base_back 同一條公式
+            'window.jbase=function(c,b){var v=c.base/100*b;'
+            'return (c.bcap&&v>c.bcap)?{v:c.bcap,cap:true}:{v:v,cap:false};};'
             'window.jback=function(c,y,mode,sc){var b=jbill(y),cap=false,'
             'ts=mode==="base"?[]:c.tiers.filter(function(t){return jok(t,mode);}),'
-            'v=jnb(c,sc||mode)?0:c.base/100*b;'
+            'v=0;if(!jnb(c,sc||mode)){var bb=jbase(c,b);v=bb.v;cap=bb.cap;}'
             'ts.forEach(function(t){var x=t.rate/100*b;'
             'if(t.cap&&x>t.cap){x=t.cap;cap=true;}v+=x;});'
             'if(mode!=="base"){var o=jover(c,b,mode);v+=o.v;cap=cap||o.cap;}'
@@ -26755,6 +26810,7 @@ if os.path.exists('cards.json'):
             '.forEach(function(t){var x=t.cap/(t.rate/100);if(!m||x<m)m=x;});return m;};</script>') % (
         _MIDC, _fx['typical'],
         json.dumps([{'n': c['name'], 's': c['slug'], 'base': c['base'],
+                     'bcap': c.get('base_cap') or 0,
                      'tiers': c['tiers'], 'over': c.get('over_tiers', []),
                      'race': c.get('reg_race', False),
                      'reg': c.get('reg_short', ''), 'lv': c.get('reg_level', ''),
@@ -26764,7 +26820,8 @@ if os.path.exists('cards.json'):
                      'op': [{'w': o['what'], 'y': o.get('why_out', '')}
                             for o in (c.get('other_perks') or [])],
                      'tu': c.get('transit_unknown', ''),
-                     'tusrc': c.get('transit_unknown_src', '')}
+                     'tusrc': c.get('transit_unknown_src', ''),
+                     'tn': c.get('transit_no', '')}
                     for c in CD['cards']], ensure_ascii=False))
 
     _mopts = ''.join(f'<option value="{k}">{v}</option>' for k, v in MODES)
@@ -26772,7 +26829,7 @@ if os.path.exists('cards.json'):
     # 分享圖卡。和比較表同一份 cards.json，由 make_creditcard_cards.py 產生，
     # 條件變動時重跑那支。
     _CC_CARD = [
-     ('01', '帳面最高 13%，實際刷下去不是', '15 張卡與關鍵數字'),
+     ('01', '帳面最高 13%，實際刷下去不是', f'{len(CD["cards"])} 張卡與關鍵數字'),
      ('02', '實拿排行 ①', '依刷 ¥50,000 實際拿到多少'),
      ('03', '實拿排行 ②', '同一把尺的後段'),
      ('04', '帳面裡算進的新戶加碼', '三張卡扣掉之後剩多少'),
@@ -27155,7 +27212,8 @@ if os.path.exists('cards.json'):
         if e['cycle'] == 'quarterly':
             return '每季一次，日期逐季公布'
         if e['cycle'] == 'once':
-            return '活動期間一次'
+            # 分批放名額的（兆豐好評加碼），登錄一次就好，但要在某一批開放時搶
+            return '活動期間一次，分批開放' if e.get('dates') else '活動期間一次'
         return '官網沒有寫'
 
     def _rg_next(e):
@@ -27179,6 +27237,11 @@ if os.path.exists('cards.json'):
                     return datetime.date(*map(int, x['open'].split('-'))), ''
             return None, '下一季的日期官方還沒公布'
         if e['cycle'] == 'once':
+            for x in e.get('dates', []):
+                if x['open'] >= TODAY:
+                    return datetime.date(*map(int, x['open'].split('-'))), ''
+            if e.get('dates'):
+                return None, '公布的幾批都已經開放過了'
             return None, '隨時可登錄，登錄一次就好'
         return None, '官網沒有寫開放時間'
 
@@ -27230,7 +27293,7 @@ if os.path.exists('cards.json'):
                 if datetime.date(_rg_y, _rg_m, dd).weekday() == e['weekday']:
                     _rg_mark.setdefault(dd, []).append(
                         f'{r["c"]["name"]}　{e["what"]}{_rg_tag(e)}')
-        elif e['cycle'] == 'quarterly':
+        elif e['cycle'] in ('quarterly', 'once'):
             for x in e.get('dates', []):
                 yy, mm, dd = map(int, x['open'].split('-'))
                 if (yy, mm) == (_rg_y, _rg_m):
@@ -28192,7 +28255,7 @@ if os.path.exists('cards.json'):
                 # 用既有卡友的費率。新戶加碼多半上限很低（幣倍卡只有 NT$200），
                 # 算進去會讓每一家都顯示「加碼已滿」，反而看不出店家之間的差別。
                 bill_t = after * _MIDC * (1 + _fx['typical'] / 100)
-                val, capped, _unk = bill_t * c['base'] / 100, False, set()
+                (val, capped), _unk = base_back(c, bill_t), set()
                 for _t in _tiers(c, 'shop'):
                     if _is_newbie(_t):
                         continue
@@ -28305,10 +28368,26 @@ if os.path.exists('cards.json'):
             _hi = max((r['rate'] for r in _PF['rows']), default=0) if _PF_ON else 0
             _lo = min((r['rate'] for r in _PF['rows']), default=0) if _PF_ON else 0
             # 不同票價的淨值：回饋減手續費，負的就是刷了反而虧
+            # 有些卡把航空公司與訂票平台另外算（聯邦 M 卡：6%、每月上限 300 元、超過 1%），
+            # cards.json 用 flight 標。那筆不吃一般的外幣回饋，所以整頁改用它算，
+            # 不然會拿 3% 去算一張實際上超過約 5,000 元就只剩 1% 的機票。
+            _FL = c.get('flight')
+
+            def _fl_back(amt):
+                if _FL:
+                    x = _FL['rate'] / 100 * amt
+                    if x <= _FL['cap']:
+                        return x
+                    return _FL['cap'] + _FL['after'] / 100 * (amt - _FL['cap'] * 100 / _FL['rate'])
+                v = sum(t['rate'] for t in _onl) / 100 * amt
+                return v + base_back(c, amt)[0]
+            if _FL:
+                _orate = _FL['rate']
+                _net = round(_orate - _fx['typical'], 2)
             _nr = ''
             for _amt in (10000, 20000, 30000, 50000):
                 _fee = _amt * _fx['typical'] / 100
-                _bk = _amt * _orate / 100
+                _bk = _fl_back(_amt)
                 _nr += (f'<tr><td>{money(_amt)}</td><td>{money(round(_fee))}</td>'
                         f'<td>{money(round(_bk))}</td>'
                         f'<td class="{"win" if _bk >= _fee else "lose"}">'
@@ -28321,6 +28400,17 @@ if os.path.exists('cards.json'):
             _d3 = (f'{c["name"]}以外幣結帳買機票回饋 {_orate}%，'
                    f'國外交易手續費 {_fx["typical"]}%，淨值 {"＋" if _net >= 0 else "－"}'
                    f'{abs(_net)}%。{_verdict}。含不同票價的淨值試算與不適用項目。')
+            _flcap_ntd = round(_FL['cap'] * 100 / _FL['rate']) if _FL else 0
+            if _FL:
+                # 有上限的機票費率，單一個「淨值 X%」只在上限內成立，標題要把上限講出來
+                _verdict = (f'每月前 {money(_flcap_ntd)} 划算，超過的部分只剩 {_FL["after"]:g}%，'
+                            f'扣掉手續費是虧的')
+                _t3 = (f'{c["name"]}買機票划算嗎？每月前 {money(_flcap_ntd)} 是 {_orate:g}%，'
+                       f'超過只剩 {_FL["after"]:g}%')
+                _d3 = (f'{c["name"]}在航空公司與訂票平台刷卡不算一般的外幣回饋，'
+                       f'是 {_orate:g}%、{_FL["cap_unit"]}上限 {money(_FL["cap"])}，'
+                       f'超過的部分只剩 {_FL["after"]:g}%，國外交易手續費 {_fx["typical"]}%。'
+                       f'含不同票價的淨值試算與不適用項目。')
             write(f'japan-credit-card/{c["slug"]}/flights/index.html',
               head(_t3, _d3, f'japan-credit-card/{c["slug"]}/flights/')
               + topnav()
@@ -28332,20 +28422,25 @@ if os.path.exists('cards.json'):
                 f'回饋扣掉手續費才是真正拿到的。條件查證於 {_CDCHK}。</p>'
               + f'<div class="today"><div class="tday">以外幣結帳買機票</div>'
                 f'<div class="tans">{"＋" if _net >= 0 else "－"}{abs(_net)}%</div>'
-                f'<div class="tsub">回饋 {_orate}% 減手續費 {_fx["typical"]}%。'
-                f'{html.escape(_verdict)}。</div>'
+                f'<div class="tsub">回饋 {_orate}% 減手續費 {_fx["typical"]}%'
+                + (f'，只到{html.escape(_FL["cap_unit"])} {money(_flcap_ntd)}' if _FL else '')
+                + f'。{html.escape(_verdict)}。</div>'
                 f'<div class="tbuf">'
-                + ('這張卡的日本加碼只算實體消費，線上買機票吃不到，'
+                + (html.escape(_FL['note']) + '。' if _FL else
+                   '這張卡的日本加碼只算實體消費，線上買機票吃不到，'
                    '所以這裡用的是不分通路型態都成立的費率。'
                    if any(t['scope'] == 'shop' for t in c['tiers']) else
                    '這張卡沒有限實體消費的加碼，線上線下同一個費率。')
+                + ((f'基本回饋有上限（{html.escape(c.get("base_cap_unit", ""))} '
+                    f'{money(c["base_cap"])}），下表已算進去。') if c.get('base_cap') else '')
                 + '</div></div>'
               + '<h2>不同票價，實際賺還是賠</h2>'
               + f'<p class="lede">以台幣帳單金額計算。手續費是銀行收的，回饋是銀行給的，'
                 f'兩者相減才是這張卡在這筆機票上的淨值。</p>'
               + '<div class="tw"><table><thead><tr><th>機票金額</th>'
-                f'<th>手續費 {_fx["typical"]}%</th><th>回饋 {_orate}%</th>'
-                '<th>淨值</th></tr></thead><tbody>' + _nr + '</tbody></table></div>'
+                f'<th>手續費 {_fx["typical"]}%</th>'
+                + ('<th>回饋</th>' if _FL or c.get('base_cap') else f'<th>回饋 {_orate}%</th>')
+                + '<th>淨值</th></tr></thead><tbody>' + _nr + '</tbody></table></div>'
               + (('<h2>這張卡逐平台的回饋</h2>'
                   f'<p class="lede">發卡行自己公告了各通路的費率，從 {_lo}% 到 {_hi}%。'
                   f'同一張機票選錯地方買就少一截，而這跟飛哪條航線無關。</p>'
@@ -28436,6 +28531,8 @@ if os.path.exists('cards.json'):
       if(mode==='base') return {rate:c.base,full:[]};
       var ts=mine(c,mode);
       var r=jnb(c,mode)?0:c.base, full=[];
+      // 基本回饋有上限的卡（bcap），刷到上限之後下一塊錢連基本回饋都沒有
+      if(r&&c.bcap&&c.base/100*bill>=c.bcap){r=0;full.push('基本回饋');}
       ts.forEach(function(t){
         if(t.cap&&t.rate/100*bill>=t.cap){full.push(t.label);}
         else r+=t.rate;
@@ -28457,6 +28554,8 @@ if os.path.exists('cards.json'):
           var at=t.cap/(t.rate/100);
           if(at>bill&&(m===null||at<m)) m=at;
         });
+      if(c.bcap&&!jnb(c,mode)){var ab=c.bcap/(c.base/100);
+        if(ab>bill&&(m===null||ab<m)) m=ab;}
       return m===null?null:m-bill;
     }
     function spent(rec,sc){return (rec&&rec[sc])?rec[sc]:0;}
@@ -28553,6 +28652,7 @@ if os.path.exists('cards.json'):
         var bill=jbill(jpy);
         out.push({c:c,slug:slug,jpy:jpy,bill:bill,
           has:mine(c,sc).length>0,tu:(sc==='transit'?(c.tu||''):''),
+          tn:(sc==='transit'?(c.tn||''):''),
           areas:c.areas||'',period:c.period||'',reg:c.reg||'',lv:c.lv||'',
           regdone:!!(S.own[slug]&&S.own[slug].reg),
         newonly:(!NEW&&jhas(c,sc)&&mine(c,sc).length===0),
@@ -28600,7 +28700,8 @@ if os.path.exists('cards.json'):
           if(r.tu){rate='<span class="nm">本站查不到</span>';note=esc(r.tu);}
           else{
             rate='<b>'+r.m.rate+'%</b>';
-            if(!r.custom&&r.newonly) note='這張的加碼只有新戶或核卡期間內才有，只算基本回饋';
+            if(!r.custom&&r.tn) note='官方寫明不給：'+esc(r.tn);
+            else if(!r.custom&&r.newonly) note='這張的加碼只有新戶或核卡期間內才有，只算基本回饋';
             else if(!r.custom&&!r.has) note='這張沒有這個情境的加碼，只有基本回饋';
             else if(r.m.full.length){
               note='已觸頂：'+esc(r.m.full.join('、'));
@@ -29728,6 +29829,7 @@ if os.path.exists('cards.json'):
         def _store_cards(st):
             """這家店可用的卡，去掉新戶限定與不適用這家店的加碼之後的費率"""
             return [{'n': c['name'], 's': c['slug'], 'base': c['base'],
+                     'bcap': c.get('base_cap') or 0,
                      'tiers': _shop_tiers(c, st), 'over': c.get('over_tiers', []),
                      'reg': c.get('reg_short_shop') or c.get('reg_short', '')}
                     for c in CD['cards']]
@@ -29747,8 +29849,8 @@ if os.path.exists('cards.json'):
             for c in CD['cards']:
                 ts = _shop_tiers(c, st)
                 nb = any(t.get('no_base') for t in ts)
-                v = 0 if nb else c['base'] / 100 * b
-                capped = False
+                basev, capped = (0, False) if nb else base_back(c, b)
+                v = basev
                 for t in ts:
                     x = t['rate'] / 100 * b
                     if t['cap'] and x > t['cap']:
@@ -29759,7 +29861,7 @@ if os.path.exists('cards.json'):
                 out.append({
                     'c': c, 'v': v, 'capped': capped,
                     'rate': round((0 if nb else c['base']) + sum(t['rate'] for t in ts), 2),
-                    'basev': 0 if nb else c['base'] / 100 * b,
+                    'basev': basev,
                 })
             out.sort(key=lambda x: -x['v'])
             return b, out
@@ -29927,7 +30029,8 @@ if os.path.exists('cards.json'):
   var y=+$('kq').value||0, use=$('ku').value==='1';
   var free=y/1.1, cr=use?crate(free):0, after=free*(1-cr/100);
   var rows=S.cards.map(function(c){
-   var bill=jbill(after), v=(jnb(c,'shop')?0:c.base)/100*bill, cap=false;
+   var bill=jbill(after), v=0, cap=false;
+   if(!jnb(c,'shop')){var bb=jbase(c,bill); v=bb.v; cap=bb.cap;}
    c.tiers.forEach(function(t){var x=t.rate/100*bill;
      if(t.cap&&x>t.cap){x=t.cap;cap=true;} v+=x;});
    var o=jover(c,bill,'shop'); v+=o.v; cap=cap||o.cap;

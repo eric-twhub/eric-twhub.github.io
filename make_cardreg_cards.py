@@ -77,15 +77,42 @@ def build(d):
     today = datetime.date.today()
     y, m = today.year, today.month
     ev = events(d)
-    n = 5
     note = f'登錄時間查證於 {d["checked"]}'
     out = []
+    # 同一張卡不同檔期那張（第 5 類）只替有補上顯示欄位的卡產生
+    multi = {}
+    for c, e in ev:
+        if e.get('rate_txt'):
+            multi.setdefault(c['name'], []).append(e)
+    for nm, es in list(multi.items()):
+        if len(es) < 2:
+            del multi[nm]
 
     # ── 1 封面 ──
     # 第 3 張放要定期重登的（每月、每週、每季），第 4 張放整個活動期間登一次就好的。
     # 分組看資格不看開放週期：中信 LINE Pay 國外實體每週二放名額，但登一次整季有效。
     RECUR = ('每月要重登', '每週要重登', '每季一次')
     recur = [(c, e) for c, e in ev if cyc_zh(e) in RECUR]
+    # 同一個活動掛在好幾張卡上（2026-12 聯邦吉鶴、M、賴點共用同一檔海外加碼、
+    # 同一個 1,350 名），圖上併成一列，名額才不會看起來像各自 1,350
+    groups = {}
+    for c, e in recur:
+        k = (c['slug'].split('-')[0], e['what'], e['cycle'], e.get('day'),
+             e.get('time'), e.get('quota'))
+        groups.setdefault(k, []).append((c, e))
+    rgroups = list(groups.values())
+    # 登錄一次就好的：一頁放不下 5 檔以上（2026-12 加到 8 檔，超出頁尾 394px），
+    # 超過就平分成兩頁
+    once = [(c, e) for c, e in ev if (c, e) not in recur]
+    if len(once) > 5:
+        h = (len(once) + 1) // 2
+        once_pages = [once[:h], once[h:]]
+    else:
+        once_pages = [once]
+    n = 3 + len(once_pages) + (1 if multi else 0)
+    LB[:] = [('reg-01.png', '加碼要先登錄', '而且各家不同天'),
+             ('reg-02.png', '這個月要登錄的日子', '月曆一眼看完'),
+             ('reg-03.png', '每月或每季要重登的', '錯過等下一期')]
     days = sorted({e['day'] for c, e in ev if e['cycle'] == 'monthly'})
     cover = ('<div class="kick">旅日信用卡</div>'
              f'<h1>加碼要先登錄<br><em>而且各家不同天</em></h1>'
@@ -93,7 +120,7 @@ def build(d):
              f'不能回溯到登錄前的消費。</div>'
              '<div class="stat">'
              f'<div><b>{len(ev)}</b><span>個加碼活動<br>要登錄</span></div>'
-             f'<div><b>{len(recur)}</b><span>個要定期<br>重新登錄</span></div>'
+             f'<div><b>{len(rgroups)}</b><span>個要定期<br>重新登錄</span></div>'
              f'<div><b>{len(days)}</b><span>個不同的<br>開放日期</span></div>'
              f'<div><b>{len(set(c["slug"] for c, e in ev))}</b>'
              f'<span>張卡<br>逐張查證</span></div></div>'
@@ -119,7 +146,8 @@ def build(d):
             for dd in range(1, last + 1):
                 if datetime.date(y, m, dd).weekday() == e['weekday']:
                     put(dd, c, e.get('time', ''))
-        elif e['cycle'] == 'quarterly':
+        elif e['cycle'] in ('quarterly', 'once'):
+            # once 也可能分批放名額（兆豐好評加碼），和 gen.py 的日曆一樣標在開放那天
             for x in e.get('dates', []):
                 yy, mm, dd = map(int, x['open'].split('-'))
                 if (yy, mm) == (y, m):
@@ -145,11 +173,15 @@ def build(d):
     # ── 3 每月／每週要重登的 ──
     rows = ('<div class="hd"><div class="no"></div><div class="nm">卡片與加碼</div>'
             '<div class="v">開放時間</div></div>')
-    for i, (c, e) in enumerate(sorted(recur, key=lambda x: (
-            x[1].get('day', 99), x[1].get('time', ''))), 1):
+    for i, g in enumerate(sorted(rgroups, key=lambda g: (
+            g[0][1].get('day', 99), g[0][1].get('time', ''))), 1):
+        c, e = g[0]
         q = (f'{e["quota"]:,} 名' if e.get('quota') else e.get('quota_unit', ''))
+        nm = '、'.join(x[0]['name'] for x in g)
+        if len(g) > 1:
+            q += f'（{len(g)} 張卡共用）'
         rows += (f'<div class="row"><div class="no">{i:02}</div>'
-                 f'<div class="nm">{E(c["name"])}<s>{E(e["what"])}　·　{E(cyc_zh(e))}　·　{E(q)}</s></div>'
+                 f'<div class="nm">{E(nm)}<s>{E(e["what"])}　·　{E(cyc_zh(e))}　·　{E(q)}</s></div>'
                  f'<div class="v">{E(when(e))}</div></div>')
     inner = ('<div class="kick">錯過就要等下一期</div>'
              '<h1>每月或每季<br><em>要重新登錄的</em></h1>'
@@ -158,37 +190,36 @@ def build(d):
     # 每月要重登的檔數變多時（2026-11 聯邦海外加碼加進來變成 8 檔）列距收一點，
     # 不然最後一列會壓到頁尾
     out.append(('reg-03.png', K.page(
-        inner, extra_css='.row{padding:11px 0}' if len(recur) >= 8 else '')))
+        inner, extra_css='.row{padding:11px 0}' if len(rgroups) >= 8 else '')))
 
     # ── 4 登錄一次就好的，與限量提醒 ──
-    once = [(c, e) for c, e in ev if (c, e) not in recur]
-    rows = ''
-    for c, e in once:
-        tail = ''
-        for x in e.get('dates', []):
-            tail += f'{x["label"]}：{x["open"]} 開放'
-            tail += f'，{x["full"]} 額滿。' if x.get('full') else '。'
-        rows += (f'<div class="blk"><b>{E(c["name"])}'
-                 f'<span class="tag">{E(when(e))}</span></b>'
-                 f'<s>{E(e["what"])}。{E(e.get("valid", ""))}'
-                 + (f'<br>{E(tail)}' if tail else '') + '</s></div>')
-    inner = ('<div class="kick">這幾個不用一直搶</div>'
-             '<h1>登錄一次就好的<br><em>整個活動期間有效</em></h1>'
-             '<div class="sub">活動期間內登錄成功一次就有資格。有些會分批放名額，'
-             '那是給還沒登到的人，登過的不用再登。</div>'
-             f'<div class="list">{rows}</div>' + K.foot(4, n, note))
-    out.append(('reg-04.png', K.page(inner)))
+    pg = 4
+    for k, part in enumerate(once_pages):
+        rows = ''
+        for c, e in part:
+            tail = ''
+            for x in e.get('dates', []):
+                tail += f'{x["label"]}：{x["open"]} 開放'
+                tail += (f'，{x["full"]} 額滿。' if x.get('full') else
+                         f'（{x["note"]}）。' if x.get('note') else '。')
+            rows += (f'<div class="blk"><b>{E(c["name"])}'
+                     f'<span class="tag">{E(when(e))}</span></b>'
+                     f'<s>{E(e["what"])}。{E(e.get("valid", ""))}'
+                     + (f'<br>{E(tail)}' if tail else '') + '</s></div>')
+        mark = (f' {"①②③"[k]}' if len(once_pages) > 1 else '')
+        inner = ('<div class="kick">這幾個不用一直搶</div>'
+                 f'<h1>登錄一次就好的{mark}<br><em>整個活動期間有效</em></h1>'
+                 '<div class="sub">活動期間內登錄成功一次就有資格。有些會分批放名額，'
+                 '那是給還沒登到的人，登過的不用再登。</div>'
+                 f'<div class="list">{rows}</div>' + K.foot(pg, n, note))
+        fn = f'reg-{pg:02}.png'
+        out.append((fn, K.page(inner)))
+        LB.append((fn, '登錄一次就好的' + mark, '整個活動期間有效'))
+        pg += 1
 
     # ── 5 同一張卡的不同檔期 ──
     # 連著幾天開放的那幾檔最容易被當成同一套規則，但登錄週期、上限、
     # 適用地區全都不一樣。只替有補上顯示欄位的卡產生，沒補的不硬湊。
-    multi = {}
-    for c, e in ev:
-        if e.get('rate_txt'):
-            multi.setdefault(c['name'], []).append(e)
-    for nm, es in list(multi.items()):
-        if len(es) < 2:
-            del multi[nm]
     if multi:
         blocks = ''
         for nm, es in multi.items():
@@ -217,9 +248,15 @@ def build(d):
                  f'<div class="note">使用期間（消費要落在這段）：{E(_pd)}。'
                  f'三檔的登錄都到月底 23:59。亞洲精選的適用地區是中港澳星馬越，'
                  f'不含日本。</div>'
-                 + K.foot(5, n, note))
-        out.append(('reg-05.png', K.page(inner, extra_css=CSS)))
+                 + K.foot(pg, n, note))
+        fn = f'reg-{pg:02}.png'
+        out.append((fn, K.page(inner, extra_css=CSS)))
+        LB.append((fn, '同一張卡三檔三種規則', '開放日差一天，規則全不同'))
     return out
+
+
+# 圖卡清單（檔名、標題、副標），build() 依實際產生的頁數填，寫進 index.json 給 gen.py
+LB = []
 
 
 def payload(d):
@@ -234,11 +271,6 @@ def fingerprint(d):
 if __name__ == '__main__':
     K.run('cards.json', OUT, build, payload)
     import os
-    LB = [('reg-01.png', '加碼要先登錄', '而且各家不同天'),
-          ('reg-02.png', '這個月要登錄的日子', '月曆一眼看完'),
-          ('reg-03.png', '每月或每季要重登的', '錯過等下一期'),
-          ('reg-04.png', '登錄一次就好的', '整個活動期間有效'),
-          ('reg-05.png', '同一張卡三檔三種規則', '開放日差一天，規則全不同')]
     json.dump([{'file': f, 'title': t, 'sub': s} for f, t, s in LB],
               open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)

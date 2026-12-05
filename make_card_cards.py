@@ -134,6 +134,7 @@ def main():
 
     def back(c, jpy, mode="shop"):
         b = bill(jpy); v = c["base"] / 100 * b
+        if c.get("base_cap"): v = min(v, c["base_cap"])
         for t in tiers(c, mode):
             x = t["rate"] / 100 * b
             v += min(x, t["cap"]) if t["cap"] else x

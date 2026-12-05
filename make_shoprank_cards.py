@@ -14,7 +14,7 @@
 import json, os, re, sys, subprocess, tempfile, hashlib
 import html as htm
 
-from make_creditcard_cards import (W, H, E, CSS, page, foot, _chrome, over_back)
+from make_creditcard_cards import (W, H, E, CSS, page, foot, _chrome, over_back, base_back)
 
 # 自己一個資料夾：gen.py 的圖卡過期檢查是逐資料夾讀 stamp.txt，
 # 和 make_coupon_cards 共用 japan-coupon/cards 會把對方的指紋蓋掉。
@@ -86,8 +86,7 @@ def rank_at(CD, st, jpy, mid, fee, catmap):
     for c in CD['cards']:
         ts = shop_tiers(c, st, catmap)
         nb = any(t.get('no_base') for t in ts)
-        v = 0 if nb else c['base'] / 100 * b
-        capped = False
+        v, capped = (0, False) if nb else base_back(c, b)
         for t in ts:
             x = t['rate'] / 100 * b
             if t['cap'] and x > t['cap']:
@@ -185,7 +184,7 @@ def build(CD, CP, mid, fee, catmap, rate_note):
 def fingerprint(CD):
     """gen.py 的過期檢查只會餵 cards.json，店家清單自己讀。"""
     CP = json.load(open('coupons.json', encoding='utf-8'))
-    pay = [[c.get(k) for k in ('name', 'slug', 'base', 'reg_short', 'reg_short_shop')]
+    pay = [[c.get(k) for k in ('name', 'slug', 'base', 'base_cap', 'reg_short', 'reg_short_shop')]
            + [[t['label'], t['rate'], t['cap'], t['scope'], t.get('sold_out'),
                t.get('store_scope'), t.get('cat_scope'), t.get('no_base')]
               for t in c['tiers']]

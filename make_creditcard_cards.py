@@ -43,6 +43,7 @@ def fingerprint(CD):
               for t in c['tiers']]
            + [[t['label'], t['rate'], t['cap'], t['over_ntd'], t.get('end')]
               for t in c.get('over_tiers') or []]
+           + [c.get('base_cap'), c.get('transit_no')]
            for c in CD['cards']]
     pay.append([CD['fx_fee']['typical'], CD['checked']])
     return hashlib.sha1(json.dumps(pay, ensure_ascii=False,
@@ -64,6 +65,16 @@ def over_back(c, b, scope='shop'):
             x, capped = t['cap'], True
         v += x
     return v, capped
+
+
+def base_back(c, b):
+    """基本回饋金額，含 base_cap（基本回饋本身的上限，例：上海商銀小小兵回饋卡每期 NT$1,000）。
+    和 gen.py 的 base_back 同一條公式，兩邊要一起改。回傳 (金額, 是否觸頂)。"""
+    v = c['base'] / 100 * b
+    cap = c.get('base_cap') or 0
+    if cap and v > cap:
+        return cap, True
+    return v, False
 
 
 def _chrome():
@@ -113,6 +124,11 @@ h1 em{font-style:normal;color:#c2410c}
 .c2 small,.c1 small{font-size:18px;font-weight:500;color:#8a847c;margin-left:2px}
 .c2 s{display:block;text-decoration:none;font-size:19px;font-weight:600;margin-top:4px}
 .warn{color:#c4563a}
+/* 排行一頁超過 8 張時改密排：2026-12 收到 19 張卡，後段 11 列放不下 */
+.dense .sub{font-size:24px;margin-top:10px}.dense .legend{font-size:19px}
+.dense .list{margin-top:16px}.dense .row{padding:9px 0}
+.dense .nm{font-size:27px;line-height:1.22}.dense .nm s{font-size:18px;margin-top:2px}
+.dense .c1{font-size:24px}.dense .c2{font-size:26px}.dense .c3{font-size:21px}
 .foot{flex:0 0 auto;padding:24px 0 42px;border-top:3px solid #1a1a1a;
  display:flex;justify-content:space-between;align-items:flex-end;margin-top:18px}
 .foot b{font-size:28px;font-weight:800;display:block}
@@ -187,9 +203,11 @@ def make_math(CD, mid, fee):
     def back(c, jpy, scope='shop', newbie=True):
         b = bill(jpy)
         ts = tiers(c, scope, newbie)
-        # 標了 no_base 的加碼層不疊基本回饋（例如交通卡儲值不算一般消費）
-        v = 0 if any(t.get('no_base') for t in ts) else c['base'] / 100 * b
-        capped = False
+        # 標了 no_base 的加碼層不疊基本回饋（例如交通卡儲值不算一般消費）；
+        # transit_no 是官方寫明交通卡儲值不給回饋
+        nb = (any(t.get('no_base') for t in ts)
+              or (scope == 'transit' and c.get('transit_no')))
+        v, capped = (0, False) if nb else base_back(c, b)
         for t in ts:
             x = t['rate'] / 100 * b
             if t['cap'] and x > t['cap']:
@@ -247,8 +265,7 @@ def build(CD, mid, fee, rate_note):
     def plain_back(c, jpy=DEMO_JPY):
         b = bill(jpy)
         ts = plain_ts(c)
-        v = 0 if any(t.get('no_base') for t in ts) else c['base'] / 100 * b
-        capped = False
+        v, capped = (0, False) if any(t.get('no_base') for t in ts) else base_back(c, b)
         for t in ts:
             x = t['rate'] / 100 * b
             if t['cap'] and x > t['cap']:
@@ -357,8 +374,12 @@ def build(CD, mid, fee, rate_note):
                 '加碼額度用完的台幣帳單金額，超過之後只剩基本回饋。</div>'
                 f'<div class="list">{rows}</div>' + foot(idx, n))
 
-    out.append(('jp-card-02.png', page(rank_card(2, '①', ranked[:8], 1))))
-    out.append(('jp-card-03.png', page(rank_card(3, '②', ranked[8:], 9))))
+    # 兩張排行圖平分全部的卡（前段多一張），超過 8 張就密排
+    half = (len(ranked) + 1) // 2
+    out.append(('jp-card-02.png', page(rank_card(2, '①', ranked[:half], 1),
+                                       'dense' if half > 8 else '')))
+    out.append(('jp-card-03.png', page(rank_card(3, '②', ranked[half:], half + 1),
+                                       'dense' if len(ranked) - half > 8 else '')))
 
     # ── 4 新戶加碼 ──
     rows = ''
