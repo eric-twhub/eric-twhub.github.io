@@ -1,0 +1,511 @@
+{
+ "name": "Hokkaido",
+ "pages": {
+  "xmas": {
+   "_of": "c787a61e",
+   "crumb": "Christmas",
+   "navt": "🎄 Hokkaido Christmas Lights and Markets",
+   "title": "Hokkaido Christmas 2026: Sapporo White Illumination, Markets, Hakodate",
+   "desc": "Hokkaido Christmas 2026: Sapporo White Illumination (Odori until Dec 25), Munich Christmas Market, Hakodate Christmas Fantasy, Otaru canal lights, Tomamu Ice Village.",
+   "h1": "Christmas in Hokkaido 2026: Lights and Christmas Markets in Sapporo, Hakodate and Otaru",
+   "intro": [
+    "Hokkaido's Christmas lights are concentrated between <mark>Odori Park and Sapporo Station</mark> (the Sapporo White Illumination, <span lang=\"ja\">さっぽろホワイトイルミネーション</span>). Hakodate, Otaru and Asahikawa each have their own winter illuminations.",
+    "The main Odori Park display and the Christmas market both end on <mark>Dec 25</mark>, so they are gone if you come for New Year. Every listing below is based on the organizer's or venue's official site, and everything except the Tomamu Ice Village is free."
+   ],
+   "picks": [
+    "<b>Only one night in Sapporo?</b> The White Illumination and the Munich Christmas Market share the same park, Odori Park (the market is open until 21:00). From Dec 23 to 25 the lights stay on until 24:00 and Sapporo TV Tower is open until 22:30. Then walk up Ekimae-dori to the south exit of Sapporo Station, which is lit until 24:00 every night.",
+    "<b>Want to stay indoors out of the cold?</b> Sapporo Factory has a 15-meter giant Christmas tree in its atrium, lit 16:00 to 22:00, with a music and light show of about 5 minutes every hour on the hour.",
+    "<b>Going to Hakodate?</b> Hakodate Christmas Fantasy is in front of the Kanemori Red Brick Warehouses, with fireworks every night when the tree lights up at 18:00. The star-shaped illumination at Goryokaku stays on until 19:00, but Goryokaku Tower closes at 18:00, so go up before then if you want to see it from the tower.",
+    "<b>Going to Otaru?</b> The Blue Canal lights (<span lang=\"ja\">青の運河</span>) run from sunset to 22:30. The blue hour just after dark is the best time.",
+    "<b>Want to see a world of ice?</b> Tomamu Ice Village opens on Dec 20, but the ice houses open one by one depending on how well the ice freezes, and the Ice Chapel does not open until Jan 20."
+   ],
+   "faq": [
+    [
+     "How long does the Munich Christmas Market in Sapporo run, and what are the hours?",
+     "Nov 20 to Dec 25, 11:00 to 21:00 (last orders 20:45), in blocks 1 and 2 of Odori Park. Entry is free. Every stall takes credit cards or e-payments, and the original mug is sold together with a drink and is yours to keep."
+    ],
+    [
+     "Until when is the Sapporo White Illumination on at Odori Park?",
+     "The Odori site runs Nov 20 to Dec 25, 16:30 to 22:00, extended to 24:00 from Dec 23 to 25. After New Year you can still see the Ekimae-dori site (until Feb 11) and the Sapporo Station south exit, Minami 1-jo-dori and Red Brick sites (until Mar 14)."
+    ],
+    [
+     "When is Hakodate Christmas Fantasy?",
+     "Dec 1 to Dec 25. A Christmas tree floats on the sea in front of the Kanemori Red Brick Warehouses and is lit at 18:00 every night with fireworks. Free."
+    ],
+    [
+     "When are the Otaru Canal lights?",
+     "The Blue Canal runs Nov 1 to Jan 31, 2027, from sunset to 22:30, free. Evening canal cruises cost extra."
+    ],
+    [
+     "Is the Hoshino Resorts Tomamu Ice Village open at Christmas?",
+     "It opens on Dec 20, 17:00 to 22:00. Entry is ¥600 (age 7 and up; free for guests at designated Tomamu hotels). The ice houses open gradually depending on freezing conditions, and the Ice Chapel opens on Jan 20."
+    ],
+    [
+     "How late is Sapporo TV Tower open at Christmas?",
+     "Until 22:30 from Dec 23 to 25 (last observation deck entry 22:20); normally until 22:00. The tower warns that it gets very crowded after 16:30 and entry may be restricted."
+    ]
+   ],
+   "unverified": [
+    "Prices of mulled wine and mugs at the Munich Christmas Market: the official guide only says the mug and drink are sold as a set and you can take the mug home, with no amounts.",
+    "Christmas or winter illuminations in Noboribetsu, Niseko and Furano: no major events appear on the tourism association sites.",
+    "The farm Christmas event at Hoshino Resorts Tomamu (Dec 1 to 25): the official site shows only the title.",
+    "Whether Hakodate Christmas Fantasy adds extra fireworks on Dec 24 and 25.",
+    "This year's illumination dates for Stardust Avenue at Rusutsu Resort: not stated."
+   ],
+   "related": {
+    "/hakodate/christmas-fantasy/": [
+     "🎄 Hakodate Christmas Fantasy",
+     "Fireworks times and access"
+    ],
+    "/sapporo/observation-decks/": [
+     "🌆 Sapporo Observation Decks",
+     "Night views of the lights"
+    ],
+    "/hakodate/ropeway/": [
+     "🚡 Mt. Hakodate Ropeway",
+     "Fares and winter hours"
+    ],
+    "/sapporo/nightlife/": [
+     "🌃 Sapporo at Night",
+     "Susukino and Odori"
+    ],
+    "/sapporo/snow-festival/": [
+     "❄️ Sapporo Snow Festival 2027",
+     "The big winter event in February"
+    ]
+   }
+  },
+  "ny": {
+   "_of": "dacbe614",
+   "crumb": "New Year",
+   "navt": "🎍 Hokkaido New Year",
+   "title": "Hokkaido New Year 2026-27: Countdown, Hatsumode, Sunrise and Closures",
+   "desc": "Hokkaido New Year 2026-27: free Clock Tower night opening, Hokkaido Jingu hours, no Mt. Moiwa sunrise run, TV Tower closed Jan 1, trains, Niseko fireworks.",
+   "h1": "Hokkaido New Year 2026-27: Countdowns, Hatsumode, First Sunrise and What Is Closed",
+   "intro": [
+    "Over New Year in Hokkaido, first know what is not open: <mark>the Mt. Moiwa Ropeway's special New Year's Day sunrise run has been discontinued</mark>, <mark>Sapporo TV Tower is closed all day on Jan 1</mark>, Shiroi Koibito Park is closed on Jan 1 and 2, and the Mt. Hakodate Ropeway does not open until 10:00 on New Year's Day.",
+    "For transport, the Sapporo Subway runs on its weekend and holiday timetable from Dec 29 to Jan 3, and JR Hokkaido has announced no all-night or late-night extra trains for New Year's Eve. Every listing below is based on the official site of the organizer, shrine, temple or railway."
+   ],
+   "picks": [
+    "<b>New Year's Eve in Sapporo?</b> The Sapporo Clock Tower opens free from 23:00 on Dec 31 to 1:00 on Jan 1. It is currently the only New Year's Eve event in central Sapporo with an official announcement. During the day there are year-end concerts at 12:00, 15:00 and 18:00.",
+    "<b>For your first shrine visit of the year (hatsumode)</b>, go to Hokkaido Jingu. Last year it closed at 17:00 on New Year's Eve and did not reopen until 0:00 on Jan 1, so you could not get in between. The shrine has not announced this year's hours yet (last year they came out on Dec 11), so check again before you go.",
+    "<b>Want to see the first sunrise of the year (hatsuhinode)?</b> Both popular spots in central Sapporo are out this year (Mt. Moiwa's run is discontinued and the TV Tower is closed). Last year the Sapporo Teine ski area ran its lift up the mountain from 6:30 on New Year's Day for the sunrise, and Goryokaku Tower in Hakodate opened at 6:30, but neither has announced anything for this year.",
+    "<b>Spending New Year in Hakodate?</b> The shrine on the sea next to the Kanemori Red Brick Warehouses is lit up from Jan 1, and Yunokawa Onsen has free winter fireworks of about 10 minutes from 18:00 every Friday and Saturday in January.",
+    "<b>Transport</b>: every Saturday from Jan 2, three late-night local trains from Sapporo on the JR Chitose Line are canceled for snow removal, and other trains may also be suspended at short notice in heavy snow."
+   ],
+   "faq": [
+    [
+     "Where can I count down to New Year in Sapporo?",
+     "The only official event is at the Sapporo Clock Tower, which opens free from 23:00 on Dec 31 to 1:00 on Jan 1. No organizer has announced a countdown around Odori Park or the TV Tower. The Odori site of the White Illumination ends on Dec 25, but the Ekimae-dori and Sapporo Station south exit lights are still on over New Year."
+    ],
+    [
+     "Can I see the New Year's sunrise from Mt. Moiwa?",
+     "No. The Sapporo tourism association has announced that the Mt. Moiwa Ropeway's special New Year's Day sunrise run was discontinued from 2026, not just for this year."
+    ],
+    [
+     "Is Sapporo TV Tower open on New Year's Day?",
+     "No. The whole building is closed on Jan 1, 2027 and you cannot go inside at all. It is open as usual, 9:00 to 22:00, on Dec 30 and 31, and reopens from Jan 2."
+    ],
+    [
+     "Can I stay at Hokkaido Jingu until midnight on New Year's Eve?",
+     "Not last year: it was open 7:00 to 17:00 on Dec 31, then closed until 0:00 on Jan 1, and stayed open until 18:00 on New Year's Day. The shrine has not announced this year's New Year hours yet; last year they were announced on Dec 11."
+    ],
+    [
+     "Does the Sapporo Subway run all night on New Year's Eve?",
+     "The notice doesn't say so. From Dec 29 to Jan 3 every line runs on the weekend and holiday timetable, and during this period you can use the weekend and holiday one-day subway pass (Donichika Kippu)."
+    ],
+    [
+     "Can I see the sunrise from Mt. Hakodate on New Year's Day?",
+     "Not by ropeway. From Dec 31 to Jan 3 the first ropeway leaves at 10:00, the last trip up is 17:30 and the last trip down is 19:00, so go up early for the night view."
+    ]
+   ],
+   "unverified": [
+    "Hokkaido Jingu opening and closing hours for New Year 2026-27: the shrine site only lists amulets and charms so far, with no schedule yet (last year it was announced on Dec 11).",
+    "Whether JR Tower Observatory T38 opens specially for the first sunrise on New Year's Day: no year-end notice on the official site.",
+    "Whether Sapporo Teine, Goryokaku Tower and the Asahidake Ropeway open on the morning of Jan 1, 2027: not announced yet on the official sites.",
+    "Whether Hakodate Port or the Kanemori Red Brick Warehouses have a New Year's Eve countdown or fireworks: the official fireworks are only scheduled on Fridays and Saturdays in January and February.",
+    "Hatsumode hours at Hakodate Hachimangu, Otaru Sumiyoshi Shrine, Asahikawa Shrine and Tarumaesan Shrine in Tomakomai: no official shrine website available.",
+    "New Year's Eve bell ringing (joya no kane) open to the public in Hakodate and Otaru, and at other temples in Sapporo: only media lists, no temple websites.",
+    "Sapporo streetcar year-end timetable: the operator only says the timetable will be mostly unchanged.",
+    "Hakodate streetcar year-end timetable for this year: the latest official notice available is the 2024-25 edition (first tram on Jan 1 a little after 7:00, last tram a little after 20:00, no all-night service).",
+    "Whether Hoshino Resorts Tomamu has a countdown or fireworks on New Year's Eve: not stated."
+   ],
+   "related": {
+    "/sapporo/snow-festival/": [
+     "❄️ Sapporo Snow Festival 2027",
+     "The big winter event in February"
+    ],
+    "/hakodate/ropeway/": [
+     "🚡 Mt. Hakodate Ropeway",
+     "Fares and winter hours"
+    ],
+    "/sapporo/observation-decks/": [
+     "🌆 Sapporo Observation Decks",
+     "TV Tower, JR Tower, Mt. Moiwa"
+    ],
+    "/japan-fukubukuro/": [
+     "🛍️ Japan Lucky Bags 2027",
+     "Where to buy them on New Year's Day"
+    ]
+   }
+  }
+ },
+ "items": {
+  "札幌白色燈樹節 大通會場": {
+   "_of": "28b8997a",
+   "name": "Sapporo White Illumination: Odori Site",
+   "short": "Odori Park",
+   "where": "Odori Park (right outside Odori Station on the subway)",
+   "hours": "16:30 to 22:00; extended to 24:00 from Dec 23 to Dec 25 (may change without notice during the event)",
+   "fee": "Free (outdoor park; the official site lists no charges)",
+   "note": "The main display runs only until Christmas, Dec 25, and is gone from Odori by New Year. Same park as the Munich Christmas Market."
+  },
+  "札幌白色燈樹節 站前通會場": {
+   "_of": "b1bf7a95",
+   "name": "Sapporo White Illumination: Ekimae-dori Site",
+   "short": "Ekimae-dori",
+   "where": "Sapporo Ekimae-dori (the median strip of about 1.5 km from Sapporo Station to Susukino)",
+   "hours": "16:30 to 22:00; until 24:00 from Dec 23 to Dec 25",
+   "fee": "Free (street illumination)",
+   "note": "From this year the Odori to Susukino section has a programmed light sequence. Still lit over New Year."
+  },
+  "札幌白色燈樹節 南一條通會場": {
+   "_of": "cd42b2ee",
+   "name": "Sapporo White Illumination: Minami 1-jo-dori Site",
+   "short": "Minami 1-jo-dori",
+   "where": "Minami 1-jo Nishi 1 to 3-chome (about 3 minutes on foot from Odori Station on the subway)",
+   "hours": "16:30 to 22:00; until 24:00 from Dec 20 to Dec 25",
+   "fee": "Free (street illumination)",
+   "note": "Extended hours start on Dec 20, three days earlier than at the Odori site."
+  },
+  "札幌白色燈樹節 紅磚區會場": {
+   "_of": "37954c52",
+   "name": "Sapporo White Illumination: Red Brick Area Site",
+   "short": "Red Brick Office",
+   "where": "Kita 3-jo Plaza and the Former Hokkaido Government Office Building (Red Brick Office); about 5 minutes on foot from JR Sapporo Station",
+   "hours": "16:30 to 22:00 (start time adjusted to sunset); the Red Brick Office is lit until Feb 28",
+   "fee": "Free",
+   "note": "The Red Brick Office is a venue for the first time this year, with blue light on the red brick building."
+  },
+  "札幌白色燈樹節 札幌站南口站前廣場會場": {
+   "_of": "7ec4a2ce",
+   "name": "Sapporo White Illumination: Sapporo Station South Exit Plaza Site",
+   "short": "Sapporo Station south exit",
+   "where": "Station plaza at the south exit of JR Sapporo Station (right outside the station)",
+   "hours": "16:30 to 24:00 (start time adjusted to sunset)",
+   "fee": "Free",
+   "note": "The site that stays lit latest every night, with a light and sound show."
+  },
+  "札幌白色燈樹節 中島公園會場（SNOWFISH）": {
+   "_of": "a1195319",
+   "name": "Sapporo White Illumination: Nakajima Park Site (SNOWFISH)",
+   "short": "Nakajima Park",
+   "where": "Nakajima Park (right outside Nakajima Koen Station on the subway)",
+   "hours": "10:00 to 20:00",
+   "fee": "The official site does not mention a charge",
+   "booking": "The official site does not mention reservations",
+   "note": "New site in 2026: interactive inflatable light sculptures by the Australian team ENESS that you can walk inside. Not open yet at Christmas or New Year."
+  },
+  "函館冬季燈飾 八幡坂・開港通": {
+   "_of": "ec8b2172",
+   "name": "Hakodate Illumination: Hachiman-zaka and Kaiko-dori",
+   "short": "Hachiman-zaka",
+   "where": "Hachiman-zaka slope and Kaiko-dori in Motomachi, Hakodate (about 5 minutes on foot from Suehiro-cho tram stop)",
+   "hours": "Sunset to 22:00",
+   "fee": "Free (street illumination)",
+   "note": "From this year Hakodate's winter events are combined under the name \"Hakodate Winter Lights\"."
+  },
+  "函館冬季燈飾 函館站前・大門": {
+   "_of": "3bcad1eb",
+   "name": "Hakodate Illumination: Station Front and Daimon",
+   "short": "Hakodate Station",
+   "where": "JR Hakodate Station plaza to Daimon (Hakodate Ekimae intersection to Matsukaze-cho intersection)",
+   "hours": "Sunset to 22:00",
+   "fee": "Free",
+   "note": "The station plaza has a heart-shaped light photo spot this year."
+  },
+  "湯之川冬之燈": {
+   "_of": "1532bb52",
+   "name": "Yunokawa Winter Lights",
+   "short": "Yunokawa",
+   "where": "From the footbath at Yunokawa Onsen along the Samegawa River; near Yunokawa Onsen tram stop",
+   "hours": "Sunset to 22:00",
+   "fee": "Free",
+   "note": "If you stay at Yunokawa Onsen, you can see it on an after-dinner stroll."
+  },
+  "五稜星之夢燈飾（五稜郭）": {
+   "_of": "2452a94f",
+   "name": "Goryo Star Dream Illumination (Goryokaku)",
+   "short": "Goryokaku",
+   "where": "Around the moat of Goryokaku Park (about 15 minutes on foot from Goryokaku Koen-mae tram stop)",
+   "hours": "Sunset to 19:00",
+   "fee": "Free from the ground; the Goryokaku Tower observation deck requires a ticket",
+   "note": "The lights stay on until 19:00, but Goryokaku Tower is only open until 18:00 (ticket sales end 17:50), so to see the star shape from the tower go before 18:00. Because of stone wall repairs, the lights are on the outer side of the moat this year."
+  },
+  "小樽 青之運河": {
+   "_of": "90c831b6",
+   "name": "Otaru Blue Canal",
+   "short": "Otaru Canal",
+   "where": "Otaru Canal (Asakusa Bridge to Chuo Bridge, about 10 minutes on foot from JR Otaru Station)",
+   "hours": "Sunset to 22:30",
+   "fee": "Free",
+   "booking": "No reservation needed (evening canal cruises cost extra)",
+   "note": "Best in the blue hour just after sunset."
+  },
+  "雪之環旭川（舊：旭川街燈燈飾）": {
+   "_of": "d478a1dc",
+   "name": "Yukinowa Asahikawa (formerly Asahikawa Machi Akari Illumination)",
+   "short": "Asahikawa Station",
+   "where": "Asahikawa Station plaza, Heiwa-dori Shopping Park, 7-jo Ryokudo and Tokiwa Rotary (right outside JR Asahikawa Station)",
+   "hours": "Oct 30 to Nov 30: 17:30 to 23:00; Dec 1 to Feb 11: 16:30 to 23:00; Feb 12 to Mar 22: 17:30 to 23:00",
+   "fee": "Free",
+   "note": "Renamed in 2026, and the lights start about a month earlier than in past years. Searching the old name brings up the 2025 dates."
+  },
+  "星野 TOMAMU 冰之村": {
+   "_of": "14f4a7be",
+   "name": "Hoshino Resorts Tomamu Ice Village",
+   "short": "Ice Village",
+   "where": "Inside Hoshino Resorts Tomamu; resort shuttle from JR Tomamu Station",
+   "hours": "17:00 to 22:00 (last entry 21:30)",
+   "fee": "Entry ¥600 (age 7 and up); free for guests at Tomamu The Tower and RISONARE Tomamu (some plans excluded)",
+   "booking": "No reservation needed for entry; afternoon tea at the Ice Hotel (¥7,500) must be booked on the official site 3 days ahead",
+   "note": "Opens Dec 20, but the ice houses \"open one by one depending on freezing conditions\", so not all of them may be open around Christmas. The Ice Chapel does not open until Jan 20, 2027."
+  },
+  "白色戀人公園 冬季燈飾": {
+   "_of": "4b0e34db",
+   "name": "Shiroi Koibito Park Winter Illumination",
+   "short": "Shiroi Koibito",
+   "where": "Shiroi Koibito Park; about 7 minutes on foot from Miyanosawa Station on the Tozai subway line",
+   "hours": "Lights 16:00 to 19:00; park open 10:00 to 19:00; shorter hours on Dec 31 and Jan 3 (park 10:00 to 17:00), closed Jan 1 and 2",
+   "fee": "No charge listed for the illuminated area (the paid area is the chocolate factory tour)",
+   "note": "The whole park is closed on New Year's Day and Jan 2, so leave it out of New Year plans."
+  },
+  "札幌慕尼黑聖誕市集": {
+   "_of": "d9128bfd",
+   "name": "Munich Christmas Market in Sapporo",
+   "short": "Munich market",
+   "where": "Odori Park blocks 1 and 2 (about 1 minute on foot from Odori Station on the subway)",
+   "hours": "11:00 to 21:00 (last orders 20:45)",
+   "fee": "Free entry",
+   "note": "The 25th edition, with 43 stalls. Every stall takes credit cards, e-money and QR payments. The original mug is sold as a set with a drink and you can take it home (cup washing area in block 2); it is not a deposit system."
+  },
+  "函館聖誕夢幻節": {
+   "_of": "d35d8cd5",
+   "name": "Hakodate Christmas Fantasy",
+   "short": "Hakodate Christmas",
+   "where": "On the sea in front of the Kanemori Red Brick Warehouses",
+   "hours": "Tree lit 16:30 to 17:45 and 18:00 to 22:00 (from 18:00 on Dec 1); fireworks at the 18:00 lighting every night",
+   "fee": "Free",
+   "note": "Fireworks every night when the tree lights up at 18:00."
+  },
+  "札幌電視塔 聖誕延長營業": {
+   "_of": "0d04aff0",
+   "name": "Sapporo TV Tower Christmas Extended Hours",
+   "short": "Sapporo TV Tower",
+   "where": "East end of Odori Park (about 1 minute on foot from Odori Station on the subway)",
+   "hours": "Dec 23 to 25: 9:00 to 22:30 (last observation deck entry 22:20); normally 9:00 to 22:00",
+   "fee": "Observation deck ticket required",
+   "booking": "No priority entry; tickets bought through travel agencies also have to queue",
+   "note": "The tower warns it gets very crowded after 16:30 and entry may be restricted. The Odori site of the White Illumination is right below."
+  },
+  "藻岩山 山頂幸福之鐘聖誕裝飾": {
+   "_of": "94d19b84",
+   "name": "Mt. Moiwa Summit Happiness Bell Christmas Decorations",
+   "short": "Mt. Moiwa",
+   "where": "Mt. Moiwa summit observation deck; free shuttle bus from Ropeway Iriguchi tram stop",
+   "hours": "Lit from 16:00 every day; ropeway winter hours 11:00 to 22:00 (last trip up 21:30)",
+   "fee": "Lights free; ropeway ticket sold separately",
+   "booking": "No reservation needed (the official site also sells priority tickets for going up 17:00 to 21:00)",
+   "note": "Night view plus Christmas decorations; the ropeway ticket is separate."
+  },
+  "札幌工廠 巨型聖誕樹": {
+   "_of": "b77e5fb9",
+   "name": "Sapporo Factory Giant Christmas Tree",
+   "short": "Sapporo Factory",
+   "where": "Sapporo Factory atrium; about 7 minutes on foot from Bus Center-mae Station on the subway",
+   "hours": "16:00 to 22:00; music and light show of about 5 minutes every hour on the hour",
+   "fee": "Free",
+   "note": "The 34th year: a real fir about 15 meters tall with about 50,000 LEDs, viewed indoors so the cold is not a problem."
+  },
+  "舊日本郵船小樽分店 寫給聖誕老人的留言樹": {
+   "_of": "d97bc47c",
+   "name": "Former NYK Otaru Branch: Messages to Santa Tree",
+   "short": "Former NYK Building",
+   "where": "Former Nippon Yusen Otaru Branch (near the north end of Otaru Canal)",
+   "hours": "During the building's opening hours (not listed separately)",
+   "fee": "Event free; admission to the building as set by the venue",
+   "note": "Messages written on the Christmas tree inside are forwarded to the Santa Land in Hiroo Town."
+  },
+  "札幌市時計台 跨年臨時開館": {
+   "_of": "2a10c201",
+   "name": "Sapporo Clock Tower New Year's Eve Special Opening",
+   "short": "Clock Tower",
+   "where": "Sapporo Clock Tower (about 5 minutes on foot from Odori Station on the subway)",
+   "hours": "Dec 31: 8:45 to 20:10 (last entry 19:30); free opening 23:00 to 1:00 the next day; year-end concerts at 12:00, 15:00 and 18:00 on Dec 31",
+   "fee": "Free from 23:00 to 1:00; concerts are free but daytime admission is required",
+   "note": "The only New Year's Eve event in central Sapporo with an official announcement. Ring in the New Year inside the clock tower."
+  },
+  "淨恩寺 除夜之鐘": {
+   "_of": "5802de62",
+   "name": "Joonji Temple New Year's Eve Bell Ringing (Joya no Kane)",
+   "short": "Joonji",
+   "where": "Kotoni 3-jo 6-chome, Nishi-ku, Sapporo (about 5 minutes on foot from Kotoni Station on the Tozai subway line)",
+   "hours": "Dec 31 23:30 to Jan 1 1:00; New Year service in the main hall from midnight",
+   "fee": "The official site does not mention a charge",
+   "booking": "No numbered tickets; the official site says \"any visitor can ring it\", and you get a numbered bell-ringing certificate afterward",
+   "note": "Times come from an undated standing information page on the official site."
+  },
+  "北海道神宮 初詣": {
+   "_of": "57b364cd",
+   "name": "Hokkaido Jingu Hatsumode",
+   "short": "Hokkaido Jingu",
+   "where": "Miyanomori, Chuo-ku, Sapporo; about 15 minutes on foot from Maruyama Koen Station on the Tozai subway line",
+   "hours": "Last year: Dec 31 7:00 to 17:00 (closed after that); Jan 1 0:00 to 18:00; Jan 2 to 3 6:00 to 18:00; Jan 4 to 7 6:00 to 16:00; from Jan 8 7:00 to 16:00",
+   "fee": "Free",
+   "note": "Last year closing on Dec 31 moved earlier from 18:00 to 17:00, and on Jan 1 from 19:00 to 18:00. The gates stay closed from New Year's Eve evening until they reopen at 0:00. About 800,000 visitors over the first three days; traffic restrictions Dec 31 to Jan 4, parking ¥500 per car."
+  },
+  "藻岩山纜車 元旦日出特別運行": {
+   "_of": "993dc65f",
+   "name": "Mt. Moiwa Ropeway New Year's Day Sunrise Special Run",
+   "short": "Mt. Moiwa",
+   "where": "Mt. Moiwa",
+   "note": "Sapporo tourism association: the Mt. Moiwa Ropeway's special New Year's Day sunrise run was discontinued from 2026 (not just this year).",
+   "nh": "Discontinued"
+  },
+  "札幌電視塔 元旦全館休業": {
+   "_of": "9c361d73",
+   "name": "Sapporo TV Tower Closed on New Year's Day",
+   "short": "Sapporo TV Tower",
+   "where": "East end of Odori Park",
+   "hours": "Open as usual 9:00 to 22:00 on Dec 30 and 31; normal hours from Jan 2",
+   "note": "The whole building is closed on New Year's Day and you cannot go inside at all, so no sunrise view.",
+   "nh": "Closed Jan 1"
+  },
+  "函館山纜車 年末年始縮短營業": {
+   "_of": "d6c922fd",
+   "name": "Mt. Hakodate Ropeway Year-End Shorter Hours",
+   "short": "Mt. Hakodate",
+   "where": "Mt. Hakodate Ropeway base station (about 10 minutes on foot from Jujigai tram stop)",
+   "hours": "First ropeway 10:00, last trip up 17:30, last trip down 19:00; summit observation deck 10:00 to 19:00",
+   "fee": "Ropeway fares on the official site",
+   "note": "No early-morning service on New Year's Day, so you cannot take the ropeway up for the first sunrise. It closes at 19:00 on all four days, so go up early for the night view."
+  },
+  "五稜郭塔 元旦初日出特別營業": {
+   "_of": "e6f3361c",
+   "name": "Goryokaku Tower New Year's Day Sunrise Opening",
+   "short": "Goryokaku Tower",
+   "where": "Goryokaku Tower (about 15 minutes on foot from Goryokaku Koen-mae tram stop)",
+   "hours": "Last year opened at 6:30 on New Year's Day; lion dance on the observation deck after sunrise at about 7:04; normal 9:00 opening from Jan 2",
+   "fee": "Observation deck ticket required (price rises from Apr 1, 2027)",
+   "booking": "Last year no reservation was needed",
+   "note": "Not announced on the official site yet this year. The Hokkaido Tourism Organization page is the 2026 New Year's Day edition."
+  },
+  "札幌 Teine 滑雪場 元旦日出纜車": {
+   "_of": "cedcf022",
+   "name": "Sapporo Teine New Year's Day Sunrise Lift",
+   "short": "Mt. Teine",
+   "where": "Sapporo Teine ski area; bus from JR Teine Station",
+   "hours": "Last year the lift ran 6:30 to 12:00 on New Year's Day, with the sunrise at about 7:00 at the summit; rice cake toss at 7:30; free pork miso soup for the first 200 people from 6:00",
+   "fee": "Last year: morning special ticket ¥5,000; Summit Express one-way ticket ¥2,700 (sold before 8:30)",
+   "booking": "Last year no reservation was needed",
+   "note": "With Mt. Moiwa's run discontinued, one of the few early-morning New Year's Day openings near Sapporo. Not announced on the official site yet this year."
+  },
+  "冬之金森神社 海上神社許願": {
+   "_of": "caa800b1",
+   "name": "Winter Kanemori Shrine: Wishes at the Shrine on the Sea",
+   "short": "Kanemori Shrine",
+   "where": "The canal next to the Kanemori Red Brick Warehouses and the BAY Hakodate event plaza; about 5 minutes on foot from Jujigai tram stop",
+   "hours": "Lit sunset to 22:00; ema (wooden wish plaques) sold 10:00 to 19:00",
+   "fee": "Free to see; original ema ¥500 each",
+   "note": "After Christmas Fantasy is taken down, this takes over the same stretch of sea from New Year's Day."
+  },
+  "函館冬季煙火（湯之川溫泉）": {
+   "_of": "7453d8df",
+   "name": "Hakodate Winter Fireworks (Yunokawa Onsen)",
+   "short": "Yunokawa fireworks",
+   "where": "Coast near the mouth of the Matsukura River, Hakodate",
+   "hours": "Every Friday and Saturday in January, about 10 minutes from 18:00 (Jan 8, 9, 15, 16, 22, 23, 29, 30)",
+   "fee": "Free",
+   "note": "New in 2027. In February the fireworks move to the bay area (Midori no Shima)."
+  },
+  "白色戀人公園 元旦休館": {
+   "_of": "5746a5a7",
+   "name": "Shiroi Koibito Park Closed on New Year's Day",
+   "short": "Shiroi Koibito",
+   "where": "Shiroi Koibito Park; about 7 minutes on foot from Miyanosawa Station on the Tozai subway line",
+   "hours": "Dec 31 and Jan 3: 10:00 to 17:00; closed Jan 1 and 2",
+   "note": "The whole park is closed on Jan 1 and 2, and open until 17:00 on Dec 31 and Jan 3.",
+   "nh": "Closed Jan 1 and 2"
+  },
+  "札幌市營地下鐵 年末年始": {
+   "_of": "652159b3",
+   "name": "Sapporo Municipal Subway Year-End Schedule",
+   "short": "Sapporo Subway",
+   "where": "All of the Namboku, Tozai and Toho lines",
+   "hours": "Weekend and holiday timetable on all lines from Dec 29 to Jan 3; the notice mentions no extended or all-night service on New Year's Eve",
+   "fee": "During this period you can use the weekend and holiday one-day subway pass (Donichika Kippu)",
+   "note": "The Sapporo tourism association says the special extra trains for hatsumode in past years were discontinued last year, and this year's notice only mentions the weekend timetable. After unauthorized access to the transportation bureau website on Nov 9, some service information is suspended."
+  },
+  "JR 北海道 年末年始臨時列車": {
+   "_of": "d11168d1",
+   "name": "JR Hokkaido Year-End Extra Trains",
+   "short": "JR Hokkaido",
+   "where": "Hokkaido Shinkansen and limited express trains to Hakodate, eastern and northern Hokkaido",
+   "hours": "Extra Hayabusa trains on the Hokkaido Shinkansen and extra Hakodate Liner, Hokuto, Tokachi and Okhotsk services over the year-end period; Limited Express Kamui 15 and 36 are all reserved seats on Dec 25 to 31 and Jan 2 and 3",
+   "booking": "Buy reserved seats in advance",
+   "note": "The press release lists no all-night or late-night extra trains for New Year's Eve."
+  },
+  "JR 北海道 札幌圈除雪計畫停駛與大雪通報": {
+   "_of": "1859de5c",
+   "name": "JR Hokkaido Sapporo Area Snow Removal Cancellations and Heavy Snow Alerts",
+   "short": "Snow removal cancellations",
+   "where": "Chitose Line and Gakuen Toshi Line (late-night trains from Sapporo)",
+   "hours": "On Jan 2, 9, 16, 23 and 30 and Feb 6, 13, 20 and 27 (all Saturdays), three late-night local trains are canceled (including the 23:34 Chitose Line train from Sapporo to Chitose); the last train to Chitose at 23:59 from Sapporo still runs",
+   "note": "JR warns that other trains may also be suspended at short notice in heavy snow. Reduced service or earlier last trains are announced by the evening before; check train service information on the JR Hokkaido official site before you go."
+  },
+  "洞爺湖溫泉 燈飾隧道": {
+   "_of": "e940be28",
+   "name": "Lake Toya Onsen Illumination Tunnel",
+   "short": "Lake Toya light tunnel",
+   "where": "Nigiwai Plaza in the center of Lake Toya Onsen",
+   "hours": "Nov 1 to Feb 28: 17:00 to 22:00; Mar 1 to Apr 27: 18:00 to 22:00",
+   "note": "A tunnel of light about 70 meters long made of about 400,000 bulbs, right in the middle of the onsen town. If you stay at Lake Toya Onsen it is an easy evening walk."
+  },
+  "留壽都 大晦日煙火與火把滑行": {
+   "_of": "09f566ce",
+   "name": "Rusutsu New Year's Eve Fireworks and Torchlight Skiing",
+   "short": "Rusutsu fireworks",
+   "where": "West Mt. Ever slopes, Rusutsu Resort",
+   "hours": "Instructor formation skiing and torchlight skiing from 20:00; about 1,200 fireworks set to music at around 20:30",
+   "fee": "Free to watch; torchlight skiing ¥1,500 (skiers only)",
+   "booking": "Book torchlight skiing with the ski school by 17:00 on the day",
+   "note": "Free to watch whether you stay or come for the day. Limited free hot drinks near the West ticket office before it starts."
+  },
+  "二世古 Grand Hirafu 跨年煙火與倒數": {
+   "_of": "8a7c4d38",
+   "name": "Niseko Grand Hirafu New Year's Eve Fireworks and Countdown",
+   "short": "Niseko New Year",
+   "where": "Base of the Ace lift at Niseko Tokyu Grand Hirafu (near ALPEN NODE)",
+   "hours": "From 20:00 on Dec 31, over 1,000 fireworks with a Yotei taiko drum performance; restaurants in the same building open until 24:30 with a DJ countdown; from 10:00 on Jan 1, sake barrel opening and free sake (while it lasts)",
+   "note": "The venue is outdoors, so dress warmly. The free sake on New Year's Day is not served to anyone under 20 or driving; children get snacks and juice."
+  },
+  "旭山動物園 跨年休園": {
+   "_of": "e74d930e",
+   "name": "Asahiyama Zoo Closed Over New Year",
+   "short": "Asahiyama closed",
+   "where": "Asahiyama Zoo, Asahikawa",
+   "hours": "Winter hours 10:30 to 15:30 (last entry 15:00); closed Dec 30 to Jan 1; normal hours from Jan 2",
+   "note": "If you plan Asahikawa over New Year, the zoo has to go on Dec 29 or earlier, or Jan 2 or later.",
+   "nh": "Closed over New Year"
+  },
+  "大倉山展望台 年末年始休業": {
+   "_of": "97f74799",
+   "name": "Okurayama Observatory Year-End Closure",
+   "short": "Okurayama closed",
+   "where": "Okurayama Ski Jump Stadium (Chuo-ku, Sapporo)",
+   "hours": "Observation lift and observatory cafe closed Dec 31 to Jan 3; normal from Jan 4",
+   "note": "If you want a high spot in Sapporo for the New Year's sunrise, you cannot go up Okurayama on these days.",
+   "nh": "Closed over year-end"
+  }
+ }
+}
