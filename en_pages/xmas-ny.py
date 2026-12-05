@@ -27,7 +27,7 @@
 # 日期、今天有沒有、哪天開始、已結束、12/24・12/31 有哪些，都用中文那份資料與 _xny_state／_xny_next 當場算，英文檔只放文字。
 # 中文改了：那一項英文先不放、印「英文版待更新」；頁層級文字改了照樣出頁（免得中文頁的切換鈕變死連結）但印待更新。
 # 翻譯檔缺整區、或那頁沒有任何一項有英文，就不出那頁並印待更新。
-# 對照與骨架工具：scratchpad 的 xny_check.py（同一套雜湊定義）。
+# 對照與骨架工具：python3 en_pages/xmas_ny_check.py <地區>（同一套雜湊定義；中文改過後跑，會列出要改的頁與項目）。
 if 'XNY' in globals() and XNY.get('regions'):
     _EXNY_TXT = ('name', 'short', 'where', 'hours', 'fee', 'booking', 'note', 'nh')
     _EXNY_CATS = {'illum': ('🎄', 'Illuminations'), 'market': ('🎁', 'Christmas markets'), 'xmas': ('🎅', 'Christmas events'),
