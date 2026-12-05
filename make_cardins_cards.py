@@ -41,10 +41,10 @@ def build(d):
              f'<div><b>{len(cmp_)}</b><span>張卡<br>逐張查證</span></div>'
              f'<div><b>{len(cond)}</b><span>條共通的<br>生效條件</span></div>'
              f'<div><b>{len(no_inc)}</b><span>張沒有<br>旅行不便險</span></div>'
-             '<div><b>70%</b><span>非健保身分<br>只賠這麼多</span></div></div>'
+             '<div><b>70%</b><span>玉山、永豐、滙豐<br>非健保只賠</span></div></div>'
              '<div class="note">最容易踩的一條：'
              '<b>必須用這張卡付清全部票款</b>。哩程換票只刷機場稅、'
-             '用點數折抵、優惠票未達票面三成，條款逐條查過的十家一致不理賠。</div>'
+             '用點數折抵、優惠票未達票面三成，多數銀行的條款都寫明不理賠。</div>'
              + foot(1, N, fn))
     out.append(('ci-01.png', page(cover, 'cover')))
 
@@ -96,11 +96,11 @@ def build(d):
         rows = ''.join(
             f'<div class="blk"><b><i>{i:02}</i>{E(k)}</b><s>{E(v)}</s></div>'
             for i, (k, v) in enumerate(part, 1 + j * 4))
-        inner = ('<div class="kick">十家一致的規則</div>'
+        inner = ('<div class="kick">各家的生效規則</div>'
                  f'<h1>保險生效的<em> {len(items)} 個條件 '
                  f'{"①" if j == 0 else "②"}</em></h1>'
-                 + ('<div class="sub">這些不是單一銀行自訂，條款逐條查過的十家都這樣寫。'
-                    '任何一條沒滿足，保額再高都用不到。</div>' if j == 0 else '')
+                 + ('<div class="sub">多數銀行都有這些規定，用語和範圍各家不同，'
+                    '每條都寫了是哪幾家。任何一條沒滿足，保額再高都用不到。</div>' if j == 0 else '')
                  + f'<div class="list">{rows}</div>' + foot(5 + j, N, fn))
         out.append((f'ci-0{5 + j}.png', page(inner)))
 
@@ -116,8 +116,8 @@ def build(d):
                 extra = (extra + '　' if extra else '') + v['但書']
         rows += (f'<div class="blk"><b><i>·</i>{E(k)}</b>'
                  f'<s>{E(body)}' + (f'<br>{E(extra)}' if extra else '') + '</s></div>')
-    inner = ('<div class="kick">兩條常被當成單一銀行規定的</div>'
-             '<h1>其實是<em>共通條款</em></h1>'
+    inner = ('<div class="kick">兩條很少人知道的折扣</div>'
+             '<h1>不是每家都有，<em>看你哪一家</em></h1>'
              f'<div class="list">{rows}</div>' + foot(7, N, fn))
     out.append(('ci-07.png', page(inner)))
 

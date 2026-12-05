@@ -1,5 +1,5 @@
 {
- "checked": "2026-10-22",
+ "checked": "2026-11-24",
  "fx_fee": {
   "typical": 1.5,
   "amex": 2.0,
@@ -144,7 +144,7 @@
     "why": "星展的機場外圍停車頁只列六張高階卡，eco 永續卡不在內。它有的是機場接送優惠價，一年 4 次，那不是停車。",
     "src": "https://www.dbs.com.tw/personal-zh/cards/dbs-cards-benefits/airport-parking.page"
    },
-   "checked": "2026-10-22",
+   "checked": "2026-12-06",
    "areas": "日本、韓國、泰國、新加坡、美洲地區、歐洲地區",
    "areas_note": "官方注意事項逐一列出這六個，沒有國家數量的說法。認定看收單機構設定的商店國別，且交易幣別非新臺幣，帳單上還要同時列示該筆的國外交易手續費"
   },
@@ -1068,7 +1068,7 @@
     "why": "2026 年的指定卡別只有 LINE Pay 鼎極卡，那是邀約制，官網寫近一年累積消費滿 36 萬才有機會獲邀。一般申辦得到的 LINE Pay 御璽卡與晶緻卡不在名單上。",
     "src": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_additional/cc_add_index/cc_add_airportparking.html"
    },
-   "checked": "2026-10-22",
+   "checked": "2026-12-06",
    "areas": "不限國家",
    "areas_note": "官方認定的是「國外實體商店消費」，沒有限定哪些國家",
    "points_unknown": "這張卡的回饋發的是 LINE POINTS。「1 點折抵 1 元」只出現在 LINE Pay 的行銷頁（該頁寫「1點=1元」「折抵消費無上限」），LINE POINTS 使用條款與 LINE Pay 服務條款裡都沒有兌換率的條文，所以這是行銷說法不是條款保證。另外停卡之後點數會怎樣，官方查不到：LINE POINTS 綁的是 LINE 帳號不是信用卡，官方條款沒有把信用卡停卡和點數連在一起。2026-10-22 查證時中國信託的卡片頁回 HTTP 202、零位元組，讀不到，所以活動辦法那邊怎麼寫也沒驗到。",
@@ -1118,7 +1118,7 @@
     "src": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_additional/cc_add_index/cc_add_airportparking.html"
    },
    "transit_unknown": "中信的「不回饋交易項目」公告（適用 2026/1/1 至 12/31）把儲值卡、儲值金含自動儲值列為不給回饋，但沒有點名日本的交通卡或 Suica。Apple 錢包儲值 Suica 算不算這一項，公告沒有直接講，所以不替它填數字，也不說它一定沒有。",
-   "checked": "2026-10-22",
+   "checked": "2026-12-06",
    "areas": "不限國家",
    "areas_note": "官方認定的是「國外實體商店」，沒有限定哪些國家",
    "points_unknown": "這張卡的回饋發的是 OPENPOINT，而 2026-10-22 這一輪完全沒查到它的官方規則：openpoint.com.tw 只回一個導向登入的空頁，中國信託的卡片頁回 HTTP 202、零位元組。所以 1 點值多少、效期多久、停卡後會不會失效、能不能轉讓，本站一項都查不到。上面的試算用「1 點約 1 元」估，那是本站的假設，沒有官方依據。",
@@ -1148,7 +1148,7 @@
      "cap": 200,
      "cap_unit": "每帳單週期",
      "scope": "shop",
-     "cond": "需申辦本行帳戶（含 iLEO 數位帳戶）自動扣繳卡費與電子帳單，紙本與電子帳單併行者不適用。限實體卡及當地幣別結帳，須面對面交易不含網購。官方明文「儲值不列入計算」"
+     "cond": "需申辦本行帳戶（含 iLEO 數位帳戶）自動扣繳卡費與電子帳單，紙本與電子帳單併行者不適用。限實體卡及當地幣別結帳，須面對面交易不含網購。官方明文「儲值不列入計算」。消費交易日要在 2026/7/1 至 2026/12/31，而且要在 2027/1/15 前請款入帳才算"
     },
     {
      "label": "新戶加碼",
@@ -1250,7 +1250,7 @@
     "src": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685937",
     "has": true
    },
-   "checked": "2026-10-22",
+   "checked": "2026-12-06",
    "areas": "不限國家",
    "areas_note": "基本與加碼都以「海外外幣消費」認定；指定通路那層按通路名單不按國家"
   },
@@ -1448,7 +1448,7 @@
    "name": "滙豐 Live+ 現金回饋卡",
    "slug": "hsbc-liveplus",
    "plan": "三大通路＋精選國家餐飲",
-   "period": "2026/10/1 – 2026/12/31",
+   "period": "2026/10/1 – 2027/3/31（官方已公告 2027/1/1 起延長到 3/31，辦法不變）",
    "src": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/live-plus/cashback-cash-points-method.pdf",
    "src_name": "滙豐官方現金積點活動辦法",
    "base": 0.88,
@@ -1520,9 +1520,10 @@
     "why": "滙豐把卡分三組，免費天數只給旅人卡與卓越理財卡，其餘信用卡是特約停車場折扣：星威 7 折、大鵬 8 折，農曆春節與連假不適用。",
     "src": "https://www.hsbc.com.tw/credit-cards/benefits/airport-parking/"
    },
-   "checked": "2026-10-22",
+   "checked": "2026-12-06",
    "areas": "三大通路不限國家；餐飲加碼限 7 國（含日本）",
-   "areas_note": "三大通路 3% 條款未限國家，官方範例就列了香港迪士尼；精選國家餐飲 1% 限日本、新加坡、馬來西亞、越南、菲律賓、印度、斯里蘭卡當地實體交易"
+   "areas_note": "三大通路 3% 條款未限國家，官方範例就列了香港迪士尼；精選國家餐飲 1% 限日本、新加坡、馬來西亞、越南、菲律賓、印度、斯里蘭卡當地實體交易",
+   "_2026-12-06_複查": "產品頁公告：「現金積點活動辦法適用期間即將於2026年12月31日屆滿，本行提前通知新活動辦法維持不變，有效期間為 2027年1月1日至2027年3月31日」https://www.hsbc.com.tw/credit-cards/products/liveplus/ 。PDF 各層費率、上限、MCC 與 10-22 一致"
   },
   {
    "name": "聯邦 M 卡",
