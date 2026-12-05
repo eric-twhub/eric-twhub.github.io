@@ -5,7 +5,7 @@
 # 英文頁拿掉的：每張卡的「台灣」那一行、日本那一行裡跟台灣比較的半句、「駕照譯本」（講台灣駕照，不改寫成國際駕照的說法）、
 # Trip.com 租車 cta、連到只有中文的駕照譯本頁與 eSIM 頁。NOC 英文頁存在才連過去，否則只留文字。
 if 'DH' in globals():
-    _EDH_OF = '8652a096'
+    _EDH_OF = '274a639e'
 
     _EDH_CSS = ('<style>'
                 '.thc{border:1px solid var(--line);border-left:4px solid var(--acc);'
@@ -115,7 +115,7 @@ if 'DH' in globals():
               'pedestrians is itself a duty, not a courtesy.',
         'note': 'Stopping is a legal duty: not stopping when a pedestrian is about to use a crossing is '
                 '<span lang="ja">横断歩行者等妨害等</span> (ōdan hokōsha tō bōgai tō: obstructing pedestrians at a crossing; Road '
-                'Traffic Act, Article 38). The fine for a standard car is ¥9,000, one of the heaviest on this page.',
+                'Traffic Act, Article 38). The fine for a standard car is ¥9,000: together with not keeping a safe distance on expressways, the heaviest on this page.',
      },
     }
     # before：以 page 對應；None 是刻意不放（駕照譯本講台灣駕照）
