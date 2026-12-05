@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-06-kaohsiung-tokyo",
- "generated": "2026-12-06 06:30",
+ "generated": "2026-12-06 07:35",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -27,7 +27,7 @@
   "12 月出發的票，每天最便宜的平均要 NT$11,158（25 天有紀錄），這張低 12%"
  ],
  "med": 14947,
- "n_rt": 220,
+ "n_rt": 222,
  "others": [
   {
    "o": "KHH",
