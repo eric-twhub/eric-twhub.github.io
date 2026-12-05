@@ -1,0 +1,45 @@
+{
+ "page": "/en/osaka/burlesque/",
+ "dir": "osaka-burlesque",
+ "_說明": "英文版 Burlesque 大阪頁的插圖牆，圖與中文版共用（illust/sp/osaka-burlesque/），說明文字是 osaka-burlesque.json 的英文版；before／end_of 對的是英文頁的 h2，只對固定會出現的 h2（表演內容那段可能因中文改過而暫時不出現）",
+ "blocks": [
+  {
+   "before": "Prices: booking by the day before is cheaper",
+   "h2": "What it's like inside",
+   "intro": "A 4th-floor venue with 124 seats and three girls' dance shows a night.",
+   "gallery": [
+    [
+     "stage",
+     "The official site describes a fantasy stage show by cute girls, with a luxurious interior and the latest equipment"
+    ],
+    [
+     "shows",
+     "Three shows a night, starting at 20:10, 22:10 and 1:00 a.m., with doors opening at least 40 minutes before each"
+    ],
+    [
+     "adv",
+     "Book on the official site by the day before and a regular seat for shows 1 and 2 is ¥1,100 cheaper than on the day"
+    ],
+    [
+     "glow",
+     "The two-show plan comes with a light stick; the oshi plan includes a photo card of the performer you pick and a toast ticket"
+    ]
+   ]
+  },
+  {
+   "end_of": "Prices: booking by the day before is cheaper",
+   "remind": [
+    [
+     "r-adv",
+     "Book by the day before",
+     "Booking on the day or walking in costs ¥1,100 more for a regular seat; for show 3 the gap is bigger."
+    ],
+    [
+     "r-3rd",
+     "Show 3 costs more",
+     "The show 3 price includes an extra 15% service charge, so expect to pay more for the late show."
+    ]
+   ]
+  }
+ ]
+}
