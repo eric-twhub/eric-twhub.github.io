@@ -6,7 +6,7 @@
 # 這頁沒有 KKday／Klook 商品（中文段落本身也沒有），所以 en_foot() 不帶分潤揭露。
 if 'TP' in globals() and '_tp_n' in globals():
     import re as _etp_re
-    _ETP_OF = '0ca576f1'
+    _ETP_OF = '391a75cd'
 
     _ETP_JA = _etp_re.compile(r'[　-ヿ㐀-鿿＀-￯]+')
 
@@ -178,20 +178,22 @@ if 'TP' in globals() and '_tp_n' in globals():
         'alt': {
             't': 'The Ginza shop has closed, but the brand has eight more in Tokyo',
             'body': 'What closed was the Ginza shop (both the B2 standing bar and the 10F conveyor-belt restaurant in Ginza Novo closed together). '
-                    'The Nemuro Hanamaru brand itself is still going, and the Tokyo list on its official site still shows eight shops. '
+                    'The Nemuro Hanamaru brand itself is still going, and the Tokyo list on its official site shows eight shops. '
                     'There are two shop types: 回転寿司 (kaiten-zushi) is conveyor-belt sushi where you sit, and 立食い寿司 (tachigui-zushi) '
-                    'is sushi eaten standing. The Ginza shop in the reply was conveyor-belt, so the only true equivalents are KITTE Marunouchi '
-                    'and Korakuen; the rest are standing bars.',
+                    'is sushi eaten standing. The Ginza shop in the reply was conveyor-belt, so the same-type alternatives are these four: KITTE '
+                    'Marunouchi, Korakuen, Ikebukuro and Shinjuku; the rest are standing bars.',
             'list': [('Conveyor belt', 'KITTE Marunouchi', 'JP TOWER 5F, 2-7-2 Marunouchi, Chiyoda-ku'),
                      ('Conveyor belt', 'Metro M Korakuen', 'Metro M Korakuen 5F, 1-2-3 Kasuga, Bunkyo-ku'),
                      ('Conveyor belt', 'Yodobashi Ikebukuro', 'Yodobashi HD Ikebukuro Bldg 8F, 1-28-1 Minami-Ikebukuro, Toshima-ku'),
+                     ('Conveyor belt', 'Meiji Yasuda Shinjuku Bldg', 'Meiji Yasuda Shinjuku Bldg B1F, 1-9-1 Nishi-Shinjuku, Shinjuku-ku; '
+                      'opened Nov 28, 2026, west exit of Shinjuku Station'),
                      ('Standing', 'Tokyo Midtown Yaesu', 'B1F, 2-2-1 Yaesu, Chuo-ku'),
                      ('Standing', 'Marunouchi OAZO', 'B1F, 1-6-4 Marunouchi, Chiyoda-ku'),
-                     ('Standing', 'ecute EDITION Shimbashi', 'Inside JR Shimbashi Station, 2-17-14 Shimbashi, Minato-ku'),
                      ('Standing', 'Kinshicho TERMINA', 'TERMINA 1F, 3-14-5 Kotobashi, Sumida-ku'),
                      ('Standing', 'GRANDUO Kamata', 'West Building 1F, 7-68-1 Nishi-Kamata, Ota-ku')],
-            'note': 'In that official list, the two Ginza shops show only their name and address, without the live waiting-status column '
-                    '(現在のお待ち状況) that every other shop has; the other eight all have it. The closure notice itself was posted separately on the news page.',
+            'note': 'The two Ginza shops are no longer in the official list. The Meiji Yasuda Shinjuku Building shop opened on Nov 28, 2026; '
+                    'ecute EDITION Shimbashi, closed temporarily from Jun 15, was announced as permanently closed on Nov 2. '
+                    'The closure and new-shop notices are posted on the news page (新着情報).',
             'src_name': 'Nemuro Hanamaru official site: shops by area (in Japanese)'}},
      '文房堂 神田本店': {
         'en': 'Bumpodo, Kanda main shop', 'cat': 'Art supplies and stationery',
@@ -366,7 +368,7 @@ if 'TP' in globals() and '_tp_n' in globals():
      '秋葉原唐吉八樓': ('Akihabara Don Quijote, 8th floor', 'AKB48 Theater', 'That floor is the theater'),
      '根室花まる 銀座店': ('Nemuro Hanamaru Ginza', 'Closed on Sep 23, 2026',
                      'Per the official notice, the building changed owners. The brand has eight more shops in Tokyo, '
-                     'but only two are the same conveyor-belt type'),
+                     'and four of them are the same conveyor-belt type'),
      'とんかつ田的岩中豚': ('岩中豚 pork at Tonkatsu 田', 'One of the brand-name pork types that change monthly',
                     "It isn't always on the menu; it depends on the month"),
     }
@@ -548,7 +550,7 @@ if 'TP' in globals() and '_tp_n' in globals():
      ('Could a recommended place have closed?',
       'Yes. Nemuro Hanamaru Ginza has: its official site announced it closed on Sep 23, 2026 because the building changed owners. '
       "The reply wasn't wrong; the shop was open when it was written. That's why every place needs checking, and finding a place closed "
-      "isn't the end of it: the brand still has eight shops in Tokyo, listed in that card, with the two that are conveyor-belt sushi "
+      "isn't the end of it: the brand still has eight shops in Tokyo, listed in that card, with the four that are conveyor-belt sushi "
       'like the Ginza shop marked.'),
      ('What do the interaction counts mean?',
       "Likes show how many people agree; shares are closer to 'I'm saving this to eat there'. The two don't always move together: "
