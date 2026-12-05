@@ -1,0 +1,5577 @@
+{
+ "_說明": "車站美食英文版的翻譯，給 en_pages/station-food.py 用；店名、類型、車站名取自 Tabelog 英文版（tabelog.com/en/），住宿名取自 Trip.com 英文版。",
+ "stations": {
+  "oshiage": {
+   "_of": "dfd25c40",
+   "name": "Oshiage Station",
+   "station": "Oshiage",
+   "lines": "Tokyo Skytree Line, Hanzomon Line, Keisei Oshiage Line, Toei Asakusa Line",
+   "suffix": "(near Tokyo Skytree)"
+  },
+  "kinshicho": {
+   "_of": "52e5dd07",
+   "name": "Kinshicho Station",
+   "station": "Kinshicho",
+   "lines": "JR Sobu Line, Hanzomon Line",
+   "suffix": ""
+  },
+  "shinjuku": {
+   "_of": "24ff4d42",
+   "name": "Shinjuku Station",
+   "station": "Shinjuku",
+   "lines": "JR Yamanote, Chuo and Saikyo Lines, Odakyu Line, Keio Line, Marunouchi Line, Toei Shinjuku Line, Oedo Line",
+   "suffix": ""
+  },
+  "shibuya": {
+   "_of": "7a149338",
+   "name": "Shibuya Station",
+   "station": "Shibuya",
+   "lines": "JR Yamanote and Saikyo Lines, Tokyu Toyoko and Den-en-toshi Lines, Keio Inokashira Line, Ginza, Hanzomon and Fukutoshin Lines",
+   "suffix": ""
+  },
+  "ikebukuro": {
+   "_of": "3d0734ac",
+   "name": "Ikebukuro Station",
+   "station": "Ikebukuro",
+   "lines": "JR Yamanote and Saikyo Lines, Tobu Tojo Line, Seibu Ikebukuro Line, Marunouchi, Yurakucho and Fukutoshin Lines",
+   "suffix": ""
+  },
+  "ueno": {
+   "_of": "ad6c225a",
+   "name": "Ueno Station",
+   "station": "Ueno",
+   "lines": "JR Yamanote and Keihin-Tohoku Lines, Shinkansen, Ginza and Hibiya Lines",
+   "suffix": ""
+  },
+  "asakusa": {
+   "_of": "23b30ddd",
+   "name": "Asakusa Station",
+   "station": "Asakusa",
+   "lines": "Ginza Line, Toei Asakusa Line, Tobu Skytree Line",
+   "suffix": "(around Senso-ji)"
+  },
+  "ginza": {
+   "_of": "74d4c8d9",
+   "name": "Ginza Station",
+   "station": "Ginza",
+   "lines": "Ginza, Marunouchi and Hibiya Lines",
+   "suffix": ""
+  },
+  "tokyo-station": {
+   "_of": "dd95aafa",
+   "name": "Tokyo Station",
+   "station": "Tokyo",
+   "lines": "JR Yamanote, Chuo and Keihin-Tohoku Lines, Shinkansen, Marunouchi Line",
+   "suffix": "(Marunouchi, Yaesu, Nihombashi)"
+  },
+  "akihabara": {
+   "_of": "f6b38861",
+   "name": "Akihabara Station",
+   "station": "Akihabara",
+   "lines": "JR Yamanote, Keihin-Tohoku and Sobu Lines, Hibiya Line, Tsukuba Express",
+   "suffix": ""
+  },
+  "umeda": {
+   "_of": "8b2084bb",
+   "name": "Umeda and Osaka Station",
+   "station": "Umeda",
+   "lines": "JR Osaka Station, Umeda on the Midosuji Line, Osaka-umeda on the Hankyu and Hanshin lines, Higashi-Umeda on the Tanimachi Line, Nishi-Umeda on the Yotsubashi Line",
+   "suffix": ""
+  },
+  "namba": {
+   "_of": "eb75dd0c",
+   "name": "Namba Station",
+   "station": "Namba",
+   "lines": "Midosuji, Yotsubashi and Sennichimae Lines, Nankai Namba, Osaka-Namba on the Kintetsu and Hanshin lines, JR Namba",
+   "suffix": "(Dotonbori, Sennichimae)"
+  },
+  "shinsaibashi": {
+   "_of": "c3352815",
+   "name": "Shinsaibashi Station",
+   "station": "Shinsaibashi",
+   "lines": "Midosuji Line, Nagahori Tsurumi-ryokuchi Line",
+   "suffix": ""
+  },
+  "tennoji": {
+   "_of": "8b4ebca6",
+   "name": "Tennoji Station",
+   "station": "Tennoji",
+   "lines": "JR Osaka Loop, Yamatoji and Hanwa Lines, Midosuji and Tanimachi Lines, Kintetsu Osaka-Abenobashi Station",
+   "suffix": "(Abeno)"
+  },
+  "shin-osaka": {
+   "_of": "33478ff2",
+   "name": "Shin-Osaka Station",
+   "station": "Shin-Osaka",
+   "lines": "Tokaido and Sanyo Shinkansen, JR Kyoto Line, Midosuji Line",
+   "suffix": ""
+  },
+  "tsuruhashi": {
+   "_of": "6ac38264",
+   "name": "Tsuruhashi Station",
+   "station": "Tsuruhashi",
+   "lines": "JR Osaka Loop Line, Kintetsu, Sennichimae Line",
+   "suffix": ""
+  },
+  "shinsekai": {
+   "_of": "50ef3658",
+   "name": "Shinsekai and Dobutsuen-mae Station",
+   "station": "Dobutsuen-mae",
+   "lines": "Midosuji and Sakaisuji Lines (Shin-Imamiya Station on the JR and Nankai lines is next to it)",
+   "suffix": "(around Tsutenkaku)"
+  },
+  "nipponbashi": {
+   "_of": "444a8952",
+   "name": "Nippombashi Station (Osaka)",
+   "station": "Nippombashi",
+   "lines": "Sakaisuji and Sennichimae Lines, Kintetsu",
+   "suffix": "(around Kuromon Market)"
+  },
+  "kyoto-station": {
+   "_of": "908ccc78",
+   "name": "Kyoto Station",
+   "station": "Kyoto",
+   "lines": "JR Tokaido Shinkansen, JR Kyoto, Biwako, Sagano and Nara Lines, Karasuma subway line, Kintetsu Kyoto Line",
+   "suffix": ""
+  },
+  "kawaramachi": {
+   "_of": "e949f4e2",
+   "name": "Kyoto-kawaramachi Station",
+   "station": "Kyoto-kawaramachi",
+   "lines": "Hankyu Kyoto Line",
+   "suffix": "(Shijo-Kawaramachi, Nishiki Market)"
+  },
+  "gion-shijo": {
+   "_of": "daaaea50",
+   "name": "Gion-shijo Station",
+   "station": "Gion-shijo",
+   "lines": "Keihan Main Line",
+   "suffix": "(Gion, Pontocho)"
+  },
+  "shijo": {
+   "_of": "32670116",
+   "name": "Shijo and Karasuma Station",
+   "station": "Shijo",
+   "lines": "Shijo on the Karasuma subway line, connected underground to Karasuma on the Hankyu Kyoto Line",
+   "suffix": ""
+  },
+  "sanjo": {
+   "_of": "636859f8",
+   "name": "Sanjo Station (Kyoto)",
+   "station": "Sanjo",
+   "lines": "Keihan Main Line, Oto Line (Sanjo Keihan on the Tozai subway line is next to it)",
+   "suffix": ""
+  },
+  "kiyomizu-gojo": {
+   "_of": "25027fed",
+   "name": "Kiyomizu-gojo Station",
+   "station": "Kiyomizu-gojo",
+   "lines": "Keihan Main Line",
+   "suffix": "(towards Kiyomizu-dera)"
+  },
+  "nijo": {
+   "_of": "c0bfc5fb",
+   "name": "Nijo Station",
+   "station": "Nijo",
+   "lines": "JR Sagano Line, Tozai subway line",
+   "suffix": "(near Nijo Castle)"
+  },
+  "fushimi-inari": {
+   "_of": "ef8bd97c",
+   "name": "Fushimi Inari and Inari Station",
+   "station": "Inari",
+   "lines": "JR Nara Line (Fushimi-Inari Station on the Keihan Main Line is nearby)",
+   "suffix": "(Fushimi Inari Taisha)"
+  },
+  "demachiyanagi": {
+   "_of": "15330d46",
+   "name": "Demachiyanagi Station",
+   "station": "Demachiyanagi",
+   "lines": "Keihan Oto Line, Eizan Railway",
+   "suffix": "(near Shimogamo Shrine)"
+  },
+  "arashiyama": {
+   "_of": "7a10d7b6",
+   "name": "Arashiyama Station",
+   "station": "Arashiyama",
+   "lines": "Randen (Keifuku) Arashiyama Main Line",
+   "suffix": "(near Togetsukyo Bridge)"
+  }
+ },
+ "shops": {
+  "13000036": [
+   "ラ･メゾン･デュ･ショコラ 丸の内店",
+   "La Maison du Chocolat Marunouchi ten"
+  ],
+  "13000145": [
+   "アピシウス",
+   "APICIUS"
+  ],
+  "13000153": [
+   "RESTAURANT PRUNIER",
+   "RESTAURANT PRUNIER"
+  ],
+  "13000336": [
+   "ぼたん",
+   "Sukiyaki-Botan"
+  ],
+  "13000337": [
+   "近江屋洋菓子店",
+   "Omiya Yogashi Ten"
+  ],
+  "13000342": [
+   "竹むら",
+   "Takemura"
+  ],
+  "13000346": [
+   "明神下 神田川 本店",
+   "Myojinshita Kandagawa Honten"
+  ],
+  "13000377": [
+   "トプカ 神田本店",
+   "Topca Kanda honten"
+  ],
+  "13000379": [
+   "丸五",
+   "Tonkatsu Marugo"
+  ],
+  "13000495": [
+   "西洋料理 島",
+   "Western Ryori Shima"
+  ],
+  "13000510": [
+   "シェ・イノ",
+   "Chez Inno"
+  ],
+  "13000735": [
+   "自家焙煎珈琲 凡",
+   "Jikabaisen Coffee Bon"
+  ],
+  "13000760": [
+   "一滴八銭屋",
+   "Itteki Hassenya"
+  ],
+  "13000779": [
+   "ささもと 新宿店",
+   "Sasamoto Shinjuku ten"
+  ],
+  "13000808": [
+   "らぁめん 満来",
+   "Ramen Manrai"
+  ],
+  "13000836": [
+   "追分だんご本舗 新宿本店",
+   "Oiwake Dango Honpo Shinjuku honten"
+  ],
+  "13000880": [
+   "ガンジー",
+   "Gandhi"
+  ],
+  "13000922": [
+   "イーグル",
+   "Eagle"
+  ],
+  "13000988": [
+   "ル・パラン",
+   "Le Parang"
+  ],
+  "13001043": [
+   "さわ田",
+   "Sawada"
+  ],
+  "13001067": [
+   "鳥茂",
+   "Tori Shige"
+  ],
+  "13001169": [
+   "茶亭 羽當",
+   "Chatei Hatou"
+  ],
+  "13001457": [
+   "龍吟",
+   "Ryugin"
+  ],
+  "13001705": [
+   "中華麺店 喜楽",
+   "Chuka Menten Kiraku"
+  ],
+  "13001732": [
+   "ムルギー",
+   "Murghee"
+  ],
+  "13001794": [
+   "炭火焼 ゆうじ",
+   "Sumibi Yaki Yuji"
+  ],
+  "13001901": [
+   "渋谷西村 フルーツパーラー 道玄坂店",
+   "Shibuya Nishimura Fruit Parlour Dougenzaka ten"
+  ],
+  "13001909": [
+   "スーツァン・レストラン陳 渋谷店",
+   "Szechuan Restaurant Chin Shibuya ten"
+  ],
+  "13002111": [
+   "ラ・ブランシュ",
+   "La Blanche"
+  ],
+  "13002248": [
+   "BAR オーパ 銀座",
+   "BAR Opa Ginza"
+  ],
+  "13002270": [
+   "STAR BAR GINZA",
+   "STAR BAR GINZA"
+  ],
+  "13002294": [
+   "レ セゾン",
+   "Les Saisons"
+  ],
+  "13002322": [
+   "銀座うち山",
+   "Ginza Uchiyama"
+  ],
+  "13002356": [
+   "哥利歐",
+   "Gorio"
+  ],
+  "13002367": [
+   "銀座うかい亭",
+   "Ginza Ukai Tei"
+  ],
+  "13002443": [
+   "レストラン・サカキ",
+   "RESTAURANT SAKAKI"
+  ],
+  "13002444": [
+   "銀座 レカン",
+   "L'écrin Ginza"
+  ],
+  "13002457": [
+   "グルガオン",
+   "GURGAON"
+  ],
+  "13002564": [
+   "カフェ・ド・ランブル",
+   "CAFE DE L’AMBRE"
+  ],
+  "13002566": [
+   "東京園",
+   "Tokyo En"
+  ],
+  "13002591": [
+   "空也",
+   "Kuya"
+  ],
+  "13002607": [
+   "ロオジエ",
+   "L'OSIER"
+  ],
+  "13002935": [
+   "スパイスカフェ",
+   "SPICE Cafe"
+  ],
+  "13002960": [
+   "もつ焼 まるい",
+   "Marui"
+  ],
+  "13003367": [
+   "はやし",
+   "Hayashi"
+  ],
+  "13003560": [
+   "韻松亭",
+   "Insho Tei"
+  ],
+  "13003581": [
+   "みはし 上野本店",
+   "Mihashi Ueno honten"
+  ],
+  "13003593": [
+   "とん八亭",
+   "Tonpachi Tei"
+  ],
+  "13003640": [
+   "黒船亭",
+   "Kurofune Tei"
+  ],
+  "13003645": [
+   "焼肉乃 富士吉",
+   "Yakiniku no Fujiyoshi"
+  ],
+  "13003649": [
+   "浅草今半 国際通り本店",
+   "Asakusa Imahan Kokusai dori honten"
+  ],
+  "13003650": [
+   "並木藪蕎麦",
+   "Namiki Yabu Soba"
+  ],
+  "13003654": [
+   "ヨシカミ 浅草店",
+   "Yoshikami Asakusa ten"
+  ],
+  "13003655": [
+   "亀十",
+   "Kameju"
+  ],
+  "13003656": [
+   "今半 別館",
+   "Imahan Bekkan"
+  ],
+  "13003661": [
+   "鷹匠壽",
+   "Takajo Kotobuki"
+  ],
+  "13003662": [
+   "パンのペリカン",
+   "Pelican"
+  ],
+  "13003667": [
+   "米久本店",
+   "Yonekyu Honten"
+  ],
+  "13003669": [
+   "とんかつ ゆたか",
+   "Tonkatsu Yutaka"
+  ],
+  "13003700": [
+   "龍圓",
+   "Ryuen"
+  ],
+  "13003702": [
+   "初小川",
+   "Hatsu Ogawa"
+  ],
+  "13003707": [
+   "すぎ田",
+   "Sugita"
+  ],
+  "13003708": [
+   "ふぐ 牧野",
+   "Fugu Makino"
+  ],
+  "13003711": [
+   "本とさや",
+   "Hon to Saya"
+  ],
+  "13003715": [
+   "浅草名代らーめん 与ろゐ屋",
+   "Asakusa Ramen Yoroiya"
+  ],
+  "13003748": [
+   "らーめん弁慶 浅草本店",
+   "Ramen Benkei Asakusa honten"
+  ],
+  "13003755": [
+   "グリル佐久良",
+   "Grill Sakura"
+  ],
+  "13003881": [
+   "ラーメン二郎 池袋東口店",
+   "Ramen Jiro Ikebukuro higashiguchi ten"
+  ],
+  "13003889": [
+   "うちたて家",
+   "Uchitate ya"
+  ],
+  "13003914": [
+   "ウチョウテン",
+   "UCHOUTEN"
+  ],
+  "13003947": [
+   "皇琲亭",
+   "Coffee Tei"
+  ],
+  "13004061": [
+   "アンティカ オステリア デル ポンテ",
+   "Antica Osteria Del Ponte"
+  ],
+  "13004078": [
+   "マンゴツリー東京",
+   "Mango Tree Tokyo"
+  ],
+  "13004105": [
+   "てんぷら 深町",
+   "Tempura Fukamachi"
+  ],
+  "13004152": [
+   "游玄亭 新宿",
+   "Yugen Tei Shinjuku"
+  ],
+  "13004332": [
+   "BERG",
+   "BERG"
+  ],
+  "13004505": [
+   "BiOcafe",
+   "Bio Cafe"
+  ],
+  "13004621": [
+   "シノワ 渋谷店",
+   "Chinois Shibuya ten"
+  ],
+  "13004626": [
+   "VIRON 渋谷店",
+   "VIRON Shibuya ten"
+  ],
+  "13004802": [
+   "石の華",
+   "Ishi no Hana"
+  ],
+  "13004993": [
+   "てんぷら 近藤",
+   "Tempura Kondo"
+  ],
+  "13005003": [
+   "銀座 鮨 かねさか 本店",
+   "Ginza Sushi Kanesaka Honten"
+  ],
+  "13005012": [
+   "サンボア 銀座店",
+   "SAMBOA BAR Ginza ten"
+  ],
+  "13005547": [
+   "鳥つね自然洞",
+   "Tori Tsune Shizen Do"
+  ],
+  "13005683": [
+   "銀座 小十",
+   "Ginza Koju"
+  ],
+  "13006339": [
+   "天野屋",
+   "Amanoya"
+  ],
+  "13006343": [
+   "ブラウニー",
+   "BROWNIE"
+  ],
+  "13006696": [
+   "時屋 新宿小田急ハルク店",
+   "Toki Ya Shinjuku odakyu haruku ten"
+  ],
+  "13007721": [
+   "十一房珈琲店",
+   "Juichibo Coffee Ten"
+  ],
+  "13007819": [
+   "BAR 保志",
+   "BAR Hoshi"
+  ],
+  "13007981": [
+   "吾妻橋 やぶそば",
+   "Azumabashi Yabusoba"
+  ],
+  "13007983": [
+   "珈琲専門店 トミィ",
+   "Coffee Senmon Ten Tomii"
+  ],
+  "13008327": [
+   "産直屋 たか",
+   "Sanchokuya Taka"
+  ],
+  "13008520": [
+   "サカエヤ",
+   "Sakaeya"
+  ],
+  "13008578": [
+   "桃太郎",
+   "Momotaro"
+  ],
+  "13008614": [
+   "ローヤル珈琲店 本店",
+   "Royal Coffee Ten Honten"
+  ],
+  "13008691": [
+   "千葉屋",
+   "Chiba Ya"
+  ],
+  "13008698": [
+   "梅むら",
+   "Umemura"
+  ],
+  "13008702": [
+   "グリル グランド",
+   "grill GRAND"
+  ],
+  "13009081": [
+   "和光ティーサロン",
+   "Wako Tea Salon"
+  ],
+  "13009090": [
+   "ル カフェドゥ ジョエル・ロブション 日本橋高島屋店",
+   "LE CAFE de Joel Robuchon Nihonbashi takashimaya ten"
+  ],
+  "13009141": [
+   "美味卵家",
+   "Umatama Ya"
+  ],
+  "13009142": [
+   "フルーフ・デゥ・セゾン",
+   "Fruits de Saison"
+  ],
+  "13009255": [
+   "すずめや",
+   "Suzumeya"
+  ],
+  "13009563": [
+   "北斎茶房",
+   "Hokusai Sabo"
+  ],
+  "13010470": [
+   "ベージュ アラン・デュカス 東京",
+   "BEIGE ALAIN DUCASSE TOKYO"
+  ],
+  "13010996": [
+   "M＆C Cafe 丸の内オアゾ",
+   "M & C Cafe Marunouchi oazo"
+  ],
+  "13011194": [
+   "カフェ ウィーン 日本橋三越本店",
+   "CAFE WIEN Nihonbashi mitsukoshi honten"
+  ],
+  "13011257": [
+   "高山珈琲",
+   "Takayama Coffee"
+  ],
+  "13011272": [
+   "かんだ光壽",
+   "Kanda Koju"
+  ],
+  "13011465": [
+   "季節料理 いし井",
+   "Kisetsu Ryori Ishii"
+  ],
+  "13011481": [
+   "日本橋 長門",
+   "Nihonbashi Nagato"
+  ],
+  "13012042": [
+   "プレミアム マリオジェラテリア 新宿伊勢丹店",
+   "Premium Mario Gelateria Shinjuku isetan ten"
+  ],
+  "13012089": [
+   "CAFE AALIYA",
+   "CAFE AALIYA"
+  ],
+  "13012588": [
+   "ガーデンラウンジ 坐忘",
+   "Garden Lounge Zabou"
+  ],
+  "13013023": [
+   "高麗亭",
+   "Kourai Tei"
+  ],
+  "13015798": [
+   "BAR Too",
+   "BAR Too"
+  ],
+  "13016660": [
+   "かぶと",
+   "Kabuto"
+  ],
+  "13016735": [
+   "珈琲 王城",
+   "Coffee Ojo"
+  ],
+  "13016742": [
+   "古城",
+   "Kojo"
+  ],
+  "13016771": [
+   "丘",
+   "Oka"
+  ],
+  "13016811": [
+   "紀文寿司",
+   "Kibun Zushi"
+  ],
+  "13016841": [
+   "ステーキ とみい",
+   "Steak Tomii"
+  ],
+  "13017217": [
+   "珈琲貴族エジンバラ",
+   "Coffee Kizoku Edinburgh"
+  ],
+  "13018459": [
+   "琥珀",
+   "Kohaku"
+  ],
+  "13020387": [
+   "みんなのぱんや",
+   "Minna no Pan'ya"
+  ],
+  "13020841": [
+   "眠庵",
+   "Nemurian"
+  ],
+  "13021036": [
+   "いし橋",
+   "Ishi Bashi"
+  ],
+  "13021095": [
+   "代官山ASO チェレステ 日本橋店",
+   "Daikanyama ASO Celeste Nihonbashi ten"
+  ],
+  "13022134": [
+   "銀座ブラジル 浅草支店",
+   "Ginza Brazil Asakusa shiten"
+  ],
+  "13022189": [
+   "たちばな",
+   "Tachibana"
+  ],
+  "13022925": [
+   "塩そば専門店 桑ばら",
+   "Shio Soba Senmon Ten Kuwabara"
+  ],
+  "13023052": [
+   "神田 雲林",
+   "Kanda Yunrin"
+  ],
+  "13024076": [
+   "鮨 よしたけ",
+   "Sushi Yoshitake"
+  ],
+  "13024397": [
+   "井のなか",
+   "Ino Naka"
+  ],
+  "13024576": [
+   "福来軒",
+   "Fukurai Ken"
+  ],
+  "13024996": [
+   "巴裡 小川軒 新橋店",
+   "Paris Ogawa Ken Shimbashi ten"
+  ],
+  "13025381": [
+   "札幌ドミニカ 銀座店",
+   "DOMINICA Ginza ten"
+  ],
+  "13025425": [
+   "珈琲 天国",
+   "Coffee Tengoku"
+  ],
+  "13025499": [
+   "Pizzeria LUMEN",
+   "Pizzeria LUMEN"
+  ],
+  "13025962": [
+   "３丁目のカレー屋さん",
+   "3 Chome no Curry Ya San"
+  ],
+  "13026017": [
+   "とり喜",
+   "Tori Ki"
+  ],
+  "13026041": [
+   "Paul Bassett 新宿",
+   "Paul Bassett Shinjuku"
+  ],
+  "13026389": [
+   "西尾さん",
+   "Nishio San"
+  ],
+  "13029802": [
+   "みつわベーカリー",
+   "MITSUWA Bakery"
+  ],
+  "13032283": [
+   "青空",
+   "Harutaka"
+  ],
+  "13033116": [
+   "ラッフルズ カリー",
+   "raffles curry"
+  ],
+  "13036252": [
+   "浅草壽司清",
+   "Asakusa Sushi Sei"
+  ],
+  "13037276": [
+   "フォーシーズンズ",
+   "Four Seasons"
+  ],
+  "13037393": [
+   "人形焼 山田家 本店",
+   "Ningyo Yaki Yamada Ya Honten"
+  ],
+  "13038468": [
+   "ポワンエリーニュ",
+   "POINT ET LIGNE"
+  ],
+  "13038473": [
+   "ショコラティエ パレ ド オール 東京",
+   "CHOCOLATIER PALET D’OR Tokyo"
+  ],
+  "13038982": [
+   "伊太利亜のじぇらぁとや",
+   "Italiano Jerato Ya"
+  ],
+  "13039063": [
+   "パティシェリア",
+   "Patisserie"
+  ],
+  "13039567": [
+   "レザンファン ギャテ",
+   "Les Enfants Gâtés"
+  ],
+  "13039759": [
+   "ギャラン",
+   "Galan"
+  ],
+  "13040181": [
+   "麺屋 翔 本店",
+   "Menya Sho Honten"
+  ],
+  "13040702": [
+   "木挽町 とも樹",
+   "Kobikicho Tomoki"
+  ],
+  "13041091": [
+   "亀戸ぎょうざ 錦糸町店",
+   "Kameido Gyoza Kinshichou ten"
+  ],
+  "13041161": [
+   "うさぎや 中央通り店",
+   "Usagiya Chuo dori ten"
+  ],
+  "13041484": [
+   "くり家",
+   "Kuriya"
+  ],
+  "13042246": [
+   "とんかつ やまいち",
+   "Tonkatsu Yamaichi"
+  ],
+  "13042962": [
+   "らぁめん ほりうち 新宿本店",
+   "Ramen Horiuchi Shinjuku honten"
+  ],
+  "13042986": [
+   "甘味おかめ 交通会館店",
+   "Kanmi Okame Koutsuu kaikan ten"
+  ],
+  "13043019": [
+   "ザ・ペニンシュラ ブティック＆カフェ",
+   "The Peninsula Boutique & Cafe"
+  ],
+  "13043904": [
+   "VIRON 丸の内店",
+   "VIRON Marunouchi ten"
+  ],
+  "13044091": [
+   "風雲児 新宿本店",
+   "Fuuunji Shinjuku honten"
+  ],
+  "13044260": [
+   "BURDIGALA TOKYO",
+   "BURDIGALA TOKYO"
+  ],
+  "13044318": [
+   "福尾商店",
+   "Fukuo Shoten"
+  ],
+  "13045125": [
+   "日本橋 錦豊琳 かりんとう専門店",
+   "Nihonbashi Nishikihorin Karintou senmonten"
+  ],
+  "13045287": [
+   "麺屋海神 新宿店",
+   "Menya Kaijin Shinjuku ten"
+  ],
+  "13045680": [
+   "ラーメン長山",
+   "Ramen Nagayama"
+  ],
+  "13046251": [
+   "かめぱん 向島店",
+   "Kame Pan Mukoujima ten"
+  ],
+  "13046637": [
+   "麺屋ひょっとこ 交通会館店",
+   "Menya Hyottoko Koutsuu kaikan ten"
+  ],
+  "13049584": [
+   "茶の池田や",
+   "Cha no Ikedaya"
+  ],
+  "13049692": [
+   "白一 渋谷店",
+   "Shiroichi Shibuya ten"
+  ],
+  "13049802": [
+   "喫茶去",
+   "Kissa Ko"
+  ],
+  "13050789": [
+   "鶏の穴",
+   "Tori no Ana"
+  ],
+  "13056538": [
+   "虎ノ門 岡埜榮泉 新宿タカシマヤ店",
+   "Toranomon Okanoeisen Shinjuku takashimaya ten"
+  ],
+  "13057726": [
+   "粉花",
+   "Konohana"
+  ],
+  "13058004": [
+   "ロッジ赤石",
+   "Lodge Akaishi"
+  ],
+  "13058979": [
+   "鰻禅",
+   "Unazen"
+  ],
+  "13059381": [
+   "フォートナム・アンド・メイソン・コンセプトショップ 日本橋三越店",
+   "Fortnum and Mason Concept Shop Nihonbashi mitsukoshi ten"
+  ],
+  "13060788": [
+   "鮨 太一",
+   "Sushi Taichi"
+  ],
+  "13066180": [
+   "桂林",
+   "Keirin"
+  ],
+  "13067049": [
+   "魚がし 福ちゃん 2号店",
+   "Uogashi Fukuchan 2 gou ten"
+  ],
+  "13070238": [
+   "きよ田",
+   "Kiyota"
+  ],
+  "13072553": [
+   "ザ・ロビーラウンジ",
+   "THE LOBBY LOUNGE"
+  ],
+  "13072744": [
+   "かどや",
+   "Kadoya"
+  ],
+  "13072955": [
+   "源亀",
+   "Genki"
+  ],
+  "13076100": [
+   "ニット",
+   "Knit"
+  ],
+  "13078673": [
+   "タンメンしゃきしゃき 錦糸町本店",
+   "Tanmen Shakishaki Kinshichou honten"
+  ],
+  "13087145": [
+   "珈琲店 桂 台東区役所西横店",
+   "Coffee Ten Katsura Taitou kuyakusho nishiyoko ten"
+  ],
+  "13089625": [
+   "炭火焼珈琲 蔵",
+   "Sumibi Yaki Coffee Kura"
+  ],
+  "13092157": [
+   "菊丸",
+   "Kikumaru"
+  ],
+  "13093047": [
+   "六厘舎 東京駅東京ラーメンストリート",
+   "Rokurinsha Toukyou eki toukyou raamen sutorii to"
+  ],
+  "13093602": [
+   "遠藤利三郎商店 押上本店",
+   "Endo Risaburo Shoten Oshiage honten"
+  ],
+  "13094776": [
+   "青島食堂 秋葉原店",
+   "Aoshima Shokudo Akihabara ten"
+  ],
+  "13095672": [
+   "フルーツパーラーゴトー",
+   "Fruit Parlour Goto"
+  ],
+  "13096409": [
+   "ラ ブティック ドゥ ジョエル・ロブション 丸の内ブリックスクエア店",
+   "La Boutique de Joël Robuchon Marunouchi burikkusukuea ten"
+  ],
+  "13096438": [
+   "カカオサンパカ 丸の内本店",
+   "CACAO SAMPAKA Marunouchi honten"
+  ],
+  "13096439": [
+   "エシレ・メゾン デュ ブール",
+   "Echire Maison du Beurre"
+  ],
+  "13097205": [
+   "カラシビ味噌らー麺 鬼金棒 神田本店",
+   "Karashibi Miso Ramen Kikanbo Kanda honten"
+  ],
+  "13097934": [
+   "あんぷく 池袋店",
+   "Anpuku Ikebukuro ten"
+  ],
+  "13101340": [
+   "御菓子司 白樺 本店",
+   "Okashi Tsukasa Shirakaba Honten"
+  ],
+  "13101685": [
+   "道しるべ",
+   "Michishirube"
+  ],
+  "13108686": [
+   "モノリス",
+   "MONOLITH"
+  ],
+  "13109635": [
+   "ストリーマー コーヒーカンパニー SHIBUYA",
+   "STREAMER COFFEE COMPANY SHIBUYA"
+  ],
+  "13109890": [
+   "麺処 花田 池袋店",
+   "Mendokoro Hanada Ikebukuro ten"
+  ],
+  "13109951": [
+   "丹想庵 健次郎",
+   "Tansoan Kenjiro"
+  ],
+  "13111193": [
+   "神田珈琲園 神田北口店",
+   "Kanda Coffee En Kanda kitaguchi ten"
+  ],
+  "13111408": [
+   "カルーソー",
+   "Caruso"
+  ],
+  "13115557": [
+   "ぎんざ 一二岐",
+   "Ginza Ibuki"
+  ],
+  "13116353": [
+   "百日紅",
+   "Sarusuberi"
+  ],
+  "13116418": [
+   "ネパリコ 渋谷店",
+   "NEPALICO Shibuya ten"
+  ],
+  "13116484": [
+   "なりたけ TOKYO 錦糸町店",
+   "Naritake Tokyo Kinshichou ten"
+  ],
+  "13116839": [
+   "フレデリック カッセル 銀座三越店",
+   "Frederic Cassel Ginza mitsukoshi ten"
+  ],
+  "13119563": [
+   "麺処 銀笹",
+   "Mentokoro Ginzasa"
+  ],
+  "13120708": [
+   "つけ麺 五ノ神製作所",
+   "Tsukemen Gonokami Seisakujo"
+  ],
+  "13120735": [
+   "浅草浪花家",
+   "Asakusa Naniwaya"
+  ],
+  "13120781": [
+   "すみだ珈琲",
+   "Sumida Coffee"
+  ],
+  "13121713": [
+   "スープカレー カムイ",
+   "Soup Curry Kamui"
+  ],
+  "13123270": [
+   "浅草サンボア",
+   "Asakusa Sanboa"
+  ],
+  "13123997": [
+   "高太郎",
+   "Koutarou"
+  ],
+  "13124113": [
+   "東京ドミニカ",
+   "Tokyo Dominica"
+  ],
+  "13124571": [
+   "ノワ・ドゥ・ブール 新宿伊勢丹店",
+   "noix de beurre Shinjuku isetan ten"
+  ],
+  "13125046": [
+   "スリオラ",
+   "ZURRIOLA"
+  ],
+  "13125862": [
+   "うどん 慎",
+   "Udon Shin"
+  ],
+  "13129298": [
+   "Shin Harada",
+   "Shin Harada"
+  ],
+  "13129390": [
+   "玉笑",
+   "Tamawarai"
+  ],
+  "13129770": [
+   "東京アンダーグラウンドラーメン 頑者",
+   "Tokyo Underground Ramen Ganja"
+  ],
+  "13130363": [
+   "エリックサウス 八重洲店",
+   "ERICK SOUTH Yaesu ten"
+  ],
+  "13130960": [
+   "麺処 花田 上野店",
+   "Mendokoro Hanada Ueno ten"
+  ],
+  "13131338": [
+   "果実園リーベル 東京店",
+   "Kajitsuen Liber Tokyo ten"
+  ],
+  "13133430": [
+   "家家家 錦糸町店",
+   "YAH-YAH-YA- Kinshichou ten"
+  ],
+  "13135911": [
+   "富白",
+   "Tomishiro"
+  ],
+  "13136428": [
+   "麺屋 Hulu-lu",
+   "Menya Hulu-lu"
+  ],
+  "13136639": [
+   "さんじ",
+   "Sanji"
+  ],
+  "13137336": [
+   "田中そば店 秋葉原店",
+   "Tanaka Soba Ten Akihabara ten"
+  ],
+  "13137823": [
+   "六厘舎 TOKYO 東京ソラマチ店",
+   "Rokurinsha TOKYO Toukyou soramachi ten"
+  ],
+  "13138859": [
+   "ノワ・ドゥ・ブール 日本橋三越店",
+   "noix de beurre Nihonbashi mitsukoshi ten"
+  ],
+  "13140148": [
+   "茶庭 然花抄院 渋谷ヒカリエ ShinQs店",
+   "Satei Zenkashoin Shibuya hikarie ShinQs ten"
+  ],
+  "13140156": [
+   "Paul Bassett 渋谷ヒカリエ内ShinQs 東横のれん街",
+   "Paul Bassett Shibuya Hikarie Nai Shinqs Toyoko Noren Gai"
+  ],
+  "13140263": [
+   "ル パン ドゥ ジョエル・ロブション 渋谷ヒカリエShinQs店",
+   "Le Pan de Joel Robuchon Shibuya hikarie ShinQs ten"
+  ],
+  "13140872": [
+   "RIGOLETTO ROTISSERIE AND WINE",
+   "RIGOLETTO ROTISSERIE AND WINE"
+  ],
+  "13140923": [
+   "スカイレストラン634",
+   "Musashi Sky Restaurant"
+  ],
+  "13140951": [
+   "世界のビール博物館 東京スカイツリータウン・ソラマチ店",
+   "Sekai no Beer Hakubutsukan Toukyou sukaitsurii taun soramachi ten"
+  ],
+  "13140977": [
+   "天空LOUNGE TOP of TREE 東京スカイツリータウン・ソラマチ店",
+   "Tenkuu LOUNGE TOP of TREE Toukyou sukaitsurii taun soramachi ten"
+  ],
+  "13141129": [
+   "天麩羅 巽",
+   "Tatsumi"
+  ],
+  "13141135": [
+   "中国飯店 琥珀宮",
+   "China Hanten Kohaku Kyu"
+  ],
+  "13141136": [
+   "スイーツ＆デリ",
+   "Sweets & Deli"
+  ],
+  "13141138": [
+   "ロイヤル バー",
+   "Royal Bar"
+  ],
+  "13141200": [
+   "銀座天龍 東京ソラマチ店",
+   "Ginza Tenryu Toukyou soramachi ten"
+  ],
+  "13141207": [
+   "和食 國見",
+   "Washoku Kunimi"
+  ],
+  "13141242": [
+   "月島もんじゃ だるま 東京スカイツリータウン・ソラマチ店",
+   "Tsukishima Monja Daruma Toukyou sukaitsurii taun soramachi ten"
+  ],
+  "13141243": [
+   "回転寿し トリトン 東京ソラマチ店",
+   "Kaiten Sushi Triton Toukyou soramachi ten"
+  ],
+  "13141244": [
+   "鉄板焼 摩天楼 東京スカイツリー・ソラマチ店",
+   "Teppanyaki Matenro Toukyou sukaitsurii soramachi ten"
+  ],
+  "13141252": [
+   "ひつまぶし名古屋 備長 東京スカイツリータウン・ソラマチ店",
+   "Hitsumabushi Nagoya Bincho Toukyou sukaitsurii taun soramachi ten"
+  ],
+  "13141261": [
+   "祇園辻利 東京スカイツリータウン・ソラマチ店",
+   "Gion Tsujiri Toukyou sukaitsurii taun soramachi ten"
+  ],
+  "13141264": [
+   "ブラッスリーオザミ 東京スカイツリータウン･ソラマチ店",
+   "Brasserie Ozami Toukyou sukaitsurītaun･soramachi ten"
+  ],
+  "13141281": [
+   "東毛酪農 63℃",
+   "Tomo Rakunou 63℃"
+  ],
+  "13141542": [
+   "煮干中華そば 鈴蘭",
+   "Niboshi Chuka Soba Suzuran"
+  ],
+  "13142530": [
+   "エスキス",
+   "ESqUISSE"
+  ],
+  "13143292": [
+   "フェブラリーカフェ",
+   "FEBRUARY CAFE"
+  ],
+  "13143482": [
+   "天ぷら はせ川",
+   "Tempura Hasegawa"
+  ],
+  "13143693": [
+   "銀座のジンジャー 銀座本店",
+   "Ginza no Ginger Ginza honten"
+  ],
+  "13143735": [
+   "ブラウン喫茶 デルコッファー",
+   "der koffer"
+  ],
+  "13145992": [
+   "亀戸・養生料理 高の",
+   "Kameido Youjou Ryouri Takano"
+  ],
+  "13147184": [
+   "麺や 佐市",
+   "Menya Saichi"
+  ],
+  "13147387": [
+   "麺巧 潮",
+   "Menko Ushio"
+  ],
+  "13147472": [
+   "シュヴァル・ドゥ・ヒョータン",
+   "Cheval de Hyotan"
+  ],
+  "13147493": [
+   "トラヤ トウキョウ",
+   "TORAYA TOKYO"
+  ],
+  "13147494": [
+   "カントニーズ 燕",
+   "Cantonese En"
+  ],
+  "13147497": [
+   "Oak",
+   "Oak"
+  ],
+  "13147516": [
+   "らーめん一途",
+   "Ramen Ichizu"
+  ],
+  "13148422": [
+   "蕎麦前 小まつ",
+   "Soba Mae Komatsu"
+  ],
+  "13149719": [
+   "らーめん 穀雨",
+   "Ramen Koku"
+  ],
+  "13150975": [
+   "Ata",
+   "Ata"
+  ],
+  "13153620": [
+   "壽々喜園 浅草本店",
+   "Suzuki En Asakusa honten"
+  ],
+  "13154753": [
+   "エチオピアカリーキッチン 御茶ノ水ソラシティ店",
+   "Ethiopia Curry Kitchen Ochanomizu soracity ten"
+  ],
+  "13156494": [
+   "難波千日前 釜たけうどん 八重洲北口店",
+   "Nanba Sennichimae Kamatake Udon Yaesu kitaguchi ten"
+  ],
+  "13156948": [
+   "a table",
+   "à table"
+  ],
+  "13156961": [
+   "すし家 一柳",
+   "Sushi Ya Ichiyanagi"
+  ],
+  "13157189": [
+   "リストランテ バル ポルテーニョ",
+   "Bar Porteno"
+  ],
+  "13157208": [
+   "とり茶太郎",
+   "Tori Chataro"
+  ],
+  "13157424": [
+   "セントル ザ・ベーカリー",
+   "CENTRE THE BAKERY"
+  ],
+  "13159249": [
+   "ベンフィディック",
+   "Ben Fiddich"
+  ],
+  "13160030": [
+   "松記鶏飯",
+   "SONG KEE JEE FAN"
+  ],
+  "13161140": [
+   "THE ROASTERY BY NOZY COFFEE",
+   "THE ROASTERY BY NOZY COFFEE"
+  ],
+  "13162190": [
+   "喰善 あべ",
+   "Shokuzen Abe"
+  ],
+  "13163444": [
+   "五ノ神水産",
+   "Gonokami Suisan"
+  ],
+  "13164551": [
+   "魚草",
+   "Uokusa"
+  ],
+  "13165294": [
+   "生粋",
+   "Namaiki"
+  ],
+  "13165933": [
+   "鮨 たかはし",
+   "Sushi Takahashi"
+  ],
+  "13166471": [
+   "マリーアイランガニー",
+   "MarieIranganee"
+  ],
+  "13166648": [
+   "喫茶トリコロール 松坂屋上野店",
+   "Kissa Tricolore Matsuzakaya ueno ten"
+  ],
+  "13167920": [
+   "竹末東京Premium",
+   "Takesue Tokyo Premium"
+  ],
+  "13168322": [
+   "焼肉矢澤 東京",
+   "Yakiniku Yazawa Toukyou"
+  ],
+  "13170403": [
+   "PIZZA BORSA",
+   "PIZZA BORSA"
+  ],
+  "13170490": [
+   "火星カレー",
+   "Kasei Curry"
+  ],
+  "13171114": [
+   "カラシビ味噌らー麺 鬼金棒 池袋店",
+   "Karashibi Miso Ramen Kikanbo Ikebukuro ten"
+  ],
+  "13172081": [
+   "No.18",
+   "No.18"
+  ],
+  "13172840": [
+   "鳥なお",
+   "Tori Nao"
+  ],
+  "13174640": [
+   "石臼挽きうどん しゅはり",
+   "Ishi Usu Biki Udon Shuhari"
+  ],
+  "13175074": [
+   "COFFEE VALLEY",
+   "COFFEE VALLEY"
+  ],
+  "13175479": [
+   "ウルフギャング・ステーキハウス 丸の内店",
+   "Wolfgang's Steakhouse Marunouchi ten"
+  ],
+  "13176590": [
+   "麺屋りゅう",
+   "Menya Ryu"
+  ],
+  "13176780": [
+   "フルタ",
+   "Furuta"
+  ],
+  "13178061": [
+   "秋葉原ラーメン わいず",
+   "Akihabara Ramen Waizu"
+  ],
+  "13178599": [
+   "カリガリ 総本店",
+   "Caligari Sohonten"
+  ],
+  "13178883": [
+   "串揚げ 依知川",
+   "Kushiage Ichikawa"
+  ],
+  "13179883": [
+   "鮨 なかがわ",
+   "Sushi Nakagawa"
+  ],
+  "13180646": [
+   "らーめん 稲荷屋",
+   "Ramen Inariya"
+  ],
+  "13180700": [
+   "マニュファクチュア",
+   "Manufacture"
+  ],
+  "13180843": [
+   "ザ・ラウンジ byアマン",
+   "the lounge by aman"
+  ],
+  "13182268": [
+   "ホルモン和",
+   "Horumon Kazu"
+  ],
+  "13182708": [
+   "釀造科 oryzae",
+   "Jozoka oryzae"
+  ],
+  "13183610": [
+   "ドミニク・ブシェ トーキョー",
+   "Dominique Bouchet Tokyo"
+  ],
+  "13185496": [
+   "三田牛竈炭火焼 ウェスタ",
+   "Sanda Gyuu Kamado Sumibiyaki Westa"
+  ],
+  "13185503": [
+   "鮨 竜介",
+   "Sushi Ryusuke"
+  ],
+  "13186713": [
+   "ビストロ・シンバ",
+   "bistrosimba"
+  ],
+  "13187205": [
+   "アンリミテッド コーヒー バー",
+   "Unlimited Coffee Bar"
+  ],
+  "13187796": [
+   "人形町今半 池袋東武店",
+   "Ningyocho Imahan Ikebukuro tobu ten"
+  ],
+  "13187981": [
+   "オールシーズンズ コーヒー",
+   "All Seasons Coffee"
+  ],
+  "13188186": [
+   "鮨 あらい",
+   "Sushi Arai"
+  ],
+  "13189167": [
+   "貝料理 吟",
+   "Kai Ryori Gin"
+  ],
+  "13189295": [
+   "ザ・フレンチトーストファクトリー ヨドバシAkiba店",
+   "The French Toast Factory Yodobashi Akiba ten"
+  ],
+  "13189801": [
+   "東京豆花工房",
+   "Tokyo Tofua Kobo"
+  ],
+  "13193476": [
+   "アロマズ オブ インディア",
+   "AROMAS of INDIA"
+  ],
+  "13193559": [
+   "ル パン ドゥ ジョエル･ロブション ニュウマン新宿店",
+   "Le Pan de Joël Robuchon Nyuuman shinjuku ten"
+  ],
+  "13194700": [
+   "ナベノ-イズム",
+   "Nabeno-Ism"
+  ],
+  "13195774": [
+   "マクレーン オールドバーガースタンド",
+   "McLean -old burger stand-"
+  ],
+  "13196197": [
+   "sardexka",
+   "sardexka"
+  ],
+  "13196687": [
+   "REIKASAI GINZA",
+   "Reikasai Ginza The Chinese Imperial Court dishes"
+  ],
+  "13198692": [
+   "ラチュレ",
+   "LATURE"
+  ],
+  "13198942": [
+   "ホットスプーン 西新宿店",
+   "Hot Spoon Nishishinjuku ten"
+  ],
+  "13200705": [
+   "パティスリー フォブス",
+   "Patisserie FOBS"
+  ],
+  "13200815": [
+   "ラーメン二郎 新宿歌舞伎町店",
+   "Ramen Jiro Shinjuku kabukichou ten"
+  ],
+  "13200949": [
+   "銀座 しのはら",
+   "Ginza Shinohara"
+  ],
+  "13201863": [
+   "麺匠 釜善",
+   "KAMAYOSHI"
+  ],
+  "13202745": [
+   "BURGER MILKSHAKE CRANE",
+   "CRANE"
+  ],
+  "13202758": [
+   "トシ・ヨロイヅカ 東京",
+   "ToshiYoroizuka TOKYO"
+  ],
+  "13205183": [
+   "立呑み 浅草 洒落者",
+   "Tachinomi Asakusa Sharemon"
+  ],
+  "13205611": [
+   "麺屋 中川會 住吉店",
+   "Menya Nakagawa Kai Sumiyoshi ten"
+  ],
+  "13206654": [
+   "焼鳥 おみ乃",
+   "Yakitori Omino"
+  ],
+  "13206756": [
+   "支那そば大和 稲荷町店",
+   "China Soba Yamato Inarichou ten"
+  ],
+  "13208237": [
+   "真鯛らーめん 麺魚 本店",
+   "Madai Ramen Mengyo Honten"
+  ],
+  "13208650": [
+   "手打ち蕎麦切り 匠",
+   "Teuchi Soba Kiri Takumi"
+  ],
+  "13210392": [
+   "らーめん 鴨to葱",
+   "Ramen Kamo to Negi"
+  ],
+  "13210443": [
+   "梟書茶房",
+   "Fukurou Sho Sabo"
+  ],
+  "13212053": [
+   "RITUEL LE GRAIN DE BLE 伊勢丹新宿店",
+   "RITUEL LE GRAIN DE BLE Isetan shinjuku ten"
+  ],
+  "13212182": [
+   "ペリカンカフェ",
+   "Pelican Cafe"
+  ],
+  "13212978": [
+   "六坊担担面",
+   "Rokubou Tantanmen"
+  ],
+  "13215214": [
+   "ランビアンス ドゥース",
+   "L'ambiance douce"
+  ],
+  "13215411": [
+   "お料理 志ぶう",
+   "Oryori Shibuu"
+  ],
+  "13217157": [
+   "はっこく",
+   "Hakkoku"
+  ],
+  "13218249": [
+   "塩パン屋 パン・メゾン すみだ浅草通り店",
+   "Shio Pan Ya Pan Maison Sumida asakusa doori ten"
+  ],
+  "13218266": [
+   "SALONE TOKYO",
+   "SALONE TOKYO"
+  ],
+  "13218413": [
+   "バナナファクトリー",
+   "Banana Factory"
+  ],
+  "13219670": [
+   "ル・プチメック 日比谷店",
+   "Le Petitmec HIBIYA Hibiya ten"
+  ],
+  "13219857": [
+   "鮨 なんば 日比谷",
+   "Sushi Nanba Hibiya"
+  ],
+  "13220520": [
+   "案山子",
+   "Kakashi"
+  ],
+  "13220673": [
+   "ジュウニブンベーカリー 新宿店",
+   "12/10 Shinjuku ten"
+  ],
+  "13220751": [
+   "酒井商会",
+   "Sakai Shokai"
+  ],
+  "13220773": [
+   "中華そば 満鶏軒",
+   "Chuka Soba Manchiken"
+  ],
+  "13221959": [
+   "蓮 三四七",
+   "Ren Mishina"
+  ],
+  "13222093": [
+   "USHIGORO S. GINZA",
+   "USHIGORO S. GINZA"
+  ],
+  "13222172": [
+   "SOBA HOUSE 金色不如帰 新宿御苑本店",
+   "SOBA HOUSE Konjiki Hototogisu Shinjuku gyoen honten"
+  ],
+  "13222551": [
+   "フィッシュ 新宿店",
+   "FISH Shinjuku ten"
+  ],
+  "13223873": [
+   "四代目大野屋氷室",
+   "Yondaime Oonoya Himuro"
+  ],
+  "13224521": [
+   "らぁ麺 鳳仙花",
+   "Ramen Hosenka"
+  ],
+  "13224725": [
+   "カレーノトリコ",
+   "Curry Notoriko"
+  ],
+  "13225073": [
+   "鮨 いしやま",
+   "Sushi Ishiyama"
+  ],
+  "13225574": [
+   "ロクシタンカフェ SHIBUYA TOKYO",
+   "L'Occitane Cafe Shibuya Tokyo"
+  ],
+  "13225581": [
+   "uni CAFE",
+   "uni CAFE"
+  ],
+  "13226439": [
+   "365日と日本橋",
+   "365 Nichi to Nihonbashi"
+  ],
+  "13226533": [
+   "ブラザーズ 日本橋高島屋店",
+   "Brothers Nihonbashi takashimaya ten"
+  ],
+  "13227264": [
+   "レストラン ラフィナージュ",
+   "Restaurant Raffinage"
+  ],
+  "13227776": [
+   "SHOGUN BURGER 新宿店",
+   "SHOGUN BURGER Shinjuku ten"
+  ],
+  "13228215": [
+   "ヤウメイ",
+   "YAUMAY"
+  ],
+  "13228602": [
+   "銀座 八五",
+   "Ginza Hachigo"
+  ],
+  "13229207": [
+   "egg baby cafe",
+   "egg baby cafe"
+  ],
+  "13231004": [
+   "塩生姜らー麺専門店 MANNISH 淡路町本店",
+   "Shio Shoga Ramen Senmon Ten MANNISH Awajichou honten"
+  ],
+  "13232077": [
+   "フォーティントーキョー",
+   "Phở Thìn Tokyo"
+  ],
+  "13232735": [
+   "銀座ふじやま",
+   "Ginza Fujiyama"
+  ],
+  "13233137": [
+   "鮨 海宇",
+   "Sushi Miu"
+  ],
+  "13233331": [
+   "ヌードル ボイス",
+   "NOODLE VOICE"
+  ],
+  "13233786": [
+   "Viva la Burger",
+   "Viva la Burger"
+  ],
+  "13233798": [
+   "スパイスバザール アチャカナ",
+   "Spice Bazaar Achakana"
+  ],
+  "13234984": [
+   "楢製麺",
+   "Nara Seimen"
+  ],
+  "13235448": [
+   "ポークビンダルー食べる副大統領",
+   "Pork Vindaloo Taberu Fukudaitoryo"
+  ],
+  "13235689": [
+   "夜パフェ専門店 モモブクロ",
+   "Momobukuro"
+  ],
+  "13235761": [
+   "中華ソバ ビリケン",
+   "Homemade Noodles BILLIKEN"
+  ],
+  "13236112": [
+   "エチオピア カリー キッチン アトレ秋葉原1店",
+   "Ethiopia Curry Kitchen Atore akihabara 1 ten"
+  ],
+  "13236258": [
+   "中華そば 流川",
+   "Chuka Soba Rukawa"
+  ],
+  "13236598": [
+   "Zopfカレーパン専門店 グランスタ店",
+   "Zopf Curry Pan Senmon Ten Guransuta ten"
+  ],
+  "13237344": [
+   "ARALE",
+   "ARALE"
+  ],
+  "13237382": [
+   "焼肉ホルモン 新井屋 渋谷",
+   "Yakiniku Horumon Arai Ya Shibuya"
+  ],
+  "13237611": [
+   "かつお食堂",
+   "Katsuo Shokudo"
+  ],
+  "13237879": [
+   "スパイス・ラー麺 卍力 秋葉原店",
+   "Spice Ramen Manriki Akihabara ten"
+  ],
+  "13238352": [
+   "銀座 大石",
+   "Ginza Ooishi"
+  ],
+  "13238666": [
+   "中国意境菜 白燕",
+   "Chugoku Ikkyosai Bai En"
+  ],
+  "13239054": [
+   "寿限無 担々麺 上野店",
+   "jugemu tantammen Ueno ten"
+  ],
+  "13239506": [
+   "鮨 さえ喜",
+   "Sushi Saeki"
+  ],
+  "13239843": [
+   "フランス料理 エステール by アラン・デュカス",
+   "ESTERRE"
+  ],
+  "13240037": [
+   "中華寝台",
+   "Chinese Shindai"
+  ],
+  "13240190": [
+   "カレーショップ初恋",
+   "Curry Shop Hatsukoi"
+  ],
+  "13240357": [
+   "スパイスパレット",
+   "Spice Palette"
+  ],
+  "13240780": [
+   "エシレ パティスリー オ ブール 東急フードショー エッジ店",
+   "ECHIRE PATISSERIE AU BEURRE Toukyuu fuudoshoo ejji ten"
+  ],
+  "13241939": [
+   "六厘舎 上野店",
+   "Rokurinsha Ueno ten"
+  ],
+  "13245408": [
+   "立ち喰い梅干し屋",
+   "Tachiguiumeboshiya"
+  ],
+  "13246285": [
+   "麺処 ほん田 秋葉原本店",
+   "Mendokoro Honda Akihabara honten"
+  ],
+  "13246514": [
+   "鉄板焼き あさひ",
+   "Teppanyaki Asahi"
+  ],
+  "13246530": [
+   "漢ラーメン 室",
+   "Otoko Ramen Muro"
+  ],
+  "13246903": [
+   "エピタフカレー",
+   "Epitaph Curry"
+  ],
+  "13248350": [
+   "FUKUMEN Tequila Modern Ethnic",
+   "FUKUMEN Tequila & Modern Ethnic"
+  ],
+  "13248884": [
+   "チキュウ マサラ",
+   "CHIKYU MASALA"
+  ],
+  "13248971": [
+   "FISH 丸の内店",
+   "FISH Marunouchi ten"
+  ],
+  "13249117": [
+   "アカ",
+   "aca"
+  ],
+  "13249397": [
+   "ニッポン ラーメン 凛 トウキョウ",
+   "Japan Ramen Rin Tokyo"
+  ],
+  "13249428": [
+   "DEPOT",
+   "DEPOT"
+  ],
+  "13249791": [
+   "酒とスパイス マツコ",
+   "Sake to Spice Matsuko"
+  ],
+  "13251099": [
+   "ラシーヌ ブレッド サラダ",
+   "Racines Bread & Salad"
+  ],
+  "13251366": [
+   "銀座 やまの辺 江戸中華",
+   "Ginza Yamanobe Edo Chuka"
+  ],
+  "13251802": [
+   "伊勢廣 京橋本店",
+   "Isehiro Kyobashi honten"
+  ],
+  "13252038": [
+   "ひろちゃんラーメン!",
+   "Hirochan Ramen!"
+  ],
+  "13252301": [
+   "セレンディッブ",
+   "SERENDIB"
+  ],
+  "13253002": [
+   "Restaurant Mari",
+   "Restaurant Mari"
+  ],
+  "13253305": [
+   "蟹王府",
+   "Shewanfu"
+  ],
+  "13253683": [
+   "喫茶サテラ",
+   "satella"
+  ],
+  "13253828": [
+   "皇綱家",
+   "Kizunaya"
+  ],
+  "13254209": [
+   "Global French Kitchen 雫",
+   "Global French Kitchen Shizuku"
+  ],
+  "13254321": [
+   "喜多方食堂 山海",
+   "Kitakata Shokudo Sankai"
+  ],
+  "13254583": [
+   "ハブモアカレー",
+   "have more curry"
+  ],
+  "13254601": [
+   "PRETTY PORK FACTORY",
+   "PRETTY PORK FACTORY"
+  ],
+  "13254874": [
+   "ビストロ バー ア ヴァン コダマ",
+   "Bistrot Bar a vin Kodama"
+  ],
+  "13255851": [
+   "西インドスパイス ガヤバジ",
+   "West India Spice Gayabaji"
+  ],
+  "13256289": [
+   "Il Lato",
+   "Il Lato"
+  ],
+  "13256392": [
+   "きよ田 離れ",
+   "Kiyota Hanare"
+  ],
+  "13256875": [
+   "堀内果実園 ソラマチ店",
+   "Horiuchi Kajitsuen Soramachi ten"
+  ],
+  "13256878": [
+   "SEZANNE",
+   "SEZANNE"
+  ],
+  "13257261": [
+   "挽肉と米 渋谷",
+   "Hikiniku to Kome Shibuya"
+  ],
+  "13257494": [
+   "あじゅう田",
+   "Ajuuta"
+  ],
+  "13258466": [
+   "佐たけ",
+   "Satake"
+  ],
+  "13258565": [
+   "焼肉うしごろ 新宿三丁目店",
+   "Yakiniku Ushigoro Shinjuku sanchome ten"
+  ],
+  "13259495": [
+   "銀座 稲葉",
+   "Ginza Inaba"
+  ],
+  "13259649": [
+   "浅草 ASA虎",
+   "Asakusa ASA Tora"
+  ],
+  "13260933": [
+   "北海道名物らー麺 えびそば一幻 東京ソラマチ店",
+   "Hokkaido Meibutsu Ramen Ebisoba Ichigen Toukyou soramachi ten"
+  ],
+  "13261243": [
+   "王道家直系 IEKEI TOKYO",
+   "Oudouya Chokkei IEKEI TOKYO"
+  ],
+  "13261267": [
+   "bricolage bread co.",
+   "bricolage bread & co."
+  ],
+  "13263230": [
+   "jinen.",
+   "jinen."
+  ],
+  "13263391": [
+   "焼肉うしごろ 銀座店",
+   "Ushigoro Ginza"
+  ],
+  "13263638": [
+   "香嵐",
+   "Koran"
+  ],
+  "13264309": [
+   "Katsuプリポー",
+   "Katsu Pulipo"
+  ],
+  "13264551": [
+   "特撰ひやむぎ きわだち",
+   "Tokusen Hiyamugi Kiwadachi"
+  ],
+  "13264582": [
+   "浅草 ひら山",
+   "Asakusa Hirayama"
+  ],
+  "13265579": [
+   "シノバズブルワリー ひつじあいす",
+   "Shinobazu Brewery Hitsuji Aisu"
+  ],
+  "13266154": [
+   "エシレ・パティスリー オ ブール 西武池袋店",
+   "ECHIRE PATISSERIE AU BEURRE Seibu ikebukuro ten"
+  ],
+  "13267801": [
+   "銀座 上瀧",
+   "GINZA JOTAKI"
+  ],
+  "13268488": [
+   "ベーカリー 花火",
+   "BAKERY HANABI"
+  ],
+  "13268688": [
+   "USHIGORO S. SHINJUKU",
+   "USHIGORO S. SHINJUKU"
+  ],
+  "13268750": [
+   "ちんや",
+   "Chinya"
+  ],
+  "13269803": [
+   "アンドテイ",
+   "and tei"
+  ],
+  "13270037": [
+   "江戸焼肉",
+   "Edo Yakiniku"
+  ],
+  "13270064": [
+   "Mr.Bakeman",
+   "Mr.Bakeman"
+  ],
+  "13270326": [
+   "シヅカ洋菓子店 自然菓子研究所 銀座5丁目店",
+   "Shizuka Yogashi Ten Shizen Gashi Kenkyujo Ginza 5 chome ten"
+  ],
+  "13270780": [
+   "銀座嘉禅",
+   "Ginza Kazen"
+  ],
+  "13271362": [
+   "寿司 健",
+   "Sushi Takeru"
+  ],
+  "13271434": [
+   "BAKERY＆PUBLIC PENNY LANE ソラマチ店",
+   "Bakery & Public Penny Lane Soramachi ten"
+  ],
+  "13273142": [
+   "錦糸町中華そば さん式",
+   "Kinshicho Chuka Soba Sanshiki"
+  ],
+  "13273189": [
+   "伊豆の味 そうだら",
+   "Izu no Aji Soudara"
+  ],
+  "13273464": [
+   "麺屋 木ノ下",
+   "Menya Kinoshita"
+  ],
+  "13273682": [
+   "マーメイドコーヒーロースターズ 池袋本店",
+   "Mermaid Coffee Roasters Ikebukuro honten"
+  ],
+  "13274523": [
+   "MONICA",
+   "MONICA"
+  ],
+  "13274729": [
+   "私立珈琲小学校 錦糸公園校舎",
+   "COFFEE ELEMENTARY SCHOOL Kinshi kouen kousha"
+  ],
+  "13274915": [
+   "LOOP TOKYO",
+   "LOOP TOKYO"
+  ],
+  "13275655": [
+   "天ぷら浅沼",
+   "Tempura Asanuma"
+  ],
+  "13275789": [
+   "枯朽",
+   "Kokyu"
+  ],
+  "13275790": [
+   "銀座 きた川",
+   "Kitagawa"
+  ],
+  "13276770": [
+   "MASIA",
+   "MASIA"
+  ],
+  "13277606": [
+   "MENYA NAKAGAWA",
+   "MENYA NAKAGAWA"
+  ],
+  "13277790": [
+   "焼鳥 高はし",
+   "Yakitori Takahashi"
+  ],
+  "13277880": [
+   "PIZZA LINDA",
+   "PIZZA LINDA"
+  ],
+  "13278339": [
+   "銀座かに松",
+   "Ginza Kani Matsu"
+  ],
+  "13278579": [
+   "おにく 花柳",
+   "Oniku Karyu"
+  ],
+  "13279224": [
+   "Rock’anDo",
+   "Rock’anDo"
+  ],
+  "13279969": [
+   "サハスラーラ",
+   "Sahasrara"
+  ],
+  "13280028": [
+   "CHIKAMINE",
+   "CHIKAMINE"
+  ],
+  "13280056": [
+   "炭火焼濃厚中華そば 大覇道",
+   "Sumibiyaki Noukou Chuuka Soba Daihado"
+  ],
+  "13280086": [
+   "Tokyo Style Noodle ほたて日和",
+   "Tokyo Style Noodle Hotate Biyori"
+  ],
+  "13280320": [
+   "PRIMO PASSO",
+   "PRIMO PASSO"
+  ],
+  "13280648": [
+   "HIKARI",
+   "HIKARI"
+  ],
+  "13280675": [
+   "銀座 有涯",
+   "Ginza Ugai"
+  ],
+  "13280892": [
+   "SHIZEN",
+   "SHIZEN"
+  ],
+  "13280919": [
+   "貯水葉",
+   "Chosuiyo"
+  ],
+  "13282625": [
+   "味噌麺処 田坂屋",
+   "Miso Mendokoro Tasakaya"
+  ],
+  "13283128": [
+   "Series the Sky",
+   "Series the Sky"
+  ],
+  "13283190": [
+   "宍道湖しじみ中華蕎麦 琥珀 池袋店",
+   "Shinjiko Shijimi Chuka Soba Kohaku Ikebukuro ten"
+  ],
+  "13283467": [
+   "MISOJYU 東京ソラマチ店",
+   "MISOJYU Toukyou soramachi ten"
+  ],
+  "13283765": [
+   "ブルガリ バー",
+   "The Bvlgari Bar"
+  ],
+  "13284009": [
+   "ジャパニーズ ラーメン 五感",
+   "Japanese Ramen Gokan"
+  ],
+  "13284327": [
+   "麺 みつヰ",
+   "Men Mitsui"
+  ],
+  "13284645": [
+   "Sushi Hōseki",
+   "Sushi Hōseki"
+  ],
+  "13285210": [
+   "KINO_",
+   "KINO_"
+  ],
+  "13286018": [
+   "そば～じゅ",
+   "SAUVAGE"
+  ],
+  "13286297": [
+   "B2D",
+   "B2D"
+  ],
+  "13286431": [
+   "長男、おかわしゅん",
+   "Chonan Okawa Shun"
+  ],
+  "13287123": [
+   "日本料理 山崎",
+   "Japanese Cuisine Yamazaki"
+  ],
+  "13287203": [
+   "東京肉しゃぶ家 秀彬",
+   "subin"
+  ],
+  "13288181": [
+   "あいだや",
+   "Aida Ya"
+  ],
+  "13289213": [
+   "自家製麺 うるち",
+   "Jikaseimen Uruchi"
+  ],
+  "13290286": [
+   "おみ乃 椿",
+   "Omino Tsubaki"
+  ],
+  "13291436": [
+   "鮨 由う",
+   "Sushi Yuu"
+  ],
+  "13291652": [
+   "四川料理 巴蜀",
+   "Sichuan Hashoku"
+  ],
+  "13293222": [
+   "nacol",
+   "nacol"
+  ],
+  "13293712": [
+   "炭焼 TORI8",
+   "Sumiyaki TORI8"
+  ],
+  "13294446": [
+   "Craft Ramen BiT",
+   "Craft Ramen BiT"
+  ],
+  "13299903": [
+   "THE GRABBER hamburger pub",
+   "THE GRABBER hamburger pub"
+  ],
+  "13299923": [
+   "鮨 鈴木",
+   "Sushi Suzuki"
+  ],
+  "13300133": [
+   "Boulangerie S.Igarashi 押上店",
+   "Boulangerie S.Igarashi Oshiage Ten"
+  ],
+  "13300481": [
+   "鮨 一幸",
+   "Sushi Ikkou"
+  ],
+  "13302970": [
+   "焼肉富士",
+   "Yakiniku Fuji"
+  ],
+  "13303042": [
+   "八重洲鰻はし本",
+   "Yaesu unagi hashimoto"
+  ],
+  "13304969": [
+   "Chillmatic Hamburger Bistro",
+   "Chillmatic Hamburger & Bistro"
+  ],
+  "13306757": [
+   "あいだや２",
+   "aidayatsu"
+  ],
+  "13307034": [
+   "鮨 一喜",
+   "Sushi Ikki"
+  ],
+  "13307245": [
+   "横濱ラーメン あさが家 上野店",
+   "yokohamaramenasagaya Ueno ten"
+  ],
+  "13308066": [
+   "東京とんかつ がぶう",
+   "Tokyo Tonkatsu Gabuu"
+  ],
+  "13308820": [
+   "銀座 虎あら",
+   "Ginza Koara"
+  ],
+  "13310428": [
+   "Night Market",
+   "Night Market"
+  ],
+  "13310446": [
+   "特選髙坂鶏 克つ鳥",
+   "Tokusen Takasaka Dori Katsu Dori"
+  ],
+  "13310761": [
+   "Tiffany Blue Box Café",
+   "Tiffany Blue Box Cafe"
+  ],
+  "13311855": [
+   "富士吉 別館",
+   "Fujiyoshi Bekkan"
+  ],
+  "13313917": [
+   "遷sen",
+   "Sen sen"
+  ],
+  "13317092": [
+   "中華そば 政好",
+   "Chuka Soba Masayoshi"
+  ],
+  "13325403": [
+   "大三元",
+   "Daisangen"
+  ],
+  "26000080": [
+   "Aje 松原本店",
+   "Aje Matsubara honten"
+  ],
+  "26000159": [
+   "六曜社 地下店",
+   "Rokuyosha Chika ten"
+  ],
+  "26000268": [
+   "安參",
+   "Yassan"
+  ],
+  "26000303": [
+   "西角",
+   "Saikaku"
+  ],
+  "26000305": [
+   "御料理 Hayashi",
+   "Oryori Hayashi"
+  ],
+  "26000331": [
+   "龜屋良長 本店",
+   "Kameya Yoshinaga Honten"
+  ],
+  "26000403": [
+   "嵐山Yoshimura",
+   "Arashiyama Yoshimura"
+  ],
+  "26000410": [
+   "Morita屋 木屋町店",
+   "Morita Ya Kiya machi ten"
+  ],
+  "26000411": [
+   "Morita屋 JR京都伊勢丹店",
+   "Morita Ya JR kyoto isetan ten"
+  ],
+  "26000484": [
+   "天婦羅處 京林泉",
+   "Tempura Tokoro Kyorynsen"
+  ],
+  "26000494": [
+   "Katsukatsu Tonton",
+   "Katsukatsu Tonton"
+  ],
+  "26000500": [
+   "中國菜 燕燕",
+   "Chinese Sai Enen"
+  ],
+  "26000535": [
+   "高台寺 和久傳",
+   "Kodaiji Wakuden"
+  ],
+  "26000572": [
+   "祇園蔥燒 Kana 東店",
+   "Gion Negiyaki Kana Higashi ten"
+  ],
+  "26000627": [
+   "Mlesna Tea House 京都",
+   "Mlesna Tea House Kyoto"
+  ],
+  "26000641": [
+   "龜末廣",
+   "Kamesuehiro"
+  ],
+  "26000647": [
+   "Smart珈琲店",
+   "Smart Coffee"
+  ],
+  "26000713": [
+   "老松 嵐山店",
+   "Oimatsu Arashiyama ten"
+  ],
+  "26000714": [
+   "西山艸堂",
+   "Seizan Sodou"
+  ],
+  "26000715": [
+   "琴聽茶屋",
+   "Koto Kiki Chaya"
+  ],
+  "26000791": [
+   "新福菜館 本店",
+   "Shinpuku Saikan Honten"
+  ],
+  "26000796": [
+   "甘栗之老舖 林萬昌堂 本店",
+   "Amaguri no Shinise Hayashi Mansho Do Honten"
+  ],
+  "26000797": [
+   "Henkotsu",
+   "Henkotsu"
+  ],
+  "26000814": [
+   "嵯峨野",
+   "Sagano"
+  ],
+  "26000827": [
+   "新宿麵屋風花",
+   "Shinjuku Menya Fuuka"
+  ],
+  "26000829": [
+   "樂庵",
+   "Raku An"
+  ],
+  "26000863": [
+   "京都和久傳",
+   "Kyoto Wakuden"
+  ],
+  "26000873": [
+   "本家 第一旭 本店",
+   "Honke Daiichi Asahi Honten"
+  ],
+  "26000883": [
+   "鐵板燒 葵",
+   "Teppanyaki Aoi"
+  ],
+  "26000900": [
+   "Francois喫茶室",
+   "Salon de the FRANCOIS"
+  ],
+  "26000921": [
+   "鰻魚屋 廣川",
+   "Unagiya Hirokawa"
+  ],
+  "26000923": [
+   "篩月",
+   "Shigetsu"
+  ],
+  "26000950": [
+   "京趣味 菱岩",
+   "Kyoshumi Hishiiwa"
+  ],
+  "26000967": [
+   "Gyatei",
+   "Gyatei"
+  ],
+  "26000996": [
+   "Bistro Cerisier",
+   "Bistro Cerisier"
+  ],
+  "26000997": [
+   "Omura House 出町柳店",
+   "Omura House Demachiyanagi ten"
+  ],
+  "26001023": [
+   "茶房Isehan",
+   "Sabo Isehan"
+  ],
+  "26001025": [
+   "Casa Bianca",
+   "Casa Bianca"
+  ],
+  "26001041": [
+   "下鴨茶寮 本店",
+   "Shimogamo Saryo Honten"
+  ],
+  "26001047": [
+   "京懷石 吉泉",
+   "Kyo Kaiseki Kichisen"
+  ],
+  "26001072": [
+   "赤垣屋",
+   "Akagakiya"
+  ],
+  "26001118": [
+   "更科",
+   "Sarashina"
+  ],
+  "26001147": [
+   "bar K家 本館",
+   "bar Kya Honkan"
+  ],
+  "26001159": [
+   "Ca' del Viale",
+   "Ca' del Viale"
+  ],
+  "26001197": [
+   "Bar K6",
+   "Bar K6"
+  ],
+  "26001275": [
+   "今",
+   "Kon"
+  ],
+  "26001301": [
+   "京・嵐山錦",
+   "Kyo・Arashiyama Nishiki"
+  ],
+  "26001306": [
+   "嵐山櫻餅 稻",
+   "Arashiyama Sakura Mochi Ine"
+  ],
+  "26001309": [
+   "新八茶屋",
+   "Shinpachi Chaya"
+  ],
+  "26001310": [
+   "湯豆腐 Takemura",
+   "Yudofu Takemura"
+  ],
+  "26001312": [
+   "京都 吉兆 嵐山本店",
+   "Kyoto Kiccho Arashiyama honten"
+  ],
+  "26001319": [
+   "Les Chandelles",
+   "Les Chandelles"
+  ],
+  "26001392": [
+   "甘泉堂",
+   "Kansen Do"
+  ],
+  "26001395": [
+   "Finlandia Bar",
+   "Finlandia Bar"
+  ],
+  "26001401": [
+   "祇園Sanboa",
+   "Gion Sambor"
+  ],
+  "26001511": [
+   "司津屋",
+   "Shizuya"
+  ],
+  "26001520": [
+   "出町Futaba",
+   "Demachi Futaba"
+  ],
+  "26001610": [
+   "蛸長",
+   "Takocho"
+  ],
+  "26001641": [
+   "Arata",
+   "Arata"
+  ],
+  "26001726": [
+   "Gion 阪川",
+   "Gion Sakagawa"
+  ],
+  "26001747": [
+   "純心庵",
+   "Junshin An"
+  ],
+  "26001753": [
+   "鯖街道 花折 下鴨店",
+   "Saba Kaido Hanaore Shimogamo ten"
+  ],
+  "26001763": [
+   "燒烤生研會館",
+   "Grill Seiken Kaikan"
+  ],
+  "26001863": [
+   "祇園 Sasaki",
+   "Gion Sasaki"
+  ],
+  "26001887": [
+   "鍵善良房 四條本店",
+   "Kagizen Yoshifusa Shijou honten"
+  ],
+  "26001936": [
+   "Calvador",
+   "Calvador"
+  ],
+  "26001952": [
+   "五山望",
+   "Gozan Nozomi"
+  ],
+  "26002071": [
+   "龜屋陸奧",
+   "Kameya Mutsu"
+  ],
+  "26002075": [
+   "祇園德屋",
+   "Gion Tokuya"
+  ],
+  "26002128": [
+   "Mitsubachi",
+   "Mitsubachi"
+  ],
+  "26002138": [
+   "京之燒肉處 弘 千本三條本店",
+   "Kyo no Yakiniku Dokoro Hiro Senbon sanjou honten"
+  ],
+  "26002143": [
+   "Yamamoto",
+   "Yamamoto"
+  ],
+  "26002222": [
+   "肉之匠 三芳",
+   "Niku no Takumi Miyoshi"
+  ],
+  "26002251": [
+   "喫茶 Tirol",
+   "Kissa Tirol"
+  ],
+  "26002259": [
+   "八寸",
+   "Hassun"
+  ],
+  "26002350": [
+   "Falafel Garden",
+   "Falafel Garden"
+  ],
+  "26002393": [
+   "本家月餅家直正",
+   "Honke Gepaikeya Naomasa"
+  ],
+  "26002425": [
+   "祇園 鹿六",
+   "Gion Karoku"
+  ],
+  "26002500": [
+   "祇園Kinana 本店",
+   "Gion Kinana Honten"
+  ],
+  "26002579": [
+   "鮨松本",
+   "Sushi Matsumoto"
+  ],
+  "26002626": [
+   "Rauk 本店",
+   "Rauk Honten"
+  ],
+  "26002639": [
+   "eze bleu",
+   "eze bleu"
+  ],
+  "26002644": [
+   "五建 外郎 本店",
+   "Goken Uiro Honten"
+  ],
+  "26002786": [
+   "割烹 近善",
+   "Chikazen"
+  ],
+  "26002790": [
+   "滿壽形屋",
+   "Masugataya"
+  ],
+  "26002804": [
+   "Marushin飯店",
+   "Marushin Hanten"
+  ],
+  "26002989": [
+   "Okuda",
+   "Okuda"
+  ],
+  "26003053": [
+   "James Kitchen",
+   "James Kitchen"
+  ],
+  "26003121": [
+   "雨林舍",
+   "Urin Sha"
+  ],
+  "26003199": [
+   "Takabashi BiVi二條店",
+   "Takabashi BiVi nijou ten"
+  ],
+  "26003254": [
+   "大鵬",
+   "Taiho"
+  ],
+  "26003283": [
+   "鵪鶉屋 京都・四條",
+   "Uzura Ya Kyoto ・ shijo"
+  ],
+  "26003538": [
+   "手打烏龍麵 Kendonya",
+   "Teuchi Udon Kendonya"
+  ],
+  "26003540": [
+   "Nezameya",
+   "Nezameya"
+  ],
+  "26003590": [
+   "日野家",
+   "Hino Ya"
+  ],
+  "26003603": [
+   "龍園",
+   "Ryuen"
+  ],
+  "26003713": [
+   "華祥",
+   "Kasho"
+  ],
+  "26003803": [
+   "Highlight 百萬遍店",
+   "Highlight Hyakumanben ten"
+  ],
+  "26003826": [
+   "松籟庵",
+   "Shorai An"
+  ],
+  "26003917": [
+   "阿闍梨餅本舖 京菓子司 滿月 本店",
+   "Ajari Mochi Honpo Kyogashi Tsukasa Mangetsu Honten"
+  ],
+  "26004165": [
+   "El Tesoro",
+   "El Tesoro"
+  ],
+  "26004181": [
+   "藤村",
+   "Fujimura"
+  ],
+  "26004189": [
+   "咖啡 火裏蓮花",
+   "Cafe Karirenge"
+  ],
+  "26004618": [
+   "東壽司",
+   "Azuma Zushi"
+  ],
+  "26004637": [
+   "Warder",
+   "Warder"
+  ],
+  "26004652": [
+   "大極殿本舖 六角店",
+   "Daigokuden Honpo Rokkaku ten"
+  ],
+  "26004724": [
+   "FLEUR DE FARINE",
+   "FLEUR DE FARINE"
+  ],
+  "26004741": [
+   "道八",
+   "Do Hachi"
+  ],
+  "26004744": [
+   "龜廣永",
+   "Kame Hironaga"
+  ],
+  "26004751": [
+   "日本料理 Tokuo",
+   "Japanese cuisine Tokuo"
+  ],
+  "26004753": [
+   "村上開新堂",
+   "Murakami Kaishindo"
+  ],
+  "26004937": [
+   "紫野和久傳 JR京都伊勢丹店",
+   "Murasakino Wakuden Jeiaaru kyoto isetan ten"
+  ],
+  "26005078": [
+   "epice",
+   "epice"
+  ],
+  "26005120": [
+   "良彌 奧之庭",
+   "Yoshiya Oku no Niwa"
+  ],
+  "26005195": [
+   "高木咖啡店 高辻本店",
+   "Takagi Coffee Ten Takatsuji honten"
+  ],
+  "26005250": [
+   "嵯峨野湯",
+   "Sagano Yu"
+  ],
+  "26005251": [
+   "eX cafe 京都嵐山本店",
+   "eX cafe Kyoto arashiyama honten"
+  ],
+  "26005325": [
+   "綠壽庵清水",
+   "Ryokujuan Shimizu"
+  ],
+  "26005351": [
+   "山玄茶",
+   "Sangencha"
+  ],
+  "26005368": [
+   "寺町Yoshikura",
+   "Teramachi Yoshikura"
+  ],
+  "26005483": [
+   "Chidoriashi",
+   "Chidoriashi"
+  ],
+  "26005522": [
+   "ELEPHANT FACTORY COFFEE",
+   "ELEPHANT FACTORY COFFEE"
+  ],
+  "26005531": [
+   "大極殿本舖 本店",
+   "Daigokuden Honpo Honten"
+  ],
+  "26005610": [
+   "炭燒創彩鳥家 人見",
+   "Sumiyaki Sosai Toriya Hitomi"
+  ],
+  "26005648": [
+   "出町Rororo",
+   "Demachi Rororo"
+  ],
+  "26005651": [
+   "咖啡工房Teramachi",
+   "Coffee Kobo Teramachi"
+  ],
+  "26005730": [
+   "Plum Creek",
+   "Plum Creek"
+  ],
+  "26005856": [
+   "Ito",
+   "Ito"
+  ],
+  "26005971": [
+   "中國饗膳 粹廉",
+   "China Kyosen Suiren"
+  ],
+  "26006051": [
+   "Masshu京都",
+   "MASH Kyoto"
+  ],
+  "26006057": [
+   "天婦羅 京星",
+   "Tempura Kyoboshi"
+  ],
+  "26006071": [
+   "和心 泉",
+   "Wagokoro Izumi"
+  ],
+  "26006075": [
+   "豬排山本",
+   "Tonkatsu Yamamoto"
+  ],
+  "26006086": [
+   "櫻Bar",
+   "Sakura Bar"
+  ],
+  "26006119": [
+   "Korisu",
+   "Korisu"
+  ],
+  "26006258": [
+   "稻福",
+   "Inafuku"
+  ],
+  "26006310": [
+   "FACTORY KAFE 工船",
+   "FACTORY KAFE Kosen"
+  ],
+  "26006471": [
+   "祇園 又吉",
+   "Gion Matayoshi"
+  ],
+  "26006491": [
+   "肉料理 荒川",
+   "Niku Ryori Arakawa"
+  ],
+  "26006790": [
+   "寶泉 JR新幹線京都站店",
+   "Hosen JR shinkansen kyoto eki ten"
+  ],
+  "26006820": [
+   "和釀良麵 Sugari",
+   "Wajo Ryo Men Sugari"
+  ],
+  "26007108": [
+   "鯛匠 HANANA",
+   "Taisho HANANA"
+  ],
+  "26007146": [
+   "麩嘉 錦店",
+   "Fuka Nishiki ten"
+  ],
+  "26007274": [
+   "Sir Thomas Lipton PORTA店",
+   "Sir Thomas Lipton Poruta ten"
+  ],
+  "26007338": [
+   "寶玉堂",
+   "Hougyoku Dou"
+  ],
+  "26007559": [
+   "Inari Futaba",
+   "Inari Futaba"
+  ],
+  "26007611": [
+   "祇園 Nishikawa",
+   "Gion Nishikawa"
+  ],
+  "26007698": [
+   "Bar Rocking chair",
+   "Bar Rocking chair"
+  ],
+  "26007737": [
+   "Croix-Rousse",
+   "Croix-Rousse"
+  ],
+  "26007844": [
+   "Kinchan",
+   "Kinchan"
+  ],
+  "26007847": [
+   "明養軒",
+   "Meiyouken"
+  ],
+  "26008024": [
+   "馬耳東風",
+   "Baji Tofu"
+  ],
+  "26008493": [
+   "田舍亭",
+   "Inaka Tei"
+  ],
+  "26009017": [
+   "懷石咖啡 蛙吉",
+   "Kaiseki Cafe Akichi"
+  ],
+  "26009387": [
+   "京菓子司 松壽軒",
+   "Kyogashi Tsukasa Shojuken"
+  ],
+  "26009394": [
+   "祇園 末友",
+   "Gion Suetomo"
+  ],
+  "26010611": [
+   "Ten-ei",
+   "Ten Ei"
+  ],
+  "26010742": [
+   "用餐處 Inari",
+   "Oshokuji Dokoro Inari"
+  ],
+  "26012136": [
+   "緒方",
+   "Ogata"
+  ],
+  "26012281": [
+   "Volta",
+   "Volta"
+  ],
+  "26012808": [
+   "PATISSERIE.S",
+   "PATISSERIE.S"
+  ],
+  "26012991": [
+   "靜家 二條城店",
+   "Seike Nijojo ten"
+  ],
+  "26013373": [
+   "啐啄 Tsukamoto",
+   "Sottaku Tsukamoto"
+  ],
+  "26013574": [
+   "本家Sankyuu 京都二條店",
+   "Honke Sankyu Kyoto nijo ten"
+  ],
+  "26013892": [
+   "食堂 Ogawa",
+   "Shokudo Ogawa"
+  ],
+  "26014024": [
+   "嵯峨豆腐 稻",
+   "Saga Tofu Ine"
+  ],
+  "26014312": [
+   "祇園 大渡",
+   "Gion Oowatari"
+  ],
+  "26014448": [
+   "滿月 JR京都伊勢丹店",
+   "Mangetsu JR kyoto isetan ten"
+  ],
+  "26014456": [
+   "花家本店",
+   "Hanaya Honten"
+  ],
+  "26014547": [
+   "東大 京都店",
+   "Todai Kyoto ten"
+  ],
+  "26014883": [
+   "panscape 三條本店",
+   "panscape Sanjou honten"
+  ],
+  "26015938": [
+   "SPICE CHAMBER",
+   "SPICE CHAMBER"
+  ],
+  "26015997": [
+   "喫茶葦島",
+   "Kissa Ashijima"
+  ],
+  "26016090": [
+   "出町 岡田商會",
+   "Demachi Okada Shokai"
+  ],
+  "26016445": [
+   "Umezono Cafe and Gallery",
+   "Umezono Cafe and Gallery"
+  ],
+  "26016525": [
+   "若松家酒店",
+   "Wakamatsuya Sakaten"
+  ],
+  "26016560": [
+   "The Common One Bar Kyoto",
+   "The Common One Bar Kyoto"
+  ],
+  "26016766": [
+   "中國料理 新華 本店",
+   "Chinese Shinka Honten"
+  ],
+  "26016833": [
+   "飯田",
+   "Iida"
+  ],
+  "26016853": [
+   "GRAND BURGER",
+   "GRAND BURGER"
+  ],
+  "26016863": [
+   "大鶴",
+   "Daitsuru"
+  ],
+  "26017091": [
+   "panscape 二條站前店",
+   "panscape Nijou ekimae ten"
+  ],
+  "26017204": [
+   "Inoue",
+   "Inoue"
+  ],
+  "26017295": [
+   "活著的咖啡",
+   "Ikiteiru Coffee"
+  ],
+  "26017525": [
+   "en boca 京都",
+   "en boca Kyoto"
+  ],
+  "26017539": [
+   "可乃古",
+   "Kanoko"
+  ],
+  "26017706": [
+   "炭火割烹 Ifuki",
+   "Sumibi Kappou Ifuki"
+  ],
+  "26018265": [
+   "祇園 一道",
+   "Gion Ichido"
+  ],
+  "26018397": [
+   "Yamaguchi",
+   "Yamaguchi"
+  ],
+  "26018405": [
+   "安久",
+   "Ankyu"
+  ],
+  "26018649": [
+   "Saruya",
+   "Saruya"
+  ],
+  "26019250": [
+   "伏見稻荷 參道茶屋",
+   "Fushimi Inari Sandou Chaya"
+  ],
+  "26019251": [
+   "近江家",
+   "Oumiya"
+  ],
+  "26019268": [
+   "嵯峨豆腐稻 北店",
+   "Saga Tofu Ine Kita ten"
+  ],
+  "26019418": [
+   "祇園 遠藤",
+   "Gion Endo"
+  ],
+  "26019431": [
+   "MOTOI",
+   "MOTOI"
+  ],
+  "26019548": [
+   "元祖熟成細麵 香來 壬生本店",
+   "Ganso Jukusei Saimen Korai Mibu honten"
+  ],
+  "26019639": [
+   "kamal",
+   "kamal"
+  ],
+  "26019937": [
+   "MarieBelle 京都本店",
+   "MarieBelle Kyoto honten"
+  ],
+  "26020410": [
+   "森林食堂",
+   "Shinrin Shokudo"
+  ],
+  "26020625": [
+   "茶寮翠泉 高辻本店",
+   "Saryo Suisen Takatsuji honten"
+  ],
+  "26020779": [
+   "boulangerie Artisan'Halles",
+   "boulangerie Artisan'Halles"
+  ],
+  "26020891": [
+   "PIZZERIA MARITA",
+   "PIZZERIA MARITA"
+  ],
+  "26020923": [
+   "前田",
+   "Maeda"
+  ],
+  "26021262": [
+   "祇園Rohan",
+   "Gion Rohan"
+  ],
+  "26021305": [
+   "ZEN CAFE",
+   "ZEN CAFE"
+  ],
+  "26021764": [
+   "OGAWA COFFEE 京都站店",
+   "OGAWA COFFEE  Kyoto eki ten"
+  ],
+  "26021798": [
+   "Salon de Royal 京都店",
+   "Salon de Royal Kyoto ten"
+  ],
+  "26022200": [
+   "Nishibuchi 飯店",
+   "Nishibuchi Hanten"
+  ],
+  "26022204": [
+   "豆腐與湯葉 松ヶ枝",
+   "Tofu to Yuba Matsugae"
+  ],
+  "26022259": [
+   "燕",
+   "En"
+  ],
+  "26022582": [
+   "Kuchibashi Modern",
+   "Kuchibashi Modern"
+  ],
+  "26022589": [
+   "二條若狹屋 寺町店",
+   "Nijo Wakasaya Teramachi ten"
+  ],
+  "26022716": [
+   "家系拉麵 山下醬造",
+   "Iekei Ramen Yamashita Shozo"
+  ],
+  "26022799": [
+   "SIZUYAPAN 京都站店",
+   "SIZUYAPAN Kyoto eki ten"
+  ],
+  "26022843": [
+   "嵐山 大善",
+   "Arashiyama Daizen"
+  ],
+  "26022889": [
+   "CLAMP COFFEE SARASA",
+   "CLAMP COFFEE SARASA"
+  ],
+  "26022988": [
+   "佳肴岡本",
+   "Kakou Okamoto"
+  ],
+  "26023422": [
+   "一僖",
+   "Ikki"
+  ],
+  "26023508": [
+   "maison de frouge",
+   "maison de frouge"
+  ],
+  "26023639": [
+   "出町Futaba JR京都伊勢丹",
+   "Demachi Futaba JR kyoto isetan"
+  ],
+  "26024040": [
+   "Godan 宮澤",
+   "Godan Miyazawa"
+  ],
+  "26024167": [
+   "下鴨 大登龍",
+   "Shimogamo Daitoryu"
+  ],
+  "26024211": [
+   "手打蕎麥・壽司 Imafuku",
+   "Teuchi Soba Sushi Imafuku"
+  ],
+  "26024343": [
+   "kashiya",
+   "kashiya"
+  ],
+  "26025328": [
+   "京 翠嵐",
+   "Kyo Suiran"
+  ],
+  "26025347": [
+   "茶寮 八翠",
+   "Saryo Hassui"
+  ],
+  "26025547": [
+   "五穀豐穰之茶屋御飯五木茶屋 嵐山本店",
+   "Gokoku Houjou no Ochaya Gohan Itsuki Chaya Arashiyama honten"
+  ],
+  "26025794": [
+   "山地陽介",
+   "Yosuke YAMAJI"
+  ],
+  "26025913": [
+   "Arabika京都 嵐山",
+   "Arabica Kyoto Arashiyama"
+  ],
+  "26025952": [
+   "二條小屋",
+   "Nijo Koya"
+  ],
+  "26026013": [
+   "和食Haru",
+   "Washoku Haru"
+  ],
+  "26026153": [
+   "拉麵 陽是又升起 伏見稻荷站前本店",
+   "Ramen Hi wa Mata Noboru Fushimi inari ekimae honten"
+  ],
+  "26026200": [
+   "碓屋",
+   "Usuya"
+  ],
+  "26026207": [
+   "Bel Amer 京都別邸",
+   "Bel Amer Kyoto Bettei"
+  ],
+  "26026316": [
+   "富小路 Yamgishi",
+   "Tominokoji Yamagishi"
+  ],
+  "26026337": [
+   "fiveran",
+   "fiveran"
+  ],
+  "26026456": [
+   "弧玖",
+   "Kokyu"
+  ],
+  "26026551": [
+   "RESTAURANT hidamarino",
+   "RESTAURANT hidamarino"
+  ],
+  "26026585": [
+   "市川屋咖啡",
+   "Ichikawa Ya Coffee"
+  ],
+  "26027246": [
+   "Sweets Cafe KYOTO KEIZO",
+   "Sweets Cafe KYOTO KEIZO"
+  ],
+  "26027350": [
+   "Kaikado Cafe",
+   "Kaikado Cafe"
+  ],
+  "26027369": [
+   "自家製麵 新渡月",
+   "Jikaseimen Shintogetsu"
+  ],
+  "26027542": [
+   "Vermillion - cafe.",
+   "Vermillion - cafe."
+  ],
+  "26027640": [
+   "小料理 Takaya",
+   "Koryouri Takaya"
+  ],
+  "26027655": [
+   "KYOTO STAR BAR",
+   "KYOTO STAR BAR"
+  ],
+  "26027678": [
+   "醃漬蔬菜 Isoism",
+   "Tsukeyasai Isoism"
+  ],
+  "26027694": [
+   "Ramen Triton 本店",
+   "Ramen Triton Honten"
+  ],
+  "26027776": [
+   "BAR TALISKER",
+   "BAR TALISKER"
+  ],
+  "26027783": [
+   "祇園 Kida",
+   "Gion Kida"
+  ],
+  "26027852": [
+   "祇園 Nishi",
+   "Gion Nishi"
+  ],
+  "26028102": [
+   "RAMEN KONJIKI 深草店",
+   "Konjiki Fukakusa"
+  ],
+  "26028283": [
+   "研覃 Horibe",
+   "Kentan Horibe"
+  ],
+  "26028368": [
+   "燒肉矢澤 京都",
+   "Yakiniku Yazawa Kyoto"
+  ],
+  "26028505": [
+   "View Dining Kotoshie-ru",
+   "View & Dining Kotoshie-ru"
+  ],
+  "26028755": [
+   "中村屋惣菜製作所",
+   "Nakamura-ya Souzai Seisaku-sho"
+  ],
+  "26029012": [
+   "祇園 鮨 忠保",
+   "Gion Sushi Tadayasu"
+  ],
+  "26029064": [
+   "餐廳野呂",
+   "Ristorante Noro"
+  ],
+  "26029086": [
+   "fudo",
+   "fudo"
+  ],
+  "26029620": [
+   "PTISSERIE.S salon",
+   "PTISSERIE.S salon"
+  ],
+  "26029638": [
+   "麵屋 優光",
+   "Menya Yuko"
+  ],
+  "26029668": [
+   "千本稻荷",
+   "SENBONINARI"
+  ],
+  "26029810": [
+   "麵屋 猪一 別館",
+   "Menya Inoichi Hanare"
+  ],
+  "26029825": [
+   "綾小路 唐津",
+   "Ayanokoji Karatsu"
+  ],
+  "26030010": [
+   "Walden Woods Kyoto",
+   "Walden Woods Kyoto"
+  ],
+  "26030122": [
+   "稻荷茶寮",
+   "Inari Saryo"
+  ],
+  "26030320": [
+   "大國屋鰻兵衛",
+   "Okuniya Manbei"
+  ],
+  "26030495": [
+   "杦",
+   "SEN"
+  ],
+  "26030499": [
+   "舞妓飯 嵐山店",
+   "Maiko Han Arashiyama ten"
+  ],
+  "26030573": [
+   "炭燒鰻 Doikatsuman",
+   "Sumiyaki Unagi Doi Katsuman"
+  ],
+  "26030764": [
+   "道人",
+   "Dojin"
+  ],
+  "26030839": [
+   "私房菜 Sumiyoshi",
+   "PRIVATE KITCHEN SUMIYOSHI"
+  ],
+  "26030903": [
+   "嵐山 喜重郎",
+   "Arashiyama Kijuro"
+  ],
+  "26030970": [
+   "吉田山雞頸肉",
+   "Yoshida Yama Seseri"
+  ],
+  "26030973": [
+   "FUKUNAGA901",
+   "FUKUNAGA901"
+  ],
+  "26031016": [
+   "柊亭",
+   "Hiiragi Tei"
+  ],
+  "26031063": [
+   "Tsukumo Udon 鹽小路本店",
+   "Tsukumo Udon Shiokouji honten"
+  ],
+  "26031118": [
+   "Pizzeria Lugara",
+   "Pizzeria Lugara"
+  ],
+  "26031191": [
+   "La KLASSIQUE",
+   "La KLASSIQUE"
+  ],
+  "26031203": [
+   "東山 吉壽",
+   "Higashiyama Yoshihisa"
+  ],
+  "26031232": [
+   "總代 麵家 Akutagawa",
+   "Soudai Menya Akutagawa"
+  ],
+  "26031586": [
+   "BENJAMIN STEAK HOUSE 京都",
+   "BENJAMIN STEAK HOUSE Kyoto"
+  ],
+  "26031706": [
+   "京都 Ito",
+   "Kyoto Ito"
+  ],
+  "26031729": [
+   "五穀豐穰之茶屋御飯五木茶屋 伏見稻荷店",
+   "Gokoku Houjou no Ochaya Gohan Itsuki Chaya Fushimi inari ten"
+  ],
+  "26031755": [
+   "Gion Duck Noodles",
+   "Gion Duck Noodles"
+  ],
+  "26031800": [
+   "KIZAHASHI",
+   "KIZAHASHI"
+  ],
+  "26031801": [
+   "SCALAE",
+   "SCALAE"
+  ],
+  "26031986": [
+   "IL GARAGE",
+   "IL GARAGE"
+  ],
+  "26032035": [
+   "koe donuts 京都店",
+   "koe donuts Kyoto ten"
+  ],
+  "26032299": [
+   "京都嵐山 湯葉起司本舖 本店",
+   "Kyoto Arashiyama Yuba Cheese Honpo Honten"
+  ],
+  "26032346": [
+   "Nowhereman",
+   "Nowhereman"
+  ],
+  "26032368": [
+   "麵屋 豬一",
+   "Menya Inoichi"
+  ],
+  "26032384": [
+   "酒處 Terayama",
+   "Sake Dokoro Terayama"
+  ],
+  "26032423": [
+   "熙怡",
+   "Kii"
+  ],
+  "26032575": [
+   "新門前 米村",
+   "Shinmonzen Yonemura"
+  ],
+  "26032601": [
+   "Lurra °",
+   "LURRA°"
+  ],
+  "26032671": [
+   "CHAVATY Kyoto Arashiyama",
+   "CHAVATY Kyoto Arashiyama"
+  ],
+  "26032721": [
+   "京冰菓 Tsurara",
+   "Kyo Hyoka Tsurara"
+  ],
+  "26032923": [
+   "GULLMAN",
+   "GULLMAN"
+  ],
+  "26033014": [
+   "和栗專門 紗織",
+   "Waguri Senmon Saori"
+  ],
+  "26033048": [
+   "ABOUT US COFFEE",
+   "ABOUT US COFFEE"
+  ],
+  "26033073": [
+   "Rokusou",
+   "Rokusou"
+  ],
+  "26033108": [
+   "拉麵處 克享",
+   "KATSUKYO"
+  ],
+  "26033111": [
+   "RUFF",
+   "RUFF"
+  ],
+  "26033284": [
+   "VELROSIER",
+   "VELROSIER"
+  ],
+  "26033412": [
+   "食堂 Miyazaki",
+   "Shokudo Miyazaki"
+  ],
+  "26033430": [
+   "MIZO",
+   "MIZO"
+  ],
+  "26033441": [
+   "RAU",
+   "RAU"
+  ],
+  "26033554": [
+   "TAKAYAMA",
+   "TAKAYAMA"
+  ],
+  "26033741": [
+   "Ramenya Tamin",
+   "Ramenya Tamin"
+  ],
+  "26033759": [
+   "Petit Restaurant Naitou",
+   "Petit Restaurant Naitou"
+  ],
+  "26034202": [
+   "串炸與關東煮 Komuro Tetsuya",
+   "Kushiage to Oden Komuro Tetsuya"
+  ],
+  "26034294": [
+   "山本Manbo",
+   "Yamamoto Mambo"
+  ],
+  "26034300": [
+   "料理屋Maekawa",
+   "Ryoriya Maekawa"
+  ],
+  "26034466": [
+   "Gibier MIYAMA",
+   "Gibier MIYAMA"
+  ],
+  "26034529": [
+   "印度香飯專門店 INDIA GATE",
+   "Biryani Senmon Ten INDIA GATE"
+  ],
+  "26034584": [
+   "內臟千葉",
+   "Horumon Chiba"
+  ],
+  "26034605": [
+   "Kiu",
+   "Kiu"
+  ],
+  "26034846": [
+   "立飲 SHĀPU",
+   "Tachinomi Sharp"
+  ],
+  "26034882": [
+   "果朋",
+   "KAHOU"
+  ],
+  "26034892": [
+   "Upit's Burger",
+   "upit's Burger Arashiyama Honten"
+  ],
+  "26035164": [
+   "麵處 蛇之目屋",
+   "Mendokoro Janomeya"
+  ],
+  "26035186": [
+   "無名小吃",
+   "Uumin Shaochi"
+  ],
+  "26035247": [
+   "Yi Pan Tsai Tanaka",
+   "Yi Pan Tsai Tanaka"
+  ],
+  "26035295": [
+   "儘",
+   "Mama"
+  ],
+  "26035328": [
+   "DODICI",
+   "DODICI"
+  ],
+  "26035484": [
+   "LION KITCHEN",
+   "LION KITCHEN"
+  ],
+  "26035538": [
+   "麵匠Takamatsu 京都站大樓拉麵小路店",
+   "Mensho Takamatsu Kyoto ekibiru raamen kouji ten"
+  ],
+  "26035542": [
+   "BAR Kingdom",
+   "BAR Kingdom"
+  ],
+  "26035839": [
+   "燒肉 Yamachan",
+   "Yakiniku Yamachan"
+  ],
+  "26035998": [
+   "汽",
+   "[ki:]"
+  ],
+  "26036138": [
+   "restaurant muni",
+   "Restaurant muni"
+  ],
+  "26036338": [
+   "洋食堂 Suzuki",
+   "Yoshokudo Suzuki"
+  ],
+  "26036373": [
+   "Riki Chan 祇園店",
+   "Riki Chan Gion ten"
+  ],
+  "26036590": [
+   "燒鳥 京都橘",
+   "Yakitori Kyoto Tachibana"
+  ],
+  "26036754": [
+   "貝高湯麵 Kitada",
+   "Kaidashi Men Kitada"
+  ],
+  "26036774": [
+   "KANEGURA",
+   "KANEGURA"
+  ],
+  "26036826": [
+   "濱作 新本店",
+   "Hamasaku Shin honten"
+  ],
+  "26037192": [
+   "Kazuka多佳.",
+   "Kazuka Taka."
+  ],
+  "26037542": [
+   "SPICE GATE",
+   "SPICE GATE"
+  ],
+  "26037556": [
+   "Kafu",
+   "Kafu"
+  ],
+  "26037773": [
+   "Slow",
+   "Slow"
+  ],
+  "26037775": [
+   "ame du garson",
+   "ame du garson"
+  ],
+  "26037923": [
+   "洋食屋 Sourire",
+   "Sourire"
+  ],
+  "26037932": [
+   "呑小路 Yamagishi",
+   "Nominokoji Yamagishi"
+  ],
+  "26037965": [
+   "Marumochiya 伏見稻荷本店",
+   "Marumochi Ya Fushimi inari honten"
+  ],
+  "26038134": [
+   "海鮮屋台 Amitatsu",
+   "Seafood Yatai Amitatsu"
+  ],
+  "26038156": [
+   "出汁與米 MUKU ARASHIYAMA",
+   "Dashi to Kome MUKU ARASHIYAMA"
+  ],
+  "26038480": [
+   "食堂 Ebichan",
+   "Shokudo Ebi Chan"
+  ],
+  "26038550": [
+   "中國菜 Guu",
+   "Chinese Sai guu"
+  ],
+  "26038881": [
+   "eight",
+   "eight"
+  ],
+  "26038906": [
+   "喫茶 Roku",
+   "Kissa Roku"
+  ],
+  "26038998": [
+   "肉料理Yama",
+   "Niku Ryori Yama"
+  ],
+  "26039000": [
+   "Hirosawa",
+   "Hirosawa"
+  ],
+  "26039136": [
+   "Takatsuji 佳粋",
+   "Takatsuji Kasui"
+  ],
+  "26039365": [
+   "立飲 Yummy",
+   "YUMMY"
+  ],
+  "26039467": [
+   "京都肉割烹 Miyata",
+   "Kyoto Niku Kappou Miyata"
+  ],
+  "26039499": [
+   "宮川町Hotta",
+   "Miyagawacho Hotta"
+  ],
+  "26039724": [
+   "西京燒 京都Yamaroku",
+   "Saikyo Yaki Kyoto Yamaroku"
+  ],
+  "26039931": [
+   "MASHIRO",
+   "MASHIRO"
+  ],
+  "26039968": [
+   "肉之Odakichi 伏見稻荷本店",
+   "Niku no Odakichi Fushimi inari honten"
+  ],
+  "26040003": [
+   "水之",
+   "Mizuno"
+  ],
+  "26040022": [
+   "居酒屋 Nief",
+   "Izakaya Niefu"
+  ],
+  "26040111": [
+   "Abbesses",
+   "Abbesses"
+  ],
+  "26040120": [
+   "洋食堂 Noro",
+   "Yoshokudo Noro"
+  ],
+  "26040461": [
+   "Yokoi",
+   "Yokoi"
+  ],
+  "26040512": [
+   "鮭魚noodle京都",
+   "Salmon noodle Kyoto"
+  ],
+  "26040523": [
+   "沐",
+   "moku"
+  ],
+  "26040722": [
+   "Izutsu JR京都伊勢丹店",
+   "Izutsu Jeiaaru kyoto isetan ten"
+  ],
+  "26040926": [
+   "嵐山 鰻秀",
+   "Arashiyama Unashu"
+  ],
+  "26041197": [
+   "月夜與米與酒",
+   "Tsukiyo ni Kome to Sake"
+  ],
+  "26041273": [
+   "Hotel De Ogawa",
+   "Hotel De Ogawa"
+  ],
+  "26041446": [
+   "柏三葉 伏見店",
+   "Kashi Mitsuha Fushimi ten"
+  ],
+  "26041796": [
+   "麵屋 栩羚廚 壬生本店",
+   "menya kureizu Mibu honten"
+  ],
+  "26041955": [
+   "鷄匠 催",
+   "Torisho Sai"
+  ],
+  "26042042": [
+   "amam dacotan 京都",
+   "amam dacotan Kyoto"
+  ],
+  "26042450": [
+   "個室居酒屋 和之音 京都站前店",
+   "Private rooms Izakaya Wanone Kyoto ekimae ten"
+  ],
+  "26042535": [
+   "祇園鮨尚充",
+   "Gion Sushi Takamitsu"
+  ],
+  "26042618": [
+   "燒鳥之小路 Yamagi shi",
+   "Torino Koji Yamagishi"
+  ],
+  "26042786": [
+   "炭棲堂",
+   "Sumizumi Do"
+  ],
+  "26043437": [
+   "鳥先而光",
+   "Tori Saki Jiko"
+  ],
+  "26043688": [
+   "鮨Komatsu",
+   "Sushi Komatsu"
+  ],
+  "26043858": [
+   "Daitetsu食堂",
+   "Daitetsu Shokudo"
+  ],
+  "26043991": [
+   "Chisaki",
+   "Chisaki"
+  ],
+  "27000188": [
+   "Kahala",
+   "Kahala"
+  ],
+  "27000285": [
+   "Kishimen Amano",
+   "Kishimen Amano"
+  ],
+  "27000297": [
+   "御好燒 Kiji 本店",
+   "Okonomiyaki Kiji Honten"
+  ],
+  "27000322": [
+   "御好燒 Kiji 梅田Sky Building店",
+   "Okonomiyaki Kiji Umeda sukaibiru ten"
+  ],
+  "27000369": [
+   "Opus One",
+   "Opus One"
+  ],
+  "27000387": [
+   "島之內 一陽",
+   "Shimanouchi Ichiyo"
+  ],
+  "27000411": [
+   "盡誠",
+   "Jinsei"
+  ],
+  "27000442": [
+   "Tengu",
+   "Tengu"
+  ],
+  "27000443": [
+   "八重勝",
+   "Yaekatsu"
+  ],
+  "27000545": [
+   "Bien Sur",
+   "Bien Sur"
+  ],
+  "27000560": [
+   "御好燒 Omoni 本店",
+   "Okonomiyaki Omoni Honten"
+  ],
+  "27000561": [
+   "萬正",
+   "Man masa"
+  ],
+  "27000564": [
+   "空 鶴橋總本店",
+   "Sora Tsuruhashi souhonten"
+  ],
+  "27000588": [
+   "Buttah",
+   "Buttah"
+  ],
+  "27000699": [
+   "香桃",
+   "Shantao"
+  ],
+  "27000702": [
+   "La Baie",
+   "La Baie"
+  ],
+  "27000886": [
+   "燒烤Bara之木",
+   "Grill Baranoki"
+  ],
+  "27000889": [
+   "北村",
+   "Kita Mura"
+  ],
+  "27000909": [
+   "梅市",
+   "Ume Ichi"
+  ],
+  "27000931": [
+   "Usamitei Matsubaya",
+   "Usami Tei Matsubaya"
+  ],
+  "27001030": [
+   "LE PINEAU 北堀江本店",
+   "LE PINEAU Kitahorie honten"
+  ],
+  "27001105": [
+   "烤爐梵",
+   "Grill Bon"
+  ],
+  "27001213": [
+   "一芳亭 本店",
+   "Ippotei Honten"
+  ],
+  "27001286": [
+   "本湖月",
+   "Honko Getsu"
+  ],
+  "27001305": [
+   "肉匠中田 本店",
+   "Nikushou Nakata Honten"
+  ],
+  "27001308": [
+   "重亭",
+   "Juutei"
+  ],
+  "27001443": [
+   "三國亭",
+   "Mikuni Tei"
+  ],
+  "27001511": [
+   "ARABIYA",
+   "ARABIYA"
+  ],
+  "27001538": [
+   "Alcyon 法善寺本店",
+   "Alcyon Houzenji honten"
+  ],
+  "27001576": [
+   "玉製家",
+   "Gyokusei Ya"
+  ],
+  "27001678": [
+   "BAR RARITY",
+   "BAR RARITY"
+  ],
+  "27001808": [
+   "時分時",
+   "Jibun Doki"
+  ],
+  "27001963": [
+   "curry restaurant BRUNO HEP NAVIO店",
+   "curry restaurant BRUNO HEP NAVIO ten"
+  ],
+  "27002057": [
+   "BAR, K",
+   "BAR, K"
+  ],
+  "27002139": [
+   "大番",
+   "Oban"
+  ],
+  "27002171": [
+   "London Tea Room 堂島本店",
+   "London Tea Room Doujima honten"
+  ],
+  "27002290": [
+   "涿屋",
+   "Takuya"
+  ],
+  "27002469": [
+   "烏龍麵 兎麥 阪急三番街店",
+   "umugi Hankyu sanbangai ten"
+  ],
+  "27002558": [
+   "故宮",
+   "Kokyu"
+  ],
+  "27002665": [
+   "福太郎 本店",
+   "Fukutarou Honten"
+  ],
+  "27002716": [
+   "CHEDI LUANG 北堀江本店",
+   "CHEDI LUANG Kitahorie honten"
+  ],
+  "27002721": [
+   "嶋屋 本店",
+   "Shima Ya Honten"
+  ],
+  "27002727": [
+   "香港",
+   "Hong Kong"
+  ],
+  "27002755": [
+   "Ebisuya",
+   "Ebisu Ya"
+  ],
+  "27002763": [
+   "千歲 本店",
+   "Chitose Honten"
+  ],
+  "27002810": [
+   "北極 難波本店",
+   "Hokkyoku Nanba honten"
+  ],
+  "27002873": [
+   "Pocket",
+   "Pocket"
+  ],
+  "27002882": [
+   "明月館 上本町本店",
+   "Meigetsukan Uehonmachi honten"
+  ],
+  "27002908": [
+   "KANARIYA 本店",
+   "KANARIYA Honten"
+  ],
+  "27003190": [
+   "CHOCOLATIER PALET D'OR 大阪",
+   "CHOCOLATIER PALET D'OR Oosaka"
+  ],
+  "27003344": [
+   "Seoul",
+   "Seoul"
+  ],
+  "27003367": [
+   "壽司處 多田",
+   "Sushi Dokoro Tada"
+  ],
+  "27003482": [
+   "Tsumagari 大丸梅田店",
+   "Tsumagari Daimaru umeda ten"
+  ],
+  "27003532": [
+   "Yako",
+   "Yako"
+  ],
+  "27003568": [
+   "四川辣麵 西中島店",
+   "Sichuan Ramen Nishinakajima ten"
+  ],
+  "27003573": [
+   "BAR AUGUSTA Tarlogie",
+   "BAR AUGUSTA Tarlogie"
+  ],
+  "27003766": [
+   "烏龍麵棒 大阪本店",
+   "Udon Bo Oosaka honten"
+  ],
+  "27003897": [
+   "Creperie Alcyon",
+   "Creperie Alcyon"
+  ],
+  "27003907": [
+   "Cafe 婆沙羅 Kaerudo",
+   "Cafe Basara Kaeru dou"
+  ],
+  "27004529": [
+   "Le Premier Cafe 心齋橋本店",
+   "Le Premier Cafe Shinsaibashi honten"
+  ],
+  "27004550": [
+   "Convivialite",
+   "Convivialite"
+  ],
+  "27004574": [
+   "Lakshmi",
+   "Lakshmi"
+  ],
+  "27004895": [
+   "拉麵 極 本店",
+   "Ramen Goku Honten"
+  ],
+  "27004965": [
+   "壽司 Noguchi",
+   "Sushi Noguchi"
+  ],
+  "27005003": [
+   "珈琲館 Rock Villa",
+   "Coffee Kan Rock Villa"
+  ],
+  "27005006": [
+   "無鐵砲 大阪店",
+   "Mutekko Oosaka ten"
+  ],
+  "27005018": [
+   "Bonabona",
+   "Bonabona"
+  ],
+  "27005087": [
+   "多平",
+   "Tahei"
+  ],
+  "27005229": [
+   "喰海",
+   "Kuukai"
+  ],
+  "27005758": [
+   "純喫茶 American",
+   "Junkissa American"
+  ],
+  "27006463": [
+   "廣東料理 民生 Hilton Plaza West店",
+   "Canton Ryori Minsei Hiruton puraza uesuto ten"
+  ],
+  "27006730": [
+   "燒肉 白雲台 鶴橋站前店",
+   "Yakiniku Hakuundai Tsuruhashi ekimae ten"
+  ],
+  "27007041": [
+   "Yana Chan",
+   "Yana Chan"
+  ],
+  "27007093": [
+   "串松屋 本店",
+   "Kushi Matsuya Honten"
+  ],
+  "27007109": [
+   "小川亭 Torachan 上六店",
+   "Ogawa Tei Torachan Ueroku ten"
+  ],
+  "27007123": [
+   "肉家 串八 西中島本店",
+   "Nikuya Kushihachi Nishinakajima hon ten"
+  ],
+  "27007871": [
+   "Curry Shop MASARA",
+   "Curry Shop MASARA"
+  ],
+  "27008441": [
+   "Tatsuya",
+   "Tatsuya"
+  ],
+  "27008598": [
+   "創作酒房 十六夜 二丁目",
+   "Sosaku Shubo Izayoi Ni chome"
+  ],
+  "27008839": [
+   "本 Sekiguchi",
+   "Hon Sekiguchi"
+  ],
+  "27009000": [
+   "BOULANGERIE BURDIGALA 大阪店",
+   "BOULANGERIE BURDIGALA　 Oosaka ten"
+  ],
+  "27009075": [
+   "大興壽司 本店",
+   "Daiko Sushi Honten"
+  ],
+  "27009401": [
+   "ALBALONGA",
+   "ALBALONGA"
+  ],
+  "27009418": [
+   "lumiere",
+   "lumiere"
+  ],
+  "27010362": [
+   "Trattoria Cielo",
+   "Trattoria Cielo"
+  ],
+  "27010364": [
+   "Kokoro ni Amai Anpanya 梅田店",
+   "Kokoro ni Amai Anpanya Umeda ten"
+  ],
+  "27010561": [
+   "Delicius pasticceria 大阪店",
+   "Delicius pasticceria Oosaka ten"
+  ],
+  "27011129": [
+   "The Ritz Carlton Gourmet Shop",
+   "The Ritz Carlton Gourmet Shop"
+  ],
+  "27011178": [
+   "板前燒肉 一斗 天下茶屋本店",
+   "Itamae Yakiniku Itto Tengachaya honten"
+  ],
+  "27011377": [
+   "新世界 Kankan",
+   "Shinsekai Kankan"
+  ],
+  "27011492": [
+   "辛激屋",
+   "Shigeki Ya"
+  ],
+  "27011538": [
+   "Coffee Bakery Aruru",
+   "Coffee & Bakery Aruru"
+  ],
+  "27011966": [
+   "自家焙煎珈琲工房 咖啡 Barnhof 三番街店",
+   "CAFE BAHNHOF  Sanbangai ten"
+  ],
+  "27011994": [
+   "北新地Samboa",
+   "Kitashinchi Samboa"
+  ],
+  "27012769": [
+   "松良",
+   "Matsuyoshi"
+  ],
+  "27012792": [
+   "Moja Curry 新大阪本店",
+   "Moja Curry Shin osaka honten"
+  ],
+  "27013283": [
+   "Binbiya",
+   "Binbiya"
+  ],
+  "27013535": [
+   "章魚昌 新大阪站店",
+   "Tako Masa Shin osaka eki ten"
+  ],
+  "27013696": [
+   "燒肉 味道",
+   "Yakiniku Midou"
+  ],
+  "27013726": [
+   "華蓮 大阪心齋橋店",
+   "Karen Oosaka shinsaibashi ten"
+  ],
+  "27013772": [
+   "梅田 綜合果汁 本店",
+   "Umeda Mix Juice Honten"
+  ],
+  "27013829": [
+   "庵月",
+   "Angetsu"
+  ],
+  "27013934": [
+   "作一 本店",
+   "Sakuichi Honten"
+  ],
+  "27014320": [
+   "The Coffee Market",
+   "The Coffee Market"
+  ],
+  "27014566": [
+   "MUGUNI",
+   "MUGUNI"
+  ],
+  "27015054": [
+   "酒之穴",
+   "Sake no Ana"
+  ],
+  "27015312": [
+   "舞動烏龍麵 梅田店",
+   "Odoru Udon Umeda ten"
+  ],
+  "27015342": [
+   "烏龍麵屋 Kisuke",
+   "Udonya Kisuke"
+  ],
+  "27015398": [
+   "New World",
+   "New World"
+  ],
+  "27015761": [
+   "西心齋橋 Yūno",
+   "Nishi Shinsaibashi Yuno"
+  ],
+  "27017138": [
+   "丑寅",
+   "Ushi Tora"
+  ],
+  "27017665": [
+   "Momen",
+   "Momen osaka"
+  ],
+  "27017718": [
+   "Messe熊 新大阪店",
+   "Messe Kuma Shin osaka ten"
+  ],
+  "27017860": [
+   "千成屋咖啡",
+   "Sennariya Coffee"
+  ],
+  "27019100": [
+   "御好燒 Chitose",
+   "Okonomiyaki Chitose"
+  ],
+  "27019909": [
+   "壽喜燒･鍋物 Nabeya",
+   "Sukiyaki Nabemono Nabeya"
+  ],
+  "27020373": [
+   "御好燒 Hayashi",
+   "Okonomiyaki Hayashi"
+  ],
+  "27022238": [
+   "鳥一",
+   "Tori Ichi"
+  ],
+  "27023773": [
+   "Pearls",
+   "Pearls"
+  ],
+  "27024361": [
+   "天政",
+   "Tenmasa"
+  ],
+  "27024632": [
+   "餅匠Shizuku 新町店",
+   "Mochisho Shizuku Shinmachi ten"
+  ],
+  "27024692": [
+   "Yanagi",
+   "Yanagi"
+  ],
+  "27031695": [
+   "喫茶 Sancho",
+   "Kissa Sancho"
+  ],
+  "27038436": [
+   "Doremi",
+   "Doremi"
+  ],
+  "27040424": [
+   "時屋",
+   "Toki Ya"
+  ],
+  "27040461": [
+   "山斗",
+   "Jyonetsu Don Hokuto"
+  ],
+  "27040855": [
+   "御好燒紅葉",
+   "Okonomiyaki Momiji"
+  ],
+  "27041627": [
+   "CRITTERS BURGER",
+   "CRITTERS BURGER"
+  ],
+  "27041762": [
+   "MILLE CARESSES",
+   "MILLE CARESSES"
+  ],
+  "27042091": [
+   "天婦羅 Hiraisi",
+   "Tempura Hiraishi"
+  ],
+  "27042773": [
+   "Marufuku",
+   "Marufuku"
+  ],
+  "27042891": [
+   "海之幸 Saramumu",
+   "Umi no Sachi Saramumu"
+  ],
+  "27046071": [
+   "野口太郎",
+   "Noguchi Taro"
+  ],
+  "27047171": [
+   "八百保",
+   "Yaoyasu"
+  ],
+  "27049992": [
+   "PESCE ROSSO",
+   "PESCE ROSSO"
+  ],
+  "27050088": [
+   "Columbia8 堺筋本町店",
+   "Columbia8  Sakaisuji honmachi ten"
+  ],
+  "27050565": [
+   "酒肴哲",
+   "Sakana Tetsu"
+  ],
+  "27051602": [
+   "Labyrinth",
+   "Labyrinth"
+  ],
+  "27051831": [
+   "il PePe",
+   "il PePe"
+  ],
+  "27052204": [
+   "梅田 Kama-take烏龍麵",
+   "Umeda Kamatake Udon"
+  ],
+  "27052767": [
+   "串炸 花道",
+   "Kushi Katsu Hanamichi"
+  ],
+  "27053125": [
+   "Creperie Stand Chandeleur 梅田店",
+   "Chandeleur"
+  ],
+  "27053278": [
+   "Danke 心齋橋",
+   "Danke Shinsaibashi"
+  ],
+  "27053546": [
+   "熟成烏龍麵 Nakaya",
+   "Jukusei Udon Nakaya"
+  ],
+  "27054383": [
+   "壽司寬",
+   "Sushi Kan"
+  ],
+  "27055649": [
+   "牡蠣 Yamato",
+   "Kaki Yamato"
+  ],
+  "27055738": [
+   "Daman Lumiere 高島屋大阪店",
+   "Daman Lumiere Takashimaya oosaka ten"
+  ],
+  "27055936": [
+   "Cacao Sampaka 大丸梅田店",
+   "Cacao Sampaka Daimaru umeda ten"
+  ],
+  "27057447": [
+   "M and Deli JR新大阪站店",
+   "M and Deli JR shin'osaka eki ten"
+  ],
+  "27058934": [
+   "RUGGERI",
+   "RUGGERI"
+  ],
+  "27059870": [
+   "curry condor",
+   "curry condor"
+  ],
+  "27059987": [
+   "御堂筋 Lodge",
+   "Midosuji Lodge"
+  ],
+  "27060097": [
+   "吾一",
+   "Goichi"
+  ],
+  "27060153": [
+   "手打麵 Yasuda",
+   "Teuchi Men Yasuda"
+  ],
+  "27060219": [
+   "Udon Ubara",
+   "Udon Ubara"
+  ],
+  "27060413": [
+   "蔥燒 Yamamoto 新大阪店",
+   "Negiyaki Yamamoto Shin osaka ten"
+  ],
+  "27061840": [
+   "Yamamoto菓子店",
+   "YAMAMOTO KASHITEN"
+  ],
+  "27063831": [
+   "烏龍麵上上",
+   "Udon Jojo"
+  ],
+  "27064091": [
+   "Bar",
+   "Bar"
+  ],
+  "27064289": [
+   "Stand Fuji 本店",
+   "Stand Fuji Honten"
+  ],
+  "27066944": [
+   "北新地 福多亭 The Ukai",
+   "Kitashinchi Fukutatei The Ukai"
+  ],
+  "27066981": [
+   "Matsushita kitchen",
+   "Matsushita kitchen"
+  ],
+  "27067687": [
+   "yobareya",
+   "yobareya"
+  ],
+  "27067874": [
+   "讚岐烏龍麵今雪",
+   "Sanuki Udon Imayuki"
+  ],
+  "27068669": [
+   "le Boulanger de monge 梅田阪急店",
+   "le Boulanger de monge Umeda hankyuu ten"
+  ],
+  "27068730": [
+   "Al Roikku 阪急梅田本店",
+   "Al Roikku Hankyu umeda honten"
+  ],
+  "27068734": [
+   "ECHIRE MARCHE AU BEURRE",
+   "ECHIRE MARCHE AU BEURRE"
+  ],
+  "27068956": [
+   "BRETONNE 阪急梅田本店",
+   "BRETONNE Hankyuu umeda honten"
+  ],
+  "27069514": [
+   "御好燒 Tamachan viva",
+   "Okonomi Tamachan Viva"
+  ],
+  "27072091": [
+   "La Pinata",
+   "La Pinata"
+  ],
+  "27072425": [
+   "Ramen King",
+   "Ramen King"
+  ],
+  "27072441": [
+   "epais",
+   "epais"
+  ],
+  "27072765": [
+   "麵之Youji",
+   "Men no Youji"
+  ],
+  "27073438": [
+   "Et Au Bernard Loiseau Signature",
+   "Et Au Bernard Loiseau Signature"
+  ],
+  "27077440": [
+   "ZK",
+   "ZK"
+  ],
+  "27077783": [
+   "BAR PLUS",
+   "BAR PLUS"
+  ],
+  "27077991": [
+   "內臟肉問屋 小川商店 西中島店",
+   "Horumon Niku Donya Ogawa Shoten Nishinakajima ten"
+  ],
+  "27078156": [
+   "MARUFUJI CAFE 天王寺北口店",
+   "MARUFUJI CAFE Tennouji kitaguchi ten"
+  ],
+  "27078695": [
+   "Restaurant 辻川",
+   "Restaurant Tsujikawa"
+  ],
+  "27078821": [
+   "鮨 村上二郎",
+   "Sushi Murakami Jiro"
+  ],
+  "27079311": [
+   "Gifuya本家",
+   "Gifuya Honke"
+  ],
+  "27079456": [
+   "patisserie accueil",
+   "patisserie accueil"
+  ],
+  "27080479": [
+   "大阪麵哲",
+   "Osaka Mentetsu"
+  ],
+  "27080635": [
+   "鰻家",
+   "Unagiya Unagi"
+  ],
+  "27082472": [
+   "MONDIAL KAFFEE 328",
+   "MONDIAL KAFFEE 328"
+  ],
+  "27082764": [
+   "DUOMO",
+   "DUOMO"
+  ],
+  "27082871": [
+   "拉麵鱗 西中島店",
+   "Ramen Uroko Nishinakajima ten"
+  ],
+  "27083343": [
+   "Ankera So",
+   "Ankera So"
+  ],
+  "27083805": [
+   "由堂",
+   "Yoshitaka"
+  ],
+  "27084534": [
+   "西中島 光龍益",
+   "Nishinakajima Koryumasu"
+  ],
+  "27084538": [
+   "舊Yamu鐵道",
+   "Kyu Yamu Tetsudo"
+  ],
+  "27084754": [
+   "麵屋 丈六 難波店",
+   "Menya Joroku Nanba ten"
+  ],
+  "27085130": [
+   "Satch's Curry",
+   "Satch's Curry"
+  ],
+  "27085783": [
+   "麵匠至誠",
+   "Mensho Shisei"
+  ],
+  "27085867": [
+   "黃龍",
+   "Koryu"
+  ],
+  "27086549": [
+   "Daruma Arude新大阪店",
+   "Daruma Arude shinōsaka ten"
+  ],
+  "27086634": [
+   "麵屋 Wabito 天王寺北口本店",
+   "Japanese Ramen restaurant Menya Wabito"
+  ],
+  "27086760": [
+   "大阪 松下",
+   "Osaka Matsushita"
+  ],
+  "27086935": [
+   "和牛 Matsushita 上通店",
+   "Wagyu Matsushita Kamidoori ten"
+  ],
+  "27087628": [
+   "烏龍麵和匠",
+   "Udon Washo"
+  ],
+  "27087896": [
+   "bloom brew 天王寺",
+   "bloom&brew Tennouji"
+  ],
+  "27088242": [
+   "Aoi Napoli In・Za・Paaku",
+   "aoinapoliinthepark"
+  ],
+  "27088707": [
+   "wad omotenashi cafe",
+   "wad omotenashi cafe"
+  ],
+  "27088921": [
+   "錢屋咖啡",
+   "Zeniya Cafe"
+  ],
+  "27091119": [
+   "割烹 八彩 新大阪店",
+   "Kappou Hassai Shin osaka ten"
+  ],
+  "27091130": [
+   "魚屋Stand Fuji",
+   "Sakanaya Stand Fuji"
+  ],
+  "27091267": [
+   "Cantegrande Curry Sun廣場店",
+   "Cantegrande Curry San hiroba ten"
+  ],
+  "27091294": [
+   "渡邊咖哩 梅田本店",
+   "Watanabe Curry Umeda honten"
+  ],
+  "27091309": [
+   "Curry Ya Dekkao",
+   "Curry Ya Dekkao"
+  ],
+  "27091405": [
+   "Nabe Ichi",
+   "Nabe Ichi"
+  ],
+  "27091709": [
+   "拉麵 賛平",
+   "Ramen Sanpei"
+  ],
+  "27092229": [
+   "GUFO",
+   "GUFO"
+  ],
+  "27092383": [
+   "麵屋Takei 阪急梅田店",
+   "Menya Takei Hankyuu umeda ten"
+  ],
+  "27092990": [
+   "OSORA CAFE",
+   "OSORACAFE"
+  ],
+  "27093524": [
+   "壽司 Shizuku",
+   "Sushi Shizuku Shinsaibashi"
+  ],
+  "27093606": [
+   "Sweets Patio",
+   "Sweets Patio"
+  ],
+  "27094184": [
+   "麵與肉 Daitsuru 鶴橋店",
+   "Men to Niku Daitsuru Tsuruhashi ten"
+  ],
+  "27094910": [
+   "Spice Curry Te",
+   "Spice Curry Te"
+  ],
+  "27094945": [
+   "旬彩Tsumugi",
+   "Shunsai Tsumugi"
+  ],
+  "27095105": [
+   "窯燒牛排 福田",
+   "Kamayaki Steak Fukuda"
+  ],
+  "27097781": [
+   "炭火燒鳥 小鐵 西中島店",
+   "Sumibi Yakitori Kotetsu Nishinakajima ten"
+  ],
+  "27098049": [
+   "龍旗信LEO",
+   "Ryukishin LEO"
+  ],
+  "27099496": [
+   "墨屋",
+   "Sumiya"
+  ],
+  "27099803": [
+   "洋食 Matsushita",
+   "Yoshoku Matsushita"
+  ],
+  "27100235": [
+   "Chārai極",
+   "Charai Goku"
+  ],
+  "27100801": [
+   "Udon Kyutaro",
+   "Udon Kyutaro"
+  ],
+  "27101683": [
+   "tanpopo 北新地本店",
+   "tanpopo Kitashinchi honten"
+  ],
+  "27101904": [
+   "Ikareta Noodle Fish Tons",
+   "Ikareta Noodle Fish Tons"
+  ],
+  "27102184": [
+   "友安製作所Cafe＆Bar 阿倍野",
+   "Tomoyasu Seisakusho Cafe & Bar Abeno"
+  ],
+  "27102306": [
+   "銀座 篝 LUCUA大阪店",
+   "Ginza Kagari Ruku a oosaka ten"
+  ],
+  "27102430": [
+   "源兵衛 天王寺阿倍野店",
+   "Genbee Tennouji abeno ten"
+  ],
+  "27102803": [
+   "Delicious Ekimareshie新大阪店",
+   "Delicious Ekimarushie shinōsaka ten"
+  ],
+  "27103359": [
+   "Kidatake烏龍麵",
+   "Kida Take Udon"
+  ],
+  "27103780": [
+   "御好燒 Ajikuraya",
+   "Okonomiyaki Ajikuraya"
+  ],
+  "27104033": [
+   "章魚燒道樂 Wanaka 新大阪站店",
+   "Takoyaki Doraku Wanaka Shin osaka eki ten"
+  ],
+  "27104341": [
+   "渡邊咖哩 心齋橋店",
+   "Watanabe Curry Shinsaibashi ten"
+  ],
+  "27106459": [
+   "釜Takeun烏龍麵 新大阪店",
+   "Kamatake Udon Shin'osaka ten"
+  ],
+  "27107555": [
+   "橋本屋",
+   "Hashimoto Ya"
+  ],
+  "27107953": [
+   "鯛白湯拉麵 ○de▽",
+   "Tai Paitan Ramen ○de▽"
+  ],
+  "27110118": [
+   "串炸 土手燒 Fujiyama",
+   "Kushikatsu Doteyaki Fujiyama"
+  ],
+  "27110196": [
+   "Sushi Center 裏天王寺",
+   "Sushi Center Ura tennouji"
+  ],
+  "27110231": [
+   "雞蕎麥麵 Tora屋",
+   "Tori Soba Tora ya"
+  ],
+  "27110286": [
+   "烏龍麵工房 天空",
+   "Udon Kobo Tenku"
+  ],
+  "27110735": [
+   "YARD Coffee Craft Chocolate",
+   "YARD Coffee&Craft Chocolate"
+  ],
+  "27111425": [
+   "中國料理 Fan Fan",
+   "Chinese Fan Fan"
+  ],
+  "27112089": [
+   "難波 麵次郎",
+   "Naniwa Menjiro"
+  ],
+  "27112164": [
+   "緒乃",
+   "Ono"
+  ],
+  "27112367": [
+   "Chihiro菓子店",
+   "Chihiro Kashiten"
+  ],
+  "27112464": [
+   "Our Log Coffee",
+   "Our Log Coffee"
+  ],
+  "27112770": [
+   "LOUISE",
+   "LOUISE"
+  ],
+  "27113381": [
+   "拉麵家 Mitsuba 阿倍野出張所",
+   "Ramenya Mitsuba Abeno shucchousho"
+  ],
+  "27113452": [
+   "炭火燒鳥Kibitaki",
+   "Sumibi Yakitori Kibitaki"
+  ],
+  "27113674": [
+   "西式料理 手嶋",
+   "Yoshoku Teshima"
+  ],
+  "27113963": [
+   "循誠",
+   "Junsei"
+  ],
+  "27114069": [
+   "新中國料理HARAKAWA 北新地店",
+   "Shin Chinese HARAKAWA Kitashinchi ten"
+  ],
+  "27114247": [
+   "Ramen Fukurou",
+   "Ramen Fukurou"
+  ],
+  "27115210": [
+   "olio",
+   "olio"
+  ],
+  "27116163": [
+   "SUGALABO V",
+   "SUGALABO V"
+  ],
+  "27116251": [
+   "Pluie dete",
+   "Pluie dete"
+  ],
+  "27116521": [
+   "U.KAI",
+   "U.KAI"
+  ],
+  "27117861": [
+   "Ramen Shuki",
+   "Ramen Shuki"
+  ],
+  "27117867": [
+   "Stand Tsumamigui",
+   "Stand Tsumamigui"
+  ],
+  "27118722": [
+   "utage dotonbori",
+   "utage dotonbori"
+  ],
+  "27118905": [
+   "壽司 實紀",
+   "Sushi Minoki"
+  ],
+  "27119212": [
+   "LES SOUVENIRS",
+   "LES SOUVENIRS"
+  ],
+  "27119656": [
+   "燒鳥松里",
+   "Yakitori Matsuri"
+  ],
+  "27119864": [
+   "Numata",
+   "Numata"
+  ],
+  "27119987": [
+   "京洛燒肉 Pome",
+   "Keiraku Yakiniku Pome"
+  ],
+  "27120026": [
+   "和洋 Mikata",
+   "Wayo Mikata"
+  ],
+  "27121125": [
+   "TOMONO",
+   "TOMONO"
+  ],
+  "27121156": [
+   "料理屋 稻家",
+   "Ryoriya Inaya"
+  ],
+  "27121230": [
+   "capi",
+   "capi"
+  ],
+  "27121428": [
+   "赤白 天王寺MIO店",
+   "Kohaku Tennouji mio ten"
+  ],
+  "27122418": [
+   "Ramen Maze-soba SiO Style",
+   "Ramen Maze-soba SiO Style"
+  ],
+  "27122846": [
+   "麵屋 Taniguchi",
+   "Menya Taniguchi"
+  ],
+  "27123331": [
+   "阿倍野豬排三明治餐廳 Roman-tei",
+   "Abeno Katsu Sand Parlor Roman Tei"
+  ],
+  "27123561": [
+   "天婦羅 安藤",
+   "Tempura Ando"
+  ],
+  "27124092": [
+   "WINE食堂 緒乃",
+   "WINE Shokudo Ono"
+  ],
+  "27124101": [
+   "拉麵坐 裕冬",
+   "Ramenza Yuto"
+  ],
+  "27124204": [
+   "ZEN LABORATORY",
+   "ZEN LABORATORY"
+  ],
+  "27124311": [
+   "CARNE asaeda",
+   "CARNE asaeda"
+  ],
+  "27124383": [
+   "NEXT Shikaku",
+   "NEXT Shikaku"
+  ],
+  "27124395": [
+   "參雞湯 Nil",
+   "Samgyetang Niru"
+  ],
+  "27124565": [
+   "CREPERIE ALCYON TEA TABLE CAFE",
+   "CREPERIE ALCYON TEA TABLE CAFE"
+  ],
+  "27124951": [
+   "老虎菜 阪神梅田店",
+   "Raofu Tsai Hanshin umeda ten"
+  ],
+  "27125307": [
+   "割鮮 Iritani",
+   "Kassen Iritani"
+  ],
+  "27125673": [
+   "難波麵次郎 然",
+   "Naniwa Menjiro Zen"
+  ],
+  "27125687": [
+   "BOTANI: Curry 梅田店",
+   "BOTANI: Curry Umeda ten"
+  ],
+  "27126456": [
+   "麵之Kami之",
+   "Men no Kami no"
+  ],
+  "27126994": [
+   "燒鳥 Saihi",
+   "Yakitori Saihi"
+  ],
+  "27127773": [
+   "燒肉 Kinchan 鶴橋style",
+   "Yakiniku Kinchan Tsuruhashi style"
+  ],
+  "27128148": [
+   "喫茶 檸檬之",
+   "Kissa Lemon-no"
+  ],
+  "27128432": [
+   "OMO Cafe Baru OMO7大阪 by 星野リゾート",
+   "OMO Cafe & Baru OMO7 oosaka by hoshino rizooto"
+  ],
+  "27128492": [
+   "燒肉內臟 萬千",
+   "Yakiniku Horumon Mansen"
+  ],
+  "27128757": [
+   "Kitan 韻",
+   "Kitan In"
+  ],
+  "27129096": [
+   "燒肉 裏天王寺安兵衛",
+   "Yakiniku Ura Tennoji Yasubei"
+  ],
+  "27129579": [
+   "Koichi Curry",
+   "Koichi Curry"
+  ],
+  "27130596": [
+   "IAKU",
+   "IAKU"
+  ],
+  "27130878": [
+   "Datedachi",
+   "Datedachi"
+  ],
+  "27131042": [
+   "空心 伽藍堂",
+   "Kushin Garando"
+  ],
+  "27131478": [
+   "麵屋左衛門",
+   "Menya Saemon"
+  ],
+  "27132488": [
+   "人類皆辛辣是全部",
+   "Jinrui Mina Karasa ga Subete"
+  ],
+  "27133006": [
+   "PIZZERIA PEGASO",
+   "PIZZERIA PEGASO"
+  ],
+  "27133396": [
+   "NH",
+   "NH"
+  ],
+  "27133734": [
+   "浪速 壽司Haruka",
+   "Naniwa Sushi Haruka"
+  ],
+  "27133979": [
+   "葉花",
+   "Havana"
+  ],
+  "27134224": [
+   "豬排 康四郎",
+   "Tonkatsu Koshirou"
+  ],
+  "27134528": [
+   "SANADA",
+   "SANADA"
+  ],
+  "27135015": [
+   "TOM Curiosa",
+   "TOM Curiosa"
+  ],
+  "27135982": [
+   "兩忘",
+   "Ryobo"
+  ],
+  "27136309": [
+   "guapos",
+   "guapos"
+  ],
+  "27136505": [
+   "元祖大阪梅田綜合果汁 Eki Marche新大阪Sotoe店",
+   "Ganso Osaka Umeda Mix Juice Ekimarushie shin'osaka sotoe ten"
+  ],
+  "27136952": [
+   "富幸 UMEKITA",
+   "Tomiyuki UMEKITA"
+  ],
+  "27137529": [
+   "Live燒肉 Tengu 西中島本店",
+   "Live Yakiniku Tengu Nishinakajima honten"
+  ],
+  "27138573": [
+   "街蕎 Nitogo",
+   "Gaikyo Nito Go"
+  ],
+  "27139324": [
+   "Iribune壽司 本店",
+   "Irifune Sushi Honten"
+  ],
+  "27139374": [
+   "Aaaa",
+   "Aaaa"
+  ],
+  "27139409": [
+   "蒜頭雞燒肉San",
+   "Ninniku Tori Yakiniku San"
+  ],
+  "27139479": [
+   "鮨 一永",
+   "Sushi Ichiei"
+  ],
+  "27140188": [
+   "圍爐裏之 Okkyagari 活魚煙舎",
+   "Irori no Okkyagari Katsugyo Enya"
+  ],
+  "27140502": [
+   "魚之飯屋 天端",
+   "Sakana no Meshiya Tenhashi"
+  ],
+  "27141245": [
+   "炭火燒肉 光正",
+   "Sumibi Yakiniku Mitsumasa"
+  ],
+  "27141332": [
+   "SHIMATONERIKO 路地裏 COFFEE ROASTER",
+   "SHIMATONERIKO Rojiura COFFEE ROASTER"
+  ],
+  "27141633": [
+   "Yamucha Papa",
+   "Yamucha Papa"
+  ],
+  "27143785": [
+   "BOULANGERIE Comfyet",
+   "BOULANGERIE Comfyet"
+  ],
+  "27144169": [
+   "高湯與燒鳥 Touji",
+   "Touji"
+  ],
+  "27144177": [
+   "天王寺 豆腐屋 Yasumaru",
+   "Tennoji Tofuya Yasumaru"
+  ],
+  "27144246": [
+   "魚料理處 藁烤炭HIDE",
+   "Osakana Dokoro Warayaki Sumi Hide"
+  ],
+  "27144398": [
+   "片岡篤司",
+   "kataoka atsushi"
+  ],
+  "27145528": [
+   "Pegopa",
+   "Pegopa"
+  ],
+  "27146800": [
+   "麵處 全部",
+   "Mendokoro Subete"
+  ],
+  "27147670": [
+   "ENFUSE 大阪",
+   "ENFUSE Oosaka"
+  ],
+  "27147970": [
+   "野口 GRAND GREEN OSAKA",
+   "Noguchi Guran Gurin Osaka"
+  ],
+  "27147971": [
+   "象 SUGATA",
+   "Zou SUGATA"
+  ],
+  "27148148": [
+   "鮨Hijiri",
+   "Sushi Hijiri"
+  ],
+  "27150012": [
+   "和韓酒場 Kirameki",
+   "Wakan Sakaba Kirameki Tsuruhashi Ten"
+  ],
+  "27150122": [
+   "Carne e Pesce淡路島 by 緒乃",
+   "Carne e Pesce Awajishima by Ono"
+  ],
+  "27150694": [
+   "燒肉Pomuru",
+   "Yakiniku Pomuru"
+  ],
+  "27151663": [
+   "地雞與沖繩涮涮鍋 包廂居酒屋 Kuronagi 天王寺阿倍野美食大樓店",
+   "Jidori to Okinawa Shabu Shabu Private rooms Izakaya Kuronagi Tennouji abeno gochisou biru ten"
+  ]
+ },
+ "genres": {
+  "三明治": "Sandwich",
+  "中式點心": "Chinese sweets",
+  "中東料理": "Middle Eastern",
+  "中餐": "Chinese",
+  "串燒": "Kushiyaki",
+  "乾擔擔麵": "Tantan-men without the broth",
+  "亞洲料理": "Asian",
+  "便當": "Bento (Lunch box)",
+  "內臟類": "Tripe",
+  "其他": "Other",
+  "冷麵": "Korean cold noodles",
+  "刨冰": "Kakigori (Shaved ice)",
+  "創作料理": "Creative",
+  "創新": "Innovative",
+  "南亞料理": "South Asian",
+  "印度咖哩": "Indian curry",
+  "印度料理": "Indian",
+  "可樂餅": "Croquette",
+  "可麗餅/法式薄餅": "Crepe, Galette",
+  "台灣拌麵": "Taiwanese mixed noodles",
+  "台灣料理": "Taiwanese",
+  "咖哩烏龍麵": "Curry Udon",
+  "咖啡店": "Cafe",
+  "咖啡攤": "Coffee Stand",
+  "咖啡館": "Kissa (Japanese coffee shop)",
+  "咖喱": "Curry",
+  "啤酒酒吧": "Beer bar",
+  "啤酒館": "Beer hall",
+  "四川料理": "Sichuan",
+  "回轉壽司": "Kaiten sushi (Conveyor belt sushi)",
+  "墨西哥料理": "Mexican",
+  "壽司": "Sushi",
+  "壽喜燒": "Sukiyaki (Japanese sweet soy hotpot)",
+  "大福": "Daifuku (Red bean paste rice cake)",
+  "大阪燒": "Okonomiyaki (Japanese savory pancake)",
+  "天婦羅": "Tempura",
+  "小菜": "Side dishes, Delicatessen",
+  "尼泊爾料理": "Nepalese",
+  "居酒屋 (酒館)": "Izakaya (Japanese style tavern)",
+  "巧克力": "Chocolate",
+  "布丁": "Japanese pudding",
+  "意式冰淇淋/冰淇淋": "Gelato, Ice cream",
+  "披薩": "Pizza",
+  "担担麵": "Tantan-men (Spicy noodle soup)",
+  "拉麵": "Ramen",
+  "文字燒": "Monjyayaki",
+  "斯里蘭卡料理": "Sri Lankan",
+  "新加坡料理": "Singaporean",
+  "日式火鍋": "Nabe (Japanese hot pot)",
+  "日式炸雞塊": "Kara-age (Deep-fried chicken)",
+  "日式甜點店": "Cafe featuring Japanese sweets",
+  "日式點心": "Japanese traditional sweets",
+  "日本料理": "Japanese Cuisine",
+  "日本酒酒吧": "Japanese sake bar",
+  "明石燒": "Akashiyaki",
+  "有機食材": "Organic",
+  "果汁吧攤": "Juice stand",
+  "歐洲料理": "European",
+  "民族料理": "Ethnic",
+  "水果聖代": "Fruit parlour",
+  "沖繩料理": "Okinawa cuisine",
+  "河豚": "Fugu (Pufferfish)",
+  "油炸食品": "Deep-fried foods",
+  "油麵/拌麵": "Abura-soba, Maze-soba",
+  "沾麵": "Tsukemen (Dipping noodles)",
+  "法式小酒館": "Bistro",
+  "法式料理": "French",
+  "泥鰍": "Dojo (Loach)",
+  "泰式料理": "Thai",
+  "海鮮": "Seafood",
+  "涮涮鍋": "Shabu shabu (Japanese hotpot)",
+  "湯咖哩": "Soup Curry",
+  "漢堡": "Hamburger",
+  "漢堡排": "Hamburger steak",
+  "炒麵": "Stir-fried noodles",
+  "炸串": "Kushi-age (Deep-fried skewers)",
+  "炸豬排": "Tonkatsu (Pork cutlet)",
+  "炸豬排蓋飯": "Katsu-don (Pork cutlet bowl)",
+  "烏龍麵": "Udon (Wheat noodles)",
+  "烏龍麵火鍋": "Udon-suki",
+  "烤地瓜/拔絲地瓜": "Roasted sweet potato, Daigakuimo",
+  "烤雞肉串": "Yakitori (Grilled chicken skewers)",
+  "烤雞雜串": "Grilled tripe",
+  "燒肉": "Yakiniku (Japanese BBQ)",
+  "燒酒酒吧": "Japanese shochu (Spirits) bar",
+  "爐端燒": "Robatayaki",
+  "牛排": "Steak",
+  "牛肉料理": "Beef dishes",
+  "牛肉蓋飯": "Gyu-don (Beef bowl)",
+  "牡蠣": "Oyster",
+  "甜甜圈": "Donut",
+  "甜食": "Sweets",
+  "稻荷壽司": "Inari sushi",
+  "立飲": "Stand-up bar",
+  "章魚燒": "Takoyaki (Octopus balls)",
+  "美國料理": "American",
+  "義大利料理": "Italian",
+  "義大利麵": "Pasta",
+  "肉類料理": "Meat dishes",
+  "茶攤": "Tea stand",
+  "葡萄酒酒吧": "Wine bar",
+  "蓋飯": "Donburi (Rice bowl)",
+  "蔬菜料理": "Vegetable dishes",
+  "蕎麥麵": "Soba (Buckwheat noodles)",
+  "蛋包飯": "Omurice (Omelette rice)",
+  "蛋糕": "Cake",
+  "螃蟹": "Crab",
+  "西式料理": "Yoshoku (Japanese style western cuisine)",
+  "西式甜點": "Sweets (Western style)",
+  "西式自助餐": "Buffet",
+  "西班牙料理": "Spanish",
+  "親子蓋飯": "Oyako-don (Chicken and egg bowl)",
+  "豆腐料理": "Tofu dishes",
+  "豬肉料理": "Pork dishes",
+  "豬肉涮涮鍋": "Pork shabu shabu",
+  "貝果": "Bagel",
+  "越南料理": "Vietnamese",
+  "軟冰淇淋": "Soft serve ice cream",
+  "郷土料理": "Regional Cuisine",
+  "酒吧": "Bar",
+  "酒館": "Pub",
+  "野味料理": "Wild game dishes",
+  "釜飯": "Kamameshi",
+  "銅鑼燒": "Dorayaki (Japanese sweet pancake)",
+  "鐵板燒": "Teppanyaki",
+  "關東煮": "Oden",
+  "雞肉料理": "Chicken dishes",
+  "雞肉鍋": "Mizutaki",
+  "韓國料理": "Korean",
+  "食堂": "Cafeteria",
+  "飲茶・點心": "Dim sum & Yum cha",
+  "餃子": "Dumpling",
+  "餐吧（西班牙風格餐吧）": "Baru (Spanish style bar)",
+  "餐廳": "Restaurants",
+  "餐酒吧": "Dining bar",
+  "馬卡龍": "Macaroon",
+  "馬肉料理": "Horse meat dishes",
+  "鬆餅": "Pancake",
+  "鯛魚燒・大判燒": "Taiyaki, Obanyaki",
+  "鯨魚肉料理": "Whale dishes",
+  "鰻魚": "Unagi (Eel)",
+  "鱉": "Suppon (Soft-shell turtle)",
+  "麵包": "Bread",
+  "麵類": "Noodles"
+ },
+ "near": {
+  "tokyo": {
+   "三越前": "Mitsukoshimae",
+   "上野": "Ueno",
+   "上野廣小路": "Ueno Hirokoji",
+   "上野御徒町": "Ueno Okachimachi",
+   "二重橋前": "Nijubashimae",
+   "京成上野": "Keisei Ueno",
+   "京成曳舟": "Keisei Hikifune",
+   "京橋": "Kyobashi",
+   "代代木": "Yoyogi",
+   "代官山": "Daikan yama",
+   "仲御徒町": "Naka Okachimachi",
+   "住吉": "Sumiyoshi",
+   "入谷": "Iriya",
+   "內幸町": "Uchisaiwaicho",
+   "南新宿": "Minami Shinjuku",
+   "大手町": "Otemachi",
+   "寶町": "Takaracho",
+   "小川町": "Ogawamachi",
+   "岩本町": "Iwamotocho",
+   "御徒町": "Okachimachi",
+   "御茶之水": "Ochanomizu",
+   "押上": "Oshiage",
+   "新宿": "Shinjuku",
+   "新宿三丁目": "Shinjuku Sanchome",
+   "新宿御苑前": "Shinjuku Gyoemmae",
+   "新宿西口": "Shinjuku Nishiguchi",
+   "新富町": "Shintomicho",
+   "新御徒町": "Shin Okachimachi",
+   "新御茶之水": "Shin Ochanomizu",
+   "新橋": "Shimbashi",
+   "日本橋": "Nihombashi",
+   "日比谷": "Hibiya",
+   "明治神宮前": "Meiji Jingumae",
+   "曳舟": "Hikifune",
+   "有樂町": "Yurakucho",
+   "末廣町": "Suehirocho",
+   "本所吾妻橋": "Honjo Azumabashi",
+   "東京": "Tokyo",
+   "東京晴空塔": "Tokyo Skytree",
+   "東新宿": "Higashi Shinjuku",
+   "東池袋": "Higashi Ikebukuro",
+   "東銀座": "Higashi Ginza",
+   "池袋": "Ikebukuro",
+   "淡路町": "Awajicho",
+   "淺草": "Asakusa",
+   "澀谷": "Shibuya",
+   "田原町": "Tawaramachi",
+   "神泉": "Shinsen",
+   "神田": "Kanda",
+   "秋葉原": "Akihabara",
+   "稻荷町": "Inaricho",
+   "築地市場": "Tsukijishijo",
+   "藏前": "Kuramae",
+   "表參道": "Omote Sando",
+   "西新宿": "Nishi-Shinjuku",
+   "西武新宿": "Seibu Shinjuku",
+   "要町": "Kanamecho",
+   "都電雜司谷": "Toden Zoshigaya",
+   "銀座": "Ginza",
+   "銀座一丁目": "Ginza Itchome",
+   "錦糸町": "Kinshicho",
+   "鶯谷": "Uguisudani",
+   "龜戶": "Kameido"
+  },
+  "osaka": {
+   "JR難波": "JR Namba",
+   "中崎町": "Nakazakicho",
+   "今宮戎": "Imamiyaebisu",
+   "今池": "Imaike",
+   "今船": "Imafune",
+   "動物園前": "Dobutsuen Mae",
+   "北新地": "Kitashinchi",
+   "南方": "Minamikata",
+   "四橋": "Yotsubashi",
+   "堺筋本町": "Sakaisuji Hommachi",
+   "大國町": "Daikokucho",
+   "大江橋": "Oebashi",
+   "大阪": "Osaka",
+   "大阪上本町": "Osaka Uehommachi",
+   "大阪梅田": "Osaka Umeda",
+   "大阪阿部野橋": "Osaka Abenobashi",
+   "大阪難波": "Osaka Namba",
+   "天王寺": "Tennoji",
+   "天王寺車站前": "Tennoji Ekimae",
+   "寺田町": "Teradacho",
+   "心齋橋": "Shinsaibashi",
+   "惠美須町": "Ebisucho",
+   "扇町": "Ogimachi",
+   "新今宮站前": "Shin Imamiya Ekimae",
+   "新大阪": "Shin Osaka",
+   "日本橋": "Nippombashi",
+   "本町": "Hommachi",
+   "東三國": "Higashimikuni",
+   "東梅田": "Higashi Umeda",
+   "桃谷": "Momodani",
+   "梅田": "Umeda",
+   "玉造": "Tamatsukuri",
+   "萩之茶屋": "Haginochaya",
+   "西中島南方": "Nishinakajima Minamigata",
+   "西大橋": "Nishiohashi",
+   "西梅田": "Nishi Umeda",
+   "谷町九丁目": "Tanimachi 9 Chome",
+   "近鐵日本橋": "Kintetsu Nippombashi",
+   "長堀橋": "Nagahoribashi",
+   "阿倍野": "Abeno",
+   "難波": "Namba",
+   "鶴橋": "Tsuruhashi"
+  },
+  "kyoto": {
+   "七條": "Shichijo",
+   "三條": "Sanjo",
+   "三條京阪": "Sanjo Keihan",
+   "二條": "Nijo",
+   "二條城前": "Nijojo Mae",
+   "五條": "Gojo",
+   "京都": "Kyoto",
+   "京都市役所前": "Kyoto Shiyakusho Mae",
+   "京都河原町": "Kyoto Kawaramachi",
+   "伏見稻荷": "Fushimi Inari",
+   "元田中": "Mototanaka",
+   "出町柳": "Demachiyanagi",
+   "四條": "Shijo",
+   "四條大宮": "Shijo Omiya",
+   "大宮": "Omiya",
+   "小火車嵐山": "Arashiyama Torokko Station",
+   "小火車嵯峨": "Saga Torokko Station",
+   "嵐山": "Arashiyama",
+   "嵐電嵯峨": "Randen Saga",
+   "嵯峨嵐山": "Saga Arashiyama",
+   "東寺": "Toji",
+   "東山": "Higashiyama",
+   "水雞橋": "Kuinabashi",
+   "清水五條": "Kiyomizu Gojo",
+   "烏丸": "Karasuma",
+   "烏丸御池": "Karasuma Oike",
+   "祇園四條": "Gion Shijo",
+   "稻荷": "Inari",
+   "藤森": "Fujinomori",
+   "西大路御池": "Nishioji Oike",
+   "鳥羽街道": "Tobakaido",
+   "鹿王院": "Rokuoin",
+   "龍谷大前深草": "Ryukokudai Mae Fukakusa"
+  }
+ },
+ "hotels": {
+  "1005560": "Washington R&B Hotel Kyotoeki Hachijo-Guchi",
+  "121234513": "HIYORI RESIDENCE KYOTO KAMOGAWA",
+  "126443101": "Yoroi Asakusa Hotel",
+  "126577270": "STITCH HOTEL KYOTO",
+  "127227204": "Premium Apart MONday KYOTO GOJO",
+  "127321684": "KOKO HOTEL Osaka Namba Sennichimae",
+  "128016829": "LANG HOTEL Asakusa",
+  "129069880": "Poka Stay Akihabara · only 4-minute walk from Akihabara Station/Newly Built",
+  "129145943": "Rinn Sanjo Ohashi East",
+  "130835412": "＆zen.Kyoto Gion",
+  "131313254": "KIORI Hotel Higashino Toin",
+  "131776460": "HOTEL AMANEK Osaka Namba",
+  "131832150": "Henn na Hotel Express Osaka Namba Nipponbashi",
+  "132057613": "LANG Hotel Kitaueno",
+  "132100824": "Kyotofish.Oomatsu",
+  "132114884": "Kyotofish.Sen",
+  "132494848": "KIORI Exec Muromachi",
+  "132844947": "THE GATE HOTEL OSAKA by HULIC",
+  "132874190": "AMEMURA GARDEN HOTEL",
+  "133076440": "2Z - DOYANEN HOTELS",
+  "133409687": "TABI UENO",
+  "133458487": "The OneFive Osaka Shinsekai",
+  "133537834": "CHECK inn Osaka Shin-Sekai",
+  "133775188": "Grand Hostel LDK Osaka Shinsekai",
+  "133945438": "Kiyomizu Elite Terrace",
+  "1501072": "VIA INN SHIN-OSAKA JR-West Group",
+  "18432546": "The OneFive Osaka Namba Kuromon",
+  "21145033": "APA Hotel Tennoji Ekimae",
+  "23152370": "Hotel Traveltine Kyoto Kiyamachi",
+  "23210353": "Kyotofish.Unken",
+  "23963562": "MEANDER Osaka",
+  "26311239": "HOTEL GION ICHIRIN",
+  "3095695": "Daiwa Roynet Hotel Ginza Premier (Renewal Opening on April, 2026)",
+  "50214652": "Woman Only Guesthouse Nanohana (Female Only)",
+  "5523596": "Yaesu Terminal Hotel",
+  "5622997": "JR-EAST HOTEL METS SHIBUYA",
+  "688252": "Hotel Gracery Ginza",
+  "688434": "Marunouchi Hotel",
+  "70434780": "the b ginza",
+  "7239960": "ONE@Tokyo by insomnia",
+  "737160": "Kyoto Century Hotel",
+  "78123298": "HOTEL SUI  KYOTO KIYOMIZU",
+  "8989308": "Kyoto Gion No Yado",
+  "976800": "Swissotel Nankai Osaka"
+ }
+}
