@@ -41756,16 +41756,24 @@ if os.path.exists('kumamoto-ouenwari.json'):
     else:
         _ko_tday, _ko_tans = f'{_ko_w["name"]}已結束', f'住宿期間到 {_alp_ymd(_ko_t)} 退房為止'
         _ko_tsub = '下一波如果公布，以熊本縣官方特設網站為準。'
-    _ko_st = {'完売': '已售完', '販売中': '販售中', '販売開始前': '還沒開賣'}
+    _ko_st = {'完売': '已售完', '販売中': '販售中', '販売開始前': '還沒開賣', '販売前': '還沒開賣'}
+    def _ko_s2(s):
+        # 第 2 彈欄位：官方公布開賣時間的寫成 {sale, time}，過了開賣日只寫哪天開賣、狀態請看網站
+        if isinstance(s, dict):
+            _d = _alp_d(s['sale'])
+            return f'{_alp_md(_d)} {s["time"]}開賣' if _alp_today < _d else f'{_alp_md(_d)} 起開賣'
+        return _ko_st.get(s, s)
     _ko_cap_tbl = ('<div class="tw"><table><thead><tr><th>訂的是什麼</th><th>每人每趟最多折</th></tr></thead><tbody>'
                    + ''.join(f'<tr><td>{html.escape(a)}</td><td>{_ko_y(b)}</td></tr>' for a, b in KO['caps'])
                    + '</tbody></table></div>')
     _ko_ex = [(p, min(p * KO['rate'] // 100, KO['caps'][0][1])) for p in (20000, 30000, 50000)]
     _ko_ex_txt = '；'.join(f'每人 {_ko_y(p)} 折 {_ko_y(d)}、付 {_ko_y(p - d)}' for p, d in _ko_ex)
-    _ko_ota_tbl = ('<div class="tw"><table><thead><tr><th>訂房網站</th><th>第 1 彈</th></tr></thead><tbody>'
-                   + ''.join(f'<tr><td>{_alp_lk(u, n)}</td><td>{_ko_st.get(s, s)}</td></tr>' for n, u, s in KO['ota'])
+    _ko_ota_tbl = ('<div class="tw"><table><thead><tr><th>訂房網站</th><th>第 1 彈</th><th>第 2 彈</th></tr></thead><tbody>'
+                   + ''.join(f'<tr><td>{_alp_lk(u, n)}</td><td>{_ko_st.get(s1, s1)}</td><td>{_ko_s2(s2)}</td></tr>' for n, u, s1, s2 in KO['ota'])
                    + '</tbody></table></div>')
     _ko_H = KO['hotels']
+    _ko_w1out = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s1 == '完売']
+    _ko_w2open = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s2 == '販売中' or (isinstance(s2, dict) and _alp_d(s2['sale']) <= _alp_today)]
     _ko_faq = [
         ('台灣人可以用熊本補助（熊本ふっこう応援割）嗎？',
          '可以。官方寫的對象是「全國 47 都道府縣的居民，以及從海外來日本旅行的旅客」。要從參加活動的住宿、旅行社或訂房網站，訂寫明應援割的方案，入住時在利用證明書上簽名。'),
@@ -41776,7 +41784,9 @@ if os.path.exists('kumamoto-ouenwari.json'):
         ('可以用 Agoda、Booking.com、Klook 訂熊本應援割嗎？',
          f'官方 OTA 名單（{KO["checked"]} 查）沒有 Agoda、Booking.com、Klook、KKday。名單上有樂天旅遊、Jalan、一休、Rurubu、Trip.com 日本版等日本網站，也可以直接向參加的住宿訂。'),
         ('熊本應援割第 1 彈還訂得到嗎？',
-         f'第 1 彈是 {_alp_ymd(_alp_d(_ko_w1["stay_from"]))}～{_alp_ymd(_alp_d(_ko_w1["stay_to"]))} 退房的住宿，樂天旅遊、Jalan、一休的名額已經賣完，參加的 {_ko_H["count"]} 家住宿裡有 {_ko_H["w1_soldout"]} 家賣完。'),
+         f'第 1 彈是 {_alp_ymd(_alp_d(_ko_w1["stay_from"]))}～{_alp_ymd(_alp_d(_ko_w1["stay_to"]))} 退房的住宿，'
+         + (f'訂房網站裡 {"、".join(_ko_w1out)} 已經賣完，' if _ko_w1out else '')
+         + f'參加的 {_ko_H["count"]} 家住宿裡有 {_ko_H["w1_soldout"]} 家賣完（{KO["checked"]} 查）。'),
     ]
     write('kumamoto/ouenwari/index.html',
       head(f'熊本補助 {_ko_f.year}：熊本ふっこう応援割{_ko_w["name"]} {_alp_md(_ko_f)}～{_alp_md(_ko_t)} 住宿最多折 {KO["rate"]}%，台灣人能用嗎、在哪訂（官方整理）',
@@ -41807,11 +41817,13 @@ if os.path.exists('kumamoto-ouenwari.json'):
       + '<h2>在哪裡訂</h2>'
       + '<p>官方列了三種：直接向參加的住宿訂（電話或官網）、向參加的旅行社訂、從參加的訂房網站（OTA）訂。都要選方案名稱寫明「熊本ふっこう応援割」的方案。</p>'
       + f'<h3>訂房網站</h3><p>官方名單上的 {len(KO["ota"])} 家都是日本的網站或日本法人。'
-        f'{_ko_w["name"]}在官方 11/27 更新時每一家都還沒開賣，下表是第 1 彈的狀態，可以看出哪幾家賣得快。</p>'
+        + (f'{_ko_w["name"]}已經開賣的只有 {"、".join(_ko_w2open)}，其他家官方名單還寫「販売前」。' if _ko_w2open else f'{_ko_w["name"]}官方名單上每一家都還寫「販売前」。')
+        + '第 1 彈的狀態可以看出哪幾家賣得快。</p>'
       + _ko_ota_tbl
       + f'<p>（{_alp_lk(KO["src"]["ota"], "官方 OTA 名單")}，最新狀態請看各網站）</p>'
       + f'<h3>直接訂住宿</h3><p>參加的住宿有 {_ko_H["count"]} 家，熊本市、阿蘇、黑川溫泉所在的南小國町、人吉、天草都有。'
-        f'第 1 彈有 {_ko_H["w1_soldout"]} 家已經賣完。（{_alp_lk(KO["src"]["hotel"], "官方住宿名單")}）</p>'
+        f'第 1 彈有 {_ko_H["w1_soldout"]} 家已經賣完；第 2 彈有 {_ko_H["w2_on"]} 家販售中、{_ko_H["w2_soldout"]} 家已經賣完、{_ko_H["w2_dated"]} 家寫了開賣日，'
+        f'另外 {_ko_H["w2_none"]} 家還沒寫第 2 彈的狀態。（{_alp_lk(KO["src"]["hotel"], "官方住宿名單")}，{KO["checked"]} 查）</p>'
       + f'<h3>旅行社</h3><p>名單上都是日本的旅行社，多半在熊本縣與九州。（{_alp_lk(KO["src"]["agency"], "官方旅行社名單")}）</p>'
       + '<h2>入住時</h2><p>官方寫：要在入住時，在利用證明書上簽名，才會套用折扣。</p>'
       + '<h2>官方還沒寫或寫法不同的事</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in KO['unknown']) + '</ul>'

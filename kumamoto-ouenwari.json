@@ -1,6 +1,6 @@
 {
   "_說明": "熊本ふっこう応援割（熊本縣住宿補助）。只收熊本縣與官方特設網站寫明的事。OTA 名單的販售狀態會變，checked 超過 7 天建置時會提醒回查；第 2 彈 stay_to 過後頁面頂部自動改成已結束。",
-  "checked": "2026-11-30",
+  "checked": "2026-12-06",
   "src": {
     "site": "https://kumamoto-ouenwari.com/",
     "ota": "https://kumamoto-ouenwari.com/ota-list.html",
@@ -19,22 +19,19 @@
     {"name": "第 1 彈", "sale": "2026-09-15", "stay_from": "2026-10-01", "stay_to": "2026-12-26"},
     {"name": "第 2 彈", "sale": "2026-12-01", "stay_from": "2027-01-04", "stay_to": "2027-02-22"}
   ],
-  "hotels": {"count": 977, "w1_on": 691, "w1_soldout": 286},
+  "hotels": {"count": 988, "w1_on": 733, "w1_soldout": 255, "w2_on": 435, "w2_soldout": 88, "w2_dated": 113, "w2_none": 352},
+  "_ota說明": "每筆是 [名稱, 網址, 第 1 彈狀態, 第 2 彈狀態]；第 2 彈公布了開賣時間的寫成 {sale, time}。依官方 12/5 版名單（10 家，J-TRIP、e-myholiday、NAVITIME、令和トラベル已不在名單上）。",
   "ota": [
-    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売"],
-    ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "完売"],
-    ["一休", "https://www.ikyu.com/", "完売"],
-    ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "販売中"],
-    ["Trip.com 日本版（jp.trip.com）", "https://jp.trip.com/?locale=ja_jp", "販売中"],
-    ["ANA 旅行", "https://www.ana.co.jp/ja/jp/domestic/theme/kyushu-ouen/", "販売中"],
-    ["J-TRIP（ジェイトリップ）", "https://www.jtrip.co.jp/j-kyushu/sp/fukko-ouenwari/", "販売中"],
-    ["NEEDS TOUR（ニーズツアー）", "https://www.needstour.com/kyushu/fukko-oenwari/", "販売中"],
-    ["Yukoyuko（ゆこゆこ）", "https://corporate.japanet.co.jp/yukoyuko/", "販売中"],
-    ["e-myholiday（スカイツアーズ）", "https://www.e-myholiday.com/", "完売"],
-    ["Jumbo Tours（ジャンボツアーズ）", "https://www.jumbotours.co.jp/company/", "完売"],
-    ["イーウェル（企業福利 WELBOX）", "https://www.ewel.co.jp/products/welbox", "販売中"],
-    ["NAVITIME（ナビタイムジャパン）", "https://corporate.navitime.co.jp/", "販売開始前"],
-    ["令和トラベル", "https://www.reiwatravel.co.jp/", "販売開始前"]
+    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売", "販売前"],
+    ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "販売中", {"sale": "2026-12-02", "time": "上午 10 點"}],
+    ["一休", "https://www.ikyu.com/", "完売", {"sale": "2026-12-10", "time": "中午 12 點"}],
+    ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "販売中", "販売前"],
+    ["Trip.com 日本版（jp.trip.com）", "https://jp.trip.com/?locale=ja_jp", "販売中", "販売前"],
+    ["ANA 旅行", "https://www.ana.co.jp/ja/jp/domestic/theme/kyushu-ouen/", "販売中", "販売前"],
+    ["NEEDS TOUR（ニーズツアー）", "https://www.needstour.com/kyushu/fukko-oenwari/", "販売中", "販売前"],
+    ["Yukoyuko（ゆこゆこ）", "https://corporate.japanet.co.jp/yukoyuko/", "販売中", "販売前"],
+    ["Jumbo Tours（ジャンボツアーズ）", "https://www.jumbotours.co.jp/company/", "完売", "販売前"],
+    ["イーウェル（企業福利 WELBOX）", "https://www.ewel.co.jp/products/welbox", "販売中", "販売前"]
   ],
   "unknown": [
     "日本媒體寫「1 晚最多 2 萬日圓」，官方特設網站寫的是「每一份旅行契約、每人」2 萬日圓。以官方為準：上限算每人每趟，住幾晚都一樣。",

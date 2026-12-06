@@ -1,6 +1,6 @@
 {
   "_說明": "東京迪士尼尊享卡（ディズニー・プレミアアクセス）頁 /japan-disney-dpa/。只收 tokyodisneyresort.jp（日文、繁中、英文）與官方 FAQ。2026-11-25 查證。價格與適用期間從日文 DPA 頁逐項抄，繁中名稱用官方繁中頁；有 to 的項目過期自動不顯示、from 在未來的標「X 起」。每月初回查 DPA 頁有沒有新增或下架的設施、表演（季節表演最常換）。迪士尼官網 curl 會逾時，要用瀏覽器讀。",
-  "checked": "2026-11-25",
+  "checked": "2026-12-06",
   "src": {
     "dpa": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
     "dpa_tc": "https://www.tokyodisneyresort.jp/tc/tdr/guide/app_service/disneypremieraccess.html",
