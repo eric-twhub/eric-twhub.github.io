@@ -149,167 +149,265 @@
     "src": "https://support.shopback.com.tw/hc/zh-tw/articles/29535196108947",
     "note": "ShopBack Plus 付費會員日，精選商家回饋比一般會員高；哪些商家參加沒有事先公告"
   },
-  "events_checked": "2026-11-21",
-  "events_note": "LINE 旅遊首頁「預告」頁籤的 11 月限定加碼（圖上的日期與時段；沒寫時段的是整天）。12 月預告 12/1 前後出。ShopBack 沒有事先公告的加碼，只有當天的限時加碼。",
+  "events_checked": "2026-12-06",
+  "events_note": "LINE 旅遊首頁「預告」頁籤的當月限定加碼（12 月這一批標題寫「2026年12月限定加碼活動」，圖上只寫星期幾，這裡展開成 12 月的日子；沒寫時段的是整天）。1 月預告 1/1 前後出。ShopBack 沒有事先公告的加碼，只有當天的限時加碼。",
   "events": [
     {
       "p": "LINE 旅遊",
-      "what": "Klook 一日遊與導賞團、特色活動與體驗 22%",
+      "what": "Agoda 住宿 11%",
       "dates": [
-        "2026-11-25",
-        "2026-11-26"
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-28",
+        "2026-12-30"
       ],
-      "time": "14:00–19:59",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/d669aaf7-12bd-4d23-ac78-11a78767f379t181fa067/w800"
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/0e733e72-af62-401d-993b-ea0dff251594t184481e3/w800"
     },
     {
       "p": "LINE 旅遊",
-      "what": "Klook 飯店 20%",
-      "range": [
-        "2026-11-19",
-        "2026-11-30"
-      ],
-      "time": "每天 18:00–23:59",
-      "note": "單筆最多 1,600 點",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/e7d3825e-3f64-4831-b203-d6cceccc4187t181fa058/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Booking.com 住宿 12%",
+      "what": "Agoda 住宿 9%",
       "dates": [
-        "2026-11-21",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28"
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22",
+        "2026-12-29"
       ],
-      "time": "18:00–23:59",
-      "note": "單筆最多 1,200 點",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/aa8a33f5-cc12-4425-93de-994ba92d9c52t1830ed83/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Agoda 訂房 11%",
-      "dates": [
-        "2026-11-23",
-        "2026-11-25",
-        "2026-11-30"
-      ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/60fa723c-b10d-49da-a64e-cf9a387adb0at181f9b6f/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Agoda 訂房 9%",
-      "dates": [
-        "2026-11-24"
-      ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/e604c722-7589-43fc-93a5-70ac8d0ce44dt181f9b82/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "KKday 全站 11%",
-      "range": [
-        "2026-11-01",
-        "2026-11-30"
-      ],
-      "time": "每天 22:00–22:59",
-      "note": "指定商品除外",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/2a828cc7-3f85-4cbd-a937-6206ef69a1d2t181fbc79/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Klook 景點門票與表演 11%",
-      "range": [
-        "2026-11-19",
-        "2026-11-30"
-      ],
-      "time": "每天 22:00–22:59",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/963712f1-13b3-498c-a792-142ab04a0351t181fa1cf/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Klook 租車、當地交通與 WiFi、全球一日遊 11%",
-      "range": [
-        "2026-11-01",
-        "2026-11-30"
-      ],
-      "time": "每天 22:00–22:59",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/54577d56-cb7f-4845-81f5-1d54361ea5aft181fa124/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "KKday 郊區行程、一日／多日遊與導賞團 10%",
-      "dates": [
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30"
-      ],
-      "note": "單筆最多 200 點",
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/50a8c11f-b08c-4804-97d8-a8d27fd81689t181fbc98/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "KKday 包車、包機、包船 10%",
-      "dates": [
-        "2026-11-27"
-      ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/0c48c694-60a3-4600-92bd-40c3fd2c4483t181fbcff/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Expedia 住宿 9%",
-      "dates": [
-        "2026-11-22",
-        "2026-11-29"
-      ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/fc770540-77ed-4649-9aac-6f21e23cf60et181f9b8e/w800"
-    },
-    {
-      "p": "LINE 旅遊",
-      "what": "Hotels.com 住宿 9%",
-      "dates": [
-        "2026-11-27",
-        "2026-11-30"
-      ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/bba18c9d-145f-4d80-b644-e9ec85884e1et181f9c68/w800"
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/8d36e7ca-eb91-43e5-a224-2be1e8dbbee5t184481e7/w800"
     },
     {
       "p": "LINE 旅遊",
       "what": "Hotels.com 住宿 7%",
       "dates": [
-        "2026-11-26"
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17",
+        "2026-12-24",
+        "2026-12-31"
       ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/9e06c5db-5b6d-466a-8539-588f56397c73t181f9c59/w800"
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/e4d8f348-5cdd-4d52-9094-dd495915c135t18448373/w800"
     },
     {
       "p": "LINE 旅遊",
-      "what": "樂天旅遊 日本住宿 8%",
-      "range": [
-        "2026-11-19",
-        "2026-11-30"
+      "what": "Booking.com 住宿 12%",
+      "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31"
       ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/f6ee3ea4-d08f-4e9d-851c-4e74ca84b07et181f9e65/w800"
+      "time": "18:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/df3491c0-57c5-473a-afc6-723e8b7a11d7t184481f3/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Booking.com 住宿 10%",
+      "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31"
+      ],
+      "time": "00:00–17:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/843ef891-a8bb-497a-8254-b49a14957e7ct184481ef/w800"
     },
     {
       "p": "LINE 旅遊",
       "what": "Trip.com 住宿 5%",
       "dates": [
-        "2026-11-21",
-        "2026-11-28"
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
       ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/ce89a896-a5ac-4417-92ae-54ef56cecc41t181f9da4/w800"
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/6614ab07-0126-4c85-a10b-5ebdc3e9aeeft18448384/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Expedia 住宿 9%",
+      "dates": [
+        "2026-12-06",
+        "2026-12-13",
+        "2026-12-20",
+        "2026-12-27"
+      ],
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/176117dc-81da-4dd6-95ff-d076ed361f5bt184481fc/w800"
     },
     {
       "p": "LINE 旅遊",
       "what": "Trip.com 機票 2%",
       "dates": [
-        "2026-11-26",
-        "2026-11-27"
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-31"
       ],
-      "src": "https://travel-tw.line-scdn.net/r/travel/content/f1fd002b-960d-4a1c-b925-0556efd7df5et181f9d3a/w800"
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/7ea735f6-5935-4893-aa1a-c0e33d473cdct1849d42f/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "KKday 樂園與景點門票 12%",
+      "dates": [
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-31"
+      ],
+      "time": "22:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/0838ab5c-04c3-4829-b70d-a0784794c76at1849da02/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "KKday 一日／多日遊與導賞團、郊區行程、特色活動與體驗、溫泉 SPA 12%",
+      "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-31"
+      ],
+      "time": "22:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/34cd1706-742e-4b21-9f68-cc8389becd16t1849d935/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "KKday 一日／多日遊與導賞團、郊區行程、特色活動與體驗、溫泉 SPA 10%",
+      "dates": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/d33720f8-65d6-403f-afa6-1f733f8af0e8t1849d938/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "KKday 網卡與 WiFi 租借 12%",
+      "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ],
+      "time": "22:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/d68a40d5-972f-4852-965d-3392c34d328dt1849da90/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "KKday 包車、包機、包船 8%",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "22:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/193205cb-08f6-4a7e-89ee-95be9dfcdcfet1849d93a/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Klook 一日遊與導賞團 10%",
+      "dates": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/db7a65d0-8486-4e80-9678-0f162e5214c9t1849db85/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Klook 一日遊與導賞團 7.5%",
+      "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ],
+      "time": "00:00–21:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/e06e898b-7785-4a17-993c-9980423ca37ct1849db83/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Klook 一日遊與導賞團 12%",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "22:00–23:59",
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/d08b976f-9274-4bb7-af0a-271c047c4a73t1849db80/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Klook 景點門票與表演 7.5%",
+      "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ],
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/60455703-ecbd-43ac-8070-61fe1fbc33abt1849db8c/w800"
+    },
+    {
+      "p": "LINE 旅遊",
+      "what": "Klook 一日遊與導賞團 14%",
+      "dates": [
+        "2026-12-18"
+      ],
+      "src": "https://travel-tw.line-scdn.net/r/travel/content/32c41c18-2874-4487-a927-e78db896403et1849db88/w800"
     }
   ],
   "sb_fair": {

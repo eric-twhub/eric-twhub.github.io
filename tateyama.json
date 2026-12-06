@@ -1,16 +1,17 @@
 {
-  "_說明": "立山黑部阿爾卑斯路線頁 /japan-tateyama-kurobe/。只收 alpen-route.com、touristpass.jp（JR 東海・JR 西日本）原文。2026-11-25 查證。2027 年開通日、雪之大谷、WEB 票開賣、外國人周遊券都還沒公布：2026 年開通日是 2025-12-02 新聞稿首次公布，12 月上旬起回查 alpen-route.com 的 _wp/information 與 news release，公布後填 next 欄位。kurobe-dam.com 回 403。",
+  "_說明": "立山黑部阿爾卑斯路線頁 /japan-tateyama-kurobe/。只收 alpen-route.com、touristpass.jp（JR 東海・JR 西日本）原文。2026-11-25 查證。2027 年營業期間 2026-12-06 回查：官網 2026-12-01 公告預定 2027/4/15～11/30（已填 next）；雪之大谷、WEB 票開賣日、外國人周遊券還沒公布，官網說 WEB 票商品與時程 2 月中旬前公布、3 月上旬開放預約。kurobe-dam.com 回 403。",
   "checked": "2026-11-25",
   "season": {
     "from": "2026-04-15",
     "to": "2026-11-30"
   },
-  "next": null,
+  "next": "2027-04-15",
   "last_announced": "2025-12-02",
   "src": {
     "pr": "https://www.alpen-route.com/_wp/wp-content/uploads/2026/11/1120.pdf",
     "pr_open": "https://www.alpen-route.com/_wp/wp-content/uploads/2026/04/0415.pdf",
     "pr_prev": "https://www.alpen-route.com/_wp/wp-content/uploads/2025/12/1202.pdf",
+    "pr_next": "https://www.alpen-route.com/_wp/information/154483",
     "faq": "https://www.alpen-route.com/information/faq.html",
     "fare": "https://www.alpen-route.com/access_new/fare/person/",
     "pass": "https://touristpass.jp/en/alpine/",
@@ -38,9 +39,9 @@
     },
     {
       "name": "2027 年什麼時候開",
-      "text": "還沒公布。2026 年的開通日是在 2025/12/2 的新聞稿第一次公布。",
-      "src": "https://www.alpen-route.com/_wp/wp-content/uploads/2025/12/1202.pdf",
-      "src_t": "2025/12/2 新聞稿"
+      "text": "官網公告 2027 年預定 4/15（四）～11/30（二）營業。個人用的 WEB 票預定 2027 年 3 月上旬開放預約，商品內容與時程 2 月中旬前在官網公布；15 人以上要走團體預約。",
+      "src": "https://www.alpen-route.com/_wp/information/154483",
+      "src_t": "2026/12/1 官網公告"
     },
     {
       "name": "雪之大谷（雪牆）",
@@ -172,7 +173,7 @@
   },
   "dam_text": "2026 年黑部水壩觀光放水是 6/26～10/15。時間是 8/1～9/10 6:30～17:00、9/11～10/15 7:00～16:30；6/26～7/31 的開始時間，官網 FAQ 寫 6:00、2026/4/16 的公告寫 6:30，結束都是 17:30。天候不好會停止放水。",
   "unknown": [
-    "2027 年的全線開通日、雪之大谷步行期間、WEB 票開賣日、外國人周遊券都還沒公布。",
+    "2027 年雪之大谷步行期間、WEB 票開賣日、外國人周遊券都還沒公布（營業期間已公布，見上面）。",
     "黑部水壩官網本站讀不到，6/26～7/31 放水從 6:00 還是 6:30 開始，官網兩處寫法不同。",
     "マイカー回送的價格。",
     "冬天休業期間有沒有任何一段能去：官網只寫營業期間 4/15～11/30。"

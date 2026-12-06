@@ -36030,7 +36030,9 @@ if os.path.exists('corridors.json'):
             (f'<b>拿台灣護照</b>：NIKKO PASS world heritage area {wh["price"]:,} 円（2 天），含淺草～下今市來回一次和日光市區的東武巴士，'
              '特急券另外買。' if wh else ''),
             f'<b>回程</b>：東武特急每天都開的末班是東武日光 {_crf(fk)} 發、淺草 20:35 到；更晚可以搭 JR 日光線到宇都宮轉新幹線。',
-            '<b>12 月底到新年</b>：東武特急券繁忙期每張加 200 円，日期見下面「接下來會變的」。',
+            # 1/7 之後 corridors.json 那筆 until 會自動消失，這句也要跟著不顯示，不然會指向空的段落
+            ('<b>12 月底到新年</b>：東武特急券繁忙期每張加 200 円，日期見下面「接下來會變的」。'
+             if TODAY <= '2027-01-07' else ''),
         ]
 
     def _cr_nk_faq(c):
@@ -42212,7 +42214,7 @@ if os.path.exists('game-center.json'):
         else:
             _n = (_gc_d(_c0['until']) - _gc_today).days
             _gc_tans = f'{_c0["name"]}' + ('，今天最後一天' if _n == 0 else f'，到 {_gc_md(_c0["until"])}（還有 {_n} 天）')
-        _gc_tsub = f'現在有 {len(_gc_camp)} 個活動，日期和內容在下面「集點活動」。點數和券都要先下載各家 App 註冊。'
+        _gc_tsub = f'現在有 {len(_gc_camp)} 個活動，日期和內容在下面「集點活動」。多數點數和券要先下載各家 App 註冊，少數投幣就送的不用。'
     else:
         _gc_tday = '先看這一條'
         _gc_tans = '未滿 18 歲晚上 10 點後不能進'
