@@ -87,13 +87,13 @@
    "slug": "hiroshima",
    "url": "/hiroshima/",
    "h1": "台灣飛廣島機票，票價每天更新",
-   "title": "廣島機票｜飛廣島要 NT$15,518，飛大阪轉乘只要 NT$10,774"
+   "title": "廣島機票｜台灣飛廣島最低 NT$6,082 單程含稅（2026年更新）"
   },
   {
    "slug": "okayama",
    "url": "/okayama/",
    "h1": "台灣飛岡山機票，票價每天更新",
-   "title": "岡山機票｜台灣飛岡山最低 NT$6,618 來回含稅（2026年更新）"
+   "title": "岡山機票｜台灣飛岡山最低 NT$6,118 來回含稅（2026年更新）"
   },
   {
    "slug": "yonago",
@@ -117,7 +117,7 @@
    "slug": "kochi",
    "url": "/kochi/",
    "h1": "台灣飛高知機票，票價每天更新",
-   "title": "高知機票｜台灣飛高知最低 NT$7,618 來回含稅（2026年更新）"
+   "title": "高知機票｜台灣虎航直飛，官網單程最低 NT$2,099（2026年更新）"
   },
   {
    "slug": "kitakyushu",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜台灣飛熊本最低 NT$7,074 來回含稅（2026年更新）"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,990"
   },
   {
    "slug": "oita",
@@ -147,7 +147,7 @@
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,235 來回含稅（2026年更新）"
+   "title": "宮崎機票｜台灣飛宮崎最低 NT$4,710 來回含稅（2026年更新）"
   },
   {
    "slug": "kagoshima",
@@ -722,8 +722,8 @@
   {
    "slug": "deals-2026-12-06-taipei-miyazaki",
    "url": "/deals/2026-12-06-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,235 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,235 來回含稅｜台灣虎航 12/14 出發"
+   "h1": "台北飛宮崎 NT$4,710 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$4,710 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-06-kaohsiung-fukuoka",
@@ -750,10 +750,10 @@
    "title": "飛東京轉乘去仙台，比直飛省 NT$1,421"
   },
   {
-   "slug": "deals-2026-12-06-transfer-osaka-hiroshima",
-   "url": "/deals/2026-12-06-transfer-osaka-hiroshima/",
-   "h1": "飛大阪轉乘去廣島，比直飛省 NT$4,744",
-   "title": "飛大阪轉乘去廣島，比直飛省 NT$4,744"
+   "slug": "deals-2026-12-06-transfer-fukuoka-kumamoto",
+   "url": "/deals/2026-12-06-transfer-fukuoka-kumamoto/",
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,385",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,385"
   },
   {
    "slug": "deals-2026-12-06-transfer-fukuoka-nagasaki",
@@ -903,7 +903,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 15 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 14 組"
   },
   {
    "slug": "japan-card-register",
