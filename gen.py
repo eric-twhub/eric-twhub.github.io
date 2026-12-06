@@ -25809,7 +25809,9 @@ if os.path.exists('cobrand-cards.json'):
         '<li><b>確認以收據為單位。</b>同一張收據只要少一件，整張都不退。'
         '已經吃掉或用掉的，那張收據不要自己按確認，直接到櫃檯跟關員說。</li>'
         '<li><b>店裡結帳時沒出示 Visit Japan Web 的條碼也沒關係，</b>'
-        '店家有傳出購買紀錄，一樣會顯示在 Visit Japan Web 裡，可以用手機辦。</li>'
+        '店家有傳出購買紀錄，一樣會顯示在 Visit Japan Web 裡，可以用手機辦。'
+        '買完可以打開看那筆有沒有出現：紀錄從購買日起顯示 90 天，店家要先傳出才看得到，'
+        '官方說沒出現可以等一段時間再看，或直接問店家。</li>'
         '<li><b>同行家人：</b>購買紀錄是用購買者的護照登記的，官方寫的手續都是本人出示護照，'
         '或登入自己的 Visit Japan Web。能不能替同行家人一起辦，'
         '國稅廳和觀光廳給旅客的問答都沒有提到。</li>'
@@ -25820,24 +25822,36 @@ if os.path.exists('cobrand-cards.json'):
         + '整理，查證於 2026-10-31。整理可能有疏漏，出發前請以官方公告為準；'
         '機台在各航廈的位置，看海關的位置圖最準。</p>')
 
-    # 退稅業者的 App。只列官方旅客說明查得到的四家，查證於 2026-11-02。
+    # 退稅業者的 App 與機場領現金。只列官方旅客說明查得到的四家，查證於 2026-12-06。
     # Planet、IntaSect 等找不到給旅客看的說明，沒查到不等於沒有，所以不列進表裡當「無」。
+    # 機場領現金：各業者自己寫的，加上 Cash Japan、Self Tax Refund 兩家機台業者的合作名單（refund-fees.json airport_cash）。
     _tf_ops = [
         ('Global Blue', '有：Global Blue - Shop Tax Free（iOS、Android），不一定要裝',
          '在 App 或官網的 My Purchases 登錄退款方式、查進度；也可以到 Global Blue 的退稅櫃台領',
-         '官方寫海關確認後，一般 3～5 天退到你登錄的方式'),
+         'Cash Japan 的 6 個機場（成田、新千歲、中部、關西、神戶、福岡）可以領；'
+         '羽田、那霸的 Self Tax Refund 合作名單裡沒有 Global Blue',
+         '官方寫海關確認後，一般 3～5 天退到你登錄的方式；退到哪種卡要收多少，官網沒寫'),
         ('PIE VAT', '有：PIE VAT（iOS、Android）',
-         '旅客說明以 App 為主：在 App 申請退款、查進度',
-         '手續費從退稅金扣，依店家或商場而不同'),
+         '自己在 App 掃店家給的 QR 或輸入 6 位數代碼，要在離開店家前完成；'
+         '官方強烈建議先下載 App，不能下載也可以用網頁，但都要有帳號',
+         '官方列的提領方式是信用卡或金融卡、銀行轉帳、PayPal、微信支付，沒有現金；'
+         '兩家機場機台的合作名單也沒有 PIE VAT',
+         '從退稅金扣服務費 1.5%～3.0% 與提領費（稅前金額的 0.28%～0.36%），'
+         '官方例子：買 ¥11,000、退稅 ¥1,000，實拿 ¥664～822；平常提領後 15 個工作天內到帳，官方說 10 月起量大有延遲'),
         ('J&J（J-TaxRefund）', '沒有，官方寫明不需安裝 App',
-         '掃店家出示的 QR 打開網頁，登錄護照與退款方式（信用卡、金融卡、預付卡、支付寶、'
-         '微信支付；銀行轉帳要退款滿 ¥10 萬），也可以在機場退稅櫃台領現金',
-         '手續費由各店自己設定，退款方式不同扣的也不同；購買日隔天起 180 天內要完成註冊、'
-         '護照驗證、設定退款方式；退到 Visa 卡時，扣完店家手續費不到 ¥2,000，每筆另收 0.70 美元'),
+         '掃店家出示的 QR 打開網頁，建帳號、做護照驗證、設定退款方式（信用卡、金融卡、預付卡、支付寶、'
+         '微信支付；銀行轉帳要退款滿 ¥10 萬）',
+         '官方寫可以在機場 Cash Japan 櫃台領；Cash Japan 的 6 個機場，'
+         '加上羽田、那霸、成田第 1、2 航廈的 Self Tax Refund 都列了 J&J',
+         '官方問答寫：要退款都得在購買日隔天起 180 天內完成建帳號、護照驗證、設定退款方式，'
+         '沒有寫領現金可以不註冊；退到 Visa 卡時，扣完店家手續費不到 ¥2,000，每筆另收 0.70 美元'),
         ('SmartDetax（JPrefund）', '官方網站沒有提到 App',
-         '在網站用 email 註冊，登錄護照與退款方式，再用 QR、20 位交易編號，'
+         '在網站建帳號（拍護照與自拍比對，官方說驗證要等 24 小時），再用 QR、20 位交易編號，'
          '或購買日加含稅合計金額登錄購買紀錄',
-         '要在購買日起 200 天內申請；會扣手續費；退款可能要出境後 1 個月以上'),
+         '羽田、那霸、成田、關西、中部、新千歲、福岡、神戶 8 個機場，每趟合計最多 ¥10 萬；'
+         '要在離開日本前領。官方建議海關確認前就登錄購買紀錄與購買者資料、選「Cash at Airport」，'
+         '海關確認後還沒選退款方式的也能當場選，已經選了別的就不能改領現金',
+         '要在購買日起 200 天內申請；會扣手續費；退款帳戶要是購買者本人的；退款可能要出境後 1 個月以上'),
     ]
     _tf_ops_src = [
         ('Global Blue 日本新制說明',
@@ -25845,27 +25859,33 @@ if os.path.exists('cobrand-cards.json'):
         ('PIE VAT 旅客說明', 'https://pievat.com/tourists/japan'),
         ('J&J J-TaxRefund', 'https://j-taxfree.jp/service/j-taxrefund/'),
         ('J-TaxRefund 旅客網站', 'https://j-taxrefund.com/'),
+        ('J-TaxRefund 常見問題', 'https://j-taxrefund.com/faqs'),
         ('JPrefund', 'https://jprefund.com/landing'),
+        ('JPrefund 常見問題', 'https://jprefund.com/faq'),
+        ('PIE VAT 說明中心', 'https://help.pievat.com/en/'),
+        ('Cash Japan 據點與合作業者', 'https://www.cashjapan.com/get-your-refund/'),
     ]
     _tf_apps = (
-        '<h2 id="refund-apps">退款要裝 App 嗎？看是哪一家業者</h2>'
+        '<h2 id="refund-apps">退款要裝 App 嗎？能不能在機場領現金？看是哪一家業者</h2>'
         '<p class="lede">退款多半是店家委託的退稅業者處理，用哪一家不是自己選的，'
         '看你在哪家店買；結帳時店家會給 QR 或說明怎麼登錄。'
         '<b>有 App 的只有部分業者</b>，其他是用網頁辦。</p>'
         '<div class="tw"><table><thead><tr><th>業者</th><th>App</th>'
-        '<th>怎麼登錄退款</th><th>另外要注意</th></tr></thead><tbody>'
+        '<th>怎麼登錄退款</th><th>機場領現金</th><th>另外要注意</th></tr></thead><tbody>'
         + ''.join('<tr>' + ''.join(f'<td>{html.escape(c)}</td>' for c in r) + '</tr>'
                   for r in _tf_ops)
         + '</tbody></table></div>'
         '<div class="tldr"><ul>'
         '<li><b>Visit Japan Web 不是退款 App。</b>它只負責出境時的海關確認，'
         '錢還是由店家或退稅業者退。</li>'
-        '<li><b>機場的 Cash Japan、Self Tax Refund 是領現金的機台，</b>不是要下載的 App。</li>'
+        '<li><b>機場的 Cash Japan、Self Tax Refund 是領現金的機台，</b>不是要下載的 App，'
+        '而且會再扣機台業者自己的手續費（見<a href="#airport-cash">機場領現金</a>）。</li>'
+        '<li><b>同一趟在不同業者的店買，</b>每家各自登錄、各自退款，能不能領現金也要分開看。</li>'
         '</ul></div>'
         '<p class="disc">以上依'
         + '、'.join(f'<a href="{u}" target="_blank" rel="nofollow noopener">{html.escape(n)}</a>'
                    for n, u in _tf_ops_src)
-        + '的旅客說明整理，查證於 2026-11-02。其他退稅業者沒有查到給旅客的說明，'
+        + '的旅客說明整理，查證於 2026-12-06。其他退稅業者沒有查到給旅客的說明，'
         '表上沒列不代表沒有 App；實際流程以店家當場說明為準。</p>')
 
     write('japan-tax-free-2026/index.html',
