@@ -220,6 +220,10 @@ def load_cards():
         c['tiers'] = [t for t in c.get('tiers', []) if not t.get('end') or t['end'] >= TODAY]
         c['over_tiers'] = [t for t in c.get('over_tiers', [])
                            if not t.get('end') or t['end'] >= TODAY]
+        # other_perks 也有活動期限，過期就不要再出現在卡片頁的「另有」區塊
+        if c.get('other_perks'):
+            c['other_perks'] = [o for o in c['other_perks']
+                                if not o.get('end') or o['end'] >= TODAY]
     return d
 
 def over_back(c, bill, mode='shop'):
