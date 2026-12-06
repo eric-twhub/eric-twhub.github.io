@@ -3981,9 +3981,13 @@ def _sticker(path, content):
     slug = url.strip('/').replace('/', '-')
     if slug and os.path.exists(f'illust/cover/{slug}.jpg') and os.path.exists(f'illust/cover/{slug}-720.jpg'):
         cw, ch = _jpeg_size(f'illust/cover/{slug}-720.jpg') or (720, 210)
+        # 封面是內容圖（照頁面主題畫的），alt 給頁面標題；裝飾用的 SVG 橫幅維持空 alt
+        _alt = html.escape(('Hand-drawn cover illustration: ' if path.startswith('en/') else '手繪封面插圖：')
+                           + re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', html.unescape(m.group(0)))).strip(),
+                           quote=True)
         img = (f'<div class="bnr"><img src="{U("/illust/cover/" + slug + "-720.jpg")}" '
                f'srcset="{U("/illust/cover/" + slug + "-720.jpg")} 720w, {U("/illust/cover/" + slug + ".jpg")} 1440w" '
-               f'sizes="(max-width: 760px) 100vw, 720px" alt="" width="{cw}" height="{ch}" decoding="async"></div>')
+               f'sizes="(max-width: 760px) 100vw, 720px" alt="{_alt}" width="{cw}" height="{ch}" decoding="async"></div>')
         return content[:m.end()] + img + content[m.end():]
     # 2026-11-13 第二版：使用者說聖誕頁「比較活潑可愛，全站都需要這樣」，
     # 從標題旁的小貼紙改成標題下面一張寬版手繪封面（illust/make_banners.py 把同一張貼紙放進場景）。
@@ -4019,20 +4023,22 @@ def _spots(path, content):
     base = '/illust/sp/' + sd['dir'] + '/'
     # 2026-11-25 起插圖牆可以改用 Gemini 畫的點陣圖：同名 .jpg（480×360，兩倍解析度）存在就用它，
     # 沒有就用原本的 SVG。提醒卡的小圖示維持 SVG。
-    def img(n, w, h, raster=False):
+    # 插圖牆的圖是內容圖，alt 用說明文字；提醒卡的小圖示旁邊就是標題，維持空 alt
+    def img(n, w, h, raster=False, alt=''):
+        a = html.escape(alt, quote=True)
         if raster and os.path.exists('illust/sp/' + sd['dir'] + '/' + n + '.jpg'):
-            return (f'<img src="{U(base + n + ".jpg")}" alt="" width="{w}" height="{h}" '
+            return (f'<img src="{U(base + n + ".jpg")}" alt="{a}" width="{w}" height="{h}" '
                     'loading="lazy" decoding="async">')
         if not os.path.exists('illust/sp/' + sd['dir'] + '/' + n + '.svg'):
             raise SystemExit(f'spots：缺圖 {sd["dir"]}/{n}.svg')
-        return (f'<img src="{U(base + n + ".svg")}" alt="" width="{w}" height="{h}" '
+        return (f'<img src="{U(base + n + ".svg")}" alt="{a}" width="{w}" height="{h}" '
                 'loading="lazy" decoding="async">')
     # 有期限的那一張（活動期間、停駛期間）在最後多放一個 YYYY-MM-DD，過了那天自動拿掉
     def live(it, n):
         return len(it) <= n or it[n] >= TODAY
     for b in sd['blocks']:
         if 'gallery' in b and any(live(it, 2) for it in b['gallery']):
-            figs = ''.join(f'<figure class="spf">{img(it[0], 240, 180, raster=True)}<figcaption>{html.escape(it[1])}</figcaption></figure>'
+            figs = ''.join(f'<figure class="spf">{img(it[0], 240, 180, raster=True, alt=it[1])}<figcaption>{html.escape(it[1])}</figcaption></figure>'
                            for it in b['gallery'] if live(it, 2))
             sec = (f'<h2>{html.escape(b["h2"])}</h2>'
                    + (f'<p>{html.escape(b["intro"])}</p>' if b.get('intro') else '')
@@ -4408,8 +4414,9 @@ for slug,name,codes,reg,hotelcity in CITIES:
                + ('與費用試算' if _alt_cost else '與交通時間'))
         a=ALT.get(slug) or []
         via='、'.join(CITY[x[0]][1] for x in a if CITY.get(x[0]))
+        _routes = '；'.join(f'{x[1]}搭{x[2]}{x[3]}' for x in a if CITY.get(x[0]))
         desc=(f'台灣目前沒有直飛{name}的便宜機票。'
-              + (f'可改飛{via}再轉乘日本國內交通，本頁提供路線、時間'
+              + (f'可改飛{via}再轉乘日本國內交通：{_routes}。本頁整理每條路線的時間'
                  + ('與費用試算。' if _alt_cost else '與交通方式。') if via
                  else f'本頁提供{name}機票即時查詢與住宿建議。'))
     airs=collections.Counter(x['airname'] for x in fs)
@@ -9359,8 +9366,9 @@ _ab_ld = json.dumps({'@context': 'https://schema.org', '@type': 'AboutPage',
                      'inLanguage': 'zh-Hant'}, ensure_ascii=False)
 write('about/index.html',
   head('關於日本旅遊小卡：資料從哪裡來、怎麼查證、靠什麼維持',
-       '日本旅遊小卡是個人整理的網站。票價怎麼來、信用卡與店家條件怎麼查、'
-       '網站靠什麼維持，以及發現資料有錯時怎麼回報。',
+       '日本旅遊小卡是個人整理的網站，寫給從台灣去日本自助旅行的人。票價怎麼來、'
+       '信用卡與店家條件怎麼查、查證日期怎麼標、網站靠什麼維持、哪些連結是廣告，'
+       '以及發現資料有錯時怎麼回報。',
        'about/', '<script type="application/ld+json">' + _ab_ld + '</script>')
   + topnav() + crumbs([('首頁', '/'), ('關於本站', None)])
   + '<h1>關於日本旅遊小卡</h1>'
@@ -9444,8 +9452,8 @@ if os.path.exists('bogo.json'):
     _bg_n = len(_bg_live)
     write('japan-bogo/index.html',
       head('日本旅遊的買一送一：KKday 上現在有哪些、送的是什麼',
-           'KKday 上標「買一送一」的日本一日遊與網卡，各自送的是什麼、'
-           '要怎麼買才算數、有哪些限制。每一項附查證日期。',
+           f'KKday 上標「買一送一」的日本一日遊與網卡 {_bg_n} 項，各自送的是什麼'
+           '（兩人同行還是多一張）、要怎麼買才算數、有哪些限制與適用日期。每一項附查證日期。',
            'japan-bogo/')
       + topnav() + crumbs([('首頁', '/'), ('日本旅遊的買一送一', None)])
       + '<h1>日本旅遊的買一送一</h1>'
@@ -24513,8 +24521,12 @@ if os.path.exists('airline-card.json'):
                             'acceptedAnswer': {'@type': 'Answer', 'text': a}}
                            for q, a in _gfaq]}, ensure_ascii=False)
         _gt = f'{_gsh}刷哪張信用卡？刷卡優惠、付款方式、幣別與刷卡失敗'
-        _gd = (f'{_gal["name"]}的機票刷哪張卡：名單有{_gsh}的刷卡活動、'
-               f'{_gsh}官網收哪些付款方式、台灣與日本出發用什麼幣別、刷卡失敗與退款。')
+        _gn = len(_gown) + len(_gcross)
+        _gd = (f'{_gal["name"]}的機票刷哪張卡：'
+               + (f'名單有{_gsh}的刷卡活動 {_gn} 筆' if _gn else f'目前沒查到名單有{_gsh}的刷卡活動')
+               + (f'、台灣發行的{_gsh}聯名卡' if _GP.get('cobrand') else '')
+               + f'，{_gsh}官網收哪些付款方式、台灣與日本出發各用什麼幣別結帳、'
+               '刷卡失敗的常見原因與退款退到哪。銀行優惠過期會自動拿掉。')
         write(f'japan-airline-card/{_gs}/index.html',
           head(_gt, _gd, f'japan-airline-card/{_gs}/',
                '<script type="application/ld+json">' + _gfaq_ld + '</script>')
@@ -26026,8 +26038,8 @@ if os.path.exists('seasonal.json'):
                      for q, a in _se_faq]}, ensure_ascii=False)
 
     _se_title = '日本萬聖節與聖誕節活動：兩大樂園的確切檔期與澀谷的飲酒禁令'
-    _se_desc = ('東京迪士尼與 USJ 的萬聖節、聖誕節活動期間，全部引官方繁體中文頁面。'
-                '另含澀谷區公共場所禁止飲酒的條例內容，那是通年的不是只有萬聖節。')
+    _se_desc = ('東京迪士尼與 USJ 的萬聖節、聖誕節活動期間與內容，全部引官方繁體中文頁面並附連結。'
+                '另含澀谷區公共場所禁止飲酒的條例內容，那是通年的規定，不是只有萬聖節才禁止。')
 
     write('japan-seasonal-event/index.html',
       head(_se_title, _se_desc, 'japan-seasonal-event/',
@@ -27393,7 +27405,7 @@ if os.path.exists('cards.json'):
     _rg_title = '旅日信用卡登錄日曆：哪張卡幾號開放登錄，錯過只剩基本回饋'
     _rg_desc = (f'{len(set(r["c"]["slug"] for r in _rg_rows))} 張旅日信用卡、'
                 f'{len(_rg_rows)} 個加碼活動的登錄時間整理：每月幾號、每週幾、每季一次，'
-                f'附名額與登錄入口。')
+                f'附名額與登錄入口，再逐張寫怎麼登錄。限量名額的活動要搶，沒登錄只剩基本回饋。')
 
     write('japan-card-register/index.html',
       head(_rg_title, _rg_desc, 'japan-card-register/',
@@ -27505,7 +27517,8 @@ if os.path.exists('cards.json'):
     _race = [c['name'] for c in CD['cards'] if c.get('reg_race')]
     cc_title = f'旅日信用卡怎麼挑？{_CDYR} 下半年 {len(CD["cards"])} 張卡回饋與上限整理'
     cc_desc = (f'{len(CD["cards"])} 張旅日信用卡比較：回饋率、加碼上限換算成刷多少到頂、'
-               f'限量登錄時間、國外交易手續費與 DCC 陷阱。輸入日幣金額即可試算。')
+               f'限量登錄時間' + (f'（{len(_race)} 張要搶名額）' if _race else '')
+               + '、國外交易手續費與 DCC 陷阱。輸入日幣金額即可試算，每張卡另有專頁寫條件與官方出處。')
 
     _cp_list = [x for x in (_card_plat(c['slug'], 'compare') for c in CD['cards']) if x]
     write('japan-credit-card/index.html',
@@ -30132,8 +30145,10 @@ if os.path.exists('cards.json'):
             write(f'japan-coupon/{st["slug"]}/index.html',
               head(f'{st["name"]} 刷哪張卡最划算？{len(CD["cards"])} 張卡回饋與實付價試算',
                    f'在{st["name"]}（{st["jp"]}）消費，{len(CD["cards"])} 張旅日信用卡'
-                   f'各自回饋多少、實際負擔多少。含折價券 {st["rate"]}、免稅與'
-                   f'國外交易手續費，輸入金額即可試算。',
+                   f'各自回饋多少、實際負擔多少。'
+                   + (f'先扣折價券 {st["rate"]}，再算免稅與國外交易手續費' if any(ch.isdigit() for ch in st['rate'])
+                      else '這家沒有通用折價券，照免稅與國外交易手續費算')
+                   + '，並標出要先登錄的卡與加碼上限。輸入金額即可試算。',
                    f'japan-coupon/{st["slug"]}/',
                    '<script type="application/ld+json">' + sf_ld + '</script>')
               + topnav()
@@ -34947,7 +34962,8 @@ _WS_PAGES = [
         'event': '層雲峽溫泉冰瀑祭 2027', 'locality': '上川郡上川町', 'region': '北海道',
         'picks': _sk_picks, 'faq': _sk_faq,
         'desc': lambda D: (f'層雲峽溫泉冰瀑祭 2027 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
-                           '平日與週末開放時間、協力金、從旭川搭道北巴士、從札幌當天來回、平日晚上看完怎麼回旭川。'),
+                           '大雪山腳下的溫泉街用冰柱、冰牆蓋出會場，晚上點燈。平日與週末開放時間、協力金、'
+                           '從旭川搭道北巴士、從札幌當天來回、平日晚上看完怎麼回旭川。'),
     }),
     ('shikotsu-icefest.json', {
         'url': '/japan-shikotsu-ice-festival/', 'crumb': ('北海道', '/hokkaido/'), 'short': '支笏湖冰濤祭',
@@ -34965,7 +34981,8 @@ _WS_PAGES = [
         'event': '千歲・支笏湖冰濤祭 2027', 'locality': '千歲市', 'region': '北海道',
         'picks': _sh_picks, 'faq': _sh_faq,
         'desc': lambda D: (f'千歲・支笏湖冰濤祭 2027 {_ws_d(D["season"]["start"], False)}～{_ws_d(D["season"]["end"], False)}，'
-                           '平日與週末入場費、點燈時間、札幌出發的定期觀光巴士、新千歲機場計程車、會場要注意什麼。'),
+                           '湖水噴在骨架上凍成的冰雕，白天透藍、晚上點燈。會場沒有鐵路，平日與週末入場費、點燈時間、'
+                           '札幌出發的定期觀光巴士、新千歲機場計程車、會場要注意什麼。'),
     }),
     ('tohoku-snow.json', {
         'url': '/japan-hirosaki-yokote-snow-festival/', 'crumb': ('東北', '/tohoku/'), 'short': '弘前雪燈籠祭、橫手雪屋',
@@ -36771,7 +36788,7 @@ if os.path.exists('corridors.json'):
              h1='名古屋到高山怎麼去：特急ひだ還是高速巴士',
              desc=lambda c: (f'名古屋到高山：JR 特急ひだ {c["mins"]("nagoya-takayama", "hida", "nagoya")}；高速巴士 '
                              f'{c["fare"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}、{c["mins"]("nagoya-takayama", "bus_takayama", "meitetsu_bc")}。'
-                             '首末班、' + ('過年全車對號座、' if _cr_ny_resv() else '') + '高山・北陸周遊券。'),
+                             '兩種都不用換車，巴士便宜但要預約。首末班、' + ('過年全車對號座、' if _cr_ny_resv() else '') + '高山・北陸周遊券。'),
              lede='名古屋到高山有 JR 特急ひだ和高速巴士兩種，都不用換車。巴士便宜但要預約，ひだ比較快。'
                   '每個數字都引業者自己的官網或官方時刻表。',
              main_to={'takayama', 'takayama_bc'},
@@ -36784,7 +36801,7 @@ if os.path.exists('corridors.json'):
              h1='札幌到小樽怎麼去：JR 還是高速おたる号',
              desc=lambda c: (f'札幌到小樽：JR {c["fare"]("sapporo-otaru", "jr_local", "sapporo", "otaru")}（快速エアポート '
                              f'{c["mins"]("sapporo-otaru", "jr_airport", "sapporo", "otaru")}）；高速おたる号 '
-                             f'{c["fare"]("sapporo-otaru", "bus_otaru", "sapporo", "otaru")}。新千歲機場直通小樽、南小樽站、末班與周遊券。'),
+                             f'{c["fare"]("sapporo-otaru", "bus_otaru", "sapporo", "otaru")}。JR 快速和普通車同價只差時間；新千歲機場直通小樽、南小樽站、末班與周遊券。'),
              lede='札幌到小樽有 JR 和高速巴士兩種。JR 的快速エアポート和普通車同價，只差時間；巴士便宜一點但比較慢。'
                   '去堺町通、音樂盒堂在南小樽站下比較近。每個數字都引業者自己的官網或官方時刻表。',
              main_to={'otaru'},
@@ -36812,7 +36829,7 @@ if os.path.exists('corridors.json'):
              h1='大阪到神戶怎麼去：JR、阪急、阪神還是新幹線',
              desc=lambda c: (f'大阪到神戶三宮：JR 新快速 {c["fare"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}、'
                              f'{c["mins"]("osaka-kobe", "jr_kobe", "osaka_umeda", "sannomiya")}；阪急、阪神 '
-                             f'{c["fare"]("osaka-kobe", "hankyu_kobe", "osaka_umeda", "sannomiya")}。元町南京町、神戶站、難波出發、新幹線與末班。'),
+                             f'{c["fare"]("osaka-kobe", "hankyu_kobe", "osaka_umeda", "sannomiya")}。JR 最快、阪急阪神便宜；去元町南京町、神戶站與從難波出發各搭哪一條，新幹線與末班。'),
              lede='大阪到神戶有 JR、阪急、阪神三家，加上新幹線。JR 最快、阪急阪神便宜；去元町南京町搭阪神可以直達，住難波搭阪神なんば線。'
                   '每個數字都引業者自己的官網或官方時刻表。',
              main_to={'sannomiya'},
@@ -36827,7 +36844,7 @@ if os.path.exists('corridors.json'):
              h1='京都到嵐山怎麼去：JR、阪急、嵐電還是巴士',
              desc=lambda c: (f'京都到嵐山：京都站 JR {c["fare"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}、'
                              f'{c["mins"]("kyoto-arashiyama", "jr_sagano", "kyoto_st")}；河原町阪急 {c["fare"]("kyoto-arashiyama", "hankyu_arashiyama", "kawaramachi")}；'
-                             f'四條大宮嵐電 {c["fare"]("kyoto-arashiyama", "randen", "shijo_omiya")}。嵐山三個車站差在哪、末班與一日券。'),
+                             f'四條大宮嵐電 {c["fare"]("kyoto-arashiyama", "randen", "shijo_omiya")}。嵐山三個車站差在哪、從京都站、河原町、四條大宮出發各搭哪一條，末班與一日券。'),
              lede='嵐山有三個車站：JR 嵯峨嵐山、嵐電嵐山、阪急嵐山。京都站出發搭 JR，河原町、烏丸搭阪急，四條大宮、北野天滿宮一帶搭嵐電。'
                   '每個數字都引業者自己的官網或官方時刻表。',
              groups=[('kyoto-arashiyama', '京都站出發', {'kyoto_st'}),
@@ -39533,7 +39550,9 @@ if OBS:
         ncafe = sum(1 for r in recs if r.get('cafe'))
         _ob_write(f'/{c["slug"]}/observation-decks/',
           f'{c["city"]}觀景台：{len(recs)} 個展望台開放時間、票價、哪天休（可以選日期）',
-          f'{c["city"]}的觀景台與展望點整理：' + '、'.join(r['name'] for r in recs) + '的開放時間、大人票價、最近車站與休館日，可以選 90 天內的日期看當天時間。',
+          f'{c["city"]}的觀景台與展望點整理：' + '、'.join(r['name'] for r in recs) + '的開放時間、大人票價、最近車站與休館日'
+          + (f'，{len(recs)} 處裡有 {sum(1 for r in recs if r["free"])} 處免費' if any(r['free'] for r in recs) else '')
+          + '。可以選 90 天內的日期看當天幾點開、幾點關。',
           c.get('crumbs') or [('首頁', '/'), (c['city'], f'/{c["slug"]}/'), (f'{c["city"]}觀景台', None)],
           f'{c["city"]}觀景台：{len(recs)} 個展望台的開放時間、要不要錢',
           _ob_hero(c['hero']),
