@@ -1,22 +1,23 @@
 [
  {
   "slug": "2026-12-06-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/07 出發",
+  "title": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/05 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2527,
+  "price": 2127,
   "air": "台灣虎航",
-  "dep": "2027-01-07",
-  "ret": "2027-01-11",
+  "dep": "2027-01-05",
+  "ret": "2027-01-15",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000"
+   "廉航低於 NT$6,000",
+   "這條航線平常最低落在 NT$2,527–NT$5,902，這張是近期 22 筆紀錄中第 1 低"
   ],
   "med": 12854,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-07&inbound=OKA-TPE&returnDate=2027-01-11&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
@@ -63,6 +64,40 @@
   "n": 12
  },
  {
+  "slug": "2026-12-06-taichung-okinawa",
+  "title": "台中飛沖繩 NT$3,382 來回含稅｜台灣虎航 01/04 出發",
+  "o": "台中",
+  "c": "沖繩",
+  "_oiata": "RMQ",
+  "_diata": "OKA",
+  "price": 3382,
+  "air": "台灣虎航",
+  "dep": "2027-01-04",
+  "ret": "2027-01-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000",
+   "1 月出發的票，每天最便宜的平均要 NT$7,798（14 天有紀錄），這張低 57%"
+  ],
+  "med": 9062,
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "那霸",
+  "cslug": "okinawa",
+  "usual": {
+   "lo": 4402,
+   "hi": 10713,
+   "days": 38
+  },
+  "mbase": {
+   "avg": 7798,
+   "days": 14,
+   "month": 1
+  },
+  "rank": 1,
+  "n": 112
+ },
+ {
   "slug": "2026-12-06-taipei-ishigaki",
   "title": "台北飛石垣島 NT$3,638 來回含稅｜台灣虎航 01/12 出發",
   "o": "台北",
@@ -88,47 +123,13 @@
   "n": 6
  },
  {
-  "slug": "2026-12-06-taichung-okinawa",
-  "title": "台中飛沖繩 NT$3,838 來回含稅｜台灣虎航 12/14 出發",
-  "o": "台中",
-  "c": "沖繩",
-  "_oiata": "RMQ",
-  "_diata": "OKA",
-  "price": 3838,
-  "air": "台灣虎航",
-  "dep": "2026-12-14",
-  "ret": "2026-12-17",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,265（25 天有紀錄），這張低 54%"
-  ],
-  "med": 9035,
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-14&inbound=OKA-RMQ&returnDate=2026-12-17&type=return&adult=1&language=zh-TW",
-  "hotelcity": "那霸",
-  "cslug": "okinawa",
-  "usual": {
-   "lo": 4838,
-   "hi": 9821,
-   "days": 40
-  },
-  "mbase": {
-   "avg": 8265,
-   "days": 25,
-   "month": 12
-  },
-  "rank": 1,
-  "n": 111
- },
- {
   "slug": "2026-12-06-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$4,510 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,235 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 4510,
+  "price": 5235,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -137,7 +138,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 11696,
+  "med": 12058,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -214,24 +215,24 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,170（25 天有紀錄），這張低 13%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,043（23 天有紀錄），這張低 12%"
   ],
-  "med": 14949,
+  "med": 15104,
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9770,
-   "hi": 14521,
-   "days": 39
+   "hi": 13341,
+   "days": 37
   },
   "mbase": {
-   "avg": 11170,
-   "days": 25,
+   "avg": 11043,
+   "days": 23,
    "month": 12
   },
   "rank": 6,
-  "n": 217
+  "n": 218
  },
  {
   "slug": "2026-12-06-transfer-tokyo-sendai",
