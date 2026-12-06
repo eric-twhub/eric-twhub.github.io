@@ -275,7 +275,9 @@ if 'TF_D' in globals() and os.path.exists('refund-fees.json'):
         '<li><b>Confirmation is per receipt.</b> If one item on a receipt is missing, nothing on that receipt is refunded. '
         'If you\'ve already eaten or used something, don\'t press Confirm for that receipt yourself; go to the counter and tell an officer.</li>'
         '<li><b>Didn\'t show a Visit Japan Web code at the checkout? That\'s fine.</b> '
-        'The store sends the purchase record anyway, and it still shows up in Visit Japan Web, so you can use your phone.</li>'
+        'The store sends the purchase record anyway, and it still shows up in Visit Japan Web, so you can use your phone. '
+        'You can open it after buying to check: records show for 90 days from the purchase date, but only once the store has sent them; '
+        'if one is missing, the official FAQ says to wait a while or ask the store.</li>'
         '<li><b>Family travelling with you:</b> purchase records are registered to the buyer\'s passport, and the official procedures all assume you show your own passport '
         'or log in to your own Visit Japan Web. Whether you can do it for family members travelling with you isn\'t covered in the National Tax Agency\'s '
         'or Japan Tourism Agency\'s Q&A for travellers.</li>'
@@ -288,41 +290,58 @@ if 'TF_D' in globals() and os.path.exists('refund-fees.json'):
     _etf_ops = [
         ('Global Blue', 'Yes: Global Blue - Shop Tax Free (iOS, Android), optional',
          'Register your refund method and track progress under My Purchases in the app or on the website; you can also collect at a Global Blue refund counter',
-         'Says refunds usually reach your chosen method 3 to 5 days after customs confirmation'),
+         'Possible at the 6 Cash Japan airports (Narita, New Chitose, Chubu, Kansai, Kobe, Fukuoka); '
+         'Global Blue is not on the Self Tax Refund partner list for Haneda and Naha',
+         'Says refunds usually reach your chosen method 3 to 5 days after customs confirmation; the website doesn\'t say what each card type costs'),
         ('PIE VAT', 'Yes: PIE VAT (iOS, Android)',
-         'The traveller guide centers on the app: apply for the refund and track progress there',
-         'The fee comes off the refund and varies by store or mall'),
+         'You scan the store\'s QR code or enter the 6-digit code in the app yourself, before leaving the store; '
+         'downloading the app beforehand is strongly recommended, and a web browser works too, but either way you need an account',
+         'The listed payout methods are credit or debit card, bank transfer, PayPal and WeChat Pay, with no cash; '
+         'PIE VAT is not on either airport kiosk operator\'s partner list',
+         'A 1.5%-3.0% service fee plus a payout fee of 0.28%-0.36% of the pre-tax price come off the refund. '
+         'Official example: buy ¥11,000, refund ¥1,000, receive ¥664-822. Payouts normally arrive within 15 business days, but the help center says there are delays since October'),
         ('J&J (J-TaxRefund)', 'No; officially no app needed',
-         'Scan the QR code the store gives you to open a web page, and register your passport and refund method (credit card, debit card, prepaid card, Alipay, '
-         'WeChat Pay; bank transfer only for refunds of ¥100,000 or more). You can also collect cash at an airport refund counter',
-         'Each store sets its own fee, and the deduction depends on the refund method. Complete registration, passport verification and refund method setup within '
-         '180 days from the day after purchase. For refunds to a Visa card, if the amount after the store fee is under ¥2,000, there is an extra US$0.70 per transaction'),
+         'Scan the QR code the store gives you to open a web page, then create an account, verify your passport and set your refund method (credit card, debit card, prepaid card, Alipay, '
+         'WeChat Pay; bank transfer only for refunds of ¥100,000 or more)',
+         'The official site says you can collect at a Cash Japan counter; J&J is on the Cash Japan list for 6 airports and on the Self Tax Refund list '
+         'for Haneda, Naha and Narita Terminals 1 and 2',
+         'The FAQ says every refund needs an account, passport verification and a refund method, completed within 180 days from the day after purchase; '
+         'it doesn\'t say cash can skip registration. For refunds to a Visa card, if the amount after the store fee is under ¥2,000, there is an extra US$0.70 per transaction'),
         ('SmartDetax (JPrefund)', "The official website doesn't mention an app",
-         'Register on the website with an email address, add your passport and refund method, then register the purchase with the QR code, '
+         'Create an account on the website (passport photo plus a selfie; verification can take 24 hours), then register the purchase with the QR code, '
          'the 20-digit transaction number, or the purchase date and total including tax',
-         'Apply within 200 days of purchase; a fee is deducted; the refund may take a month or more after you leave'),
+         '8 airports: Haneda, Naha, Narita, Kansai, Chubu, New Chitose, Fukuoka, Kobe; up to ¥100,000 in total per trip, collected before you leave Japan. '
+         'It recommends registering the purchase and your details and choosing "Cash at Airport" before customs confirmation; '
+         'if you haven\'t picked a method yet you can still choose cash after it, but not once you\'ve chosen another method',
+         'Apply within 200 days of purchase; a fee is deducted; the refund account must be in the buyer\'s own name; the refund may take a month or more after you leave'),
     ]
     _etf_ops_src = [
         ('Global Blue: guide to the new system in Japan', 'https://www.globalblue.com/en/shoppers/how-to-shop-tax-free/guides/japan/japan-tax-free-shopping-2026'),
         ('PIE VAT traveller guide', 'https://pievat.com/tourists/japan'),
         ('J&J J-TaxRefund', 'https://j-taxfree.jp/service/j-taxrefund/'),
         ('J-TaxRefund traveller site', 'https://j-taxrefund.com/'),
+        ('J-TaxRefund FAQ', 'https://j-taxrefund.com/faqs'),
         ('JPrefund', 'https://jprefund.com/landing'),
+        ('JPrefund FAQ', 'https://jprefund.com/faq'),
+        ('PIE VAT help center', 'https://help.pievat.com/en/'),
+        ('Cash Japan locations and partners', 'https://www.cashjapan.com/get-your-refund/'),
     ]
     _etf_apps = (
-        '<h2 id="refund-apps">Do you need an app for the refund? It depends on the operator</h2>'
+        '<h2 id="refund-apps">Do you need an app, and can you get cash at the airport? It depends on the operator</h2>'
         '<p class="lede">Refunds are usually handled by a refund operator the store has contracted. You don\'t choose it: it depends on which store you buy from, '
         'and at the checkout the store gives you a QR code or explains how to register. <b>Only some operators have an app</b>; the others use a website.</p>'
-        '<div class="tw"><table><thead><tr><th>Operator</th><th>App</th><th>How you register the refund</th><th>Also note</th></tr></thead><tbody>'
+        '<div class="tw"><table><thead><tr><th>Operator</th><th>App</th><th>How you register the refund</th><th>Cash at the airport</th><th>Also note</th></tr></thead><tbody>'
         + ''.join('<tr>' + ''.join(f'<td>{html.escape(c)}</td>' for c in r) + '</tr>' for r in _etf_ops)
         + '</tbody></table></div>'
         '<div class="tldr"><ul>'
         '<li><b>Visit Japan Web is not a refund app.</b> It only handles customs confirmation when you leave; the money still comes from the store or the refund operator.</li>'
-        '<li><b>Cash Japan and Self Tax Refund at the airport are cash kiosks,</b> not apps to download.</li>'
+        '<li><b>Cash Japan and Self Tax Refund at the airport are cash kiosks,</b> not apps to download, and the kiosk operator takes its own fee '
+        '(see <a href="#airport-cash">cash at the airport</a>).</li>'
+        '<li><b>Bought from stores using different operators?</b> Each one is registered and refunded separately, and cash availability differs too.</li>'
         '</ul></div>'
         '<p class="disc">Based on the traveller guides from '
         + ', '.join(_etf_a(u, n) for n, u in _etf_ops_src)
-        + ', checked on 2026-11-02. We found no traveller guides from other refund operators, so not being in the table doesn\'t mean they have no app; '
+        + ', checked on 2026-12-06. We found no traveller guides from other refund operators, so not being in the table doesn\'t mean they have no app; '
         "go by what the store tells you.</p>")
 
     _etf_faq = [
