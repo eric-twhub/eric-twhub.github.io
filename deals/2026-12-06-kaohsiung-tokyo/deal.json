@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-06-kaohsiung-tokyo",
- "generated": "2026-12-06 07:35",
+ "generated": "2026-12-06 11:45",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH0912NRT12121?t=IT17968248001796841000000210KHHNRT17970747001797087900000280NRTKHH_4f7687073c39d89100d1462796cc523b_24545&search_date=02122026&expected_price_uuid=01a23444-0ae6-8031-2e9f-72fa74a58af3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIBfInvdsqYuu0kEfirQTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9770&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$11,158（25 天有紀錄），這張低 12%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,170（25 天有紀錄），這張低 13%"
  ],
- "med": 14947,
- "n_rt": 222,
+ "med": 14949,
+ "n_rt": 217,
  "others": [
   {
    "o": "KHH",

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-06-transfer-osaka-hiroshima",
- "generated": "2026-12-06 07:35",
+ "generated": "2026-12-06 11:45",
  "kind": "transfer",
  "city": "hiroshima",
  "via": "osaka",
@@ -31,10 +31,10 @@
  "rate_at": "2026-12-05 08:02",
  "fare_gate": "Farera",
  "tc_alt": {
-  "price": 16113,
+  "price": 9851,
   "airname": "泰越捷航空",
-  "dep": "2027-01-13",
-  "total": 20375
+  "dep": "2026-12-09",
+  "total": 14113
  },
  "route": "新大阪 → 廣島",
  "mode": "山陽新幹線",
