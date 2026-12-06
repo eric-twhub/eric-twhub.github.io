@@ -44,7 +44,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$6,251（7 天有紀錄），這張低 52%"
+   "1 月出發的票，每天最便宜的平均要 NT$6,322（7 天有紀錄），這張低 53%"
   ],
   "med": 4987,
   "url": "https://booking.tigerairtw.com/?outbound=KHH-OKA&departureDate=2027-01-05&inbound=OKA-KHH&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
@@ -56,7 +56,7 @@
    "days": 10
   },
   "mbase": {
-   "avg": 6251,
+   "avg": 6322,
    "days": 7,
    "month": 1
   },
@@ -80,7 +80,7 @@
    "廉航低於 NT$6,000",
    "1 月出發的票，每天最便宜的平均要 NT$7,943（15 天有紀錄），這張低 57%"
   ],
-  "med": 8989,
+  "med": 9035,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
