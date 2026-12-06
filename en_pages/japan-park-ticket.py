@@ -4,7 +4,7 @@
 # 英文頁不放台幣、Klook（USJ 授權旅行社名單只寫 KKday、Trip.com）、台灣旅行社與「刷卡算國內還是國外」那段；
 # KKday 只放中文段本來就有的 18618（USJ 門票＋快速通關，英文商品頁）。
 if 'PT' in globals() and '_pt_by_m' in globals():
-    _EPT_OF = 'e5ff3387'
+    _EPT_OF = 'e71ea59d'
     _ept_src = {k: v for k, v in PT.items() if k not in ('days', 'checked') and not k.startswith('_')}
     _ept_h = hashlib.sha1(json.dumps(_ept_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _ept_h != _EPT_OF:

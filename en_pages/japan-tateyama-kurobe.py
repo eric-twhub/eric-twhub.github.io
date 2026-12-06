@@ -4,11 +4,13 @@
 # _ETY_OF 是翻譯當時 tateyama.json（不含 checked 與 _ 開頭的說明欄）的雜湊：中文改了建置會印「英文版待更新」，改完英文後換成新雜湊。
 # 中文版沒有商品版位，英文版也不放。
 if 'TY' in globals():
-    _ETY_OF = 'e08f35bb'
+    _ETY_OF = 'aae7aed2'
     _ETY = {
      '2026 年營業期間': ('2026 season', 'Fully open on April 15, closed on November 30. The whole route is closed in winter.'),
      '2027 年什麼時候開': ('When it opens in 2027',
-        'Not announced yet. The 2026 opening date was first announced in a press release on December 2, 2025.'),
+        'The official site has announced a planned season of Thursday, April 15 to Tuesday, November 30, 2027. Individual WEB tickets are planned '
+        'to open for booking in early March 2027, with the products and schedule published on the official site by mid-February; '
+        'groups of 15 or more book as a group.'),
      '雪之大谷（雪牆）': ('Yuki-no-Otani (the snow wall)',
         'In 2026 the walk was open from April 15 to June 25, 9:30 to 15:00 daily; on opening day the snow wall was up to 12 m high. '
         "The official FAQ says walking Yuki-no-Otani outside these times is dangerous and asks visitors not to."),
@@ -48,6 +50,7 @@ if 'TY' in globals():
     }
     _ETY_ST = {
      '2026/11/20 新聞稿': 'Press release, Nov 20, 2026', '2025/12/2 新聞稿': 'Press release, Dec 2, 2025',
+     '2026/12/1 官網公告': 'Official notice, Dec 1, 2026',
      '2026/4/15 新聞稿': 'Press release, Apr 15, 2026', 'FAQ': 'FAQ', '官網公告': 'Notice', '使用資格': 'Eligibility',
      'touristpass.jp': 'touristpass.jp', '官網英文 FAQ': 'Official FAQ', 'WEB 票公告': 'WEB ticket notice', '擁擠預測': 'Crowd forecast',
      '停車場（2026 年 4 月資料）': 'Parking (April 2026)', 'マイカー回送': 'Car forwarding', '官網': 'Official site',
@@ -60,8 +63,8 @@ if 'TY' in globals():
         'on the Nagano side; from November 25 there is no accommodation at Murodo, so day trips only.',
     }
     _ETY_UNK = {
-     '2027 年的全線開通日、雪之大谷步行期間、WEB 票開賣日、外國人周遊券都還沒公布。':
-        "The 2027 opening date, the Yuki-no-Otani walking period, WEB ticket sale dates and the foreign visitors' pass have not been announced.",
+     '2027 年雪之大谷步行期間、WEB 票開賣日、外國人周遊券都還沒公布（營業期間已公布，見上面）。':
+        "The 2027 Yuki-no-Otani walking period, WEB ticket sale dates and the foreign visitors' pass have not been announced (the operating season has been; see above).",
      '黑部水壩官網本站讀不到，6/26～7/31 放水從 6:00 還是 6:30 開始，官網兩處寫法不同。':
         "This site couldn't access the Kurobe Dam website, and the Alpine Route site gives two start times (6:00 and 6:30) for the discharge from June 26 to July 31.",
      'マイカー回送的價格。': 'Prices for having your car driven to the other end.',
@@ -167,8 +170,9 @@ if 'TY' in globals():
                          ensure_ascii=False)
     write('en/japan-tateyama-kurobe/index.html',
       en_head(f'Tateyama Kurobe Alpine Route {_ty_yr}: Opening Dates, the Snow Wall, Fares, Driving and the Visitor Pass (From the Official Site)',
-              f'The Tateyama Kurobe Alpine Route ran from {_ety_md(_ty_f)} to {_ety_md(_ty_t)} in {_ty_f.year}; this page updates when the {_ty_yr} opening date is announced. '
-              f'The Yuki-no-Otani snow wall walk, {_ety_y(_ety_full[1])} one way from Tateyama Station to Ogizawa, the only two sections with set times, '
+              f'The Tateyama Kurobe Alpine Route ran from {_ety_md(_ty_f)} to {_ety_md(_ty_t)} in {_ty_f.year}; '
+              + (f'in {_ty_next.year} it opens on {_ety_ymd(_ty_next)}. ' if _ty_next else f'this page updates when the {_ty_yr} opening date is announced. ')
+              + f'The Yuki-no-Otani snow wall walk, {_ety_y(_ety_full[1])} one way from Tateyama Station to Ogizawa, the only two sections with set times, '
               f'why private cars can\'t drive through, parking, car forwarding, and the {_ety_y(TY["pass"]["adult"])} pass for foreign visitors.',
               '/japan-tateyama-kurobe/', '<script type="application/ld+json">' + _ety_ld + '</script>')
       + en_topnav('/japan-tateyama-kurobe/')

@@ -8,7 +8,7 @@
 # 哪些算免費、哪些開到 21:00 以後，跟中文頁同一套算法（_ob_cell、_ob_late），每天重算。
 # 雜湊：gen.py 裡這兩頁的中文程式段落（中文改了印「英文版待更新」，英文照舊出）。
 if 'OBS' in globals() and OBS and '_eod_table' in globals() and '_EOD_DECK' in globals() and '_ob_late' in globals():
-    _EODU_OF = {'/japan-free-observation-decks/': '8e8220eb', '/japan-night-observation-decks/': '9aafeb90'}
+    _EODU_OF = {'/japan-free-observation-decks/': '8e8220eb', '/japan-night-observation-decks/': 'eda2dcd5'}
     _EODU_SRC = {
         '/japan-free-observation-decks/': ('# ---- 用途頁：不用門票', '# ---- 用途頁：晚上開到 21:00 以後'),
         '/japan-night-observation-decks/': ('# ---- 用途頁：晚上開到 21:00 以後', "官網', show_region=True)"),
@@ -264,7 +264,8 @@ if 'OBS' in globals() and OBS and '_eod_table' in globals() and '_EOD_DECK' in g
             f'Best Night Views in Japan: {len(ng)} Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)',
             f'For night views: {len(ng)} observation decks in Japan open past 9 pm, including '
             + _eodu_and([S(r) for r in ng if r['key'] in ('tower', 'shibuya', 'umeda', 'porttower', 'fukuokatower', 'inasa')] or [S(r) for r in ng][:6])
-            + ', with each region\'s sunset time. Pick a date to see how late each one is open that day.',
+            + '. These are the ones open past 9 pm on most days in the next 90 days, with each region\'s sunset time. '
+              'Pick a date to see how late each one is open that day.',
             f'Night views in Japan: {len(ng)} observation decks open after 9 pm',
             _eod_ill('sp/kansai-observation-decks/hero', 'ill hero'),
             intro, picks, body, faq,

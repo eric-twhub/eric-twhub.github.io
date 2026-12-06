@@ -1,6 +1,6 @@
 {
   "_說明": "airport-city.json 的英文對照（/en/tokyo/narita-airport-to-city/ 等十一頁，en_pages/airport-to-city.py 用）。機場以 code 分；options 以 key、routes 以「to|opt」、discounts 以「opt|中文 name」、ticket counters 與 unverified 與 suspended 以中文原文、mk 以中文時間補充、upcoming 與 conflicts 以中文 what 對應。_of 是翻譯當時 airport-city.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "2b9289fc",
+  "_of": "c8509cbe",
   "mk": {
     "機場第2大樓站出發": "from Airport Terminal 2·3 Station",
     "成田機場站出發": "from Narita Airport Station (Terminal 1)",
@@ -55,7 +55,6 @@
     "機場出發，先經鹿兒島中央站": "from the airport, calling at Kagoshima-Chuo Station first"
   },
   "upcoming": {
-    "利木津巴士京王廣場飯店（新宿）上下車地點變更": "Airport Limousine Bus: the pick-up and drop-off point at the Keio Plaza Hotel (Shinjuku) moves",
     "利木津巴士時刻改正：澀谷地區往成田機場班次、羽田線赤坂・澀谷班次時間變更": "Airport Limousine Bus timetable change: new times for Shibuya-area buses to Narita, and for the Akasaka and Shibuya buses on the Haneda routes",
     "Skyliner 特急券漲價：大人 +200（1,300→1,500）、兒童 +100": "The Skyliner limited express ticket goes up: adults +¥200 (¥1,300 to ¥1,500), children +¥100",
     "京成運賃改定（已申請）：京成上野～成田機場 本線經由 1,050→1,230、成田機場線經由 1,280→1,500；廢除無障礙加價；機場加算運賃不變": "Keisei fare revision (applied for, not yet approved): Keisei-Ueno to Narita Airport via the Main Line ¥1,050 to ¥1,230, via the Narita Sky Access Line ¥1,280 to ¥1,500; the accessibility surcharge is abolished; the airport surcharge stays the same",

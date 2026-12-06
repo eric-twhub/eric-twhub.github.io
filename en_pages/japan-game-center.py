@@ -111,6 +111,34 @@ if 'GC' in globals():
      'Taito × Sanrio Velvety Night 集章': ('Taito x Sanrio Velvety Night stamp rally',
         "Nov 14 to Dec 6: collect 3 stamps in the Taito Station app to enter a prize draw; the campaign page doesn't say how many points each stamp gives.",
         'Taito event page', None),
+     'Taito 年末年始 App 活動': ('Taito year-end and New Year app campaign',
+        'Dec 1 to Jan 11, 2027: log in to the Taito Station app (タイステアプリ) on any Tuesday from 0:00 to 23:59 to get 1 free crane game '
+        'play ticket (6 times in all, each valid for 1 week, not usable at some arcades). There is also a New Year stamp rally, first half '
+        'Dec 19 to Dec 31 and second half Jan 1 to Jan 11; each stamp gives points, 2,027 points in all if you collect every stamp, and the '
+        'points can be used to enter a prize draw. The campaign page also says new users who download and register the app get 10 free '
+        'crane game play tickets.', 'Taito event page', None),
+     'Taito × オレビバ！ 集章': ('Taito x オレビバ！ stamp rally',
+        'Dec 5 to Dec 27: collect stamps by tapping your phone on the NFC tag in participating Taito arcades, 1 stamp a day; 200 points per '
+        'stamp up to 600 points, and a full card gets you 1 free crane game ticket. You need to download and register the Taito Station app '
+        '(タイステアプリ) first.', 'Taito event page', None),
+     'GiGO × サラブレッドコレクション': ('GiGO x Thoroughbred Collection (サラブレッドコレクション)',
+        "Dec 11 to Jan 11, 2027: spend ¥500 on a GiGO crane game stocked with this campaign's limited prizes and get a random postcard "
+        '(5 designs). The limited prizes are a large Do Deuce (ドウデュース) Arima Kinen plush and an omamori charm, arriving in arcades '
+        'gradually from Dec 11; the official store list shows which arcades have them. The notice says nothing about needing an app.',
+        'GiGO notice', None),
+     'namco × 星のカービィ': ('namco x Kirby (星のカービィ)',
+        'Dec 11 to Jan 24, 2027: at participating namco arcades, spend ¥500 on an eligible crane game to draw a ticket that always wins '
+        '(A prize mug, B prize food container, C prize stickers in 5 designs). Tell the staff before you put money in, or connect to the '
+        'machine with the LINK feature in the Namco Point app (ナムコポイントアプリ). Follow the arcade in the app and show the coupon to '
+        'staff for a limited shopping bag, 1 per person, while supplies last.', 'namco event page', None),
+     'namco × Pokémon Colorful Pop': ('namco x Pokémon Colorful Pop',
+        'Dec 18 to Feb 28, 2027: namco arcades nationwide have limited prizes. Connect to a machine with LINK in the Namco Point app '
+        '(ナムコポイントアプリ) and spend the set amount for a bonus, and show the app coupon to staff for merchandise. Four arcades are '
+        'Pokémon flagship stores: namco 横浜ワールドポーターズ店 (Yokohama World Porters), イオンモールKYOTO店 (AEON MALL KYOTO), '
+        '博多バスターミナル店 (Hakata Bus Terminal) and サッポロファクトリー店 (Sapporo Factory). There, the app coupon gets you a '
+        'limited holographic clear card (1 per person), and collecting 3 stamps in the arcade gets you a 30th anniversary sticker folder '
+        "(4 designs). The campaign page text doesn't give the amount to spend or the dates of each bonus; go by the notices in the arcade.",
+        'namco event page', 'namco home page (during the campaign)'),
     }
     # 年齡規定：地區 → (英文地區, 英文規定, 英文出處名)
     _EGC_AGE = {
@@ -192,7 +220,7 @@ if 'GC' in globals():
             _egc_tans = _egc_c0 + (', last day today' if _egc_n == 0 else
                                    f', until {_en_md(_c0["until"])} ({_egc_n} day{"" if _egc_n == 1 else "s"} left)')
         _egc_tsub = (f'{len(_egc_camp)} campaign{"" if len(_egc_camp) == 1 else "s"} on now; dates and details are under \'Points campaigns\' below. '
-                     "For points and tickets you need to download and register each chain's app first.")
+                     "For most points and tickets you need to download and register each chain's app first; a few give you something just for playing.")
     else:
         _egc_tday = 'Read this first'
         _egc_tans = 'No under-18s after 22:00'

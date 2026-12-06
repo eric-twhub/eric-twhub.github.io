@@ -576,7 +576,9 @@ if os.path.exists('corridors.json') and os.path.exists('en_pages/data/corridors-
     def _ecr_nk_picks(c):
         K = 'tokyo-nikko'
         n = _ecr_nk_nums(c)
-        busy_up = any('繁忙期' in u['what'] for u in _ECR[K].get('upcoming') or [])
+        # until／on 過期的那筆不會出現在「Coming changes」，就不要指過去（同中文頁 1/7 後拿掉那句）
+        busy_up = any('繁忙期' in u['what'] and not (u.get('kind', 'from') in ('on', 'until') and u['date'] < _ecr_today)
+                      for u in _ECR[K].get('upcoming') or [])
         return [
             f'<b>Simplest</b>: a Tobu limited express from Asakusa straight to Tobu-Nikko: Kegon or Revaty Kegon '
             f'{c["fare"](K, "kegon", "asakusa", "tobu_nikko")}, SPACIA X Standard Seat {c["fare"](K, "spacia_x", "asakusa", "tobu_nikko")}, '

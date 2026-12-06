@@ -41643,7 +41643,7 @@ if os.path.exists('tateyama.json'):
     ]
     write('japan-tateyama-kurobe/index.html',
       head(f'立山黑部開放時間 {_ty_yr}：雪牆、票價、能不能開車與外國人周遊券（官網整理）',
-           f'立山黑部阿爾卑斯路線 {_ty_f.year} 年 {_alp_md(_ty_f)}～{_alp_md(_ty_t)} 營業，{_ty_yr} 年開通日公布後自動更新；雪之大谷步行期間、'
+           f'立山黑部阿爾卑斯路線 {_ty_f.year} 年 {_alp_md(_ty_f)}～{_alp_md(_ty_t)} 營業，' + (f'{_ty_yr} 年預定 {_alp_md(datetime.date.fromisoformat(TY["next"]))} 開通' if TY.get('next') else f'{_ty_yr} 年開通日公布後自動更新') + '；雪之大谷步行期間、'
            f'立山駅到扇沢單程 {_ty_y(_ty_full[1])}、只有兩段要指定時間、私家車開不進去與停車場、マイカー回送、外國人專用周遊券 {_ty_y(TY["pass"]["adult"])}。',
            'japan-tateyama-kurobe/', _alp_ld(_ty_faq))
       + topnav() + crumbs([('首頁', '/'), ('立山黑部', None)])

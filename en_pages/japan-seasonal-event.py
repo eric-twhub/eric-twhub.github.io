@@ -4,7 +4,7 @@
 # 活動以中文 name 對英文；沒有英文的活動不放、列進待更新。英文頁不放「2026 請假攻略」、澀谷區中文 PDF 那句，
 # _待查 裡「神戶光之祭典已收在 festivals.json」是站內備註，不放。
 if 'SE' in globals() and '_se_h' in globals():
-    _ESE_OF = '563ab1b1'
+    _ESE_OF = 'bc573bd4'
     _ese_src = {k: v for k, v in SE.items() if k not in ('checked', '_說明')}
     _ese_h = hashlib.sha1(json.dumps(_ese_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _ese_h != _ESE_OF:
@@ -43,6 +43,15 @@ if 'SE' in globals() and '_se_h' in globals():
         '環球影城節日奇境': ('Universal Holiday Wonders', 'Universal Studios Japan (USJ), Osaka',
             "Runs into January the following year, longer than Disney's Christmas season.",
             'Universal Studios Japan official: Universal Holiday Wonders'),
+        '東京迪士尼度假區的新年活動': ('Tokyo Disney Resort New Year event', 'Tokyo Disneyland and Tokyo DisneySea',
+            'Announced on the official event page. Mickey and the other Disney characters greet guests in traditional Japanese clothing only from '
+            'Jan 1 to Jan 11; the New Year fireworks and the kadomatsu (門松) decorations start on Dec 26, 2026 (the kadomatsu at DisneySea from Dec 27). '
+            "There is no New Year's Eve night event on Dec 31.",
+            'Tokyo Disney Resort official: New Year at Tokyo Disneyland'),
+        'NO LIMIT! 跨年倒數 2027': ('NO LIMIT! Countdown 2027', 'Universal Studios Japan (USJ), Osaka',
+            'The official page says 19:00 on Dec 31 to 21:00 on Jan 1, 26 hours straight, with about 5,000 fireworks. You need a dedicated paid ticket '
+            '(party admission ticket) to take part, and the ticket details are only on the official Japanese page.',
+            'Universal Studios Japan official: NO LIMIT! Countdown 2027'),
         '六本木之丘聖誕節 2026（CHRISTMAS HILLS 2026）': ('Roppongi Hills Christmas 2026 (CHRISTMAS HILLS 2026)',
             'Roppongi Hills, held jointly with Azabudai, Toranomon, Omotesando and ARK Hills',
             "Dates are on the official event list. All five Hills share the same dates; for the Keyakizaka illuminations at Roppongi Hills, "

@@ -6,7 +6,7 @@
 # 英文頁不放台幣換算。
 if os.path.exists('kabuki.json'):
     _EKB = json.load(open('kabuki.json', encoding='utf-8'))
-    _EKB_OF = '1f4ddf97'
+    _EKB_OF = '6fb86301'
     _ekb_h = hashlib.sha1(json.dumps({k: v for k, v in _EKB.items() if k not in ('checked', '_說明')}, ensure_ascii=False,
                                      sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _ekb_h != _EKB_OF:
@@ -43,8 +43,9 @@ if os.path.exists('kabuki.json'):
             'The program is the full-length play 鬼一法眼三略巻 (Kiichi Hogen Sanryaku no Maki). On sale Dec 13 at 10:00; '
             'the program booklet is in Japanese and English.'),
         '大阪新歌舞伎座 壽 初春歌舞伎特別公演': ('New Year Kabuki special at Shin Kabukiza, Osaka (新歌舞伎座)', 'Osaka',
-            'Matinee 11:00, evening 16:30; no show on Jan 15', 'Not yet on the official site',
-            'On sale from Nov 30. This is Shin Kabukiza in Uehommachi, not Osaka Shochikuza in Dotonbori '
+            'Matinee 11:00, evening 16:30; no show on Jan 15', '¥5,000 (3rd class) to ¥18,000 (special seats)',
+            'Already on sale. People aged 30 and under get half price on 1st to 3rd class seats (limited number, advance sales). '
+            'This is Shin Kabukiza in Uehommachi, not Osaka Shochikuza in Dotonbori '
             '(closed since May 27, 2026).'),
     }
     # 字幕與導覽：中文 name → (英文名, 英文說明)
@@ -177,7 +178,7 @@ if os.path.exists('kabuki.json'):
     _ekb_prange = (f'Published prices for the current and upcoming programs run from ¥{min(x for p, e in _ekb_progs for _, x in p["price"]):,} '
                    f'to ¥{max(x for p, e in _ekb_progs for _, x in p["price"]):,}. ' if _ekb_progs else '')
     _ekb_mkprice = ("Shochiku's English page says ¥500 to ¥3,500 per act on the 4th floor, varying by month and by act; "
-                    'in November it was actually ¥1,600 to ¥3,000 per act')
+                    'in December it is actually ¥1,500 to ¥4,000 per act')
 
     _ekb_faq = [
         ('Can foreign visitors buy Kabuki-za tickets themselves?',

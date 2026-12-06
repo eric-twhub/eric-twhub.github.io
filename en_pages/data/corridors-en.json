@@ -1,6 +1,6 @@
 {
   "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/、/en/tokyo/tokyo-to-karuizawa/、/en/tokyo/tokyo-to-kamakura/、/en/sapporo/sapporo-to-asahikawa/、/en/fukuoka/fukuoka-to-dazaifu/、/en/fukuoka/fukuoka-to-yufuin/、/en/nagoya/nagoya-to-takayama/、/en/sapporo/sapporo-to-otaru/、/en/hiroshima/hiroshima-to-miyajima/、/en/osaka/osaka-to-kobe/、/en/kyoto/kyoto-to-arashiyama/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name、destinations 以中文 name（area 是括號裡的地區）；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "c8c7f680",
+  "_of": "d8859adf",
   "stations": {
     "新宿": "Shinjuku",
     "河口湖": "Kawaguchiko",
@@ -338,7 +338,7 @@
     "季節加開的富士回遊 93、94 號（平日）運行，1/4～1/8 平日停駛": "seasonal Fuji Excursion 93 and 94 run on weekdays (not on the weekdays from Jan 4 to Jan 8)",
     "季節加開的富士回遊 81、78 號（假日）運行": "seasonal Fuji Excursion 81 and 78 run on weekends and holidays",
     "東武巴士世界遺產巡迴巴士部分路線變更（週六、週日、國定假日、部分週一與年末年始），到 2027/3/31": "some World Heritage Sightseeing Bus routes change on Saturdays, Sundays, national holidays, some Mondays and over the New Year period, until Mar 31, 2027",
-    "東武特急的特急券在繁忙期加 200 円：12/5、6、12、13、19、20、26～31，2027 年 1/1～4；2027 年 1/5～7 等閑散期減 200 円": "Tobu limited express tickets cost ¥200 more on busy days (Dec 5, 6, 12, 13, 19, 20 and 26 to 31, and Jan 1 to 4, 2027) and ¥200 less on quiet days such as Jan 5 to 7, 2027",
+    "東武日光線特急（スペーシアX、けごん、きぬ、リバティ）年末年始的特急券：12/5、6、12、13、19、20、26～31 與 2027 年 1/1～4 是繁忙期，加 200 円；1/5～7 是閑散期，減 200 円。JR 直通特急、個室等特別座席費用不適用": "year-end and New Year limited express tickets on the Tobu Nikko Line (SPACIA X, Kegon, Kinu, Revaty): Dec 5, 6, 12, 13, 19, 20 and 26 to 31, and Jan 1 to 4, 2027 are busy days, ¥200 more; Jan 5 to 7 are quiet days, ¥200 less. This doesn't apply to the JR through limited express, or to private rooms and other special seat charges",
     "JR 北海道 12/30～1/3 改用假日時刻": "JR Hokkaido runs its weekend and holiday timetable from Dec 30 to Jan 3",
     "旭山動物園線冬季時刻（平日 18 班、週末與國定假日 20 班）": "the Asahiyama Zoo bus runs its winter timetable (18 buses on weekdays, 20 on weekends and national holidays)",
     "ゆふいんの森 3、4 號停駛，同一時段改由特急ゆふ 73、74 號行駛（ゆふいんの森 1、2、5、6 號照常）": "Yufuin no Mori 3 and 4 don't run, and Limited Express Yufu 73 and 74 run in the same slots instead (Yufuin no Mori 1, 2, 5 and 6 run as usual)",
