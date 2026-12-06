@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 13:58",
+ "generated": "2026-12-06 15:42",
  "origins": [
   "TPE",
   "RMQ",
@@ -596,17 +596,7 @@
     "air": "IT"
    }
   },
-  "niigata": {
-   "2027-01": {
-    "price": 15316,
-    "o": "KHH",
-    "d": "KIJ",
-    "dep": "2027-01-12",
-    "ret": "2027-01-18",
-    "tr": 2,
-    "air": "IT"
-   }
-  },
+  "niigata": {},
   "shizuoka": {},
   "hiroshima": {
    "2027-02": {

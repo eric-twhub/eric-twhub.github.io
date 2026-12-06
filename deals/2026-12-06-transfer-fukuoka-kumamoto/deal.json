@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-06-transfer-fukuoka-kumamoto",
- "generated": "2026-12-06 22:01",
+ "generated": "2026-12-06 23:45",
  "kind": "transfer",
  "city": "kumamoto",
  "via": "fukuoka",
@@ -12,7 +12,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5774,
+  "price": 6229,
   "dep": "2026-12-30",
   "ret": "2027-01-08",
   "dept": "14:25",
@@ -40,6 +40,6 @@
  "route": "博多 → 熊本",
  "mode": "九州新幹線",
  "tm": "約 40 分",
- "total": 7990,
- "save": 2385
+ "total": 8445,
+ "save": 1930
 }
