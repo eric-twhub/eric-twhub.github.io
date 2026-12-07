@@ -1643,6 +1643,8 @@ color:var(--fg);text-decoration:none;padding:11px 13px;border-radius:9px;font-si
 .hfl{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:6px}
 .hfl a{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:.88rem;padding:6px 13px;border-radius:999px;white-space:nowrap}
 .hfl a::after{content:' →'}
+.hfl i{font-style:normal;font-size:.78rem;color:var(--dim);align-self:center;min-width:2.2em}
+.hfl.hfh a{background:#fff;color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc)}
 table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{color:var(--dim);font-weight:600;font-size:.79rem}
@@ -11728,14 +11730,14 @@ if os.path.exists('kaiyukan.json'):
       + f'<a class="cta" href="{_kyk_of_h}" target="_blank" rel="nofollow noopener">'
         '<span class="ci">🎫</span><span class="ct"><b>海遊館官網電子票（Webket）</b>'
         '<s>任何時段都能買，能改時段、當天前免費取消；日文介面，本站沒有分潤</s></span><span class="ca">→</span></a>'
-      + f'<a class="cta" href="{_kyk_kl_h}" target="_blank" rel="{_rel(_kyk_kl_h)}">'
-        '<span class="ci">🦈</span><span class="ct"><b>Klook 的海遊館門票</b>'
-        '<s>用台幣付款；商品頁寫只適用工作日 15:00 後</s></span><span class="ca">→</span></a>'
       + f'<a class="cta" href="{_kyk_kk_h}" target="_blank" rel="{_rel(_kyk_kk_h)}">'
         '<span class="ci">🦈</span><span class="ct"><b>KKday 的海遊館門票</b>'
         '<s>用台幣付款，QR code 入場；商品頁寫下午 3 點前不能入場</s></span><span class="ca">→</span></a>'
-      + '<p class="disc">Klook 與 KKday 連結會前往合作訂票平台，本站可能獲得分潤，不影響你的價格；'
-        '官網電子票本站沒有分潤。平台的售價與方案以平台頁面為準。</p>'
+      + f'<a class="cta" href="{_kyk_kl_h}" target="_blank" rel="{_rel(_kyk_kl_h)}">'
+        '<span class="ci">🦈</span><span class="ct"><b>Klook 的海遊館門票</b>'
+        '<s>用台幣付款；商品頁寫只適用工作日 15:00 後</s></span><span class="ca">→</span></a>'
+      + '<p class="disc">廣告／聯盟連結：KKday 連結經由合作平台，本站可能獲得分潤，不影響你的價格；'
+        'Klook 這項門票與官網電子票本站沒有分潤。平台的售價與方案以平台頁面為準。</p>'
       + '<h2>入館前要知道的事</h2>'
       + '<ul class="lede">'
         + _kyk_li('時段', KYK['slot'] + '；' + _kyk_w['early'])
@@ -19740,6 +19742,7 @@ if HOL:
     # （2026-11-21 第一筆 Trip.com 訂單就是從這種按鈕進去的）。
     # 日期：請 1 天能拉長就用拉長後的區間，否則用原本的連休。
     _HOL_DEST = [('tyo', '東京'), ('osa', '大阪'), ('fuk', '福岡'), ('oka', '沖繩')]
+    _HOL_HTL = {'tyo': '東京', 'osa': '大阪', 'fuk': '福岡', 'oka': '那霸'}
 
     def _hol_fly(lp, limit=None):
         _up = [p for p in lp if p['to'] >= TODAY and p['base'] >= 3][:limit]
@@ -19752,25 +19755,30 @@ if HOL:
             a, b = (o['from'], o['to']) if ext else (p['from'], p['to'])
             if a < TODAY:
                 continue
-            ls = ''
+            ls, lh = '<i>機票</i>', '<i>住宿</i>'
             for code, nm in _HOL_DEST:
                 h = plink('flight', o='tpe', d=code, dep=a, ret=b, tt='rt',
                           sub='twhol_' + code)
                 hrefs.append(h)
                 ls += (f'<a href="{html.escape(h)}" target="_blank" '
                        f'rel="{_rel(h)}">{nm}</a>')
+                # 同一段日期的住宿（2026-12-07）：訂房佣金 5%，機票只有 0.5%
+                hh = plink('hotel', _HOL_HTL[code], sub='twholhtl_' + code, ci=a, co=b)
+                hrefs.append(hh)
+                lh += (f'<a href="{html.escape(hh)}" target="_blank" '
+                       f'rel="{_rel(hh)}">{nm}</a>')
             items += (f'<li><div class="xh"><span class="xn">{html.escape(p["name"])}</span>'
                       f'<span class="xw">{_dm(a, b)}，'
                       + (f'請 {"、".join(_dm(x) for x in o["lv"])}，共休 {o["tot"]} 天'
                          if ext else f'不用請假，連休 {p["base"]} 天')
-                      + f'</span></div><div class="hfl">{ls}</div></li>')
+                      + f'</span></div><div class="hfl">{ls}</div><div class="hfl hfh">{lh}</div></li>')
         if not items:
             return ''
-        return ('<h2>這幾天飛日本的機票</h2>'
-                '<p class="lede">每段連假直接帶好出發與回程日期，從台北出發。'
+        return ('<h2>這幾天飛日本的機票與住宿</h2>'
+                '<p class="lede">每段連假直接帶好出發與回程日期，從台北出發；住宿帶同一段日期入住、退房。'
                 '能請 1 天拉長的，用拉長後的日期。</p>'
                 '<ul class="xl">' + items + '</ul>'
-                '<p class="disc">連結會開 Trip.com 的來回機票查詢，價格以 Trip.com 當下顯示為準。'
+                '<p class="disc">連結會開 Trip.com 的來回機票查詢與住宿列表，價格與空房以 Trip.com 當下顯示為準。'
                 '航空公司還沒開賣的日期會查不到班次。</p>'
                 + _links_disc(hrefs))
 
@@ -43753,6 +43761,38 @@ if os.path.exists('snowfes.json'):
     _snf_fl = html.escape(plink('flight', o='tpe', d='cts', dep=SNF['start'], ret=SNF['end'],
                                 tt='rt', sub='snowfes'))
 
+    # 大通站周邊住宿（Trip.com 訂房 5%）。只放 Trip.com，Agoda 已在 cta 之外的頁面處理。
+    _snf_htl = ''
+    if SNF.get('hotels'):
+        _snf_htl_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                        if k in ('Allianceid', 'SID', 'trip_sub3')}
+
+        def _snf_htl_u(hid):
+            q = {'hotelId': hid, 'cityId': 641, 'adult': 2, 'crn': 1, 'curr': 'TWD', 'locale': 'zh-TW'}
+            q.update(_snf_htl_aff)
+            q['trip_sub1'] = f'snowfes_hotel_{hid}'
+            return 'https://tw.trip.com/hotels/detail/?' + urllib.parse.urlencode(q)
+        _snf_htl_ck = SNF['hotels_checked']
+        _snf_htl = (
+            '<aside class="adbox mid"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
+            '<div class="adbd"><div class="adt">大通會場旁邊的住宿：大通站 500 公尺內</div>'
+            f'<div class="ads">大通會場晚上點燈到 22:00，住走路幾分鐘的地方，冷了可以先回房間再出來。Trip.com 上離大通站 500 公尺內、'
+            f'評分 8.8 以上、評論超過 100 則的 {len(SNF["hotels"])} 家全部列出，距離是到大通站的直線距離，'
+            f'評分是 {_snf_md(_snf_htl_ck)}的值。雪祭那週有沒有空房、多少錢，要點進去帶日期看。</div>'
+            '<div class="adpl">'
+            + ''.join(
+                f'<a class="adp" href="{html.escape(_snf_htl_u(h[2]))}" target="_blank" rel="nofollow noopener sponsored">'
+                f'<b>{html.escape(h[0])}</b><s>{html.escape(h[1] + "・" if h[1] else "")}距大通站 {html.escape(h[3])}</s>'
+                f'<u><i>★ {h[4]}</i><span>{h[5]:,} 則評論</span></u></a>' for h in SNF['hotels'])
+            + '</div>'
+            f'<a class="adgo" href="{html.escape(SNF["hotel_list"] + "&" + urllib.parse.urlencode(_snf_htl_aff) + "&trip_sub1=snowfes_hotel")}" '
+            'target="_blank" rel="nofollow noopener sponsored">'
+            '<span class="agi">🏨</span><span class="agt">到 Trip.com 看大通站周邊全部的住宿'
+            '<s>依距離排序，價格與空房以該平台為準</s></span><span class="aga">→</span></a>'
+            + trip_code_line('hotel_new')
+            + '</div>'
+            f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {_snf_htl_ck}。</p></aside>')
+
     _snf_desc = (f'札幌雪祭 {SNF["year"]} 年 {_snf_span}，大通、薄野、Tsudome 三個會場免費。'
                  '整理各會場開放與點燈時間、怎麼去、和台灣春節連假重疊的日子，以及雪祭那週與之後出發的機票價差。')
     write('sapporo/snow-festival/index.html',
@@ -43807,11 +43847,12 @@ if os.path.exists('snowfes.json'):
         '<span class="ca">→</span></a>'
       + f'<p class="lede">想看最近幾週便宜的札幌票，到 <a href="{U("/sapporo/")}">札幌機票</a>那一頁。</p>'
       + '<h2>住宿</h2>'
-      + f'<p class="lede">雪祭期間的札幌房價本站沒有查。會期 {len(_snf_days)} 天、又碰上春節連假，機票和住宿最好一起看，'
-        '確定了再一起訂。</p>'
+      + f'<p class="lede">會期 {len(_snf_days)} 天、又碰上春節連假，機票和住宿最好一起看，確定了再一起訂。'
+        '主會場在大通公園，薄野會場在它南邊的南 4～6 條，住大通到薄野之間，兩個會場都近。</p>'
       + cta('hotel', '札幌', '札幌', '查雪祭期間的札幌住宿',
             f'帶入 {_snf_md(_snf_a)}入住、{_snf_md(_snf_b)}退房', track='snowfes',
             ci=SNF['start'], co=SNF['end'])
+      + _snf_htl
       + '<h2>去之前要知道</h2>'
       + f'<div class="tldr"><ul>{_snf_tips}</ul></div>'
       + f'<p class="disc">出處：{_snf_src(SNF["src_faq"], "官網常見問題")}、{_snf_src(SNF["src_walk"], "官網的雪道走法說明")}、'

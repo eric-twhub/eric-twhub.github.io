@@ -1,7 +1,7 @@
 {
  "_說明": "/osaka/kaiyukan/ 海遊館門票頁的資料。每日票價與營業時間是官網日曆 API 的快照：api.kaiyukan.com/api/v1/prod/calender/prices?ticket_type=kaiyukan_single&year=YYYY&month=MM 與 /prod/calender/business_hours?facility_type=kaiyukan&year=YYYY&month=MM（官網 /info/ticket/kaiyukan/、/info/hours/ 的日曆就是讀這兩支，is_display=false 代表那個月還沒公布）。購票規則引 /info/ticket/、/info/faq/（FAQ 內文在 /info/faq/json/list.json，網頁上的中文是機器翻譯，引日文原文）；eチケット 規定另看 Webket 購票頁 webket.jp/pc/ticket/index?fc=00290&ac=0000；行李規定引 /assets/pdf/rule/list_of_rule_changes.pdf（可否是圖示，要轉成圖看）；交通引 /info/access/。",
  "_注意": "/program/night/ 的「冬限定イベント」寫的是 2022 年的サンタダイバー，舊資料不要引。Klook 598 的 FAQ 寫可以蓋手章再入館，與官網 FAQ「再入館はできません」相反，以官網為準。Klook、KKday 商品頁的取消規定都前後不一（Klook 方案寫兌換前免費取消、FAQ 寫不能取消；KKday 寫免費取消、注意事項寫下訂後不得退訂），頁面照實並列。",
- "_通路判斷": "官網 FAQ「オフィシャルチケット販売サイト以外のチケットでは入館できません」，但沒有列出哪些網站算官方。Klook 598 寫憑證直接入場、只適用工作日 15:00 後；KKday 4849 寫 QR code 直接入場、下午 3 點前不能入場。兩家都放但排在官網後面，並寫明 15 點限制與官網原文；Klook 一般景點 5%，KKday 4849 不在 1% 清單（3.5%）。",
+ "_通路判斷": "官網 FAQ「オフィシャルチケット販売サイト以外のチケットでは入館できません」，但沒有列出哪些網站算官方。Klook 598 寫憑證直接入場、只適用工作日 15:00 後；KKday 4849 寫 QR code 直接入場、下午 3 點前不能入場。兩家都放但排在官網後面，並寫明 15 點限制與官網原文；KKday 4849 不在 1% 清單（3.5%）；Klook 598 在 Klook 官方「Excluded Activities」名單（2026-05-01 起，0%，2026-12-07 查 Travelpayouts 方案頁連的 EA/SA 試算表），所以 KKday 排在 Klook 前面。",
  "_沒查到": "2027 年 2 月以後的票價與營業時間（官網日曆還沒公布）；餵食時間（/program/feedingtime/ 是 JS 載入，沒找到資料來源）；Klook 週末能不能用（商品頁只寫「僅適用於工作日15:00後」）；Webket 收不收台灣信用卡（只看到「クレジットカード、QRコード決済」）。",
  "_回查": "每月初抓下兩個月的日曆 API 補 days 與 published_until；Klook、KKday 的 15 點限制與取消規定；行李規定 PDF。",
  "checked": "2026-11-11",

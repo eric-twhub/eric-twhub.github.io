@@ -55,9 +55,38 @@
    "2027-02-16": 12414, "2027-02-17": 12740, "2027-02-18": 13507, "2027-02-19": 11728, "2027-02-20": 14263, "2027-02-21": 15077
   }
  },
+ "hotels_checked": "2026-12-07",
+ "hotels_rule": "Trip.com 大通地鐵站（optionId 9735）依距離排序，500 公尺內、評分 8.8 以上、評論 100 則以上；入住 2027-01-13 與 2027-03-10 兩次查詢的聯集（客滿的會從列表消失，所以不用雪祭當週的日期）。只收 Trip.com 標公尺的距離。格式 [中文名, 英文名, hotelId, 距離, 評分, 評論數]。",
+ "hotel_list": "https://tw.trip.com/hotels/list?cityId=641&countryId=78&searchType=MT&optionId=9735&searchWord=大通地鐵站&destName=大通地鐵站&searchValue=11|9735*11*43.0603472|141.3537229|大通地鐵站|9735|0|1*1&listFilters=17~5*17*5&crn=1&adult=2&curr=TWD&locale=zh-TW",
+ "hotels": [
+  ["札幌大通公園皇家花園康瓦斯飯店", "The Royal Park Canvas Sapporo Odori Park", 75464509, "190m", 9.3, 568],
+  ["花園小屋", "Gardens Cabin", 39481562, "240m", 9.2, 299],
+  ["札幌東急Stay飯店", "Tokyu Stay Sapporo", 12829051, "270m", 9.3, 737],
+  ["札幌三位神大飯店", "Hotel Resol Trinity Sapporo", 703372, "300m", 9.3, 490],
+  ["WBF札幌中央", "WBF Sapporo Chuo", 2199462, "300m", 9.1, 339],
+  ["札幌定製飯店", "Bespoke Hotel Sapporo", 72005271, "320m", 9.2, 1007],
+  ["KOKO飯店 札幌站前", "KOKO HOTEL Sapporo Ekimae", 4397070, "330m", 8.8, 1346],
+  ["東急STAY札幌大通", "Tokyu Stay Sapporo Odori", 21133708, "340m", 9.4, 1023],
+  ["札幌大通里士滿飯店", "Richmond Hotel Sapporo Odori", 846368, "350m", 9.4, 1208],
+  ["北海道札幌格蘭大飯店", "Sapporo Grand Hotel", 993375, "350m", 9.4, 1039],
+  ["北海道札幌大通柔婕閣飯店", "", 5253272, "370m", 9.2, 861],
+  ["札幌大通維亞臻選飯店", "Via Inn Prime Sapporo-Odori", 105135623, "370m", 9.1, 784],
+  ["札幌大通 內絲特飯店奧特", "", 703483, "380m", 9.0, 666],
+  ["the b 札幌", "the b sapporo", 44402748, "380m", 9.2, 1551],
+  ["札幌諾特飯店", "The Knot Sapporo", 53260732, "380m", 9.3, 596],
+  ["札幌十字飯店", "Cross Hotel Sapporo", 703370, "410m", 9.1, 804],
+  ["札幌41皮西斯飯店", "41 Pieces Sapporo", 81140999, "420m", 9.3, 123],
+  ["札幌法華俱樂部飯店", "Hotel Hokke Club Sapporo", 703397, "430m", 8.9, 999],
+  ["札幌北2條JR飯店", "Jr Inn Sapporo Kita 2 Jo", 56612337, "430m", 9.1, 549],
+  ["東橫INN-北海道札幌薄野交叉點", "Toyoko Inn Hokkaido Sapporo Susukino Junction", 705214, "470m", 9.2, 514],
+  ["札幌蒙特利埃德爾霍夫飯店", "Hotel Monterey Edelhof Sapporo", 1454486, "480m", 9.2, 1694],
+  ["札幌大通威斯特飯店", "Hotel Vista Sapporo Odori", 1005535, "500m", 9.0, 316],
+  ["KOKO飯店 - 札幌大通", "Koko Hotel Sapporo Odori", 57324539, "500m", 9.1, 1076],
+  ["札幌阿貝斯特飯店", "HOTEL ABEST SAPPORO", 78384590, "500m", 8.8, 312]
+ ],
  "unverified": [
   "2027 年的大雪像主題、會場地圖、活動時間：官網寫 12 月中旬才更新。",
-  "雪祭期間札幌的住宿價格：本站沒有查。",
+  "雪祭期間札幌的住宿價格與空房：這頁沒有查，上面的住宿只列距離與評分。",
   "機場與大通附近的行李寄放處：官方寫會開設，但 2027 年的地點與時間還沒公布。"
  ]
 }
