@@ -21,13 +21,13 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,127 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,527 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,374 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$5,074 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,590"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,290"
   },
   {
    "slug": "oita",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,928，飛福岡轉乘只要 NT$7,860"
+   "title": "長崎機票｜飛長崎要 NT$11,928，飛福岡轉乘只要 NT$7,560"
   },
   {
    "slug": "ishigaki",
@@ -189,7 +189,7 @@
    "slug": "morioka",
    "url": "/morioka/",
    "h1": "台灣飛盛岡・花卷機票，票價每天更新",
-   "title": "盛岡・花卷機票｜台灣飛盛岡・花卷最低 NT$14,374 來回含稅（2026年更新）"
+   "title": "盛岡・花卷機票｜台灣飛盛岡・花卷最低 NT$13,810 來回含稅（2026年更新）"
   },
   {
    "slug": "fukushima",
@@ -698,8 +698,8 @@
   {
    "slug": "deals-2026-12-07-taipei-okinawa",
    "url": "/deals/2026-12-07-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/05 出發"
+   "h1": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發",
+   "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發"
   },
   {
    "slug": "deals-2026-12-07-kaohsiung-okinawa",
@@ -720,16 +720,16 @@
    "title": "台中飛沖繩 NT$3,882 來回含稅｜台灣虎航 01/04 出發"
   },
   {
+   "slug": "deals-2026-12-07-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-07-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$5,074 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$5,074 來回含稅｜台灣虎航 12/30 出發"
+  },
+  {
    "slug": "deals-2026-12-07-taipei-miyazaki",
    "url": "/deals/2026-12-07-taipei-miyazaki/",
    "h1": "台北飛宮崎 NT$5,182 來回含稅｜台灣虎航 12/14 出發",
    "title": "台北飛宮崎 NT$5,182 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
-   "slug": "deals-2026-12-07-kaohsiung-fukuoka",
-   "url": "/deals/2026-12-07-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,374 來回含稅｜台灣虎航 12/30 出發",
-   "title": "高雄飛福岡 NT$5,374 來回含稅｜台灣虎航 12/30 出發"
   },
   {
    "slug": "deals-2026-12-07-taipei-fukuoka",
@@ -752,14 +752,14 @@
   {
    "slug": "deals-2026-12-07-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-07-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,785",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,785"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,085",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,085"
   },
   {
    "slug": "deals-2026-12-07-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-07-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,068",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,068"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,368",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,368"
   },
   {
    "slug": "apple-japan-price",
