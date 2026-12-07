@@ -147,7 +147,7 @@
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,182 來回含稅（2026年更新）"
+   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,530 來回含稅（2026年更新）"
   },
   {
    "slug": "kagoshima",
@@ -720,22 +720,22 @@
    "title": "台北飛石垣島 NT$3,638 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-07-taipei-miyazaki",
-   "url": "/deals/2026-12-07-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,182 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,182 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
    "slug": "deals-2026-12-07-kaohsiung-fukuoka",
    "url": "/deals/2026-12-07-kaohsiung-fukuoka/",
    "h1": "高雄飛福岡 NT$5,530 來回含稅｜台灣虎航 12/30 出發",
    "title": "高雄飛福岡 NT$5,530 來回含稅｜台灣虎航 12/30 出發"
   },
   {
+   "slug": "deals-2026-12-07-taipei-miyazaki",
+   "url": "/deals/2026-12-07-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,530 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,530 來回含稅｜台灣虎航 12/14 出發"
+  },
+  {
    "slug": "deals-2026-12-07-taipei-fukuoka",
    "url": "/deals/2026-12-07-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,663 來回含稅｜台灣虎航 01/03 出發",
-   "title": "台北飛福岡 NT$5,663 來回含稅｜台灣虎航 01/03 出發"
+   "h1": "台北飛福岡 NT$6,119 來回含稅｜台灣虎航 01/02 出發",
+   "title": "台北飛福岡 NT$6,119 來回含稅｜台灣虎航 01/02 出發"
   },
   {
    "slug": "deals-2026-12-07-kaohsiung-tokyo",
