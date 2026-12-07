@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-07-kaohsiung-fukuoka",
- "generated": "2026-12-07 20:51",
+ "generated": "2026-12-07 22:50",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "fukuoka",
@@ -74,7 +74,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 8530,
+   "price": 8030,
    "dep": "2027-01-05",
    "ret": "2027-01-08",
    "dept": "15:25",

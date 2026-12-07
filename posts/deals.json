@@ -124,12 +124,12 @@
  },
  {
   "slug": "2026-12-07-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,182 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,530 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5182,
+  "price": 5530,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -138,7 +138,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12032,
+  "med": 12206,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -162,19 +162,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$7,657（6 天有紀錄），這張低 26%"
+   "1 月出發的票，每天最便宜的平均要 NT$7,740（6 天有紀錄），這張低 27%"
   ],
   "med": 18819,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-03&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 6119,
+   "lo": 6504,
    "hi": 11022,
    "days": 9
   },
   "mbase": {
-   "avg": 7657,
+   "avg": 7740,
    "days": 6,
    "month": 1
   },
@@ -260,7 +260,7 @@
    "比直飛省 NT$1,994"
   ],
   "med": 14683,
-  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=MM17984406001798455300000185TPENRT17988411001798853100000260NRTTPE_6adb42765d2106b1342f5e08854ce966_19978&search_date=07122026&expected_price_uuid=01a24e8f-c62f-8040-a1b7-133b5927cb8b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NN3acDRnLNgy0QRReIa3xg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7930&marker=775639",
+  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=MM17984406001798455300000185TPENRT17988411001798853100000260NRTTPE_6adb42765d2106b1342f5e08854ce966_19978&search_date=07122026&expected_price_uuid=01a24e8f-c62f-8040-a1b7-133b5927cb8b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NN3acDRnLNgy0QRReIa3xg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7931&marker=775639",
   "hotelcity": "仙台",
   "cslug": "sendai"
  },
@@ -291,7 +291,7 @@
  },
  {
   "slug": "2026-12-07-transfer-fukuoka-nagasaki",
-  "title": "飛福岡轉乘去長崎，比直飛省 NT$3,779",
+  "title": "飛福岡轉乘去長崎，比直飛省 NT$3,386",
   "o": "台灣",
   "c": "長崎",
   "via": "福岡",
@@ -307,9 +307,9 @@
   "stops": "特急接力海鷗＋西九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$3,779"
+   "比直飛省 NT$3,386"
   ],
-  "med": 11928,
+  "med": 11535,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-03&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "長崎",
   "cslug": "nagasaki"

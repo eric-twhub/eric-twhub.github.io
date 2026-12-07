@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-07-transfer-tokyo-sendai",
- "generated": "2026-12-07 20:51",
+ "generated": "2026-12-07 22:50",
  "kind": "transfer",
  "city": "sendai",
  "via": "tokyo",
@@ -22,7 +22,7 @@
   "dur": 445,
   "dur_to": 185,
   "gate": "Kiwi.com",
-  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=MM17984406001798455300000185TPENRT17988411001798853100000260NRTTPE_6adb42765d2106b1342f5e08854ce966_19978&search_date=07122026&expected_price_uuid=01a24e8f-c62f-8040-a1b7-133b5927cb8b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NN3acDRnLNgy0QRReIa3xg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7930&marker=775639"
+  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=MM17984406001798455300000185TPENRT17988411001798853100000260NRTTPE_6adb42765d2106b1342f5e08854ce966_19978&search_date=07122026&expected_price_uuid=01a24e8f-c62f-8040-a1b7-133b5927cb8b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NN3acDRnLNgy0QRReIa3xg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7931&marker=775639"
  },
  "fare_rt": true,
  "jpy_text": "約 ¥11,400",
