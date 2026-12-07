@@ -33811,7 +33811,16 @@ if os.path.exists('tokyo-xmas.json'):
     # 總表
     def _txm_fee_short(n):
         return '官方沒寫' if '沒寫' in n.get('fee', '') else '免費'
-    _txm_rows = ([(v['short'], v, '1,000 円起') for v in _TCM['venues']]
+    # 主辦臨時的免費時段（promo 有起訖日，過了就不出現）
+    def _txm_promo_on(v):
+        pr = v.get('promo')
+        return bool(pr) and pr['from'] <= _txm_iso <= pr['to']
+    _txm_promo = ''.join(
+        f'<div class="tbuf">⚠ <b>{html.escape(v["short"])}限時免費</b>：{html.escape(v["promo"]["text"])}'
+        f' <a href="{html.escape(v["promo"]["src"])}" target="_blank" rel="nofollow noopener">主辦公告</a></div>'
+        for v in _TCM['venues'] if _txm_promo_on(v))
+    _txm_rows = ([(v['short'], v, '1,000 円起' + (f'（{_txm_d(v["promo"]["from"])}～{_txm_d(v["promo"]["to"])} 17:30 前入場免費）' if _txm_promo_on(v) else ''))
+                  for v in _TCM['venues']]
                  + [(n['short'], n, _txm_fee_short(n)) for n in TXM['free']]
                  + [('目黑', _MG, '1,500 円'), ('橫濱紅磚倉庫', _YK, '500 円起'),
                     ('吉伊卡哇（千葉）', _CK, '2,500 円起' + ('（已售完）' if '售完' in _CK['status'] else ''))])
@@ -33940,7 +33949,7 @@ if os.path.exists('tokyo-xmas.json'):
         f'新豐洲 {_txm_d(_sv["from"])} 先開，芝公園 {_txm_d(_sh["from"])} 才開，同一個主辦、票價一樣，可以再入場。</p>'
         '<p class="ap">要特別注意的是芝公園會場：要搭都營三田線到<mark>御成門站</mark>，官網特別提醒最近的車站不是芝公園站。'
         '它和東京鐵塔正門前那個免費市集也是不同的活動，別走錯。</p></div></section>'
-      + _txm_fee + _txm_venues
+      + _txm_promo + _txm_fee + _txm_venues
       + '<h3>買票流程</h3>'
       + '<ol class="flow">'
         '<li>在 KKday 選會場、日期和 30 分鐘一格的入場時段。也可以到全家便利商店的多功能事務機買。</li>'
