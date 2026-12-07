@@ -91,6 +91,21 @@
    ],
    "src": "https://tw.trip.com/sale/w/34686/double-sale.html",
    "src_name": "Trip.com 雙12旅展活動頁（條款 TW-56575）"
+  },
+  {
+   "who": "Trip.com × Visa",
+   "name": "雙12旅展 Visa 卡友現折",
+   "start": "2026-12-09 00:00",
+   "end": "2026-12-12 23:59",
+   "price": "Visa 全卡：機票、飯店滿額現折 300 元；Visa 無限卡：滿額現折 888 元",
+   "what": "12/9 00:00 開放輸入優惠代碼，碼用到 12/12 23:59；全卡優惠限台灣發卡機構發行的 Visa 信用卡或金融卡，無限卡優惠限台灣發行的 Visa 無限卡",
+   "notes": [
+    "優惠代碼和滿額門檻活動頁還沒寫，12/9 開放時才公布",
+    "先結帳先贏，用完為止",
+    "12/9 當天訂台灣出發的商務艙或頭等艙，另送機場接送 6 折（最高折 800 元，共 50 個名額，接送訂單要用台灣發行的 Visa 商務卡付款）"
+   ],
+   "src": "https://tw.trip.com/sale/w/21051/visapromotion.html",
+   "src_name": "Trip.com × Visa 雙12活動頁"
   }
  ],
  "patterns": [

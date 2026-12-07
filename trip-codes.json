@@ -1,0 +1,33 @@
+{
+ "_說明": "Trip.com 台灣站「從本站聯盟連結進去也能用」的優惠碼與新戶券。銀行卡友碼（國泰世華、台新、玉山、中信、富邦、滙豐、兆豐、彰銀、遠東）與 Visa APAC 碼的條款寫要從銀行／Visa 的指定連結進 Trip.com，2026-12-07 使用者決定不收。checked 超過 30 天整筆不顯示；有 end 的過了 end 自動不顯示。",
+ "_怎麼回查": "官方整理頁用內建瀏覽器讀得到（tw.trip.com/hot/articles/…）；tw.trip.com/blog/tw-promo-code/ 會跳機器人驗證，不要繞過。新戶機票碼的說明在碼旁邊的 i 圖示裡。",
+ "checked": "2026-12-07",
+ "codes": {
+  "flight_new": {
+   "code": "TRIPFLIGHT26TW",
+   "who": "Trip.com 新用戶第一次訂機票",
+   "deal": "機票稅前滿 NT$4,500 折 NT$100，滿 NT$10,000 折 NT$450",
+   "notes": ["先搶先贏、領完為止，結帳頁會顯示還能不能用", "官方沒有寫到期日"],
+   "src": "https://tw.trip.com/hot/articles/Trip.com%E6%A9%9F%E7%A5%A8%E5%84%AA%E6%83%A0.html",
+   "src_name": "Trip.com 機票優惠碼官方整理"
+  },
+  "car_first": {
+   "code": "TRIPCAR8",
+   "who": "第一次在 Trip.com 租車",
+   "deal": "最高 8% 折扣",
+   "end": "2026-12-31",
+   "notes": ["官方寫適用範圍「全球」"],
+   "src": "https://tw.trip.com/hot/articles/Trip.com+%E5%84%AA%E6%83%A0.html",
+   "src_name": "Trip.com 優惠代碼官方整理"
+  },
+  "hotel_new": {
+   "code": null,
+   "who": "Trip.com 新用戶在網頁版訂房",
+   "deal": "第一筆最高 10%，第二筆最高 5%",
+   "how": "沒有碼，要先在 Trip.com 官方優惠頁按「領取」，券存進帳戶後結帳時套用",
+   "notes": ["官方寫「即日起至售完為止」"],
+   "src": "https://tw.trip.com/hot/articles/trip.com%E9%A3%AF%E5%BA%97%E5%84%AA%E6%83%A0%E4%BB%A3%E7%A2%BC.html",
+   "src_name": "Trip.com 飯店優惠碼官方整理"
+  }
+ }
+}

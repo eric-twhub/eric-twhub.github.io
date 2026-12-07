@@ -3284,6 +3284,39 @@ def fare_card(x,hot=False):
 <div class="mt"><span class="tg {x['cls']}">{tag}</span><span>{html.escape(x['airname'])}</span><span>{stops}</span>{'<span class="tg gt">☀️ 早去晚回</span>' if gt else ''}</div>
 <div class="dt">{dates} {jp_badge(x["dep"], x.get("ret"))}</div>{gate_html}{btn}</article>'''
 
+# Trip.com 不限入口的優惠碼與新戶券（trip-codes.json）。銀行卡友碼要從銀行的指定連結
+# 進 Trip.com 才能用，2026-12-07 決定不收。checked 超過 30 天、或過了 end 就整行不出現：
+# 寧可不顯示，也不要掛著可能已經失效的碼。
+_TRIPCODES = (json.load(open('trip-codes.json', encoding='utf-8'))
+       if os.path.exists('trip-codes.json') else None)
+
+def trip_code(key):
+    if not _TRIPCODES:
+        return None
+    c = (_TRIPCODES.get('codes') or {}).get(key)
+    if not c:
+        return None
+    if (NOW.date() - datetime.date.fromisoformat(_TRIPCODES['checked'])).days > 30:
+        return None
+    if c.get('end') and TODAY > c['end']:
+        return None
+    return c
+
+def trip_code_line(key):
+    c = trip_code(key)
+    if not c:
+        return ''
+    _ck = _TRIPCODES['checked']
+    _end = f'，用到 {int(c["end"][5:7])}/{int(c["end"][8:10])}' if c.get('end') else ''
+    if c.get('code'):
+        _main = f'結帳時輸入 <b>{html.escape(c["code"])}</b>，{html.escape(c["deal"])}{_end}。'
+    else:
+        _main = f'{html.escape(c["deal"])}{_end}。{html.escape(c.get("how", ""))}。'
+    _n = ''.join(html.escape(n) + '。' for n in c.get('notes', []))
+    return (f'<p class="disc">{html.escape(c["who"])}：{_main}{_n}'
+            f'（<a href="{html.escape(c["src"])}" rel="nofollow noopener" target="_blank">'
+            f'{html.escape(c["src_name"])}</a>，查於 {int(_ck[5:7])}/{int(_ck[8:10])}）</p>')
+
 def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
     """單一情境式 CTA。
     不再把 4–5 個夥伴連結並排。Travelpayouts 官方明言「一段五個連結會失去信任」，
@@ -3298,7 +3331,8 @@ def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
             f'<span class="ci">{p["icon"]}</span>'
             f'<span class="ct"><b>{html.escape(headline)}</b><s>{html.escape(sub)}</s></span>'
             f'<span class="ca">→</span></a>'
-            + (agoda_alt(hotel_city, city_name, ci, co) if kind == 'hotel' and 'trip.com' in _h else ''))
+            + (agoda_alt(hotel_city, city_name, ci, co) if kind == 'hotel' and 'trip.com' in _h else '')
+            + (trip_code_line('car_first') if kind == 'car' and 'trip.com' in _h else ''))
 
 def partner_links(city_name, hotel_city, slug=None):
     """保留給尚未改為情境式配置的頁面（航線頁、deal 貼文），至多兩個連結。"""
@@ -22414,6 +22448,15 @@ if _FS:
     else:
         flash_html += (f'<p>{_chk_md} 查各平台與航空公司官網，還沒有已公告、尚未開搶的場次。'
                        '下面是過去一年的規律，可以照這個時間點留意。</p>')
+    _tfn = trip_code('flight_new')
+    if _tfn:
+        _tfu = html.escape(f'https://tw.trip.com/flights/?locale=zh-TW&curr=TWD{AFF_Q}&trip_sub1=deals.newcode')
+        flash_html += ('<h3>不用搶的：Trip.com 新用戶機票碼</h3>' + trip_code_line('flight_new')
+                       + f'<a class="cta" href="{_tfu}" target="_blank" rel="{_rel(_tfu)}">'
+                         '<span class="ci">✈️</span><span class="ct"><b>還沒用過 Trip.com 訂機票</b>'
+                         f'<s>到 Trip.com 搜日本機票，結帳時輸入 {html.escape(_tfn["code"])}</s></span>'
+                         '<span class="ca">→</span></a>'
+                       + '<p class="disc">廣告／聯盟連結：按鈕連到 Trip.com 機票搜尋，經由連結訂購本站可能獲得分潤，不影響你的價格。</p>')
     flash_html += '<h3>各家通常什麼時候辦</h3><ul class="xl">' + ''.join(
         '<li><div class="xh"><span class="xn">' + html.escape(p['who']) + '</span></div>'
         + '<div class="xt"><b>' + html.escape(p['what']) + '</b></div>'
@@ -31784,6 +31827,7 @@ if PC:
           '<th>說明</th></tr></thead><tbody>' + _pc_at + '</tbody></table></div>'
           f'<div class="tldr"><ul><li><b>{html.escape(_AT["reading"])}</b></li></ul></div>')
          if _AT else '')
+      + trip_code_line('hotel_new')
       + '<p class="disc">廣告／聯盟連結：下面的城市按鈕連到 Trip.com 或 Agoda，網址帶有聯盟參數，經由連結訂購本站可能獲得分潤。'
         + ('上一段的實測：Trip.com 帶參數同價，Agoda 帶參數可能少掉自動套用的折扣碼。' if _AT else '')
         + '用按鈕查到想訂的房之後，再自己直接開 App 或官網搜一次同一間房，比結帳頁的總金額，哪邊便宜就訂哪邊。</p>'
