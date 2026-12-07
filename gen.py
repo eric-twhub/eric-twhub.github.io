@@ -1989,7 +1989,13 @@ details.recd>ul{margin:0 15px 10px}
 .ill.fx .ey:nth-of-type(2n){animation-delay:-2.2s}
 .ill.fx.sp{animation:fxsw 5s ease-in-out infinite}
 .spot:nth-of-type(even) .ill.fx.sp{animation-name:fxsw2;animation-delay:-1.5s}
+.ill.fx.hero .sn{animation-name:fxsn2;animation-duration:6s}
+.ill.fx .sa{animation:fxsa 13s linear infinite;animation-delay:-.6s}
+.ill.fx .sab{animation:fxsab .8s ease-in-out infinite alternate}
 }
+@keyframes fxsn2{0%{transform:translate(0,-12px);opacity:0}15%,80%{opacity:1}100%{transform:translate(7px,28px);opacity:0}}
+@keyframes fxsa{0%{transform:translate(-230px,104px) rotate(-5deg)}58%{transform:translate(740px,18px) rotate(-5deg)}100%{transform:translate(740px,18px) rotate(-5deg)}}
+@keyframes fxsab{0%{transform:translateY(-3px)}100%{transform:translateY(4px)}}
 @keyframes fxsn{0%{transform:translate(0,-5px);opacity:0}20%,75%{opacity:1}100%{transform:translate(3px,9px);opacity:0}}
 @keyframes fxtw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.55) rotate(45deg);opacity:.55}}
 @keyframes fxbl{0%,100%{opacity:1}50%{opacity:.35}}

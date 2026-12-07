@@ -137,3 +137,53 @@ def save(files, out):
     for k, v in files.items():
         open(os.path.join(out, k + '.svg'), 'w', encoding='utf-8').write(v)
     return len(files)
+
+
+SKIN = '#ffe3cc'
+
+
+def santa_sleigh(x=250, y=22, s=1.15):
+    # 聖誕老公公坐雪橇、一頭麋鹿拉著往右飛（約 170×62，左上角在原點）。
+    # 外層 g.sa 的 transform 屬性是不動時停的位置；頁面有 .ill.fx 時 CSS 的 transform 會蓋過它，讓整組飛過天空，
+    # g.sab 負責上下輕晃。眼睛照樣用 g.ey 眨眼。
+    d = (
+        # 禮物袋（雪橇後方）
+        f'<ellipse cx="14" cy="22" rx="11" ry="12" fill="{GREEN}"/>'
+        f'<path d="M8,12 Q14,6 20,12" fill="none" stroke="{GOLD}" stroke-width="2.4"/>'
+        # 聖誕老公公身體與手（拉著韁繩）
+        f'<ellipse cx="36" cy="24" rx="14" ry="12" fill="{RED}"/>'
+        f'<path d="M44,22 L60,27" stroke="{RED}" stroke-width="6"/>'
+        f'<circle cx="61" cy="27" r="3.4" fill="{WHITE}"/>'
+        # 頭、鬍子、帽子
+        f'<circle cx="38" cy="7" r="8" fill="{SKIN}"/>'
+        f'<path d="M29,8 Q38,26 47,8 Q38,13 29,8 Z" fill="{WHITE}"/>'
+        f'<path d="M30,1 Q35,-13 52,-9 L47,1 Z" fill="{RED}"/>'
+        f'<rect x="28" y="-1" width="21" height="5" rx="2.5" fill="{WHITE}"/>'
+        f'<circle cx="53" cy="-9" r="3.4" fill="{WHITE}"/>'
+        f'<g class="ey"><circle cx="35" cy="6" r="1.3" fill="{INK}" stroke="none"/><circle cx="41" cy="6" r="1.3" fill="{INK}" stroke="none"/></g>'
+        f'<ellipse cx="33" cy="9.5" rx="2" ry="1.2" fill="{PINK}" stroke="none"/><ellipse cx="44" cy="9.5" rx="2" ry="1.2" fill="{PINK}" stroke="none"/>'
+        # 雪橇
+        f'<path d="M4,30 L64,30 Q72,30 70,40 L66,48 L12,48 Q3,48 4,38 Z" fill="{RED}"/>'
+        f'<path d="M8,36 L67,36" stroke="{GOLD}" stroke-width="2.4"/>'
+        f'<path d="M18,48 L18,56 M52,48 L52,56" fill="none"/>'
+        f'<path d="M0,56 L68,56 Q80,56 76,46" fill="none" stroke-width="2.8"/>'
+        # 韁繩
+        f'<path d="M62,27 Q96,18 140,27" fill="none" stroke-width="1.4"/>'
+        # 麋鹿
+        f'<path d="M116,40 L109,52 M122,42 L119,55 M136,42 L143,53 M141,39 L150,49" fill="none" stroke-width="2.8"/>'
+        f'<circle cx="109" cy="30" r="3.6" fill="{WHITE}"/>'
+        f'<ellipse cx="128" cy="34" rx="19" ry="10" fill="{BROWN}"/>'
+        f'<path d="M135,28 L146,15 L155,21 L145,35 Z" fill="{BROWN}" stroke="none"/>'
+        f'<path d="M137,27 L146,15 M155,21 L145,35" fill="none"/>'
+        f'<path d="M146,13 L141,2 M143,7 L137,5 M153,12 L156,1 M155,6 L161,4" fill="none" stroke="{DBROWN}" stroke-width="2.2"/>'
+        f'<ellipse cx="151" cy="18" rx="9.5" ry="7" fill="{BROWN}"/>'
+        f'<path d="M130,26 Q137,30 141,25" fill="none" stroke="{RED}" stroke-width="3"/>'
+        f'<g class="ey"><circle cx="152" cy="16" r="1.4" fill="{INK}" stroke="none"/></g>'
+        f'<circle cx="160" cy="19.5" r="3.2" fill="{RED}"/>'
+        # 後面的星星粉
+        f'<circle cx="-8" cy="44" r="2" fill="{GOLD}" stroke="none" opacity=".9"/>'
+        f'<circle cx="-22" cy="40" r="1.6" fill="{GOLD}" stroke="none" opacity=".7"/>'
+        f'<circle cx="-36" cy="46" r="1.2" fill="{GOLD}" stroke="none" opacity=".5"/>'
+    )
+    return (f'<g class="sa" transform="translate({x},{y})"><g class="sab">'
+            f'<g transform="scale({s})">{d}</g></g></g>')
