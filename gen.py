@@ -410,7 +410,7 @@ def flight_url(x):
                  dep=x['dep'], ret=x['ret'] or x['dep'],
                  tt='rt' if x['rt'] else 'ow', sub=x['d'].lower())
 
-def fare_cta(slug, headline, sub_prefix='', before=None):
+def fare_cta(slug, headline, sub_prefix='', before=None, hotel=True):
     """帶真實票價的 CTA，右欄直接放金額。
 
     沒有票價資料時回傳空字串：寧可不放，也不要放一個只寫「去查」、
@@ -432,7 +432,24 @@ def fare_cta(slug, headline, sub_prefix='', before=None):
             f'rel="nofollow noopener sponsored">'
             f'<span class="ci">✈️</span>'
             f'<span class="ct"><b>{html.escape(headline)}</b><s>{html.escape(sub)}</s></span>'
-            f'<span class="ca pr">{money(b["price"])}<small>近期最低</small></span></a><!--/nh-->')
+            f'<span class="ca pr">{money(b["price"])}<small>近期最低</small></span></a>'
+            + (_fare_hotel(slug, b) if hotel else '') + '<!--/nh-->')
+
+def _fare_hotel(slug, b):
+    """機票按鈕下面接同一趟的住宿（2026-12-07）。
+
+    Trip.com 國際機票佣金 0.5%、訂房 5%，讀者訂完機票下一步就是訂房。
+    日期跟上面那班一樣；單程票沒有回程日，就不帶日期。"""
+    hc = CITY[slug][4]
+    ci, co = (b['dep'], b['ret']) if (b['rt'] and b.get('ret') and b['ret'] > b['dep']) else ('', '')
+    u = plink('hotel', hc, sub='farehotel', ci=ci, co=co)
+    br = _host_brand(u) or 'Trip.com'
+    when = (f'{int(ci[5:7])}/{int(ci[8:10])} 入住、{int(co[5:7])}/{int(co[8:10])} 退房，跟上面這班同日期'
+            if ci else f'到 {br} 看{hc}的住宿')
+    return (f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="{_rel(u)}">'
+            f'<span class="ci">🏨</span>'
+            f'<span class="ct"><b>同一趟的{html.escape(hc)}住宿</b><s>{html.escape(when)}　→ 到 {br} 查空房</s></span>'
+            f'<span class="ca">→</span></a>')
 
 def ez_url(slug=''):
     """易遊網的該航線查詢頁。
@@ -18145,6 +18162,39 @@ if os.path.exists('splash.json'):
                 '含 1 杯酒；沒有固定公休，這頁把官網營業日曆畫成月曆。週三優惠、能不能刷卡、'
                 '不能拍照、未滿 20 歲不能進。')
 
+    # 櫻川站周邊住宿（Trip.com 訂房 5%，機票只有 0.5%）。這頁只放 Trip.com：Agoda 審核看整站內容。
+    _sp_htl = ''
+    if SP.get('hotels'):
+        _sp_htl_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                       if k in ('Allianceid', 'SID', 'trip_sub3')}
+        _sp_htl_tr = 'ad_osaka_splash_hotel'
+
+        def _sp_htl_u(hid):
+            q = {'hotelId': hid, 'cityId': 219, 'adult': 2, 'crn': 1, 'curr': 'TWD', 'locale': 'zh-TW'}
+            q.update(_sp_htl_aff)
+            q['trip_sub1'] = f'{_sp_htl_tr}_{hid}'
+            return 'https://tw.trip.com/hotels/detail/?' + urllib.parse.urlencode(q)
+        _sp_htl_ck = SP['hotels_checked']
+        _sp_htl = (
+            '<aside class="adbox mid"><div class="adhd"><i>廣告</i><span>以下為合作平台的推廣連結，點了會離開本站前往 Trip.com。</span></div>'
+            '<div class="adbd"><div class="adt">Splash 附近的住宿：櫻川站 1 公里內</div>'
+            f'<div class="ads">Splash 18:00 開店、不限時間，看完走回去最近。Trip.com 上離櫻川站 1 公里內、評分 8.8 以上、'
+            f'評論超過 100 則的 {len(SP["hotels"])} 家全部列出，距離是到櫻川站的直線距離，評分是 {_sp_md(_sp_htl_ck)} 的值。</div>'
+            '<div class="adpl">'
+            + ''.join(
+                f'<a class="adp" href="{html.escape(_sp_htl_u(h[2]))}" target="_blank" rel="nofollow noopener sponsored">'
+                f'<b>{html.escape(h[0])}</b><s>{html.escape(h[1] + "・" if h[1] else "")}距櫻川站 {html.escape(h[3])}</s>'
+                f'<u><i>★ {h[4]}</i><span>{h[5]:,} 則評論</span></u></a>' for h in SP['hotels'])
+            + '</div>'
+            f'<a class="adgo" href="{html.escape(SP["hotel_list"] + "&" + urllib.parse.urlencode(_sp_htl_aff) + "&trip_sub1=" + _sp_htl_tr)}" '
+            'target="_blank" rel="nofollow noopener sponsored">'
+            '<span class="agi">🏨</span><span class="agt">到 Trip.com 看櫻川站周邊全部的住宿'
+            '<s>依距離排序，價格與空房以該平台為準</s></span><span class="aga">→</span></a>'
+            + trip_code_line('hotel_new')
+            + '</div>'
+            f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {_sp_htl_ck}，'
+            '這一頁自己整理的店家資料在上面，廣告與那些資料沒有關係。</p></aside>')
+
     write('osaka/splash/index.html',
       head(_sp_title, _sp_desc, 'osaka/splash/',
            '<script type="application/ld+json">' + _sp_ld + '</script>' + en_alt('/osaka/splash/'))
@@ -18196,6 +18246,7 @@ if os.path.exists('splash.json'):
         '</ul></div>'
       + f'<p class="lede">官網：<a href="{SP["site"]}" rel="nofollow noopener" target="_blank">Splash 官方頁</a>'
         f'　·　<a href="{SP["bld"]}" rel="nofollow noopener" target="_blank">大樓首頁（營業日曆）</a></p>'
+      + _sp_htl
 
       + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _sp_un + '</ul></div>'
 
@@ -18203,7 +18254,7 @@ if os.path.exists('splash.json'):
                                      + '</summary><div>' + html.escape(a) + '</div></details>'
                                      for q, a in _sp_faq)
 
-      + fare_cta('osaka', '飛大阪的機票多少')
+      + fare_cta('osaka', '飛大阪的機票多少', hotel=False)
 
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/tokyo/63angel/")}"><b>🎭 六本木 63 ANGEL</b><s>東京的表演秀怎麼訂</s></a>'
@@ -22727,7 +22778,7 @@ if os.path.exists('apple.json'):
                  f'<p class="lede">台北飛東京目前最低 <b>{money(_b["price"])}</b>'
                  f'（{_b["airname"]}，{_b["dep"]} 出發）。單看機身價差，通常還不夠一張機票，'
                  f'但如果本來就要去日本，那就順便。</p>'
-                 + fare_cta('tokyo','為了省幾千元專程飛一趟？先看這個數字')
+                 + fare_cta('tokyo','為了省幾千元專程飛一趟？先看這個數字', hotel=False)
                  + cta('hotel','東京','東京','機票看好了，住宿呢',
                        f'到 {P["hotel"]["brand"]} 查房價，繁體中文、台幣計價',
                        track='apple-tokyo')
@@ -32394,6 +32445,40 @@ if os.path.exists('ski-resorts.json'):
         return adbox_tickets(items, f'ski-{R["slug"]}-{slot}', box['title'], box.get('sub', ''),
                              box.get('note', ''))
 
+    def _sk_stay(R):
+        """雪場附近的住宿（Trip.com 依離雪場的直線距離排序）與租車（2026-12-07）。
+        訂房與租車佣金都是 5%，纜車票的平台商品多半更低。租車只放交通資料或提醒裡
+        本來就講到開車的雪場，其他雪場多半是搭巴士或新幹線就到。"""
+        lm = R.get('trip_lm')
+        out = ''
+        if lm:
+            _id, _la, _lo, _n = lm
+            q = {'countryId': 78, 'searchType': 'LM', 'optionId': _id, 'searchWord': _n, 'destName': _n,
+                 'searchValue': f'13|{_id}*13*{_la}|{_lo}|{_n}|{_id}|1*1', 'listFilters': '17~5*17*5',
+                 'crn': 1, 'adult': 2, 'curr': 'TWD', 'locale': 'zh-TW'}
+            q.update({k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                      if k in ('Allianceid', 'SID', 'trip_sub3')})
+            q['trip_sub1'] = f'ski_{R["slug"]}_hotel'
+            u = 'https://tw.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+            out += (f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+                    f'<span class="ci">🏨</span><span class="ct"><b>住{html.escape(R["zh"])}附近</b>'
+                    f'<s>到 Trip.com 看離雪場最近的住宿，依直線距離由近到遠排，日期進去再選</s></span>'
+                    f'<span class="ca">→</span></a>')
+        _t = json.dumps(R.get('access'), ensure_ascii=False) + json.dumps(R.get('tips'), ensure_ascii=False)
+        _car = bool(re.search('開車|自駕|租車|ドライブ|IC ', _t))
+        if _car:
+            out += cta('car', '日本', '日本', f'開車去{R["zh"]}',
+                       '到 Trip.com 比較租車，冬天上山前先確認有沒有附雪胎', track=f'ski_{R["slug"]}_car')
+        if not out:
+            return ''
+        _h = ('住雪場附近、開車去' if lm and _car else '住雪場附近' if lm else '開車去')
+        return (f'<h2>{_h}</h2>'
+                + out
+                + '<p class="disc">廣告／聯盟連結：按鈕連到 Trip.com 的'
+                + ('住宿與租車' if lm and _car else '住宿' if lm else '租車')
+                + '搜尋，經由連結訂購本站可能獲得分潤，不影響你的價格。'
+                + ('住宿列表的距離是 Trip.com 算的直線距離，不是走路或開車的距離。' if lm else '') + '</p>')
+
     # 早割、早鳥截止後自動換成下一階段的總覽價格與結論（ski-resorts.json 各雪場的
     # after：[{"from": "YYYY-MM-DD", "ov": {...}, "answer": ..., "desc": ...}]，台北時間當天起套用）。
     for _R in SKR['resorts'].values():
@@ -32485,6 +32570,7 @@ if os.path.exists('ski-resorts.json'):
           + '<h2>怎麼去</h2>'
           + '<div class="tw"><table><thead><tr><th>從哪裡</th><th>怎麼去</th><th>時間</th><th>價格</th>'
             '<th>預約</th><th>出處</th></tr></thead><tbody>' + _acc + '</tbody></table></div>'
+          + _sk_stay(R)
           + _sk_ad(R, 'mid')
 
           + '<h2>台灣旅客要注意的事</h2>' + _tips

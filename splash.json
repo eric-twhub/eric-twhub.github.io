@@ -394,5 +394,178 @@
    "title": "Other shows in Osaka you can book ahead",
    "sub": "Splash can't be booked on any platform. If you'd rather book in advance, these are similar shows and bars in Osaka."
   }
- }
+ },
+ "hotels_checked": "2026-12-07",
+ "hotels_rule": "Trip.com 以櫻川地鐵站為中心、直線距離由近到遠排序，1 公里內（Trip.com 標到公尺的）、評分 8.8 以上、評論 100 則以上的全部收；2027-01-13 與 2027-02-24 兩個入住日期的聯集（客滿的房源會從列表消失）。不寫價格。每月回查。",
+ "hotel_list": "https://tw.trip.com/hotels/list?cityId=219&countryId=78&searchType=MT&optionId=7082&searchWord=%E6%AB%BB%E5%B7%9D%E5%9C%B0%E9%90%B5%E7%AB%99&destName=%E6%AB%BB%E5%B7%9D%E5%9C%B0%E9%90%B5%E7%AB%99&searchValue=11%7C7082*11*34.6684262%7C135.488266%7C%E6%AB%BB%E5%B7%9D%E5%9C%B0%E9%90%B5%E7%AB%99%7C7082%7C0%7C1*1&listFilters=17~5*17*5&crn=1&adult=2&curr=TWD&locale=zh-TW",
+ "hotels": [
+  [
+   "難波林克斯飯店",
+   "Hotel. Links Namba",
+   "7605682",
+   "420m",
+   8.9,
+   307
+  ],
+  [
+   "SABLIER by R HOTEL",
+   "",
+   "134249354",
+   "470m",
+   9.2,
+   111
+  ],
+  [
+   "大阪難波J-SHIP膠囊飯店",
+   "Cabin & Capsule Hotel J-Ship Osaka Namba",
+   "18424213",
+   "730m",
+   9.3,
+   203
+  ],
+  [
+   "大阪蒙特利格拉斯米爾飯店",
+   "Hotel Monterey Grasmere Osaka",
+   "688216",
+   "750m",
+   9.3,
+   2002
+  ],
+  [
+   "APA度假飯店大阪難波站前塔樓",
+   "APA Hotel and Resort Osaka Namba Ekimae Tower",
+   "123339245",
+   "760m",
+   9.1,
+   834
+  ],
+  [
+   "心齋橋伊瑪諾青年旅館",
+   "Imano Osaka Shinsaibashi Hostel",
+   "28338156",
+   "800m",
+   8.8,
+   504
+  ],
+  [
+   "超級飯店 Premier難波/心齋橋",
+   "SUPER HOTEL Premier Namba Shinsaibashi Natural Hot Spring",
+   "83249304",
+   "850m",
+   9.0,
+   189
+  ],
+  [
+   "嵐飯店 難波店 No.001",
+   "Hotel Arashi Namba No.001",
+   "111256025",
+   "870m",
+   8.9,
+   339
+  ],
+  [
+   "心齋橋88飯店",
+   "Hotel 88 Shinsaibashi",
+   "6597092",
+   "880m",
+   9.8,
+   298
+  ],
+  [
+   "心齋橋潮流飯店",
+   "Hotel Trend Nishi Shinsaibashi",
+   "32615922",
+   "880m",
+   9.0,
+   111
+  ],
+  [
+   "心齋橋藝術旅館",
+   "Shinsaibashi Arty Inn",
+   "88627973",
+   "880m",
+   9.3,
+   228
+  ],
+  [
+   "大阪難波格拉斯麗飯店",
+   "Hotel Gracery Osaka Namba",
+   "29903490",
+   "900m",
+   9.1,
+   780
+  ],
+  [
+   "MEANDER Osaka",
+   "",
+   "23963562",
+   "910m",
+   9.4,
+   390
+  ],
+  [
+   "美國村花園飯店",
+   "",
+   "132874190",
+   "930m",
+   9.1,
+   317
+  ],
+  [
+   "難波元町東方飯店",
+   "Toho Hotel（Namba Motomachi）",
+   "34069396",
+   "940m",
+   9.0,
+   406
+  ],
+  [
+   "道頓堀飯店",
+   "Dotonbori Hotel",
+   "736796",
+   "970m",
+   9.4,
+   500
+  ],
+  [
+   "日和飯店Flex大阪道頓堀",
+   "Hiyori Hotel Flex Osaka Dotonbori",
+   "71532279",
+   "970m",
+   9.2,
+   316
+  ],
+  [
+   "心齋橋格蘭德桑拿膠囊旅館",
+   "Capsule&Spa Grand Sauna Shinsaibashi",
+   "8988223",
+   "970m",
+   8.9,
+   854
+  ],
+  [
+   "東橫 INN 大阪難波",
+   "Toyoko Inn Osaka Namba",
+   "124671917",
+   "980m",
+   9.3,
+   1138
+  ],
+  [
+   "大阪難波萬楓飯店",
+   "Fairfield by Marriott Osaka Namba",
+   "62614364",
+   "990m",
+   8.9,
+   497
+  ],
+  [
+   "大阪難波海茵娜機器人飯店",
+   "Henn na Hotel Osaka Namba",
+   "25207318",
+   "990m",
+   9.0,
+   460
+  ]
+ ]
 }
