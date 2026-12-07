@@ -86,8 +86,19 @@ def fetch():
 
 
 CSS = RV.CSS + r"""
-#num{font-size:230px}
-#h1{font-size:80px}
+#h1{top:370px;font-size:70px}
+.vc{top:530px;width:380px;height:380px;background:#fff;border:7px solid #3f8f6e;border-radius:36px;text-align:center;padding:34px 20px 0;box-shadow:0 12px 0 #ead9c4}
+.vc.r{border-color:#e8553e}
+.vc .sn{font-size:52px;font-weight:800}
+.vc .bn{font-size:92px;line-height:1.15;margin-top:22px;color:#3f8f6e;white-space:nowrap}
+.vc.r .bn{color:#e8553e}
+.vc .bn small{font-size:44px;margin-right:4px}
+.vc .fn{font-size:34px;font-weight:800;margin-top:16px;line-height:1.35}
+.vc .fn small{display:block;font-size:27px;color:#8a6a55;font-weight:700}
+#vcl{left:70px}#vcr{left:550px}
+#vs{left:465px;top:685px;width:70px;height:70px;border-radius:50%;background:#5a3d2b;color:#fff;font-size:36px;line-height:70px;text-align:center}
+#sub1{top:990px}
+#q1{top:1100px}
 #t2{font-size:66px}
 .rw .br{background:#f6b8a8}
 .rw.free .br{background:#7fc8a9}
@@ -110,12 +121,12 @@ function render(t){
  $('bg').style.transform=`translate(${-(t*6)%60}px,${-(t*4)%60}px)`;
  scene('s1',0,D.T2,t);scene('s2',D.T2,D.T3,t);scene('s3',D.T3,D.T4,t);scene('s4',D.T4,99,t);
  tf($('k1'),0,(1-eb(t/.5))*-60,1,0,cl(t/.3));
- tf($('st1'),0,(1-eb((t-.15)/.6))*120+Math.sin(t*2.4)*8,.6+.4*eb((t-.15)/.6),Math.sin(t*1.7)*3,cl((t-.15)/.2));
- tf($('st1b'),0,Math.sin(t*2+1)*10,eb((t-.45)/.5),8+Math.sin(t*1.3)*4,cl((t-.45)/.2));
- tf($('h1'),0,(1-eo((t-.4)/.4))*40,1,0,cl((t-.4)/.3));
+ tf($('h1'),0,(1-eo((t-.2)/.4))*40,1,0,cl((t-.2)/.3));
  const L=D.LAND, p=cl((t-.7)/(L-.7));
- $('nv').textContent=fmt(D.top*eo(p));
- tf($('num'),0,0,t<L?.85+.15*p:1+.18*Math.exp(-(t-L)*7)*Math.cos((t-L)*18),0,cl((t-.6)/.2));
+ const bump=t<L?1:1+.12*Math.exp(-(t-L)*7)*Math.cos((t-L)*18);
+ tf($('vcl'),(1-eo((t-.35)/.4))*-600,0,bump,-2,cl((t-.35)/.2));
+ tf($('vcr'),(1-eo((t-.5)/.4))*600,0,bump,2,cl((t-.5)/.2));
+ tf($('vs'),0,0,eb((t-.8)/.4),0,cl((t-.8)/.15));
  tf($('sub1'),0,(1-eo((t-L)/.4))*30,1,0,cl((t-L)/.3));
  tf($('q1'),0,0,eb((t-L-.35)/.5),0,cl((t-L-.35)/.2));
  tf($('t2'),(1-eo((t-D.T2)/.4))*-80,0,1,0,cl((t-D.T2)/.3));
@@ -133,7 +144,7 @@ function render(t){
  tf($('crown'),D.CX,D.CY,eb((t-C)/.4),0,cl((t-C)/.15));
  tf($('nofee'),0,0,1,0,cl((t-D.R[0]-.8)/.3));
  tf($('stamp'),0,0,1+.6*(1-eb((t-D.T3)/.35)),-3,cl((t-D.T3)/.12));
- ['b1','b2','b3'].forEach((id,k)=>tf($(id),(1-eo((t-D.T3-.45-k*.3)/.4))*(k%2?900:-900),0,1,k%2?1:-1,1));
+ ['b0','b1','b2','b3'].forEach((id,k)=>tf($(id),(1-eo((t-D.T3-.45-k*.3)/.4))*(k%2?900:-900),0,1,k%2?1:-1,1));
  tf($('st4'),0,(1-eb((t-D.T4)/.6))*-100+Math.sin(t*2)*8,1,0,cl((t-D.T4)/.2));
  tf($('brand'),0,0,eb((t-D.T4-.15)/.4),0,cl((t-D.T4-.15)/.2));
  tf($('url'),0,0,eb((t-D.T4-.3)/.45),-2,cl((t-D.T4-.3)/.2));
@@ -151,7 +162,7 @@ def build_html(d):
     for k in range(n):               # 先出現退得最少的，最後出現的 index 0 退得最多
         R[n - 1 - k] = T2 + BEAT * (2 + 2 * k)
     T3 = T2 + BEAT * (2 + 2 * n + 4)
-    T4 = T3 + 9 * BEAT
+    T4 = T3 + 12 * BEAT
     DUR = T4 + 7 * BEAT
     V.T_RANK, V.T_CAP, V.T_END, V.T_LAND, V.DUR = T2, T3, T4, 4 * BEAT, DUR
     top0, rh, bw = 400, 176, 600
@@ -170,21 +181,35 @@ def build_html(d):
     nf = d['nofee']
     nofee = (f'<div id="nofee" class="ab" style="top:{top0 + n * rh + 6}px">另有 {len(nf)} 家（{e("、".join(nf[:3]))}等）'
              f'<br>公告會收手續費，但沒寫費率</div>') if nf else ''
-    s1 = (f'<div id="s1" class="sc"><div id="k1" class="ab"><span class="pill hn">日本免稅 11/1 起新制</span></div>'
-          f'<div id="st1" class="ab stk sh">{V._svg("receipt")}</div>'
-          f'<div id="st1b" class="ab stk sh">{V._svg("yen")}</div>'
-          f'<div id="h1" class="ab hn">買 {d["buy"]} 要先墊</div>'
-          f'<div id="num" class="ab hn"><small>NT$</small><span id="nv">0</span></div>'
-          f'<div id="sub1" class="ab">結帳先付含稅全額<br>出境經海關確認後才退</div>'
-          f'<div id="q1" class="ab"><span class="hn">退回來都是 10% 嗎？</span></div></div>')
+    gl = gs[0]
+    cand = [g for g in gs if g['hi'] is None and g['pre'] != '至少' and g['fee'] != '不收']
+    gr = min(cand, key=lambda g: g['lo'])
+    def fee_note(g):
+        if g['fee'] == '不收':
+            return '不收手續費', ('、'.join(g['names'][1:]) + ' 也不收') if len(g['names']) > 1 else ''
+        return f'手續費 {g["fee"]}', (f'從{g["base"]}算' if g['base'] != '沒寫' else '')
+    def card(g, cid, cls, num_id):
+        a, b = fee_note(g)
+        pre = f'<small>{e(g["pre"])}</small>' if g['pre'] else ''
+        return (f'<div id="{cid}" class="ab vc{cls}"><div class="sn">{e(g["names"][0])}</div>'
+                f'<div class="bn hn">{pre}¥<span id="{num_id}">{g["lo"]:,}</span></div>'
+                f'<div class="fn">{e(a)}' + (f'<small>{e(b)}</small>' if b else '') + '</div></div>')
+    s1 = (f'<div id="s1" class="sc"><div id="k1" class="ab"><span class="pill hn">日本退稅 11/1 新制</span></div>'
+          f'<div id="h1" class="ab hn">買 ¥10,000 退回多少？</div>'
+          + card(gl, 'vcl', '', 'nvl') + card(gr, 'vcr', ' r', 'nvr') +
+          f'<div id="vs" class="ab hn">vs</div>'
+          f'<div id="sub1" class="ab">本來都該退 ¥1,000，店跟店差很多</div>'
+          f'<div id="q1" class="ab"><span class="hn">其他店呢？</span></div></div>')
     s2 = (f'<div id="s2" class="sc"><div id="t2" class="ab hn">買 ¥10,000 實際退回<small>本來該退 ¥1,000・只列官網公告費率的店</small></div>'
           f'{rows}{nofee}<div id="crown" class="ab"><span class="hn">全額退</span></div></div>')
-    s3 = (f'<div id="s3" class="sc"><div id="stamp" class="ab"><span class="hn">三個地雷</span></div>'
-          f'<div id="b1" class="ab bx" style="top:470px"><h3>走自動閘門入境</h3>'
+    s3 = (f'<div id="s3" class="sc"><div id="stamp" class="ab"><span class="hn">新制要注意</span></div>'
+          f'<div id="b0" class="ab bx" style="top:430px"><h3>結帳<em>先付全額</em></h3>'
+          f'<p>買 {d["buy"]} 先墊 NT${d["pre_twd"]:,}<small>出境經海關確認後才退</small></p></div>'
+          f'<div id="b1" class="ab bx" style="top:665px"><h3>走自動閘門入境</h3>'
           f'<p>當場請職員蓋入境章<small>沒有章就辦不了免稅，事後補不了</small></p></div>'
-          f'<div id="b2" class="ab bx" style="top:770px"><h3>出境那天<em>先別託運</em></h3>'
+          f'<div id="b2" class="ab bx" style="top:900px"><h3>出境那天<em>先別託運</em></h3>'
           f'<p>先辦海關確認（機台或手機）<small>紅燈要帶東西給關員看</small></p></div>'
-          f'<div id="b3" class="ab bx" style="top:1070px"><h3>整筆交易<em>連坐</em></h3>'
+          f'<div id="b3" class="ab bx" style="top:1135px"><h3>整筆交易<em>連坐</em></h3>'
           f'<p>一項沒過海關確認<small>同一筆交易整筆失去免稅</small></p></div></div>')
     tiny = ['手續費是各店官網公告，可能隨時調整']
     if d['fx']:
@@ -193,9 +218,9 @@ def build_html(d):
     s4 = (f'<div id="s4" class="sc"><div id="st4" class="ab stk sh">{V._svg("luggage")}</div>'
           f'<div id="brand" class="ab hn">日本旅遊小卡</div>'
           f'<div id="url" class="ab"><span class="hn">jptripcard.com</span></div>'
-          f'<div id="srch" class="ab">各店手續費與出境那天怎麼辦</div>'
+          f'<div id="srch" class="ab">先收藏，購物前對照各店手續費</div>'
           f'<div id="tiny" class="ab">{"<br>".join(e(x) for x in tiny)}</div></div>')
-    D = {'T2': T2, 'T3': T3, 'T4': T4, 'LAND': 4 * BEAT, 'top': d['pre_twd'], 'R': R, 'W': Wd, 'X': Xd,
+    D = {'T2': T2, 'T3': T3, 'T4': T4, 'LAND': 4 * BEAT, 'VL': gl['lo'], 'VR': gr['lo'], 'R': R, 'W': Wd, 'X': Xd,
          'P': [g['lo'] for g in gs], 'Q': [g['hi'] for g in gs], 'A': [(g['pre'] + ' ') if g['pre'] else '' for g in gs],
          'CX': None, 'CY': top0 - 6}
     page = ('<!doctype html><html><head><meta charset="utf-8">'
@@ -221,7 +246,7 @@ def main():
         hf = os.path.join(tmp, 'v.html')
         open(hf, 'w', encoding='utf-8').write(src)
         wav = os.path.join(tmp, 'm.wav')
-        V.make_music_game(wav, R, 3)
+        V.make_music_game(wav, R, 4)
         ff = subprocess.Popen(
             ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(FPS),
              '-c:v', 'png', '-i', '-', '-i', wav, '-map', '0:v', '-map', '1:a',
