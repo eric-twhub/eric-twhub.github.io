@@ -34012,6 +34012,59 @@ def _xny_live(u):
                                                                            '/japan-usj-christmas', '/japan-usj-new-year')))
 
 
+# 跨年頁的「跨年夜住哪裡」：12/31 入住、1/1 退房，連到 Trip.com（訂房 5%）。2026-12-07 加。
+# 城市用 Trip.com 城市代碼（partners.json 沒有的橫濱 271、京都 734、神戶 423 寫在這裡，
+# 12/7 用 getHotelKeywords 查，座標在日本）；迪士尼、環球影城用景點地標，依直線距離排序。
+_XNY_STAY = {'tokyo': ('city', None, '東京'), 'yokohama': ('city', 271, '橫濱'), 'osaka': ('city', None, '大阪'),
+             'kyoto': ('city', 734, '京都'), 'kobe': ('city', 423, '神戶'), 'nagoya': ('city', None, '名古屋'),
+             'hokkaido': ('city', None, '札幌'), 'fukuoka': ('city', None, '福岡'), 'okinawa': ('city', None, '那霸'),
+             'disney': ('lm', (68952571, '35.6306579', '139.8828695', '東京ディズニーリゾート'), '東京迪士尼'),
+             'usj': ('lm', (6789799, '34.6656768', '135.4323185', 'ユニバーサル・スタジオ・ジャパン'), '日本環球影城')}
+
+
+def _xny_stay(key, R):
+    st = _XNY_STAY.get(key)
+    _yr = int(R.get('year', 2026))
+    ci, co = f'{_yr}-12-31', f'{_yr + 1}-01-01'
+    if not st or _xny_iso > ci:
+        return ''
+    typ, ref, nm = st
+    aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+           if k in ('Allianceid', 'SID', 'trip_sub3')}
+    if typ == 'city':
+        cid = ref or (P['hotel'].get('city_ids') or {}).get(nm)
+        if not cid:
+            return ''
+        q = {'city': cid, 'optionId': cid, 'optionType': 'City', 'optionName': nm, 'display': nm}
+        near = f'{nm}市區'
+    else:
+        _id, _la, _lo, _n = ref
+        q = {'countryId': 78, 'searchType': 'LM', 'optionId': _id, 'searchWord': _n, 'destName': _n,
+             'searchValue': f'13|{_id}*13*{_la}|{_lo}|{_n}|{_id}|1*1', 'listFilters': '17~5*17*5'}
+        near = f'{nm}附近'
+    q.update({'checkin': ci, 'checkout': co, 'crn': 1, 'adult': 2, 'curr': 'TWD', 'locale': 'zh-TW'})
+    q.update(aff)
+    q['trip_sub1'] = f'xny_{key}_hotel'
+    u = 'https://tw.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+    _tr = any(x['cat'] == 'transport' for x in R.get('items', []))
+    lede = (('跨年倒數在半夜 0 點，元旦一早又有初詣和新年活動，住在附近最省事。' if typ == 'city' else
+             ('元旦一早要入園的，前一晚住樂園附近，早上不用趕電車。' if key == 'disney' else
+              '跨年派對玩到半夜，散場後住樂園附近，走回去就好。'))
+            + ('回程電車有沒有通宵行駛，看下面<a href="#transport">跨年夜的電車</a>那段。' if _tr else '')
+            + '跨年夜是旺日，想住的區域最好早點訂。')
+    return ('<h2 id="stay">跨年夜住哪裡</h2>'
+            + f'<p class="ap">{lede}</p>'
+            + f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+              f'<span class="ci">🏨</span><span class="ct"><b>住{html.escape(near)}跨年</b>'
+              f'<s>帶好 {_xny_md(ci, False)} 入住、{_xny_md(co, False)} 退房，到 Trip.com 看還有哪些空房'
+              + ('，依離樂園的直線距離排' if typ == 'lm' else '') + '</s></span>'
+              '<span class="ca">→</span></a>'
+            + (agoda_alt(nm, nm, ci, co) if typ == 'city' else '')
+            + '<p class="disc">廣告／聯盟連結：連到 Trip.com'
+            + ('、Agoda' if typ == 'city' and agoda_url(nm) else '')
+            + ' 的住宿搜尋，經由連結訂購本站可能獲得分潤，不影響你的價格。房價與空房以平台頁面為準。</p>')
+
+
 def _xny_page(key, R, kind):
     P = R['pages'][kind]
     items = [x for x in R['items'] if x['cat'] in _XNY_PAGECATS[kind]]
@@ -34074,6 +34127,7 @@ def _xny_page(key, R, kind):
     toc = ('<nav class="atoc"><b>這篇有</b><ol>'
            + (f'<li><a href="#days">{_dtitle}</a></li>' if keytab else '')
            + ('<li><a href="#pick">我會這樣排</a></li>' if P.get('picks') else '')
+           + ('<li><a href="#stay">跨年夜住哪裡</a></li>' if kind == 'ny' and _xny_stay(key, R) else '')
            + ''.join(f'<li><a href="#{c}">{lab}</a></li>' for c, ic, lab in cats)
            + ('<li><a href="#faq">常見問題</a></li>' if faq else '') + '</ol></nav>')
     _sib = R['pages'].get('ny' if kind == 'xmas' else 'xmas')
@@ -34094,6 +34148,7 @@ def _xny_page(key, R, kind):
           + f'<p class="disc">{_keynote}</p>') if keytab else '')
       + (('<h2 id="pick">我會這樣排</h2><ul class="pick">'
           + ''.join(f'<li>{p}</li>' for p in P['picks']) + '</ul>') if P.get('picks') else '')
+      + (_xny_stay(key, R) if kind == 'ny' else '')
       + secs
       + ('<div id="faq"></div>' + faq_visible(faq) if faq else '')
       + (('<details class="more"><summary>這一篇查不到的</summary><ul>'
