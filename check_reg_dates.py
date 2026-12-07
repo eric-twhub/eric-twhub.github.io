@@ -312,8 +312,11 @@ def main():
         print(f'::warning::活動期間：{n}')
     for p in problems:
         print(f'::error::登錄日期對不起來：{p}')
+    # 2026-12-07 起過期只警告、不擋建置：gen.py 的 load_cards 會把 period 過了的卡移出比較與推薦，
+    # 卡片頁標「這一期已結束」。原本擋建置是怕舊費率繼續被拿來排名；那件事網站自己處理了，
+    # 而 12/31 有十幾張卡同時到期，擋下來會讓整站（票價、到期自動下架的區塊）停在 12/31。
     for p in bad_period:
-        print(f'::error::活動期間已過期：{p}')
+        print(f'::warning::活動期間已過期，網站已改標上一期、移出比較：{p}')
 
     if problems:
         print('\n修正 cards.json 的 reg_events 之後再推。'
@@ -321,7 +324,7 @@ def main():
     if bad_period:
         print('\n過期的卡要去發卡行官網查現行期間，把 cards.json 的 period 更新。'
               '順便看回饋率、上限與名額有沒有一起改，換檔期時那幾項常常一起動。')
-    return 1 if (problems or bad_period) else 0
+    return 1 if problems else 0
 
 
 if __name__ == '__main__':
