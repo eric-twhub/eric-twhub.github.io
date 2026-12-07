@@ -9,7 +9,7 @@
    "slug": "tokyo",
    "url": "/tokyo/",
    "h1": "台灣飛東京機票，票價每天更新",
-   "title": "東京機票｜台灣飛東京最低 NT$8,502 來回含稅（2026年更新）"
+   "title": "東京機票｜台灣飛東京最低 NT$7,948 來回含稅（2026年更新）"
   },
   {
    "slug": "osaka",
@@ -21,13 +21,13 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,527 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,127 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$6,230 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$5,074 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -75,7 +75,7 @@
    "slug": "niigata",
    "url": "/niigata/",
    "h1": "台灣飛新潟機票，票價每天更新",
-   "title": "新潟機票｜台灣虎航直飛，官網單程最低 NT$3,099（2026年更新）"
+   "title": "新潟機票｜台灣虎航直飛，官網單程最低 NT$2,699（2026年更新）"
   },
   {
    "slug": "shizuoka",
@@ -93,7 +93,7 @@
    "slug": "okayama",
    "url": "/okayama/",
    "h1": "台灣飛岡山機票，票價每天更新",
-   "title": "岡山機票｜台灣飛岡山最低 NT$6,119 來回含稅（2026年更新）"
+   "title": "岡山機票｜台灣飛岡山最低 NT$6,619 來回含稅（2026年更新）"
   },
   {
    "slug": "yonago",
@@ -117,7 +117,7 @@
    "slug": "kochi",
    "url": "/kochi/",
    "h1": "台灣飛高知機票，票價每天更新",
-   "title": "高知機票｜台灣虎航直飛，官網單程最低 NT$2,499（2026年更新）"
+   "title": "高知機票｜台灣虎航直飛，官網單程最低 NT$2,099（2026年更新）"
   },
   {
    "slug": "kitakyushu",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$8,446"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,290"
   },
   {
    "slug": "oita",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,928，飛福岡轉乘只要 NT$8,716"
+   "title": "長崎機票｜飛長崎要 NT$11,928，飛福岡轉乘只要 NT$7,560"
   },
   {
    "slug": "ishigaki",
@@ -698,8 +698,8 @@
   {
    "slug": "deals-2026-12-07-taipei-okinawa",
    "url": "/deals/2026-12-07-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發"
+   "h1": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/05 出發",
+   "title": "台北飛沖繩 NT$2,127 來回含稅｜台灣虎航 01/05 出發"
   },
   {
    "slug": "deals-2026-12-07-kaohsiung-okinawa",
@@ -720,6 +720,12 @@
    "title": "台中飛沖繩 NT$3,882 來回含稅｜台灣虎航 01/04 出發"
   },
   {
+   "slug": "deals-2026-12-07-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-07-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$5,074 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$5,074 來回含稅｜台灣虎航 12/30 出發"
+  },
+  {
    "slug": "deals-2026-12-07-taipei-miyazaki",
    "url": "/deals/2026-12-07-taipei-miyazaki/",
    "h1": "台北飛宮崎 NT$5,730 來回含稅｜台灣虎航 12/14 出發",
@@ -728,8 +734,8 @@
   {
    "slug": "deals-2026-12-07-taipei-fukuoka",
    "url": "/deals/2026-12-07-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$6,372 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台北飛福岡 NT$6,372 來回含稅｜台灣虎航 12/28 出發"
+   "h1": "台北飛福岡 NT$6,072 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台北飛福岡 NT$6,072 來回含稅｜台灣虎航 12/28 出發"
   },
   {
    "slug": "deals-2026-12-07-kaohsiung-tokyo",
@@ -740,20 +746,20 @@
   {
    "slug": "deals-2026-12-07-transfer-tokyo-sendai",
    "url": "/deals/2026-12-07-transfer-tokyo-sendai/",
-   "h1": "飛東京轉乘去仙台，比直飛省 NT$1,423",
-   "title": "飛東京轉乘去仙台，比直飛省 NT$1,423"
+   "h1": "飛東京轉乘去仙台，比直飛省 NT$1,977",
+   "title": "飛東京轉乘去仙台，比直飛省 NT$1,977"
   },
   {
    "slug": "deals-2026-12-07-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-07-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$1,929",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$1,929"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,085",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,085"
   },
   {
    "slug": "deals-2026-12-07-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-07-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,212",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,212"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,368",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,368"
   },
   {
    "slug": "apple-japan-price",
@@ -897,7 +903,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 16 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 17 組"
   },
   {
    "slug": "japan-card-register",
