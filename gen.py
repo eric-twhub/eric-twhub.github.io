@@ -764,6 +764,45 @@ def _kk_en(items, where, todo):
     return out
 
 
+# 秀場頁「看完住附近」：Trip.com 依離最近車站的直線距離排序（訂房 5%）。2026-12-07 加。
+# 代碼用 getHotelKeywords 查（座標都在日本）；MT＝地鐵站、LM＝地標、T＝火車站，三種 searchValue 格式不同。
+# 只放 Trip.com：Agoda 審核看整站內容（見 adult-content-policies）。Splash 有自己的 21 家清單，不在這裡。
+_VENUE_STAY = {
+    'tokyo/63angel': ('MT', 6829, '35.6632707', '139.7320854', '地下鉄六本木駅', 228, '六本木站'),
+    'tokyo/superspark': ('MT', 6829, '35.6632707', '139.7320854', '地下鉄六本木駅', 228, '六本木站'),
+    'osaka/burlesque': ('LM', 6737957, '34.6983538', '135.4969606', '北新地駅', 219, '北新地站'),
+    'okinawa/churasun6': ('LM', 13542292, '26.2192', '127.684', '美栄橋駅', 92573, '美榮橋站'),
+    'sapporo/jolijo': ('MT', 9700, '43.0554512', '141.3533139', '地下鉄すすきの駅', 641, '薄野站'),
+    'nagoya/burlesque': ('MT', 12533, '35.1700475', '136.9085322', '地下鉄栄駅', 360, '榮站'),
+    'tokyo/rockza': ('T', 37244397, '35.7119535', '139.7983367', '浅草駅', 228, '淺草站'),
+    'tokyo/samurai-restaurant': ('T', 10626716, '35.695363', '139.7000521', '西武新宿駅', 228, '西武新宿站'),
+    'osaka/toyo-show': ('T', 8257213, '34.7048863', '135.5122191', '天満駅', 219, '天滿站'),
+}
+
+
+def _venue_stay(slug):
+    v = _VENUE_STAY.get(slug)
+    if not v:
+        return ''
+    typ, _id, la, lo, jn, city, zh = v
+    sv = {'MT': f'11|{_id}*11*{la}|{lo}|{jn}|{_id}|0|1*1', 'LM': f'13|{_id}*13*{la}|{lo}|{jn}|{_id}|1*1',
+          'T': f'10|{_id}*10*{la}|{lo}|{jn}|{_id}|hcz|1*1'}[typ]
+    q = {'cityId': city, 'countryId': 78, 'searchType': typ, 'optionId': _id, 'searchWord': jn, 'destName': jn,
+         'searchValue': sv, 'listFilters': '17~5*17*5', 'crn': 1, 'adult': 2, 'curr': 'TWD', 'locale': 'zh-TW'}
+    q.update({k: w for k, w in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+              if k in ('Allianceid', 'SID', 'trip_sub3')})
+    q['trip_sub1'] = 'show_' + slug.replace('/', '_') + '_hotel'
+    u = 'https://tw.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+    return ('<h2>看完住附近</h2>'
+            '<p class="lede">看完走回住的地方最省事，不用算末班車。</p>'
+            f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+            f'<span class="ci">🏨</span><span class="ct"><b>住{html.escape(zh)}附近</b>'
+            f'<s>到 Trip.com 看離{html.escape(zh)}最近的住宿，依直線距離由近到遠排，日期進去再選</s></span>'
+            '<span class="ca">→</span></a>'
+            '<p class="disc">廣告／聯盟連結：按鈕連到 Trip.com 的住宿搜尋，經由連結訂購本站可能獲得分潤，不影響你的價格。'
+            '距離是 Trip.com 算的直線距離，不是走路距離。</p>')
+
+
 def venue_extras(V, slug, who=None):
     """秀場頁共用的三段：官網怎麼介紹表演、去過的人怎麼說、相似商品。
 
@@ -818,7 +857,7 @@ def venue_extras(V, slug, who=None):
                         'url': f'https://www.kkday.com/zh-tw/product/{it["id"]}',
                         'name': it['name'], 'area': it['area'], 'note': it.get('note', '')})
         a_html = adbox_tickets(its, slug, sim['title'], sim['sub'], '售價以 KKday 頁面為準，本站不另外標價。')
-    return s_html, v_html, a_html
+    return s_html, v_html, a_html + _venue_stay(slug)
 
 
 def ticket_block(slug, name):
@@ -35950,6 +35989,24 @@ if os.path.exists('corridors.json'):
     def _cr_ud(d):
         return f'{int(d[:4])}/{int(d[5:7])}/{int(d[8:])}'
 
+    # 不想自己轉車的人：到 Klook 搜「目的地 一日遊」（2026-12-07）。Travelpayouts 的 Klook 方案 Tours & Sightseeing
+    # 到 2026/12/31 是 12%（之後基本 5%）；連結經 klook() 包，Drive 會在瀏覽器改寫成 Travelpayouts 的。
+    # 原本想放 klook_tours widget，但它實際出的是新幹線票、迪士尼門票，跟一日遊對不上，所以改搜尋連結。
+    _CR_TOUR_Q = {'sapporo-asahikawa': '旭山動物園', 'hiroshima-miyajima': '宮島', 'tokyo-kamakura': '鎌倉'}
+
+    def _cr_tours(cs):
+        _k = cs[0]['id']
+        to = _CR_TOUR_Q.get(_k) or cs[0]['to'].split('（')[0]
+        fr = '、'.join(dict.fromkeys(c['from'].replace('市區', '') for c in cs))
+        u = klook('https://www.klook.com/zh-TW/search/?query=' + urllib.parse.quote(f'{to} 一日遊'), 'fallback')
+        return (f'<h2 id="tours">不想自己轉車：跟一日遊</h2>'
+                f'<p class="ap">只去一天、又不想自己查轉乘的，可以看從{html.escape(fr)}出發的一日遊，來回交通由行程安排。'
+                '出發地點、集合時間、含不含門票每個行程都不一樣，訂之前看清楚行程頁。</p>'
+                f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+                f'<span class="ci">🚌</span><span class="ct"><b>到 Klook 搜「{html.escape(to)} 一日遊」</b>'
+                f'<s>台幣計價、繁中介面，行程與價格以 Klook 頁面為準</s></span><span class="ca">→</span></a>'
+                '<p class="disc">廣告／聯盟連結：經由這個連結預訂，本站可能獲得分潤，不影響你的價格。</p>')
+
     def _cr_page(P):
         url = P['url']
         cs = [_CR[i] for i in P['corridors']]
@@ -36147,6 +36204,7 @@ if os.path.exists('corridors.json'):
             + (f'<h2 id="extra">{html.escape(P["extra_title"])}</h2>' + P['extra'](ctx) if P.get('extra') else '')
             + (('<h2 id="disc">優惠票</h2><div class="memos">' + ''.join(_disc_card(x) for x in discs) + '</div>') if discs else '')
             + (('<h2 id="next">接下來會變的</h2><ul>' + ''.join(_up(u) for u in ups) + '</ul>') if ups else '')
+            + _cr_tours(cs)
             + f'<p class="ap">{P["see_also"]}</p>'
             + '<div id="faq"></div>' + faq_visible(faq)
             + (('<details class="more"><summary>兩個官方頁面寫的不一樣</summary><ul>'
