@@ -1973,6 +1973,30 @@ details.recd>ul{margin:0 15px 10px}
 .spot{display:grid;grid-template-columns:136px minmax(0,1fr);gap:20px;align-items:start;margin:30px 0 10px}
 .ill.sp{transform:rotate(-2deg)}
 .spot:nth-of-type(even) .ill.sp{transform:rotate(2deg)}
+/* 會動的手繪插圖（要加 .fx 才會動）：雪花飄、星星閃、燈泡亮暗、眨眼、熱氣往上、貼紙輕晃。
+   會動的小東西放在手繪濾鏡外面的 .fxl 層（illust/kit.py svg(fx=...)），只動 transform／opacity；
+   手機設定「減少動態效果」時完全不動 */
+@media(prefers-reduced-motion:no-preference){
+.ill.fx .sn{animation:fxsn 5s ease-in-out infinite}
+.ill.fx .sn:nth-of-type(3n+1){animation-delay:-1.7s}
+.ill.fx .sn:nth-of-type(3n+2){animation-delay:-3.4s}
+.ill.fx .tw{transform-box:fill-box;transform-origin:center;animation:fxtw 2.6s ease-in-out infinite}
+.ill.fx .tw:nth-of-type(2n){animation-delay:-1.3s}
+.ill.fx .bl{animation:fxbl 2s ease-in-out infinite}
+.ill.fx .bl:nth-of-type(2n){animation-delay:-1s}
+.ill.fx .st{animation:fxst 3.2s ease-out infinite}
+.ill.fx .ey{transform-box:fill-box;transform-origin:center;animation:fxey 5.5s infinite}
+.ill.fx .ey:nth-of-type(2n){animation-delay:-2.2s}
+.ill.fx.sp{animation:fxsw 5s ease-in-out infinite}
+.spot:nth-of-type(even) .ill.fx.sp{animation-name:fxsw2;animation-delay:-1.5s}
+}
+@keyframes fxsn{0%{transform:translate(0,-5px);opacity:0}20%,75%{opacity:1}100%{transform:translate(3px,9px);opacity:0}}
+@keyframes fxtw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.55) rotate(45deg);opacity:.55}}
+@keyframes fxbl{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes fxst{0%{transform:translateY(3px);opacity:0}35%{opacity:.75}100%{transform:translateY(-7px);opacity:0}}
+@keyframes fxey{0%,93%,100%{transform:scaleY(1)}96.5%{transform:scaleY(.1)}}
+@keyframes fxsw{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(.5deg) translateY(-2px)}}
+@keyframes fxsw2{0%,100%{transform:rotate(2deg)}50%{transform:rotate(-.5deg) translateY(-2px)}}
 /* 手機：插圖縮小浮在左邊，標題和第一段繞著排，資訊卡從插圖下面開始，右邊才不會空一大片 */
 @media(max-width:600px){.spot{display:block}.ill.sp{float:left;width:96px;margin:2px 14px 6px 0}.spot .memo,.spot .memos{clear:both}.spot::after{content:"";display:block;clear:both}}
 .memos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin:12px 0 18px}
@@ -33760,7 +33784,7 @@ if os.path.exists('tokyo-xmas.json'):
     def _ill(name, cls='ill'):
         # 手繪插圖直接內嵌，不多一個請求；檔案由 illust/make_xmas.py 產生
         p = os.path.join('illust', 'xmas', name + '.svg')
-        return f'<div class="{cls}">{open(p, encoding="utf-8").read()}</div>' if os.path.exists(p) else ''
+        return f'<div class="{cls} fx">{open(p, encoding="utf-8").read()}</div>' if os.path.exists(p) else ''
 
     def _txm_md(d):
         return f'{d.month}/{d.day}（{_txm_wd[d.weekday()]}）'

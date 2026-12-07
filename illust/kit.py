@@ -19,7 +19,9 @@ GRAY = '#cfd8e6'
 WHITE = '#ffffff'
 BRICK = '#d8705e'
 
-def svg(name, w, h, label, body, bg=CREAM, frame=True):
+def svg(name, w, h, label, body, bg=CREAM, frame=True, fx=''):
+    # fx：會動的小東西（雪、星星、燈泡、眼睛、熱氣）放在手繪濾鏡外面的另一層，
+    # 動起來不會每一格都重算 feTurbulence；頁面要加 .ill.fx 才會動（CSS 在 gen.py）。
     fid = f'hd-{name}'
     back = (f'<rect x="3" y="3" width="{w-6}" height="{h-6}" rx="22" fill="{bg}" '
             f'stroke="{INK}" stroke-width="2" stroke-dasharray="1 0"/>' if frame else '')
@@ -29,13 +31,15 @@ def svg(name, w, h, label, body, bg=CREAM, frame=True):
             '<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/>'
             '<feDisplacementMap in="SourceGraphic" scale="2.8"/></filter></defs>'
             f'<g filter="url(#{fid})" stroke="{INK}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'
-            f'{back}{body}</g></svg>')
+            f'{back}{body}</g>'
+            + (f'<g class="fxl" stroke="{INK}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">{fx}</g>' if fx else '')
+            + '</svg>')
 
 
 def face(x, y, s=1.0, blush=True):
     d = 5 * s
-    out = (f'<circle cx="{x-d}" cy="{y}" r="{2.1*s}" fill="{INK}" stroke="none"/>'
-           f'<circle cx="{x+d}" cy="{y}" r="{2.1*s}" fill="{INK}" stroke="none"/>'
+    out = (f'<g class="ey"><circle cx="{x-d}" cy="{y}" r="{2.1*s}" fill="{INK}" stroke="none"/>'
+           f'<circle cx="{x+d}" cy="{y}" r="{2.1*s}" fill="{INK}" stroke="none"/></g>'
            f'<path d="M{x-2.6*s},{y+3.4*s} q{2.6*s},{2.8*s} {5.2*s},0" fill="none" stroke-width="{1.8*s}"/>')
     if blush:
         out += (f'<ellipse cx="{x-d-4*s}" cy="{y+3*s}" rx="{3*s}" ry="{1.8*s}" fill="{PINK}" stroke="none" opacity=".8"/>'
@@ -44,7 +48,7 @@ def face(x, y, s=1.0, blush=True):
 
 
 def snow(pts, r=2.4, col=WHITE):
-    return ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}" stroke="none"/>' for x, y in pts)
+    return ''.join(f'<circle class="sn" cx="{x}" cy="{y}" r="{r}" fill="{col}" stroke="none"/>' for x, y in pts)
 
 
 def star(x, y, r=7, col=GOLD):
@@ -53,11 +57,11 @@ def star(x, y, r=7, col=GOLD):
         a = -math.pi / 2 + i * math.pi / 5
         rr = r if i % 2 == 0 else r * 0.45
         p.append(f'{x + rr*math.cos(a):.1f},{y + rr*math.sin(a):.1f}')
-    return f'<polygon points="{" ".join(p)}" fill="{col}" stroke-width="1.6"/>'
+    return f'<polygon class="tw" points="{" ".join(p)}" fill="{col}" stroke-width="1.6"/>'
 
 
 def sparkle(x, y, r=5):
-    return (f'<path d="M{x},{y-r} L{x},{y+r} M{x-r},{y} L{x+r},{y}" stroke="{GOLD}" stroke-width="2"/>')
+    return (f'<path class="tw" d="M{x},{y-r} L{x},{y+r} M{x-r},{y} L{x+r},{y}" stroke="{GOLD}" stroke-width="2"/>')
 
 
 def tree(x, base, h=70, w=52, smile=True):
@@ -99,17 +103,22 @@ def lights(x1, y1, x2, y2, sag=14, n=7):
         u = i / n
         bx = (1-u)**2*x1 + 2*(1-u)*u*(x1+x2)/2 + u*u*x2
         by = (1-u)**2*y1 + 2*(1-u)*u*(max(y1, y2)+sag) + u*u*y2
-        t += f'<ellipse cx="{bx:.1f}" cy="{by+5:.1f}" rx="3.2" ry="4.4" fill="{cols[i % len(cols)]}" stroke-width="1.3"/>'
+        t += f'<ellipse class="bl" cx="{bx:.1f}" cy="{by+5:.1f}" rx="3.2" ry="4.4" fill="{cols[i % len(cols)]}" stroke-width="1.3"/>'
     return t
 
 
-def mug(x, y, s=1.0, col=RED):
+def mug_steam(x, y, s=1.0):
+    return (f'<path class="st" d="M{x+10*s},{y-6*s} q-5,-6 0,-12 q5,-6 0,-12 M{x+22*s},{y-6*s} q-5,-6 0,-12 q5,-6 0,-12" '
+            f'fill="none" stroke-width="{1.8*s}" opacity=".6"/>')
+
+
+def mug(x, y, s=1.0, col=RED, steam=True):
+    # steam=False 時熱氣另外用 mug_steam() 放進 fx 層
     return (f'<path d="M{x+30*s},{y+8*s} q14,0 14,12 q0,12 -14,12" fill="none" stroke-width="{3*s}"/>'
             f'<rect x="{x}" y="{y}" width="{32*s}" height="{36*s}" rx="{7*s}" fill="{col}"/>'
             f'<path d="M{x+2*s},{y+6*s} L{x+30*s},{y+6*s}" stroke="{WHITE}" stroke-width="{3*s}"/>'
             + face(x + 16*s, y + 20*s, .8*s)
-            + f'<path d="M{x+10*s},{y-6*s} q-5,-6 0,-12 q5,-6 0,-12 M{x+22*s},{y-6*s} q-5,-6 0,-12 q5,-6 0,-12" '
-              f'fill="none" stroke-width="{1.8*s}" opacity=".6"/>')
+            + (mug_steam(x, y, s) if steam else ''))
 
 
 def ground(w, y, col=WHITE):
