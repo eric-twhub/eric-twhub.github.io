@@ -18221,6 +18221,12 @@ if os.path.exists('splash.json'):
             '<div class="adbd"><div class="adt">Splash 附近的住宿：櫻川站 1 公里內</div>'
             f'<div class="ads">Splash 18:00 開店、不限時間，看完走回去最近。Trip.com 上離櫻川站 1 公里內、評分 8.8 以上、'
             f'評論超過 100 則的 {len(SP["hotels"])} 家全部列出，距離是到櫻川站的直線距離，評分是 {_sp_md(_sp_htl_ck)} 的值。</div>'
+            # 看秀那天：選了日期，下面每個連結改帶入住／退房日（詳情頁 checkIn／checkOut、列表頁 checkin／checkout），
+            # 順便用營業日曆說那天有沒有開；日曆沒公布的月份照實寫不知道。沒 JS 時整塊不出現，連結維持不帶日期。
+            '<div class="sphpk" id="sphpk" hidden>'
+            '<label>看秀那天<input type="date" id="sphdt"></label>'
+            '<label>住<select id="sphn"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>晚</label>'
+            '<p id="sphnote">選了日期，下面的連結會直接帶入住和退房日，點進去看得到那幾晚的價格與空房。</p></div>'
             '<div class="adpl">'
             + ''.join(
                 f'<a class="adp" href="{html.escape(_sp_htl_u(h[2]))}" target="_blank" rel="nofollow noopener sponsored">'
@@ -18234,7 +18240,26 @@ if os.path.exists('splash.json'):
             + trip_code_line('hotel_new')
             + '</div>'
             f'<p class="adfp">本站沒有販售這些住宿，也沒有查證過價格與空房。住宿名稱與評分查證於 {_sp_htl_ck}，'
-            '這一頁自己整理的店家資料在上面，廣告與那些資料沒有關係。</p></aside>')
+            '這一頁自己整理的店家資料在上面，廣告與那些資料沒有關係。</p></aside>'
+            '<style>.sphpk{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:10px 0 4px;font-size:.92rem}'
+            '.sphpk label{display:flex;align-items:center;gap:6px}'
+            '.sphpk input,.sphpk select{font:inherit;font-size:16px;padding:4px 8px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card)}'
+            '.sphpk p{flex-basis:100%;margin:0;font-size:.85rem;color:var(--dim)}.sphpk p b{color:var(--ink)}</style>'
+            '<script>(function(){var O=' + json.dumps(sorted(_sp_open), separators=(',', ':'))
+            + ',M=' + json.dumps(_sp_months, separators=(',', ':'))
+            + r''';var pk=document.getElementById('sphpk'),dt=document.getElementById('sphdt'),n=document.getElementById('sphn'),nt=document.getElementById('sphnote');
+if(!pk)return;pk.hidden=false;
+function iso(d){return d.toISOString().slice(0,10)}
+var t=new Date(Date.now()+9*36e5);dt.min=iso(t);t.setUTCDate(t.getUTCDate()+330);dt.max=iso(t);
+var box=pk.closest('aside');
+function md(s){return (+s.slice(5,7))+'/'+(+s.slice(8,10))}
+function go(){var v=dt.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
+var c=new Date(v+'T00:00:00Z'),o=new Date(c);o.setUTCDate(o.getUTCDate()+(+n.value));var co=iso(o);
+box.querySelectorAll('a[href*="trip.com/hotels/"]').forEach(function(a){var u=new URL(a.href),det=u.pathname.indexOf('/detail')>=0;
+u.searchParams.set(det?'checkIn':'checkin',v);u.searchParams.set(det?'checkOut':'checkout',co);a.href=u.toString();});
+var st=M.indexOf(v.slice(0,7))<0?'大樓營業日曆還沒公布那個月，Splash 那天有沒有開要等官網。':(O.indexOf(v)>=0?'大樓營業日曆上 Splash 那天<b>有開</b>。':'大樓營業日曆上 Splash 那天<b>沒開</b>，換一天看看。');
+nt.innerHTML='已帶入 '+md(v)+' 入住、'+md(co)+' 退房。'+st;}
+dt.addEventListener('change',go);n.addEventListener('change',go);})();</script>''')
 
     write('osaka/splash/index.html',
       head(_sp_title, _sp_desc, 'osaka/splash/',
