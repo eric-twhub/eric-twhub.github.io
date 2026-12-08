@@ -27,13 +27,13 @@
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,837 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$5,668 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
    "url": "/nagoya/",
    "h1": "台灣飛名古屋機票，票價每天更新",
-   "title": "名古屋機票｜台灣飛名古屋最低 NT$7,981 來回含稅（2026年更新）"
+   "title": "名古屋機票｜台灣飛名古屋最低 NT$7,984 來回含稅（2026年更新）"
   },
   {
    "slug": "sapporo",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$8,053"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,884"
   },
   {
    "slug": "oita",
@@ -147,7 +147,7 @@
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,189 來回含稅（2026年更新）"
+   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,737 來回含稅（2026年更新）"
   },
   {
    "slug": "kagoshima",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$8,325"
+   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$8,156"
   },
   {
    "slug": "ishigaki",
@@ -720,22 +720,16 @@
    "title": "台中飛沖繩 NT$3,885 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-08-taipei-miyazaki",
-   "url": "/deals/2026-12-08-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發"
-  },
-  {
-   "slug": "deals-2026-12-08-kaohsiung-fukuoka",
-   "url": "/deals/2026-12-08-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,837 來回含稅｜台灣虎航 12/30 出發",
-   "title": "高雄飛福岡 NT$5,837 來回含稅｜台灣虎航 12/30 出發"
-  },
-  {
    "slug": "deals-2026-12-08-taipei-fukuoka",
    "url": "/deals/2026-12-08-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$6,124 來回含稅｜台灣虎航 01/02 出發",
-   "title": "台北飛福岡 NT$6,124 來回含稅｜台灣虎航 01/02 出發"
+   "h1": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發",
+   "title": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發"
+  },
+  {
+   "slug": "deals-2026-12-08-taipei-miyazaki",
+   "url": "/deals/2026-12-08-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,737 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,737 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-08-kaohsiung-tokyo",
@@ -746,14 +740,14 @@
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-08-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,322",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,322"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,491",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,491"
   },
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-08-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,210",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,210"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,379",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,379"
   },
   {
    "slug": "apple-japan-price",
@@ -2824,6 +2818,12 @@
    "url": "/japan-poker/",
    "h1": "日本德州撲克店：不賭錢怎麼玩、費用與規定",
    "title": "日本德州撲克店怎麼玩：東京 7 家不賭錢的撲克店、費用、新手教學與法規（秋葉原女僕荷官）"
+  },
+  {
+   "slug": "japan-weather",
+   "url": "/japan-weather/",
+   "h1": "日本各地天氣預報",
+   "title": "日本天氣預報：72 個城市今天、明天、一週天氣與警報（氣象廳資料）"
   },
   {
    "slug": "japan-secondhand-shop",
