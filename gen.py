@@ -22610,7 +22610,8 @@ if _FS:
     if _up:
         _li = ''
         for x in _up:
-            _st = ('<span class="xbadge on">開賣中</span>' if x['start'] <= _now
+            _st = (f'<span class="xbadge on">{html.escape(x["badge"])}</span>' if x.get('badge')
+                   else '<span class="xbadge on">開賣中</span>' if x['start'] <= _now
                    else f'<span class="xbadge on">{_fsmd(x["start"])} 開賣</span>')
             _li += ('<li><div class="xh"><span class="xn">' + html.escape(x['who'] + '・' + x['name']) + '</span>'
                     + _st + f'<span class="xbadge">到 {_fsmd(x["end"])}</span></div>'
