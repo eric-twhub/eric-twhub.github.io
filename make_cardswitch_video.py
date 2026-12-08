@@ -29,7 +29,7 @@ _txt = RV._txt
 # key：線上表「卡片」欄的開頭；pct／amt／after 照圖卡；note 是畫面第三行
 ROWS = [
     dict(key='中信 uniopen 聯名卡', name='中信 uniopen', pct='11%', amt=6250, after='3%', note='免登錄・每月重算'),
-    dict(key='上海商銀小小兵回饋卡', name='小小兵回饋卡', pct='7.23%', amt=6000, after='2.23%', note='只限 Apple Pay・每月重算'),
+    dict(key='上海商銀小小兵回饋卡', name='上海商銀小小兵卡', pct='7.23%', amt=6000, after='2.23%', note='只限 Apple Pay・每月重算'),
     dict(key='台北富邦 J 卡', name='富邦 J 卡', pct='6%', amt=33333, after='3%', note='每季要搶登錄・每季重算'),
     dict(key='中信 LINE Pay 卡', name='中信 LINE Pay 卡', pct='5%', amt=20455, after='2.8%', note='每週二搶登錄・10～12 月合計'),
     dict(key='聯邦吉鶴卡', name='聯邦吉鶴卡', pct='5%', amt=40000, after='2.5%', note='前月帳單滿 3 萬・刷到 2 萬先降 4%'),
