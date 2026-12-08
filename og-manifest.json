@@ -21,19 +21,19 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,529 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,129 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$4,942 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$4,924 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
    "url": "/nagoya/",
    "h1": "台灣飛名古屋機票，票價每天更新",
-   "title": "名古屋機票｜台灣飛名古屋最低 NT$7,978 來回含稅（2026年更新）"
+   "title": "名古屋機票｜台灣飛名古屋最低 NT$7,975 來回含稅（2026年更新）"
   },
   {
    "slug": "sapporo",
@@ -51,7 +51,7 @@
    "slug": "hakodate",
    "url": "/hakodate/",
    "h1": "台灣飛函館機票，票價每天更新",
-   "title": "函館機票｜台灣虎航直飛，官網單程最低 NT$3,899（2026年更新）"
+   "title": "函館機票｜台灣虎航直飛，官網單程最低 NT$4,499（2026年更新）"
   },
   {
    "slug": "kobe",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,158"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,140"
   },
   {
    "slug": "oita",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$7,430"
+   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$7,412"
   },
   {
    "slug": "ishigaki",
@@ -183,7 +183,7 @@
    "slug": "aomori",
    "url": "/aomori/",
    "h1": "台灣飛青森機票，票價每天更新",
-   "title": "青森機票｜台灣飛青森最低 NT$14,011 來回含稅（2026年更新）"
+   "title": "青森機票｜台灣飛青森最低 NT$14,006 來回含稅（2026年更新）"
   },
   {
    "slug": "morioka",
@@ -256,6 +256,12 @@
    "url": "/taiwan-airport-parking/",
    "h1": "開車去機場，停哪裡？",
    "title": "機場停車怎麼停最省？四種停法的價差與哪張卡有免費停車"
+  },
+  {
+   "slug": "taiwan-airport-transfer",
+   "url": "/taiwan-airport-transfer/",
+   "h1": "不開車，怎麼去桃園機場？",
+   "title": "去桃園機場怎麼去最划算？機捷、客運、計程車、機場接送價差，凌晨班機怎麼辦"
   },
   {
    "slug": "japan-ski-baggage",
@@ -696,58 +702,58 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-08-taipei-okinawa",
-   "url": "/deals/2026-12-08-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,529 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,529 來回含稅｜台灣虎航 01/05 出發"
+   "slug": "deals-2026-12-09-taipei-okinawa",
+   "url": "/deals/2026-12-09-taipei-okinawa/",
+   "h1": "台北飛沖繩 NT$2,129 來回含稅｜台灣虎航 01/05 出發",
+   "title": "台北飛沖繩 NT$2,129 來回含稅｜台灣虎航 01/05 出發"
   },
   {
-   "slug": "deals-2026-12-08-kaohsiung-okinawa",
-   "url": "/deals/2026-12-08-kaohsiung-okinawa/",
+   "slug": "deals-2026-12-09-kaohsiung-okinawa",
+   "url": "/deals/2026-12-09-kaohsiung-okinawa/",
    "h1": "高雄飛沖繩 NT$2,985 來回含稅｜台灣虎航 01/05 出發",
    "title": "高雄飛沖繩 NT$2,985 來回含稅｜台灣虎航 01/05 出發"
   },
   {
-   "slug": "deals-2026-12-08-taipei-ishigaki",
-   "url": "/deals/2026-12-08-taipei-ishigaki/",
+   "slug": "deals-2026-12-09-taipei-ishigaki",
+   "url": "/deals/2026-12-09-taipei-ishigaki/",
    "h1": "台北飛石垣島 NT$3,642 來回含稅｜台灣虎航 01/12 出發",
    "title": "台北飛石垣島 NT$3,642 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-08-taichung-okinawa",
-   "url": "/deals/2026-12-08-taichung-okinawa/",
+   "slug": "deals-2026-12-09-taichung-okinawa",
+   "url": "/deals/2026-12-09-taichung-okinawa/",
    "h1": "台中飛沖繩 NT$3,885 來回含稅｜台灣虎航 01/04 出發",
    "title": "台中飛沖繩 NT$3,885 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-08-taipei-fukuoka",
-   "url": "/deals/2026-12-08-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$4,942 來回含稅｜台灣虎航 01/02 出發",
-   "title": "台北飛福岡 NT$4,942 來回含稅｜台灣虎航 01/02 出發"
+   "slug": "deals-2026-12-09-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-09-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/30 出發",
+   "title": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/30 出發"
   },
   {
-   "slug": "deals-2026-12-08-kaohsiung-fukuoka",
-   "url": "/deals/2026-12-08-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,324 來回含稅｜台灣虎航 12/30 出發",
-   "title": "高雄飛福岡 NT$5,324 來回含稅｜台灣虎航 12/30 出發"
+   "slug": "deals-2026-12-09-taipei-fukuoka",
+   "url": "/deals/2026-12-09-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,081 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台北飛福岡 NT$5,081 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-08-taipei-miyazaki",
-   "url": "/deals/2026-12-08-taipei-miyazaki/",
+   "slug": "deals-2026-12-09-taipei-miyazaki",
+   "url": "/deals/2026-12-09-taipei-miyazaki/",
    "h1": "台北飛宮崎 NT$5,537 來回含稅｜台灣虎航 12/14 出發",
    "title": "台北飛宮崎 NT$5,537 來回含稅｜台灣虎航 12/14 出發"
   },
   {
-   "slug": "deals-2026-12-08-transfer-fukuoka-kumamoto",
-   "url": "/deals/2026-12-08-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,217",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,217"
+   "slug": "deals-2026-12-09-transfer-fukuoka-kumamoto",
+   "url": "/deals/2026-12-09-transfer-fukuoka-kumamoto/",
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,235",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,235"
   },
   {
-   "slug": "deals-2026-12-08-transfer-fukuoka-nagasaki",
-   "url": "/deals/2026-12-08-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,105",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,105"
+   "slug": "deals-2026-12-09-transfer-fukuoka-nagasaki",
+   "url": "/deals/2026-12-09-transfer-fukuoka-nagasaki/",
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,123",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,123"
   },
   {
    "slug": "apple-japan-price",
@@ -891,7 +897,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 18 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 17 組"
   },
   {
    "slug": "japan-card-register",
@@ -2690,8 +2696,8 @@
   {
    "slug": "japan-night-observation-decks",
    "url": "/japan-night-observation-decks/",
-   "h1": "晚上開到 21 點以後的觀景台：117 處",
-   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 117 處看夜景（可以選日期）"
+   "h1": "晚上開到 21 點以後的觀景台：116 處",
+   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 116 處看夜景（可以選日期）"
   },
   {
    "slug": "osaka-nightlife",
@@ -3794,8 +3800,8 @@
   {
    "slug": "en-japan-night-observation-decks",
    "url": "/en/japan-night-observation-decks/",
-   "h1": "Night views in Japan: 117 observation decks open after 9 pm",
-   "title": "Best Night Views in Japan: 117 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
+   "h1": "Night views in Japan: 116 observation decks open after 9 pm",
+   "title": "Best Night Views in Japan: 116 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
   },
   {
    "slug": "en-okinawa-churaumi",
