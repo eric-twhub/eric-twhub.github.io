@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-08-taipei-ishigaki",
- "generated": "2026-12-08 01:04",
+ "generated": "2026-12-08 09:53",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3638,
+  "price": 3642,
   "dep": "2027-01-12",
   "ret": "2027-01-16",
   "dept": "06:35",
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 3999,
+   "price": 4003,
    "dep": "2027-01-01",
    "ret": "2027-01-08",
    "dept": "06:35",
@@ -55,7 +55,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 7123,
+   "price": 7121,
    "dep": "2027-01-11",
    "ret": "2027-01-16",
    "dept": "06:35",
@@ -65,7 +65,7 @@
    "dur": 380,
    "dur_to": 145,
    "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/TPE1101ISG16011?t=IT17996493001799671500000310TPEOKAISG18000915001800092100000070ISGTPE_dc6d8961d4939b6c6e4187a018b02889_17961&search_date=07122026&expected_price_uuid=01a25137-7f4b-8040-6351-cc756da18e73&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K2BRIMVTdVauqp8z7O2vXw&expected_price_source=share&expected_price_currency=twd&expected_price=7123&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1101ISG16011?t=IT17996493001799671500000310TPEOKAISG18000915001800092100000070ISGTPE_dc6d8961d4939b6c6e4187a018b02889_17961&search_date=07122026&expected_price_uuid=01a25137-7f4b-8040-6351-cc756da18e73&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K2BRIMVTdVauqp8z7O2vXw&expected_price_source=share&expected_price_currency=twd&expected_price=7121&marker=775639"
   },
   {
    "o": "TPE",
