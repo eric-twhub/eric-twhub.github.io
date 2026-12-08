@@ -42283,6 +42283,37 @@ def _fd_trip(hid, sub, cid):
     q['trip_sub1'] = sub
     return 'https://tw.trip.com/hotels/detail/?' + urllib.parse.urlencode(q)
 
+# 車站美食頁「搭巴士去機場、迪士尼」段：資料在 station-bus.json（官網時刻，checked 超過 120 天整段不出現）。
+_FD_BUS = json.load(open('station-bus.json', encoding='utf-8')) if os.path.exists('station-bus.json') else {}
+
+
+def _fd_bus_on(slug):
+    B = _FD_BUS.get(slug)
+    return B if B and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(B['checked'])).days <= 120 else None
+
+
+def _fd_bus(slug, st):
+    B = _fd_bus_on(slug)
+    if not B:
+        return ''
+    cards = ''.join(
+        f'<div><h3>往{html.escape(r["to"])}</h3><dl>'
+        f'<dt>路線</dt><dd>{html.escape(r["name"])}（{html.escape(r["by"])}）</dd>'
+        f'<dt>票價</dt><dd>{html.escape(r["fare"])}</dd>'
+        f'<dt>要多久</dt><dd>{html.escape(r["time"])}</dd>'
+        f'<dt>{html.escape(st)}發車</dt><dd>{"、".join(r["deps"])}（一天 {len(r["deps"])} 班）</dd>'
+        f'<dt>怎麼付</dt><dd>{html.escape(r["pay"])}；{html.escape(r["res"])}。</dd>'
+        f'<dt>回程</dt><dd>{html.escape(r["back"])}。</dd>'
+        f'<dt>出處</dt><dd>{_alp_lk(r["src"], r["src_name"] + "官網時刻表")}</dd></dl></div>'
+        for r in B['routes'])
+    return (f'<h2 id="bus">從{html.escape(st)}搭巴士去機場、迪士尼</h2>'
+            f'<p>{html.escape(st)}有直達巴士到羽田、成田和東京迪士尼，拖行李不用轉車。上車處在{html.escape(B["stop"])}'
+            f'（{_alp_lk(B["map"], "巴士公司標的位置")}）。{html.escape(B["stop_note"])}</p>'
+            f'<div class="xv">{cards}</div>'
+            + (f'<p>{html.escape(B["extra"])}（{_alp_lk(B["extra_src"], "東京空港交通")}）</p>' if B.get('extra') else '')
+            + f'<p class="disc">時刻與票價是 {B["checked"]} 各巴士公司官網上的值，會改點；塞車會晚到，趕飛機請抓寬一點，出發前再看一次官網。</p>')
+
+
 def _fd_hotels(F, slug, checked, city):
     track = f'ad_{city}_{slug}-food_hotel'
     _aff = '&'.join(f'{k}={v}' for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
@@ -42350,6 +42381,10 @@ for _fd_slug, F in FD['stations'].items():
     _tldr.append(f'<li><b>Tabelog 標了有多語言菜單的 {len(_multi)} 家</b>：清單裡標「多語言菜單」的那幾家；Tabelog 沒寫是哪幾種語言。</li>')
     if _sora:
         _tldr.append(f'<li><b>晴空塔城 Solamachi 裡就有 {len(_sora)} 家</b>：店名有「Solamachi」的那幾家，不用出站外找。</li>')
+    _bus = _fd_bus_on(_fd_slug)
+    if _bus:
+        _tldr.append(f'<li><b>有直達巴士去機場和迪士尼</b>：' + '、'.join(f'{r["to"]} {r["fare"].split("、")[0].replace("大人 ", "")}' for r in _bus['routes'])
+                     + f'，上車處在{html.escape(_bus["stop"])}，<a href="#bus">時刻在下面</a>。</li>')
     _faq = [
         (f'{_nm}附近有 Tabelog 百名店嗎？',
          f'這頁收了 {len(_hy)} 家（{_ck} 查）：' + '、'.join(f'{r["zh"]}（{_FD_HY.get(r["hy"][4:], r["hy"][4:])}）' for r in _hy[:12])
@@ -42359,6 +42394,11 @@ for _fd_slug, F in FD['stations'].items():
          + (f'離{_st}站 {_top["dist"]} 公尺' if _top['near'] == _st else f'最近的車站是{_top["near"]}站（{_top["dist"]} 公尺）')
          + f'（{_ck} 查，分數會變）。'),
     ]
+    if _bus:
+        _faq.append((f'住{_st}要怎麼去機場、迪士尼？',
+                     f'{_st}有直達巴士，上車處在{_bus["stop"]}：'
+                     + '；'.join(f'往{r["to"]}{r["fare"]}、{r["time"].split("（")[0]}、一天 {len(r["deps"])} 班' for r in _bus['routes'])
+                     + f'（{_bus["checked"]} 官網時刻）。'))
     if _ramen:
         _faq.append((f'{_nm}附近有便宜的拉麵嗎？',
                      f'這頁的正餐裡有 {len(_ramen)} 家拉麵、沾麵或拌麵，例如'
@@ -42386,6 +42426,7 @@ for _fd_slug, F in FD['stations'].items():
         f'最近的不是{_st}站時會寫出是哪一站。</p>'
       + '<ul class="xl">' + ''.join(_fd_li(r, _st, _city) for r in _main) + '</ul>'
       + _fd_hotels(F, _fd_slug, _ck, _city)
+      + _fd_bus(_fd_slug, _st)
       + f'<h2>甜點、麵包、咖啡 {len(_sw)} 家</h2>'
       + '<ul class="xl">' + ''.join(_fd_li(r, _st, _city) for r in _sw) + '</ul>'
       + '<h2>怎麼挑的</h2><ul class="pick">'
