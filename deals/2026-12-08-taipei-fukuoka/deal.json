@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-08-taipei-fukuoka",
- "generated": "2026-12-08 13:57",
+ "generated": "2026-12-08 14:13",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -53,25 +53,6 @@
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 6645,
-   "dep": "2026-12-27",
-   "ret": "2027-01-01",
-   "dept": "06:45",
-   "rett": "10:55",
-   "rt": true,
-   "tr": 0,
-   "dur": 300,
-   "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-27&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "TPE",
-   "d": "FUK",
    "air": "AK",
    "airname": "馬來西亞亞航",
    "cls": "lcc",
@@ -86,6 +67,25 @@
    "dur_to": 145,
    "gate": "Trip.com",
    "url": "https://www.aviasales.com/search/TPE1201FUK14011?t=AK17997543001799766600000145TPEFUK17999448001799951400000170FUKTPE_c74c8b69cda19f65891aa3381804de87_17366&search_date=04122026&expected_price_uuid=01a24063-7972-8040-2014-5cf747e2198c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o4IUsYGXqTLT5W2KLHgW4w&expected_price_source=share&expected_price_currency=twd&expected_price=6933&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6945,
+   "dep": "2026-12-28",
+   "ret": "2027-01-01",
+   "dept": "06:45",
+   "rett": "10:55",
+   "rt": true,
+   "tr": 0,
+   "dur": 300,
+   "dur_to": 135,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }

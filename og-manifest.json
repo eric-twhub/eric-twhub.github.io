@@ -27,7 +27,7 @@
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$4,924 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$5,324 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -135,13 +135,13 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,140"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,540"
   },
   {
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣飛大分・別府最低 NT$6,989 來回含稅（2026年更新）"
+   "title": "大分・別府機票｜台灣飛大分・別府最低 NT$7,337 來回含稅（2026年更新）"
   },
   {
    "slug": "miyazaki",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$7,412"
+   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$7,812"
   },
   {
    "slug": "ishigaki",
@@ -720,34 +720,34 @@
    "title": "台中飛沖繩 NT$4,342 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-08-kaohsiung-fukuoka",
-   "url": "/deals/2026-12-08-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/18 出發",
-   "title": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/18 出發"
-  },
-  {
    "slug": "deals-2026-12-08-taipei-miyazaki",
    "url": "/deals/2026-12-08-taipei-miyazaki/",
    "h1": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發",
    "title": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發"
   },
   {
+   "slug": "deals-2026-12-08-kaohsiung-fukuoka",
+   "url": "/deals/2026-12-08-kaohsiung-fukuoka/",
+   "h1": "高雄飛福岡 NT$5,324 來回含稅｜台灣虎航 12/18 出發",
+   "title": "高雄飛福岡 NT$5,324 來回含稅｜台灣虎航 12/18 出發"
+  },
+  {
    "slug": "deals-2026-12-08-taipei-fukuoka",
    "url": "/deals/2026-12-08-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發",
-   "title": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發"
+   "h1": "台北飛福岡 NT$6,168 來回含稅｜台灣虎航 01/03 出發",
+   "title": "台北飛福岡 NT$6,168 來回含稅｜台灣虎航 01/03 出發"
   },
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-08-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,235",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,235"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,835",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,835"
   },
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-08-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,123",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,123"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,723",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,723"
   },
   {
    "slug": "apple-japan-price",
