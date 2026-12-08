@@ -2638,6 +2638,7 @@ def topnav(cur=''):
             + link('/japan-payment/', '📲 日本怎麼付錢')
             + link('/japan-transit-card/', '🚃 西瓜卡怎麼儲值')
             + link('/taiwan-airport-parking/', '🅿️ 機場停車')
+            + link('/taiwan-airport-transfer/', '🚌 去桃園機場怎麼去')
             + '<hr><b>租車自駕</b>'
             + link('/japan-driving-licence/', '🚗 駕照日文譯本')
             + link('/japan-rentacar-noc/', '🚗 租車的 NOC')
@@ -2889,6 +2890,7 @@ _AD_MAP = [
     ('japan-tateyama-kurobe', 'activity'), ('japan-kamikochi', 'activity'),
     ('kumamoto/ouenwari', 'esim'),
     ('taiwan-airport-parking', 'transfer'),
+    ('taiwan-airport-transfer', 'esim'),
     ('japan-flight-fuji', 'activity2'),
     ('hotel-price-check', 'transfer'), ('threads-japan', 'activity2'),
     ('japan-flight-good-times', 'activity2'),
@@ -4268,7 +4270,7 @@ _STK_PREFIX = sorted({
     '/tokyo/subway-ticket/': 'st/subway',
     '/apple-japan-price/': 'st/phoneprice', '/iphone-cost/': 'st/phoneprice', '/iphone-duo/': 'st/phoneprice',
     '/japan-camera-price/': 'st/camera', '/japan-dyson-price/': 'st/dryer', '/japan-panasonic-dryer/': 'st/dryer',
-    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car',
+    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car', '/taiwan-airport-transfer/': 'st/car',
     '/japan-travel-rules/': 'st/luggage', '/japan-travel-insurance/': 'st/luggage', '/japan-jttp/': 'st/luggage',
     '/japan-flight-baggage/': 'st/luggage', '/japan-flight-seat/': 'st/seat', '/japan-flight-fuji/': 'st/plane-fuji',
     '/japan-airport-last-train/': 'st/nighttrain', '/taiwan-holiday-': 'st/calendar', '/japan-holiday-calendar/': 'st/calendar',
@@ -7600,6 +7602,8 @@ if os.path.exists('parking.json'):
       + ''.join(f'<li>{html.escape(u)}</li>' for u in PK['unverified'])
       + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/taiwan-airport-transfer/")}"><b>🚌 不開車怎麼去機場</b>'
+        f'<s>機捷、客運、接送價差與早班機</s></a>'
       + f'<a class="ct" href="{U("/japan-credit-card/")}"><b>💳 旅日信用卡</b>'
         f'<s>日本回饋高的那幾張沒有停車</s></a>'
       + f'<a class="ct" href="{U("/japan-card-register/")}"><b>📆 登錄日曆</b>'
@@ -7611,6 +7615,173 @@ if os.path.exists('parking.json'):
         f'多數標 2026 年全年，每年底要重查。</p>'
       + foot())
     pages.append(('/taiwan-airport-parking/', 0.7))
+
+# ---------- 不開車，怎麼去桃園機場 ----------
+# 2026-12-08 使用者轉來一則 Threads 機場接送推薦碼貼文（「雙北到機場 2 人座 539」），
+# 要做「去桃園機場怎麼去」比價頁。大眾運輸與計程車只收官方數字；平台價格是當天看到的，
+# klook_checked 超過 45 天就不顯示，只留按鈕。停車那一頁講開車，這一頁講不開車，兩頁互連。
+if os.path.exists('airport-transfer.json'):
+    AT = json.load(open('airport-transfer.json', encoding='utf-8'))
+    _at_age = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(AT['klook_checked'])).days
+    _at_price_ok = _at_age <= 45
+    _at_md = lambda s: f'{int(s[5:7])}/{int(s[8:10])}'
+    _at_nt = lambda v: money(v) if isinstance(v, int) else 'NT$' + html.escape(str(v))
+
+    def _at_go(r):
+        if r.get('klook'):
+            return klook(r['src'], 'transfer')
+        if r.get('kkday'):
+            return kkday(r['src'], 'taiwan-airport-transfer', 'compare')
+        return r['src']
+
+    _at_cmp = ''
+    for r in AT['compare']['rows']:
+        ad = r.get('klook') or r.get('kkday')
+        if ad and not _at_price_ok:
+            cells = '<td colspan="3" class="dimcell">價格會變，看平台頁面</td>'
+        else:
+            cells = ''.join(f'<td>{_at_nt(r[k])}</td>' for k in ('one', 'two', 'four'))
+        rel = 'nofollow noopener sponsored' if ad else 'nofollow noopener'
+        _at_cmp += (f'<tr><td><b>{html.escape(r["name"])}</b>'
+                    + (' <span class="tg">廣告</span>' if ad else '') + '</td>'
+                    + cells
+                    + f'<td class="nm">{html.escape(r["time"])}</td><td class="nm">{html.escape(r["first"])}</td>'
+                    f'<td class="nm">{html.escape(r["catch"])}　<a href="{html.escape(_at_go(r))}" target="_blank" '
+                    f'rel="{rel}">{"平台頁面" if ad else "官方資料"}</a></td></tr>')
+
+    _at_viral = ''.join(f'<tr><td class="nm warn">{html.escape(a)}</td><td class="nm">{html.escape(b)}</td></tr>'
+                        for a, b in AT['viral']['rows'])
+    _at_early = ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td class="nm">{html.escape(b)}</td></tr>'
+                        for a, b in AT['early']['rows'])
+    _at_orig = ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td>{html.escape(b)}</td><td class="nm">{html.escape(c)}</td>'
+                       f'<td class="nm">{html.escape(d)}</td><td class="nm">{html.escape(e)}</td></tr>'
+                       for a, b, c, d, e in AT['origins']['rows'])
+    _at_itci = ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td>{html.escape(b)}</td><td class="nm">{html.escape(c)}</td></tr>'
+                       for a, b, c in AT['itci']['rows'])
+
+    # Klook 客運票：有到期日的商品過期就不放
+    _at_kl = [k for k in AT['klook'] if not k.get('until') or k['until'] >= TODAY]
+    _at_ads = ''.join(
+        f'<a class="cta" href="{klook(k["url"], "transfer")}" target="_blank" rel="nofollow noopener sponsored">'
+        '<span class="ci">🚌</span><span class="ct">'
+        f'<b>Klook：{html.escape(k["title"])}</b>'
+        f'<s>' + html.escape('、'.join(f'{p}{" " + v if _at_price_ok else ""}' for p, v in k['plans'])
+                            + (f'（{_at_md(AT["klook_checked"])} 查）' if _at_price_ok else '')
+                            + '。' + k['note']) + '</s></span><span class="ca">→</span></a>'
+        for k in _at_kl)
+    _at_kk = (f'<a class="cta" href="{kkday(AT["compare"]["rows"][3]["src"], "taiwan-airport-transfer", "adbox")}" '
+              'target="_blank" rel="nofollow noopener sponsored"><span class="ci">🚕</span><span class="ct">'
+              '<b>KKday：桃園機場接送（送機、接機都能訂）</b>'
+              '<s>輸入上車地點、時間和人數，列出可選車型與價格</s></span><span class="ca">→</span></a>')
+    _at_adbox = ('<aside class="adbox mid"><div class="adhd"><i>廣告</i><span>以下是聯盟連結，透過它訂購本站會拿到分潤，'
+                 '你付的價格不變。本站不保證是最低價，價格以平台頁面為準。</span></div><div class="adbd">'
+                 + _at_kk + _at_ads + '</div></aside>')
+
+    _C = AT['compare']['rows']
+    at_faq = [
+     ('從台北車站去桃園機場，最便宜怎麼去？',
+      '一個人的話，國光 1819 客運四排座 133 元最便宜，三排座 164 元；機捷 160 元。'
+      '回國也打算搭 1819 的話，Klook 上的 1819 來回票一人 250 元，去程限兌換當天、回程半年內用完。'
+      '機捷比客運快，直達車到第一航廈 36 分，1819 約 55 分。'),
+     ('早上 6、7 點的班機，要怎麼去桃園機場？',
+      '機捷最早一班直達車 05:30 從台北車站發車、06:06 到第一航廈，來不及。'
+      '國光 1819 從台北轉運站 24 小時都有車，半夜 00:00 到 06:00 有十幾班；板橋 1962 首班 04:30、'
+      '信義區 1960 首班 04:40；新竹 1250 半夜 00:00、02:00、04:00 也有車。計程車和預約接送 24 小時。'),
+     ('Threads 上說機場接送 2 人只要 539 元，是真的嗎？',
+      '那是業者 ZEMO 離峰時段用折扣碼的最低價，貼文作者自己在留言補充好時段沒折這麼多。'
+      'ZEMO 官網的機場接送頁自己就公開一組折扣碼 OFFPEAK，同樣寫最低 49 折，夜間每趟另加 211 元，'
+      '報價要登入後才看得到。'),
+     ('幾個人一起去，搭計程車或包車比較划算嗎？',
+      f'人越多差越少。兩個人搭機捷 320 元，KKday 預約接送 5 人座從 773 元起；'
+      f'四個人搭機捷 640 元，9 人座從 1,181 元起，只差 541 元，還能在家門口上車。'
+      '5 人座建議坐 3 個人，4 個人加大行李就要訂 9 人座。'),
+     ('虎航、樂桃可以在台北車站預辦登機嗎？',
+      '台灣虎航只能在機捷 A3 新北產業園區站辦，台北車站 A1 不行；樂桃、捷星、酷航兩站都不能用。'
+      'A1 台北車站能用的是中華、華信、長榮、立榮、國泰、星宇。兩站都要在起飛前 3 小時辦完。'),
+     ('搭機捷去機場有優惠嗎？',
+      '一般悠遊卡沒有折扣，7 折只給桃園市民卡。有基北北桃都會通（1,200 元、30 天）的人，'
+      '使用須知寫明涵蓋整條機場捷運，從台北車站搭到機場不用另外付錢。'),
+     ('從機場搭排班計程車回台北要多少錢？',
+      '排班計程車官網列的從機場到台北市參考價是 1,200 到 1,900 元。機場排班計程車照跳表收費，'
+      '續程加收 15% 停留服務費，國道通行費另計。'),
+    ]
+    at_html = ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>'
+                      + html.escape(a) + '</div></details>' for q, a in at_faq)
+    at_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+        for q, a in at_faq]}, ensure_ascii=False)
+
+    _V = AT['viral']
+    write('taiwan-airport-transfer/index.html',
+      head('去桃園機場怎麼去最划算？機捷、客運、計程車、機場接送價差，凌晨班機怎麼辦',
+           '從台北車站去桃園機場：機捷 160 元、國光 1819 客運 133 元起、預約接送 773 元起。'
+           '機捷首班 06:06 才到機場，早班機要靠 24 小時的 1819 客運或叫車。'
+           '虎航只能在 A3 預辦登機，樂桃、捷星、酷航都不能用。',
+           'taiwan-airport-transfer/',
+           '<script type="application/ld+json">' + at_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('去桃園機場怎麼去', None)])
+      + '<h1>不開車，怎麼去桃園機場？</h1>'
+      + '<p class="lede">機捷、客運、計程車、預約接送，各自要多少錢、最早幾點有車。'
+        '早班機和廉航旅客要注意的地方特別多，這一頁一起整理。</p>'
+      + f'<div class="today"><div class="tday">查證於 {AT["checked"]}</div>'
+        '<div class="tans">白天搭機捷最快，06:00 前要到機場只剩 1819 客運和叫車</div>'
+        f'<div class="tsub">台北車站出發，一個人：機捷 160 元、1819 客運 133 元起、預約接送 773 元起</div></div>'
+      + f'<h2 id="{_hid(_V["title"])}">{html.escape(_V["title"])}</h2>'
+      + f'<p class="lede">{html.escape(_V["intro"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>貼文說的</th><th>實際上</th></tr></thead><tbody>'
+      + _at_viral + '</tbody></table></div>'
+      + f'<p class="disc">{html.escape(_V["honest"])}出處：<a href="{_V["src"]}" rel="nofollow noopener" '
+        f'target="_blank">ZEMO 機場接送說明</a>。</p>'
+      + f'<h2 id="{_hid(AT["compare"]["title"])}">{html.escape(AT["compare"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(AT["compare"]["intro"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>去法</th><th>1 人</th><th>2 人</th><th>4 人</th>'
+        '<th>車程</th><th>最早</th><th>要注意</th></tr></thead><tbody>'
+      + _at_cmp + '</tbody></table></div>'
+      + f'<div class="tldr"><ul><li><b>{html.escape(AT["compare"]["note"])}</b></li>'
+        f'<li>{html.escape(AT["compare"]["kkday_note"])}</li></ul></div>'
+      + (f'<p class="disc">平台價格是 {_at_md(AT["klook_checked"])} 在 Klook、KKday 頁面上看到的，會隨時調整。</p>'
+         if _at_price_ok else '')
+      + _at_adbox
+      + f'<h2 id="{_hid(AT["early"]["title"])}">{html.escape(AT["early"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(AT["early"]["lede"])}</p>'
+      + '<h3>06:00 以前就有車的</h3>'
+      + '<div class="tw"><table><thead><tr><th>路線</th><th>06:00 前的發車時間</th></tr></thead><tbody>'
+      + _at_early + '</tbody></table></div>'
+      + f'<div class="tldr"><ul><li><b>{html.escape(AT["early"]["checkin"])}</b></li>'
+        f'<li>{html.escape(AT["early"]["car"])}</li></ul></div>'
+      + f'<p class="disc">客運時刻是交通部公路局公路客運即時動態資訊網 {_at_md(AT["checked"])} 的平日時刻表，'
+        f'實際班次以業者公告為準。<a href="{AT["early"]["src"]}" rel="nofollow noopener" target="_blank">1819 時刻表</a>。</p>'
+      + f'<h2 id="{_hid(AT["origins"]["title"])}">{html.escape(AT["origins"]["title"])}</h2>'
+      + '<div class="tw"><table><thead><tr><th>從哪出發</th><th>搭什麼</th><th>全票（元）</th>'
+        '<th>車程</th><th>班次</th></tr></thead><tbody>' + _at_orig + '</tbody></table></div>'
+      + f'<p class="disc">{html.escape(AT["origins"]["note"])}'
+        f'路線清單見<a href="{AT["origins"]["src"]}" rel="nofollow noopener" target="_blank">桃園機場客運資訊</a>。</p>'
+      + f'<h2 id="{_hid(AT["itci"]["title"])}">{html.escape(AT["itci"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(AT["itci"]["lede"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>站</th><th>開放時間</th><th>可辦理的航空公司</th></tr></thead><tbody>'
+      + _at_itci + '</tbody></table></div>'
+      + f'<div class="tldr"><ul><li><b>{html.escape(AT["itci"]["lcc"])}</b></li></ul></div>'
+      + f'<p class="disc">出處：<a href="{AT["itci"]["src"]}" rel="nofollow noopener" target="_blank">桃園機場預辦登機</a>。'
+        '各航空公司的規定以官網為準。</p>'
+      + f'<h2 id="{_hid(AT["pass"]["title"])}">{html.escape(AT["pass"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(AT["pass"]["body"])}</p>'
+      + f'<p class="disc">出處：<a href="{AT["pass"]["src"]}" rel="nofollow noopener" target="_blank">基北北桃都會通使用須知</a>。</p>'
+      + '<h2>這一頁查不到的</h2>'
+      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<div class="tldr"><ul>'
+      + ''.join(f'<li>{html.escape(u)}</li>' for u in AT['unverified'])
+      + '</ul></div>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/taiwan-airport-parking/")}"><b>🅿️ 開車去機場停哪裡</b>'
+        f'<s>官方貨運區停車場每日 250 元</s></a>'
+      + f'<a class="ct" href="{U("/airport-lounge/")}"><b>🛋️ 機場貴賓室怎麼進</b>'
+        f'<s>早到了可以去哪裡等</s></a>'
+      + f'<a class="ct" href="{U("/deals/")}"><b>🔥 機票特價</b><s>每日更新</s></a></div>'
+      + '<h2>常見問題</h2>' + at_html
+      + f'<p class="disc">票價、時刻與平台價格會調整，本頁查證於 {AT["checked"]}，'
+        '出發前請以機場、桃捷、客運業者與平台頁面為準。</p>'
+      + foot())
+    pages.append(('/taiwan-airport-transfer/', 0.6))
 
 # ---------- 雪具託運 ----------
 # 「雪具託運」是明確的搜尋意圖，而且季節性強（雪季 12 月起，現在正在訂機票）。
@@ -44703,6 +44874,8 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 去桃園機場
+    ['機場接送', '送機', '接機', '機場包車', '機場計程車', '機捷', '機場捷運', '1819', '國光客運', '機場巴士', '機場客運', '預辦登機', '怎麼去機場', '去機場', 'zemo'],
     # 貴賓室
     ['貴賓室', '機場貴賓室', '機場休息室', '候機室', 'カードラウンジ', 'pp卡', 'priority pass', '龍騰出行', 'dragonpass'],
     # 天氣
