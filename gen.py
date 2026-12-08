@@ -3613,6 +3613,28 @@ def cta(kind, city_name, hotel_city, headline, sub, track='', ci='', co=''):
             + (agoda_alt(hotel_city, city_name, ci, co) if kind == 'hotel' and 'trip.com' in _h else '')
             + (trip_code_line('car_first') if kind == 'car' and 'trip.com' in _h else ''))
 
+# Trip.com 聯盟後台「Dynamic Banner」：有飯店照片、星級、評分、價格的輪播圖卡（iframe）。
+# 2026-12-08 使用者看到 Threads 上 Trip.com 連結的照片預覽，要「先在一頁試做看看」。
+# 後台目的地只能選到城市，輪播哪幾間由 Trip.com 自動挑（建立時預覽看到兩國的二星、
+# 只有 2 則評論的民宿），所以只放在城市頁，不放有自己篩選條件的車站住宿清單旁邊。
+# 鍵是城市頁 slug，值是後台的 Ad ID；要擴大到其他城市，先在後台建一個該城市的 banner。
+_TRIP_DYN = {'tokyo': 'DB21945674'}
+
+def trip_dynbanner(slug, name):
+    adid = _TRIP_DYN.get(slug)
+    if not adid:
+        return ''
+    _q = urllib.parse.urlsplit(P['hotel']['template']).query
+    _aff = '&'.join(f'{k}={v}' for k, v in urllib.parse.parse_qsl(_q) if k in ('Allianceid', 'SID'))
+    src = f'https://tw.trip.com/partners/ad/{adid}?{_aff}&trip_sub1={slug}.dynbanner'
+    return ('<aside class="adbox mid"><div class="adhd"><i>廣告</i>'
+            f'<span>Trip.com 自動輪播的{html.escape(name)}住宿。照片、評分、價格都由 Trip.com 帶入，'
+            '不是本站挑選或查證的，價格與空房以點進去的頁面為準。</span></div>'
+            '<div class="adbd" style="display:flex;justify-content:center">'
+            f'<iframe src="{html.escape(src)}" title="Trip.com {html.escape(name)}住宿廣告" '
+            'width="300" height="250" loading="lazy" scrolling="no" '
+            'style="border:0;max-width:100%;display:block"></iframe></div></aside>')
+
 def partner_links(city_name, hotel_city, slug=None):
     """保留給尚未改為情境式配置的頁面（航線頁、deal 貼文），至多兩個連結。"""
     keys = ['hotel', 'esim']
@@ -4846,6 +4868,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
         if hotelcity in ((P['hotel'].get('city_ids') or {})) and _tlbl:
             body += cta('hotel', name, hotelcity, f'機票之外，{name}住宿也一起查',
                         _tlbl, track=f'{slug}.hotel_top', ci=_tci, co=_tco)
+            body += trip_dynbanner(slug, name)
         elif _tlbl and agoda_url(hotelcity, _tci, _tco):
             # 沒有 Trip.com 城市 ID 的 27 城走 Agoda，一樣帶這組日期
             _tau = agoda_url(hotelcity, _tci, _tco)
