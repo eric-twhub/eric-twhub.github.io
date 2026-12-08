@@ -2199,6 +2199,20 @@ border-radius:8px;background:var(--acc);color:#fff;cursor:pointer;flex:0 0 auto}
 .wxc{font-size:.82rem;color:var(--dim);margin-top:2px}
 .wxf{font-size:.74rem;color:var(--dim);margin-top:4px}
 .wjump{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.lng{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 15px;margin:12px 0}
+.lngh{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.lngh h3{margin:0;font-size:1.02rem}
+.lngs{font-size:.74rem;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.lngs.after{background:#dcfce7;color:#166534}
+.lngs.before{background:#fef3c7;color:#92400e}
+.lngw{margin:6px 0;font-size:.9rem;color:var(--dim)}
+.lng ul{margin:6px 0;padding-left:1.1em;font-size:.9rem}
+.lng li b{margin-right:6px}
+.lngsrc{margin:4px 0 0;font-size:.8rem}
+.lngad{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.lngad>.tg,.lngsrc .tg{background:var(--line);color:var(--dim)}
+.lngad .cta{margin-top:6px}
+.lngah{margin-top:26px;font-size:1.15rem}
 .wjump a{font-size:.85rem;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none}
 .wx:target{box-shadow:0 0 0 2px var(--acc)}
 '''
@@ -2469,6 +2483,7 @@ def topnav(cur=''):
     # 上網、租車、末班車那些是訂完票之後的事，混進來使用者找不到。
     kinds = (link('/japan-flight-good-times/', '☀️ 早去晚回')
              + link('/deals/', '🔥 今日特價')
+            + link('/airport-lounge/', '🛋️ 機場貴賓室怎麼進')
             + link('/japan-flight-baggage/', '🧳 廉航行李費')
             + link('/japan-flight-seat/', '💺 選位要錢嗎')
             + link('/japan-flight-fuji/', '🗻 看富士山坐哪邊')
@@ -2869,6 +2884,7 @@ _AD_MAP = [
     ('japan-payment', 'esim'),
     ('japan-transit-card', 'transport'),
     ('japan-weather', 'esim'),
+    ('airport-lounge', 'transfer'),
     ('japan-jr-pass', 'transport'), ('japan-shinkansen-luggage', 'transport'), ('japan-smart-ex', 'transport'), ('japan-disney-dpa', 'activity'),
     ('japan-tateyama-kurobe', 'activity'), ('japan-kamikochi', 'activity'),
     ('kumamoto/ouenwari', 'esim'),
@@ -4189,7 +4205,7 @@ _STK_PREFIX = sorted({
     '/japan-tokyo-tower/': 'xmas/tower', '/japan-skytree/': 'xmas/skytree', '/japan-chiikawa-park/': 'xmas/gift',
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
-    '/japan-weather/': 'st/calendar', '/taiwan-weather/': 'st/calendar',
+    '/japan-weather/': 'st/calendar', '/taiwan-weather/': 'st/calendar', '/airport-lounge/': 'st/plane',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier', '/japan-ski/': 'st/skier',
     '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
@@ -41976,6 +41992,151 @@ if os.path.exists('secondhand.json'):
     pages.append(('/japan-secondhand-shop/', 0.6))
     print('   二手店頁：', len(_sh_shops), '家、店舖', sum(len(s['stores']) for s in _sh_shops), '間')
 
+# ---------- 機場貴賓室怎麼進（/airport-lounge/） ----------
+# 2026-12-08 使用者看到 Threads「小資族有什麼卡能進貴賓室」那串，要整理台灣出發和日本回程的貴賓室，旁邊放 Klook 單次購買的廣告。
+# 資料在 lounges.json：各機場官網、營運商官網、PP／龍騰官網、銀行官網查證。Klook 價格會變，klook_checked 超過 45 天就不顯示價格，只留按鈕。
+if os.path.exists('lounges.json'):
+    LGD = json.load(open('lounges.json', encoding='utf-8'))
+    _lg_age = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(LGD['klook_checked'])).days
+    _lg_price_ok = _lg_age <= 45
+    _lg_md = lambda s: f'{int(s[5:7])}/{int(s[8:10])}'
+    _lg_lbl = [('pp', 'Priority Pass'), ('dp', '龍騰出行'), ('rakuten', '台灣樂天卡'), ('jcb', 'JCB'),
+               ('bank', '台灣的信用卡'), ('card', '信用卡'), ('walkin', '現場付費'), ('note', '注意')]
+
+    _lg_seen = set()
+
+    def _lg_ad(kid):
+        k = LGD['klook'].get(kid)
+        if not k:
+            return ''
+        # 同一個商品涵蓋好幾間（桃園環亞 4 間），大按鈕只放第一次，後面放一行小連結
+        if kid in _lg_seen:
+            return (f'<p class="lngsrc"><span class="tg">廣告</span> <a href="{klook(k["url"], "transfer")}" target="_blank" '
+                    f'rel="nofollow noopener sponsored">Klook 單次購買（和上面同一個商品）</a></p>')
+        _lg_seen.add(kid)
+        pl = ('、'.join(f'{p}{" " + v if _lg_price_ok else ""}' for p, v in k['plans'])
+              + (f'（{_lg_md(LGD["klook_checked"])} 查）' if _lg_price_ok else ''))
+        return ('<div class="lngad"><span class="tg">廣告</span>'
+                f'<a class="cta" href="{klook(k["url"], "transfer")}" target="_blank" rel="nofollow noopener sponsored">'
+                '<span class="ci">🛋️</span><span class="ct">'
+                f'<b>Klook 單次購買：{html.escape(k["title"])}</b>'
+                f'<s>{html.escape(pl)}</s></span><span class="ca">→</span></a>'
+                + (f'<p class="disc">{html.escape(k["note"])}。實際價格以 Klook 頁面為準。</p>' if k.get('note') else '')
+                + '</div>')
+
+    def _lg_card(l):
+        w = l['ways']
+        side = '出境後' if l['side'] == 'after' else '出境前（安檢前）'
+        rows = ''.join(f'<li><b>{lb}</b>{html.escape(w[k])}</li>' for k, lb in _lg_lbl if w.get(k))
+        return (f'<div class="lng"><div class="lngh"><h3>{html.escape(l["name"])}</h3>'
+                f'<span class="lngs {l["side"]}">{side}</span></div>'
+                f'<p class="lngw">{html.escape(l["term"])}・{html.escape(l["where"])}<br>'
+                f'⏰ {html.escape(l["hours"])}' + (f'　🍽️ {html.escape(l["food"])}' if l.get('food') else '') + '</p>'
+                + (f'<ul>{rows}</ul>' if rows else '')
+                + f'<p class="lngsrc"><a href="{html.escape(l["src"])}" target="_blank" rel="nofollow noopener">官方資料</a></p>'
+                + (_lg_ad(w['klook']) if w.get('klook') else '')
+                + '</div>')
+
+    def _lg_air(a):
+        return (f'<h3 class="lngah" id="{a["id"]}">{html.escape(a["name"])}</h3>'
+                f'<p>{html.escape(a["intro"])}</p>'
+                + ''.join(_lg_card(l) for l in a['lounges'])
+                + (f'<p class="disc">{html.escape(a["pp_extra"])}</p>' if a.get('pp_extra') else ''))
+
+    _lg_tw = [a for a in LGD['airports'] if a['country'] == 'tw']
+    _lg_jp = [a for a in LGD['airports'] if a['country'] == 'jp']
+    _lg_n = sum(len(a['lounges']) for a in LGD['airports'])
+    # 沒有卡的人：每個機場出境後能付費進的
+    def _lg_pay(a):
+        out, seen = [], set()
+        for l in a['lounges']:
+            if l['side'] != 'after':
+                continue
+            w = l['ways']
+            if w.get('klook'):
+                if w['klook'] in seen:
+                    continue
+                seen.add(w['klook'])
+                k = LGD['klook'][w['klook']]
+                out.append(f'{html.escape(k["title"])}：Klook ' + ('、'.join(f'{x} {v}' for x, v in k['plans']) if _lg_price_ok else '有賣'))
+            elif w.get('walkin') and re.search(r'\d', w['walkin']):
+                out.append(f'{html.escape(l["name"])}：{html.escape(w["walkin"])}')
+            else:
+                out.append(f'{html.escape(l["name"])}：' + ('只限指定卡' if w.get('card') and not w.get('pp') and not w.get('jcb') else
+                                                         '指定卡友免費，現場價官網沒寫' if w.get('rakuten') or w.get('jcb') else
+                                                         '現場價官網沒寫（PP 可進）' if w.get('pp') else '付費方式官網沒寫'))
+        return '<br>'.join(out) or '出境後沒有一般人能付費進的'
+    _lg_tbl = ('<div class="tw"><table><thead><tr><th>機場</th><th>沒有卡，出境後怎麼付費進</th></tr></thead><tbody>'
+               + ''.join(f'<tr><td><a href="#{a["id"]}">{html.escape(a["name"])}</a></td><td>{_lg_pay(a)}</td></tr>'
+                         for a in LGD['airports'])
+               + '</tbody></table></div>'
+               + (f'<p class="disc">Klook 價格是 {_lg_md(LGD["klook_checked"])} 查的大人價，會隨時調整；現場價是機場官網寫的。</p>' if _lg_price_ok else ''))
+    _lg_banks = ('<div class="tw"><table><thead><tr><th>銀行</th><th>哪些卡</th><th>能進哪裡</th><th>免費條件</th><th>沒達到</th></tr></thead><tbody>'
+                 + ''.join(f'<tr><td><a href="{html.escape(b["src"])}" target="_blank" rel="nofollow noopener">{html.escape(b["name"])}</a></td>'
+                           f'<td>{html.escape(b["cards"])}</td><td>{html.escape(b["where"])}</td><td>{html.escape(b["cond"])}</td><td>{html.escape(b["fee"])}</td></tr>'
+                           for b in LGD['banks'])
+                 + '</tbody></table></div>')
+    _lg_jpc = ''.join(f'<h3>{html.escape(c["name"])}</h3><p>{html.escape(c["what"])}</p>'
+                      f'<p><b>能進</b>：{html.escape(c["where"])}。</p>'
+                      f'<p class="disc">{html.escape(c["note"])}<a href="{html.escape(c["src"])}" target="_blank" rel="nofollow noopener">官網說明</a></p>'
+                      for c in LGD['jpcards'])
+    _lg_faq = [
+        ('小資族有什麼信用卡可以免費進機場貴賓室？',
+         '要分出發地。日本回程的卡片貴賓室，台灣樂天信用卡（官網寫終身免年費）的正附卡本人、台灣發行的 JCB 金卡以上，'
+         '在官網列的日本機場貴賓室可以免費進，不用先刷到門檻。台灣出發的貴賓室，銀行卡多半要先刷到門檻，例如中信要前 1 個月新增消費滿 NT$20,000，'
+         '台新多數卡要 6 個月內刷這趟機票或團費滿 NT$30,000，沒達到要付 NT$800 左右。'),
+        ('Klook 買貴賓室比現場便宜嗎？',
+         f'不一定，要看哪一間。環亞官網的線上預訂從 NT$1,500（2 小時）起，Klook 的桃園環亞 3 小時是 NT$1,418（{_lg_md(LGD["klook_checked"])} 查）；'
+         '桃園東方宇逸、高雄南苑的現場價官網沒寫。Klook 列表頁顯示的「起價」有時是兒童價，東方宇逸大人是 NT$888、兒童 NT$640。'),
+        ('出境前和出境後的貴賓室差在哪？',
+         '出境後的在登機門那一側，坐到登機前再走過去就好；出境前的在報到大廳，用完還要排安檢、出境審查。日本很多卡片貴賓室在出境前，而且多半只有飲料。'),
+        ('新千歲、那霸國際線出境後有貴賓室嗎？',
+         '出境後都只有要航空公司招待券的貴賓室，一般人能進的新千歲在出境前 4 樓的 Cafe Sky Library（PP、龍騰可用），'
+         '那霸的 LOUNGE HANA 在國內線那一側，官網沒寫國際線旅客能不能用。成田第 3 航廈則完全沒有貴賓室。'),
+        ('Priority Pass 在日本的貴賓室都能用嗎？',
+         '有限制。羽田第 3 航廈 TIAT LOUNGE 只有凌晨 1:00～5:00 能用 PP 進；成田 NOA、KoCoo 寫實體 PP 卡不一定收，要準備 PP App 的 QR code；那霸 PP 沒有合作點。'
+         '日本有好幾家餐廳也收 PP，用一次次數折抵 3,400 円。'),
+        ('日本的卡片貴賓室，台灣發行的信用卡能用嗎？',
+         '多數不行。羽田、關西的官網都寫除部分卡片外不收海外發行的卡，成田 NOA、KoCoo 寫卡要日本發行。'
+         '例外是官網或發卡單位寫明的：台灣樂天卡、台灣發行的 JCB 金卡以上，以及關西官網列的 Diners Club 國際卡、PP、LoungeKey。'),
+    ]
+    _lg_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _lg_faq]},
+                        ensure_ascii=False)
+    write('airport-lounge/index.html',
+      head('機場貴賓室怎麼進：桃園、松山、高雄＋成田、羽田、關西等日本 7 機場（PP、信用卡、Klook 單次）',
+           '出國想進機場貴賓室，沒有卡也行：桃園、松山、高雄出境，和成田、羽田、關西、中部、新千歲、福岡、那霸回程的貴賓室位置、營業時間，'
+           'Priority Pass、龍騰能不能用，台灣樂天卡、JCB 金卡在日本哪裡免費，銀行卡的消費門檻，以及 Klook 單次購買的價格。',
+           'airport-lounge/',
+           '<script type="application/ld+json">' + _lg_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('機場貴賓室', None)])
+      + '<h1>機場貴賓室怎麼進：台灣出發與日本回程</h1>'
+      + f'<p class="lede">台灣 4 個機場、日本 7 個機場一般人有機會進的 {_lg_n} 間貴賓室，位置、營業時間、能用什麼進，'
+        f'都照機場、貴賓室營運商、PP、龍騰和銀行官網整理，查證於 {_lg_md(LGD["checked"])}。航空公司自家的貴賓室（只給商務艙或會員）沒有列進來。</p>'
+      + '<div class="today"><div class="tday">先看這一條</div><div class="tans">沒有卡也能進：網路先買單次，或現場付費</div>'
+        '<div class="tsub">日本回程有兩張不用刷門檻的卡：台灣樂天卡、台灣發行的 JCB 金卡以上，但只能進日本的卡片貴賓室。</div></div>'
+      + '<div class="tldr"><ul>'
+        '<li><b>三條路</b>：信用卡附的 Priority Pass／龍騰、銀行卡友（多半要刷到門檻）、單次付費（Klook 或現場）。</li>'
+        '<li><b>日本的卡片貴賓室多半不收台灣的卡</b>，例外是台灣樂天卡、JCB 金卡以上；很多在出境前、只有飲料。</li>'
+        '<li><b>出境後沒有一般人能進的</b>：新千歲、那霸國際線，成田第 3 航廈完全沒有貴賓室。</li>'
+        '<li><b>PP 有時段限制</b>：羽田 TIAT LOUNGE 只有凌晨 1～5 點能用。</li>'
+        '</ul></div>'
+      + '<h2>沒有卡，每個機場怎麼進</h2>' + _lg_tbl
+      + '<h2 id="tw">台灣出發</h2>' + ''.join(_lg_air(a) for a in _lg_tw)
+      + '<h2 id="jp">日本回程</h2>' + ''.join(_lg_air(a) for a in _lg_jp)
+      + '<h2 id="cards">用台灣的信用卡進</h2>'
+        '<p>信用卡附的貴賓室分三種：直接送 Priority Pass 或龍騰出行（U.First）會籍、銀行自己和貴賓室簽約（多半要先刷到門檻）、'
+        '日本機場和發卡單位簽約的卡片貴賓室。下面只列官網寫明的，不是完整名單，自己的卡能不能用以發卡銀行官網為準。</p>'
+      + '<h3>日本回程：不用刷門檻的兩種卡</h3>' + _lg_jpc
+      + '<h3>台灣出發：銀行卡友（舉例）</h3>' + _lg_banks
+      + f'<p>航空公司聯名卡的貴賓室權益（華航、長榮、星宇、國泰等），整理在<a href="{U("/japan-airline-card/")}">各家航空聯名卡</a>。</p>'
+      + '<h2>官網沒寫或對不上的地方</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in LGD['unknown']) + '</ul>'
+      + faq_visible(_lg_faq)
+      + f'<p class="disc">貴賓室的營業時間、收費和能用的卡常常變，出發前再看一次官網；客滿時可能限制入場。查證於 {LGD["checked"]}，之後官網若有更改，本頁不一定跟上。</p>'
+      + foot())
+    pages.append(('/airport-lounge/', 0.6))
+    print('   貴賓室頁：', len(LGD['airports']), '個機場、', _lg_n, '間，Klook 價格', '顯示' if _lg_price_ok else '已過期不顯示')
+
 # ---------- 日本優惠券懶人包（每家一張券圖） ----------
 # 2026-12-01 使用者要求：把 9/28 Threads 兩則券圖貼文的店家整理成一頁，過期的換新版、券圖存下來。
 # 資料在 coupon-gallery.json，券圖在 japan-coupon/all/img/（原檔另存私人倉庫 cards/threads/coupons-2026-12/）。
@@ -44519,6 +44680,8 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 貴賓室
+    ['貴賓室', '機場貴賓室', '機場休息室', '候機室', 'カードラウンジ', 'pp卡', 'priority pass', '龍騰出行', 'dragonpass'],
     # 天氣
     ['天氣', '天氣預報', '氣象', '氣溫', '天気', '天気予報', '気象庁', '氣象廳', 'weather'],
     # 二手店
