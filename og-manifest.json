@@ -21,13 +21,13 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,529 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,129 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,837 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$4,924 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$8,053"
+   "title": "熊本機票｜直飛要 NT$10,375，飛福岡轉乘只要 NT$7,140"
   },
   {
    "slug": "oita",
@@ -147,7 +147,7 @@
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,389 來回含稅（2026年更新）"
+   "title": "宮崎機票｜台灣飛宮崎最低 NT$5,189 來回含稅（2026年更新）"
   },
   {
    "slug": "kagoshima",
@@ -159,7 +159,7 @@
    "slug": "nagasaki",
    "url": "/nagasaki/",
    "h1": "台灣飛長崎機票，票價每天更新",
-   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$8,325"
+   "title": "長崎機票｜飛長崎要 NT$11,535，飛福岡轉乘只要 NT$7,412"
   },
   {
    "slug": "ishigaki",
@@ -698,8 +698,8 @@
   {
    "slug": "deals-2026-12-08-taipei-okinawa",
    "url": "/deals/2026-12-08-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,529 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,529 來回含稅｜台灣虎航 01/05 出發"
+   "h1": "台北飛沖繩 NT$2,129 來回含稅｜台灣虎航 01/05 出發",
+   "title": "台北飛沖繩 NT$2,129 來回含稅｜台灣虎航 01/05 出發"
   },
   {
    "slug": "deals-2026-12-08-kaohsiung-okinawa",
@@ -716,44 +716,38 @@
   {
    "slug": "deals-2026-12-08-taichung-okinawa",
    "url": "/deals/2026-12-08-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$3,885 來回含稅｜台灣虎航 01/04 出發",
-   "title": "台中飛沖繩 NT$3,885 來回含稅｜台灣虎航 01/04 出發"
-  },
-  {
-   "slug": "deals-2026-12-08-taipei-miyazaki",
-   "url": "/deals/2026-12-08-taipei-miyazaki/",
-   "h1": "台北飛宮崎 NT$5,389 來回含稅｜台灣虎航 12/14 出發",
-   "title": "台北飛宮崎 NT$5,389 來回含稅｜台灣虎航 12/14 出發"
+   "h1": "台中飛沖繩 NT$4,342 來回含稅｜台灣虎航 01/04 出發",
+   "title": "台中飛沖繩 NT$4,342 來回含稅｜台灣虎航 01/04 出發"
   },
   {
    "slug": "deals-2026-12-08-kaohsiung-fukuoka",
    "url": "/deals/2026-12-08-kaohsiung-fukuoka/",
-   "h1": "高雄飛福岡 NT$5,837 來回含稅｜台灣虎航 12/30 出發",
-   "title": "高雄飛福岡 NT$5,837 來回含稅｜台灣虎航 12/30 出發"
+   "h1": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/18 出發",
+   "title": "高雄飛福岡 NT$4,924 來回含稅｜台灣虎航 12/18 出發"
+  },
+  {
+   "slug": "deals-2026-12-08-taipei-miyazaki",
+   "url": "/deals/2026-12-08-taipei-miyazaki/",
+   "h1": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發",
+   "title": "台北飛宮崎 NT$5,189 來回含稅｜台灣虎航 12/14 出發"
   },
   {
    "slug": "deals-2026-12-08-taipei-fukuoka",
    "url": "/deals/2026-12-08-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$6,168 來回含稅｜台灣虎航 01/03 出發",
-   "title": "台北飛福岡 NT$6,168 來回含稅｜台灣虎航 01/03 出發"
-  },
-  {
-   "slug": "deals-2026-12-08-kaohsiung-tokyo",
-   "url": "/deals/2026-12-08-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發",
-   "title": "高雄飛東京 NT$9,770 來回含稅｜捷星日本 12/09 出發"
+   "h1": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發",
+   "title": "台北飛福岡 NT$5,668 來回含稅｜台灣虎航 01/03 出發"
   },
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-08-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$2,322",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$2,322"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,235",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,235"
   },
   {
    "slug": "deals-2026-12-08-transfer-fukuoka-nagasaki",
    "url": "/deals/2026-12-08-transfer-fukuoka-nagasaki/",
-   "h1": "飛福岡轉乘去長崎，比直飛省 NT$3,210",
-   "title": "飛福岡轉乘去長崎，比直飛省 NT$3,210"
+   "h1": "飛福岡轉乘去長崎，比直飛省 NT$4,123",
+   "title": "飛福岡轉乘去長崎，比直飛省 NT$4,123"
   },
   {
    "slug": "apple-japan-price",
@@ -897,7 +891,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 17 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 18 組"
   },
   {
    "slug": "japan-card-register",
@@ -2836,6 +2830,12 @@
    "url": "/japan-secondhand-shop/",
    "h1": "日本二手店怎麼買：免稅、手續費、保固與觀光區的店",
    "title": "日本二手店怎麼買：HARD OFF、2nd STREET、BOOKOFF、Mandarake、KOMEHYO 免稅新制、手續費、保固與付款"
+  },
+  {
+   "slug": "airport-lounge",
+   "url": "/airport-lounge/",
+   "h1": "機場貴賓室怎麼進：台灣出發與日本回程",
+   "title": "機場貴賓室怎麼進：桃園、松山、高雄＋成田、羽田、關西等日本 7 機場（PP、信用卡、Klook 單次）"
   },
   {
    "slug": "japan-coupon-all",
