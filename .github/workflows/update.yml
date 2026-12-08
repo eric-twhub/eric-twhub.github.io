@@ -98,6 +98,15 @@ jobs:
         timeout-minutes: 5
         run: python3 scan_cashback.py
 
+      # /japan-weather/（日本氣象廳，不用金鑰）與 /taiwan-weather/（中央氣象署，要 CWA_API_KEY，沒設就跳過）。
+      # 抓失敗會保留上一次的資料，gen.py 看日期，太舊就不顯示數字
+      - name: 抓取天氣預報
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
+        run: python3 scan_weather.py
+
       - name: 重新產生網站
         run: python3 gen.py
 

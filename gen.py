@@ -2176,7 +2176,32 @@ border-radius:8px;background:var(--acc);color:#fff;cursor:pointer;flex:0 0 auto}
 .lbpw .lbpf{margin:0;font-size:.85rem}
 .note{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);font-size:.79rem;color:var(--dim);line-height:1.85}
 .note a{color:var(--dim)}
-@media(max-width:520px){h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}'''
+@media(max-width:520px){h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}
+/* 天氣：一週小格（7 欄在 375px 也排得下，每格約 46px） */
+.wx{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 10px 8px;margin:10px 0;scroll-margin-top:72px}
+.wxh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin-bottom:6px}
+.wxh h3{margin:0;font-size:1.08rem}
+.wxh a{font-size:.78rem;color:var(--dim);margin-left:auto}
+.wxw{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}
+.wl{font-size:.74rem;font-weight:700;padding:1px 7px;border-radius:6px;background:#fef3c7;color:#854d0e}
+.wl.l30{background:#fee2e2;color:#991b1b}.wl.l40{background:#7e22ce;color:#fff}.wl.l50{background:#111;color:#fff}
+.wdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.wdays>.wd{text-align:center;border-radius:8px;padding:4px 1px;background:var(--soft);line-height:1.25;min-width:0}
+.wdays>.wd.nr{background:#fff7ed;box-shadow:inset 0 0 0 1px #fed7aa}
+.wdays>.wd.sn{background:#eff6ff;box-shadow:inset 0 0 0 1px #bfdbfe}
+.wdays>.wd i{display:block;font-style:normal;font-weight:700;font-size:.78rem}
+.wdays>.wd s{display:block;text-decoration:none;font-size:.66rem;color:var(--dim);white-space:nowrap;overflow:hidden}
+.wdays>.wd b{display:block;font-size:1.35rem;line-height:1.5}
+.wdays>.wd u{display:block;text-decoration:none;font-size:.82rem;font-weight:700}
+.wdays>.wd u.hi{color:#c2410c}.wdays>.wd u.lo{color:#1d4ed8;font-weight:400}.wdays>.wd .na{color:#bbb;font-weight:400}
+.wdays>.wd em{display:block;font-style:normal;font-size:.7rem;color:#0369a1}
+.wxt{font-size:.85rem;margin-top:6px}
+.wxc{font-size:.82rem;color:var(--dim);margin-top:2px}
+.wxf{font-size:.74rem;color:var(--dim);margin-top:4px}
+.wjump{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.wjump a{font-size:.85rem;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none}
+.wx:target{box-shadow:0 0 0 2px var(--acc)}
+'''
 
 DRIVE_SRC = "https://tpembars.com/NTcyMTY4.js?t=572168"
 DRIVE = ('<script nowprocket data-noptimize="1" data-cfasync="false" '
@@ -2256,6 +2281,137 @@ def _xny_nav():
                     for p in r.get('pages', {}).values() if p.get('navt')]
     return _XNY_NAV
 
+# ---------- 天氣（/japan-weather/、/taiwan-weather/、城市頁與雪場頁的小區塊） ----------
+# weather-jp.json 由 scan_weather.py 每輪建置前抓日本氣象廳（不用金鑰）；weather-tw.json 要 CWA_API_KEY，沒有就沒有這個檔。
+# 資料超過 _WX_STALE 小時沒更新就不顯示數字（抓取失敗時 scan_weather.py 會保留舊檔，舊預報比沒有更糟）。
+# 氣象廳的利用規約要求標「出典：気象庁ホームページ」，加工過要寫（加工）。
+_WX_STALE = 36
+_WX = {}
+
+def _wx_load(kind):
+    if kind not in _WX:
+        f = f'weather-{kind}.json'
+        _WX[kind] = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
+        if kind == 'jp' and _WX[kind] is not None:
+            _WX['codes'] = json.load(open('weather-codes.json', encoding='utf-8'))
+    return _WX[kind]
+
+def _wx_age_h(iso):
+    try:
+        t = datetime.datetime.fromisoformat(iso)
+    except (TypeError, ValueError):
+        return 1e9
+    return (NOW - t).total_seconds() / 3600
+
+def _wx_jst_today():
+    return (NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9)))).strftime('%Y-%m-%d')
+
+_WX_WD = '一二三四五六日'
+
+def _wx_dlabel(d, today):
+    dt = datetime.date.fromisoformat(d)
+    k = (dt - datetime.date.fromisoformat(today)).days
+    rel = {0: '今天', 1: '明天', 2: '後天'}.get(k)
+    return rel, f'{dt.month}/{dt.day}', _WX_WD[dt.weekday()]
+
+def _wx_emo(txt, code=''):
+    """天氣文字 → 圖示。日本代碼第一碼是主要天氣（1 晴、2 陰、3 雨、4 雪），台灣只有文字。"""
+    main = code[:1] if code else ('4' if '雪' in txt and '雨' not in txt[:2] else '3' if txt[:1] in '雨雷陣' or txt.startswith('短暫') or txt.startswith('午後') else '1' if txt.startswith('晴') else '2')
+    if main == '4':
+        return '❄️'
+    if main == '3':
+        return '⛈️' if '雷' in txt else '🌨️' if '雪' in txt else '🌧️'
+    if main == '1':
+        return '🌨️' if '雪' in txt else '🌦️' if '雨' in txt else '🌤️' if ('雲' in txt or '陰' in txt) else '☀️'
+    return '🌨️' if '雪' in txt else '🌧️' if '雨' in txt else '⛅' if '晴' in txt else '☁️'
+
+def _wx_wear(mx, snow=False):
+    if mx is None:
+        return ''
+    t = ('短袖，注意防曬' if mx >= 26 else '短袖，帶一件薄外套' if mx >= 21 else '長袖加薄外套' if mx >= 16
+         else '毛衣加外套' if mx >= 11 else '厚大衣，早晚加圍巾' if mx >= 6 else '羽絨衣、手套、毛帽')
+    return t + ('；路面可能結冰，穿防滑的鞋' if snow and mx <= 5 else '')
+
+def _wx_cells(days, today, txt_of):
+    """一週小格：days 每筆 {d, txt, emo, max, min, pop, snow}"""
+    out = []
+    for x in days:
+        rel, md, wd = _wx_dlabel(x['d'], today)
+        hi = f'<u class="hi">{x["max"]}°</u>' if x.get('max') is not None else '<u class="na">－</u>'
+        lo = f'<u class="lo">{x["min"]}°</u>' if x.get('min') is not None else '<u class="na">－</u>'
+        pop = f'<em>{x["pop"]}%</em>' if x.get('pop') is not None else '<em class="na">－</em>'
+        out.append(f'<div class="wd{" sn" if x.get("snow") else ""}{" nr" if rel else ""}">'
+                   f'<i>{rel or md}</i><s>{md + " " if rel else ""}{wd}</s>'
+                   f'<b title="{html.escape(x["txt"])}" aria-label="{html.escape(x["txt"])}">{x["emo"]}</b>{hi}{lo}{pop}</div>')
+    return '<div class="wdays">' + ''.join(out) + '</div>'
+
+def _wx_jp_days(c):
+    tel = _WX['codes']['telops']
+    today = _wx_jst_today()
+    out = []
+    for x in c['days']:
+        if x['d'] < today:
+            continue
+        t = tel.get(x.get('code') or '', '')
+        out.append({'d': x['d'], 'txt': t, 'emo': _wx_emo(t, x.get('code') or ''), 'max': x.get('max'),
+                    'min': x.get('min'), 'pop': x.get('pop'), 'snow': '雪' in t})
+    return out[:7], today
+
+def _wx_jp_text(days, today):
+    # 今明後天的天氣文字（小格只有圖示）
+    return '・'.join(f'{_wx_dlabel(x["d"], today)[0]}{x["txt"]}' for x in days if _wx_dlabel(x['d'], today)[0])
+
+def _wx_jp_warn(c):
+    wn = _WX['codes']['warnings']
+    if _wx_age_h(c.get('warn_at')) > _WX_STALE:
+        return []
+    return sorted(((wn[k]['name'], wn[k]['level']) for k in c.get('warn') or [] if k in wn), key=lambda z: -z[1])
+
+def _wx_jp_ok(c):
+    return c and c.get('days') and _wx_age_h(c.get('report')) <= _WX_STALE + 12   # 預報本身最晚是前一天 17 時發布
+
+_WX_SLUG = {'okinawa': 'naha', 'miyakojima': 'miyako'}   # 機票城市頁代號 → 天氣城市代號
+
+def _wx_jp_city(cid):
+    d = _wx_load('jp')
+    if not d or _wx_age_h(d.get('fetched')) > _WX_STALE:
+        return None
+    c = next((x for x in d['cities'] if x['id'] == _WX_SLUG.get(cid, cid)), None)
+    return c if _wx_jp_ok(c) else None
+
+def _wx_jp_off(c):
+    return f'https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code={c["office"]}'
+
+def _wx_mini(c, title, note=''):
+    """城市頁、雪場頁用：一週小格＋今明後天文字＋警報＋連到天氣總覽。"""
+    days, today = _wx_jp_days(c)
+    if not days:
+        return ''
+    w = _wx_jp_warn(c)
+    return (f'<h2>{title}</h2>' + (f'<p>{note}</p>' if note else '')
+            + '<div class="wx">'
+            + (f'<div class="wxw">' + ''.join(f'<span class="wl l{lv}">{html.escape(n)}</span>' for n, lv in w) + '</div>' if w else '')
+            + _wx_cells(days, today, None)
+            + f'<div class="wxt">{html.escape(_wx_jp_text(days, today))}</div>'
+            + f'<div class="wxf"><a href="{U("/japan-weather/")}#{c["id"]}">日本各地天氣</a>・'
+              f'<a href="{_wx_jp_off(c)}" target="_blank" rel="nofollow noopener">氣象廳原始預報</a>・出典：気象庁ホームページ（加工）</div>'
+            + '</div>')
+
+def _wx_near(lat, lon):
+    d = _wx_load('jp')
+    if not d:
+        return None, None
+    best = None
+    for c in d['cities']:
+        if 'lat' not in c:
+            continue
+        dy = (c['lat'] - lat) * 111
+        dx = (c['lon'] - lon) * 111 * math.cos(math.radians(lat))
+        km = math.hypot(dx, dy)
+        if best is None or km < best[1]:
+            best = (c, km)
+    return best if best else (None, None)
+
 def head(title,desc,path,extra='',wrap_cls=''):
     can=f'{SITE}{BASE}/{path}' if path else f'{SITE}{BASE}/'
     return f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
@@ -2323,6 +2479,8 @@ def topnav(cur=''):
 
     # 訂完票之後才會看的東西。同一層放太多會找不到，所以分兩組小標。
     trip = ('<b>挑日期</b>'
+            + (link('/japan-weather/', '🌤️ 日本各地天氣') if os.path.exists('weather-jp.json') else '')
+            + (link('/taiwan-weather/', '🌦️ 台灣各縣市天氣') if os.path.exists('weather-tw.json') else '')
             + link('/japan-park-ticket/', '🎢 樂園門票哪天便宜')
             + link('/japan-disney-dpa/', '🏰 迪士尼尊享卡（DPA）')
             + link('/japan-bogo/', '🎁 行程與網卡買一送一')
@@ -2710,6 +2868,7 @@ _AD_MAP = [
     ('japan-yen-exchange', 'esim'),
     ('japan-payment', 'esim'),
     ('japan-transit-card', 'transport'),
+    ('japan-weather', 'esim'),
     ('japan-jr-pass', 'transport'), ('japan-shinkansen-luggage', 'transport'), ('japan-smart-ex', 'transport'), ('japan-disney-dpa', 'activity'),
     ('japan-tateyama-kurobe', 'activity'), ('japan-kamikochi', 'activity'),
     ('kumamoto/ouenwari', 'esim'),
@@ -4030,6 +4189,7 @@ _STK_PREFIX = sorted({
     '/japan-tokyo-tower/': 'xmas/tower', '/japan-skytree/': 'xmas/skytree', '/japan-chiikawa-park/': 'xmas/gift',
     '/tokyo/63angel/': 'st/girl', '/okinawa/churasun6/': 'st/girl', '/tokyo/superspark/': 'st/girl',
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
+    '/japan-weather/': 'st/calendar', '/taiwan-weather/': 'st/calendar',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier', '/japan-ski/': 'st/skier',
     '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
@@ -4957,6 +5117,10 @@ for slug,name,codes,reg,hotelcity in CITIES:
     body+=cta('esim',name,hotelcity,'出發前別忘了日本上網',
               '到 Klook 買 eSIM 或網卡，落地就能用')
     body+=_links_disc(re.findall(r'class="cta" href="([^"]+)"', body[_cta_mark:]))
+    # 2026-12-08 天氣：氣象廳今明後天＋一週（資料太舊就不出現）
+    _wxc = _wx_jp_city(slug)
+    if _wxc:
+        body += _wx_mini(_wxc, f'{name}這幾天的天氣')
     sib=[c for c in CITIES if c[3]==reg and c[0]!=slug]
     if sib:
         body+=(f'<h2>{REGNAME[reg]}其他航點</h2><div class="cities">'+''.join(
@@ -32595,6 +32759,22 @@ if os.path.exists('ski-resorts.json'):
         return adbox_tickets(items, f'ski-{R["slug"]}-{slot}', box['title'], box.get('sub', ''),
                              box.get('note', ''))
 
+    def _sk_wx(R):
+        # 2026-12-08：最近的氣象廳預報城市（測站座標直線距離，80 公里內才放）
+        lm = R.get('trip_lm')
+        try:
+            lat, lon = float(lm[1]), float(lm[2])
+        except (TypeError, ValueError, IndexError):
+            return ''
+        c, km = _wx_near(lat, lon)
+        if not c or km > 80:
+            return ''
+        c = _wx_jp_city(c['id'])
+        if not c:
+            return ''
+        return _wx_mini(c, '雪場附近這幾天的天氣',
+                        f'最近的氣象廳預報城市是{html.escape(c["zh"])}（直線約 {round(km)} 公里）。雪場海拔比市區高，山上通常更冷。')
+
     def _sk_stay(R):
         """雪場附近的住宿（Trip.com 依離雪場的直線距離排序）與租車（2026-12-07）。
         訂房與租車佣金都是 5%，纜車票的平台商品多半更低。租車只放交通資料或提醒裡
@@ -32717,6 +32897,7 @@ if os.path.exists('ski-resorts.json'):
           + f'<li><b>跨雪場通票。</b>{html.escape(R["passes"]["text"])} {_sk_src(R["passes"].get("src"))}</li>'
           + '</ul></div>'
 
+          + _sk_wx(R)
           + '<h2>怎麼去</h2>'
           + '<div class="tw"><table><thead><tr><th>從哪裡</th><th>怎麼去</th><th>時間</th><th>價格</th>'
             '<th>預約</th><th>出處</th></tr></thead><tbody>' + _acc + '</tbody></table></div>'
@@ -41540,6 +41721,160 @@ if os.path.exists('poker.json'):
     print('   撲克頁：', len(_po_shops), '家店、商品', len(_po_pr), '個、取締案例', len(PO['cases']), '則')
 
 
+# ---------- 日本各地天氣（/japan-weather/） ----------
+# 2026-12-08 使用者要「每天更新台灣和日本各地天氣」、日本用有公信力的來源，選了「全日本各縣」：
+# 日本氣象廳 72 個城市（各府縣代表城市＋觀光地，例如俱知安、輕井澤、河口湖、石垣島），scan_weather.py 每輪建置前抓。
+# 資料太舊（_WX_STALE）整頁改成只放氣象廳連結，不顯示數字。
+_WXJ = _wx_load('jp')
+if _WXJ:
+    _wx_fresh = _wx_age_h(_WXJ.get('fetched')) <= _WX_STALE
+    _wx_regs = [('hokkaido', '北海道'), ('tohoku', '東北'), ('kanto', '關東'), ('chubu', '中部・北陸'), ('kinki', '近畿'),
+                ('chugoku', '中國'), ('shikoku', '四國'), ('kyushu', '九州'), ('okinawa', '沖繩')]
+    _wx_cs = [c for c in _WXJ['cities'] if _wx_jp_ok(c)] if _wx_fresh else []
+    _wx_rep = max((c['report'] for c in _wx_cs), default='')
+    _wx_rep_t = (f'{int(_wx_rep[5:7])}/{int(_wx_rep[8:10])} {_wx_rep[11:16]}' if _wx_rep else '')
+    _wx_alert, _wx_snow, _wx_cards = [], [], {}
+    for c in _wx_cs:
+        days, today = _wx_jp_days(c)
+        w = _wx_jp_warn(c)
+        if any(lv >= 30 for _, lv in w):
+            _wx_alert.append((c, [n for n, lv in w if lv >= 30]))
+        near = [x for x in days if _wx_dlabel(x['d'], today)[0]]
+        if any(x['snow'] for x in near):
+            _wx_snow.append(c)
+        mx = next((x['max'] for x in near if x.get('max') is not None), None)
+        _wear = _wx_wear(mx, any(x['snow'] for x in near))
+        _wx_cards.setdefault(c['region'], []).append(
+            f'<div class="wx" id="{c["id"]}"><div class="wxh"><h3>{html.escape(c["zh"])}</h3>'
+            f'<a href="{_wx_jp_off(c)}" target="_blank" rel="nofollow noopener">氣象廳預報</a></div>'
+            + ('<div class="wxw">' + ''.join(f'<span class="wl l{lv}">{html.escape(n)}</span>' for n, lv in w) + '</div>' if w else '')
+            + _wx_cells(days, today, None)
+            + f'<div class="wxt">{html.escape(_wx_jp_text(days, today))}</div>'
+            + (f'<div class="wxc">穿衣參考：{_wear}</div>' if _wear else '')
+            + '</div>')
+    _wx_lk = lambda c: f'<a href="#{c["id"]}">{html.escape(c["zh"])}</a>'
+    _wx_faq = [
+        ('日本天氣預報要看哪裡？',
+         '日本官方的氣象機關是氣象廳（気象庁），警報、注意報依法只有氣象廳能發布。本頁的預報和警報都來自氣象廳公開的資料；'
+         '想看更細的地區，可以點各城市的「氣象廳預報」。'),
+        ('日本的天氣預報幾點更新？',
+         '氣象廳的府縣天氣預報每天 5 點、11 點、17 點（日本時間，比台灣快 1 小時）發布，一週預報是 11 點和 17 點。'
+         + (f'本頁目前的資料是日本時間 {_wx_rep_t} 發布的那一報。' if _wx_rep_t else '')),
+        ('降雨機率是什麼意思？',
+         '氣象廳的降雨機率是那段時間內下 1 毫米以上雨（或雪）的機率。氣象廳今明兩天是每 6 小時一個數字，這裡顯示當天最高的那個；第 3 天以後是一整天的機率。'),
+        ('注意報、警報、危險警報有什麼不同？',
+         '2026 年 5 月起，大雨、土石災害、暴潮分成注意報、警報、危險警報、特別警報四級，危險警報是這次新增的一級；'
+         '暴風、大雪、大浪等仍是注意報、警報、特別警報。本頁黃色是注意報、紅色是警報、紫色是危險警報、黑色是特別警報。'),
+        ('為什麼有些城市第 3 天以後沒有氣溫？',
+         '氣象廳的一週預報只給各地代表測站的氣溫，例如新潟縣只有新潟市、北海道道央只有札幌。湯澤、俱知安這類不是代表站的城市，第 3 天以後就不顯示氣溫，避免把別的城市的氣溫當成這裡的。'),
+    ]
+    _wx_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _wx_faq]},
+                        ensure_ascii=False)
+    if _wx_cs:
+        _wx_body = (
+            '<div class="tldr"><ul>'
+            + ('<li><b>有警報的地方</b>：' + '、'.join(f'{_wx_lk(c)}（{"、".join(ns)}）' for c, ns in _wx_alert) + '</li>'
+               if _wx_alert else '<li><b>目前沒有城市發布警報</b>（注意報見各城市卡片）。</li>')
+            + ('<li><b>今明後天會下雪</b>：' + '、'.join(_wx_lk(c) for c in _wx_snow) + '</li>' if _wx_snow else '')
+            + '</ul></div>'
+            + ''.join(f'<h2 id="{rid}">{rn}</h2>' + ''.join(_wx_cards[rn]) for rid, rn in _wx_regs if _wx_cards.get(rn))
+        )
+    else:
+        _wx_body = ('<div class="today"><div class="tday">預報資料暫時沒有更新</div>'
+                    '<div class="tsub">請直接看<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="nofollow noopener">氣象廳的天氣預報</a>。</div></div>')
+    write('japan-weather/index.html',
+      head(f'日本天氣預報：{len(_wx_cs) or 72} 個城市今天、明天、一週天氣與警報（氣象廳資料）',
+           '日本各地天氣預報一頁看完：東京、大阪、京都、札幌、福岡、沖繩等 72 個城市，今天明天後天與一週的天氣、最高最低氣溫、降雨機率，'
+           '大雨大雪警報與注意報、哪裡會下雪，資料來自日本氣象廳，每天更新。',
+           'japan-weather/',
+           '<script type="application/ld+json">' + _wx_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本各地天氣', None)])
+      + '<h1>日本各地天氣預報</h1>'
+      + '<p class="lede">日本 72 個城市的今天、明天、後天和一週天氣，資料來自日本氣象廳（気象庁）'
+        + (f'，日本時間 {_wx_rep_t} 發布' if _wx_rep_t else '') + '。'
+        '橘色格是今明後天，藍色格是預報有雪；每格由上到下是日期、天氣、最高溫、最低溫、降雨機率。</p>'
+      + _wx_body
+      + faq_visible(_wx_faq)
+      + '<p class="disc">出典：気象庁ホームページ（加工）。預報會變，出門前再看一次氣象廳；警報以氣象廳最新發布為準。'
+        '「穿衣參考」是依當天最高溫粗分的建議，不是氣象廳的資料。</p>'
+      + foot())
+    pages.append(('/japan-weather/', 0.7))
+    print('   日本天氣頁：', len(_wx_cs), '個城市、警報', len(_wx_alert), '個、下雪', len(_wx_snow), '個')
+
+# ---------- 台灣各縣市天氣（/taiwan-weather/） ----------
+# 中央氣象署開放資料要授權碼（GitHub Secrets 的 CWA_API_KEY），沒有授權碼就沒有 weather-tw.json，也就沒有這一頁。
+_WXT = _wx_load('tw')
+if _WXT and _wx_age_h(_WXT.get('fetched')) <= _WX_STALE and _WXT.get('cities'):
+    try:
+        _tw_order = ['基隆市', '臺北市', '新北市', '桃園市', '新竹市', '新竹縣', '苗栗縣', '臺中市', '彰化縣', '南投縣', '雲林縣',
+                     '嘉義市', '嘉義縣', '臺南市', '高雄市', '屏東縣', '宜蘭縣', '花蓮縣', '臺東縣', '澎湖縣', '金門縣', '連江縣']
+        _tw_id = {n: f'tw{i}' for i, n in enumerate(_tw_order)}
+        _tw_today = TODAY
+        _tw_al = {}
+        for a in _WXT.get('alerts') or []:
+            if a.get('phen'):
+                _tw_al.setdefault(a['city'], []).append(a['phen'] + (a.get('sig') or ''))
+
+        def _tw_per(p):
+            # 36 小時預報的時段名：今天白天、今晚明晨、明天白天……
+            st = p['start'][:16].replace('T', ' ')
+            d, hh = st[:10], int(st[11:13])
+            day = '今' if d <= _tw_today else '明'
+            return f'{day}天白天' if 6 <= hh < 18 else ('今晚明晨' if day == '今' else '明晚') if hh >= 18 else f'{day}天清晨'
+
+        _tw_cards = []
+        for n in _tw_order:
+            c = _WXT['cities'].get(n)
+            if not c:
+                continue
+            p36 = c.get('p36') or []
+            wk = c.get('week') or []
+            days = [{'d': x['d'], 'txt': x.get('wx') or '', 'emo': _wx_emo(x.get('wx') or ''), 'max': x.get('max'),
+                     'min': x.get('min'), 'pop': x.get('pop'), 'snow': '雪' in (x.get('wx') or '')} for x in wk if x['d'] >= _tw_today][:7]
+            _tw_cards.append(
+                f'<div class="wx" id="{_tw_id[n]}"><div class="wxh"><h3>{html.escape(n)}</h3></div>'
+                + ('<div class="wxw">' + ''.join(f'<span class="wl l30">{html.escape(t)}</span>' for t in _tw_al[n]) + '</div>' if _tw_al.get(n) else '')
+                + (_wx_cells(days, _tw_today, None) if days else '')
+                + ('<div class="wxt">' + '<br>'.join(
+                    f'{_tw_per(p)} {_wx_emo(p["wx"])} {html.escape(p["wx"])} {p["min"]}～{p["max"]}° 降雨 {p["pop"]}%'
+                    for p in p36 if p.get('wx')) + '</div>' if p36 else '')
+                + (f'<div class="wxc">體感：{html.escape(p36[0]["ci"])}</div>' if p36 and p36[0].get('ci') else '')
+                + '</div>')
+        if not _tw_cards:
+            raise ValueError('沒有縣市資料')
+        _tw_alist = [(n, ts) for n, ts in _tw_al.items()]
+        _tw_faq = [
+            ('台灣天氣預報資料從哪裡來？', '本頁資料來自交通部中央氣象署的開放資料：今明 36 小時預報、一週預報與天氣特報。'),
+            ('出國當天遇到颱風或豪雨，航班怎麼查？', '航班有沒有取消以航空公司公告為準；桃園機場、松山機場、高雄機場官網也有即時航班資訊。'),
+        ]
+        _tw_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                             'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _tw_faq]},
+                            ensure_ascii=False)
+        write('taiwan-weather/index.html',
+          head('台灣各縣市天氣預報：今明 36 小時、一週天氣與特報（中央氣象署資料）',
+               '台灣 22 縣市天氣預報一頁看完：今天、今晚明晨、明天的天氣、氣溫與降雨機率，一週預報與豪雨、強風等天氣特報，'
+               '資料來自中央氣象署，每天更新。出國去機場前先看一眼。',
+               'taiwan-weather/',
+               '<script type="application/ld+json">' + _tw_ld + '</script>')
+          + topnav() + crumbs([('首頁', '/'), ('台灣各縣市天氣', None)])
+          + '<h1>台灣各縣市天氣預報</h1>'
+          + '<p class="lede">台灣 22 縣市今明 36 小時與一週的天氣，資料來自中央氣象署。'
+            '去機場那天先看出發地的天氣，要去日本的話，<a href="' + U('/japan-weather/') + '">日本各地天氣看這裡</a>。</p>'
+          + '<div class="wjump">' + ''.join(f'<a href="#{_tw_id[n]}">{n}</a>' for n in _tw_order if n in _WXT['cities']) + '</div>'
+          + ('<div class="tldr"><ul><li><b>目前有天氣特報</b>：'
+             + '、'.join(f'<a href="#{_tw_id.get(n, "")}">{html.escape(n)}</a>（{html.escape("、".join(ts))}）' for n, ts in _tw_alist)
+             + '</li></ul></div>' if _tw_alist else '')
+          + ''.join(_tw_cards)
+          + faq_visible(_tw_faq)
+          + '<p class="disc">資料來源：中央氣象署。預報會變，出門前以中央氣象署最新發布為準。</p>'
+          + foot())
+        pages.append(('/taiwan-weather/', 0.6))
+        print('   台灣天氣頁：', len(_tw_cards), '個縣市、特報', len(_tw_alist), '則')
+    except Exception as _e:
+        print('   ⚠ 台灣天氣頁沒產生：', repr(_e))
+
+
 # ---------- 日本二手店：HARD OFF、2nd STREET、BOOKOFF、Treasure Factory、KOMEHYO、Mandarake ----------
 # 資料在 secondhand.json（2026-12-02 查，只收店家官網與公司新聞稿）。2026-12-02 使用者看到雄獅旅遊 Threads 留言提到
 # Hard Off，選「新增二手店頁」。st 三態：yes 寫有／寫明、no 寫沒有、unstated 官網沒寫（畫面標「官網沒寫」，不寫成「沒有」）。
@@ -44184,6 +44519,8 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 天氣
+    ['天氣', '天氣預報', '氣象', '氣溫', '天気', '天気予報', '気象庁', '氣象廳', 'weather'],
     # 二手店
     ['二手', '二手店', '中古', '中古店', '古着', '古著', '二手衣', 'リサイクルショップ', 'リユース'],
     ['hard off', 'hardoff', 'ハードオフ', '海德沃福', 'hobby off', 'off house', 'mode off'],
