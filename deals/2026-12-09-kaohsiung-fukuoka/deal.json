@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-09-kaohsiung-fukuoka",
- "generated": "2026-12-09 09:31",
+ "generated": "2026-12-09 09:43",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4459,
+  "price": 5314,
   "dep": "2026-12-30",
   "ret": "2027-01-08",
   "dept": "14:25",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 5659,
+ "med": 6168,
  "n_rt": 3,
  "others": [
   {
@@ -36,7 +36,26 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 5659,
+   "price": 6168,
+   "dep": "2026-12-18",
+   "ret": "2026-12-23",
+   "dept": "15:25",
+   "rett": "18:45",
+   "rt": true,
+   "tr": 0,
+   "dur": 330,
+   "dur_to": 150,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2026-12-18&inbound=FUK-KHH&returnDate=2026-12-23&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "KHH",
+   "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6614,
    "dep": "2027-01-05",
    "ret": "2027-01-08",
    "dept": "15:25",

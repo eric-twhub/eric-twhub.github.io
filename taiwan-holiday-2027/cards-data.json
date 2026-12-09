@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 09:31",
+ "generated": "2026-12-09 09:43",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -5844,7 +5844,12 @@
       "est": false
      }
     ],
-    "fare": null,
+    "fare": {
+     "n": 1,
+     "median": 9088,
+     "low": 9088,
+     "enough": false
+    },
     "areas": [
      {
       "area": "kyushu",
@@ -6821,7 +6826,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-09 01:25"
+   "generated": "2026-12-09 01:37"
   },
   "last": "2027-12-31",
   "partial": [
