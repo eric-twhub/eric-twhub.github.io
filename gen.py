@@ -327,6 +327,24 @@ def kkday(target, s1='', s2=''):
              .replace('{s2}', urllib.parse.quote(str(s2), safe=''))
              .replace('{t}', twice))
 
+
+# KKday 會員日（bogo.json 的 flash）。日期以台灣時間算，過了那天就不列。
+_KKF = (json.load(open('bogo.json', encoding='utf-8')).get('flash') or {}) if os.path.exists('bogo.json') else {}
+_KKF_TODAY = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat()
+
+
+def kkf_hint(key, s2):
+    """相關頁面上的折扣碼提示；全部過期就回空字串。"""
+    xs = [x for x in (_KKF.get('hints') or {}).get(key, []) if x['until'] >= _KKF_TODAY]
+    if not xs:
+        return ''
+    h = html.escape(kkday(_KKF['src'], 'flash', s2))
+    more = (f'　<a href="{U("/japan-bogo/")}#kkday-flash">日本商品的開搶時間表</a>'
+            if any(s['at'][:10] >= _KKF_TODAY for s in _KKF.get('slots', [])) else '')
+    return ('<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x["text"])}</li>' for x in xs)
+            + f'</ul><p class="xo">廣告・<a href="{h}" rel="nofollow noopener sponsored" target="_blank">KKday 會員日活動頁 →</a>{more}</p></div>')
+
+
 def _monetise(u, s1='', s2=''):
     """fallback 版位本來就指向 KKday／Klook，只是沒帶分潤參數。
     在這裡依網域統一補上，免得每個 fallback 各自記得要包一次。
@@ -7742,6 +7760,7 @@ if os.path.exists('airport-transfer.json'):
         f'<li>{html.escape(AT["compare"]["kkday_note"])}</li></ul></div>'
       + (f'<p class="disc">平台價格是 {_at_md(AT["klook_checked"])} 在 Klook、KKday 頁面上看到的，會隨時調整。</p>'
          if _at_price_ok else '')
+      + kkf_hint('at', 'airport-transfer')
       + _at_adbox
       + f'<h2 id="{_hid(AT["early"]["title"])}">{html.escape(AT["early"]["title"])}</h2>'
       + f'<p class="lede">{html.escape(AT["early"]["lede"])}</p>'
@@ -10122,6 +10141,39 @@ if os.path.exists('bogo.json'):
         _bg_body = ('<p>目前沒有查證過、還在進行中的買一送一。KKday 的活動常常換，'
                     '可以直接在 KKday 搜尋「買一送一」看最新的。</p>')
     _bg_n = len(_bg_live)
+    # 會員日場次表
+    _kf_md = lambda s: f'{int(s[5:7])}/{int(s[8:10])}'
+    _kf_slots = [s for s in _KKF.get('slots', []) if s['at'][:10] >= _KKF_TODAY]
+    _kf_codes = [c for c in _KKF.get('codes', []) if c['until'] >= _KKF_TODAY]
+    _kf_html = ''
+    if _kf_slots:
+        def _kf_row(deal, items):
+            ls = []
+            for it in items:
+                h = html.escape(kkday(f'https://www.kkday.com/zh-tw/product/{it[1]}', 'flash', it[1]))
+                ls.append(f'<a href="{h}" rel="nofollow noopener sponsored" target="_blank">{html.escape(it[2])}</a>'
+                          + (f'（輸碼 <code>{it[3]}</code>）' if len(it) > 3 else ''))
+            return f'<div class="xt"><b>{deal}：</b>' + '、'.join(ls) + '</div>'
+        def _kf_li(s):
+            ds = list(dict.fromkeys(i[0] for i in s['items']))
+            return (f'<li><div class="xh"><span class="xn">{_kf_md(s["at"])} {s["at"][11:]}</span>'
+                    f'<span class="xbadge" data-kf="{s["at"]}:00+08:00">台灣時間</span></div>'
+                    + ''.join(_kf_row(d, [i for i in s['items'] if i[0] == d]) for d in ds) + '</li>')
+        _kf_h = html.escape(kkday(_KKF['src'], 'flash', 'page'))
+        _kf_html = (f'<h2 id="kkday-flash">{html.escape(_KKF["name"])}</h2>'
+            f'<p class="lede">KKday 每個月有一次會員日，這次到 {_kf_md(_KKF["slots"][-1]["at"])}。下面只列日本商品，時間都是台灣時間，數量有限。（廣告：商品連結是聯盟連結）</p>'
+            '<ul class="xl">' + ''.join(_kf_li(s) for s in _kf_slots) + '</ul>'
+            f'<p>{html.escape(_KKF["every"])}</p>'
+            '<h3>要輸入的折扣碼</h3><ul class="xl">' + ''.join(
+                f'<li><div class="xh"><span class="xn">{html.escape(c["name"])}</span>'
+                f'<span class="xbadge">{_kf_md(c["at"])} {c["at"][11:]} 開搶</span></div>'
+                f'<div class="xt"><code>{c["code"]}</code>　{html.escape(c["rule"])}</div></li>' for c in _kf_codes) + '</ul>'
+            '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(r)}</li>' for r in _KKF['rules']) + '</ul></div>'
+            f'<a class="cta" href="{_kf_h}" target="_blank" rel="nofollow noopener sponsored"><span class="ci">🎁</span>'
+            '<span class="ct"><b>到 KKday 會員日活動頁領券</b><s>廣告・折扣與剩餘數量以 KKday 頁面為準</s></span><span class="ca">→</span></a>'
+            f'<p class="disc">查證於 {_KKF["checked"]}，場次與條款來自 KKday 會員日活動頁。這一段的 KKday 連結是聯盟連結，本站可能獲得分潤，不影響你的價格。</p>'
+            "<script>document.querySelectorAll('[data-kf]').forEach(function(e){var o=Date.now()>=Date.parse(e.dataset.kf);"
+            "e.textContent=o?'已開搶':'還沒開搶';if(!o)e.classList.add('on')})</script>")
     write('japan-bogo/index.html',
       head('日本旅遊的買一送一：KKday 上現在有哪些、送的是什麼',
            f'KKday 上標「買一送一」的日本一日遊與網卡 {_bg_n} 項，各自送的是什麼'
@@ -10138,6 +10190,7 @@ if os.path.exists('bogo.json'):
          '直接比單人方案的價格比較準。</li>'
          '<li><b>活動隨時會結束</b>，大多沒有寫到哪一天，下單前以 KKday 頁面為準。</li>'
          '</ul></div>' if _bg_live else '')
+      + _kf_html
       + _bg_body
       + '<h2>買之前先確認的三件事</h2>'
       + '<ol><li><b>真的是兩個人用。</b>行程類的買一送一大多限定兩人使用，'
@@ -11778,6 +11831,7 @@ if os.path.exists('harry-potter-tokyo.json'):
         '<li><b>不能退票</b>：官網買的票可以在原本的入場時間以前改期，每次 1,500 円。</li>'
         '<li><b>預留 3～4 小時</b>：裡面沒有時間限制，但出來就不能再進去。</li>'
         '</ul></div>'
+      + kkf_hint('hp', 'harry-potter')
       + '<h2>票價</h2>'
       + '<div class="tw narrow"><table><tr><th>票種</th><th>對象</th><th>官網起價（含稅）</th></tr>'
         + _hp_price + '</table></div>'
@@ -12869,7 +12923,8 @@ if os.path.exists('osakapass.json'):
      ('大阪周遊卡有兒童票嗎？', f'沒有。{OPS["price_note"]}。'),
      ('大阪周遊卡有買一送一嗎？',
       f'{_op_bogo.year}/{_op_md(_op_bogo)} 查官方網站、營運公司新聞稿與 Osaka Metro 頁面，都沒有買一送一或降價活動。'
-      '平台不定期有折扣碼，以下單當下的頁面為準。'),
+      + ('KKday 會員日 12/12 13:00 有買一送一，數量有限。' if _KKF_TODAY <= '2026-12-12' and (_KKF.get('hints') or {}).get('op') else '')
+      + '平台不定期有折扣碼，以下單當下的頁面為準。'),
      ('1 日券和 2 日券差在哪？',
       f'能搭的交通一樣。2 日券是連續 2 天，{OPS["facility_rule"]}。{OPS["day_rule"]}。'),
      ('大阪周遊卡能搭哪些車？',
@@ -12904,6 +12959,7 @@ if os.path.exists('osakapass.json'):
         '<li><b>沒用過可以全額退</b>：一按開始使用就不能退。</li>'
         '<li><b>不含 JR</b>：地鐵、市營巴士加市內指定區間的五家私鐵。</li>'
         + '</ul></div>'
+      + kkf_hint('op', 'amazing-pass')
       + '<h2>價格</h2>'
       + '<div class="tw narrow"><table><tr><th>票種</th><th>價格（大人）</th></tr>'
         f'<tr><td class="nm"><b>1 日券</b></td><td class="nm">{_op_y(_op_p["1day"])}</td></tr>'
