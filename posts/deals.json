@@ -114,12 +114,12 @@
  },
  {
   "slug": "2026-12-09-taipei-miyazaki",
-  "title": "台北飛宮崎 NT$5,377 來回含稅｜台灣虎航 12/14 出發",
+  "title": "台北飛宮崎 NT$5,577 來回含稅｜台灣虎航 12/14 出發",
   "o": "台北",
   "c": "宮崎",
   "_oiata": "TPE",
   "_diata": "KMI",
-  "price": 5377,
+  "price": 5577,
   "air": "台灣虎航",
   "dep": "2026-12-14",
   "ret": "2026-12-21",
@@ -128,7 +128,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12129,
+  "med": 12229,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-KMI&departureDate=2026-12-14&inbound=KMI-TPE&returnDate=2026-12-21&type=return&adult=1&language=zh-TW",
   "hotelcity": "宮崎",
   "cslug": "miyazaki",
@@ -159,7 +159,7 @@
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 5823,
+   "lo": 6114,
    "hi": 7695,
    "days": 7
   },
@@ -187,7 +187,7 @@
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 7023,
+  "med": 7523,
   "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2027-01-05&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
