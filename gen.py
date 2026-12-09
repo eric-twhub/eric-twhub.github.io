@@ -2497,6 +2497,7 @@ def topnav(cur=''):
             + (link('/japan-weather/', '🌤️ 日本各地天氣') if os.path.exists('weather-jp.json') else '')
             + (link('/taiwan-weather/', '🌦️ 台灣各縣市天氣') if os.path.exists('weather-tw.json') else '')
             + link('/japan-park-ticket/', '🎢 樂園門票哪天便宜')
+            + link('/japan-winter-fireworks/', '🎆 日本冬天的花火')
             + link('/japan-disney-dpa/', '🏰 迪士尼尊享卡（DPA）')
             + link('/japan-bogo/', '🎁 行程與網卡買一送一')
             + link('/japan-sumo/', '🤼 大相撲門票怎麼買')
@@ -4270,7 +4271,7 @@ _STK_PREFIX = sorted({
     '/tokyo/subway-ticket/': 'st/subway',
     '/apple-japan-price/': 'st/phoneprice', '/iphone-cost/': 'st/phoneprice', '/iphone-duo/': 'st/phoneprice',
     '/japan-camera-price/': 'st/camera', '/japan-dyson-price/': 'st/dryer', '/japan-panasonic-dryer/': 'st/dryer',
-    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car', '/taiwan-airport-transfer/': 'st/car',
+    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car', '/taiwan-airport-transfer/': 'st/car', '/japan-winter-fireworks/': 'st/lights',
     '/japan-travel-rules/': 'st/luggage', '/japan-travel-insurance/': 'st/luggage', '/japan-jttp/': 'st/luggage',
     '/japan-flight-baggage/': 'st/luggage', '/japan-flight-seat/': 'st/seat', '/japan-flight-fuji/': 'st/plane-fuji',
     '/japan-airport-last-train/': 'st/nighttrain', '/taiwan-holiday-': 'st/calendar', '/japan-holiday-calendar/': 'st/calendar',
@@ -7782,6 +7783,165 @@ if os.path.exists('airport-transfer.json'):
         '出發前請以機場、桃捷、客運業者與平台頁面為準。</p>'
       + foot())
     pages.append(('/taiwan-airport-transfer/', 0.6))
+
+# ---------- 日本冬天的花火 ----------
+# 2026-12-09 使用者轉來 Threads 上推薦花火網站的貼文，選「做冬季花火頁＋貼文」。
+# 夏天的花火大會到處都有人整理，冬天（12～3 月）的溫泉街、雪場、跨年花火很少有中文整理。
+# 資料在 winter-fireworks.json：days 是逐日清單，過了的日子自動不顯示、全過完整場消失；
+# tbd 是官方還沒公布今年日期的，顯示去年的資料到 until。住宿按鈕帶下一場那晚入住（訂房 5%）。
+if os.path.exists('winter-fireworks.json'):
+    WF = json.load(open('winter-fireworks.json', encoding='utf-8'))
+    _wf_wd = '一二三四五六日'
+    _wf_d = lambda s: f'{int(s[5:7])}/{int(s[8:10])}（{_wf_wd[datetime.date.fromisoformat(s).weekday()]}）'
+    _wf_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+               if k in ('Allianceid', 'SID', 'trip_sub3')}
+
+    def _wf_up(x):
+        return [d for d in x['days'] if d >= TODAY]
+
+    def _wf_live(x):
+        return bool(_wf_up(x)) if not x.get('tbd') else x['until'] >= TODAY
+
+    def _wf_stay(x):
+        st = x.get('stay')
+        if not st:
+            return ''
+        typ, _id, la, lo, nm = st
+        sv = {'LM': f'13|{_id}*13*{la}|{lo}|{nm}|{_id}|1*1', 'T': f'10|{_id}*10*{la}|{lo}|{nm}|{_id}|hcz|1*1'}[typ]
+        q = {'countryId': 78, 'searchType': typ, 'optionId': _id, 'searchWord': nm, 'destName': nm,
+             'searchValue': sv, 'listFilters': '17~5*17*5'}
+        up = _wf_up(x)
+        if up:
+            ci = up[0]
+            q.update({'checkin': ci, 'checkout': (datetime.date.fromisoformat(ci) + datetime.timedelta(1)).isoformat()})
+        q.update({'crn': 1, 'adult': 2, 'curr': 'TWD', 'locale': 'zh-TW'})
+        q.update(_wf_aff)
+        q['trip_sub1'] = f'winterfw_{x["id"]}_hotel'
+        u = 'https://tw.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+        lab = f'住{x["stayzh"]}附近' + (f'（{_wf_d(up[0])}入住）' if up else '')
+        return (f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">{html.escape(lab)}</a>'
+                '<span class="tg">廣告</span>')
+
+    def _wf_li(x):
+        up = _wf_up(x)
+        if x.get('tbd'):
+            badge = '<span class="xbadge">今年日期還沒公布</span>'
+            when = f'<b>去年：</b>{html.escape(x["last"])}。{html.escape(x["pattern"])}'
+        else:
+            soon = (datetime.date.fromisoformat(up[0]) - datetime.date.fromisoformat(TODAY)).days <= 7
+            badge = (f'<span class="xbadge{" on" if soon else ""}">'
+                     + ('今天' if up[0] == TODAY else f'下一場 {_wf_d(up[0])}') + '</span>')
+            if len(up) <= 6:
+                when = '<b>日期：</b>' + '、'.join(_wf_d(d) for d in up)
+            else:
+                when = (f'<b>日期：</b>{html.escape(x["pattern"])}（接下來還有 {len(up)} 天，'
+                        + '、'.join(_wf_d(d) for d in up[:4]) + '…）')
+        bits = [when]
+        if x.get('time'):
+            bits.append('<b>時間：</b>' + html.escape(x['time']))
+        if x.get('scale'):
+            bits.append('<b>規模：</b>' + html.escape(x['scale']))
+        if x.get('fee'):
+            bits.append('<b>費用：</b>' + html.escape(x['fee']))
+        if x.get('access'):
+            bits.append('<b>交通：</b>' + html.escape(x['access']))
+        note = f'<div class="xt">{html.escape(x["note"])}</div>' if x.get('note') else ''
+        stay = _wf_stay(x)
+        return (f'<li><div class="xh"><span class="xn">{html.escape(x["zh"])}</span>{badge}</div>'
+                f'<div class="xw">{html.escape(x["where"])}<span class="fdja">{html.escape(x["ja"])}</span></div>'
+                f'<div class="xt">{"<br>".join(bits)}</div>{note}'
+                f'<p class="xo"><a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方頁面</a>'
+                + (f'　{stay}' if stay else '') + '</p></li>')
+
+    _wf_live_items = [x for x in WF['items'] if _wf_live(x)]
+    _wf_sorted = lambda L: sorted(L, key=lambda x: (bool(x.get('always')), bool(x.get('tbd')), (_wf_up(x) or ['9999'])[0]))
+    _wf_secs = ''
+    for g, gname in WF['groups']:
+        L = _wf_sorted([x for x in _wf_live_items if x['g'] == g])
+        if not L:
+            continue
+        lede = {'countdown': '12/31 半夜 0 點放的倒數花火。樂園的要買跨年票，台場的要事前抽籤。'}.get(g, '')
+        _wf_secs += (f'<h2 id="{g}">{html.escape(gname)}</h2>'
+                     + (f'<p class="lede">{lede}</p>' if lede else '')
+                     + '<ul class="xl">' + ''.join(_wf_li(x) for x in L) + '</ul>')
+
+    _t0 = datetime.date.fromisoformat(TODAY)
+    _wf_soon = sorted(((d, x) for x in _wf_live_items if not x.get('tbd')
+                       for d in _wf_up(x)[:1]
+                       if (datetime.date.fromisoformat(d) - _t0).days <= 14), key=lambda t: t[0])
+    _wf_soon_txt = '、'.join(f'{_wf_d(d)}{x["zh"]}' for d, x in _wf_soon if x['id'] != 'disney')
+    _wf_n_ok = sum(1 for x in _wf_live_items if not x.get('tbd'))
+    _wf_n_tbd = sum(1 for x in _wf_live_items if x.get('tbd'))
+
+    _wf_tools = ''.join(
+        f'<li><div class="xh"><span class="xn">{html.escape(t["name"])}</span></div>'
+        f'<div class="xt">{html.escape(t["what"])}</div><div class="xt">{html.escape(t["how"])}</div>'
+        f'<p class="xo"><a href="{html.escape(t["url"])}" target="_blank" rel="nofollow noopener">打開網站</a></p></li>'
+        for t in WF['tools'])
+
+    wf_faq = [
+     ('日本冬天也有花火嗎？',
+      '有。北海道的函館、洞爺湖、二世谷，東北的十和田湖，新潟湯澤的滑雪場，富山宇奈月溫泉、岐阜下呂溫泉，'
+      '還有東京台場、橫濱港、熱海、別府，12 月到 3 月都有花火。冬天的花火多半只放 5 到 20 分鐘，比夏天的花火大會短很多。'),
+     ('日本跨年哪裡有倒數花火？',
+      '日本環球影城、豪斯登堡、橫須賀、千葉芝山（成田機場旁）、熊本 Greenland、新潟上越國際滑雪場、長野野澤溫泉滑雪場、'
+      '北海道富良野與二世谷 Village 都有 12/31 半夜的倒數花火。樂園要買跨年票；東京台場的 TOKYO NEW YEAR\'S EVE 要事前報名抽籤。'
+      '東京迪士尼官方沒有公告另外的跨年倒數煙火。'),
+     ('冬天的花火要錢嗎？',
+      '溫泉街和港口的花火多半免費。要錢的有：名古屋港 ISOGAI 花火劇場（全場付費席）、越後妻有雪花火（一般 8,000 日圓）、'
+      '奈良若草山燒的付費觀覽區，以及樂園內的煙火（要買入園票）。'),
+     ('函館冬花火是什麼時候？',
+      '2027 年 1 月每週五、六在湯之川溫泉，2 月每週五、六移到港區（金森紅磚倉庫一帶），都是晚上 6 點開始，約 10 分鐘。'),
+     ('怎麼知道站在哪裡看得到花火？',
+      '日本的免費網站「ハナビュー」（hana-view.com）可以在地圖上選位置，看花火從那裡看會多高、會不會被大樓擋住；'
+      '當天到現場用 AR 模式，手機鏡頭對著天空就會標出花火開的位置。介面是日文，全日本 99 場花火大會可以用。'),
+    ]
+    wf_html = ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>'
+                      + html.escape(a) + '</div></details>' for q, a in wf_faq)
+    wf_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+        for q, a in wf_faq]}, ensure_ascii=False)
+
+    write('japan-winter-fireworks/index.html',
+      head('日本冬天也有花火：12 月到 3 月哪裡看得到（函館、湯澤、熱海、跨年倒數）',
+           '日本冬季花火整理：函館 1、2 月每週五六、十和田湖冬物語、湯澤雪場、宇奈月溫泉每週六、台場與橫濱港、熱海、別府，'
+           '以及環球影城、豪斯登堡等跨年倒數花火。日期逐場查官方，過了自動拿掉。',
+           'japan-winter-fireworks/',
+           '<script type="application/ld+json">' + wf_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本冬天的花火', None)])
+      + '<h1>日本冬天也有花火：12 月到 3 月哪裡看得到</h1>'
+      + '<p class="lede">夏天的花火大會大家都知道，其實日本冬天也有：溫泉街、雪場、港口，還有跨年倒數。'
+        '冬天的空氣乾淨，花火看起來更清楚；缺點是大多只放 5 到 20 分鐘，錯過就沒了。'
+        '每一場都查過官方頁面，過了的日子會自動拿掉。</p>'
+      + f'<div class="today"><div class="tday">查證於 {WF["checked"]}</div>'
+        f'<div class="tans">{_wf_n_ok} 場已公布日期，{_wf_n_tbd} 場今年還沒公布</div>'
+      + (f'<div class="tsub">接下來兩週：{html.escape(_wf_soon_txt)}</div>' if _wf_soon_txt else '')
+      + '</div>'
+      + _wf_secs
+      + '<p class="disc">廣告／聯盟連結：「住○○附近」連到 Trip.com 的住宿搜尋，依離會場或車站的直線距離排序，'
+        '日期帶的是下一場花火那晚；經由連結訂購本站可能獲得分潤，不影響你的價格。</p>'
+      + '<h2 id="tools">看花火好用的兩個日文網站</h2>'
+      + '<ul class="xl">' + _wf_tools + '</ul>'
+      + '<h2 id="tips">冬天看花火要注意</h2><div class="tldr"><ul>'
+        '<li><b>時間很短</b>：冬天的花火多半 5 到 20 分鐘，橫濱、宇奈月只有 5 分鐘，提早到。</li>'
+        '<li><b>會因天候順延或中止</b>：旭川冬祭去年就因暴風雪順延。出發前看官方網站或社群公告。</li>'
+        '<li><b>雪地很冷也很滑</b>：層雲峽官網提醒要穿防滑鞋與保暖衣物，北海道、東北的會場晚上常在零下。</li>'
+        '<li><b>溫泉街的花火住附近最省事</b>：湯之川、洞爺湖、宇奈月、下呂都是走路就到，看完回旅館泡湯。</li>'
+        '<li><b>樂園和滑雪場的要另外付錢</b>：迪士尼、嚕嚕米、Laguna Ten Bosch、豪斯登堡要入園票，津南放天燈另收費。</li>'
+        '</ul></div>'
+      + '<h2>這一頁查不到的</h2><p class="lede">「沒查到」和「沒有」是兩件事。</p><div class="tldr"><ul>'
+      + ''.join(f'<li>{html.escape(u)}</li>' for u in WF['unverified'])
+      + '</ul></div>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/sapporo/snow-festival/")}"><b>⛄ 札幌雪祭</b><s>2 月的北海道</s></a>'
+      + f'<a class="ct" href="{U("/japan-ski/")}"><b>⛷️ 雪場纜車票怎麼買</b><s>白天滑雪、晚上看花火</s></a>'
+      + f'<a class="ct" href="{U("/japan-weather/")}"><b>🌤️ 日本各地天氣</b><s>出發前看會不會下大雪</s></a>'
+      + f'<a class="ct" href="{U("/japan-park-ticket/")}"><b>🎢 樂園門票哪天便宜</b><s>迪士尼、環球影城</s></a></div>'
+      + '<h2>常見問題</h2>' + wf_html
+      + f'<p class="disc">日期、時間與費用以各主辦單位公告為準，本頁查證於 {WF["checked"]}。'
+        '雪國的活動常因天候變更，出發前請再確認官方頁面。</p>'
+      + foot())
+    pages.append(('/japan-winter-fireworks/', 0.6))
 
 # ---------- 雪具託運 ----------
 # 「雪具託運」是明確的搜尋意圖，而且季節性強（雪季 12 月起，現在正在訂機票）。
@@ -44874,6 +45034,8 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 冬天的花火
+    ['花火', '煙火', '烟火', '煙花', '烟花', '花火大會', '花火大会', '冬花火', '雪上花火', '雪花火', '跨年煙火', '跨年花火', 'hanabi', 'fireworks', 'firework', '打ち上げ花火'],
     # 去桃園機場
     ['機場接送', '送機', '接機', '機場包車', '機場計程車', '機捷', '機場捷運', '1819', '國光客運', '機場巴士', '機場客運', '預辦登機', '怎麼去機場', '去機場', 'zemo'],
     # 貴賓室
