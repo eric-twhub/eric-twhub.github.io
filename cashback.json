@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T23:57+08:00",
+ "checked": "2026-12-09T09:28+08:00",
  "rows": [
   {
    "m": "klook",
@@ -7,13 +7,13 @@
    "cat": "住宿",
    "sb": {
     "st": "ok",
-    "now": 6,
+    "now": 8,
     "base": 6,
     "bmax": null,
-    "boost": false,
-    "end": null,
+    "boost": true,
+    "end": "2026-12-09T23:59+08:00",
     "label": "飯店住宿",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/klook"
    },
    "line": {
@@ -24,7 +24,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631385"
    }
   },
@@ -34,13 +34,13 @@
    "cat": "行程門票",
    "sb": {
     "st": "ok",
-    "now": 4,
+    "now": 3,
     "base": 3,
     "bmax": null,
-    "boost": true,
-    "end": "2026-12-08T23:59+08:00",
+    "boost": false,
+    "end": null,
     "label": "景點門票&表演",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/klook"
    },
    "line": {
@@ -51,7 +51,7 @@
     "start": null,
     "end": null,
     "cap": 100,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880044225097"
    }
   },
@@ -67,7 +67,7 @@
     "boost": false,
     "end": null,
     "label": "限定Klook eSIM(詳見條款)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/klook"
    },
    "line": {
@@ -86,7 +86,7 @@
     "boost": false,
     "end": null,
     "label": "火車車票（日本、韓國、中國、歐洲）",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/klook"
    },
    "line": {
@@ -105,7 +105,7 @@
     "boost": false,
     "end": null,
     "label": "租車",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/klook"
    },
    "line": {
@@ -124,7 +124,7 @@
     "boost": false,
     "end": null,
     "label": "住宿",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/kkday"
    },
    "line": {
@@ -143,18 +143,18 @@
     "boost": true,
     "end": "2026-12-09T23:59+08:00",
     "label": "體驗活動",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/kkday"
    },
    "line": {
     "st": "ok",
-    "now": 12,
+    "now": 10,
     "base": 2,
     "boost": true,
-    "start": "2026-12-08T22:00+08:00",
-    "end": "2026-12-08T23:59+08:00",
-    "cap": 500,
-    "at": "2026-12-08T23:57+08:00",
+    "start": "2026-12-09T00:00+08:00",
+    "end": "2026-12-09T23:59+08:00",
+    "cap": 300,
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/4747522"
    }
   },
@@ -170,7 +170,7 @@
     "boost": false,
     "end": null,
     "label": "機票",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/kkday"
    },
    "line": {
@@ -189,7 +189,7 @@
     "boost": true,
     "end": "2026-12-09T23:59+08:00",
     "label": "Wi-Fi & SIM 卡",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/kkday"
    },
    "line": {
@@ -208,7 +208,7 @@
     "boost": true,
     "end": "2026-12-09T23:59+08:00",
     "label": "JR 日本鐵路",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/kkday"
    },
    "line": {
@@ -221,13 +221,13 @@
    "cat": "住宿",
    "sb": {
     "st": "ok",
-    "now": 4.5,
+    "now": 9,
     "base": 4.5,
     "bmax": null,
-    "boost": false,
-    "end": null,
+    "boost": true,
+    "end": "2026-12-09T23:59+08:00",
     "label": "住宿",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -238,7 +238,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880045456637"
    }
   },
@@ -254,7 +254,7 @@
     "boost": false,
     "end": null,
     "label": "景點門票・玩樂景點",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -265,7 +265,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631569"
    }
   },
@@ -281,7 +281,7 @@
     "boost": false,
     "end": null,
     "label": "機票(除中國境內外)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -292,7 +292,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631559"
    }
   },
@@ -308,7 +308,7 @@
     "boost": false,
     "end": null,
     "label": "eSIM",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -327,7 +327,7 @@
     "boost": false,
     "end": null,
     "label": "火車票(除中國境內外)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -346,7 +346,7 @@
     "boost": false,
     "end": null,
     "label": "租車",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -365,7 +365,7 @@
     "boost": false,
     "end": null,
     "label": "機場接駁",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/tripcom"
    },
    "line": {
@@ -378,24 +378,24 @@
    "cat": "住宿",
    "sb": {
     "st": "ok",
-    "now": 9,
+    "now": 4.5,
     "base": 4.5,
     "bmax": null,
-    "boost": true,
-    "end": "2026-12-09T00:59+08:00",
+    "boost": false,
+    "end": null,
     "label": "訂房",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/agoda"
    },
    "line": {
     "st": "ok",
-    "now": 9,
+    "now": 11,
     "base": 3,
     "boost": true,
-    "start": "2026-12-08T00:00+08:00",
-    "end": "2026-12-08T23:59+08:00",
-    "cap": 1000,
-    "at": "2026-12-08T23:57+08:00",
+    "start": "2026-12-09T00:00+08:00",
+    "end": "2026-12-09T23:59+08:00",
+    "cap": 1100,
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/4747497"
    }
   },
@@ -409,9 +409,9 @@
     "base": 3.5,
     "bmax": null,
     "boost": true,
-    "end": "2026-12-09T00:59+08:00",
+    "end": "2026-12-11T00:59+08:00",
     "label": "活動（含機場接送）",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/agoda"
    },
    "line": {
@@ -424,13 +424,13 @@
    "cat": "機票",
    "sb": {
     "st": "ok",
-    "now": 2,
+    "now": 1,
     "base": 1,
     "bmax": null,
-    "boost": true,
-    "end": "2026-12-09T00:59+08:00",
+    "boost": false,
+    "end": null,
     "label": "機票",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/agoda"
    },
    "line": {
@@ -447,9 +447,9 @@
     "base": null,
     "bmax": null,
     "boost": true,
-    "end": "2026-12-09T00:59+08:00",
+    "end": "2026-12-11T00:59+08:00",
     "label": "eSIM",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/agoda"
    },
    "line": {
@@ -468,7 +468,7 @@
     "boost": false,
     "end": null,
     "label": "住宿",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/booking-com"
    },
    "line": {
@@ -479,7 +479,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880044220676"
    }
   },
@@ -495,7 +495,7 @@
     "boost": false,
     "end": null,
     "label": "景點／活動",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/booking-com"
    },
    "line": {
@@ -514,7 +514,7 @@
     "boost": false,
     "end": null,
     "label": "機票",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/booking-com"
    },
    "line": {
@@ -533,7 +533,7 @@
     "boost": false,
     "end": null,
     "label": "租車",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/booking-com"
    },
    "line": {
@@ -546,13 +546,13 @@
    "cat": "住宿",
    "sb": {
     "st": "ok",
-    "now": 5,
+    "now": 6,
     "base": 5,
     "bmax": null,
-    "boost": false,
-    "end": null,
+    "boost": true,
+    "end": "2026-12-09T23:59+08:00",
     "label": "全館 (可與 Hotels.com Rewards 併用)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/hotels-com"
    },
    "line": {
@@ -563,7 +563,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880049493154"
    }
   },
@@ -579,7 +579,7 @@
     "boost": false,
     "end": null,
     "label": "日本飯店訂房",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/rakuten-travel"
    },
    "line": {
@@ -590,7 +590,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880050249453"
    }
   },
@@ -606,7 +606,7 @@
     "boost": false,
     "end": null,
     "label": "租車",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/rakuten-travel"
    },
    "line": {
@@ -625,7 +625,7 @@
     "boost": false,
     "end": null,
     "label": "飯店",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/expedia"
    },
    "line": {
@@ -644,7 +644,7 @@
     "boost": false,
     "end": null,
     "label": "當地玩樂",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/expedia"
    },
    "line": {
@@ -663,7 +663,7 @@
     "boost": false,
     "end": null,
     "label": "訂房 (未使用折扣碼)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/eztravel"
    },
    "line": {
@@ -674,7 +674,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880045456647"
    }
   },
@@ -693,7 +693,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631517"
    }
   },
@@ -712,7 +712,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631531"
    }
   },
@@ -728,18 +728,18 @@
     "boost": false,
     "end": null,
     "label": "國際訂房(短線)",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/liontravel"
    },
    "line": {
     "st": "ok",
-    "now": 4.5,
+    "now": 1,
     "base": 1,
-    "boost": true,
-    "start": "2026-12-08T00:00+08:00",
-    "end": "2026-12-08T23:59+08:00",
+    "boost": false,
+    "start": null,
+    "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631357"
    }
   },
@@ -758,7 +758,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048631315"
    }
   },
@@ -768,13 +768,13 @@
    "cat": "機票",
    "sb": {
     "st": "ok",
-    "now": 1,
+    "now": 0.25,
     "base": 0.25,
     "bmax": null,
-    "boost": true,
-    "end": "2026-12-08T23:59+08:00",
+    "boost": false,
+    "end": null,
     "label": "國際機票",
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://www.shopback.com.tw/liontravel"
    },
    "line": {
@@ -785,7 +785,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/4747541"
    }
   },
@@ -804,7 +804,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048888420"
    }
   },
@@ -823,7 +823,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048890075"
    }
   },
@@ -842,7 +842,7 @@
     "start": null,
     "end": null,
     "cap": null,
-    "at": "2026-12-08T23:57+08:00",
+    "at": "2026-12-09T09:28+08:00",
     "url": "https://buy.line.me/u/partner/880048890059"
    }
   }
@@ -850,7 +850,7 @@
  "sb": {
   "klook": {
    "type": "UPSIZE",
-   "end": "2026-12-08T23:59+08:00",
+   "end": "2026-12-09T23:59+08:00",
    "tiers": [
     [
      "限定Klook eSIM(詳見條款)",
@@ -858,19 +858,11 @@
     ],
     [
      "飯店住宿",
-     6
+     8
     ],
     [
      "租車",
      5.5
-    ],
-    [
-     "景點門票&表演",
-     4
-    ],
-    [
-     "行程 體驗 郵輪",
-     4
     ],
     [
      "Klook景點通行證",
@@ -878,6 +870,14 @@
     ],
     [
      "當地交通,WiFi & SIM Cards",
+     3
+    ],
+    [
+     "行程 體驗 郵輪",
+     3
+    ],
+    [
+     "景點門票&表演",
      3
     ],
     [
@@ -893,7 +893,7 @@
      1
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "kkday": {
    "type": "UPSIZE",
@@ -960,12 +960,16 @@
      0
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "tripcom": {
-   "type": "BASELINE",
-   "end": null,
+   "type": "UPSIZE",
+   "end": "2026-12-09T23:59+08:00",
    "tiers": [
+    [
+     "住宿",
+     9
+    ],
     [
      "機場接駁",
      6
@@ -973,10 +977,6 @@
     [
      "租車",
      5.5
-    ],
-    [
-     "住宿",
-     4.5
     ],
     [
      "郵輪",
@@ -999,11 +999,11 @@
      1.5
     ],
     [
-     "中國境內火車票",
+     "火車票(除中國境內外)",
      1
     ],
     [
-     "火車票(除中國境內外)",
+     "中國境內火車票",
      1
     ],
     [
@@ -1019,30 +1019,30 @@
      0
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "agoda": {
    "type": "UPSIZE",
-   "end": "2026-12-09T00:59+08:00",
+   "end": "2026-12-11T00:59+08:00",
    "tiers": [
     [
      "eSIM",
      20
     ],
     [
-     "訂房",
-     9
-    ],
-    [
      "活動（含機場接送）",
      8
     ],
     [
+     "訂房",
+     4.5
+    ],
+    [
      "機票",
-     2
+     1
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "booking-com": {
    "type": "BASELINE",
@@ -1065,22 +1065,22 @@
      0.5
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "hotels-com": {
-   "type": "BASELINE",
-   "end": null,
+   "type": "UPSIZE",
+   "end": "2026-12-09T23:59+08:00",
    "tiers": [
+    [
+     "全館 (可與 Hotels.com Rewards 併用)",
+     6
+    ],
     [
      "租車",
      5.5
-    ],
-    [
-     "全館 (可與 Hotels.com Rewards 併用)",
-     5
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "rakuten-travel": {
    "type": "UPSIZE",
@@ -1103,7 +1103,7 @@
      0.75
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "expedia": {
    "type": "BASELINE",
@@ -1122,7 +1122,7 @@
      1
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "eztravel": {
    "type": "BASELINE",
@@ -1141,42 +1141,38 @@
      0
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "liontravel": {
-   "type": "UPSIZE",
-   "end": "2026-12-08T23:59+08:00",
+   "type": "BASELINE",
+   "end": null,
    "tiers": [
-    [
-     "國內團體旅遊",
-     3
-    ],
     [
      "國內訂房、國際訂房(長線)",
      2.25
-    ],
-    [
-     "國外團體旅遊",
-     2
     ],
     [
      "國際訂房(短線)",
      1.75
     ],
     [
-     "國際機票",
-     1
+     "國內、外團體旅遊",
+     0.75
     ],
     [
      "國內自由行(含高鐵假期)、國際自由行、國際團體自由行、票券當地遊(含高鐵國旅聯票)",
      0.25
     ],
     [
-     "台灣國內機票、遊輪、主題旅遊、旅天下商品、客製小包團",
+     "國際機票",
+     0.25
+    ],
+    [
+     "台灣國內機票、遊輪、主題旅遊、客製小包團",
      0
     ]
    ],
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   }
  },
  "line": {
@@ -1188,7 +1184,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880044225097": {
    "name": "Klook (體驗與票券) - LINE旅遊",
@@ -1198,17 +1194,17 @@
    "end": null,
    "cap": 100,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "4747522": {
    "name": "KKday (體驗與票券) - LINE旅遊",
-   "now": 12,
+   "now": 10,
    "prev": 2,
-   "start": "2026-12-08T22:00+08:00",
-   "end": "2026-12-08T23:59+08:00",
-   "cap": 500,
+   "start": "2026-12-09T00:00+08:00",
+   "end": "2026-12-09T23:59+08:00",
+   "cap": 300,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880045456637": {
    "name": "Trip.com (住宿) - LINE旅遊",
@@ -1218,7 +1214,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631559": {
    "name": "Trip.com (機票) - LINE旅遊",
@@ -1228,7 +1224,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631569": {
    "name": "Trip.com (體驗與票券) - LINE旅遊",
@@ -1238,17 +1234,17 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "4747497": {
    "name": "agoda (住宿) - LINE旅遊",
-   "now": 9,
+   "now": 11,
    "prev": 3,
-   "start": "2026-12-08T00:00+08:00",
-   "end": "2026-12-08T23:59+08:00",
-   "cap": 1000,
+   "start": "2026-12-09T00:00+08:00",
+   "end": "2026-12-09T23:59+08:00",
+   "cap": 1100,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880044220676": {
    "name": "Booking.com (住宿) - LINE旅遊",
@@ -1258,7 +1254,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880049493154": {
    "name": "Hotels.com(住宿)-LINE旅遊",
@@ -1268,7 +1264,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880050249453": {
    "name": "樂天旅遊(住宿)-LINE旅遊",
@@ -1278,7 +1274,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880045456647": {
    "name": "ezTravel易遊網 (住宿) - LINE旅遊",
@@ -1288,7 +1284,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631531": {
    "name": "ezTravel易遊網 (機票) - LINE旅遊",
@@ -1298,7 +1294,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631517": {
    "name": "ezTravel易遊網 (體驗與票券) - LINE旅遊",
@@ -1308,17 +1304,17 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631357": {
    "name": "雄獅旅遊 (住宿) - LINE旅遊",
-   "now": 4.5,
-   "prev": 1,
-   "start": "2026-12-08T00:00+08:00",
-   "end": "2026-12-08T23:59+08:00",
+   "now": 1,
+   "prev": null,
+   "start": null,
+   "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "4747541": {
    "name": "雄獅旅遊 (機票) - LINE旅遊",
@@ -1328,7 +1324,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048631315": {
    "name": "雄獅旅遊 (體驗與票券) - LINE旅遊",
@@ -1338,7 +1334,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048888420": {
    "name": "可樂旅遊 (住宿) - LINE旅遊",
@@ -1348,7 +1344,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048890059": {
    "name": "可樂旅遊 (機票) - LINE旅遊",
@@ -1358,7 +1354,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   },
   "880048890075": {
    "name": "可樂旅遊 (體驗與票券) - LINE旅遊",
@@ -1368,7 +1364,7 @@
    "end": null,
    "cap": null,
    "disabled": false,
-   "at": "2026-12-08T23:57+08:00"
+   "at": "2026-12-09T09:28+08:00"
   }
  },
  "base_sb": {
@@ -1502,7 +1498,7 @@
    ]
   },
   "booking-com": {
-   "at": "2026-12-08",
+   "at": "2026-12-09",
    "src": "scan",
    "tiers": [
     [
@@ -1538,7 +1534,7 @@
    ]
   },
   "eztravel": {
-   "at": "2026-12-08",
+   "at": "2026-12-09",
    "src": "scan",
    "tiers": [
     [
@@ -1556,7 +1552,7 @@
    ]
   },
   "expedia": {
-   "at": "2026-12-08",
+   "at": "2026-12-09",
    "src": "scan",
    "tiers": [
     [
@@ -1574,7 +1570,7 @@
    ]
   },
   "liontravel": {
-   "at": "2026-12-06",
+   "at": "2026-12-09",
    "src": "scan",
    "tiers": [
     [

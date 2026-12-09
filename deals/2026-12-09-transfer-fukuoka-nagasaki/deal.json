@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-09-transfer-fukuoka-nagasaki",
- "generated": "2026-12-09 00:00",
+ "generated": "2026-12-09 09:31",
  "kind": "transfer",
  "city": "nagasaki",
  "via": "fukuoka",
@@ -12,7 +12,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4924,
+  "price": 4459,
   "dep": "2026-12-30",
   "ret": "2027-01-08",
   "dept": "14:25",
@@ -27,19 +27,19 @@
  },
  "fare_rt": true,
  "jpy_text": "¥5,960",
- "twd_one_way": 1244,
- "rate": 0.2088,
- "rate_at": "2026-12-07 08:02",
+ "twd_one_way": 1242,
+ "rate": 0.2084,
+ "rate_at": "2026-12-09 08:02",
  "fare_gate": "Tigerair Taiwan",
  "tc_alt": {
-  "price": 6933,
-  "airname": "馬來西亞亞航",
-  "dep": "2027-01-12",
-  "total": 9421
+  "price": 30335,
+  "airname": "日本航空",
+  "dep": "2026-12-27",
+  "total": 32819
  },
  "route": "博多 → 長崎",
  "mode": "特急接力海鷗＋西九州新幹線",
  "tm": "約 1 小時 20 分",
- "total": 7412,
- "save": 4123
+ "total": 6943,
+ "save": 4592
 }
