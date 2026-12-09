@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-09",
  "_說明": "日本跨年 2026～27 店家、銀行、郵局、交通、付費景點 12/29～1/4 營業與班次。kind：announced＝業者自己的 2026-27 公告或官網日曆；rule＝官網常設規則或法令；unverified＝還沒公布或讀不到，days 留空，不可拿去年的時間填。days 只放來源寫明的日期；summary 裡標「推算」的是照常規推，不是公告。announced 為頁面標示的公告日，null 表示頁面沒寫日期。範圍依 12/2 協議只含營業時間與班次，不含倒數、初詣、除夜の鐘、初日の出特別營業、燈飾。 給讀者看的文字：announced／rule 用 summary，unverified 用 note（null 就自動寫「還沒公布」加去年公布日）。recheck 是回查日，建置時過期會提醒。",
  "items": [
   {
@@ -608,28 +608,44 @@
    "name": "阪神電鐵",
    "jp": "阪神電気鉄道",
    "city": "osaka",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.hanshin.co.jp/press/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-29": "平日ダイヤ",
+    "2026-12-30": "土休日ダイヤ",
+    "2026-12-31": "土休日ダイヤ，無通宵、末班不延後",
+    "2027-01-01": "土休日ダイヤ",
+    "2027-01-02": "土休日ダイヤ",
+    "2027-01-03": "土休日ダイヤ",
+    "2027-01-04": "平日ダイヤ"
+   },
+   "src": "https://www.hanshin.co.jp/press/docs/20261204_nenmatsunenshi_diagram.pdf",
+   "announced": "2026-12-04",
    "last_year_src": "https://www.hanshin.co.jp/press/docs/20251209_nenmatsunenshi_diagram.pdf",
    "last_year_announced": "2025-12-09",
-   "recheck": "2026-12-10",
-   "note": "去年跨年夜不延長、不通宵；今年的還沒公布"
+   "recheck": null,
+   "summary": "12/30～1/3 假日班表；跨年夜不延長末班車、不通宵（阪神巴士也一樣）"
   },
   {
    "cat": "rail",
    "name": "京阪電鐵",
    "jp": "京阪電気鉄道",
    "city": "kyoto",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.keihan.co.jp/corporate/release/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-29": "平日ダイヤ",
+    "2026-12-30": "土休日ダイヤ",
+    "2026-12-31": "18 時起跨年班表＋通宵（京阪線與石清水八幡宮參道纜車；大津線照假日班表）",
+    "2027-01-01": "7 時起正月班表",
+    "2027-01-02": "正月班表",
+    "2027-01-03": "正月班表",
+    "2027-01-04": "平日ダイヤ"
+   },
+   "src": "https://www.keihan.co.jp/traffic/news/2026/detail/geishun.html",
+   "announced": "2026-12-07",
    "last_year_src": "https://www.keihan.co.jp/corporate/info/release/assets/251211_keihan-railway.pdf",
    "last_year_announced": "2025-12-11",
-   "recheck": "2026-12-12",
-   "note": "去年跨年夜京阪線有通宵、元旦到 1/3 跑「正月ダイヤ」；今年的還沒公布，不能照去年"
+   "recheck": null,
+   "summary": "京阪線 12/31 晚上 6 點起改跨年班表並通宵行駛（官網沒寫間隔）；京津線、石山坂本線照假日班表，沒有通宵；1/1～1/3 正月班表有京橋～七條不停站的快速特急「洛樂」"
   },
   {
    "cat": "subway",
@@ -770,7 +786,7 @@
    "announced": null,
    "last_year_src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa7_dayori/1215/0701.html",
    "last_year_announced": "2025-12-15",
-   "recheck": "2026-12-15",
+   "recheck": "2026-12-16",
    "note": "去年 12/30～1/4 跑假日班表，元旦 0～2 點有跨年臨時列車（不是通宵）；今年的還沒公布"
   },
   {
@@ -799,7 +815,7 @@
    "announced": null,
    "last_year_src": "https://www.city.yokohama.lg.jp/kotsu/bus/oshirase/20251121.files/0026_20251203.pdf",
    "last_year_announced": "2025-12-03",
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-11",
    "note": "去年 12/30～1/4 全線假日班表；今年的還沒公布"
   },
   {
@@ -813,7 +829,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-11",
    "note": "年末年始班表還沒公布"
   },
   {
@@ -827,7 +843,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-11",
    "note": "年末年始班表還沒公布"
   },
   {
@@ -843,7 +859,7 @@
    "announced": "2026-10-22",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-07",
+   "recheck": "2026-12-16",
    "summary": "不通宵；末班車之後首都圈 6 條路線開臨時車。各線臨時車的時刻 12/7 起可以在 JR 東日本的時刻查詢看到",
    "short": "JR 東日本"
   },
@@ -858,7 +874,7 @@
    "announced": null,
    "last_year_src": "https://www.jreast.co.jp/press/2025/20251216_ho01.pdf ; https://jr-central.co.jp/news/release/_pdf/000044810.pdf",
    "last_year_announced": "2025-12-16",
-   "recheck": "2026-12-16",
+   "recheck": "2026-12-17",
    "note": "今年的預約狀況還沒公布。去年 JR 東日本寫東北、北陸新幹線 12/27～30 下行幾乎全滿，JR 東海說「のぞみ」整段全車指定席"
   },
   {
@@ -1009,8 +1025,8 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-15",
-   "note": "官網只寫平常 9:00～23:00，年末年始的時間還沒另外公告"
+   "recheck": "2026-12-16",
+   "note": "年末年始營業時間還沒公布；1/1 清晨有要買票的初日出活動（5:50～8:30）"
   },
   {
    "cat": "deck",
@@ -1023,8 +1039,8 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-15",
-   "note": "官網只寫平常 9:00～22:00，12/31、1/2、1/3 的時間還沒另外公告"
+   "recheck": "2026-12-16",
+   "note": "年末年始營業時間還沒公布；1/1 有初日出特別營業（要先買票）"
   },
   {
    "cat": "sight",
@@ -1058,7 +1074,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-15",
+   "recheck": "2026-12-16",
    "note": "官網的特別營業日還是去年的內容，今年的還沒換上"
   },
   {
@@ -1111,7 +1127,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-09",
+   "recheck": "2026-12-16",
    "summary": "兩園 12/31～1/2 官網日曆都寫 9:00～21:00；官網說每個月的營業時間約前一個月 8 日公布，1 月的時間可能再調整"
   },
   {
@@ -1163,8 +1179,8 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": "2025-12-16",
-   "recheck": "2026-12-16",
-   "note": null
+   "recheck": "2026-12-17",
+   "note": "郵寄窗口的時間還沒公布；郵局裡的郵儲存款窗口 1/1～1/3 不營業（12/30、12/31 照各局時間）"
   },
   {
    "cat": "bank",
@@ -1177,8 +1193,8 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-15",
-   "note": "年末年始 ATM 有沒有暫停還沒確認"
+   "recheck": "2026-12-16",
+   "note": "沒有今年的專門公告；官網常設說明寫 ATM 照常運作，但能用的時段依發卡銀行而定"
   },
   {
    "cat": "theme",
@@ -1307,17 +1323,39 @@
   },
   {
    "cat": "outlet",
-   "name": "御殿場、臨空 Premium Outlets",
-   "jp": "御殿場プレミアム・アウトレット・りんくうプレミアム・アウトレット",
+   "name": "御殿場 Premium Outlets",
+   "jp": "御殿場プレミアム・アウトレット",
    "city": "all",
+   "kind": "announced",
+   "days": {
+    "2026-12-29": "10:00～20:00",
+    "2026-12-30": "10:00～20:00",
+    "2026-12-31": "10:00～18:00",
+    "2027-01-01": "9:00～20:00（設施 7:00 可進）",
+    "2027-01-02": "9:00～20:00",
+    "2027-01-03": "9:00～20:00",
+    "2027-01-04": "10:00～20:00"
+   },
+   "src": "https://www.premiumoutlets.co.jp/gotemba/information/",
+   "announced": "2026-11-19",
+   "last_year_src": null,
+   "last_year_announced": null,
+   "recheck": null,
+   "summary": "元旦照開而且提早 9 點開店（設施 7 點可進），12/31 到 18:00"
+  },
+  {
+   "cat": "outlet",
+   "name": "臨空 Premium Outlets",
+   "jp": "りんくうプレミアム・アウトレット",
+   "city": "osaka",
    "kind": "unverified",
    "days": {},
-   "src": "https://www.premiumoutlets.co.jp/gotemba/",
+   "src": "https://www.premiumoutlets.co.jp/rinku/",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": null
+   "recheck": "2026-12-16",
+   "note": "官網沒有年末年始專頁，只寫平常 10:00～20:00、年休日 2027/2/25"
   },
   {
    "cat": "sight",
@@ -1370,36 +1408,51 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": "年末年始開不開還沒確認"
+   "recheck": "2026-12-11",
+   "note": "冬季休館日還沒公布（去年 12/27～1/2 休）"
   },
   {
    "cat": "sight",
    "name": "藤子·F·不二雄博物館",
    "jp": "川崎市 藤子・F・不二雄ミュージアム",
    "city": "yokohama",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://fujiko-museum.com/",
+   "kind": "announced",
+   "days": {
+    "2026-12-29": "休",
+    "2026-12-30": "休",
+    "2026-12-31": "休",
+    "2027-01-01": "休",
+    "2027-01-02": "休",
+    "2027-01-03": "休",
+    "2027-01-04": "10:00～18:00"
+   },
+   "src": "https://fujiko-museum.com/access.html#calendar",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": "年末年始開不開還沒確認"
+   "recheck": null,
+   "summary": "12/29～1/3 休館，1/4 起開館（官網開館日曆）"
   },
   {
    "cat": "dept",
    "name": "松屋銀座",
    "jp": "松屋銀座",
    "city": "tokyo",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.matsuya.com/ginza/",
+   "kind": "announced",
+   "days": {
+    "2026-12-29": "10:30～20:00",
+    "2026-12-30": "10:30～20:00",
+    "2026-12-31": "10:00～18:00",
+    "2027-01-01": "休",
+    "2027-01-02": "休",
+    "2027-01-03": "10:00～19:00"
+   },
+   "src": "https://www.matsuyaginza.com/jp/ginza/floor/#store-hours",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": null
+   "recheck": null,
+   "summary": "1/1、1/2 休，1/3 起營業；8 樓餐廳街一樣 12/31 到 18:00"
   },
   {
    "cat": "dept",
@@ -1412,7 +1465,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1426,7 +1479,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1440,8 +1493,8 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": null
+   "recheck": "2026-12-16",
+   "note": "官網只公布到 12/30（10:00～20:30，3 樓以上到 20:00），12/31 與元旦以後還沒公布"
   },
   {
    "cat": "dept",
@@ -1454,7 +1507,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1462,28 +1515,36 @@
    "name": "阿倍野 HARUKAS 近鐵本店",
    "jp": "あべのハルカス近鉄本店",
    "city": "osaka",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://abenoharukas.d-kintetsu.co.jp/",
+   "kind": "announced",
+   "days": {
+    "2026-12-31": "10:00～18:00（地下 9:15～19:00）",
+    "2027-01-01": "休",
+    "2027-01-02": "9:30～19:00（初賣）"
+   },
+   "src": "https://abenoharukas.d-kintetsu.co.jp/business-hours/",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": null
+   "recheck": null,
+   "summary": "只休元旦，1/2 早上 9:30 初賣"
   },
   {
    "cat": "dept",
    "name": "岩田屋本店",
    "jp": "岩田屋本店",
    "city": "fukuoka",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.iwataya-mitsukoshi.mistore.jp/iwataya.html",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-31": "10:00～18:00（本館地下食品 9:30 開）",
+    "2027-01-01": "休",
+    "2027-01-02": "10:00～18:00"
+   },
+   "src": "https://www.iwataya-mitsukoshi.mistore.jp/iwataya/news_list/nenmatsunenshi.html",
+   "announced": "2026-12-07",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": null
+   "recheck": null,
+   "summary": "只休元旦，1/2 就開，1/3 起恢復平常時間；福岡三越時間相同"
   },
   {
    "cat": "dept",
@@ -1496,7 +1557,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1510,7 +1571,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1524,7 +1585,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1538,7 +1599,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": "各館分開公布，年末年始時間還沒公布"
   },
   {
@@ -1552,7 +1613,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": "沒有全連鎖統一的年末年始公告，各店時間看店舖頁"
   },
   {
@@ -1566,7 +1627,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": null
   },
   {
@@ -1580,7 +1641,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
+   "recheck": "2026-12-16",
    "note": "12/31～1/3 的營業時間還沒確認"
   },
   {
@@ -1594,16 +1655,11 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-10",
-   "note": "官網沒列年末年始休館，也沒寫特別時間"
+   "recheck": "2026-12-16",
+   "note": "沒有年末年始專門公告；官網休館日只列 2027/6/28、29，平常 9:30～22:00"
   }
  ],
  "conflicts": [
-  {
-   "item": "京阪電鐵",
-   "text": "去年（2025～26）京阪跨年夜有通宵；今年還沒公布，不能照去年。",
-   "src": "https://www.keihan.co.jp/corporate/info/release/assets/251211_keihan-railway.pdf"
-  },
   {
    "item": "梅田藍天大廈 空中庭園展望台",
    "text": "官網「特別營業日與休館日」目前顯示的還是 2026/1/1 的日出營業（去年的），不是今年的資料。",

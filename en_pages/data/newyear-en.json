@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "b106919d",
+ "_of": "cebe8e13",
  "items": {
   "新宿高島屋": {"_h": "4d9b3db6",
    "name": "Takashimaya Shinjuku",
@@ -165,17 +165,15 @@
    "days": {"2026-12-29": "Weekday timetable", "2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable (usual last trains; no all-night service, no extra trains)", "2027-01-01": "Weekend/holiday timetable", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable", "2027-01-04": "Weekday timetable"},
    "summary": "Weekend/holiday timetable on the Kobe, Takarazuka and Kyoto lines Dec 30 to Jan 3; no all-night service on New Year's Eve, and the last trains are the usual weekend ones"
   },
-  "阪神電鐵": {"_h": "b34d140c",
+  "阪神電鐵": {"_h": "5bbb681f",
    "name": "Hanshin Electric Railway",
-   "short": "Hanshin",
-   "days": {},
-   "note": "Last year there were no later trains and no all-night service on New Year's Eve; this year's timetable isn't announced yet"
+   "days": {"2026-12-29": "Weekday timetable", "2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable, no all-night service and no later last trains", "2027-01-01": "Weekend/holiday timetable", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable", "2027-01-04": "Weekday timetable"},
+   "summary": "Weekend/holiday timetable Dec 30 to Jan 3; no later last trains and no all-night service on New Year's Eve (Hanshin buses too)"
   },
-  "京阪電鐵": {"_h": "adb541c2",
+  "京阪電鐵": {"_h": "8d733690",
    "name": "Keihan Electric Railway",
-   "short": "Keihan",
-   "days": {},
-   "note": "Last year the Keihan Line ran all night on New Year's Eve and used a special New Year timetable from Jan 1 to 3; this year's isn't announced yet, so don't count on the same"
+   "days": {"2026-12-29": "Weekday timetable", "2026-12-30": "Weekend/holiday timetable", "2026-12-31": "New Year's Eve timetable from 18:00 with all-night service (Keihan Line and the Iwashimizu-hachimangu cable car; the Otsu lines keep the weekend/holiday timetable)", "2027-01-01": "New Year timetable from 7:00", "2027-01-02": "New Year timetable", "2027-01-03": "New Year timetable", "2027-01-04": "Weekday timetable"},
+   "summary": "The Keihan Line runs all night from 18:00 on Dec 31 (the official site doesn't give the interval); the Keishin and Ishiyama-Sakamoto lines keep the weekend/holiday timetable with no all-night trains; Jan 1 to 3 the New Year timetable adds the Rakuraku rapid limited express that runs nonstop between Kyobashi and Shichijo"
   },
   "京都市營地下鐵、市巴士": {"_h": "54168af2",
    "name": "Kyoto City Subway and City Bus",
@@ -288,16 +286,15 @@
    "days": {"2026-12-29": "8:30 to 20:30", "2026-12-30": "8:30 to 20:30", "2026-12-31": "8:30 to 20:30", "2027-01-01": "9:00 to 20:00", "2027-01-02": "8:30 to 20:00", "2027-01-03": "8:30 to 20:00", "2027-01-04": "10:00 to 20:00"},
    "summary": "Opens earlier than usual over New Year; the next closing days are Jan 13 and 14, 2027"
   },
-  "東京鐵塔": {"_h": "17c2a2e7",
+  "東京鐵塔": {"_h": "ea40d7a8",
    "name": "Tokyo Tower",
    "days": {},
-   "note": "The official site only gives the usual hours (9:00 to 23:00); New Year hours haven't been announced separately yet"
+   "note": "New Year hours aren't out yet; on Jan 1 there's a ticketed sunrise event early in the morning (5:50 to 8:30)"
   },
-  "阿倍野 HARUKAS 300 展望台": {"_h": "6f7fe6a8",
+  "阿倍野 HARUKAS 300 展望台": {"_h": "062659d0",
    "name": "Harukas 300 observatory, Abeno Harukas",
-   "short": "Harukas 300",
    "days": {},
-   "note": "The official site only gives the usual hours (9:00 to 22:00); hours for Dec 31, Jan 2 and Jan 3 haven't been announced separately yet"
+   "note": "New Year hours aren't out yet; there's a ticketed first-sunrise opening on Jan 1"
   },
   "大阪城天守閣": {"_h": "3856a462",
    "name": "Osaka Castle Main Tower",
@@ -336,14 +333,15 @@
    "days": {"2026-12-31": "Suspended from 21:00 (except the small ATMs inside convenience stores such as FamilyMart)", "2027-01-01": "Back from 7:00; Jan 1 to 3, ATMs in stations, shopping centres and convenience stores charge a fee all day", "2027-01-02": "Available", "2027-01-03": "Available"},
    "summary": "About 18,000 ATMs across Japan work as usual Jan 1 to 3 (hours vary by machine); regular ATMs stop from 21:00 on New Year's Eve until 7:00 the next morning"
   },
-  "郵局窗口": {"_h": "4be14550",
+  "郵局窗口": {"_h": "fec6904a",
    "name": "Post office counters",
-   "days": {}
+   "days": {},
+   "note": "Mail counter hours aren't out yet; the Japan Post Bank savings counters inside post offices are closed Jan 1 to 3 (Dec 30 and 31 follow each office's hours)"
   },
-  "Seven 銀行 ATM": {"_h": "ac81dd03",
+  "Seven 銀行 ATM": {"_h": "d8b64747",
    "name": "Seven Bank ATMs",
    "days": {},
-   "note": "Whether the ATMs pause over New Year isn't confirmed yet"
+   "note": "No notice for this season; the standing FAQ says the ATMs run as usual, but available hours depend on the card issuer"
   },
   "三麗鷗彩虹樂園": {"_h": "8aa0f42c",
    "name": "Sanrio Puroland",
@@ -385,9 +383,15 @@
    "days": {},
    "note": "There's no common notice; most 24-hour stores stay open, but stores inside buildings, stations and tourist sites close when the facility does"
   },
-  "御殿場、臨空 Premium Outlets": {"_h": "a8b25d42",
-   "name": "Gotemba and Rinku Premium Outlets",
-   "days": {}
+  "御殿場 Premium Outlets": {"_h": "0a9f7979",
+   "name": "Gotemba Premium Outlets",
+   "days": {"2026-12-29": "10:00 to 20:00", "2026-12-30": "10:00 to 20:00", "2026-12-31": "10:00 to 18:00", "2027-01-01": "9:00 to 20:00 (grounds open at 7:00)", "2027-01-02": "9:00 to 20:00", "2027-01-03": "9:00 to 20:00", "2027-01-04": "10:00 to 20:00"},
+   "summary": "Open on New Year's Day and opening early at 9:00 (grounds open at 7:00); closes at 18:00 on Dec 31"
+  },
+  "臨空 Premium Outlets": {"_h": "a3f47a43",
+   "name": "Rinku Premium Outlets",
+   "days": {},
+   "note": "No New Year page; the official site only lists the usual 10:00 to 20:00 and one closed day on Feb 25, 2027"
   },
   "teamLab Planets TOKYO": {"_h": "c8cae2ab",
    "name": "teamLab Planets TOKYO",
@@ -400,25 +404,39 @@
    "days": {"2026-12-29": "8:30 to 22:00", "2026-12-30": "8:30 to 22:00", "2026-12-31": "8:30 to 21:00", "2027-01-01": "8:30 to 21:00", "2027-01-02": "8:30 to 21:00", "2027-01-03": "8:30 to 21:00"},
    "summary": "Open until 22:00 Dec 26 to 30; closed Jan 13 and 19 in January (no closure over New Year); last entry one hour before closing"
   },
-  "三鷹之森吉卜力美術館": {"_h": "61b2f53a",
+  "三鷹之森吉卜力美術館": {"_h": "88317174",
    "name": "Ghibli Museum, Mitaka",
-   "short": "Ghibli Museum",
    "days": {},
-   "note": "Whether it opens over New Year isn't confirmed yet"
+   "note": "Winter closing days aren't out yet (last year it closed Dec 27 to Jan 2)"
   },
-  "藤子·F·不二雄博物館": {"_h": "61b2f53a",
+  "藤子·F·不二雄博物館": {"_h": "cd64ced0",
    "name": "Fujiko F Fujio Museum, Kawasaki",
-   "short": "Fujiko F Fujio Museum",
-   "days": {},
-   "note": "Whether it opens over New Year isn't confirmed yet"
+   "days": {"2026-12-29": "Closed", "2026-12-30": "Closed", "2026-12-31": "Closed", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "Closed", "2027-01-04": "10:00 to 18:00"},
+   "summary": "Closed Dec 29 to Jan 3, open again from Jan 4 (official opening calendar)"
   },
-  "松屋銀座": {"_h": "a8b25d42", "name": "Matsuya Ginza", "days": {}},
+  "松屋銀座": {"_h": "5a0487e0",
+   "name": "Matsuya Ginza",
+   "days": {"2026-12-29": "10:30 to 20:00", "2026-12-30": "10:30 to 20:00", "2026-12-31": "10:00 to 18:00", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "10:00 to 19:00"},
+   "summary": "Closed Jan 1 and 2, open from Jan 3; the 8th-floor restaurants also close at 18:00 on Dec 31"
+  },
   "西武池袋本店": {"_h": "a8b25d42", "name": "Seibu Ikebukuro Main Store", "days": {}},
   "小田急百貨店 新宿店": {"_h": "a8b25d42", "name": "Odakyu Department Store Shinjuku", "days": {}},
-  "京王百貨店 新宿店": {"_h": "a8b25d42", "name": "Keio Department Store Shinjuku", "days": {}},
+  "京王百貨店 新宿店": {"_h": "57ecef66",
+   "name": "Keio Department Store Shinjuku",
+   "days": {},
+   "note": "Hours are only posted up to Dec 30 (10:00 to 20:30, floors 3 and up until 20:00); Dec 31 and New Year hours aren't out yet"
+  },
   "東武百貨店 池袋店": {"_h": "a8b25d42", "name": "Tobu Department Store Ikebukuro", "days": {}},
-  "阿倍野 HARUKAS 近鐵本店": {"_h": "a8b25d42", "name": "Abeno Harukas Kintetsu Main Store", "days": {}},
-  "岩田屋本店": {"_h": "a8b25d42", "name": "Iwataya Main Store", "days": {}},
+  "阿倍野 HARUKAS 近鐵本店": {"_h": "1263ef99",
+   "name": "Abeno Harukas Kintetsu Main Store",
+   "days": {"2026-12-31": "10:00 to 18:00 (basement 9:15 to 19:00)", "2027-01-01": "Closed", "2027-01-02": "9:30 to 19:00 (New Year sale)"},
+   "summary": "Closed only on New Year's Day; New Year sale opens at 9:30 on Jan 2"
+  },
+  "岩田屋本店": {"_h": "dcf0e44b",
+   "name": "Iwataya Main Store",
+   "days": {"2026-12-31": "10:00 to 18:00 (main building food floor opens 9:30)", "2027-01-01": "Closed", "2027-01-02": "10:00 to 18:00"},
+   "summary": "Closed only on New Year's Day, open from Jan 2 and back to usual hours on Jan 3; Fukuoka Mitsukoshi has the same hours"
+  },
   "札幌三越": {"_h": "a8b25d42", "name": "Sapporo Mitsukoshi", "days": {}},
   "LUMINE": {"_h": "a8b25d42", "name": "LUMINE", "days": {}},
   "PARCO": {"_h": "a8b25d42", "name": "PARCO", "days": {}},
@@ -439,17 +457,13 @@
    "days": {},
    "note": "Hours for Dec 31 to Jan 3 aren't confirmed yet"
   },
-  "福岡塔": {"_h": "da9802ff",
+  "福岡塔": {"_h": "add6312b",
    "name": "Fukuoka Tower",
    "days": {},
-   "note": "The official site doesn't list a New Year closure or any special hours"
+   "note": "No New Year notice; the official closed days only list Jun 28 and 29, 2027, and usual hours are 9:30 to 22:00"
   }
  },
  "conflicts": {
-  "京阪電鐵": {
-   "item": "Keihan Electric Railway",
-   "text": "Last year (2025-26) Keihan ran all night on New Year's Eve; this year's timetable isn't announced, so don't assume the same."
-  },
   "梅田藍天大廈 空中庭園展望台": {
    "item": "Umeda Sky Building, Kuchu Teien Observatory",
    "text": "The official 'special opening days and closures' page still shows last year's sunrise opening on Jan 1, 2026, not this year's."
