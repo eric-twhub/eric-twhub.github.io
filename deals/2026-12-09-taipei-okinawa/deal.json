@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-09-taipei-okinawa",
- "generated": "2026-12-09 11:07",
+ "generated": "2026-12-09 20:44",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -25,12 +25,30 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "廉航低於 NT$6,000",
-  "這條航線平常最低落在 NT$4,945–NT$6,860，這張是近期 18 筆紀錄中第 1 低"
+  "廉航低於 NT$6,000"
  ],
- "med": 13279,
+ "med": 11862,
  "n_rt": 18,
  "others": [
+  {
+   "o": "TPE",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 2525,
+   "dep": "2027-01-12",
+   "ret": "2027-01-14",
+   "dept": "18:20",
+   "rett": "09:45",
+   "rt": true,
+   "tr": 0,
+   "dur": 175,
+   "dur_to": 80,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-12&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
   {
    "o": "TPE",
    "d": "OKA",
@@ -68,24 +86,6 @@
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
-  },
-  {
-   "o": "TPE",
-   "d": "OKA",
-   "air": "MM",
-   "airname": "樂桃航空",
-   "cls": "lcc",
-   "price": 4945,
-   "dep": "2026-12-13",
-   "ret": "2026-12-17",
-   "dept": "18:20",
-   "rett": "09:45",
-   "rt": true,
-   "tr": 0,
-   "dur": 185,
-   "dur_to": 90,
-   "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/TPE1312OKA17121?t=IT17971860001797195000000090TPEOKA17975007001797502800000095OKATPE_b6e778aa53fa8c748b22b7ad4ed7036b_12466&search_date=07122026&expected_price_uuid=01a2502f-4b69-8040-a06a-c9870166158a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W9M035SIMn9_AYPZviJDpw&expected_price_source=share&expected_price_currency=twd&expected_price=4945&marker=775639"
   }
  ]
 }

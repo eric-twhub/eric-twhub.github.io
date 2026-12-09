@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-09-kaohsiung-fukuoka",
- "generated": "2026-12-09 11:07",
+ "generated": "2026-12-09 20:44",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "fukuoka",
@@ -11,23 +11,23 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5314,
-  "dep": "2026-12-30",
+  "price": 5714,
+  "dep": "2027-01-05",
   "ret": "2027-01-08",
-  "dept": "14:25",
+  "dept": "15:25",
   "rett": "19:55",
   "rt": true,
   "tr": 0,
   "dur": 330,
   "dur_to": 150,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2026-12-30&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2027-01-05&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 6114,
+ "med": 7023,
  "n_rt": 3,
  "others": [
   {
@@ -36,26 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6114,
-   "dep": "2027-01-05",
-   "ret": "2027-01-08",
-   "dept": "15:25",
-   "rett": "19:55",
-   "rt": true,
-   "tr": 0,
-   "dur": 330,
-   "dur_to": 150,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2027-01-05&inbound=FUK-KHH&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "KHH",
-   "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 7568,
+   "price": 7023,
    "dep": "2026-12-18",
    "ret": "2026-12-23",
    "dept": "15:25",
@@ -67,6 +48,24 @@
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2026-12-18&inbound=FUK-KHH&returnDate=2026-12-23&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
+  },
+  {
+   "o": "KHH",
+   "d": "FUK",
+   "air": "UO",
+   "airname": "香港快運",
+   "cls": "lcc",
+   "price": 11479,
+   "dep": "2027-01-15",
+   "ret": "2027-01-20",
+   "dept": "10:10",
+   "rett": "08:00",
+   "rt": true,
+   "tr": 2,
+   "dur": 1005,
+   "dur_to": 285,
+   "gate": "Mytrip.com",
+   "url": "https://www.aviasales.com/search/KHH1501FUK20011?t=UO18000078001800043200000530KHHHKGFUK18004320001800456900000475FUKOKAKHH_3b6c1bb323a36b90f2705b2ba76afb39_28740&search_date=09122026&expected_price_uuid=01a25933-5847-8040-2b93-2e86c83bcdd9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7rL68gshEvi0DUsU1cWUDQ&expected_price_source=share&expected_price_currency=twd&expected_price=11479&marker=775639"
   }
  ]
 }
