@@ -1,26 +1,27 @@
 [
  {
   "slug": "2026-12-10-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,525 來回含稅｜台灣虎航 01/02 出發",
+  "title": "台北飛沖繩 NT$2,525 來回含稅｜台灣虎航 01/12 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
   "price": 2525,
   "air": "台灣虎航",
-  "dep": "2027-01-02",
+  "dep": "2027-01-12",
   "ret": "2027-01-14",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000"
+   "廉航低於 NT$6,000",
+   "這條航線平常最低落在 NT$2,925–NT$5,376，這張是近期 14 筆紀錄中第 1 低"
   ],
   "med": 12062,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-02&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-12&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 2525,
+   "lo": 2925,
    "hi": 5376,
    "days": 6
   },
@@ -43,7 +44,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$8,922（17 天有紀錄），這張低 51%"
+   "1 月出發的票，每天最便宜的平均要 NT$8,921（17 天有紀錄），這張低 51%"
   ],
   "med": 9248,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -55,7 +56,7 @@
    "days": 37
   },
   "mbase": {
-   "avg": 8922,
+   "avg": 8921,
    "days": 17,
    "month": 1
   },
@@ -76,48 +77,53 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000"
+   "廉航低於 NT$6,000",
+   "這條航線平常最低落在 NT$7,586–NT$12,053，這張是近期 14 筆紀錄中第 1 低"
   ],
-  "med": 16583,
+  "med": 16582,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
-  "usual": null,
+  "usual": {
+   "lo": 7586,
+   "hi": 12053,
+   "days": 6
+  },
   "mbase": null,
   "rank": 1,
-  "n": 12
+  "n": 14
  },
  {
   "slug": "2026-12-10-taipei-tokyo",
-  "title": "台北飛東京 NT$8,519 來回含稅｜泰國獅子航空 12/28 出發",
+  "title": "台北飛東京 NT$8,517 來回含稅｜泰國獅子航空 12/28 出發",
   "o": "台北",
   "c": "東京",
   "_oiata": "TPE",
   "_diata": "TYO",
-  "price": 8519,
+  "price": 8517,
   "air": "泰國獅子航空",
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$10,188（7 天有紀錄），這張低 16%"
+   "12 月出發的票，每天最便宜的平均要 NT$9,674（6 天有紀錄），這張低 12%"
   ],
-  "med": 13269,
-  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984628001798478100000195TPENRT17988423001798853400000245NRTTPE_0313df37634c578f7c34b02d0730eae5_21179&search_date=10122026&expected_price_uuid=01a25e27-eb60-8030-ed91-8bedd4fac026&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P_WB0bH5-17JUDrc0aAOhg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8519&marker=775639",
+  "med": 13039,
+  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984628001798478100000195TPENRT17988423001798853400000245NRTTPE_0313df37634c578f7c34b02d0730eae5_21179&search_date=10122026&expected_price_uuid=01a25e27-eb60-8030-ed91-8bedd4fac026&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P_WB0bH5-17JUDrc0aAOhg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8517&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 8519,
+   "lo": 8517,
    "hi": 14059,
-   "days": 17
+   "days": 16
   },
   "mbase": {
-   "avg": 10188,
-   "days": 7,
+   "avg": 9674,
+   "days": 6,
    "month": 12
   },
   "rank": 2,
-  "n": 67
+  "n": 64
  }
 ]
