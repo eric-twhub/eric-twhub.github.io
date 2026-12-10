@@ -709,16 +709,19 @@ def _exclude_block(st):
         out += f'<p class="disc"><b>另外：</b>{html.escape(st["no_stack"])}</p>'
     return out
 
-GATE_FILTER = ('<div class="bar gatebar"><b>訂票通路</b>'
-  '<button class="chip" id="gfAll" onclick="gf(0)">全部平台</button>'
+GATE_FILTER = ('<style>.gatebar .chip{font:inherit;font-size:.88rem;line-height:1.4;padding:8px 14px;margin:6px 8px 0 0;'
+  'border:1px solid var(--acc);border-radius:8px;background:none;color:var(--acc);cursor:pointer}'
+  '.gatebar .chip.on{background:var(--acc);color:#fff}.gatebar>b{display:block}</style>'
+  '<div class="bar gatebar"><b>訂票通路</b>'
+  '<button class="chip on" id="gfAll" onclick="gf(0)">全部平台</button>'
   '<button class="chip" id="gfTw" onclick="gf(1)">只看台灣可訂 / 國際平台</button>'
   '<p class="disc" style="width:100%;margin-top:6px">'
   '這些紀錄來自不同訂票通路。標示「台灣較陌生」的多為東歐或俄語系網站，'
   '報價常低於台灣常用平台，但介面與客服未必支援中文。'
-  '若想看與 Trip.com 同平台、比較容易對得上的紀錄，可切換下方選項。</p></div>'
+  '若想看與 Trip.com 同平台、比較容易對得上的紀錄，可切換上方選項。</p></div>'
   '<script>function gf(on){document.getElementById("gfAll").classList.toggle("on",!on);'
   'document.getElementById("gfTw").classList.toggle("on",!!on);'
-  'document.querySelectorAll(".card[data-tier]").forEach(function(e){'
+  'document.querySelectorAll(".card[data-tier],.fr[data-tier]").forEach(function(e){'
   'e.style.display=(on&&e.dataset.tier==="C")?"none":"";});}</script>')
 
 # 城市 slug → Klook city_id（取自 Klook search suggest API，2026-09-10）
@@ -3584,6 +3587,31 @@ def fare_card(x,hot=False):
 <div class="mt"><span class="tg {x['cls']}">{tag}</span><span>{html.escape(x['airname'])}</span><span>{stops}</span>{'<span class="tg gt">☀️ 早去晚回</span>' if gt else ''}</div>
 <div class="dt">{dates} {jp_badge(x["dep"], x.get("ret"))}</div>{gate_html}{btn}</article>'''
 
+def fare_row(x, big=False):
+    """首頁的票價列：一行一筆，整行可點；big 是最便宜的那一筆，放大。
+
+    首頁原本 12 張一樣的卡，每張都標「超值」「來回含稅」，等於沒標。這裡只收來回票，
+    「來回含稅」寫在段落開頭一次。來源、去回程相加、連假這些會影響判斷的仍然逐筆寫。"""
+    own = bool((x.get('ovr') and x['ovr'].get('src'))
+               or (x.get('gate') == 'Tigerair Taiwan' and x.get('url')))
+    to = gate_info(x['gate'])[0] if own else P['flight']['brand']
+    gname, tier = gate_info(x.get('gate', ''))
+    # 掃描只抓本月與下個月，月日就分得清楚，不寫年份手機才不會折行
+    def md(d):
+        return f'{int(d[5:7])}/{int(d[8:10])}'
+    when = (f'{md(x["dep"])} {x.get("dept") or ""}'.rstrip() + ' 去，'
+            + f'{md(x["ret"])} {x.get("rett") or ""}'.rstrip() + ' 回')
+    src = ('，官網去回程相加' if x.get('ta_rt_sum')
+           else f'。{html.escape(gname)} 近期最低' + ('，台灣較陌生' if tier == 'C' else ''))
+    to = f' {to} ' if to.isascii() else to
+    tags = ('<em>早去晚回</em>' if good_times(x) else '') + jp_badge(x['dep'], x.get('ret'))
+    return (f'<a class="fr{" big" if big else ""}" data-tier="{tier}" href="{html.escape(flight_url(x))}" target="_blank" '
+            f'rel="nofollow noopener{"" if own else " sponsored"}">'
+            f'<span class="fa"><b>{ORI.get(x["o"], x["o"])} → {CITY_OF[x["d"]][1]}</b>'
+            f'<span><span>{when}</span>{tags}</span>'
+            f'<s>{html.escape(x["airname"])}{"直飛" if x["tr"] == 0 else "，轉機 " + str(x["tr"]) + " 次"}{src}</s></span>'
+            f'<span class="fp"><b>NT${x["price"]:,}</b><u>到{to}查現價</u></span></a>')
+
 # Trip.com 不限入口的優惠碼與新戶券（trip-codes.json）。銀行卡友碼要從銀行的指定連結
 # 進 Trip.com 才能用，2026-12-07 決定不收。checked 超過 30 天、或過了 end 就整行不出現：
 # 寧可不顯示，也不要掛著可能已經失效的碼。
@@ -4523,6 +4551,77 @@ def _nw_blank(path, content):
     return content[:i] + tb + mid + js
 
 
+# ---------- 簡化版面（2026-12 先在首頁與 Splash 試做） ----------
+# 框只留給頁首重點和廣告，其他改成一行一項；emoji 不當圖示。
+# 樣式只放進這幾頁，不放共用 CSS：共用 CSS 一改，全站的內容雜湊與 lastmod 都會變。
+_PLAIN = {'index.html', 'osaka/splash/index.html'}
+_PLAIN_CSS = """<style>
+.pl nav.top>a.srch span{display:inline}
+.pl .tldr{background:none;border:0;border-radius:0;padding:0;margin-top:8px}
+.pl .tldr li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.pl .tldr li::before{display:none}
+.pl .tw.narrow{max-width:none}
+.pl .tw.narrow tr:first-child{display:none}
+.pl .tw.narrow th,.pl .tw.narrow td{white-space:normal;padding:10px 0;vertical-align:top}
+.pl .tw.narrow td:first-child{width:6.5em;min-width:0;color:var(--dim)}
+.pl .tw.narrow td:first-child b{font-weight:400;color:inherit}
+.pl details.faq{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0}
+.pl details.faq summary{padding:13px 0;justify-content:flex-start}
+.pl details.faq summary::after{margin-left:auto}
+.pl details.faq summary::before{margin-right:0}
+.pl details.faq>div{padding:0 0 14px;color:var(--fg)}
+.pl .rem{background:none;border:0;padding:0}
+.pl .cities{gap:0 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.pl .cities>.ct,.pl .cities>.ct:only-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;max-width:none;padding:12px 0;
+background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;transform:none}
+.pl .cities>.ct b{color:var(--acc)}
+.pl .cities>.ct:hover b{text-decoration:underline}
+.pl .cities>.ct u{margin:0 0 0 auto}
+.pl .cities.rg>.ct s{display:none}
+.pl .adbox .adpl{gap:0 24px}
+.pl .adbox .adp{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 0}
+.pl .adbox .adp b{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.pl .adbox .adp u i{color:var(--fg)}
+.pl .adbox .adp+.adgo,.pl .adbox .adpl+.adgo{margin-top:14px}
+.pl .agi:empty,.pl .ci:empty{display:none}
+.pl .gatebar{background:none;border:0;padding:0}
+.frs{margin-top:14px;border-top:1px solid var(--line)}
+.fr{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);
+text-decoration:none;color:var(--fg)}
+.fa{display:flex;flex-direction:column;gap:2px;min-width:0}
+.fa>b{font-size:1.02rem}
+.fa>span{display:flex;flex-wrap:wrap;gap:0 10px;font-size:.9rem;font-variant-numeric:tabular-nums}
+.fa em,.fa .tg,.fa .tg.gt,.fa .tg.hol{font-style:normal;font-size:.82rem;font-weight:400;background:none;padding:0;line-height:1.85;color:#9a3412;white-space:nowrap}
+.fa s{font-size:.8rem;color:var(--dim)}
+.fp{flex:0 0 auto;text-align:right}
+.fp b{display:block;font-size:1.2rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.fp u{font-size:.8rem;color:var(--acc);text-underline-offset:3px}
+.fr:hover .fa>b{color:var(--acc)}
+.fr.big{padding:18px 0 20px}
+.fr.big .fa>b{font-size:1.35rem}
+.fr.big .fp b{font-size:2.1rem;color:var(--acc)}
+.fr.big .fp u{display:inline-block;margin-top:6px;padding:9px 16px;border-radius:8px;background:var(--acc);color:#fff;font-size:.92rem;font-weight:600;text-decoration:none}
+@media(min-width:880px){.frs{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.fr.big{grid-column:1/-1;justify-content:flex-start;gap:72px}
+.fr.big .fp{text-align:left;display:flex;align-items:center;gap:20px}}
+@media(max-width:600px){.fr{gap:10px}.fr:not(.big) .fa>span{font-size:.84rem;letter-spacing:-.01em}.fr:not(.big) .fp u{font-size:.76rem}
+.fr.big{flex-direction:column;align-items:stretch;gap:8px}
+.fr.big .fp{text-align:left}.fr.big .fp u{display:block;text-align:center}}
+</style>"""
+# 彩色圖示與旗子；★（評分）、→、☰ 是文字符號，留著
+_PLAIN_EMO = re.compile('[\U0001F000-\U0001FAFF\u2600-\u2604\u2607-\u262F\u2638-\u27BF\u231A-\u23FF\u2B50\u2B55]'
+                        '[\uFE0F\u200D\U0001F3FB-\U0001F3FF]*[ \u3000]?')
+
+def _plain(path, content):
+    if path not in _PLAIN:
+        return content
+    a, b = content.split('<body>', 1)
+    b = b.replace('<div class="wrap hand', '<div class="wrap hand pl', 1)
+    # 只動畫面上的文字：標籤屬性（連結、alt）和 script 原樣留著
+    parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', b, flags=re.S)
+    b = ''.join(x if i % 2 else _PLAIN_EMO.sub('', x) for i, x in enumerate(parts))
+    b = b.replace('<span> 搜尋</span>', '<span>搜尋</span>', 1)
+    return a.replace('</head>', _PLAIN_CSS + '</head>', 1) + '<body>' + b
+
 def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
@@ -4555,6 +4654,7 @@ def write(path,content):
                 content = content.replace('</head>', en_alt(_zu) + '</head>', 1)
             if 'class="langtg"' not in content:
                 content = re.sub(r'(<h1[\s>])', lambda m: lang_toggle(_zu, 'en' if _en else 'zh') + m.group(1), content, count=1)
+        content = _plain(path, content)
         # 內容雜湊不含頁尾的「最後更新」時間（建好 sitemap 後才回填成這頁
         # 真正變動的時間）與 <!--nh--> 包住的順帶機票按鈕，否則每次重建
         # 每一頁都會被判定有變，lastmod 永遠是今天。
@@ -22815,7 +22915,7 @@ for reg,rname in REGIONS:
            f'<small> 起 · {best_labeled(by_city[s])[1]}</small></u>'
            if by_city.get(s) else '<u style="color:var(--dim);font-weight:400;font-size:.8rem">查詢票價</u>')
         + '</a>' for s,nm,_,_,_ in cs)
-    sections+=f'<h2 id="{reg}"><a href="{U("/"+reg+"/")}" style="text-decoration:none;color:inherit">{rname}</a></h2><div class="cities">{cards}</div>'
+    sections+=f'<h2 id="{reg}"><a href="{U("/"+reg+"/")}" style="text-decoration:none;color:inherit">{rname}</a></h2><div class="cities rg">{cards}</div>'
 
 _ALLTC = min((x['price'] for x in deals
               if x.get('gate') == 'Trip.com' and x['rt']), default=None)
@@ -22829,8 +22929,8 @@ write('index.html', head(title,desc,'')
     + '。</p>'
   + f'<p class="upd">更新於 {NOWS}　·　共 {len(deals)} 筆票價</p>'
   + site_search_box()
-  + (f'<h2>🔥 超值票</h2><p class="lede" style="font-size:.85rem">廉航低於 {money(LCC_CAP)}／一般航空低於 {money(FSC_CAP)}</p>'
-     + GATE_FILTER + f'<div class="grid">{"".join(fare_card(x,True) for x in hot[:12])}</div>' if hot else '')
+  + (f'<h2>🔥 超值票</h2><p class="lede" style="font-size:.85rem">廉航低於 {money(LCC_CAP)}／一般航空低於 {money(FSC_CAP)}，都是來回含稅，從便宜的排起。</p>'
+     + GATE_FILTER + f'<div class="frs">{"".join(fare_row(x, i == 0) for i, x in enumerate(hot[:12]))}</div>' if hot else '')
   + '<h2>其他實用資訊</h2><div class="cities">'
   + f'<a class="ct" href="{U("/apple-japan-price/")}"><b>🍎 日本買 iPhone 划算嗎</b>'
     f'<s>台日 Apple 價格全表・含退稅試算</s></a>'
