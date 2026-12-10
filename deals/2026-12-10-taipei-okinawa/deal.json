@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-10-taipei-okinawa",
- "generated": "2026-12-10 01:10",
+ "generated": "2026-12-10 13:57",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -28,27 +28,8 @@
   "廉航低於 NT$6,000"
  ],
  "med": 12062,
- "n_rt": 20,
+ "n_rt": 14,
  "others": [
-  {
-   "o": "TPE",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 2525,
-   "dep": "2027-01-05",
-   "ret": "2027-01-15",
-   "dept": "18:20",
-   "rett": "09:45",
-   "rt": true,
-   "tr": 0,
-   "dur": 175,
-   "dur_to": 80,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-15&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "OKA",
@@ -85,6 +66,25 @@
    "dur_to": 80,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "TPE",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 2980,
+   "dep": "2027-01-05",
+   "ret": "2027-01-08",
+   "dept": "18:20",
+   "rett": "09:45",
+   "rt": true,
+   "tr": 0,
+   "dur": 175,
+   "dur_to": 80,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]

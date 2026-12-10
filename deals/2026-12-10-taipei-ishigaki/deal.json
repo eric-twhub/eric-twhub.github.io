@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-10-taipei-ishigaki",
- "generated": "2026-12-10 01:10",
+ "generated": "2026-12-10 13:57",
  "kind": "fare",
  "origin": "taipei",
  "city": "ishigaki",
@@ -28,27 +28,8 @@
   "廉航低於 NT$6,000"
  ],
  "med": 17663,
- "n_rt": 8,
+ "n_rt": 6,
  "others": [
-  {
-   "o": "TPE",
-   "d": "ISG",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 3996,
-   "dep": "2027-01-01",
-   "ret": "2027-01-08",
-   "dept": "06:35",
-   "rett": "09:25",
-   "rt": true,
-   "tr": 0,
-   "dur": 130,
-   "dur_to": 60,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-ISG&departureDate=2027-01-01&inbound=ISG-TPE&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "ISG",
@@ -84,6 +65,24 @@
    "dur_to": 155,
    "gate": "Farera",
    "url": "https://www.aviasales.com/search/TPE1012ISG13121?t=NU17969316001796977200000700TPEOKAISG17971716001797239700001195ISGOKATPE_382cad509a4459d517ab2d86630bb769_34500&search_date=03122026&expected_price_uuid=01a23c4b-3c3b-8040-aca6-2233cfa6c740&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=NbCuGxd951ze9iyLhgKTxA&expected_price_source=share&expected_price_currency=twd&expected_price=13707&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "ISG",
+   "air": "NH",
+   "airname": "全日空",
+   "cls": "fsc",
+   "price": 21620,
+   "dep": "2027-01-12",
+   "ret": "2027-01-16",
+   "dept": "13:30",
+   "rett": "15:55",
+   "rt": true,
+   "tr": 2,
+   "dur": 2560,
+   "dur_to": 380,
+   "gate": "Vayama",
+   "url": "https://www.aviasales.com/search/TSA1201ISG16011?t=NH17997606001799840100001265TSAHNDISG18001149001800189000001295ISGHNDTSA_b0173cff50c81d9f57e92dd87418c1b2_54581&search_date=03122026&expected_price_uuid=01a23aaa-92fa-8040-2352-1109f23a67f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zZ3QjGIM7pTR9rEL-pMu6w&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=21620&marker=775639"
   }
  ]
 }
