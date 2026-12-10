@@ -5,7 +5,7 @@
 # 英文頁不放 Klook：中文頁的 Klook 按鈕與「官方把 KLOOK 列為正式通路」改寫成「官方頁另外點名一個合作平台」，只連兩館官方售票頁。
 # 中文段沒有 KKday 商品，英文頁也沒有版位。官方頁網址是繁中版，照標語言。
 if 'TL' in globals() and '_tlb' in globals():
-    _ETL_OF = '8ce1b883'
+    _ETL_OF = '832ac412'
     _etl_src = {k: v for k, v in TL.items() if k not in ('checked', 'klook')}
     _etl_h = hashlib.sha1(json.dumps(_etl_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _etl_h != _ETL_OF:

@@ -4036,7 +4036,7 @@ def _ad_other(used):
             return k
     return None
 # 收尾性質的段落，插在它們前面等於跟頁尾那個版位擠在一起
-_AD2_SKIP_H2 = ('整理成圖片', '常見問題', '資料來源', '這一頁', '其他選擇',
+_AD2_SKIP_H2 = ('還沒確定的事', '整理成圖片', '常見問題', '資料來源', '這一頁', '其他選擇',
                 '延伸閱讀', '出處', '更新紀錄', '相關頁面')
 
 # 不放中段版位的頁。eSIM 頁的內文本身就是 eSIM 的商品連結，輪到的第二種版位
@@ -4497,11 +4497,36 @@ def _agoda_spot(path, content):
     print(f'   ⚠ {key} 找不到放 Agoda 住宿按鈕的位置（沒有「常見問題」或「順便看看」）')
     return content
 
+# 觀景台頁：整格只有「官網沒寫」的改成留空，表格下面用一句話說明（2026-12-10，一頁最多重複 251 次）。
+# 只處理整格、整欄都是這句的；句子裡另外帶資訊的（例：官網沒寫開放時間，停車場 24 小時免費）不動。
+# 小卡的時間、休館、預約、交通沒資料就不列那一列；入場費一定留著，免得被讀成免費。
+_NW = r'官網沒寫(?:開放時間|公園開放時間|交通|大眾運輸|休日|公休日|年末年始|要預約)?'
+
+
+def _nw_blank(path, content):
+    if path.startswith('en/') or 'observation-decks/' not in path or 'id="tdtb"' not in content:
+        return content
+    i = content.index('id="tdtb"')
+    j = content.index('</table>', i)
+    tb, n = re.subn(r'<td([^>]*)>' + _NW + r'</td>', r'<td\1></td>', content[i:j])
+    k = content.find('(function(){var D=', j)
+    js = content[k:] if k >= 0 else ''
+    js, n2 = re.subn(r'(?<=[\[,])"' + _NW + r'"(?=[\],])', '""', js)
+    mid = content[j:k] if k >= 0 else content[j:]
+    mid, n3 = re.subn(r'<dt>(?!入場|票價|門票|費用|大人)[^<]*</dt><dd>' + _NW + r'</dd>', '', mid)
+    if n or n2 or n3:
+        m = mid.index('</p>')      # 表格正下方那句「表上是今天的時間」
+        mid = (mid[:m] + '空白的格子是官網沒寫；票價空白是沒寫收費，也沒寫免費，去之前先問。'
+               + ('下面小卡沒列到的項目也是官網沒寫。' if n3 else '') + mid[m:])
+    return content[:i] + tb + mid + js
+
+
 def write(path,content):
     d=os.path.dirname(path)
     if d: os.makedirs(d,exist_ok=True)
     if path.endswith('.html'):
         _en = path.startswith('en/')
+        content = _nw_blank(path, content)
         content = _spots(path, content)
         content = _toc(content)
         if _en:
@@ -5567,9 +5592,7 @@ if os.path.exists('seat.json'):
         '泰越捷要 16 歲而且還設 65 歲上限。帶小孩的話幾乎都不能坐，'
         '不少家連「同行者有未滿 12 歲兒童」都不行。</li>'
         '</ul></div>'
-      + '<h2>這幾家查不到，原因寫在這裡</h2>'
-      + '<p class="lede">「官網沒寫」和「官網寫明沒有」是兩件事。'
-        '查不到的就說查不到，不拿第三方整理來填。</p>'
+      + '<h2>這幾家還沒有答案</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li><b>{html.escape(u["name"])}</b>　{html.escape(u["why"])}</li>'
                 for u in ST['unverified'])
@@ -6074,8 +6097,7 @@ if os.path.exists('fx.json'):
       + f'<h3>{html.escape(_AB["local"]["title"])}</h3>'
       + f'<p class="lede">{html.escape(_AB["local"]["body"])}</p>'
       + f'<p class="lede">{html.escape(_AB["local"]["honest"])}</p>'
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in FX['unverified'])
       + '</ul></div>'
@@ -6174,11 +6196,10 @@ if os.path.exists('pay.json'):
       '也就是預設對象是在日居留者。官網也查不到任何短期訪日旅客專用的方案。'),
      ('那在日本看到 PayPay 的收款碼怎麼付？',
       '用台灣的電子支付 App 去掃。這是 PayPay 官方替外國旅客設計的路徑，'
-      '背後靠跨境網絡清算，台灣的業者全部走 HIVEX 這一個。'
+      '背後靠跨境網路清算，台灣的業者全部走 HIVEX 這一個。'
       '官方清單上有玉山錢包、一卡通、街口支付、全盈＋PAY、全支付與台新Pay＋。'),
      ('悠遊付可以用嗎？',
-      '查不到。悠遊付不在 PayPay 官方的連携清單上，本站也查不到官方說明。'
-      '這是「未查到而且官方清單未列」，不等於官方明文不支援。'
+      '不確定。悠遊付不在 PayPay 官方的連携清單上，也找不到官方說明，支不支援都沒有明說。'
       '不過悠遊卡另有一條路：實體悠遊卡可以在沖繩約兩千家特約店感應付款。'),
      ('「免海外交易手續費」是真的免費嗎？',
       '要拆成兩件事。免掉的那 1.5% 不是這些業者收的費，而是你的信用卡發卡行在你'
@@ -6210,7 +6231,7 @@ if os.path.exists('pay.json'):
       + f'<div class="today"><div class="tday">查證於 {PY["checked"]}</div>'
         '<div class="tans">你不會註冊 PayPay，你是用台灣的錢包去掃它的收款碼</div>'
         '<div class="tsub">這是 PayPay 官方替外國旅客設計的路徑，'
-        '台灣的業者全部走 HIVEX 這個跨境網絡。</div></div>'
+        '台灣的業者全部走 HIVEX 這個跨境網路。</div></div>'
       + f'<h2>{html.escape(PY["premise"]["title"])}</h2>'
       + f'<p class="lede">{html.escape(PY["premise"]["body"])}</p>'
       + f'<p class="lede">{html.escape(PY["premise"]["kyc"])}</p>'
@@ -6294,8 +6315,7 @@ if os.path.exists('pay.json'):
       + f'<p class="lede">{html.escape(_TC["brands"])}</p>'
       + f'<div class="tldr"><ul><li><b>{html.escape(_TC["catch"])}</b></li></ul></div>'
       + f'<p class="disc">{html.escape(_TC["fee"])}{html.escape(_TC["nation"])}</p>'
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。</p>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in PY['unverified'])
       + '</ul></div>'
@@ -6591,7 +6611,7 @@ if os.path.exists('medicine.json'):
      ('含假麻黃素的感冒藥不能帶嗎？',
       '這個常見說法和官方文件對不上。假麻黃素確實在食藥署的管制藥品分級表裡，'
       '但它列在「第四級管制藥品原料藥」那一節，而該節標題明文寫著「並不含其製劑」。'
-      '受管制的是原料藥，不是藥妝店架上的成品。真正要注意的是二氫可待因與可待因，'
+      '受管制的是原料藥，不是藥妝店架上的成品。要留意二氫可待因與可待因，'
       '這兩種在日本的止咳藥與感冒藥裡很常見，而且依濃度分級。'),
      ('保健食品算食品所以沒限制嗎？',
       '有限制。錠狀、膠囊狀食品每種至多 12 瓶（盒、罐、包、袋），合計不超過 36 瓶，'
@@ -7066,10 +7086,8 @@ if os.path.exists('transit.json'):
                 + '。</li></ul></div>'
                 for c in _trok
                 if any(t.get('no_base_why') for t in c['tiers']))
-            + (('<h3>這幾張本站查不到適不適用</h3>'
-                '<p class="lede">它們沒有列進上面那張表，但那不代表不能用。'
-                '「官網沒寫」和「不能用」是兩件事，所以本站不替它們填數字，'
-                '也不說它們沒有回饋。</p><div class="tldr"><ul>'
+            + (('<h3>這幾張不確定有沒有回饋</h3>'
+                '<p class="lede">活動辦法沒提到交通卡儲值，可能有也可能沒有，所以沒排進上面那張表。</p><div class="tldr"><ul>'
                 + ''.join(
                     f'<li><b>{html.escape(c["name"])}</b>：'
                     f'{html.escape(c["transit_unknown"])}'
@@ -7091,7 +7109,7 @@ if os.path.exists('transit.json'):
                     + '</li>'
                     for c in _TRC['cards'] if c.get('transit_no'))
                 + '</ul></div>') if any(c.get('transit_no') for c in _TRC['cards']) else '')
-            + '<p class="disc">表上的數字是基本回饋加上加碼。要注意的是，'
+            + '<p class="disc">表上的數字是基本回饋加上加碼。'
               '官方活動頁明文把交通卡儲值列為適用的，是加碼那一層；'
               '基本回饋涵不涵蓋這一筆，各行的一般消費定義沒有單獨說明，'
               '本站的依據是那幾份排除清單裡沒有這一項。'
@@ -7407,8 +7425,7 @@ if os.path.exists('transit.json'):
       + f'<div class="tldr"><ul><li><b>{html.escape(TR["refund"]["tourist"])}</b></li>'
         f'<li>{html.escape(TR["refund"]["tourist_exc"])}</li>'
         f'<li>{html.escape(TR["refund"]["ten"])}</li></ul></div>'
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in TR['unverified'])
       + '</ul></div>'
@@ -7615,8 +7632,7 @@ if os.path.exists('parking.json'):
       + f'<div class="tldr"><ul><li><b>{html.escape(PK["others"]["tsa_note"])}</b></li>'
         f'<li>{html.escape(PK["others"]["kao_note"])}</li></ul></div>'
       + f'<p class="lede">{html.escape(PK["others"]["kao_mrt"])}</p>'
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in PK['unverified'])
       + '</ul></div>'
@@ -7786,8 +7802,7 @@ if os.path.exists('airport-transfer.json'):
       + f'<h2 id="{_hid(AT["pass"]["title"])}">{html.escape(AT["pass"]["title"])}</h2>'
       + f'<p class="lede">{html.escape(AT["pass"]["body"])}</p>'
       + f'<p class="disc">出處：<a href="{AT["pass"]["src"]}" rel="nofollow noopener" target="_blank">基北北桃都會通使用須知</a>。</p>'
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in AT['unverified'])
       + '</ul></div>'
@@ -7948,7 +7963,7 @@ if os.path.exists('winter-fireworks.json'):
         '<li><b>溫泉街的花火住附近最省事</b>：湯之川、洞爺湖、宇奈月、下呂都是走路就到，看完回旅館泡湯。</li>'
         '<li><b>樂園和滑雪場的要另外付錢</b>：迪士尼、嚕嚕米、Laguna Ten Bosch、豪斯登堡要入園票，津南放天燈另收費。</li>'
         '</ul></div>'
-      + '<h2>這一頁查不到的</h2><p class="lede">「沒查到」和「沒有」是兩件事。</p><div class="tldr"><ul>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>'
       + ''.join(f'<li>{html.escape(u)}</li>' for u in WF['unverified'])
       + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
@@ -9533,7 +9548,7 @@ if EAI:
                 for i, s in enumerate(EAI['check_steps'], 1))
       + f'<p class="disc"><a href="{U("/japan-esim-native-roaming/")}">原生和漫遊差在哪、IP 為什麼會跑到香港</a>，另一頁有規格層面的說明。</p>'
       + '<h2>注意事項</h2>' + _eai_ct_for('hub')
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_eai_un}</ul>'
       + faq_visible(hub_faq)
       + _eai_more
@@ -9668,7 +9683,7 @@ if RS2:
       + '<h2>出國前後的檢查清單</h2>'
       + f'<div class="tldr"><ul>{_rs_check}</ul></div>'
       + '<h2>三個常見誤解</h2>' + _rs_myth
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_rs_un}</ul>'
       + '<h2>常見問題</h2>' + rs_html
       + '<h2>順便看看</h2><div class="cities">'
@@ -9858,7 +9873,7 @@ if PV:
       + '<h2>三種買法共通的規則</h2>' + _pv_common
       + cta('esim', '日本', '東京', '不想自己註冊、沒有 JCB 卡的話',
             '到 Klook 看全部日本 eSIM，不用註冊也不用 JCB 卡')
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_pv_un}</ul>'
       + '<h2>常見問題</h2>' + pv_html
       + '<h2>順便看看</h2><div class="cities">'
@@ -10024,7 +10039,7 @@ if DRV:
       + _dv_period + _dv_apply + _dv_forgot
       + _dlg_cards
       + '<h2>其他要知道的</h2>' + _dv_notes
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_dv_un}</ul>'
       + '<h2>常見問題</h2>' + dv_html
       + cta('car', '沖繩', '那霸', '譯本辦好了，車還沒訂',
@@ -16037,7 +16052,7 @@ if DH:
       + '</div>'
       + cta('car', '日本', '東京', '規矩看完了，車還沒訂',
             f'到 {P["car"]["brand"]} 比較日本的租車方案', track='habits')
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<ul class="lede">'
       + ''.join(f'<li><b>{html.escape(u["what"])}</b>：{html.escape(u["why"])}</li>'
                 for u in DH['unverified']) + '</ul>'
@@ -16211,7 +16226,7 @@ if NOC:
       + _nc_math + _nc_ex
       + _nocg_cards
       + '<h2>其他容易漏掉的</h2>' + _nc_notes
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_nc_un}</ul>'
       + '<h2>常見問題</h2>' + nc_html
       + cta('car', '沖繩', '那霸', '知道要加購什麼了，車還沒訂',
@@ -16376,7 +16391,7 @@ if INS:
       + f'<h2>{html.escape(_mx["title"])}</h2>' + _in_mx
       + _in_ic + _in_nhi
       + _insg_cards
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_in_un}</ul>'
       + '<h2>常見問題</h2>' + in_html
       + '<h2>順便看看</h2><div class="cities">'
@@ -18543,7 +18558,7 @@ if os.path.exists('churasun6.json'):
         f'　·　<a href="{CS["booking"]}" rel="nofollow noopener" target="_blank">網路預約</a>'
         f'　·　<a href="{CS["commerce"]}" rel="nofollow noopener" target="_blank">特定商取引法頁</a></p>'
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _cs_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _cs_un + '</ul></div>'
 
       # 結構化資料裡的常見問題要在頁面上看得到，Google 不收只藏在 JSON-LD 的版本
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
@@ -18696,7 +18711,7 @@ if os.path.exists('jolijo.json'):
         f'　·　<a href="{JL["system"]}" rel="nofollow noopener" target="_blank">價目表</a>'
         f'　·　<a href="{JL["instagram"]}" rel="nofollow noopener" target="_blank">Instagram</a></p>'
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _jl_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _jl_un + '</ul></div>'
 
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>'
@@ -18811,19 +18826,19 @@ if os.path.exists('splash.json'):
 
     _sp_faq = [
         ('Splash 一個人多少錢？',
-         f'官網寫入場費一人 ¥{SP["fee"]:,}（約 {_sp_tw(SP["fee"])}），沒有時間限制也沒有延長費，'
-         f'含 1 杯酒精飲料，果汁喝到飽。官網沒寫含不含稅、有沒有另加服務費。'),
+         f'入場費一人 ¥{SP["fee"]:,}（約 {_sp_tw(SP["fee"])}），沒有時間限制也沒有延長費，'
+         f'含 1 杯酒精飲料，果汁喝到飽。含不含稅、有沒有另加服務費，店家沒公布，進場前先問。'),
         ('Splash 幾點開？哪天公休？',
-         f'官網寫 {SP["open"]} 開店，沒寫打烊時間與表演場次。沒有固定公休，'
-         f'大樓首頁每個月公布一張營業日曆，目前公布到 {_sp_lastm} 月，這頁把每天有沒有開畫成月曆。'),
+         f'{SP["open"]} 開店，沒有固定公休，哪天有開看上面的月曆，目前排到 {_sp_lastm} 月。'
+         f'打烊時間和表演場次店家沒公布。'),
         ('可以刷卡嗎？',
-         '可以。官網寫收 VISA、Mastercard、JCB、AMEX、Diners，也收 PayPay。'),
+         '可以，收 VISA、Mastercard、JCB、AMEX、Diners，也收 PayPay。'),
         ('可以拍照嗎？',
-         '不行。官網寫不管什麼理由都不能拍照、錄影。'),
+         '不行，拍照、錄影都禁止，什麼理由都一樣。'),
         ('幾歲可以進去？',
-         '官網寫未滿 20 歲不能入店。'),
+         '滿 20 歲才能進。'),
         ('KKday、Klook 買得到嗎？',
-         f'{SP["checked"]} 查兩個平台都沒有這家的商品。官網也沒有線上訂位，只有電話 {SP["tel"]}。'),
+         f'買不到，{SP["checked"]} 查的時候兩個平台都沒有這家。官網也沒有線上訂位，只有電話 {SP["tel"]}。'),
         ('跟六本木 63 ANGEL 是同一種店嗎？',
          '是兩家不同的店。63 ANGEL 在東京六本木，可以在官網或平台先訂座位；'
          f'Splash 在大阪櫻川，官網沒有線上訂位，入場費一律 ¥{SP["fee"]:,}、不限時間。'),
@@ -18836,7 +18851,7 @@ if os.path.exists('splash.json'):
 
     _sp_title = '大阪 Splash 秀酒吧：入場 ¥12,000 包含什麼、哪天有開、怎麼去'
     _sp_desc = ('大阪櫻川アポロ1ビル地下 1 樓的 Splash（i スプラッシュ）。入場費一人 ¥12,000 不限時間、'
-                '含 1 杯酒；沒有固定公休，這頁把官網營業日曆畫成月曆。週三優惠、能不能刷卡、'
+                '含 1 杯酒；沒有固定公休，哪天有開看月曆。週三優惠、能不能刷卡、'
                 '不能拍照、未滿 20 歲不能進。')
 
     # 櫻川站周邊住宿（Trip.com 訂房 5%，機票只有 0.5%）。這頁只放 Trip.com：Agoda 審核看整站內容。
@@ -18904,8 +18919,8 @@ dt.addEventListener('change',go);n.addEventListener('change',go);})();</script>'
       + lang_toggle('/osaka/splash/', 'zh')
       + '<h1>大阪櫻川 Splash 秀酒吧，進門前要知道的幾件事</h1>'
       + f'<p class="lede">Splash（{html.escape(SP["name_ja"])}）在大阪浪速區櫻川一棟大樓的地下 1 樓，'
-        f'官網形容是只有這裡看得到的舞台秀，入場之後不限時間。'
-        f'官網整頁都是圖片，這頁把上面寫的價格、營業日與規定整理成文字。'
+        f'付一次入場費就能看舞台秀，不限時間。'
+        f'官網整頁都是圖片，價格、哪天有開和店裡的規定都整理在下面。'
         f'台幣以中間匯率 {JPY} 換算，每日自動更新。</p>'
       + '<div class="today">'
         f'<div class="tday">官網與大樓營業日曆，查證於 {SP["checked"]}</div>'
@@ -18915,13 +18930,13 @@ dt.addEventListener('change',go);n.addEventListener('change',go);})();</script>'
 
       + _sp_show
       + '<h2>入場費包含什麼</h2>'
-      + '<div class="tw narrow"><table><tr><th>項目</th><th>官網寫的</th></tr>' + _sp_fee + '</table></div>'
-      + f'<p class="disc">官網只寫入場費一人 ¥{SP["fee"]:,}，沒寫含不含稅、有沒有另加服務費。'
+      + '<div class="tw narrow"><table><tr><th>項目</th><th>內容</th></tr>' + _sp_fee + '</table></div>'
+      + f'<p class="disc">含不含稅、有沒有另加服務費沒有公布。'
         f'{html.escape(SP["spend_note"])}</p>'
 
       + '<h2>哪天有開</h2>'
-      + f'<p class="lede">Splash 沒有固定公休，大樓首頁每個月公布一張營業日曆，列出每天有開的店。'
-        f'{SP["open"]} 開店，官網沒寫打烊時間。'
+      + f'<p class="lede">Splash 沒有固定公休，營業日由大樓每個月公布一次。'
+        f'{SP["open"]} 開店。'
         + (f'{_sp_md(TODAY)} 之後到 {_sp_lastm} 月底沒開的是 '
            f'{"、".join(_sp_md(d) for d in _sp_offs)}。' if _sp_offs else '')
         + '</p>'
@@ -18932,7 +18947,7 @@ dt.addEventListener('change',go);n.addEventListener('change',go);})();</script>'
       + '<h2>週三與年末的優惠</h2>'
       + '<h3>每週三「地下の日」</h3>'
       + f'<div class="tldr"><ul>{_sp_wed}</ul></div>'
-      + '<p class="disc">官網沒寫這個活動到什麼時候，也沒寫ダンスチケット一張多少錢。</p>'
+      + '<p class="disc">這個活動沒有寫結束日期。</p>'
       + _sp_evh
 
       + '<h2>到店的規定</h2>'
@@ -18950,7 +18965,7 @@ dt.addEventListener('change',go);n.addEventListener('change',go);})();</script>'
         f'　·　<a href="{SP["bld"]}" rel="nofollow noopener" target="_blank">大樓首頁（營業日曆）</a></p>'
       + _sp_htl
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _sp_un + '</ul></div>'
+      + '<h2>去之前可以先打電話問的</h2><div class="tldr"><ul>' + _sp_un + '</ul></div>'
 
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>'
@@ -19245,7 +19260,7 @@ if os.path.exists('burlesque-osaka.json'):
         f'<li><b>營業。</b>{BQ["hours"]}</li>'
         '</ul></div>'
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _bq_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _bq_un + '</ul></div>'
 
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>'
@@ -19469,7 +19484,7 @@ if os.path.exists('nagoya-shows.json'):
         f'<li><b>{html.escape(_bn["name"])}。</b>{html.escape(_bn["addr"])}，{html.escape(_bn["station"])}　{_ng_map(_bn["map_q"])}'
         f'<br>電話 {_bn["tel"]}</li>'
         '</ul></div>'
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _ng_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _ng_un + '</ul></div>'
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>' for q, a in _ng_faq)
       + fare_cta('nagoya', '飛名古屋的機票多少')
@@ -19571,7 +19586,7 @@ if os.path.exists('rockza.json'):
         f'<li><b>怎麼去。</b>{html.escape(RZ["station"])}。</li>'
         f'<li><b>電話。</b>{RZ["tel"]}</li>'
         '</ul></div>'
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _rz_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _rz_un + '</ul></div>'
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>' for q, a in _rz_faq)
       + fare_cta('tokyo', '飛東京的機票多少')
@@ -19685,7 +19700,7 @@ if os.path.exists('toyo-show.json'):
         f'<li><b>怎麼去。</b>{html.escape(TS["station"])}。</li>'
         f'<li><b>電話。</b>{TS["tel"]}</li>'
         '</ul></div>'
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _ts_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _ts_un + '</ul></div>'
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>' for q, a in _ts_faq)
       + fare_cta('osaka', '飛大阪的機票多少')
@@ -19923,7 +19938,7 @@ if os.path.exists('samurai.json'):
         f'<li><b>營業。</b>{SR["hours"]}</li>'
         '</ul></div>'
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _sr_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _sr_un + '</ul></div>'
 
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
                                      + '</summary><div>' + html.escape(a) + '</div></details>'
@@ -20039,7 +20054,7 @@ if os.path.exists('superspark.json'):
         f'　·　<a href="{SS["booking"]}" rel="nofollow noopener" target="_blank">網路預約</a>'
         f'　·　<a href="{SS["law"]}" rel="nofollow noopener" target="_blank">特定商取引法頁</a></p>'
 
-      + '<h2>這頁查不到的部分</h2><div class="tldr"><ul>' + _ss_un + '</ul></div>'
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _ss_un + '</ul></div>'
 
       # 結構化資料裡的常見問題要在頁面上看得到，Google 不收只藏在 JSON-LD 的版本
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
@@ -21789,7 +21804,7 @@ if os.path.exists('card-insurance.json'):
         f'「海外突發疾病醫療」的旅平險附約。這是 {_CI_N} 張卡一致的空白。</li>'
         '<li><b>用哩程換票</b>：保障直接歸零，不管你手上是哪張卡。</li>'
         '</ul>'
-      + '<h2>這頁查不到的部分</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<ul class="lede">' + _ci_un + '</ul>'
       + '<h2>常見問題</h2>' + ci_html
       + '<h2>順便看看</h2><div class="cities">'
@@ -27809,8 +27824,8 @@ if os.path.exists('cards.json'):
   + (mode!=='transit'? '' : (function(){
       var u=JCARD.cards.filter(function(c){return c.tu});
       if(!u.length) return '';
-      return '<div class="tldr"><ul><li><b>另有 '+u.length+' 張卡本站查不到適不適用，沒有列進上面的排行。</b>'+
-        '「官網沒寫」和「不能用」是兩件事，所以不替它們填數字，也不說它們沒有回饋。</li>'+
+      return '<div class="tldr"><ul><li><b>另有 '+u.length+' 張卡不確定有沒有回饋，沒有列進上面的排行。</b>'+
+        '可能有也可能沒有，先看活動辦法。</li>'+
         u.map(function(c){return '<li>'+c.n+'：'+c.tu+
           (c.tusrc?'（<a href="'+c.tusrc+'" rel="nofollow noopener" target="_blank">官方活動辦法</a>）':'')+
           '</li>';}).join('')+'</ul></div>';
@@ -30885,8 +30900,8 @@ if os.path.exists('cards.json'):
                 + '</div><div class="tw" id="kr"></div></div>'
                 + (''.join(
                     f'<p class="disc">⚠ {html.escape(c["name"])}另有'
-                    f'{html.escape(t["label"])} {t["rate"]}%，官方名單寫「等」沒有窮舉，'
-                    f'這一頁沒有把它算進去。條件：{html.escape(t.get("cond", ""))}。'
+                    f'{html.escape(t["label"])} {t["rate"]}%，官方名單沒有列完，'
+                    f'上面的回饋沒算這一項。條件：{html.escape(t.get("cond", ""))}。'
                     f'詳見<a href="{U("/japan-credit-card/"+c["slug"]+"/")}">'
                     f'{html.escape(c["name"])}</a>。</p>'
                     for c in CD['cards'] for t in c['tiers']
@@ -32453,7 +32468,7 @@ if PC:
      ('Booking.com 有優惠碼可以用嗎？',
       '台灣這邊幾乎沒有「輸入一組碼就打折」這種東西。信用卡的 Booking 優惠是走發卡行的'
       '活動頁，回饋形式多半是 Booking Wallet 旅遊點數，不能換現金，只能拿來訂下一次的房，'
-      '而且要退房之後才發。更要注意的是那些活動連結帶著聯盟參數，'
+      '而且要退房之後才發。另外，那些活動連結帶著聯盟參數，'
       f'本站實測同一間房會從 {money(_pc_mech["no_aid"])} 變成 {money(_pc_mech["with_aid"])}。'
       '拿確定的價差去換延後入帳又只能在平台內花掉的點數，多數情況不划算。'),
      *([('從本頁的按鈕去訂，會比較貴嗎？',
@@ -32791,8 +32806,7 @@ if os.path.exists('hotelcheck.json'):
       + f'<div class="tldr"><ul>{_hc_two}</ul></div>'
       + f'<p class="lede"><b>{html.escape(_ST["two_note"])}</b></p>'
 
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官方沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + f'<div class="tldr"><ul>{_hc_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -32920,7 +32934,7 @@ if os.path.exists('hotelcase.json'):
         f'直接在站上確認的，不在這些報導裡。</p>'
       + f'<div class="tldr"><ul>{_kc_src}</ul></div>'
 
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + f'<div class="tldr"><ul>{_kc_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -33106,8 +33120,7 @@ if os.path.exists('skiresort.json'):
         '<th>發生什麼事</th></tr></thead><tbody>' + _sr_un + '</tbody></table></div>'
       + f'<div class="tldr"><ul><li><b>{html.escape(_UR["mean"])}</b></li></ul></div>'
 
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + f'<div class="tldr"><ul>{_sr_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -33311,8 +33324,7 @@ if os.path.exists('ski-resorts.json'):
           + _sk_ad(R, 'top')
 
           + '<h2>日本的售票通路有沒有賣</h2>'
-          + '<p class="lede">日本人常用的預購通路。「查不到」是本站在通路上搜尋不到，不代表一定沒有，'
-            '雪季中通路會陸續上架。</p>'
+          + '<p class="lede">日本人常用的預購通路。標「查不到」的可能還沒上架，雪季開始後再搜一次。</p>'
           + '<div class="tw"><table><thead><tr><th>通路</th><th>狀態</th><th>價格</th><th>條件</th>'
             '</tr></thead><tbody>' + _chan + '</tbody></table></div>'
 
@@ -33333,8 +33345,7 @@ if os.path.exists('ski-resorts.json'):
           + '<h2>台灣旅客要注意的事</h2>' + _tips
           + _sk_ad(R, 'foot')
 
-          + ('<h2>這一頁查不到的</h2>'
-             '<p class="lede">「官網沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+          + ('<h2>還沒確定的事</h2>'
              f'<div class="tldr"><ul>{_unv}</ul></div>' if _unv else '')
 
           + '<h2>順便看看</h2><div class="cities">'
@@ -33511,8 +33522,7 @@ if os.path.exists('ginkgo.json'):
       + f'<p class="lede">{html.escape(_GC["fee"])}</p>'
       + f'<p class="disc">{html.escape(_GC["rule"])}</p>'
 
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官方沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + f'<div class="tldr"><ul>{_gk_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -33866,7 +33876,7 @@ if os.path.exists('autumn.json') and 'HOL' in dir():
                          f'<p class="lede">{html.escape(_BK["picks_intro"])}</p>'
                          + _bk_picks)
         _bk_html += ('<p class="disc">規定以各官方頁面為準，整理可能有疏漏。'
-                     '查證於 2026-11-10，之後官方若有更改，本表不一定跟上。</p>')
+                     '查證於 2026-11-10。</p>')
 
     _au_plan = ''.join(f'<li>{html.escape(x)}</li>' for x in AU['plan']['rows'])
     _au_unv = ''.join(f'<li>{html.escape(x)}</li>' for x in AU['unverified'])
@@ -33985,8 +33995,7 @@ if os.path.exists('autumn.json') and 'HOL' in dir():
       + f'<h2 id="{_hid(AU["plan"]["title"])}">{html.escape(AU["plan"]["title"])}</h2>'
       + f'<div class="tldr"><ul>{_au_plan}</ul></div>'
 
-      + '<h2>這一頁查不到的</h2>'
-      + '<p class="lede">「官方沒寫」和「沒有這項」是兩件事。查不到的就說查不到。</p>'
+      + '<h2>還沒確定的事</h2>'
       + f'<div class="tldr"><ul>{_au_unv}</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -34204,7 +34213,7 @@ if os.path.exists('kyoto-autumn.json'):
           '<p class="lede">下面這幾個含了上面要先訂的東西。日期、名額與價格以各平台頁面為準，本站不標價。</p>'
           + _kya_picks) if _kya_season else '')
 
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in KYA['unverified']) + '</ul></div>'
 
       + '<h2>順便看看</h2><div class="cities">'
@@ -34215,7 +34224,7 @@ if os.path.exists('kyoto-autumn.json'):
       + f'<a class="ct" href="{U("/japan-holiday-calendar/")}"><b>📅 台日中韓連假撞期</b>'
         f'<s>11/21～23 是日本的三連休</s></a></div>'
       + faq_visible(kya_faq)
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {KYA["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {KYA["checked"]}。</p>'
       + foot())
     pages.append(('/kyoto/autumn-leaves/', 0.7))
 
@@ -34359,7 +34368,7 @@ if os.path.exists('tokyo-autumn.json'):
       + (('<h2>行程與票券</h2>'
           '<p class="lede">日期、名額與價格以各平台頁面為準，本站不標價。</p>'
           + _tka_picks) if _tka_season else '')
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in TKA['unverified']) + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-autumn-leaves/")}"><b>🍁 日本紅葉預測 2026</b>'
@@ -34369,7 +34378,7 @@ if os.path.exists('tokyo-autumn.json'):
       + f'<a class="ct" href="{U("/tokyo/ginkgo/")}"><b>🍂 神宮外苑銀杏並木</b>'
         f'<s>銀杏比楓葉早一點</s></a></div>'
       + faq_visible(tka_faq)
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {TKA["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {TKA["checked"]}。</p>'
       + foot())
     pages.append(('/tokyo/autumn-leaves/', 0.7))
 
@@ -34645,7 +34654,7 @@ if os.path.exists('tokyo-xmas.json'):
                                               ('票價', html.escape(_CK['price']))]))
       + _GARLAND
       + '<div id="faq"></div>' + faq_visible(txm_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in TXM['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>' + _txm_srcs + '</ul></details>'
       + '<h2>延伸閱讀</h2><div class="cities">'
@@ -34655,7 +34664,7 @@ if os.path.exists('tokyo-xmas.json'):
         f'<s>六義園夜楓做到 12/6</s></a>'
       + f'<a class="ct" href="{U("/tokyo/subway-ticket/")}"><b>🚇 東京地鐵三日券</b>'
         f'<s>御成門、神谷町、六本木都在線上</s></a></div>'
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {TXM["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {TXM["checked"]}。</p>'
       + '</article>'
       + foot())
     pages.append(('/tokyo/christmas-market/', 0.7))
@@ -34909,11 +34918,11 @@ def _xny_page(key, R, kind):
       + (_xny_stay(key, R) if kind == 'ny' else '')
       + secs
       + ('<div id="faq"></div>' + faq_visible(faq) if faq else '')
-      + (('<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + (('<details class="more"><summary>還沒確定的事</summary><ul>'
           + ''.join(f'<li>{html.escape(u)}</li>' for u in P['unverified']) + '</ul></details>') if P.get('unverified') else '')
       + (('<h2>延伸閱讀</h2><div class="cities">' + related + '</div>') if related else '')
       + f'<p class="disc">日期與時間以各官方頁面為準，天候或人潮可能臨時變更或取消，整理可能有疏漏。'
-        f'查證於 {R.get("checked") or XNY["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        f'查證於 {R.get("checked") or XNY["checked"]}。</p>'
       + '</article>' + foot())
     pages.append(('/' + P['path'], 0.7))
 
@@ -35102,7 +35111,7 @@ if os.path.exists('winter.json'):
       + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
                 f'{html.escape(x.get("src_name") or x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _wn_lights)
       + '</ul></details>'
-      + f'<p class="disc">期間與時間以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">期間與時間以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}。</p>'
       + '</article>' + _wn_js
       + foot())
     pages.append(('/japan-winter-illumination/', 0.7))
@@ -35194,7 +35203,7 @@ if os.path.exists('winter.json'):
       + ''.join(f'<li>{html.escape(x["name"])}：<a href="{html.escape(x["src"])}" rel="nofollow noopener" target="_blank">'
                 f'{html.escape(x["src"].split("//")[1].split("/")[0])}</a></li>' for x in _ws)
       + '</ul></details>'
-      + f'<p class="disc">營業期間與票價以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">營業期間與票價以各官方頁面為準，整理可能有疏漏。查證於 {WIN["checked"]}。</p>'
       + '</article>'
       + foot())
     pages.append(('/japan-snow-day-trip/', 0.7))
@@ -35417,7 +35426,7 @@ def _ws_page(D, cfg):
         + ''.join(f'<li><a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">{html.escape(_src_host(u))}</a></li>'
                   for u in srcs if not (_src_host(u) in hosts or hosts.add(_src_host(u))))
         + '</ul></details>'
-        + f'<p class="disc">日期、價格與車資以設施與各業者官方公告為準，整理可能有疏漏。查證於 {D["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        + f'<p class="disc">日期、價格與車資以設施與各業者官方公告為準，整理可能有疏漏。查證於 {D["checked"]}。</p>'
     )
     css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
            '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
@@ -36627,7 +36636,7 @@ if os.path.exists('airport-city.json'):
             + ''.join(f'<li>{html.escape(o["name"])}：<a href="{html.escape(o["src"])}" rel="nofollow noopener" target="_blank">'
                       f'{html.escape(o["src"].split("//")[1].split("/")[0])}</a></li>' for o in a['options'] if o.get('src'))
             + '</ul></details>'
-            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {APC["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {APC["checked"]}。</p>'
         )
         write(url.strip('/') + '/index.html',
               head(title, desc, url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
@@ -36935,7 +36944,7 @@ if os.path.exists('corridors.json'):
             + ''.join(f'<li>{html.escape(n)}：<a href="{html.escape(s)}" rel="nofollow noopener" target="_blank">'
                       f'{html.escape(s.split("//")[1].split("/")[0])}</a></li>' for n, s in srcs)
             + '</ul></details>'
-            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {CRD["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+            + f'<p class="disc">車資與時刻以各業者官方公告為準，整理可能有疏漏。查證於 {CRD["checked"]}。</p>'
         )
         write(url.strip('/') + '/index.html',
               head(P['title'], P['desc'](ctx), url.strip('/') + '/', '<script type="application/ld+json">' + ld + '</script>')
@@ -37994,7 +38003,7 @@ if os.path.exists('otaru.json'):
            + ''.join(f'<li><b>{html.escape(c["what"])}</b>：{_ot_t(c["text"])}</li>' for c in OTR['conflicts']) + '</ul></details>')
         + ('<details class="more"><summary>還沒確認的</summary><ul>'
            + ''.join(f'<li>{_ot_t(u)}</li>' for u in OTR['unverified']) + '</ul></details>')
-        + f'<p class="disc">日期、時間與車資以主辦單位與各業者官方公告為準，整理可能有疏漏。查證於 {OTR["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+        + f'<p class="disc">日期、時間與車資以主辦單位與各業者官方公告為準，整理可能有疏漏。查證於 {OTR["checked"]}。</p>'
     )
     _ot_css = ('<style>.aprs{margin:.3em 0 1.2em;border-top:1px solid var(--line)}'
                '.apr{display:grid;grid-template-columns:minmax(0,1fr) 7em 6em;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}'
@@ -38443,14 +38452,14 @@ if os.path.exists('tokyo-decks.json') and 'STR' in globals() and 'TTW' in global
         '<div class="tdpk" id="tdpk" hidden><b>你哪天去？</b><div class="tdch" id="tdch"></div>'
         f'<label class="tdmore">更後面的日期<input type="date" id="tddt"></label>'
         f'<p class="disc">還沒決定哪天的話，可以先看<a href="{_td_jma}" target="_blank" rel="nofollow noopener">日本氣象廳的東京天氣預報</a>'
-        f'（日文，有一週預報），再回來選日期。可以選到 {_td_md(_td_days[-1])}，官網還沒公布的日子會照實寫「{_TBD}」。</p></div>'
+        f'（日文，有一週預報），再回來選日期。可以選到 {_td_md(_td_days[-1])}，還沒公布的日子會寫「{_TBD}」。</p></div>'
         '<div class="tw qk" id="tdtb"><table><thead><tr><th>觀景台</th><th>最近車站</th><th id="tdth">今天開放</th><th>大人</th></tr></thead><tbody>'
         + ''.join(f'<tr><td><a href="#{k}">{html.escape(n)}</a></td><td>{html.escape(a)}</td>'
                   f'<td>{html.escape(h)}</td>' + ('<td class="xpay">' if '円' in p else '<td>') + f'{html.escape(p)}</td></tr>'
                   for n, k, a, h, p in _rows)
         + '</tbody></table></div>'
         + f'<p class="disc">表上是<span id="tdwhen">今天（日本時間 {_td_md(_td_today)}）</span>的時間。付費的票價是大人一張，晴空塔是天望甲板（350 m）、東京鐵塔是 Main Deck、'
-          'SHIBUYA SKY 是 15:00 前入場的網路價；六本木是網路價。「官網沒寫」是官網沒寫收費也沒寫免費。</p>')
+          'SHIBUYA SKY 是 15:00 前入場的網路價；六本木是網路價。</p>')
 
     _td_js = ('<script>(function(){var D=' + json.dumps(_td_data, ensure_ascii=False, separators=(',', ':'))
       + ';var pk=document.getElementById("tdpk");if(!pk)return;'
@@ -38654,7 +38663,7 @@ if os.path.exists('tokyo-decks.json') and 'STR' in globals() and 'TTW' in global
       + f'<p class="by">更新於 {TD["checked"]}・資料來自各觀景台官網</p>'
       + _td_ill('sp/tokyo-observation-decks/hero', 'ill hero')
       + '<p class="ap">到東京總會想找個高的地方看夜景。我把東京市區的觀景台整理成一篇：'
-        f'要買票的 6 個、不用門票的 {_n_free} 個（有幾個官網沒寫要不要錢，我照實寫）'
+        f'要買票的 6 個、不用門票的 {_n_free} 個（有幾個官網沒寫要不要錢）'
         + (f'、要在店裡消費才能上去的 {len(_TDC)} 個' if _TDC else '') + '，開放時間、大人票價、要不要先預約和離哪個車站多近，都是回去翻官網查的。</p>'
       + '<p class="ap">先講結論：<mark>預算有限就去免費的</mark>，東京都廳和淺草那幾個不用花錢就能看；'
         '想看夕陽的話，SHIBUYA SKY 要提早買票，晴空塔網路買比現場便宜。</p>'
@@ -38691,7 +38700,7 @@ if os.path.exists('tokyo-decks.json') and 'STR' in globals() and 'TTW' in global
       + _free_secs
       + (f'<h2 id="cafe">要在店裡消費才能上去的</h2><p class="ap">{html.escape(TD["cafe_intro"])}</p>' + _cafe_secs if _TDC else '')
       + '<div id="faq"></div>' + faq_visible(td_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in TD['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>' + _td_src + '</ul></details>'
       + '<h2>延伸閱讀</h2><div class="cities">'
@@ -38702,7 +38711,7 @@ if os.path.exists('tokyo-decks.json') and 'STR' in globals() and 'TTW' in global
       + (f'<a class="ct" href="{U("/kanto/observation-decks/")}"><b>🗼 首都圈觀景台懶人包</b><s>橫濱海洋塔、江之島、千葉港塔、鋸山</s></a>' if os.path.exists('kanto-decks.json') else '')
       + (f'<a class="ct" href="{U("/kansai/observation-decks/")}"><b>🌆 關西觀景台懶人包</b><s>梅田、通天閣、京都塔、神戶港塔</s></a>' if os.path.exists('kansai-decks.json') else '')
       + (f'<a class="ct" href="{U("/kyushu/observation-decks/")}"><b>🗼 九州觀景台懶人包</b><s>福岡塔、皿倉山、稻佐山、熊本城</s></a>' if os.path.exists('kyushu-decks.json') else '') + '</div>'
-      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {TD["checked"]}，之後官方若有更改，本頁不一定跟上。'
+      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {TD["checked"]}。'
         '本頁為公開資訊整理，與文中觀景台無合作關係。</p>'
       + '</article>' + _td_js
       + foot())
@@ -38911,14 +38920,14 @@ if os.path.exists('kansai-decks.json') and os.path.exists('harukas.json') and os
         '<div class="tdpk" id="tdpk" hidden><b>你哪天去？</b><div class="tdch" id="tdch"></div>'
         '<label class="tdmore">更後面的日期<input type="date" id="tddt"></label>'
         f'<p class="disc">還沒決定哪天的話，可以先看<a href="{_kd_jma}" target="_blank" rel="nofollow noopener">日本氣象廳的大阪天氣預報</a>'
-        f'（日文，有一週預報；京都、兵庫、奈良在同一個網站切換地區），再回來選日期。可以選到 {_kd_md(_kd_days[-1])}，官網還沒公布的日子會照實寫「{_KTBD}」。</p></div>'
+        f'（日文，有一週預報；京都、兵庫、奈良在同一個網站切換地區），再回來選日期。可以選到 {_kd_md(_kd_days[-1])}，還沒公布的日子會寫「{_KTBD}」。</p></div>'
         '<div class="tw qk" id="tdtb"><table><thead><tr><th>觀景台</th><th>最近車站</th><th id="tdth">今天開放</th><th>大人</th></tr></thead><tbody>'
         + ''.join(f'<tr><td><a href="#{k}">{html.escape(n)}</a><small>（{c}）</small></td><td>{html.escape(a)}</td>'
                   f'<td>{html.escape(h)}</td>' + ('<td class="xpay">' if p.endswith('円') else '<td>') + f'{html.escape(p)}</td></tr>'
                   for n, c, k, a, h, p in _kd_rows)
         + '</tbody></table></div>'
         + f'<p class="disc">表上是<span id="tdwhen">今天（日本時間 {_kd_md(_kd_today)}）</span>的時間。票價是大人一張：'
-          '神戶港塔是只上展望樓層的價格，布引香草園是纜車來回加香草園，HARUKAS 是當天價；「官網沒寫」是官網沒寫收費也沒寫免費。</p>')
+          '神戶港塔是只上展望樓層的價格，布引香草園是纜車來回加香草園，HARUKAS 是當天價。</p>')
 
     _kd_js = ('<script>(function(){var D=' + json.dumps(_kd_data, ensure_ascii=False, separators=(',', ':'))
       + ';var pk=document.getElementById("tdpk");if(!pk)return;'
@@ -39114,7 +39123,7 @@ if os.path.exists('kansai-decks.json') and os.path.exists('harukas.json') and os
       + (f'<h2 id="cafe">要在店裡消費才能上去的</h2><p class="ap">下面這些不是觀景台，是高樓層的咖啡廳、餐廳、酒吧，要點東西或付座位費才能上去坐。'
          f'價格與營業時間以店家官網為準，熱門時段可能要排隊或先訂位；酒吧常有年齡限制。</p>' + _kd_cafe_html if _kd_cafe_html else '')
       + '<div id="faq"></div>' + faq_visible(kd_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in KD['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>' + _kd_src + '</ul></details>'
       + '<h2>延伸閱讀</h2><div class="cities">'
@@ -39122,7 +39131,7 @@ if os.path.exists('kansai-decks.json') and os.path.exists('harukas.json') and os
       + f'<a class="ct" href="{U("/osaka/abeno-harukas/")}"><b>🌇 阿倍野 HARUKAS 門票</b><s>要不要先買、周遊卡怎麼用</s></a>'
       + f'<a class="ct" href="{U("/tokyo/observation-decks/")}"><b>🌃 東京觀景台懶人包</b><s>晴空塔、東京鐵塔、SHIBUYA SKY</s></a>'
       + (f'<a class="ct" href="{U("/kyushu/observation-decks/")}"><b>🗼 九州觀景台懶人包</b><s>福岡塔、皿倉山、稻佐山、熊本城</s></a>' if os.path.exists('kyushu-decks.json') else '') + '</div>'
-      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {KD["checked"]}，之後官方若有更改，本頁不一定跟上。'
+      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {KD["checked"]}。'
         '本頁為公開資訊整理，與文中觀景台無合作關係。</p>'
       + '</article>' + _kd_js
       + foot())
@@ -39245,15 +39254,14 @@ if os.path.exists('kyushu-decks.json'):
         '<div class="tdpk" id="tdpk" hidden><b>你哪天去？</b><div class="tdch" id="tdch"></div>'
         '<label class="tdmore">更後面的日期<input type="date" id="tddt"></label>'
         f'<p class="disc">還沒決定哪天的話，可以先看<a href="{_ky_jma}" target="_blank" rel="nofollow noopener">日本氣象廳的福岡天氣預報</a>'
-        f'（日文，有一週預報；長崎、熊本、大分、佐賀、鹿兒島在同一個網站切換地區），再回來選日期。可以選到 {_ky_md(_ky_days[-1])}，'
-        '官網沒寫的照實寫「官網沒寫」。</p></div>'
+        f'（日文，有一週預報；長崎、熊本、大分、佐賀、鹿兒島在同一個網站切換地區），再回來選日期。可以選到 {_ky_md(_ky_days[-1])}。</p></div>'
         '<div class="tw qk" id="tdtb"><table><thead><tr><th>觀景台</th><th>最近車站</th><th id="tdth">今天開放</th><th>大人</th></tr></thead><tbody>'
         + ''.join(f'<tr><td><a href="#{k}">{html.escape(n)}</a><small>（{c}）</small></td><td>{html.escape(a)}</td>'
                   f'<td>{html.escape(h)}</td>' + ('<td class="xpay">' if p.endswith('円') else '<td>') + f'{html.escape(p)}</td></tr>'
                   for n, c, k, a, h, p in _ky_rows)
         + '</tbody></table></div>'
         + f'<p class="disc">表上是<span id="tdwhen">今天（日本時間 {_ky_md(_ky_today)}）</span>的時間。票價是大人一張：'
-          '皿倉山是纜車＋斜坡車來回通票，雲仙是纜車來回；稻佐山展望台免費，上山的纜車另外付；「官網沒寫」是官網沒寫收費也沒寫免費。</p>')
+          '皿倉山是纜車＋斜坡車來回通票，雲仙是纜車來回；稻佐山展望台免費，上山的纜車另外付。</p>')
 
     _ky_js = ('<script>(function(){var D=' + json.dumps(_ky_data, ensure_ascii=False, separators=(',', ':'))
       + ';var pk=document.getElementById("tdpk");if(!pk)return;'
@@ -39469,7 +39477,7 @@ if os.path.exists('kyushu-decks.json'):
       + _ky_free_html
       + (f'<h2 id="cafe">要在店裡消費才能上去的</h2><p class="ap">{html.escape(_OB_CAFE_INTRO)}</p>' + _ky_cafe_html if _ky_cafe_html else '')
       + '<div id="faq"></div>' + faq_visible(ky_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in KY['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>' + _ky_src + '</ul></details>'
       + '<h2>延伸閱讀</h2><div class="cities">'
@@ -39480,7 +39488,7 @@ if os.path.exists('kyushu-decks.json'):
           ('/beppu/observation-decks/', '♨️ 別府・大分觀景台', '看湯煙、鶴見岳')))
       + f'<a class="ct" href="{U("/kansai/observation-decks/")}"><b>🌆 關西觀景台懶人包</b><s>梅田、通天閣、京都塔、神戶港塔</s></a>'
       + f'<a class="ct" href="{U("/tokyo/observation-decks/")}"><b>🌃 東京觀景台懶人包</b><s>晴空塔、東京鐵塔、SHIBUYA SKY</s></a></div>'
-      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {KY["checked"]}，之後官方若有更改，本頁不一定跟上。'
+      + f'<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。查證於 {KY["checked"]}。'
         '本頁為公開資訊整理，與文中觀景台無合作關係。</p>'
       + '</article>' + _ky_js
       + foot())
@@ -39658,11 +39666,10 @@ if OBS:
         tbl = ('<div class="tdpk" id="tdpk" hidden><b>你哪天去？</b><div class="tdch" id="tdch"></div>'
                '<label class="tdmore">更後面的日期<input type="date" id="tddt"></label>'
                f'<p class="disc">還沒決定哪天的話，可以先看日本氣象廳的天氣預報（日文，有一週預報）：{jl}，再回來選日期。'
-               f'可以選到 {_ob_md(_ob_days[-1])}，官網還沒公布或沒寫的照實寫。</p></div>'
+               f'可以選到 {_ob_md(_ob_days[-1])}，還沒公布的日子會標出來。</p></div>'
                '<div class="tw qk" id="tdtb"><table><thead><tr><th>觀景台</th><th>最近車站</th><th id="tdth">今天開放</th><th>大人</th></tr></thead><tbody>'
                + rows + '</tbody></table></div>'
                + f'<p class="disc">表上是<span id="tdwhen">今天（日本時間 {_ob_md(_ob_today)}）</span>的時間。票價是大人一張'
-               + ('，「官網沒寫」是官網沒寫收費也沒寫免費' if any(_ob_cell(r, _ob_today)[1] == '官網沒寫' for r in recs) else '')
                + ('；稻佐山展望台免費，上山的纜車另外付' if any(r['key'] == 'inasa' for r in recs) else '')
                + ('；皿倉山是纜車＋斜坡車來回通票' if any(r['key'] == 'sarakura' for r in recs) else '') + '。</p>')
         js = ('<script>(function(){var D=' + json.dumps(data, ensure_ascii=False, separators=(',', ':'))
@@ -39726,14 +39733,14 @@ if OBS:
           + '<h2 id="pick">我會這樣挑</h2><ul class="pick">' + ''.join(f'<li>{p}</li>' for p in picks) + '</ul>'
           + body
           + '<div id="faq"></div>' + faq_visible(faq)
-          + (('<details class="more"><summary>這一篇查不到的</summary><ul>'
+          + (('<details class="more"><summary>還沒確定的事</summary><ul>'
               + ''.join(f'<li>{html.escape(x)}</li>' for x in unver) + '</ul></details>') if unver else '')
           + (('<details class="more"><summary>資料來源</summary><ul>'
               + ''.join(f'<li>{html.escape(n)}：<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">'
                         f'{html.escape(u.split("//")[1].split("/")[0])}</a></li>' for n, u in srcs) + '</ul></details>') if srcs else '')
           + '<h2>延伸閱讀</h2><div class="cities">'
           + ''.join(f'<a class="ct" href="{U(u)}"><b>{t}</b><s>{s}</s></a>' for u, t, s in related) + '</div>'
-          + '<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏，之後官方若有更改，本頁不一定跟上。'
+          + '<p class="disc">時間與票價以各觀景台官網為準，整理可能有疏漏。'
             '本頁為公開資訊整理，與文中觀景台無合作關係。</p>'
           + '</article>' + js + foot())
         pages.append((path, prio))
@@ -40056,7 +40063,7 @@ if OBS:
                 f'那霸 {_ok_n["那霸"]} 處（首里城的東のアザナ要買票、西のアザナ免費，那霸機場見學者甲板免費，Loisir 那霸 12 樓的酒吧要在店裡消費）、南部 {_ok_n["南部"]} 處（知念岬、Nirai Kanai 橋、喜屋武岬）、'
                 f'中部 {_ok_n["中部"]} 處（勝連城跡、中城城跡、座喜味城跡、殘波岬燈塔、萬座毛、果報 Banta、嘉數高台）、'
                 f'北部 {_ok_n["北部"]} 處（部瀨名海中展望塔、古宇利海洋塔與古宇利大橋、今歸仁城跡、名護城公園、邊戶岬、山原秧雞展望台）、'
-                f'慶良間 {_ok_n["慶良間"]} 處（座間味島、渡嘉敷島的展望台）。很多地方官網只寫開車怎麼去，交通欄照實寫。'),
+                f'慶良間 {_ok_n["慶良間"]} 處（座間味島、渡嘉敷島的展望台）。很多地方官網只寫開車怎麼去，交通欄會空著。'),
           picks=['<b>看海裡</b>：部瀨名海中展望塔大人 1,050 円，加玻璃船套票 2,100 円；'
                  + (f'接下來的臨時休館日有 {_ok_bct}，先選日期看。' if _ok_bc else '臨時休館日官網按月公布，先選日期看。'),
                  '<b>城跡（世界遺產）</b>：今歸仁城跡 1,000 円、勝連城跡 850 円、中城城跡 500 円；首里城有料區域 11/23 起大人 1,000 円。座喜味城跡官網沒寫收費。',
@@ -40107,7 +40114,7 @@ if OBS:
                 f'福井 {_kz_n["福井"]} 處（東尋坊塔、越前大野城、足羽山）、'
                 f'白川鄉與五箇山 {_kz_n["白川鄉與五箇山"]} 處（荻町城跡展望台、相倉、菅沼）、'
                 f'飛驒 {_kz_n["飛驒"]} 處（新穗高纜車、高山的城山公園與北山公園、下呂溫泉寺）。'
-                '很多戶外展望點官網只寫地點，沒寫開放時間或收不收，表上照實寫。'),
+                '很多戶外展望點官網只寫地點，沒寫開放時間或收不收費，表上就空著。'),
           picks=['<b>只待金澤市區</b>：兼六園大人 320 円，裡面的眺望台看得到卯辰山與金澤市區；不想花錢就去石川縣廳 19 樓（免費，開到 20:00，1～3 月平日到 19:00）。',
                  ('<b>兼六園點燈</b>：' + _kz_md(_kz_lit) + ' 晚上 18:00～20:45 免費入園；12/31～1/3 白天也免費開園。') if _kz_lit
                  else '<b>兼六園</b>：12/31～1/3 免費開園，詳細安排約 1 週前公告。',
@@ -40154,7 +40161,7 @@ if OBS:
                 f'富士與富士宮 {_sz_n["富士、富士宮"]} 處（富士山世界遺產中心、富士川樂座、岩本山公園、富士市役所屋頂）、'
                 f'濱松與遠州 {_sz_n["濱松與遠州"]} 處（Act Tower、濱松城、舘山寺纜車、掛川城、御前埼燈塔、靜岡機場）、'
                 f'熱海三島沼津 {_sz_n["熱海、三島、沼津"]} 處（熱海城、Atami 纜車、十國峠、三島 Skywalk、沼津港 Byuo 等）、'
-                f'伊豆 {_sz_n["伊豆"]} 處（大室山、小室山、伊豆全景公園、寢姿山等）。山上與海邊的展望點很多官網只寫地點，表上照實寫。'),
+                f'伊豆 {_sz_n["伊豆"]} 處（大室山、小室山、伊豆全景公園、寢姿山等）。山上與海邊的展望點很多官網只寫地點，表上就空著。'),
           picks=['<b>免費看富士山</b>：縣廳別館 21 樓富士山展望大廳（靜岡站北口走 15 分，8:30～18:00，每月第 3 個週六日休）；三保松原 24 小時都能去。',
                  '<b>日本平</b>：夢テラス 2026/10/1 起室內展望大人 100 円，戶外展望回廊免費、24 小時都能進去；週六開到 21:00，每月第 2 個週二休館。',
                  '<b>晚上去</b>：夢テラス週六到 21:00；沼津港 Byuo、清水 Dream Sky 摩天輪到 20:00（Byuo 週四只到 14:00）；靜岡機場展望台到 21:30。',
@@ -40196,7 +40203,7 @@ if OBS:
                 f'青森 {_th_n["青森"]} 處（八甲田纜車、ASPAM 13 樓、青森機場、五所川原立佞武多之館）、弘前 {_th_n["弘前"]} 處（蘋果公園）、'
                 f'八戶 {_th_n["八戶"]} 處（Gret Tower、Marient、八戶峽谷、葦毛崎）、秋田 {_th_n["秋田"]} 處（Selion、御隅櫓、秋田機場）、'
                 f'盛岡與花卷 {_th_n["盛岡與花卷"]} 處、福島郡山會津 {_th_n["福島、郡山、會津"]} 處（Corasse 福島、Big-i、鶴之城、飯盛山、福島機場）。'
-                '仙台、松島、山寺、藏王在仙台觀景台那一頁。機場與戶外展望點很多官網只寫有這個地方，沒寫時間或收不收，表上照實寫。'),
+                '仙台、松島、山寺、藏王在仙台觀景台那一頁。機場與戶外展望點很多官網只寫有這個地方，沒寫時間或收不收費，表上就空著。'),
           picks=['<b>不想花錢</b>：' + '、'.join(_th_free) + '寫明免費。',
                  '<b>在青森市區</b>：ASPAM 13 樓大人 500 円，青森站東口走約 8 分，看得到陸奧灣和八甲田山；想看樹冰就搭 JR 巴士上八甲田纜車，往返大人 2,500 円。',
                  '<b>晚上去</b>：秋田港 Selion 免費開到 21:00，郡山 Big-i 開到 20:00，Corasse 福島開到 21:00；八戶 Gret Tower 冬天到 19:00，週一休。',
@@ -40256,7 +40263,7 @@ if OBS:
           lede=(f'鳥取、米子、境港、松江、出雲能上去看景的地方，共 {len(_sno)} 處：'
                 f'鳥取 {_sn_n["鳥取"]} 處（砂の美術館、砂丘センター、鳥取城跡）、米子與境港 {_sn_n["米子與境港"]} 處（夢みなとタワー、夢みなとタワー 4 樓咖啡、米子城跡、米子鬼太郎機場）、'
                 f'松江 {_sn_n["松江"]} 處（松江城天守）、出雲 {_sn_n["出雲"]} 處（出雲日御碕燈台、出雲緣結機場）。'
-                '城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收，表上照實寫。'),
+                '城跡與砂丘旁的展望點官網常常只寫地點，沒寫時間或收不收費，表上就空著。'),
           picks=['<b>看鳥取砂丘</b>：砂の美術館館外的展望廣場一次看得到砂丘和日本海，大人 800 円；砂丘センター屋頂的眺望露台也看得到整片砂丘。',
                  '<b>從米子機場出發</b>：境港夢みなとタワー地上 43 公尺，大人 300 円，看得到大山與中海；4 樓咖啡不用買展望室門票。',
                  '<b>看城</b>：松江城是現存天守，最上層「天狗の間」360 度看松江市區，大人 1,200 円；米子城跡天守台看得到大山和中海。',
@@ -40397,7 +40404,7 @@ if OBS:
                 f'高松與近郊 {_sh_n["高松與近郊"]} 處（Symbol Tower 29 樓、香川縣廳、屋島、Gold Tower、瀨戶大橋塔、金刀比羅宮、小豆島寒霞溪與天使之路）、'
                 f'德島與鳴門 {_sh_n["德島與鳴門"]} 處（眉山纜車、渦之道）、松山 {_sh_n["松山"]} 處（松山城、Kururin 摩天輪、松山綜合公園、道後公園）、'
                 f'高知 {_sh_n["高知"]} 處（高知城、五台山）、岡山與倉敷 {_sh_n["岡山與倉敷"]} 處（岡山城、鷲羽山、阿智神社）。'
-                '神社、公園與機場的展望處官網常常只寫地點，沒寫時間或收不收，表上照實寫。'),
+                '神社、公園與機場的展望處官網常常只寫地點，沒寫時間或收不收費，表上就空著。'),
           picks=['<b>在高松市區</b>：Symbol Tower 29 樓免費，10:00～20:00，看得到瀨戶內海和屋島；20:00 以後要在同層的店消費才能留下。',
                  '<b>屋島</b>：やしまーる入館免費，週二休；部分週五、週六與假日前一天開到 21:00，會加開夜間接駁巴士。',
                  '<b>看城</b>：松山城天守大人 520 円、高知城 500 円、岡山城 500 円，三座城的天守都看得到整個市區。',
@@ -40440,7 +40447,7 @@ if OBS:
                 f'富士五湖 {_ks_n["富士五湖"]} 處（河口湖纜車、新倉山淺間公園、大石公園、富士山站頂樓、富士見孝德公園、雷達巨蛋館、富士山博物館、FUJIYAMA 塔、山中湖兩處）、'
                 f'甲府 {_ks_n["甲府"]} 處（昇仙峽纜車、甲府市役所 10 樓、甲府城天守台）、松本與諏訪 {_ks_n["松本與諏訪"]} 處（松本城、山與自然博物館、高島城、立石公園）、'
                 f'長野與白馬 {_ks_n["長野與白馬"]} 處（善光寺山門、白馬岩岳）。'
-                '湖邊與山上的公園官網常常只寫怎麼去，沒寫時間或收不收，表上照實寫。'),
+                '湖邊與山上的公園官網常常只寫怎麼去，沒寫時間或收不收費，表上就空著。'),
           picks=['<b>看富士山配五重塔</b>：新倉山淺間公園 24 小時開放、免費，富士急行線下吉田站走到忠靈塔約 25 分，398 段階梯要爬一下；冬天傍晚有點燈。',
                  f'<b>河口湖</b>：纜車往返大人 {_ks_rw["price_adult"]:,} 円，山頂展望台看得到富士山和河口湖；湖北岸的大石公園搭周遊巴士約 30 分。',
                  '<b>不出站就能看</b>：富士山站 6 樓頂樓露台免費，8:30～19:45，富士急行線富士山站走 1 分。',
@@ -40519,7 +40526,7 @@ if OBS:
                 f'下關與角島 {_yg_n["下關與角島"]} 處（海峽夢塔、日和山、御裳川、老之山、角島大橋、角島燈塔）、'
                 f'秋吉台、萩、長門 {_yg_n["秋吉台、萩、長門"]} 處（秋吉台喀斯特展望台、笠山、王子山）、'
                 f'山口與宇部 {_yg_n["山口與宇部"]} 處（龜山公園、石炭紀念館、山口宇部機場）、周南 {_yg_n["周南"]} 處（看工廠夜景的三個地方）。'
-                '岩國在廣島觀景台那一頁，對岸的門司港在九州那一頁。公園與海邊的展望點官網常常只寫怎麼去，沒寫時間或收不收，表上照實寫。'),
+                '岩國在廣島觀景台那一頁，對岸的門司港在九州那一頁。公園與海邊的展望點官網常常只寫怎麼去，沒寫時間或收不收費，表上就空著。'),
           picks=[f'<b>只去一個</b>：海峽夢塔最上層地上 143 公尺，大人 {_yg_ym["price_adult"]:,} 円，9:30～21:30，JR 下關站走 7 分，看得到關門海峽、巖流島和九州的山。',
                  f'<b>角島</b>：角島大橋本州側的海士瀨公園是拍大橋的地方，免費；過橋到角島燈塔可以登塔，{_yg_lh["price_adult"]} 円。JR 瀧部站搭巴士約 30 分，班次少，先查時刻表。',
                  '<b>秋吉台</b>：喀斯特展望台免費，JR 新山口站搭巴士約 45 分到「秋芳洞」再走約 30 分；週六日與假日有循環巴士到「秋吉台」站。',
@@ -40819,7 +40826,7 @@ if OBS:
           _ob_hero('tokyo'),
           f'<p class="ap">{"、".join(_ob_regions)}的觀景台裡，官網或市府、觀光局頁面寫明「無料」的有 {len(_ob_free)} 處（'
           + '、'.join(f'{x} {n} 處' for x, n in _n_by.items() if n)
-          + f'）。另外 {len(_ob_unk)} 處（縣廳、市役所、車站大樓、商場屋頂、橋上步道等）官網有寫開放時間或寫可以自由參觀，但沒寫收費也沒寫免費，表上照實寫「官網沒寫」。</p>'
+          + f'）。另外 {len(_ob_unk)} 處（縣廳、市役所、車站大樓、商場屋頂、橋上步道等）官網有寫開放時間或寫可以自由參觀，但沒寫收費也沒寫免費，表上的票價空著。</p>'
           '<p class="ap">每一處的詳細時間、交通和注意事項，點名稱會連到該區域的懶人包。</p>',
           recs, [_OB_REGION_SUN[x] for x in _ob_regions], [_OB_JMA[_OB_REGION_SUN[x]] for x in _ob_regions],
           ['<b>晚上也想去</b>：' + '、'.join(f'{r["name"]}（{_ob_cl(_ob_late(r))}）' for r in sorted(_ob_free, key=lambda r: -(_ob_late(r) or 0)) if (_ob_late(r) or 0) >= 21 * 60) + '（括號是未來 90 天裡大部分日子的關門時間）。',
@@ -40833,7 +40840,7 @@ if OBS:
              + ('有開放時間但官網沒寫收不收的有：' + '、'.join(r['name'] for r in _ob_unk if r['region'] == x) + '。'
                 if any(r['region'] == x for r in _ob_unk) else ''))
            for x in _ob_regions if _n_by[x]] + [
-           ('為什麼有些寫「官網沒寫」？', '縣廳、市役所、車站和商場的展望樓層，官網常常只寫開放時間，沒寫收費也沒寫免費。本頁不替官網下結論，照實寫出來。')],
+           ('為什麼有些票價是空的？', '縣廳、市役所、車站和商場的展望樓層，官網常常只寫開放時間，沒寫收費也沒寫免費。去之前可以先問。')],
           [], [('/japan-night-observation-decks/', '🌃 晚上開到 21 點以後的觀景台', '看夜景用'),
                ('/tokyo/observation-decks/', '🌃 東京觀景台懶人包', '晴空塔、東京鐵塔、SHIBUYA SKY')]
               + ([('/kanto/observation-decks/', '🗼 首都圈觀景台懶人包', '橫濱、江之島、千葉、銚子')] if '首都圈' in _ob_regions else [])
@@ -41383,7 +41390,7 @@ if os.path.exists('concert.json'):
       + '<h1>去日本看演唱會：門票怎麼買、要不要日本門號</h1>'
       + '<p class="lede">日本的演唱會門票大多在チケットぴあ、ローチケ、イープラス三家售票網，'
         '或粉絲俱樂部、藝人官網賣，熱門場次先抽籤再開放搶票。對住在台灣的人，卡關的通常是電話認證、信用卡與電子票 App。'
-        f'下面全部引售票商官方說明與日本法條，查證於 {CT["checked"]}；官方沒寫的就寫「官方沒寫」。</p>'
+        f'下面全部引售票商官方說明與日本法條，查證於 {CT["checked"]}。</p>'
       + '<div class="today"><div class="tday">先看這一條</div>'
         '<div class="tans">先查那一場有沒有開「海外居住者受付」</div>'
         f'<div class="tsub">三家售票網都要電話認證，表格裡有 {_ct_nosay} 格是官方沒寫，包括海外門號能不能認證。'
@@ -41535,7 +41542,7 @@ if os.path.exists('npb.json'):
       + '<h1>去日本看職棒：12 球團門票怎麼買</h1>'
       + '<p class="lede">日本職棒（NPB）分中央聯盟、太平洋聯盟各 6 隊，每隊都有自己的官方售票網，規則各不相同。'
         '對住在台灣的人，要先看那一隊有沒有外國人能用的購票入口、收什麼付款方式、票怎麼拿。'
-        f'下面全部引各球團官網與 NPB 官網，查證於 {NB["checked"]}；官方沒寫的就寫「官方沒寫」。</p>'
+        f'下面全部引各球團官網與 NPB 官網，查證於 {NB["checked"]}。</p>'
       + '<div class="today"><div class="tday">先看這一條</div>'
         f'<div class="tans">12 隊有 {len(_nb_intl)} 隊官方有英文或繁中購票入口</div>'
         f'<div class="tsub">{html.escape(_nb_tsub)}票價大多依日期分級或浮動，下面寫的是 2026 球季的價格。</div></div>'
@@ -42397,7 +42404,7 @@ if os.path.exists('secondhand.json'):
         f'吹風機、吸塵器這類的差別，<a href="{U("/japan-dyson-price/")}">日本買 Dyson</a> 有整理。</p>'
       + '<h2>官網沒寫的事</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in SHD['unknown']) + '</ul>'
       + faq_visible(_sh_faq)
-      + f'<p class="disc">店家資訊以各店官網為準，整理可能有疏漏，查證於 {SHD["checked"]}。之後官網若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">店家資訊以各店官網為準，整理可能有疏漏，查證於 {SHD["checked"]}。</p>'
       + foot())
     pages.append(('/japan-secondhand-shop/', 0.6))
     print('   二手店頁：', len(_sh_shops), '家、店舖', sum(len(s['stores']) for s in _sh_shops), '間')
@@ -42542,7 +42549,7 @@ if os.path.exists('lounges.json'):
       + f'<p>航空公司聯名卡的貴賓室權益（華航、長榮、星宇、國泰等），整理在<a href="{U("/japan-airline-card/")}">各家航空聯名卡</a>。</p>'
       + '<h2>官網沒寫或對不上的地方</h2><ul class="pick">' + ''.join(f'<li>{html.escape(x)}</li>' for x in LGD['unknown']) + '</ul>'
       + faq_visible(_lg_faq)
-      + f'<p class="disc">貴賓室的營業時間、收費和能用的卡常常變，出發前再看一次官網；客滿時可能限制入場。查證於 {LGD["checked"]}，之後官網若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">貴賓室的營業時間、收費和能用的卡常常變，出發前再看一次官網；客滿時可能限制入場。查證於 {LGD["checked"]}。</p>'
       + foot())
     pages.append(('/airport-lounge/', 0.6))
     print('   貴賓室頁：', len(LGD['airports']), '個機場、', _lg_n, '間，Klook 價格', '顯示' if _lg_price_ok else '已過期不顯示')
@@ -43339,9 +43346,9 @@ for _fd_slug, F in FD['stations'].items():
       + '<h2>怎麼挑的</h2><ul class="pick">'
         f'<li>從 Tabelog「{html.escape(F["station_ja"])}」的店家排名依分數排序，正餐取前 30 家、甜點咖啡麵包取前 10 家（{_alp_lk(F["rank"], "Tabelog 排名")}）。</li>'
         '<li>排名前 100 名裡有 Tabelog 百名店標記的全部收，標記上的年份是 Tabelog 寫的入選年度。</li>'
-        '<li>預算是 Tabelog 列表上的區間；沒寫的就寫「沒寫」，不代表沒有供應。</li>'
+        '<li>預算是 Tabelog 列表上的區間，標「沒寫」的可能還是有供應。</li>'
         '<li>公休是 Tabelog 列表上寫的，列表沒寫的請點進店家頁看，不代表全年無休。</li>'
-        '<li>「多語言菜單」「多語言店員」「可刷卡」是 Tabelog 上店家資訊有標的才寫；沒寫不代表沒有，也不代表只收現金。</li>'
+        '<li>「多語言菜單」「多語言店員」「可刷卡」是照 Tabelog 的店家資訊標的。沒標的店也可能有，去之前先問。</li>'
         '<li>分數每天都會變，營業時間與要不要預約請以店家頁為準。</li></ul>'
       + f'<p>{_cz}其他車站：{_others}。也可以看'
         + '、'.join(f'<a href="{U(u)}">{t}</a>' for u, t in _more) + '。</p>'
@@ -43810,7 +43817,7 @@ if os.path.exists('skg-bus.json'):
         '<li><b>換日幣</b>：巴士總站有外幣自動兌換機，可以用台幣換。</li>'
         '</ul>'
       + '<div id="faq"></div>' + faq_visible(sb_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in SB['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>'
         f'<li>時刻表、票價、哪班要預約：{_sb_a(SB["src"], "濃飛巴士 白川郷線")}</li>'
@@ -43827,7 +43834,7 @@ if os.path.exists('skg-bus.json'):
       + f'<a class="ct" href="{U("/nagoya/")}"><b>✈️ 名古屋機票</b><s>搭 JR 到高山最順</s></a>'
       + f'<a class="ct" href="{U("/kanazawa/")}"><b>✈️ 金澤・小松機票</b><s>反過來從金澤進白川鄉</s></a>'
       + f'<a class="ct" href="{U("/toyama/")}"><b>✈️ 富山機票</b><s>富山也有車到白川鄉</s></a></div>'
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {SB["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {SB["checked"]}。</p>'
       + '</article>'
       + foot())
     pages.append(('/japan-takayama-shirakawago-bus/', 0.7))
@@ -43951,7 +43958,7 @@ if os.path.exists('hakodate-xmas.json'):
       + f'<p class="ap">{html.escape(HXM["illumi_last"]["text"])}'
         f'（{_hx_a(HXM["illumi_last"]["src"], "函館冬季燈飾官網")}）</p>'
       + '<div id="faq"></div>' + faq_visible(hx_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in HXM['unverified']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>'
         f'<li>開催時間、湯品吧價格：{_hx_a(HXM["src"], "主辦官網首頁（2026 開催公告）")}</li>'
@@ -43966,7 +43973,7 @@ if os.path.exists('hakodate-xmas.json'):
       + f'<a class="ct" href="{U("/tokyo/christmas-market/")}"><b>🎄 東京聖誕市集</b><s>哪些要門票、哪天開</s></a>'
       + f'<a class="ct" href="{U("/sapporo/snow-festival/")}"><b>⛄ 札幌雪祭 2027</b><s>日期與連假怎麼排</s></a>'
       + (f'<a class="ct" href="{U("/hakodate/ropeway/")}"><b>🚡 函館山纜車</b><s>這兩週幾點日落、冬天怎麼上山</s></a>' if os.path.exists('hakodate-ropeway.json') else '') + '</div>'
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {HXM["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {HXM["checked"]}。</p>'
       + '</article>'
       + foot())
     pages.append(('/hakodate/christmas-fantasy/', 0.7))
@@ -44114,14 +44121,14 @@ if os.path.exists('fukubukuro.json'):
       + '<p class="ap">下面這幾家今年都只在網路賣，大多要宅配到日本地址，跨年人在日本也很難買到。</p>'
       + _fk_online
       + '<div id="faq"></div>' + faq_visible(fk_faq)
-      + '<details class="more"><summary>這一篇查不到的</summary><ul>'
+      + '<details class="more"><summary>還沒確定的事</summary><ul>'
       + ''.join(f'<li>{html.escape(x)}</li>' for x in FKB['unknown']) + '</ul></details>'
       + '<details class="more"><summary>資料來源</summary><ul>' + _fk_srcs + '</ul></details>'
       + '<h2>延伸閱讀</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-coupon/")}"><b>🏷️ 日本購物折扣總覽</b><s>各店觀光客優惠券</s></a>'
       + f'<a class="ct" href="{U("/japan-tax-free-2026/")}"><b>🧾 11/1 免稅新制</b><s>先付稅、出境再退</s></a>'
       + f'<a class="ct" href="{U("/japan-holiday-calendar/")}"><b>📅 台日中韓連假撞期</b><s>哪幾天人最多、機票最貴</s></a></div>'
-      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {FKB["checked"]}，之後官方若有更改，本頁不一定跟上。</p>'
+      + f'<p class="disc">規定以各官方頁面為準，整理可能有疏漏。查證於 {FKB["checked"]}。</p>'
       + '</article>'
       + foot())
     pages.append(('/japan-fukubukuro/', 0.7))
@@ -44259,7 +44266,7 @@ if os.path.exists('shirakawago.json'):
       + f'<a class="ct" href="{U("/toyama/")}"><b>✈️ 富山機票</b><s>富山地鐵的團從富山站前出發</s></a>'
       + f'<a class="ct" href="{U("/kanazawa/")}"><b>✈️ 金澤・小松機票</b><s>北鐵的團從金澤站出發</s></a>'
       + f'<a class="ct" href="{U("/nagoya/")}"><b>✈️ 名古屋機票</b><s>到高山搭特急 Hida</s></a></div>'
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in SKG['unverified']) + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/taiwan-holiday-2027/")}"><b>📅 2027 請假攻略</b><s>1 月的連假怎麼請</s></a>'
@@ -44398,7 +44405,7 @@ if os.path.exists('ginzan.json'):
       + '<p class="lede">銀山溫泉在山形縣尾花沢市。從台灣飛仙台再轉陸路，是比較常見的走法。</p>'
       + '<div class="cities">'
       + f'<a class="ct" href="{U("/sendai/")}"><b>✈️ 仙台機票</b><s>山形、銀山溫泉的入口</s></a></div>'
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in GZ['unverified']) + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-shirakawago-lightup/")}"><b>🏮 白川鄉點燈 2027</b><s>一樣是完全預約制的冬季雪景</s></a>'
@@ -44576,7 +44583,7 @@ if os.path.exists('burton-rental.json'):
       + f'<a class="ct" href="{U("/sapporo/")}"><b>✈️ 札幌機票</b><s>二世谷、手稻</s></a>'
       + f'<a class="ct" href="{U("/tokyo/")}"><b>✈️ 東京機票</b><s>轉新幹線去神立、白馬</s></a>'
       + f'<a class="ct" href="{U("/niigata/")}"><b>✈️ 新潟機票</b><s>湯澤一帶的雪場</s></a></div>'
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in BR['unverified']) + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/japan-ski-baggage/")}"><b>🎿 雪具託運</b><s>自己帶板的話，九家航空怎麼收</s></a>'
@@ -44742,7 +44749,7 @@ if os.path.exists('ryuhyo.json'):
       + f'<p class="lede">{html.escape(RY["red_star"])}</p>'
       + '<div class="cities">'
       + f'<a class="ct" href="{U("/sapporo/")}"><b>✈️ 札幌機票</b><s>從札幌轉 JR 去網走</s></a></div>'
-      + '<h2>這一頁查不到的</h2>'
+      + '<h2>還沒確定的事</h2>'
       + '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in RY['unverified']) + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
       + f'<a class="ct" href="{U("/sapporo/snow-festival/")}"><b>❄️ 札幌雪祭 2027</b><s>2/4～2/11，跟流冰季同一段</s></a>'
