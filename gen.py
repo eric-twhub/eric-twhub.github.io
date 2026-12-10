@@ -4516,8 +4516,10 @@ def _nw_blank(path, content):
     mid, n3 = re.subn(r'<dt>(?!入場|票價|門票|費用|大人)[^<]*</dt><dd>' + _NW + r'</dd>', '', mid)
     if n or n2 or n3:
         m = mid.index('</p>')      # 表格正下方那句「表上是今天的時間」
-        mid = (mid[:m] + '空白的格子是官網沒寫；票價空白是沒寫收費，也沒寫免費，去之前先問。'
-               + ('下面小卡沒列到的項目也是官網沒寫。' if n3 else '') + mid[m:])
+        mid = (mid[:m] + '沒列時間或票價的，是官網沒寫。沒列票價不代表免費，去之前先問。'
+               + ('下面的小卡也一樣。' if n3 else '') + mid[m:])
+        # 手機版一格一行、前面有「開放：」「大人：」，空的整行收起來
+        mid = mid.replace('</table>', '</table><style>@media(max-width:600px){#tdtb td:empty{display:none}}</style>', 1)
     return content[:i] + tb + mid + js
 
 
