@@ -4569,7 +4569,7 @@ background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box
 .pl .agi:empty,.pl .ci:empty{display:none}
 .pl .gatebar{background:none;border:0;padding:0}
 .pl a.cta2{margin-top:8px!important}
-.pl small{overflow-wrap:anywhere}
+.pl small{overflow-wrap:anywhere}.pl p,.pl li{overflow-wrap:break-word}
 .frs{margin-top:14px;border-top:1px solid var(--line)}
 .fr{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);
 text-decoration:none;color:var(--fg)}
@@ -5030,7 +5030,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                f'點每一筆右邊的連結，可以到 Trip.com 或航空公司官網查那天現在的票價。</p>')
         body+=GATE_FILTER
         if rts:
-            body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts)+compare_line(name,slug)
+            body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts, True)+compare_line(name,slug)
         _shown = {id(x) for x in rts}
         _fsc_show = [x for x in _fsc_rt if id(x) not in _shown][:4]
         if _fsc_show:
@@ -5038,7 +5038,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<p class="lede">上面的排序被廉航佔滿時，這裡單獨列出票價最低的'
                      f'幾筆一般航空紀錄。</p>' + fare_rows(_fsc_show))
         if ows:
-            body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows)
+            body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows, not rts)
         if len(airs)>1:
             rows=''
             for a,n in airs.most_common():
@@ -22779,8 +22779,8 @@ for (oslug,cslug),fs in by_route.items():
     body+=GATE_FILTER
     rts=sorted([x for x in fs if x['rt']],key=lambda x:x['price'])[:12]
     ows=sorted([x for x in fs if not x['rt']],key=lambda x:x['price'])[:8]
-    if rts: body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts)+compare_line(cname,cslug)
-    if ows: body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows)
+    if rts: body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts, True)+compare_line(cname,cslug)
+    if ows: body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows, not rts)
     if len(airs)>1:
         rows=''
         for a,n in airs.most_common():
