@@ -3549,49 +3549,13 @@ def jp_runs_block(n=4, heading=None, key='jp'):
             '把週六、週日與國定假日視為非上班日，取連續三天以上的區間。'
             '日本的補假（振替休日）已一併計入。</p>')
 
-def fare_card(x,hot=False):
-    tag={'lcc':'廉航','fsc':'一般航空'}.get(x['cls'],'其他')
-    gt = good_times(x)
-    cn=CITY_OF[x['d']][1]
-    stops='直飛' if x['tr']==0 else f"轉機{x['tr']}"
-    trip='來回' if x['rt'] else '單程'
-    dates=x['dep']+(f" – {x['ret']}" if x['ret'] else '')
-    if x.get('dept'):
-        dates += f"　{x['dept']}"+(f" → {x['rett']}" if x.get('rett') else '')
-    # 措辭需與上方「近期最低紀錄」區隔：紀錄是過去的，按鈕是去查現在的價
-    # 按鈕文字要跟它實際連去的地方一致，用官網價的那幾筆連的是航空公司官網
-    _own = bool((x.get('ovr') and x['ovr'].get('src'))
-                or (x.get('gate') == 'Tigerair Taiwan' and x.get('url')))
-    _bto = gate_info(x['gate'])[0] if _own else P['flight']['brand']
-    _rel = 'nofollow noopener' if _own else 'nofollow noopener sponsored'
-    btn=(f'<a class="btn" href="{html.escape(flight_url(x))}" target="_blank" '
-         f'rel="{_rel}">✈️ 到 {_bto} 查現價</a>')
-    gname,tier=gate_info(x.get('gate',''))
-    gcls={'A':'ga','B':'gb','C':'gc'}[tier]
-    gtxt={'A':'台灣可訂','B':'國際平台','C':'台灣較陌生'}[tier]
-    is_trip = (x.get('gate') == 'Trip.com')
-    if is_trip:
-        gate_html=('<div class="gate ga">📊 近期最低紀錄　來源 <b>Trip.com</b>'
-                   '<span>同平台可查</span></div>')
-    elif x.get('ta_rt_sum'):
-        # 來回是官網去程價加回程價。虎航來回一起訂常比這個數字更低，
-        # 標成「今日官網價」會讓人以為就是結帳金額，所以寫清楚怎麼算的。
-        gate_html=(f'<div class="gate {gcls}">📊 今日官網價　來源 '
-                   f'<b>{html.escape(gname)}</b><span>去回程相加</span></div>')
-    else:
-        gate_html=(f'<div class="gate {gcls}">📊 近期最低紀錄　來源 '
-                   f'<b>{html.escape(gname)}</b><span>{gtxt}</span></div>')
-    return f'''<article class="card{' hot' if hot else ''}" data-tier="{tier}">
-<div class="rt"><b>{ORI.get(x['o'],x['o'])}</b><i>→</i><b>{cn}</b>{'<em>超值</em>' if hot else ''}</div>
-<div class="pr">NT${x['price']:,}<span class="{'rtx' if x['rt'] else 'owx'}">{trip}含稅</span></div>
-<div class="mt"><span class="tg {x['cls']}">{tag}</span><span>{html.escape(x['airname'])}</span><span>{stops}</span>{'<span class="tg gt">☀️ 早去晚回</span>' if gt else ''}</div>
-<div class="dt">{dates} {jp_badge(x["dep"], x.get("ret"))}</div>{gate_html}{btn}</article>'''
-
 def fare_row(x, big=False):
-    """首頁的票價列：一行一筆，整行可點；big 是最便宜的那一筆，放大。
+    """票價列：一行一筆，整行可點；big 放大。
 
-    首頁原本 12 張一樣的卡，每張都標「超值」「來回含稅」，等於沒標。這裡只收來回票，
-    「來回含稅」寫在段落開頭一次。來源、去回程相加、連假這些會影響判斷的仍然逐筆寫。"""
+    原本每張票一張卡，每張都標「超值」「來回含稅」，等於沒標。「來回／單程、含稅」寫在
+    段落標題一次；來源、去回程相加、連假這些會影響判斷的仍然逐筆寫。
+    連結文字要跟它實際連去的地方一致，用官網價的那幾筆連的是航空公司官網。
+    虎航來回是官網去程價加回程價，來回一起訂常更低，所以要寫清楚怎麼算的。"""
     own = bool((x.get('ovr') and x['ovr'].get('src'))
                or (x.get('gate') == 'Tigerair Taiwan' and x.get('url')))
     to = gate_info(x['gate'])[0] if own else P['flight']['brand']
@@ -3599,8 +3563,9 @@ def fare_row(x, big=False):
     # 掃描只抓本月與下個月，月日就分得清楚，不寫年份手機才不會折行
     def md(d):
         return f'{int(d[5:7])}/{int(d[8:10])}'
-    when = (f'{md(x["dep"])} {x.get("dept") or ""}'.rstrip() + ' 去，'
-            + f'{md(x["ret"])} {x.get("rett") or ""}'.rstrip() + ' 回')
+    when = f'{md(x["dep"])} {x.get("dept") or ""}'.rstrip() + (' 去，' if x.get('ret') else ' 出發')
+    if x.get('ret'):
+        when += f'{md(x["ret"])} {x.get("rett") or ""}'.rstrip() + ' 回'
     src = ('，官網去回程相加' if x.get('ta_rt_sum')
            else f'。{html.escape(gname)} 近期最低' + ('，台灣較陌生' if tier == 'C' else ''))
     to = f' {to} ' if to.isascii() else to
@@ -3611,6 +3576,9 @@ def fare_row(x, big=False):
             f'<span><span>{when}</span>{tags}</span>'
             f'<s>{html.escape(x["airname"])}{"直飛" if x["tr"] == 0 else "，轉機 " + str(x["tr"]) + " 次"}{src}</s></span>'
             f'<span class="fp"><b>NT${x["price"]:,}</b><u>到{to}查現價</u></span></a>')
+
+def fare_rows(xs, big=False):
+    return '<div class="frs">' + ''.join(fare_row(x, big and i == 0) for i, x in enumerate(xs)) + '</div>'
 
 # Trip.com 不限入口的優惠碼與新戶券（trip-codes.json）。銀行卡友碼要從銀行的指定連結
 # 進 Trip.com 才能用，2026-12-07 決定不收。checked 超過 30 天、或過了 end 就整行不出現：
@@ -4551,28 +4519,43 @@ def _nw_blank(path, content):
     return content[:i] + tb + mid + js
 
 
-# ---------- 簡化版面（2026-12 先在首頁與 Splash 試做） ----------
-# 框只留給頁首重點和廣告，其他改成一行一項；emoji 不當圖示。
-# 樣式只放進這幾頁，不放共用 CSS：共用 CSS 一改，全站的內容雜湊與 lastmod 都會變。
-_PLAIN = {'index.html', 'osaka/splash/index.html'}
+# ---------- 簡化版面 ----------
+# 框只留給頁首重點、目錄、廣告外框和按鈕，其他改成一行一項；emoji 不當裝飾。
+# 樣式在算完內容雜湊之後才放進頁面，不寫進共用 CSS：版面改了不是內容改了，
+# 不該讓全站的 sitemap lastmod 一起變成今天。
 _PLAIN_CSS = """<style>
 .pl nav.top>a.srch span{display:inline}
 .pl .tldr{background:none;border:0;border-radius:0;padding:0;margin-top:8px}
 .pl .tldr li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
-.pl .tldr li::before{display:none}
-.pl .tw.narrow{max-width:none}
-.pl .tw.narrow tr:first-child{display:none}
-.pl .tw.narrow th,.pl .tw.narrow td{white-space:normal;padding:10px 0;vertical-align:top}
-.pl .tw.narrow td:first-child{width:6.5em;min-width:0;color:var(--dim)}
-.pl .tw.narrow td:first-child b{font-weight:400;color:inherit}
+.pl .tldr li::before,.pl .pick li::before{display:none}
+.pl .pick ul{list-style:none;padding:0;margin:4px 0 0}
+.pl .pick li{padding:10px 0;border-bottom:1px solid var(--line);line-height:1.8}
+/* 兩欄的表在手機維持表格，會換行就不用攤成卡片 */
+.pl .tw table:not(:has(tr>:nth-child(3))) th,.pl .tw table:not(:has(tr>:nth-child(3))) td{white-space:normal;vertical-align:top}
+.pl .tw table:not(:has(tr>:nth-child(3))) td:first-child{min-width:6em;max-width:none;width:auto}
+.pl table.kv tr:first-child{display:none}
+.pl table.kv th,.pl table.kv td{padding:10px 10px 10px 0}
+.pl table.kv td:first-child{width:6.5em;color:var(--dim)}
+.pl table.kv td:first-child b{font-weight:400;color:inherit}
+/* 攤開的表：一列一段，用線隔開 */
+.pl table.cardz tr,.pl .cmpw .cmp2 tr{background:none;border-radius:0}
+.pl table.cardz:not(.ttab) tr{border:0;border-bottom:1px solid var(--line);padding:13px 0;margin:0}
+.pl .adbox table.cardz tr{border-color:var(--edge)}
+@media(max-width:599px){.pl table.cardz:not(.ttab) td[data-l]:not([data-l=""])::before{display:inline;font-size:.86rem;white-space:normal}.pl #tdtb td{overflow-wrap:anywhere}}
 .pl details.faq{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0}
 .pl details.faq summary{padding:13px 0;justify-content:flex-start}
 .pl details.faq summary::after{margin-left:auto}
 .pl details.faq summary::before{margin-right:0}
 .pl details.faq>div{padding:0 0 14px;color:var(--fg)}
+.pl details.more{background:none;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
 .pl .rem{background:none;border:0;padding:0}
+.pl .memo{background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 0 0}
+.pl .memo::before{display:none}
+@media(max-width:600px){.pl #tdtb tr{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;margin:0;padding:13px 0}}
+.pl .lng{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 0}
+.pl .nby{border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 0 0}
 .pl .cities{gap:0 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
-.pl .cities>.ct,.pl .cities>.ct:only-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;max-width:none;padding:12px 0;
+.pl .cities>.ct,.pl .cities>.ct:only-child{display:flex;align-items:baseline;align-content:flex-start;flex-wrap:wrap;gap:0 10px;max-width:none;padding:12px 0;
 background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;transform:none}
 .pl .cities>.ct b{color:var(--acc)}
 .pl .cities>.ct:hover b{text-decoration:underline}
@@ -4582,9 +4565,11 @@ background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box
 .pl .adbox .adp{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 0}
 .pl .adbox .adp b{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 .pl .adbox .adp u i{color:var(--fg)}
-.pl .adbox .adp+.adgo,.pl .adbox .adpl+.adgo{margin-top:14px}
+.pl .adbox .adpl+.adgo{margin-top:14px}
 .pl .agi:empty,.pl .ci:empty{display:none}
 .pl .gatebar{background:none;border:0;padding:0}
+.pl a.cta2{margin-top:8px!important}
+.pl small{overflow-wrap:anywhere}
 .frs{margin-top:14px;border-top:1px solid var(--line)}
 .fr{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);
 text-decoration:none;color:var(--fg)}
@@ -4607,20 +4592,33 @@ text-decoration:none;color:var(--fg)}
 .fr.big{flex-direction:column;align-items:stretch;gap:8px}
 .fr.big .fp{text-align:left}.fr.big .fp u{display:block;text-align:center}}
 </style>"""
-# 彩色圖示與旗子；★（評分）、→、☰ 是文字符號，留著
-_PLAIN_EMO = re.compile('[\U0001F000-\U0001FAFF\u2600-\u2604\u2607-\u262F\u2638-\u27BF\u231A-\u23FF\u2B50\u2B55]'
+# 要拿掉的彩色圖示。留著的：★（評分）、→、☰、⚠、✅❌✕○△、國旗，這些本身就是內容
+_PLAIN_EMO = re.compile('[\U0001F000-\U0001F1E5\U0001F200-\U0001FAFF\u2600-\u2604\u2607-\u262F\u2638-\u269F\u26A1-\u2704'
+                        '\u2706-\u2712\u2716-\u274B\u274D-\u2757\u2795-\u27BF\u231A-\u23FF\u2B50\u2B55]'
                         '[\uFE0F\u200D\U0001F3FB-\U0001F3FF]*[ \u3000]?')
 
-def _plain(path, content):
-    if path not in _PLAIN:
+def _no_emo(h):
+    """拿掉畫面文字裡裝飾用的 emoji；標籤屬性（連結、alt）和 script 原樣留著。
+
+    整格只有一個圖示的（天氣、交通工具）是內容，留著；按鈕與廣告的圖示格（ci、agi）例外。"""
+    parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', h, flags=re.S)
+    for i in range(0, len(parts), 2):
+        t = parts[i]
+        if not t or not _PLAIN_EMO.search(t):
+            continue
+        u = _PLAIN_EMO.sub('', t)
+        if u.strip() or re.search(r'class="(?:ci|agi)"', parts[i - 1] if i else ''):
+            parts[i] = u
+    return ''.join(parts)
+
+def _plain(content):
+    if '<div class="wrap hand' not in content:      # 轉址頁沒有版面
         return content
     a, b = content.split('<body>', 1)
     b = b.replace('<div class="wrap hand', '<div class="wrap hand pl', 1)
-    # 只動畫面上的文字：標籤屬性（連結、alt）和 script 原樣留著
-    parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', b, flags=re.S)
-    b = ''.join(x if i % 2 else _PLAIN_EMO.sub('', x) for i, x in enumerate(parts))
-    b = b.replace('<span> 搜尋</span>', '<span>搜尋</span>', 1)
-    return a.replace('</head>', _PLAIN_CSS + '</head>', 1) + '<body>' + b
+    b = re.sub(r'(class="srch[^>]*>)🔍<span> ', r'\1<span>', b, count=1)
+    b = re.sub(r'<table>((?:<thead>)?<tr><th>項目</th><th>內容</th></tr>)', r'<table class="kv">\1', b)
+    return a.replace('</head>', _PLAIN_CSS + '</head>', 1) + '<body>' + _no_emo(b)
 
 def write(path,content):
     d=os.path.dirname(path)
@@ -4636,7 +4634,7 @@ def write(path,content):
         # 英文頁：不收進中文的站內搜尋、不插廣告版位（版位都是給台灣讀者的商品）、
         # 不加日文的中文註解（英文頁的日文名稱在 json 裡自己附英文說明）
         if not _en:
-            _search_capture(path, content)
+            _search_capture(path, _no_emo(content))
             content = _ad_inject(path, content)
             content = _agoda_spot(path, content)
         content = _trim_note(content)
@@ -4654,12 +4652,11 @@ def write(path,content):
                 content = content.replace('</head>', en_alt(_zu) + '</head>', 1)
             if 'class="langtg"' not in content:
                 content = re.sub(r'(<h1[\s>])', lambda m: lang_toggle(_zu, 'en' if _en else 'zh') + m.group(1), content, count=1)
-        content = _plain(path, content)
         # 內容雜湊不含頁尾的「最後更新」時間（建好 sitemap 後才回填成這頁
         # 真正變動的時間）與 <!--nh--> 包住的順帶機票按鈕，否則每次重建
         # 每一頁都會被判定有變，lastmod 永遠是今天。
         _hc = re.sub(r'<!--nh-->.*?<!--/nh-->|<!--lm-->.*?<!--/lm-->', '', content, flags=re.S)
-        content = content.replace('<!--nh-->', '').replace('<!--/nh-->', '')
+        content = _plain(content.replace('<!--nh-->', '').replace('<!--/nh-->', ''))
     open(path,'w',encoding='utf-8').write(content)
     if path.endswith('.html'):
         PAGE_HASH[path] = hashlib.sha1(_hc.encode('utf-8')).hexdigest()[:16]
@@ -5029,21 +5026,19 @@ for slug,name,codes,reg,hotelcity in CITIES:
         body += month_table(slug, name, fs)
         body+=(f'<h2 id="ref">近期行情參考</h2><p class="lede">'
                f'以下是 {NOWS} 從各訂票通路蒐集到的<b>近期最低紀錄</b>，用來判斷目前價格算不算便宜。'
-               f'紀錄來源平台已標示於每張卡片上；<b>這些價格不代表現在仍可訂購</b>，'
-               f'點卡片下方按鈕可到 Trip.com 查該日期目前的實際票價。</p>')
+               f'每一筆都標了來源平台；<b>這些價格不代表現在仍可訂購</b>，'
+               f'點每一筆右邊的連結，可以到 Trip.com 或航空公司官網查那天現在的票價。</p>')
         body+=GATE_FILTER
         if rts:
-            body+=(f'<h3>來回機票</h3><div class="grid">'
-                   +''.join(fare_card(x) for x in rts)+'</div>'+compare_line(name,slug))
+            body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts)+compare_line(name,slug)
         _shown = {id(x) for x in rts}
         _fsc_show = [x for x in _fsc_rt if id(x) not in _shown][:4]
         if _fsc_show:
-            body += (f'<h3>一般航空的來回選擇</h3>'
+            body += (f'<h3>一般航空的來回選擇（含稅）</h3>'
                      f'<p class="lede">上面的排序被廉航佔滿時，這裡單獨列出票價最低的'
-                     f'幾筆一般航空紀錄。</p><div class="grid">'
-                     + ''.join(fare_card(x) for x in _fsc_show) + '</div>')
+                     f'幾筆一般航空紀錄。</p>' + fare_rows(_fsc_show))
         if ows:
-            body+=f'<h3>單程機票</h3><div class="grid">'+''.join(fare_card(x) for x in ows)+'</div>'
+            body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows)
         if len(airs)>1:
             rows=''
             for a,n in airs.most_common():
@@ -22250,50 +22245,28 @@ document.addEventListener('DOMContentLoaded',function(){
       # 標題與內文
       'h1{font-size:1.72rem;line-height:1.46}'
       'h2{display:flex;align-items:flex-start;gap:9px;border:0;padding:0;margin:40px 0 10px}'
-      'h2::before{content:"";width:15px;height:15px;border:2px solid var(--sumi);'
-      'border-radius:5px;background:var(--mizu);flex:0 0 auto;margin-top:.42em}'
       'h3{font-size:1rem}'
-      # 重點框
-      '.today{border:3px solid var(--sumi);border-radius:20px;background:#fff;padding:16px 18px}'
       '.tday{color:#6b6765}'
       '.tans{font-size:1.12rem}'
-      '.tbuf{background:#FEF8E7;border:2px solid var(--sumi);border-radius:13px;'
-      'padding:9px 12px;margin-top:11px}'
-      # 計算器
-      '.calc{border:3px solid var(--sumi);border-radius:20px;background:#fff;padding:16px 18px}'
-      '.sf input{border:3px solid var(--sumi);border-radius:13px;background:#fff;'
-      'color:var(--sumi);font-family:inherit}'
-      # 表格：粗框會把密集表格撐高，所以只加圓角與底色，框線維持細的
-      '.tw{border:3px solid var(--sumi);border-radius:18px;background:#fff;'
-      'padding:4px 12px;overflow-x:auto}'
+      # 表格
       '.tw table{min-width:0}'
-      '.tw th,.tw td{white-space:normal;border-bottom:2px solid #E6E1D8}'
+      '.tw th,.tw td{white-space:normal;border-bottom:1px solid var(--line)}'
 
-      # 五欄的表在 375px 用固定版面會窄到一行一個字，所以改成攤平成卡片：
-      # 每一列變一張卡，第一欄當標題，其餘各自帶 data-l 當標籤。
+      # 五欄的表在 375px 用固定版面會窄到一行一個字，所以改成攤平：
+      # 每一列一段，用線隔開，第一欄當標題，其餘各自帶 data-l 當標籤。
       '@media(max-width:1080px){'
-      '.tw{overflow:visible;padding:0;border:0;background:none}'
+      '.tw{overflow:visible;padding:0}'
       '.tw table,.tw tbody,.tw tr,.tw td{display:block;width:auto}'
       '.tw thead{display:none}'
-      '.tw tr{border:3px solid var(--sumi);border-radius:16px;background:#fff;'
-      'padding:11px 14px;margin:0 0 12px}'
+      '.tw tr{border-bottom:1px solid var(--line);padding:13px 0}'
       '.tw td{border:0;padding:4px 0;word-break:break-word}'
       '.tw td.nm{font-size:1rem;margin-bottom:5px}'
       '.tw td[data-l]::before{content:attr(data-l)"：";display:block;'
       'color:#6b6765;font-size:.76rem}'
       '}'
-      # 卡片連結
-      '.cities .ct{border:3px solid var(--sumi);border-radius:16px;background:#fff}'
-      '.cities .ct:hover{background:var(--yama)}'
       '#eout a{color:var(--sumi);font-weight:700;text-decoration:none;'
       'border-bottom:2px solid transparent;transition:border-color .15s}'
       '#eout a:hover,#eout a:focus-visible{border-bottom-color:var(--coral)}'
-      # FAQ
-      '.faq{border:3px solid var(--sumi);border-radius:16px;background:#fff;'
-      'margin:10px 0;padding:2px 14px}'
-      '.faq summary{font-weight:700}'
-      # 分享圖卡網格
-      '.bgk a{border:3px solid var(--sumi);border-radius:14px}'
       # 插圖輕輕動，並支援「減少動態效果」
       '@keyframes esbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}'
       '.eshero{text-align:center;margin:18px 0 4px}'
@@ -22806,9 +22779,8 @@ for (oslug,cslug),fs in by_route.items():
     body+=GATE_FILTER
     rts=sorted([x for x in fs if x['rt']],key=lambda x:x['price'])[:12]
     ows=sorted([x for x in fs if not x['rt']],key=lambda x:x['price'])[:8]
-    if rts: body+=(f'<h3>來回機票</h3><div class="grid">'
-                   +''.join(fare_card(x) for x in rts)+'</div>'+compare_line(cname,cslug))
-    if ows: body+=f'<h3>單程機票</h3><div class="grid">'+''.join(fare_card(x) for x in ows)+'</div>'
+    if rts: body+='<h3>來回機票（含稅）</h3>'+fare_rows(rts)+compare_line(cname,cslug)
+    if ows: body+='<h3>單程機票（含稅）</h3>'+fare_rows(ows)
     if len(airs)>1:
         rows=''
         for a,n in airs.most_common():
@@ -22930,7 +22902,7 @@ write('index.html', head(title,desc,'')
   + f'<p class="upd">更新於 {NOWS}　·　共 {len(deals)} 筆票價</p>'
   + site_search_box()
   + (f'<h2>🔥 超值票</h2><p class="lede" style="font-size:.85rem">廉航低於 {money(LCC_CAP)}／一般航空低於 {money(FSC_CAP)}，都是來回含稅，從便宜的排起。</p>'
-     + GATE_FILTER + f'<div class="frs">{"".join(fare_row(x, i == 0) for i, x in enumerate(hot[:12]))}</div>' if hot else '')
+     + GATE_FILTER + fare_rows(hot[:12], True) if hot else '')
   + '<h2>其他實用資訊</h2><div class="cities">'
   + f'<a class="ct" href="{U("/apple-japan-price/")}"><b>🍎 日本買 iPhone 划算嗎</b>'
     f'<s>台日 Apple 價格全表・含退稅試算</s></a>'
@@ -23045,7 +23017,7 @@ for (oslug,cslug),(b,reasons,med,rts) in sorted(pick_deals().items(),key=lambda 
         "description":desc,"author":{"@type":"Organization","name":SITENAME}},ensure_ascii=False)
     body=(f'<p class="lede">{oname}飛{cname}，<b>{money(b["price"])}</b> 來回含稅，'
           f'由{b["airname"]}執飛，{stops}。去程 {b["dep"]}，回程 {b["ret"]}。</p>'
-          f'<div class="grid" style="max-width:340px">{fare_card(b,True)}</div>'+compare_line(cname,cslug)+
+          + fare_rows([b], True)+compare_line(cname,cslug)+
           f'<h2>這個價格為什麼值得買</h2><ul>{why}</ul>'
           + (lambda ur, mb: (f'<p class="lede" style="font-size:.86rem">此航線目前共 {len(rts)} 筆來回票價。'
                     + (f'{b["dep"][5:7].lstrip("0")} 月有 {mb[1]} 天留下紀錄，'
@@ -23055,7 +23027,7 @@ for (oslug,cslug),(b,reasons,med,rts) in sorted(pick_deals().items(),key=lambda 
              )(usual_range(rts), month_base(rts, b['dep'][:7])))
     body+=_flight_card_block(b)
     if others:
-        body+=f'<h2>同航線其他選擇</h2><div class="grid">'+''.join(fare_card(x) for x in others)+'</div>'
+        body+='<h2>同航線其他選擇</h2><p class="lede">都是來回含稅。</p>'+fare_rows(others)
     body+=klook_tours(cslug,cname)
     body+=f'<h2>{cname}住宿・上網・行程</h2>'+partner_links(cname,hotelcity,cslug)
     rl=f'<a class="ct" href="{U(f"/{cslug}/")}"><b>{cname}機票總覽</b><s>比較所有出發地</s></a>'
