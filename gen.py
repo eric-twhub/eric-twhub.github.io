@@ -26140,9 +26140,11 @@ if os.path.exists('cobrand-cards.json'):
     if _ICP:
         _SRC_PAY = ('<a href="https://www.apple.com/tw/shop/help/payments" rel="nofollow noopener" '
                     'target="_blank">Apple 台灣購物協助・付款與安全性</a>')
-        _SRC_CUBE = ('<a href="https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/'
-                     'product/CUBE_rights/index.html" rel="nofollow noopener" target="_blank">'
-                     '國泰世華 CUBE 卡權益分級</a>')
+        _SRC_CUBE = ('<a href="https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/'
+                     'cards/cube-list" rel="nofollow noopener" target="_blank">'
+                     '國泰世華 CUBE 卡權益方案</a>')
+        _SRC_TS = ('<a href="https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/'
+                   'cg047/card001/" rel="nofollow noopener" target="_blank">台新 Richart 卡注意事項</a>')
 
         def _even(c, n):
             """分期 0 利率要打平 c% 回饋，手上的錢得有多少年化報酬"""
@@ -26228,20 +26230,19 @@ if os.path.exists('cobrand-cards.json'):
          ('在 Apple 官網下單，什麼時候扣款？',
           'Apple 台灣的購物說明寫明：確認訂單時只取得「預先授權」，'
           '「當您的訂貨交付運送人時，Apple Store 得向信用卡公司請求帳款」。'
-          '也就是出貨才真正請款。很多人下單後只看到一筆 1 元的授權，那是在驗證卡片可用，'
-          '不是實際消費。'),
+          '也就是出貨才真正扣款。下單時看到的授權會先佔住全部或部分金額，還不是正式扣款。'),
          ('我下單當天切了權益，為什麼沒拿到加碼？',
-          '因為回饋是依請款日認列，而 Apple 官網是出貨才請款。'
-          '像台新、國泰這類「當日切換權益」的卡，必須在<b>扣款當天</b>處於正確方案，'
-          '下單那天切了沒有用。收到刷卡通知才是關鍵時點。'),
-         ('活動 9 月底到期，但我的機器 10 月才出貨，還算數嗎？',
-          '通常不算。回饋活動多以請款日判定，出貨日落在活動期間之外就吃不到。'
-          '這次 iPhone Duo 要到 10 月中才開放預購，出貨可能更晚，'
-          '打算靠短期活動衝回饋的人要特別注意。'),
+          '先看方案有沒有包含 Apple Store，CUBE 卡「玩數位」就不含。'
+          '再看銀行認哪一天：國泰 CUBE 卡看<b>授權日</b>；台新 Richart 卡看<b>消費日</b>，'
+          '也就是商家給銀行的日期，可能和下單日不同。下單後就把方案切走，台新這筆可能拿不到加碼。'
+          '因為日期對不上而沒拿到的，兩家都寫可以洽客服。'),
+         ('活動月底到期，但我的機器下個月才出貨，還算數嗎？',
+          '要看那個活動的條款。有的看授權日，有的看消費日，有的還規定要在某一天以前入帳。'
+          'Apple 官網出貨才扣款，後兩種都可能因為出貨晚而趕不上。'
+          '條款沒寫清楚，下單前先問發卡行。'),
          ('國泰世華 CUBE 卡在 Apple 官網有 3.3% 嗎？',
-          '沒有。CUBE 卡「玩數位」方案的認列範圍是 Apple 媒體服務'
-          '（App Store、Apple Music、iCloud、Apple TV+、Apple Arcade、Apple One、iTunes 等），'
-          '國泰官方權益說明明確寫「不含 Apple Store 之交易」。'
+          '「玩數位」方案沒有。它包含的是 Apple 媒體服務（App Store、Apple Music、iCloud 等），'
+          '國泰的方案說明寫明不含 Apple Store（直營店和 Apple.com 線上商店）的交易。'
           '在 Apple 官網或直營店買機器不屬於這個通路。'),
          ('分期 0 利率和刷卡回饋可以同時拿嗎？',
           '多數卡不行，要二選一，少數卡分期仍給部分回饋。'
@@ -26262,8 +26263,8 @@ if os.path.exists('cobrand-cards.json'):
             for q, a in _ifaq]}, ensure_ascii=False)
 
         _ititle = '買 iPhone 刷哪張卡？三個讓你拿不到回饋的機制（Apple 官網扣款日、通路認定、分期）'
-        _idesc = ('Apple 官網是出貨才請款，切換型權益要在扣款日才有效；CUBE 卡「玩數位」'
-                  '官方載明不含 Apple Store。另附分期 0 利率與回饋的打平試算。')
+        _idesc = ('Apple 官網下單先授權、出貨才扣款。國泰 CUBE 卡看授權日，台新看消費日，'
+                  '方案要從下單維持到扣款；CUBE「玩數位」不含 Apple Store。附分期 0 利率與回饋試算。')
 
         write('iphone-card/index.html',
           head(_ititle, _idesc, 'iphone-card/',
@@ -26274,16 +26275,16 @@ if os.path.exists('cobrand-cards.json'):
             '不是選錯卡，是<b>三個沒人講清楚的機制</b>：哪天扣款、這個通路算不算、'
             '分期跟回饋該選哪個。</p>'
           + '<div class="today">'
-            '<div class="tday">資料查證於 ' + NOW.date().isoformat() + '　·　附官方條款出處</div>'
-            '<div class="tans">Apple 官網是<b>出貨才請款</b>，'
-            '所以「當日切換權益」的卡要在扣款那天切對，不是下單那天</div>'
-            '<div class="tsub">下單時你只會看到一筆小額預先授權（常見 1 元），'
-            '那是在驗證卡片，不是消費。回饋依請款日認列。</div>'
-            '<div class="tbuf">連帶的後果：<b>9 月底到期的活動，10 月才出貨就吃不到</b>。'
-            'iPhone Duo 要到 10 月中才開放預購。</div></div>'
+            '<div class="tday">資料查證於 2026-12-10　·　附官方條款出處</div>'
+            '<div class="tans">要切換權益的卡，<b>下單那天就切好</b>，'
+            '維持到正式扣款那天結束</div>'
+            '<div class="tsub">Apple 官網下單時先取得授權，出貨才扣款。'
+            '國泰 CUBE 卡看授權日的方案，台新 Richart 卡看消費日的方案，兩家看的不一定是同一天。</div>'
+            '<div class="tbuf">短期活動也要先看條款認哪一天。'
+            '<b>預購可能下個月才出貨</b>，會跨過活動結束日。</div></div>'
           + '<h3>三個機制</h3><div class="tldr"><ul>'
             '<li><b>扣款日 ≠ 下單日。</b>Apple 確認訂單時只做預先授權，'
-            '出貨交付運送人時才請款。切換型權益、短期活動都以請款日為準。</li>'
+            '出貨交付運送人時才請款。回饋看哪一天，每家銀行規定不同。</li>'
             '<li><b>Apple Store 不算「數位」通路。</b>國泰 CUBE 卡「玩數位」的認列範圍是'
             ' Apple 媒體服務，官方明載不含 Apple Store 的交易。看到「官網有 3.3%」要先確認。</li>'
             '<li><b>分期 0 利率通常比不上回饋。</b>24 期、3.3% 回饋的情況下，'
@@ -26295,24 +26296,27 @@ if os.path.exists('cobrand-cards.json'):
             '請求帳款」。實體商品出貨才請款。</p>'
           + '<div class="tw"><table><thead><tr><th>時點</th><th>發生什麼</th>'
             '<th>對回饋的影響</th></tr></thead><tbody>'
-            '<tr><td><b>下單／預購</b></td><td>取得預先授權，常見是一筆 1 元</td>'
-            '<td>不是消費，不認列回饋</td></tr>'
-            '<tr><td><b>出貨</b></td><td>正式請款，金額入帳</td>'
-            '<td class="lose">以這天判定權益方案與活動期間</td></tr>'
+            '<tr><td><b>下單／預購</b></td><td>取得授權</td>'
+            '<td>國泰 CUBE 看<b>授權日</b></td></tr>'
+            '<tr><td><b>出貨</b></td><td>正式扣款</td>'
+            '<td>台新看<b>消費日</b></td></tr>'
             '<tr><td><b>結帳日</b></td><td>列入當期帳單</td>'
             '<td>回饋依發卡行週期入帳</td></tr>'
             '</tbody></table></div>'
           + '<div class="tldr"><ul>'
-            '<li><b>「當日切換」的卡最危險。</b>台新、國泰這類要在 App 切換權益方案的卡，'
-            '必須在收到刷卡通知（＝請款）那天處於正確方案。下單日切了、出貨前切回去，等於白做。</li>'
-            '<li><b>短期活動要看得到出貨日再說。</b>活動寫「9/30 前」，'
-            '指的通常是請款日落在期間內。</li>'
+            f'<li><b>國泰 CUBE 卡看授權日。</b>官網舉的例子是 1/15 授權、商家給的消費日是 1/20，'
+            f'用 1/15 的方案計算。（{_SRC_CUBE}）</li>'
+            f'<li><b>台新 Richart 卡看消費日。</b>用那天 23:59 留存的方案計算。'
+            f'日期由商家提供給銀行，可能和實際刷卡日不同。（{_SRC_TS}）</li>'
+            '<li><b>兩天都顧到最保險。</b>Apple 沒寫出貨時會不會重新取得授權，也沒寫給銀行的是哪一天。'
+            '下單前切好，看到正式扣款的隔天再切走。</li>'
+            '<li><b>短期活動先看條款認哪一天。</b>授權日、消費日、入帳日都有銀行在用。</li>'
             '<li><b>預購熱門機種尤其容易踩到。</b>出貨往往排到下個月，跨過活動結束日。</li>'
             '</ul></div>'
           + '<h2>2. Apple Store 不算「數位」通路</h2>'
-          + f'<p class="lede">以國泰世華 CUBE 卡為例，「玩數位」方案的認列範圍寫得很細：'
-            'App Store、Apple Music、iCloud、Apple TV+、Apple Arcade、Apple One、iTunes 等'
-            'Apple 媒體服務的訂閱與購買，<b>「不含 Apple Store 之交易」</b>。'
+          + f'<p class="lede">以國泰世華 CUBE 卡為例，「玩數位」方案包含 Apple 媒體服務，'
+            '也就是 App Store、Apple Music、iCloud 等，'
+            '<b>不含 Apple Store（直營店和 Apple.com 線上商店）的交易</b>。'
             f'（{_SRC_CUBE}）</p>'
           + '<p class="lede">也就是說，在 Apple 官網或直營店買一支手機，'
             '不會被歸到這個方案。看到攻略寫「官網刷某卡有 3.3%」，'
@@ -26326,7 +26330,7 @@ if os.path.exists('cobrand-cards.json'):
           + '<div class="tldr"><ul>'
             '<li><b>先確認你的卡在「Apple Store」這個通路有沒有加碼</b>，'
             '不是看它在「網購」或「數位」有多少。</li>'
-            '<li><b>再確認出貨日落在活動期間內</b>，以及那天你的權益方案是對的。</li>'
+            '<li><b>再確認活動認哪一天</b>，並讓權益方案從下單維持到扣款。</li>'
             '<li><b>最後才比回饋率。</b>前兩關沒過，回饋率再高都是 0。</li>'
             '</ul></div>'
           + '<h2>常見問題</h2>' + _ifaq_html
