@@ -42,7 +42,7 @@ body{background:#141210;color:#f5f2ee;
 .site{font-size:27px;color:#fb923c;font-weight:700;margin-top:auto}
 .ttl{font-size:54px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
 .note{margin-top:14px;font-size:28px;color:#a8a29c;line-height:1.5}
-.unit{margin-top:22px;font-size:23px;color:#5f5a55;line-height:1.55}
+.unit{margin-top:22px;font-size:24px;color:#a8a29c;line-height:1.55}
 table{width:100%%;border-collapse:collapse;margin-top:36px;table-layout:fixed;
  font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
 th{font-size:22px;color:#7a736c;font-weight:600;text-align:right;
@@ -146,54 +146,53 @@ def main():
                        capture_output=True, timeout=90)
         if os.path.exists(png): made.append(fn)
 
-    # ── 1 下單那天切權益沒有用 ────────────────────────────
+    # ── 1 從下單切到扣款 ────────────────────────────────
+    # 國泰看授權日、台新看消費日（兩家官網 2026-12-10 讀），不可以再寫「下單那天切沒有用」
     shot("01_charge", head_html(COVER) + f'''<div class="mid">
-<div class="q">下單那天切權益，<br>其實沒有用</div>
-<div class="a">Apple 官網是<br>出貨才請款</div>
+<div class="q">下單前切好權益，<br>扣款後再切走</div>
+<div class="a">兩家銀行，<br>看的日子不一樣</div>
 <div class="cmp">
- <div><b>下單／預購</b><u>預先授權</u><s>常見一筆 1 元，不是消費</s></div>
- <div><b>出貨</b><u>正式請款</u><s>回饋以這天認列</s></div>
+ <div><b>國泰 CUBE</b><u>授權日</u><s>銀行收到授權的那天</s></div>
+ <div><b>台新 Richart</b><u>消費日</u><s>商家給銀行的日期</s></div>
 </div>
-<div class="sub">台新、國泰這類<b>當日切換權益</b>的卡，要在收到刷卡通知那天
-處於正確方案才算數。下單日切了、出貨前切回去，等於白做。</div>
-<div class="swipe">出處：Apple 台灣購物協助・付款與安全性</div></div>
+<div class="sub">Apple 官網<b>下單先授權、出貨才扣款</b>，中間可能隔好幾天。<br>看到正式扣款的隔天再切走，兩種都顧得到。</div>
+<div class="unit">出處：Apple 台灣購物協助、國泰世華、台新銀行官網（2026/12/10 查）<br>以官方公告為準</div></div>
 <div class="site">{site}</div></body></html>''')
 
     # ── 2 回饋看的是哪一天 ───────────────────────────────
-    rows = ('<tr><td><b>下單／預購</b></td><td class="dim">取得預先授權，常見 1 元</td>'
-            '<td class="drop">不認列</td></tr>'
-            '<tr><td><b>出貨</b></td><td class="dim">正式請款，金額入帳</td>'
-            '<td class="keep">以這天判定</td></tr>'
+    rows = ('<tr><td><b>下單／預購</b></td><td class="dim">取得授權</td>'
+            '<td class="keep">國泰看授權日</td></tr>'
+            '<tr><td><b>出貨</b></td><td class="dim">正式扣款</td>'
+            '<td class="keep">台新看消費日</td></tr>'
             '<tr><td><b>結帳日</b></td><td class="dim">列入當期帳單</td>'
             '<td class="dim">依發卡行週期入帳</td></tr>')
     shot("02_timeline", head_html("") + f'''<div class="mid">
 <div class="ttl">回饋看的是哪一天？</div>
-<div class="note">Apple 確認訂單時只做預先授權，出貨交付運送人時才向發卡行請款</div>
-<table><colgroup><col style="width:26%"><col style="width:44%"><col style="width:30%"></colgroup>
+<div class="note">在 Apple 官網買 iPhone，每家銀行認的日子不同</div>
+<table><colgroup><col style="width:26%"><col style="width:40%"><col style="width:34%"></colgroup>
 <thead><tr><th>時點</th><th>發生什麼</th><th>對回饋</th></tr></thead>
 <tbody>{rows}</tbody></table>
-<div class="kick">活動寫「9/30 前」指的是請款日。
-iPhone Duo 10 月中才開放預購，出貨更晚，短期活動很可能吃不到</div>
-<div class="unit">出處：Apple 台灣購物協助・付款與安全性</div></div>
+<div class="kick">國泰舉的例子：1/15 授權、消費日 1/20，<br>用 1/15 的方案算</div>
+<div class="unit">台新的消費日由商家提供給銀行，用當天 23:59 的方案算。<br>
+短期活動先看條款認哪一天，預購可能下個月才出貨。<br>
+出處：Apple 台灣購物協助、國泰世華、台新銀行官網（2026/12/10 查）<br>以官方公告為準</div></div>
 <div class="site">{site}</div></body></html>''')
 
     # ── 3 Apple Store 不算「數位」通路 ───────────────────
-    ok = ["App Store", "Apple Music", "iCloud", "Apple TV+",
-          "Apple Arcade", "Apple One", "iTunes"]
-    # 同一欄重複七次「媒體服務」很吵，改成打勾／打叉，對比才看得出來
+    ok = ["App Store", "Apple Music", "iCloud"]      # 國泰官網現在只列這三項＋「等服務」
     rows = ''.join(f'<tr><td>{o}</td><td class="keep">✓ 算</td></tr>' for o in ok)
     rows += ('<tr><td class="drop"><b>Apple Store</b><i>官網、直營店買機器</i></td>'
              '<td class="drop"><b>✗ 不算</b></td></tr>')
     shot("03_channel", head_html("") + f'''<div class="mid">
 <div class="ttl">Apple Store<br>不算「數位」通路</div>
-<div class="note">以國泰世華 CUBE 卡「玩數位」為例，官方權益說明列得很細</div>
+<div class="note">以國泰世華 CUBE 卡「玩數位」為例，包含的是 Apple 媒體服務</div>
 <table><colgroup><col style="width:62%"><col style="width:38%"></colgroup>
 <thead><tr><th>通路</th><th>「玩數位」認列</th></tr></thead>
 <tbody>{rows}</tbody></table>
-<div class="kick">官方原文：「⋯⋯不含 Apple Store 之交易」</div>
+<div class="kick">國泰寫明不含 Apple Store：<br>直營店和 Apple.com 線上商店都不算</div>
 <div class="unit">看到攻略寫「官網刷某卡有 3.3%」，先去該行的權益說明確認
 Apple Store 在不在認列範圍內，這種細節通常寫在條款的括號裡<br>
-出處：國泰世華 CUBE 卡權益分級</div></div>
+出處：國泰世華 CUBE 卡權益方案（2026/12/10 查），以官方公告為準</div></div>
 <div class="site">{site}</div></body></html>''')
 
     # ── 4 分期 0 利率 vs 回饋 ────────────────────────────
@@ -222,10 +221,10 @@ Apple Store 在不在認列範圍內，這種細節通常寫在條款的括號�
 <div class="pts">
  <div class="pt"><i>1</i><div><b>你的卡在「Apple Store」有沒有加碼</b><br>
   不是看它在「網購」或「數位」有多少。Apple Store 常常被單獨排除</div></div>
- <div class="pt"><i>2</i><div><b>出貨日落在活動期間內嗎</b><br>
-  官網出貨才請款，活動以請款日判定；預購熱門機種容易跨過結束日</div></div>
- <div class="pt"><i>3</i><div><b>那天你的權益方案是對的嗎</b><br>
-  當日切換型的卡要在收到刷卡通知那天處於正確方案</div></div>
+ <div class="pt"><i>2</i><div><b>活動認哪一天</b><br>
+  授權日、消費日或入帳日。預購可能下個月才出貨，會跨過結束日</div></div>
+ <div class="pt"><i>3</i><div><b>權益方案從下單維持到扣款</b><br>
+  國泰 CUBE 看授權日，台新 Richart 看消費日</div></div>
  <div class="pt"><i>4</i><div><b>分期還是一次付清</b><br>
   多數卡二選一。24 期要打平 {C_RATE}% 回饋，資金得有 {even(24):.1f}% 年化報酬</div></div>
  <div class="pt"><i>5</i><div><b>最後才比回饋率</b><br>
@@ -237,42 +236,17 @@ Apple Store 在不在認列範圍內，這種細節通常寫在條款的括號�
 
     L = site
     posts = [
-     ("01_charge", f"""在 Apple 官網下單那天切換信用卡權益，沒有用。
-
-因為 Apple 官網是**出貨才請款**。
-
-・下單／預購：只取得預先授權，常見是一筆 1 元，不是消費
-・出貨：正式請款，回饋以這天認列
-
-所以台新、國泰這類「當日切換權益」的卡，必須在收到刷卡通知那天處於正確方案。下單日切了、出貨前又切回去，等於白做。
-
-很多人照著攻略下單，下個月才發現只拿到基本回饋。
-
-出處：Apple 台灣購物協助・付款與安全性
-完整說明：{L}"""),
-     ("02_timeline", f"""「這個活動 9/30 前刷卡有加碼」，那你得先知道自己哪天被扣款。
-
-Apple 官網實體商品是出貨才向發卡行請款，回饋活動也多以請款日判定。
-
-・下單／預購　取得預先授權　→ 不認列
-・出貨　正式請款　→ 以這天判定
-・結帳日　列入當期帳單　→ 依發卡行週期入帳
-
-iPhone Duo 10 月中才開放預購，出貨更晚。想靠 9 月底到期的活動衝回饋，很可能整個撲空。
-
-{L}"""),
-     ("03_channel", f"""「Apple 官網刷 CUBE 卡有 3.3%」，這句話是錯的。
-
-國泰世華 CUBE 卡「玩數位」方案的認列範圍，官方權益說明列得很細：App Store、Apple Music、iCloud、Apple TV+、Apple Arcade、Apple One、iTunes 等 Apple 媒體服務的訂閱與購買。
-
-然後有一句：「⋯⋯不含 Apple Store 之交易」。
-
-在官網或直營店買一支手機，不屬於這個通路。
-
-看到攻略寫「官網刷某卡有 X%」，先去該行的權益說明確認 Apple Store 在不在認列範圍內，這種細節通常寫在條款的括號裡。
-
-出處：國泰世華 CUBE 卡權益分級
-{L}"""),
+     ("01_charge", """在 Apple 官網買 iPhone，權益要哪天切？
+國泰 CUBE 看授權日，台新 Richart 看消費日。
+Apple 下單先授權、出貨才扣款，中間可能隔好幾天。
+下單前切好，看到正式扣款的隔天再切走。"""),
+     ("02_timeline", """預購 iPhone，可能下個月才出貨。
+銀行活動月底就到期，這筆算不算？
+要看條款認授權日、消費日還是入帳日。
+圖裡是國泰和台新的算法，下單前先對一下。"""),
+     ("03_channel", """CUBE 卡切「玩數位」，去 Apple 官網買 iPhone，沒有加碼。
+這個方案算的是 App Store、Apple Music、iCloud 這類服務。
+直營店和 Apple.com 線上商店，國泰寫明不算。"""),
      ("04_installment", f"""「分期 0 利率跟回饋只能二選一」，那到底該選哪個？
 
 算得出來。0 利率分期的價值，就是你留在手上那筆錢能生的利息。
@@ -288,26 +262,10 @@ iPhone Duo 10 月中才開放預購，出貨更晚。想靠 9 月底到期的活
 結論：除非你本來就缺現金週轉，不然拿回饋。分期 0 利率的價值是現金流，不是省錢。
 
 可調參數的試算：{L}"""),
-     ("05_end", f"""買 iPhone 刷卡，照這個順序檢查：
-
-1　你的卡在「Apple Store」有沒有加碼
-不是看它在「網購」或「數位」有多少
-
-2　出貨日落在活動期間內嗎
-官網出貨才請款，活動以請款日判定
-
-3　那天你的權益方案是對的嗎
-當日切換型的卡要在收到刷卡通知那天切對
-
-4　分期還是一次付清
-24 期要打平 {C_RATE}% 回饋，資金得有 {even(24):.1f}% 年化報酬
-
-5　最後才比回饋率
-前面幾關沒過，回饋率再高都是 0
-
-攻略都在比第 5 項，但讓人拿不到回饋的是前面四項。
-
-{L}"""),
+     ("05_end", """買 iPhone 之前，先別急著比哪張卡回饋高。
+先看那張卡在 Apple Store 有沒有加碼，再看活動認哪一天。
+這兩關沒過，回饋率再高也拿不到。
+檢查順序在圖裡。"""),
     ]
     os.makedirs("posts", exist_ok=True)
     pf = "posts/iphone-card.txt"
