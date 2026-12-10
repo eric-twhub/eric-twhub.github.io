@@ -39624,8 +39624,8 @@ if OBS:
     def _ob_cell(r, d):
         k = (id(r), d)
         if k not in _ob_cache:
-            _ob_cache[k] = r['cell'](d)
-        return _ob_cache[k]
+            _ob_cache[k] = (r, r['cell'](d))   # 連 r 一起留著：r 被回收後 id 會給別的景點用，會抓到別家的時間
+        return _ob_cache[k][1]
 
     def _ob_close(h):
         # 時間字串裡最晚的關門時間（分鐘）；24 小時、全天算 24:00；看不出來回傳 None
