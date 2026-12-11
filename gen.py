@@ -2667,6 +2667,7 @@ def topnav(cur=''):
             + link('/japan-driving-habits/', '🚗 開車習慣差在哪')
             + '<hr><b>出事之前</b>'
             + link('/japan-hotel-check/', '🔎 日本凶宅網怎麼查')
+            + (link('/japan-hotel-bedbugs/', '🛏️ 日本飯店床蝨怎麼查') if os.path.exists('bedbugs.json') else '')
             + link('/japan-travel-insurance/', '🛡️ 旅平險怎麼賠')
             + link('/japan-card-insurance/', '💳 刷卡送的保險賠什麼')
             + '<hr><b>新制度</b>'
@@ -2926,6 +2927,8 @@ _AD_SKIP = ('deals/', 'cards/', 'posts/',
 # 列在這裡是為了和「新頁面忘了加進 _AD_MAP」區分開，否則建置時的提醒會一直跳，
 # 跳久了就會被當成雜訊，真的漏掉的時候反而看不見。
 _NO_AD_OK = {'/japan-hotel-check/', '/kawaguchiko-hotel-case/',
+             # 床蝨頁：版位商品是接送與行程，和這頁無關，要訂房的人導到訂房比價頁
+             '/japan-hotel-bedbugs/',
              '/tokyo/teamlab/',
              # 關於本站講的是分潤關係本身，再掛版位就自相矛盾
              '/about/',
@@ -4274,7 +4277,7 @@ _STK_PREFIX = sorted({
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
     '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk',
-    '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse',
+    '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse', '/japan-hotel-bedbugs/': 'st/hotel',
     '/japan-medicine-limit/': 'st/medicine', '/threads-japan/': 'st/speech', '/tokyo/street-fashion/': 'st/shirt',
     '/tokyo/worth-flying-for/': 'st/shop', '/japan-worth-buying/': 'st/shop', '/search/': 'st/search', '/about/': 'st/notebook',
     '/japan-credit-card/': 'st/card', '/japan-airline-card/': 'st/card', '/japan-card-': 'st/card', '/iphone-card/': 'st/card',
@@ -33050,6 +33053,119 @@ if os.path.exists('hotelcheck.json'):
       + foot())
     pages.append(('/japan-hotel-check/', 0.8))
 
+# ---------- 日本飯店床蝨怎麼查 ----------
+# 2026-12-12 使用者轉來 Threads 上介紹 BED BUGS JAPAN（日本住宿床蝨回報地圖）的爆紅貼文，
+# 選「站上做一頁＋貼文草稿」。那個網站自己有一整套繁中指南，所以這一頁不重寫它的內容，
+# 只做三件事：把查法寫清楚、把判讀的限制寫清楚（它自己 About 頁寫的），以及日本與台灣
+# 官方對床蝨的說法（全部附原文出處）。不列任何被回報的飯店名稱。
+# 不掛版位：版位商品是接送與行程，和這一頁無關；要訂房的人導到訂房比價頁。
+if os.path.exists('bedbugs.json'):
+    BB = json.load(open('bedbugs.json', encoding='utf-8'))
+    _bbh = BB['headline']
+    _bb_facts = ''.join(f'<li>{html.escape(x)}</li>' for x in BB['site']['facts'])
+    _bb_steps = ''.join(
+        f'<div class="card"><b>{html.escape(s["n"])}. {html.escape(s["t"])}</b>'
+        f'<small>{html.escape(s["b"])}</small></div>' for s in BB['how']['steps'])
+    _bb_points = ''.join(f'<h3>{html.escape(p["t"])}</h3><p class="lede">{html.escape(p["b"])}</p>'
+                         for p in BB['read']['points'])
+    _bb_look = ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td>{html.escape(b)}</td></tr>'
+                       for a, b in BB['look']['rows'])
+    _bb_check = ''.join(
+        f'<div class="card"><b>{i}. {html.escape(s["t"])}</b><small>{html.escape(s["b"])}</small></div>'
+        for i, s in enumerate(BB['checkin']['steps'], 1))
+    _bb_ja = ''.join(f'<tr><td>{html.escape(a)}</td><td class="jq">{html.escape(b)}</td></tr>'
+                     for a, b in BB['ja']['rows'])
+    _bb_heat = ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td>{html.escape(b)}</td></tr>'
+                       for a, b in BB['home']['heat_rows'])
+    _bb_unv = ''.join(f'<li>{html.escape(x)}</li>' for x in BB['unverified'])
+    _bb_src = ''.join(f'<li><a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(t)}</a></li>' for t, u in BB['sources'])
+    _bb_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in BB['faq']]},
+        ensure_ascii=False)
+    _BBO, _BBH, _BBC = BB['official'], BB['home'], BB['chains']
+    write('japan-hotel-bedbugs/index.html',
+      head('日本飯店床蝨怎麼查：BED BUGS JAPAN 用法、入住檢查與回台灣怎麼處理',
+           'BED BUGS JAPAN 把住客回報床蝨的日本住宿標在地圖上，有繁中版，飯店名稱打中日英文都能搜，'
+           '但回報沒有人實地查證。這一頁寫怎麼查、怎麼判讀，以及東京都、厚生勞動省、'
+           '台灣環境部對床蝨的說法：怎麼認、入住怎麼看、回國後衣服怎麼處理。',
+           'japan-hotel-bedbugs/',
+           '<script type="application/ld+json">' + _bb_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('日本飯店床蝨怎麼查', None)])
+      + '<h1>日本飯店床蝨怎麼查，查到了又代表什麼</h1>'
+      + f'<p class="lede">{html.escape(BB["why"])}</p>'
+      + f'<div class="today"><div class="tday">查證於 {BB["checked"]}</div>'
+        f'<div class="tans">{html.escape(_bbh["a"])}</div>'
+        f'<div class="tsub">{html.escape(_bbh["q"])}　{html.escape(_bbh["sub"])}</div></div>'
+
+      + f'<h2 id="{_hid(BB["site"]["title"])}">{html.escape(BB["site"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(BB["site"]["intro"])}</p>'
+      + f'<div class="tldr"><ul>{_bb_facts}</ul></div>'
+
+      + f'<h2 id="{_hid(BB["how"]["title"])}">{html.escape(BB["how"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(BB["how"]["intro"])}</p>'
+      + f'<div class="grid">{_bb_steps}</div>'
+      + f'<p class="lede">{html.escape(BB["how"]["list"])}</p>'
+      + '<a class="cta" href="https://bedbugsjapan.com/zh-tw/bed-bug-map/" target="_blank" rel="nofollow noopener">'
+        '<span class="ci">🛏️</span><span class="ct"><b>打開 BED BUGS JAPAN 床蝨回報地圖</b>'
+        '<s>繁中版，飯店名稱可以打日文、英文、中文</s></span><span class="ca">→</span></a>'
+
+      + f'<h2 id="{_hid(BB["read"]["title"])}">{html.escape(BB["read"]["title"])}</h2>'
+      + _bb_points
+
+      + f'<h2 id="{_hid(_BBO["title"])}">{html.escape(_BBO["title"])}</h2>'
+      + f'<p class="lede">{html.escape(_BBO["stats"])}</p>'
+      + f'<p class="disc">{html.escape(_BBO["stats_note"])}</p>'
+      + f'<p class="lede">{html.escape(_BBO["rule"])}</p>'
+      + f'<p class="lede">{html.escape(_BBO["disease"])}</p>'
+
+      + f'<h2 id="{_hid(BB["look"]["title"])}">{html.escape(BB["look"]["title"])}</h2>'
+      + '<div class="tw"><table class="kv"><tbody>' + _bb_look + '</tbody></table></div>'
+      + f'<p class="disc">出處：{html.escape(BB["look"]["src"])}</p>'
+
+      + f'<h2 id="{_hid(BB["checkin"]["title"])}">{html.escape(BB["checkin"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(BB["checkin"]["intro"])}</p>'
+      + f'<div class="grid">{_bb_check}</div>'
+
+      + f'<h2 id="{_hid(BB["ja"]["title"])}">{html.escape(BB["ja"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(BB["ja"]["intro"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>想說的</th><th>日文</th></tr></thead><tbody>'
+      + _bb_ja + '</tbody></table></div>'
+      + f'<p class="disc">{html.escape(BB["ja"]["note"])}</p>'
+
+      + f'<h2 id="{_hid(_BBH["title"])}">{html.escape(_BBH["title"])}</h2>'
+      + f'<p class="lede">{html.escape(_BBH["moenv"])}</p>'
+      + f'<p class="lede">{html.escape(_BBH["heat"])}</p>'
+      + '<div class="tw"><table><thead><tr><th>誰說的</th><th>怎麼做</th></tr></thead><tbody>'
+      + _bb_heat + '</tbody></table></div>'
+      + f'<p class="lede">{html.escape(_BBH["bite"])}</p>'
+
+      + f'<h2 id="{_hid(_BBC["title"])}">{html.escape(_BBC["title"])}</h2>'
+      + f'<p class="lede">{html.escape(_BBC["route"])}</p>'
+      + f'<p class="lede">{html.escape(_BBC["other"])}</p>'
+      + f'<p class="lede">{html.escape(_BBC["valpas"])}'
+        '<a href="https://bedbugsjapan.com/zh-tw/bed-bug-protection-hotels-japan-valpas/" '
+        'rel="nofollow noopener" target="_blank">名單在這裡</a>。</p>'
+      + f'<p class="lede">查完回報、決定要住哪一間，同一間房在各訂房平台的價差可以看'
+        f'<a href="{U("/hotel-price-check/")}">訂房比價</a>那一頁。</p>'
+
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _bb_unv + '</ul></div>'
+      + '<h2>出處</h2><div class="tldr"><ul>' + _bb_src + '</ul></div>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/hotel-price-check/")}"><b>🏨 訂房比價</b>'
+        f'<s>同一間房跨平台的實測價差</s></a>'
+      + f'<a class="ct" href="{U("/japan-hotel-check/")}"><b>🔎 日本凶宅網怎麼查</b>'
+        f'<s>大島てる 只吃地址，不吃飯店名稱</s></a>'
+      + f'<a class="ct" href="{U("/japan-travel-insurance/")}"><b>🛡️ 旅平險怎麼賠</b>'
+        f'<s>什麼情況才會賠的逐條對照</s></a></div>'
+      + faq_visible(BB['faq'])
+      + f'<p class="disc">本頁查證於 {BB["checked"]}。地圖網站的介面與回報隨時變動，'
+        f'官方資料也可能更新，使用前請以各自的原始頁面為準。本頁不評價任何特定住宿設施，'
+        f'健康問題請洽醫師或藥師。</p>'
+      + foot())
+    pages.append(('/japan-hotel-bedbugs/', 0.7))
+
 # ---------- 山梨飯店事件：報導整理 ----------
 # 偵查中的事件，所以這一頁的規矩比別頁嚴：每一列都標出是哪一家報導、哪一天，
 # 報導之間矛盾的地方原樣並列不做調和，沒有人被追訴的罪名就不用那個詞。
@@ -45706,6 +45822,7 @@ SEARCH_SYN = [
     ['駕照譯本', '駕照日文譯本', '日文譯本'],
     ['租車', 'rent a car', 'rentacar', 'レンタカー'],
     ['凶宅', '事故物件', '大島てる'],
+    ['床蝨', '臭蟲', '木蝨', '床虱', '床蚤', '南京蟲', '南京虫', 'トコジラミ', 'ナンキンムシ', 'bedbug', 'bed bug', 'bedbugs', 'bed bugs', 'bedbugsjapan', '蟎蟲', '塵蟎', 'ダニ'],
     ['雪票', 'lift ticket', 'リフト券', '纜車票', '纜車券', '吊椅券', 'lift pass', '滑雪票'],
     ['滑雪', 'ski', 'スキー'],
     ['雪板', '單板', 'snowboard', 'スノーボード'],
