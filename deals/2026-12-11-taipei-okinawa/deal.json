@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-11-taipei-okinawa",
- "generated": "2026-12-11 13:39",
+ "generated": "2026-12-11 15:48",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 11640,
+ "med": 11639,
  "n_rt": 12,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2524,
+   "price": 2924,
    "dep": "2027-01-05",
    "ret": "2027-01-08",
    "dept": "18:20",
@@ -55,7 +55,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2524,
+   "price": 2924,
    "dep": "2027-01-12",
    "ret": "2027-01-14",
    "dept": "18:20",
@@ -74,7 +74,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 2978,
+   "price": 3378,
    "dep": "2027-01-05",
    "ret": "2027-01-09",
    "dept": "18:20",
