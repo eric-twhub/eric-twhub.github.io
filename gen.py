@@ -2677,6 +2677,7 @@ def topnav(cur=''):
     shop = (link('/japan-worth-buying/', '💰 買什麼划算')
             + link('/japan-store-points/', '🎴 不退稅改拿點數')
             + link('/japan-secondhand-shop/', '♻️ 日本二手店怎麼買')
+            + (link('/tokyo/market/', '🧺 東京、京都、大阪的市集') if os.path.exists('markets.json') else '')
             + link('/japan-medicine-limit/', '💊 藥妝能帶多少')
             + link('/tokyo/street-fashion/', '👕 東京潮牌選物店')
             + link('/japan-coupon/', '🏷️ 購物折扣總覽')
@@ -4285,7 +4286,7 @@ _STK_PREFIX = sorted({
     '/tokyo/subway-ticket/': 'st/subway',
     '/apple-japan-price/': 'st/phoneprice', '/iphone-cost/': 'st/phoneprice', '/iphone-duo/': 'st/phoneprice',
     '/japan-camera-price/': 'st/camera', '/japan-dyson-price/': 'st/dryer', '/japan-panasonic-dryer/': 'st/dryer',
-    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car', '/taiwan-airport-transfer/': 'st/car', '/japan-winter-fireworks/': 'st/lights',
+    '/japan-rentacar-noc/': 'st/car', '/japan-driving-': 'st/car', '/taiwan-airport-parking/': 'st/car', '/taiwan-airport-transfer/': 'st/car', '/japan-winter-fireworks/': 'st/lights', '/tokyo/market/': 'st/shop', '/kyoto/market/': 'st/shop', '/osaka/market/': 'st/shop',
     '/japan-travel-rules/': 'st/luggage', '/japan-travel-insurance/': 'st/luggage', '/japan-jttp/': 'st/luggage',
     '/japan-flight-baggage/': 'st/luggage', '/japan-flight-seat/': 'st/seat', '/japan-flight-fuji/': 'st/plane-fuji',
     '/japan-airport-last-train/': 'st/nighttrain', '/taiwan-holiday-': 'st/calendar', '/japan-holiday-calendar/': 'st/calendar',
@@ -8073,6 +8074,152 @@ if os.path.exists('winter-fireworks.json'):
         '雪國的活動常因天候變更，出發前請再確認官方頁面。</p>'
       + foot())
     pages.append(('/japan-winter-fireworks/', 0.6))
+
+# ---------- 東京、京都、大阪的市集 ----------
+# 2026-12-11 使用者轉來 Threads 上「12 月東京市集地圖」的貼文，選「參考做站上的市集頁」「東京、京都、大阪一起做」。
+# 台灣 Google 自動完成有「東京市集 12月」「京都 市集 2026 11月」這類按月份找的詞。
+# 別人的整理不能照抄：每一場都從主辦單位或會場官網重查，src 放官方頁。
+# 資料在 markets.json：days 是逐日清單，過了的日子自動不顯示、全過完整場消失。
+# 頁面上的日期按鈕只用嵌在頁面的資料篩選，沒有外部請求、不追蹤。
+if os.path.exists('markets.json'):
+    MK = json.load(open('markets.json', encoding='utf-8'))
+    _mk_wd = '一二三四五六日'
+    _mk_D = datetime.date.fromisoformat
+    _mk_d = lambda s: f'{int(s[5:7])}/{int(s[8:10])}（{_mk_wd[_mk_D(s).weekday()]}）'
+    _mk_today = NOW.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    _MK_G = [('yearend', '年底才有的市集'), ('temple', '寺廟神社的緣日市集'), ('antique', '古董市'),
+             ('flea', '跳蚤市場'), ('craft', '手作市集'), ('farmers', '農夫市集')]
+    _MK_CITY = {'tokyo': ('東京', '/tokyo/market/'), 'kyoto': ('京都', '/kyoto/market/'), 'osaka': ('大阪', '/osaka/market/')}
+
+    def _mk_up(x):
+        return [d for d in x['days'] if d >= _mk_today]
+
+    def _mk_li(x):
+        up = _mk_up(x)
+        soon = (_mk_D(up[0]) - _mk_D(_mk_today)).days <= 7
+        badge = (f'<span class="xbadge{" on" if soon else ""}">'
+                 + ('今天' if up[0] == _mk_today else f'下一場 {_mk_d(up[0])}') + '</span>')
+        if len(up) <= 6:
+            when = '<b>日期：</b>' + '、'.join(_mk_d(d) for d in up)
+        else:
+            when = (f'<b>日期：</b>{html.escape(x["pattern"])}（接下來 {len(up)} 天：'
+                    + '、'.join(_mk_d(d) for d in up[:4]) + '…）')
+        bits = [when]
+        for k, lab in (('time', '時間'), ('fee', '入場'), ('rain', '下雨'), ('station', '交通')):
+            if x.get(k):
+                bits.append(f'<b>{lab}：</b>' + html.escape(x[k]))
+        note = f'<div class="xt">{html.escape(x["note"])}</div>' if x.get('note') else ''
+        ja = f'<span class="fdja">{html.escape(x["ja"])}</span>' if x.get('ja') and x['ja'] != x['zh'] else ''
+        src = f'<a href="{html.escape(x["src"])}" target="_blank" rel="nofollow noopener">官方頁面</a>'
+        if x.get('src2'):
+            src += f'　<a href="{html.escape(x["src2"])}" target="_blank" rel="nofollow noopener">日程表</a>'
+        return (f'<li data-d="{",".join(up)}"><div class="xh"><span class="xn">{html.escape(x["zh"])}</span>{badge}</div>'
+                f'<div class="xw">{html.escape(x["where"])}{ja}</div>'
+                f'<div class="xt">{"<br>".join(bits)}</div>{note}<p class="xo">{src}</p></li>')
+
+    _mk_css = ('<style>'
+      '.mkpk{border:2px dashed var(--edge);border-radius:14px;padding:12px 14px;margin:10px 0 14px;background:var(--paper)}'
+      '.mkpk>b{color:var(--ink);font-size:1.02rem}'
+      '.mkch{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}'
+      '.mkch button{font:inherit;font-size:.88rem;padding:5px 10px;border:1.5px solid var(--edge);border-radius:999px;'
+      'background:var(--card);color:var(--ink);cursor:pointer}'
+      '.mkch button.on{background:#c2410c;border-color:#c2410c;color:#fff;font-weight:700}'
+      '.mkch button small{font-size:.76rem;opacity:.8;margin-left:3px}'
+      '.mkmore{display:flex;align-items:center;gap:8px;font-size:.9rem;flex-wrap:wrap}'
+      '.mkmore input{font:inherit;font-size:16px;padding:5px 8px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card)}'
+      '#mkmsg{margin:8px 0 0;font-weight:700}'
+      '</style>')
+    _mk_js = ('<script>(function(){var pk=document.getElementById("mkpk");if(!pk)return;'
+      'var t=new Date(Date.now()+324e5).toISOString().slice(0,10);'
+      'var li=[].slice.call(document.querySelectorAll("#mklist li[data-d]")),cnt={};'
+      'li.forEach(function(e){e.getAttribute("data-d").split(",").forEach(function(d){if(d>=t)cnt[d]=(cnt[d]||0)+1})});'
+      'var ks=Object.keys(cnt).sort();if(!ks.length)return;'
+      'var ch=document.getElementById("mkch"),inp=document.getElementById("mkdt"),msg=document.getElementById("mkmsg"),bs=[],W="日一二三四五六";'
+      'function lab(k){var d=new Date(k+"T00:00:00Z");return (d.getUTCMonth()+1)+"/"+d.getUTCDate()+"（"+W[d.getUTCDay()]+"）"}'
+      'function show(k){li.forEach(function(e){e.hidden=!!k&&e.getAttribute("data-d").split(",").indexOf(k)<0});'
+      '[].forEach.call(document.querySelectorAll("#mklist .mkg"),function(g){var any=[].some.call(g.querySelectorAll("li"),function(e){return !e.hidden});g.hidden=!any});'
+      'bs.forEach(function(b){b.className=b.getAttribute("data-k")===(k||"")?"on":""});'
+      'msg.textContent=k?(cnt[k]?lab(k)+"有 "+cnt[k]+" 場：":lab(k)+"這一頁沒查到這天有開的市集。"):"";inp.value=k||"";}'
+      'function btn(k,txt){var b=document.createElement("button");b.type="button";b.setAttribute("data-k",k);b.innerHTML=txt;'
+      'b.onclick=function(){show(k)};ch.appendChild(b);bs.push(b);}'
+      'btn("","全部");ks.slice(0,12).forEach(function(k){btn(k,(k===t?"今天":lab(k).replace("（"," ").replace("）",""))+"<small>"+cnt[k]+" 場</small>")});'
+      'inp.min=t;inp.max=ks[ks.length-1];inp.onchange=function(){show(inp.value)};pk.hidden=false;show("");})();</script>')
+
+    def _mk_page(city):
+        C = MK['cities'][city]
+        cname, path = _MK_CITY[city]
+        live = [x for x in C['items'] if _mk_up(x)]
+        if not live:
+            return
+        live.sort(key=lambda x: _mk_up(x)[0])
+        last = max(_mk_up(x)[-1] for x in live)
+        mon = sorted({d[:7] for x in live for d in _mk_up(x)})
+        mon_txt = '、'.join(f'{int(m[5:])} 月' for m in mon)
+        yr = sorted({m[:4] for m in mon})
+        yr_txt = '～'.join(yr) if len(yr) > 1 else yr[0]
+        secs = ''
+        for g, gname in _MK_G:
+            L = [x for x in live if x['g'] == g]
+            if L:
+                secs += (f'<div class="mkg"><h2 id="{g}">{gname}</h2><ul class="xl">'
+                         + ''.join(_mk_li(x) for x in L) + '</ul></div>')
+        t0 = _mk_D(_mk_today)
+        soon = sorted({d for x in live for d in _mk_up(x) if (_mk_D(d) - t0).days <= 13})
+        wk = [d for d in soon if _mk_D(d).weekday() >= 5][:4]
+        wk_txt = '；'.join(f'{_mk_d(d)}：' + '、'.join(x['zh'] for x in live if d in x['days']) for d in wk)
+        n_free = sum(1 for x in live if x.get('fee', '').startswith('免費'))
+        others = ''.join(
+            f'<a class="ct" href="{U(p)}"><b>🧺 {n}的市集</b><s>{n} {mon_txt}</s></a>'
+            for c, (n, p) in _MK_CITY.items() if c != city and any(_mk_up(x) for x in MK['cities'][c]['items']))
+        faq = [
+            (f'{cname}{mon[0][5:].lstrip("0")} 月有哪些市集？',
+             f'這一頁收了 {len(live)} 場{cname}的市集，{mon_txt}都有。'
+             + '、'.join(f'{x["zh"]}（{_mk_d(_mk_up(x)[0])}起）' for x in live[:6])
+             + (' 等' if len(live) > 6 else '') + '。日期都查過主辦單位的官網，過了的日子會自動拿掉。'),
+        ]
+        if wk_txt:
+            faq.append((f'這個週末{cname}有什麼市集？', wk_txt + '。上面的日期按鈕可以只看某一天。'))
+        if n_free:
+            faq.append(('逛市集要門票嗎？',
+                        f'這一頁的 {len(live)} 場裡，官網寫免費入場的有 {n_free} 場；其他的官網沒寫，或要付入場費（各場的「入場」欄有寫）。'))
+        fq = ''.join('<details class="faq"><summary>' + html.escape(q) + '</summary><div>' + html.escape(a)
+                     + '</div></details>' for q, a in faq)
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+            ensure_ascii=False)
+        title = f'{cname}市集 {yr_txt} {mon_txt}：古董市、跳蚤市場、手作市集日期'
+        intro = MK['cities'][city].get('intro', '')
+        write(path.strip('/') + '/index.html',
+          head(title,
+               f'{cname}{mon_txt}的市集日期整理：' + '、'.join(x['zh'] for x in live[:5])
+               + f'等 {len(live)} 場。每場查過主辦官網，附時間、入場費、下雨會不會辦，可以選日期只看那天。',
+               path.lstrip('/'),
+               '<script type="application/ld+json">' + ld + '</script>' + _mk_css)
+          + topnav() + crumbs([('首頁', '/'), (f'{cname}的市集', None)])
+          + f'<h1>{cname}市集：{mon_txt}哪天有市集</h1>'
+          + (f'<p class="lede">{html.escape(intro)}</p>' if intro else '')
+          + f'<div class="today"><div class="tday">查證於 {C["checked"]}</div>'
+            f'<div class="tans">{len(live)} 場市集，日期排到 {_mk_d(last)}</div>'
+          + (f'<div class="tsub">最近的週末：' + '、'.join(f'{_mk_d(d)} {sum(1 for x in live if d in x["days"])} 場' for d in wk)
+             + '，下面按日期可以只看那天</div>' if wk else '') + '</div>'
+          + '<div class="mkpk" id="mkpk" hidden><b>你哪天去？</b><div class="mkch" id="mkch"></div>'
+            '<label class="mkmore">其他日期<input type="date" id="mkdt"></label><p id="mkmsg"></p></div>'
+          + '<div id="mklist">' + secs + '</div>'
+          + (('<h2>這一頁查不到的</h2><p class="lede">下面這些常有人介紹，但找不到主辦方公布的日期，所以沒排進上面的日期。</p><div class="tldr"><ul>'
+              + ''.join(f'<li>{html.escape(u)}</li>' for u in C['unverified']) + '</ul></div>') if C.get('unverified') else '')
+          + '<h2>順便看看</h2><div class="cities">' + others
+          + (f'<a class="ct" href="{U(f"/{city}/christmas/")}"><b>🎄 {cname}的聖誕節</b><s>聖誕市集和燈飾</s></a>'
+             if os.path.exists(f'{city}/christmas/index.html') else '')
+          + f'<a class="ct" href="{U("/japan-secondhand-shop/")}"><b>♻️ 日本二手店怎麼買</b><s>不是市集日也能挖寶</s></a></div>'
+          + '<h2>常見問題</h2>' + fq
+          + f'<p class="disc">日期、時間與入場費以各主辦單位公告為準，本頁查證於 {C["checked"]}。'
+            '戶外的市集可能因天候取消，出發前請再看一次官方頁面。</p>'
+          + _mk_js + foot())
+        pages.append((path, 0.6))
+
+    for _c in ('tokyo', 'kyoto', 'osaka'):
+        if _c in MK['cities']:
+            _mk_page(_c)
 
 # ---------- 雪具託運 ----------
 # 「雪具託運」是明確的搜尋意圖，而且季節性強（雪季 12 月起，現在正在訂機票）。
@@ -45177,6 +45324,8 @@ write('search-text.json', _sx)
 # （Suica、折價券、USJ）。同一組裡任一個詞出現在搜尋字裡，就把它換成組內其他詞一起找。
 # 只收確定指同一件事的；一個詞太泛（pass、卡）會把無關的頁拉進來，不收。
 SEARCH_SYN = [
+    # 市集
+    ['市集', '跳蚤市場', '跳蚤市集', '二手市集', '古董市', '古董市集', '骨董市', '蚤の市', 'フリーマーケット', 'フリマ', '手作市集', '手づくり市', '手創り市', '農夫市集', 'ファーマーズマーケット', 'マルシェ', 'flea market', '弘法市', '天神市', 'ボロ市', '緣日'],
     # 冬天的花火
     ['花火', '煙火', '烟火', '煙花', '烟花', '花火大會', '花火大会', '冬花火', '雪上花火', '雪花火', '跨年煙火', '跨年花火', 'hanabi', 'fireworks', 'firework', '打ち上げ花火'],
     # 去桃園機場
