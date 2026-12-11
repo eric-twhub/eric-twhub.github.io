@@ -8093,7 +8093,7 @@ if os.path.exists('markets.json'):
           + '<div class="mkpk" id="mkpk" hidden><b>你哪天去？</b><div class="mkch" id="mkch"></div>'
             '<label class="mkmore">其他日期<input type="date" id="mkdt"></label><p id="mkmsg"></p></div>'
           + '<div id="mklist">' + secs + '</div>'
-          + (('<h2>這一頁查不到的</h2><p class="lede">「沒查到」和「沒有」是兩件事。</p><div class="tldr"><ul>'
+          + (('<h2>這一頁查不到的</h2><p class="lede">下面這些常有人介紹，但找不到主辦方公布的日期，所以沒排進上面的日期。</p><div class="tldr"><ul>'
               + ''.join(f'<li>{html.escape(u)}</li>' for u in C['unverified']) + '</ul></div>') if C.get('unverified') else '')
           + '<h2>順便看看</h2><div class="cities">' + others
           + (f'<a class="ct" href="{U(f"/{city}/christmas/")}"><b>🎄 {cname}的聖誕節</b><s>聖誕市集和燈飾</s></a>'
