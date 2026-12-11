@@ -2271,7 +2271,7 @@
        "rank": 3,
        "strength": "軟",
        "what": "官方部落格聲稱資料不出境",
-       "detail": "官方部落格有一節在講 local routing，說資料留在日本的網路、不會送到海外。這是官方說法但寫在行銷文裡，不是商品頁或條款，所以只給軟等級。要注意的是，它講的是資料不出境，沒有講使用者會拿到日本 IP，這兩件事不等價。",
+       "detail": "官方部落格有一節在講 local routing，說資料留在日本的網路、不會送到海外。這是官方說法但寫在行銷文裡，不是商品頁或條款，所以只給軟等級。不過它講的是資料不出境，沒有講使用者會拿到日本 IP，這兩件事不等價。",
        "src": "https://www.sakuramobile.jp/blog/plan-guides/sakura-mobile-travel-esim-the-ultimate-guide-to-unlimited-data-in-japan/",
        "src_name": "Sakura Mobile 官方部落格"
       }

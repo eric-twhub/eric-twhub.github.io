@@ -6,7 +6,7 @@
 # 待查清單裡「還沒開始查」的四項 12/1 已從 lasttrain.json 刪掉（頁面上都查完了）；_ELT_PEND_SKIP 留著防呆。
 # 中文頁說京成高砂「還在千葉縣」，京成高砂其實在東京都葛飾區，英文頁不寫它在哪裡。
 if 'LT' in globals():
-    _ELT_OF = '3d18e0ce'
+    _ELT_OF = '06544608'
     _elt_src = {k: v for k, v in LT.items() if not k.startswith('_') and k not in ('checked', 'airports')}
     _elt_src['airports'] = [{k: v for k, v in a.items() if k != 'transfer'} for a in LT['airports']]
     for _a in _elt_src['airports']:

@@ -191,6 +191,12 @@ jobs:
             fi
           done
 
+      - name: 檢查新文字的 AI 腔（只提醒）
+        # 只看這次新增的句子，命中太多會在執行頁面跳一則提醒。不擋更新。
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 -I voice_check.py . --new
+
       - name: 提交變更
         run: |
           git config user.name  "github-actions[bot]"
