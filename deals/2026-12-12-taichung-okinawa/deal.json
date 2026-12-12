@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-12-taichung-okinawa",
- "generated": "2026-12-12 15:54",
+ "generated": "2026-12-12 17:06",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3883,
+  "price": 4339,
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "dept": "07:10",
@@ -26,7 +26,7 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$9,095（18 天有紀錄），這張低 57%"
+  "1 月出發的票，每天最便宜的平均要 NT$9,089（18 天有紀錄），這張低 52%"
  ],
  "med": 8827,
  "n_rt": 112,
@@ -56,7 +56,26 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 5967,
+   "price": 5403,
+   "dep": "2026-12-21",
+   "ret": "2026-12-24",
+   "dept": "07:10",
+   "rett": "21:05",
+   "rt": true,
+   "tr": 0,
+   "dur": 180,
+   "dur_to": 90,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "RMQ",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 5403,
    "dep": "2027-01-11",
    "ret": "2027-01-14",
    "dept": "07:10",
@@ -68,24 +87,6 @@
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-11&inbound=OKA-RMQ&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
-  },
-  {
-   "o": "RMQ",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 7248,
-   "dep": "2026-12-21",
-   "ret": "2026-12-24",
-   "dept": "07:10",
-   "rett": "21:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 180,
-   "dur_to": 90,
-   "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/RMQ2112OKA24121?t=IT17978370001797846000000090RMQOKA17981463001798148100000090OKARMQ_1d7ec0f49a74b3b8b22062ba70b3f884_18155&search_date=09122026&expected_price_uuid=01a2581d-11c4-8030-68b5-1e95d21150ac&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7248&marker=775639"
   }
  ]
 }

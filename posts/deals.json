@@ -1,27 +1,26 @@
 [
  {
   "slug": "2026-12-12-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發",
+  "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/02 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
   "price": 2527,
   "air": "台灣虎航",
-  "dep": "2027-01-05",
-  "ret": "2027-01-09",
+  "dep": "2027-01-02",
+  "ret": "2027-01-14",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$2,983–NT$6,409，這張是近期 14 筆紀錄中第 1 低"
+   "廉航低於 NT$6,000"
   ],
   "med": 12137,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-02&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 2983,
+   "lo": 2527,
    "hi": 6409,
    "days": 6
   },
@@ -31,12 +30,12 @@
  },
  {
   "slug": "2026-12-12-taichung-okinawa",
-  "title": "台中飛沖繩 NT$3,883 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台中飛沖繩 NT$4,339 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 3883,
+  "price": 4339,
   "air": "台灣虎航",
   "dep": "2027-01-04",
   "ret": "2027-01-07",
@@ -44,19 +43,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,095（18 天有紀錄），這張低 57%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,089（18 天有紀錄），這張低 52%"
   ],
   "med": 8827,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7248,
+   "lo": 5403,
    "hi": 11480,
    "days": 37
   },
   "mbase": {
-   "avg": 9095,
+   "avg": 9089,
    "days": 18,
    "month": 1
   },
