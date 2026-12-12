@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-12-taichung-okinawa",
- "generated": "2026-12-12 02:16",
+ "generated": "2026-12-12 15:54",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,9 +11,9 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3378,
-  "dep": "2026-12-28",
-  "ret": "2026-12-31",
+  "price": 3883,
+  "dep": "2027-01-04",
+  "ret": "2027-01-07",
   "dept": "07:10",
   "rett": "21:05",
   "rt": true,
@@ -21,15 +21,15 @@
   "dur": 180,
   "dur_to": 90,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-28&inbound=OKA-RMQ&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$8,252（19 天有紀錄），這張低 59%"
+  "1 月出發的票，每天最便宜的平均要 NT$9,095（18 天有紀錄），這張低 57%"
  ],
- "med": 9021,
- "n_rt": 109,
+ "med": 8827,
+ "n_rt": 112,
  "others": [
   {
    "o": "RMQ",
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4894,
+   "price": 4903,
    "dep": "2026-12-14",
    "ret": "2026-12-17",
    "dept": "07:10",
@@ -56,7 +56,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4894,
+   "price": 5967,
    "dep": "2027-01-11",
    "ret": "2027-01-14",
    "dept": "07:10",
@@ -75,7 +75,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 5394,
+   "price": 7248,
    "dep": "2026-12-21",
    "ret": "2026-12-24",
    "dept": "07:10",
@@ -84,9 +84,8 @@
    "tr": 0,
    "dur": 180,
    "dur_to": 90,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/RMQ2112OKA24121?t=IT17978370001797846000000090RMQOKA17981463001798148100000090OKARMQ_1d7ec0f49a74b3b8b22062ba70b3f884_18155&search_date=09122026&expected_price_uuid=01a2581d-11c4-8030-68b5-1e95d21150ac&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7248&marker=775639"
   }
  ]
 }
