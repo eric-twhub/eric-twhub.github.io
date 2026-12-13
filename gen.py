@@ -43418,11 +43418,21 @@ if os.path.exists('kumamoto-ouenwari.json'):
         _ko_tday, _ko_tans = f'{_ko_w["name"]}已結束', f'住宿期間到 {_alp_ymd(_ko_t)} 退房為止'
         _ko_tsub = '下一波如果公布，以熊本縣官方特設網站為準。'
     _ko_st = {'完売': '已售完', '販売中': '販售中', '販売開始前': '還沒開賣', '販売前': '還沒開賣'}
+    def _ko_opened(s):
+        # 開賣日當天要看到開賣時刻（日本時間，time 寫「上午 10 點」「中午 12 點」「下午 2 點」）才算開賣
+        _d = _alp_d(s['sale'])
+        if _alp_today != _d:
+            return _alp_today > _d
+        _m = re.search(r'(上午|中午|下午|晚上)?\s*(\d+)\s*點', s.get('time') or '')
+        if not _m:
+            return False
+        _h = int(_m.group(2)) + (12 if _m.group(1) in ('下午', '晚上') and int(_m.group(2)) < 12 else 0)
+        return NOW.astimezone(_alp_tw).hour >= _h
     def _ko_s2(s):
-        # 第 2 彈欄位：官方公布開賣時間的寫成 {sale, time}，過了開賣日只寫哪天開賣、狀態請看網站
+        # 第 2 彈欄位：官方公布開賣時間的寫成 {sale, time}，過了開賣時刻只寫哪天開賣、狀態請看網站
         if isinstance(s, dict):
             _d = _alp_d(s['sale'])
-            return f'{_alp_md(_d)} {s["time"]}開賣' if _alp_today < _d else f'{_alp_md(_d)} 起開賣'
+            return f'{_alp_md(_d)} {s["time"]}開賣' if not _ko_opened(s) else f'{_alp_md(_d)} 起開賣'
         return _ko_st.get(s, s)
     _ko_cap_tbl = ('<div class="tw"><table><thead><tr><th>訂的是什麼</th><th>每人每趟最多折</th></tr></thead><tbody>'
                    + ''.join(f'<tr><td>{html.escape(a)}</td><td>{_ko_y(b)}</td></tr>' for a, b in KO['caps'])
@@ -43434,7 +43444,8 @@ if os.path.exists('kumamoto-ouenwari.json'):
                    + '</tbody></table></div>')
     _ko_H = KO['hotels']
     _ko_w1out = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s1 == '完売']
-    _ko_w2open = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s2 == '販売中' or (isinstance(s2, dict) and _alp_d(s2['sale']) <= _alp_today)]
+    _ko_w2open = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s2 == '販売中' or (isinstance(s2, dict) and _ko_opened(s2))]
+    _ko_w2out = [n.split('（')[0] for n, u, s1, s2 in KO['ota'] if s2 == '完売']
     _ko_faq = [
         ('台灣人可以用熊本補助（熊本ふっこう応援割）嗎？',
          '可以。官方寫的對象是「全國 47 都道府縣的居民，以及從海外來日本旅行的旅客」。要從參加活動的住宿、旅行社或訂房網站，訂寫明應援割的方案，入住時在利用證明書上簽名。'),
@@ -43478,7 +43489,9 @@ if os.path.exists('kumamoto-ouenwari.json'):
       + '<h2>在哪裡訂</h2>'
       + '<p>官方列了三種：直接向參加的住宿訂（電話或官網）、向參加的旅行社訂、從參加的訂房網站（OTA）訂。都要選方案名稱寫明「熊本ふっこう応援割」的方案。</p>'
       + f'<h3>訂房網站</h3><p>官方名單上的 {len(KO["ota"])} 家都是日本的網站或日本法人。'
-        + (f'{_ko_w["name"]}已經開賣的只有 {"、".join(_ko_w2open)}，其他家官方名單還寫「販売前」。' if _ko_w2open else f'{_ko_w["name"]}官方名單上每一家都還寫「販売前」。')
+        + (_ko_w['name'] + '，'.join(([f'已經開賣的有 {"、".join(_ko_w2open)}'] if _ko_w2open else [])
+                                      + ([f'{"、".join(_ko_w2out)} 已經賣完'] if _ko_w2out else []))
+           + '，其他家的開賣時間看下表。' if _ko_w2open or _ko_w2out else f'{_ko_w["name"]}官方名單上每一家都還寫「販売前」。')
         + '第 1 彈的狀態可以看出哪幾家賣得快。</p>'
       + _ko_ota_tbl
       + f'<p>（{_alp_lk(KO["src"]["ota"], "官方 OTA 名單")}，最新狀態請看各網站）</p>'

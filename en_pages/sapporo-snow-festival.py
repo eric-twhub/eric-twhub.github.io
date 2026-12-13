@@ -4,13 +4,13 @@
 # _ESF_OF 是翻譯當時 snowfes.json（不含 _ 開頭的說明欄、checked 與 fares）的雜湊。
 # 不放：春節連假重疊與各國假日表、台北出發的機票快照與 Trip.com 連結、住宿 CTA（中文頁的這幾個角度是寫給台灣讀者的）。
 if 'SNF' in globals():
-    _ESF_OF = '8bb0b58f'
+    _ESF_OF = '2aa85b27'   # 12/13：中文 12/7 加了大通站住宿 24 家（hotels），英文照原設計不放住宿
     _esf_src = {k: v for k, v in SNF.items() if not k.startswith('_') and k not in ('checked', 'fares')}
     _esf_h = hashlib.sha1(json.dumps(_esf_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _esf_h != _ESF_OF:
         _en_todo.append(f'札幌雪祭：snowfes.json 改過（新雜湊 {_esf_h}），對照 _ESF_T 更新英文後改 _ESF_OF')
 
-    _ESF_SKIP = {'雪祭期間札幌的住宿價格：本站沒有查。'}   # 住宿那一題英文頁不放
+    _ESF_SKIP = {'雪祭期間札幌的住宿價格：本站沒有查。', '雪祭期間札幌的住宿價格與空房：這頁沒有查，上面的住宿只列距離與評分。'}   # 住宿那一題英文頁不放
     _ESF_T = {
      '2026 年 12 月中旬': 'mid-December 2026',
      # venues

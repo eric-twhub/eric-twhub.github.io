@@ -5,7 +5,7 @@
 # 票價表、挑法、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。
 # KKday 123906（新豐洲）、533823（芝公園）是中文頁本來就放的官方網路票，英文頁改連 kkday.com/en。
 if 'TXM' in globals():
-    _ETX_OF = 'ed6a43bd'
+    _ETX_OF = 'd0ba698b'   # 12/13：中文只多了新豐洲 12/7～12/11 免費入場（promo，12/11 已過），英文不補
     _etx_src = {k: v for k, v in TXM.items() if not k.startswith('_') and k != 'checked'}
     _etx_h = hashlib.sha1(json.dumps(_etx_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _etx_h != _ETX_OF:

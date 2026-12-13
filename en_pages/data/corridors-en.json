@@ -1,6 +1,6 @@
 {
   "_說明": "corridors.json 的英文對照（/en/tokyo/tokyo-to-kawaguchiko/、/en/tokyo/tokyo-to-nikko/、/en/osaka/osaka-to-kyoto/、/en/osaka/kyoto-osaka-to-nara/、/en/tokyo/tokyo-to-karuizawa/、/en/tokyo/tokyo-to-kamakura/、/en/sapporo/sapporo-to-asahikawa/、/en/fukuoka/fukuoka-to-dazaifu/、/en/fukuoka/fukuoka-to-yufuin/、/en/nagoya/nagoya-to-takayama/、/en/sapporo/sapporo-to-otaru/、/en/hiroshima/hiroshima-to-miyajima/、/en/osaka/osaka-to-kobe/、/en/kyoto/kyoto-to-arashiyama/，en_pages/corridors.py 用）。corridors 底下依 corridor id 分：options 以 key、routes 以「from|opt|dest_station_en」（from／to 是站名覆寫，fn 是 fare_note、tn 是 transfer_note）、discounts 以中文 name、destinations 以中文 name（area 是括號裡的地區）；stations（首末班站名）、mk（時間補充）、fl_notes（首末班補充）、unverified、upcoming 以中文原文對應，conflicts 以中文 what 對應。只翻頁面上會出現的（同一頁重複的交通方式與優惠票只取第一條 corridor 的）。_of 是翻譯當時 corridors.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。",
-  "_of": "d8859adf",
+  "_of": "809e4ea5",
   "stations": {
     "新宿": "Shinjuku",
     "河口湖": "Kawaguchiko",

@@ -1,6 +1,6 @@
 {
   "_說明": "熊本ふっこう応援割（熊本縣住宿補助）。只收熊本縣與官方特設網站寫明的事。OTA 名單的販售狀態會變，checked 超過 7 天建置時會提醒回查；第 2 彈 stay_to 過後頁面頂部自動改成已結束。",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "src": {
     "site": "https://kumamoto-ouenwari.com/",
     "ota": "https://kumamoto-ouenwari.com/ota-list.html",
@@ -19,17 +19,17 @@
     {"name": "第 1 彈", "sale": "2026-09-15", "stay_from": "2026-10-01", "stay_to": "2026-12-26"},
     {"name": "第 2 彈", "sale": "2026-12-01", "stay_from": "2027-01-04", "stay_to": "2027-02-22"}
   ],
-  "hotels": {"count": 988, "w1_on": 733, "w1_soldout": 255, "w2_on": 435, "w2_soldout": 88, "w2_dated": 113, "w2_none": 352},
-  "_ota說明": "每筆是 [名稱, 網址, 第 1 彈狀態, 第 2 彈狀態]；第 2 彈公布了開賣時間的寫成 {sale, time}。依官方 12/5 版名單（10 家，J-TRIP、e-myholiday、NAVITIME、令和トラベル已不在名單上）。",
+  "hotels": {"count": 993, "w1_on": 714, "w1_soldout": 275, "w2_on": 550, "w2_soldout": 98, "w2_dated": 93, "w2_none": 251},
+  "_ota說明": "每筆是 [名稱, 網址, 第 1 彈狀態, 第 2 彈狀態]；第 2 彈公布了開賣時間的寫成 {sale, time}。依官方 12/13 版名單（10 家，J-TRIP、e-myholiday、NAVITIME、令和トラベル已不在名單上）。",
   "ota": [
-    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売", "販売前"],
-    ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "販売中", {"sale": "2026-12-02", "time": "上午 10 點"}],
+    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売", {"sale": "2026-12-14", "time": "上午 10 點"}],
+    ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "完売", "完売"],
     ["一休", "https://www.ikyu.com/", "完売", {"sale": "2026-12-10", "time": "中午 12 點"}],
-    ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "販売中", "販売前"],
-    ["Trip.com 日本版（jp.trip.com）", "https://jp.trip.com/?locale=ja_jp", "販売中", "販売前"],
-    ["ANA 旅行", "https://www.ana.co.jp/ja/jp/domestic/theme/kyushu-ouen/", "販売中", "販売前"],
-    ["NEEDS TOUR（ニーズツアー）", "https://www.needstour.com/kyushu/fukko-oenwari/", "販売中", "販売前"],
-    ["Yukoyuko（ゆこゆこ）", "https://corporate.japanet.co.jp/yukoyuko/", "販売中", "販売前"],
+    ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "完売", "完売"],
+    ["Trip.com 日本版（jp.trip.com）", "https://jp.trip.com/?locale=ja_jp", "完売", "販売前"],
+    ["ANA 旅行", "https://www.ana.co.jp/ja/jp/domestic/theme/kyushu-ouen/", "完売", {"sale": "2026-12-08", "time": "下午 2 點"}],
+    ["NEEDS TOUR（ニーズツアー）", "https://www.needstour.com/kyushu/fukko-oenwari/", "販売中", "販売中"],
+    ["Yukoyuko（ゆこゆこ）", "https://corporate.japanet.co.jp/yukoyuko/", "完売", "販売前"],
     ["Jumbo Tours（ジャンボツアーズ）", "https://www.jumbotours.co.jp/company/", "完売", "販売前"],
     ["イーウェル（企業福利 WELBOX）", "https://www.ewel.co.jp/products/welbox", "販売中", "販売前"]
   ],

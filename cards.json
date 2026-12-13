@@ -1925,8 +1925,8 @@
      "quota": 1000,
      "quota_unit": "第二批",
      "note": "回饋是好禮即享券，不是現金也不是刷卡金，簡訊發送、要台灣 09 開頭的手機。國外一般消費累積滿 1 萬送 300 元、3 萬送 1,500 元、5 萬送 3,000 元，擇優一份。官方寫「本活動不受理人工登錄、要求逾期補登」",
-     "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
-     "path": "活動頁下方「活動登錄」表格的按鈕，開放前沒有連結",
+     "url": "https://marketing.megabank.com.tw/campaign_login/lido2026q4plus02",
+     "path": "活動頁下方「活動登錄」表格，第二次登錄那一列的「立即登錄」",
      "dates": [
       {
        "label": "第一批",
@@ -1936,7 +1936,7 @@
       {
        "label": "第二批",
        "open": "2026-12-10",
-       "note": "11:00 起，限量 1,000 名"
+       "note": "11:00 起，限量 1,000 名，12/13 查還能登錄"
       }
      ]
     }

@@ -1,7 +1,20 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "cebe8e13",
+ "_of": "cec99326",
  "items": {
+  "LUMINE": {"_h": "a8b25d42",
+   "name": "LUMINE",
+   "days": {}
+  },
+  "PARCO": {"_h": "a8b25d42",
+   "name": "PARCO",
+   "days": {}
+  },
+  "AEON Mall": {"_h": "d51d956f",
+   "name": "AEON Mall",
+   "days": {},
+   "note": "Each mall announces its own hours; New Year hours aren't out yet"
+  },
   "新宿高島屋": {"_h": "4d9b3db6",
    "name": "Takashimaya Shinjuku",
    "days": {"2026-12-30": "10:30 to 19:30", "2026-12-31": "10:00 to 18:00 (B1 floor 9:30 to 18:00)", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "9:30 to 18:30", "2027-01-04": "10:30 to 19:30"},
@@ -17,10 +30,10 @@
    "days": {"2026-12-31": "10:00 to 18:00 (basement food floor 9:30 to 18:00)", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "9:00 to 19:00"},
    "summary": "Whole store closed on Jan 1 and 2; the tax-free counter on B1 is open until 18:00 on Dec 31 (last applications at 17:30)"
   },
-  "大阪高島屋": {"_h": "7bdb7b40",
+  "大阪高島屋": {"_h": "5dc958a0",
    "name": "Takashimaya Osaka",
    "days": {"2027-01-01": "Closed", "2027-01-02": "Closed"},
-   "summary": "Whole store closed on Jan 1 and 2; hours for Dec 31 and Jan 3 aren't on the official site yet (usually 10:00 to 20:00)"
+   "summary": "Whole store closed on Jan 1 and 2, including Namba Dining Maison; hours for Dec 31 and Jan 3 aren't on the official site yet (usually 10:00 to 20:00)"
   },
   "京都高島屋 S.C.": {"_h": "661d6974",
    "name": "Kyoto Takashimaya S.C.",
@@ -47,10 +60,10 @@
    "days": {"2027-01-01": "Closed", "2027-01-02": "Closed"},
    "summary": "The store's hours page says it is open every day except Jan 1 and 2; hours for Dec 31 and Jan 3 aren't announced yet"
   },
-  "大丸東京店": {"_h": "8f2d5112",
+  "大丸東京店": {"_h": "e4eaa422",
    "name": "Daimaru Tokyo",
-   "days": {"2027-01-01": "Closed", "2027-01-02": "Closed"},
-   "summary": "The store's hours page says it opens as usual every day except Jan 1 and 2; hours for Dec 31 and Jan 3 aren't announced yet"
+   "days": {"2026-12-31": "10:00 to 18:00", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "9:30 to 20:00"},
+   "summary": "Dec 31 10:00 to 18:00 (restaurants on 12F and 13F 11:00 to 18:00); closed Jan 1 and 2; reopens Jan 3, 9:30 to 20:00 (cafés from 10:00, 12F restaurants 11:00 to 22:00, 13F 11:00 to 23:00). The tax-free counter on 12F keeps the same hours as the store"
   },
   "大丸神戶店": {"_h": "ac8029c8",
    "name": "Daimaru Kobe",
@@ -225,11 +238,11 @@
    "days": {},
    "note": "Last year all lines ran the weekend/holiday timetable Dec 30 to Jan 4; this year's isn't announced yet"
   },
-  "京王電鐵": {"_h": "27457e1a",
+  "京王電鐵": {"_h": "780309e2",
    "name": "Keio Electric Railway",
    "short": "Keio",
-   "days": {},
-   "note": "New Year timetable not announced yet"
+   "days": {"2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable; all-night service Shinjuku to Takaosanguchi on the Keio Line (local trains about every 60 minutes)", "2027-01-01": "Weekend/holiday timetable", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable"},
+   "summary": "Keio and Inokashira lines run the weekend/holiday timetable Dec 30 to Jan 3. From the night of Dec 31 into Jan 1 the Keio Line runs all night between Shinjuku and Takaosanguchi, local trains about every 60 minutes; the Inokashira and Sagamihara lines don't. Four reserved-seat Keio Liner Geishun trains leave Shinjuku for Takaosanguchi at 1:00, 2:00, 2:50 and 4:05; a seat ticket is needed as far as Fuchu (¥400 on Keio Ticketless Service, ¥500 at station machines)"
   },
   "東急電鐵": {"_h": "27457e1a",
    "name": "Tokyu Railways",
@@ -244,11 +257,11 @@
    "days": {"2026-12-31": "After the last trains and into Jan 1, extra trains on 6 lines in the Tokyo area (not all night)"},
    "summary": "Not all night: after the last trains, extra trains run on 6 lines in the Tokyo area. Each line's extra train times can be looked up in JR East's timetable search from Dec 7"
   },
-  "新幹線指定席預約狀況（JR 東日本、JR 東海）": {"_h": "52da093d",
+  "新幹線指定席預約狀況（JR 東日本、JR 東海）": {"_h": "bab9a101",
    "name": "Shinkansen reserved-seat bookings (JR East, JR Central)",
    "jp": "",
-   "days": {},
-   "note": "This year's booking figures aren't out yet. Last year JR East said outbound Tohoku and Hokuriku Shinkansen trains were almost fully booked Dec 27 to 30, and JR Central made every Nozomi car reserved-seat only for the whole period"
+   "days": {"2026-12-29": "Tokaido Shinkansen outbound peak", "2027-01-03": "Tokaido Shinkansen return peak"},
+   "summary": "JR Central announced on Dec 10 (bookings as of Dec 9): the Tokaido Shinkansen peaks outbound on Dec 29 and on the return on Jan 3. Nozomi and Hikari trains leaving Tokyo on the mornings of Dec 26, 29 and 30, and arriving in Tokyo on the afternoons of Jan 2 and 3, are the busiest; most other trains still have seats. From Dec 25 to Jan 5 every Nozomi car is reserved-seat only, with no unreserved cars. Last year JR East published its Tohoku and Hokuriku Shinkansen figures on Dec 16"
   },
   "成田機場年末年始旅客推估": {"_h": "17847a8f",
    "name": "Narita Airport New Year passenger forecast",
@@ -312,16 +325,16 @@
    "days": {"2026-12-29": "Closed", "2026-12-30": "Closed", "2026-12-31": "Closed", "2027-01-01": "Closed", "2027-01-02": "Open 9:30 to 17:00", "2027-01-03": "Open 9:30 to 17:00"},
    "summary": "Closed Dec 28 to Jan 1; open from Jan 2 (the collection exhibition runs Jan 2 to Mar 22)"
   },
-  "奈良國立博物館": {"_h": "d1e34172",
+  "奈良國立博物館": {"_h": "11771648",
    "name": "Nara National Museum",
-   "days": {},
-   "summary": "The official site lists the New Year holidays among its closing days, but the exact dates aren't confirmed; the Buddhist Sculpture Hall is closed for renovation until spring 2028"
+   "days": {"2026-12-29": "Closed", "2026-12-30": "Closed", "2026-12-31": "Closed", "2027-01-01": "Closed", "2027-01-02": "9:30 to 17:00", "2027-01-03": "9:30 to 17:00", "2027-01-04": "Closed"},
+   "summary": "The official site lists Dec 28 to Jan 1 as New Year closing days; open 9:30 to 17:00 on Jan 2 and 3; closed Jan 4 as a regular Monday closure. The Buddhist Sculpture Hall is closed for renovation until spring 2028, so only the Bronze Gallery and the New Wing are open"
   },
-  "東京迪士尼樂園、迪士尼海洋": {"_h": "cdd4b2be",
+  "東京迪士尼樂園、迪士尼海洋": {"_h": "4fff02c6",
    "name": "Tokyo Disneyland and Tokyo DisneySea",
    "short": "Tokyo Disney Resort",
-   "days": {"2026-12-31": "9:00 to 21:00", "2027-01-01": "9:00 to 21:00", "2027-01-02": "9:00 to 21:00"},
-   "summary": "The official calendar shows 9:00 to 21:00 at both parks Dec 31 to Jan 2; the official site says each month's hours come out around the 8th of the month before, and January hours may still change"
+   "days": {"2026-12-29": "9:00 to 21:00", "2026-12-30": "9:00 to 21:00", "2026-12-31": "9:00 to 21:00", "2027-01-01": "9:00 to 21:00", "2027-01-02": "9:00 to 21:00", "2027-01-03": "9:00 to 21:00", "2027-01-04": "9:00 to 21:00"},
+   "summary": "The official calendar shows 9:00 to 21:00 at both parks every day from Dec 29 to Jan 4"
   },
   "銀行（窗口）": {"_h": "3bfc4181",
    "name": "Banks (counters)",
@@ -364,9 +377,10 @@
    "days": {},
    "note": "The number of stores open on Jan 1 isn't announced yet; last year's notice came out on Dec 24, and about 660 stores opened on Jan 1 then"
   },
-  "Bic Camera": {"_h": "3457305d",
+  "Bic Camera": {"_h": "0f82acb5",
    "name": "Bic Camera",
-   "days": {}
+   "days": {"2026-12-31": "10:00 to 19:00", "2027-01-01": "10:00 to 19:00", "2027-01-02": "10:00 to 20:00", "2027-01-03": "10:00 to 20:00"},
+   "summary": "These are the Ikebukuro main store, Yurakucho, AKIBA, Shinjuku East Exit and Shibuya East Exit (usually 10:00 to 22:00). Namba stays open until 21:00 on Jan 2 and 3; Tenjin buildings 1 and 2 match the main Tokyo stores; Sapporo is open 10:00 to 18:00 on Dec 31, closed Jan 1 and 2, and open 9:30 to 19:30 on Jan 3. Stores inside department stores or station buildings (for example Nihombashi Mitsukoshi and Daimaru Shinsaibashi) are closed on New Year's Day; the official table lists every store"
   },
   "Yodobashi Camera": {"_h": "0c19a0e6",
    "name": "Yodobashi Camera",
@@ -388,10 +402,10 @@
    "days": {"2026-12-29": "10:00 to 20:00", "2026-12-30": "10:00 to 20:00", "2026-12-31": "10:00 to 18:00", "2027-01-01": "9:00 to 20:00 (grounds open at 7:00)", "2027-01-02": "9:00 to 20:00", "2027-01-03": "9:00 to 20:00", "2027-01-04": "10:00 to 20:00"},
    "summary": "Open on New Year's Day and opening early at 9:00 (grounds open at 7:00); closes at 18:00 on Dec 31"
   },
-  "臨空 Premium Outlets": {"_h": "a3f47a43",
+  "臨空 Premium Outlets": {"_h": "0d73daa1",
    "name": "Rinku Premium Outlets",
-   "days": {},
-   "note": "No New Year page; the official site only lists the usual 10:00 to 20:00 and one closed day on Feb 25, 2027"
+   "days": {"2026-12-30": "10:00 to 19:00", "2026-12-31": "10:00 to 18:00", "2027-01-01": "9:00 to 20:00 (doors open 8:00)", "2027-01-02": "9:00 to 20:00 (doors open 8:00)", "2027-01-03": "9:00 to 20:00 (doors open 8:00)", "2027-01-04": "10:00 to 20:00"},
+   "summary": "Dec 30 10:00 to 19:00, Dec 31 10:00 to 18:00; Jan 1 to 3 9:00 to 20:00 with doors opening at 8:00 (restaurants 10:00 to 21:00); back to the usual 10:00 to 20:00 on Jan 4. The one closed day of the year is Feb 25, 2027"
   },
   "teamLab Planets TOKYO": {"_h": "c8cae2ab",
    "name": "teamLab Planets TOKYO",
@@ -404,10 +418,10 @@
    "days": {"2026-12-29": "8:30 to 22:00", "2026-12-30": "8:30 to 22:00", "2026-12-31": "8:30 to 21:00", "2027-01-01": "8:30 to 21:00", "2027-01-02": "8:30 to 21:00", "2027-01-03": "8:30 to 21:00"},
    "summary": "Open until 22:00 Dec 26 to 30; closed Jan 13 and 19 in January (no closure over New Year); last entry one hour before closing"
   },
-  "三鷹之森吉卜力美術館": {"_h": "88317174",
+  "三鷹之森吉卜力美術館": {"_h": "be873480",
    "name": "Ghibli Museum, Mitaka",
-   "days": {},
-   "note": "Winter closing days aren't out yet (last year it closed Dec 27 to Jan 2)"
+   "days": {"2026-12-29": "Closed", "2026-12-30": "Closed", "2026-12-31": "Closed", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "10:00 to 18:00", "2027-01-04": "10:00 to 18:00"},
+   "summary": "Closed for winter Dec 27 to Jan 2, open as usual 10:00 to 18:00 from Jan 3. The closing days are on the Lawson Ticket calendar that the museum's official site links to"
   },
   "藤子·F·不二雄博物館": {"_h": "cd64ced0",
    "name": "Fujiko F Fujio Museum, Kawasaki",
@@ -421,9 +435,9 @@
   },
   "西武池袋本店": {"_h": "a8b25d42", "name": "Seibu Ikebukuro Main Store", "days": {}},
   "小田急百貨店 新宿店": {"_h": "a8b25d42", "name": "Odakyu Department Store Shinjuku", "days": {}},
-  "京王百貨店 新宿店": {"_h": "57ecef66",
+  "京王百貨店 新宿店": {"_h": "84ff8654",
    "name": "Keio Department Store Shinjuku",
-   "days": {},
+   "days": {"2026-12-29": "10:00 to 20:30 (floors 3 and up until 20:00)", "2026-12-30": "10:00 to 20:30 (floors 3 and up until 20:00)"},
    "note": "Hours are only posted up to Dec 30 (10:00 to 20:30, floors 3 and up until 20:00); Dec 31 and New Year hours aren't out yet"
   },
   "東武百貨店 池袋店": {"_h": "a8b25d42", "name": "Tobu Department Store Ikebukuro", "days": {}},
@@ -437,13 +451,10 @@
    "days": {"2026-12-31": "10:00 to 18:00 (main building food floor opens 9:30)", "2027-01-01": "Closed", "2027-01-02": "10:00 to 18:00"},
    "summary": "Closed only on New Year's Day, open from Jan 2 and back to usual hours on Jan 3; Fukuoka Mitsukoshi has the same hours"
   },
-  "札幌三越": {"_h": "a8b25d42", "name": "Sapporo Mitsukoshi", "days": {}},
-  "LUMINE": {"_h": "a8b25d42", "name": "LUMINE", "days": {}},
-  "PARCO": {"_h": "a8b25d42", "name": "PARCO", "days": {}},
-  "AEON Mall": {"_h": "d51d956f",
-   "name": "AEON Mall",
-   "days": {},
-   "note": "Each mall announces its own hours; New Year hours aren't announced yet"
+  "札幌三越": {"_h": "1b83d087",
+   "name": "Sapporo Mitsukoshi",
+   "days": {"2026-12-30": "Main building B1 and B2 10:00 to 19:30", "2026-12-31": "10:00 to 17:00 (main building B1 and B2 9:00 to 18:00)", "2027-01-01": "Closed", "2027-01-02": "10:00 to 18:00", "2027-01-03": "Usual hours"},
+   "summary": "Dec 31: main building floors 1 to 10 and the north building 10:00 to 17:00, basement floors B1 and B2 9:00 to 18:00; closed Jan 1; Jan 2 10:00 to 18:00; usual hours again from Jan 3 (normally 10:00 to 19:00, basement floors until 19:30)"
   },
   "UNIQLO": {"_h": "7cf19e71",
    "name": "UNIQLO",
@@ -451,11 +462,11 @@
    "note": "No chain-wide New Year notice; each store's hours are on its store page"
   },
   "無印良品": {"_h": "a8b25d42", "name": "MUJI", "days": {}},
-  "日本環球影城 USJ": {"_h": "82992e09",
+  "日本環球影城 USJ": {"_h": "fd5a5df2",
    "name": "Universal Studios Japan",
    "short": "USJ",
-   "days": {},
-   "note": "Hours for Dec 31 to Jan 3 aren't confirmed yet"
+   "days": {"2026-12-29": "8:00 to 21:30", "2026-12-30": "8:00 to 22:00", "2026-12-31": "9:00 to 17:00", "2027-01-01": "Official calendar shows 2:00 to 21:00", "2027-01-02": "9:00 to 20:00", "2027-01-03": "9:00 to 20:00", "2027-01-04": "9:00 to 20:00"},
+   "summary": "Dec 31 9:00 to 17:00, an early close; for Jan 1 the official calendar shows 2:00 to 21:00, and USJ's calendar doesn't say what the early-morning opening is for; Jan 2 to 4 9:00 to 20:00. The official site says hours can change without notice"
   },
   "福岡塔": {"_h": "add6312b",
    "name": "Fukuoka Tower",
