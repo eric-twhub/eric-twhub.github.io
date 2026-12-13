@@ -32442,6 +32442,27 @@ if os.path.exists('cashback.json') and os.path.exists('cashback-rules.json'):
     def _cb_md(d):
         return f'{d.month}/{d.day}（{_WD[d.weekday()]}）'
 
+    # 用街口支付付 Klook（cashback-rules.json 的 jko_klook）：不是回饋平台，是付款方式的回饋，
+    # 跟 ShopBack／LINE 旅遊分開列。日子過了自動不列，全部過了整段消失。
+    _cb_jk = CBR.get('jko_klook')
+    _cb_jk_items = [(e, _cb_ev_left(e)) for e in (_cb_jk or {}).get('items', [])]
+    _cb_jk_items = [(e, l) for e, l in _cb_jk_items if l]
+    def _cb_jk_li(e, left):
+        if e.get('range'):
+            when = f'到 {_cb_d(left[1])}'
+        else:
+            when = '、'.join(_cb_d(d) for d in left)
+        live = left[0] <= TODAY
+        return (f'<li><div class="xh"><span class="xn">{html.escape(e["what"])}</span>'
+                f'<span class="xbadge{" on" if live else ""}">{"今天有" if live else _cb_d(left[0]) + " 起"}</span></div>'
+                f'<div class="xw">{when}　·　{html.escape(e["note"])}</div></li>')
+    _cb_jko = ((f'<h3>用街口支付付 Klook</h3>'
+                '<p class="lede">這是付款方式的回饋，不是回饋平台。回饋是街口幣，存在街口支付 App 裡。</p>'
+                '<ul class="xl">' + ''.join(_cb_jk_li(e, l) for e, l in _cb_jk_items) + '</ul>'
+                f'<p class="disc">{html.escape(_cb_jk["foot"])}'
+                f'查證於 {int(_cb_jk["checked"][5:7])}/{int(_cb_jk["checked"][8:])}（{_cb_lk(_cb_jk["src"], "街口 Klook 活動頁")}）。</p>')
+               if _cb_jk_items else '')
+
     _cb_plat = ''.join(
         f'<div><h3>{html.escape(p["name"])}</h3><p class="disc" style="margin:0 0 8px">{html.escape(p["what"])}。</p>'
         '<ul class="lede" style="margin:0;padding-left:1.2em">'
@@ -32560,6 +32581,7 @@ var tp=document.getElementById("cbtop");if(tp)tp.innerHTML=top?"現在最高："
                     f'<span class="xbadge">到 {int(c["end"][5:7])}/{int(c["end"][8:])}</span></div>'
                     f'<div class="xw">{html.escape(c["cap"])}　·　{_cb_lk(c["src"], "折扣碼專區")}</div></li>' for c in _cb_codes)
           + '</ul><p class="disc">用這些碼仍然有 LINE POINTS；用其他來源的碼就沒有。</p>') if _cb_codes else '')
+      + _cb_jko
       + '<h2>最近的加碼紀錄</h2>'
       + f'<p class="lede">本站從 {_cb_t(_cb_first)} 開始記錄，只列 5% 以上、而且比平時高很多的加碼。紀錄越久，越看得出哪幾天常加碼。</p>'
       + '<ul class="xl">' + (_cb_hist_html or '<li><div class="xt">還沒有紀錄。</div></li>') + '</ul>'
