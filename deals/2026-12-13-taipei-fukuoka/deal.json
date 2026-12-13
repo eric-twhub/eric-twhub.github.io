@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-13-taipei-fukuoka",
- "generated": "2026-12-13 14:10",
+ "generated": "2026-12-13 15:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -25,10 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "這條航線平常最低落在 NT$7,586–NT$12,061，這張是近期 12 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$7,586–NT$12,061，這張是近期 14 筆紀錄中第 1 低"
  ],
  "med": 16586,
- "n_rt": 12,
+ "n_rt": 14,
  "others": [
   {
    "o": "TPE",
@@ -69,20 +69,20 @@
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "AK",
-   "airname": "馬來西亞亞航",
+   "air": "TW",
+   "airname": "德威航空",
    "cls": "lcc",
-   "price": 11154,
-   "dep": "2026-12-30",
-   "ret": "2027-01-03",
-   "dept": "12:00",
+   "price": 10015,
+   "dep": "2026-12-17",
+   "ret": "2026-12-21",
+   "dept": "14:25",
    "rett": "10:55",
    "rt": true,
-   "tr": 0,
-   "dur": 305,
-   "dur_to": 140,
+   "tr": 1,
+   "dur": 1505,
+   "dur_to": 185,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE3012FUK03011?t=IT17986320001798644000000140TPEFUK17989737001798980000000165FUKTPE_7658a05dfe72c0523503526de027b52d_27786&search_date=09122026&expected_price_uuid=01a25b8d-7fa2-8040-63f4-df5c6e573efa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BekVH5HyBhGfd1Zw0iIvCQ&expected_price_source=share&expected_price_currency=twd&expected_price=11154&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1712FUK21121?t=IT17975175001797601500001340TPECJUFUK17978505001797856800000165FUKTPE_6d250e349d925ec367063c2c64314863_25137&search_date=13122026&expected_price_uuid=01a26e1e-db1c-8040-6ef0-d8be403d5cf9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=geKCYV4Kr1gwYqeC0flkMw&expected_price_source=share&expected_price_currency=twd&expected_price=10015&marker=775639"
   }
  ]
 }

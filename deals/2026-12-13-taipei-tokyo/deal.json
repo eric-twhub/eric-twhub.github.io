@@ -1,30 +1,30 @@
 {
  "schema": 1,
  "slug": "2026-12-13-taipei-tokyo",
- "generated": "2026-12-13 14:10",
+ "generated": "2026-12-13 15:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
  "fare": {
   "o": "TPE",
   "d": "TYO",
-  "air": "SL",
-  "airname": "泰國獅子航空",
+  "air": "TR",
+  "airname": "酷航",
   "cls": "lcc",
-  "price": 8522,
+  "price": 8739,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
-  "dept": "13:00",
+  "dept": "14:30",
   "rett": "22:25",
   "rt": true,
   "tr": 0,
-  "dur": 440,
-  "dur_to": 195,
+  "dur": 425,
+  "dur_to": 180,
   "gate": "Trip.com",
-  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984628001798478100000195TPENRT17988423001798853400000245NRTTPE_0313df37634c578f7c34b02d0730eae5_21179&search_date=10122026&expected_price_uuid=01a25e27-eb60-8030-ed91-8bedd4fac026&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P_WB0bH5-17JUDrc0aAOhg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8522&marker=775639"
+  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984682001798482600000180TPENRT17988423001798853400000245NRTTPE_edf95e71d136db914a0228892b693f50_21933&search_date=13122026&expected_price_uuid=01a26dfd-c519-8030-aa68-12780767fc51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AX4IOEe9vsN0MXpMZGgBXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8739&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$9,676（6 天有紀錄），這張低 12%"
+  "12 月出發的票，每天最便宜的平均要 NT$9,712（6 天有紀錄），這張低 10%"
  ],
  "med": 12933,
  "n_rt": 65,

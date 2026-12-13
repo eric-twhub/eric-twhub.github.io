@@ -1,26 +1,27 @@
 [
  {
   "slug": "2026-12-13-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,927 來回含稅｜台灣虎航 01/02 出發",
+  "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2927,
+  "price": 2527,
   "air": "台灣虎航",
-  "dep": "2027-01-02",
-  "ret": "2027-01-14",
+  "dep": "2027-01-05",
+  "ret": "2027-01-08",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000"
+   "廉航低於 NT$6,000",
+   "這條航線平常最低落在 NT$3,383–NT$6,409，這張是近期 13 筆紀錄中第 1 低"
   ],
   "med": 7410,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-02&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 2927,
+   "lo": 3383,
    "hi": 6409,
    "days": 6
   },
@@ -30,23 +31,23 @@
  },
  {
   "slug": "2026-12-13-taichung-okinawa",
-  "title": "台中飛沖繩 NT$4,339 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台中飛沖繩 NT$4,339 來回含稅｜台灣虎航 12/28 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
   "price": 4339,
   "air": "台灣虎航",
-  "dep": "2027-01-04",
-  "ret": "2027-01-07",
+  "dep": "2026-12-28",
+  "ret": "2026-12-31",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,031（19 天有紀錄），這張低 52%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,174（18 天有紀錄），這張低 47%"
   ],
   "med": 8824,
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-28&inbound=OKA-RMQ&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
@@ -55,9 +56,9 @@
    "days": 37
   },
   "mbase": {
-   "avg": 9031,
-   "days": 19,
-   "month": 1
+   "avg": 8174,
+   "days": 18,
+   "month": 12
   },
   "rank": 1,
   "n": 111
@@ -76,7 +77,7 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$7,586–NT$12,061，這張是近期 12 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$7,586–NT$12,061，這張是近期 14 筆紀錄中第 1 低"
   ],
   "med": 16586,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
@@ -85,39 +86,39 @@
   "usual": {
    "lo": 7586,
    "hi": 12061,
-   "days": 6
+   "days": 7
   },
   "mbase": null,
   "rank": 1,
-  "n": 12
+  "n": 14
  },
  {
   "slug": "2026-12-13-taipei-tokyo",
-  "title": "台北飛東京 NT$8,522 來回含稅｜泰國獅子航空 12/28 出發",
+  "title": "台北飛東京 NT$8,739 來回含稅｜酷航 12/28 出發",
   "o": "台北",
   "c": "東京",
   "_oiata": "TPE",
   "_diata": "TYO",
-  "price": 8522,
-  "air": "泰國獅子航空",
+  "price": 8739,
+  "air": "酷航",
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$9,676（6 天有紀錄），這張低 12%"
+   "12 月出發的票，每天最便宜的平均要 NT$9,712（6 天有紀錄），這張低 10%"
   ],
   "med": 12933,
-  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984628001798478100000195TPENRT17988423001798853400000245NRTTPE_0313df37634c578f7c34b02d0730eae5_21179&search_date=10122026&expected_price_uuid=01a25e27-eb60-8030-ed91-8bedd4fac026&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P_WB0bH5-17JUDrc0aAOhg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8522&marker=775639",
+  "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984682001798482600000180TPENRT17988423001798853400000245NRTTPE_edf95e71d136db914a0228892b693f50_21933&search_date=13122026&expected_price_uuid=01a26dfd-c519-8030-aa68-12780767fc51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AX4IOEe9vsN0MXpMZGgBXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8739&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 8522,
+   "lo": 8739,
    "hi": 11885,
    "days": 15
   },
   "mbase": {
-   "avg": 9676,
+   "avg": 9712,
    "days": 6,
    "month": 12
   },
