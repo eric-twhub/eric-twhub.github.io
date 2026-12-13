@@ -311,7 +311,7 @@
    "src_name": "LIVE JAPAN 官方發券頁（繁中）",
    "form": "live",
    "form_note": "免稅櫃檯出示手機上的券畫面與護照正本",
-   "src_updated": "2026-11-06",
+   "src_updated": "2026-12-07",
    "cat_tiers": [
     {
      "rate": 7,
@@ -342,7 +342,7 @@
    ],
    "no_stack": "不可與其他優惠券或折扣同時使用。",
    "expires": "2027-12-31",
-   "src_checked": "2026-11-13"
+   "src_checked": "2026-12-13"
   },
   {
    "name": "YAMADA 山田電機",
