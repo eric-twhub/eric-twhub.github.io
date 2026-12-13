@@ -1,32 +1,32 @@
 [
  {
   "slug": "2026-12-13-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,527 來回含稅｜台灣虎航 01/05 出發",
+  "title": "台北飛沖繩 NT$2,927 來回含稅｜台灣虎航 01/02 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2527,
+  "price": 2927,
   "air": "台灣虎航",
-  "dep": "2027-01-05",
-  "ret": "2027-01-09",
+  "dep": "2027-01-02",
+  "ret": "2027-01-14",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000"
   ],
-  "med": 12137,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
+  "med": 7410,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-02&inbound=OKA-TPE&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 2527,
+   "lo": 2927,
    "hi": 6409,
    "days": 6
   },
   "mbase": null,
   "rank": 1,
-  "n": 14
+  "n": 13
  },
  {
   "slug": "2026-12-13-taichung-okinawa",
@@ -43,7 +43,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,141（20 天有紀錄），這張低 53%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,031（19 天有紀錄），這張低 52%"
   ],
   "med": 8824,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -51,12 +51,12 @@
   "cslug": "okinawa",
   "usual": {
    "lo": 4903,
-   "hi": 11582,
-   "days": 39
+   "hi": 11480,
+   "days": 37
   },
   "mbase": {
-   "avg": 9141,
-   "days": 20,
+   "avg": 9031,
+   "days": 19,
    "month": 1
   },
   "rank": 1,
@@ -64,12 +64,12 @@
  },
  {
   "slug": "2026-12-13-taipei-fukuoka",
-  "title": "台北飛福岡 NT$6,374 來回含稅｜台灣虎航 12/28 出發",
+  "title": "台北飛福岡 NT$6,774 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
   "c": "福岡",
   "_oiata": "TPE",
   "_diata": "FUK",
-  "price": 6374,
+  "price": 6774,
   "air": "台灣虎航",
   "dep": "2026-12-28",
   "ret": "2027-01-01",
@@ -138,23 +138,23 @@
   "stops": "轉機 1 次",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,192（19 天有紀錄），這張低 11%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,206（18 天有紀錄），這張低 11%"
   ],
-  "med": 14944,
+  "med": 14922,
   "url": "https://www.aviasales.com/search/KHH2712NRT01011?t=MM17983584001798373400000190KHHNRT17987910001798815300000465NRTOKAKHH_bdea3949400aad852c9c27828de83001_25000&search_date=12122026&expected_price_uuid=01a268b4-1349-8040-27ba-bdc045098455&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G9OMUE4sU_WhvJPxglmKZg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9961&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9961,
    "hi": 14819,
-   "days": 39
+   "days": 38
   },
   "mbase": {
-   "avg": 11192,
-   "days": 19,
+   "avg": 11206,
+   "days": 18,
    "month": 12
   },
   "rank": 6,
-  "n": 213
+  "n": 217
  }
 ]
