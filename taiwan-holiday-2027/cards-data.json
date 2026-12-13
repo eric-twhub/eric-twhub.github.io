@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 23:40",
+ "generated": "2026-12-13 11:16",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -1901,8 +1901,8 @@
      }
     ],
     "fare": {
-     "n": 26,
-     "median": 10288,
+     "n": 25,
+     "median": 10092,
      "low": 4385,
      "enough": true
     },
@@ -2305,8 +2305,8 @@
      }
     ],
     "fare": {
-     "n": 20,
-     "median": 10803,
+     "n": 19,
+     "median": 10704,
      "low": 4912,
      "enough": true
     },
@@ -2743,8 +2743,8 @@
     ],
     "fest": [],
     "fare": {
-     "n": 12,
-     "median": 9734,
+     "n": 11,
+     "median": 9617,
      "low": 8909,
      "enough": true
     },
@@ -3605,8 +3605,8 @@
     ],
     "fest": [],
     "fare": {
-     "n": 4,
-     "median": 8591,
+     "n": 5,
+     "median": 9064,
      "low": 7532,
      "enough": false
     },
@@ -5392,7 +5392,12 @@
      }
     ],
     "fest": [],
-    "fare": null,
+    "fare": {
+     "n": 1,
+     "median": 9136,
+     "low": 9136,
+     "enough": false
+    },
     "areas": [
      {
       "area": "hokkaido",
@@ -6277,7 +6282,12 @@
       "est": false
      }
     ],
-    "fare": null,
+    "fare": {
+     "n": 2,
+     "median": 14636,
+     "low": 14282,
+     "enough": false
+    },
     "areas": [
      {
       "area": "kansai",
@@ -6821,7 +6831,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-12 15:34"
+   "generated": "2026-12-13 03:09"
   },
   "last": "2027-12-31",
   "partial": [
