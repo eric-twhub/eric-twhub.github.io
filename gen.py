@@ -23443,7 +23443,7 @@ if _FS:
                    else '<span class="xbadge on">開賣中</span>' if x['start'] <= _now
                    else f'<span class="xbadge on">{_fsmd(x["start"])} 開賣</span>')
             _li += ('<li><div class="xh"><span class="xn">' + html.escape(x['who'] + '・' + x['name']) + '</span>'
-                    + _st + f'<span class="xbadge">到 {_fsmd(x["end"])}</span></div>'
+                    + _st + f'<span class="xbadge">{html.escape(x["end_badge"]) if x.get("end_badge") else "到 " + _fsmd(x["end"])}</span></div>'
                     + '<div class="xt"><b>' + html.escape(x['price']) + '</b></div>'
                     + '<div class="xt">' + html.escape(x['what']) + '</div>'
                     + '<p class="xo">' + '．'.join(html.escape(n) for n in x['notes'])
