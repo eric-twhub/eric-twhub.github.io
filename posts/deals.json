@@ -14,14 +14,14 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$3,383–NT$6,409，這張是近期 13 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$2,927–NT$6,409，這張是近期 13 筆紀錄中第 1 低"
   ],
   "med": 7410,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-08&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 3383,
+   "lo": 2927,
    "hi": 6409,
    "days": 6
   },
@@ -44,19 +44,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "12 月出發的票，每天最便宜的平均要 NT$8,174（18 天有紀錄），這張低 47%"
+   "12 月出發的票，每天最便宜的平均要 NT$8,205（18 天有紀錄），這張低 47%"
   ],
   "med": 8824,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-28&inbound=OKA-RMQ&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4903,
+   "lo": 5403,
    "hi": 11480,
    "days": 37
   },
   "mbase": {
-   "avg": 8174,
+   "avg": 8205,
    "days": 18,
    "month": 12
   },
@@ -108,14 +108,14 @@
   "reasons": [
    "12 月出發的票，每天最便宜的平均要 NT$9,712（6 天有紀錄），這張低 10%"
   ],
-  "med": 12933,
+  "med": 12909,
   "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984682001798482600000180TPENRT17988423001798853400000245NRTTPE_edf95e71d136db914a0228892b693f50_21933&search_date=13122026&expected_price_uuid=01a26dfd-c519-8030-aa68-12780767fc51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AX4IOEe9vsN0MXpMZGgBXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8739&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 8739,
    "hi": 11885,
-   "days": 15
+   "days": 16
   },
   "mbase": {
    "avg": 9712,
@@ -123,7 +123,7 @@
    "month": 12
   },
   "rank": 2,
-  "n": 65
+  "n": 68
  },
  {
   "slug": "2026-12-13-kaohsiung-tokyo",
