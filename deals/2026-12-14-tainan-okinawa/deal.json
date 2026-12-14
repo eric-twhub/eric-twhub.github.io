@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "slug": "2026-12-14-tainan-okinawa",
+ "generated": "2026-12-14 23:40",
+ "kind": "fare",
+ "origin": "tainan",
+ "city": "okinawa",
+ "fare": {
+  "o": "TNN",
+  "d": "OKA",
+  "air": "IT",
+  "airname": "台灣虎航",
+  "cls": "lcc",
+  "price": 4398,
+  "dep": "2026-12-27",
+  "ret": "2026-12-31",
+  "dept": "15:20",
+  "rett": "13:30",
+  "rt": true,
+  "tr": 0,
+  "dur": 200,
+  "dur_to": 90,
+  "gate": "Tigerair Taiwan",
+  "url": "https://booking.tigerairtw.com/?outbound=TNN-OKA&departureDate=2026-12-27&inbound=OKA-TNN&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+  "ta_rt_sum": true
+ },
+ "reasons": [
+  "廉航低於 NT$6,000"
+ ],
+ "med": 4398,
+ "n_rt": 1,
+ "others": []
+}
