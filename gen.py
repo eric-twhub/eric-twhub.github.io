@@ -3331,9 +3331,9 @@ def lang_toggle(zh_url, cur):
 
 def en_head(title, desc, zh_url, extra=''):
     en_url = EN_PAGES[zh_url]
-    # 全站 CSS 用 content 塞的中文（插圖提醒卡的「注意！」）在英文頁換掉；
+    # 全站 CSS 用 content 塞的中文（插圖提醒卡的「注意！」、按鈕的「前往」）在英文頁換掉；
     # 只加在英文頁，不動全站 CSS，免得三百多頁的內容雜湊與 lastmod 一起變
-    return (head(title, desc, en_url.lstrip('/'), en_alt(zh_url) + '<style>.rem b::before{content:"Note"}'
+    return (head(title, desc, en_url.lstrip('/'), en_alt(zh_url) + '<style>.rem b::before{content:"Note"}.cta .ca:not(.pr)::before{content:"Go "}'
                  # 表格在手機的卡片模式用全形冒號接欄名，英文頁改半形
                  'table.cardz td[data-l]:not([data-l=""])::before,.cmp2 td[data-l]::before,'
                  '.tw td[data-l]::before{content:attr(data-l)": "}</style>' + extra)
