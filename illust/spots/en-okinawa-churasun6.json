@@ -1,0 +1,54 @@
+{
+ "page": "/en/okinawa/churasun6/",
+ "dir": "okinawa-churasun6",
+ "_說明": "英文版ちゅらさん6 頁的插圖牆，圖與中文版共用（illust/sp/okinawa-churasun6/），說明文字是 okinawa-churasun6.json 的英文版；before／end_of 只對英文頁固定會出現的 h2",
+ "blocks": [
+  {
+   "before": "Seat plans and prices",
+   "h2": "What the show is like",
+   "intro": "The official site calls it Okinawa's No. 1 and one of Japan's biggest spaceship-style show clubs, with two shows a night.",
+   "gallery": [
+    [
+     "ship",
+     "The official site describes the venue as a spaceship; the stage and seats are on the 2nd floor of this building in Matsuyama, Naha"
+    ],
+    [
+     "stage",
+     "Show 1 starts at 20:30 and show 2 at 22:30, two hours later than in Roppongi"
+    ],
+    [
+     "chat",
+     "The official site says a ticket includes 1 drink, and besides watching the show you can chat and take photos with the dancers"
+    ],
+    [
+     "front",
+     "The front rows plan and the do-hakuryoku plans come with a light stick (光る棒); the normal plan only has the drink"
+    ],
+    [
+     "birthday",
+     "Add-ons include a birthday photo (バースデー撮影) and all-you-can-drink"
+    ]
+   ]
+  },
+  {
+   "end_of": "Show times",
+   "remind": [
+    [
+     "r-late",
+     "10 minutes late counts as a cancellation",
+     "If you're not there 10 minutes before the show, you're treated as cancelled when it starts; the official site charges 100% for cancelling the day before or on the day, so you lose the seat and the money."
+    ]
+   ]
+  },
+  {
+   "end_of": "Address, phone and payment",
+   "remind": [
+    [
+     "r-phone",
+     "Same-day bookings use a different number",
+     "The booking page says to call the number starting 070 for same-day bookings, not the 098 number on the official homepage."
+    ]
+   ]
+  }
+ ]
+}

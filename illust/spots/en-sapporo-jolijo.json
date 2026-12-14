@@ -1,0 +1,50 @@
+{
+ "page": "/en/sapporo/jolijo/",
+ "dir": "sapporo-jolijo",
+ "_說明": "英文版 JOLIJO 頁的插圖牆，圖與中文版共用（illust/sp/sapporo-jolijo/），說明文字是 sapporo-jolijo.json 的英文版；before／end_of 只對英文頁固定會出現的 h2",
+ "blocks": [
+  {
+   "before": "Official price list: what you pay with the service charge",
+   "h2": "What it's like inside",
+   "intro": "The official site says two shows a day; the rest of the time is for drinking and chatting, charged by how long you stay.",
+   "gallery": [
+    [
+     "stage",
+     "A big basement space; the official site mentions a large LED screen, sound and lighting, with shows at 21:00 and 23:20 every day"
+    ],
+    [
+     "drink",
+     "Every item on the price list includes free-flow drinks"
+    ],
+    [
+     "cast",
+     "Drinks for the women are extra; KKday says from ¥1,000 a glass, paid in cash in yen"
+    ],
+    [
+     "time",
+     "Table seats are priced by how long you stay: 60, 90 or 120 minutes, with an extension fee after that"
+    ]
+   ]
+  },
+  {
+   "end_of": "Official price list: what you pay with the service charge",
+   "remind": [
+    [
+     "r-sc",
+     "Add 20% to the list price",
+     "Every item is marked SC20%: a 90-minute table seat at ¥5,500 comes to ¥6,600."
+    ]
+   ]
+  },
+  {
+   "end_of": "Address and hours",
+   "remind": [
+    [
+     "r-sun",
+     "Closed on Sundays",
+     "The official site says it's closed on Sundays, so don't plan your last night in Sapporo for a Sunday."
+    ]
+   ]
+  }
+ ]
+}

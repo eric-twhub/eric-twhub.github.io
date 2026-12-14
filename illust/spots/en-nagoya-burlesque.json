@@ -1,0 +1,54 @@
+{
+ "page": "/en/nagoya/burlesque/",
+ "dir": "nagoya-burlesque",
+ "_說明": "英文版名古屋 burlesque 頁的插圖牆，圖與中文版共用（illust/sp/nagoya-burlesque/），說明文字是 nagoya-burlesque.json 的英文版；before／end_of 只對英文頁固定會出現的 h2",
+ "blocks": [
+  {
+   "before": "How the two compare",
+   "h2": "What the two venues are like",
+   "intro": "Both are in Sakae, about 10 minutes' walk apart; one charges per show, the other charges for your seat by time.",
+   "gallery": [
+    [
+     "two",
+     "NAGOYA de SHOW! has burlesque, pole dance and singing; BARLESQUE NAGOYA has male dancers and a band"
+    ],
+    [
+     "cube",
+     "BARLESQUE NAGOYA's official site says its aerial cube act, performed overhead, can only be seen here in Japan"
+    ],
+    [
+     "band",
+     "BARLESQUE NAGOYA also has live drums, guitar and bass"
+    ],
+    [
+     "cal",
+     "NAGOYA de SHOW! show times change by the day: some Sundays and Mondays are open, some days are closed; pick a date below"
+    ],
+    [
+     "nophoto",
+     "No photos at all at BARLESQUE NAGOYA during the main and half-time shows; at NAGOYA de SHOW! photos are basically fine"
+    ]
+   ]
+  },
+  {
+   "end_of": "NAGOYA de SHOW! prices: booking 1 week ahead is cheaper",
+   "remind": [
+    [
+     "r-week",
+     "Book 1 week ahead",
+     "NAGOYA de SHOW!'s advance price needs booking at least 1 week before your visit; after that every plan costs ¥500 more."
+    ]
+   ]
+  },
+  {
+   "end_of": "BARLESQUE NAGOYA prices: 90 minutes per set",
+   "remind": [
+    [
+     "r-sc",
+     "Add a 20% service charge",
+     "BARLESQUE NAGOYA's seat prices get 20% added, extensions too; drinks for performers and tips are extra."
+    ]
+   ]
+  }
+ ]
+}
