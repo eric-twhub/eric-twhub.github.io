@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-14-taichung-okinawa",
- "generated": "2026-12-14 00:12",
+ "generated": "2026-12-14 13:56",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4339,
+  "price": 4335,
   "dep": "2026-12-28",
   "ret": "2026-12-31",
   "dept": "07:10",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$8,209（17 天有紀錄），這張低 47%"
+  "12 月出發的票，每天最便宜的平均要 NT$8,269（17 天有紀錄），這張低 48%"
  ],
- "med": 8827,
- "n_rt": 108,
+ "med": 8879,
+ "n_rt": 109,
  "others": [
   {
    "o": "RMQ",
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4339,
+   "price": 4335,
    "dep": "2027-01-04",
    "ret": "2027-01-07",
    "dept": "07:10",
@@ -56,7 +56,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4903,
+   "price": 5398,
    "dep": "2027-01-11",
    "ret": "2027-01-14",
    "dept": "07:10",
@@ -72,21 +72,20 @@
   {
    "o": "RMQ",
    "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 5403,
-   "dep": "2026-12-21",
-   "ret": "2026-12-24",
-   "dept": "07:10",
+   "air": "JX",
+   "airname": "星宇航空",
+   "cls": "fsc",
+   "price": 7422,
+   "dep": "2027-01-02",
+   "ret": "2027-01-07",
+   "dept": "17:00",
    "rett": "21:05",
    "rt": true,
    "tr": 0,
    "dur": 180,
    "dur_to": 90,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-21&inbound=OKA-RMQ&returnDate=2026-12-24&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/RMQ0201OKA07011?t=JX17989092001798918200000090RMQOKA17993559001799357700000090OKARMQ_7722b3ba0161fe0dd361f0d694a5a11e_18417&search_date=10122026&expected_price_uuid=01a25d81-da62-8030-6748-99c2e72cd01b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAs-0XheY1TNFfMST4LWOQ&expected_price_source=share&expected_price_currency=twd&expected_price=7422&marker=775639"
   }
  ]
 }
