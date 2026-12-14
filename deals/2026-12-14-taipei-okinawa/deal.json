@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-14-taipei-okinawa",
- "generated": "2026-12-14 15:30",
+ "generated": "2026-12-14 21:50",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 2525,
+  "price": 3380,
   "dep": "2027-01-05",
   "ret": "2027-01-08",
   "dept": "18:20",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$4,547（5 天有紀錄），這張低 44%"
+  "1 月出發的票，每天最便宜的平均要 NT$4,718（5 天有紀錄），這張低 28%"
  ],
- "med": 12182,
- "n_rt": 14,
+ "med": 14028,
+ "n_rt": 16,
  "others": [
   {
    "o": "TPE",
@@ -56,7 +56,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 3435,
+   "price": 3835,
    "dep": "2027-01-05",
    "ret": "2027-01-09",
    "dept": "18:20",
@@ -75,7 +75,7 @@
    "air": "MM",
    "airname": "樂桃航空",
    "cls": "lcc",
-   "price": 4468,
+   "price": 4466,
    "dep": "2027-01-02",
    "ret": "2027-01-14",
    "dept": "18:20",
@@ -85,7 +85,7 @@
    "dur": 185,
    "dur_to": 90,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE0201OKA14011?t=IT17989140001798923000000090TPEOKA17999199001799922000000095OKATPE_9a77f67551368c9712c5d074eedfe2b4_11210&search_date=14122026&expected_price_uuid=01a27304-bd5e-8040-2c85-7ae66846ec64&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lRqMJ2oO-yLTtTIKjsQoyw&expected_price_source=share&expected_price_currency=twd&expected_price=4468&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE0201OKA14011?t=IT17989140001798923000000090TPEOKA17999199001799922000000095OKATPE_9a77f67551368c9712c5d074eedfe2b4_11210&search_date=14122026&expected_price_uuid=01a27304-bd5e-8040-2c85-7ae66846ec64&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lRqMJ2oO-yLTtTIKjsQoyw&expected_price_source=share&expected_price_currency=twd&expected_price=4466&marker=775639"
   }
  ]
 }
