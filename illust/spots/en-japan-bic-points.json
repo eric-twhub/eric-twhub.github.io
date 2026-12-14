@@ -1,0 +1,53 @@
+{
+ "page": "/en/japan-bic-points/",
+ "dir": "japan-bic-points",
+ "_說明": "英文版 Bic 點數率頁的插圖牆，圖與中文版共用（illust/sp/japan-bic-points/），說明文字是 japan-bic-points.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "end_of": "Two ways to pay, not a stack of discounts",
+   "remind": [
+    [
+     "r-pay",
+     "Points can depend on how you pay",
+     "Article 4 of the terms says the point rate is set by item and by payment method, so the number on the product page may not be what you get paying your way. Ask before you pay."
+    ],
+    [
+     "r-new",
+     "Full price first under the new system, but that clause is still there",
+     "Since November 1 you also pay the full tax-inclusive price when shopping tax-free, but the clause that excludes tax-free purchases from points had not changed when checked, and Bic hasn't said how points work under the new system."
+    ]
+   ]
+  },
+  {
+   "before": "What the terms of use say",
+   "h2": "At the till, pick one way to pay",
+   "intro": "The terms are blunt; drawn out, they look like this. How many points each item gets is in the tables further down.",
+   "gallery": [
+    [
+     "fork",
+     "Before you pay, decide between tax-free and tax included; you can't stack the benefits of both"
+    ],
+    [
+     "taxfree",
+     "Tax-free: no consumption tax, and you can use coupons that are only valid at tax-free checkout, but you get no points and can't spend points"
+    ],
+    [
+     "taxed",
+     "Tax included: you get the points listed for the item, but coupons can't be used"
+    ],
+    [
+     "zero",
+     "Some items get no points at all; the product page marks them as not eligible for points"
+    ],
+    [
+     "expire",
+     "If you don't use the card for two years from your last purchase with it, your points expire"
+    ],
+    [
+     "haggle",
+     "If you negotiate a cash discount, the terms say you get no points; it's the discount or the points"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "page": "/en/tokyo/street-fashion/",
+ "dir": "tokyo-street-fashion",
+ "_說明": "英文版東京潮牌選物店頁的插圖牆，圖與中文版共用（illust/sp/tokyo-street-fashion/），說明文字是 tokyo-street-fashion.json 的英文版；before／end_of 對的是英文頁的 h2",
+ "blocks": [
+  {
+   "before": "Re-sorted by actual location",
+   "h2": "Harajuku, Shibuya, Nakameguro: how they differ on foot",
+   "intro": "The list's shops are around Harajuku, Shibuya, Nakameguro and Minami-Aoyama, and the district name in an address is often not the area name people use.",
+   "gallery": [
+    [
+     "harajuku",
+     "Most of the list's shops are around Harajuku; the addresses mostly say Jingumae, and the nearest stations are Meiji-jingumae and Harajuku"
+    ],
+    [
+     "shibuya",
+     "An address in Shibuya City doesn't mean it's next to Shibuya Station; the Stussy in Jinnan is the one that really is in Shibuya"
+    ],
+    [
+     "nakameguro",
+     "Several of the 'Nakameguro' shops have addresses in Aobadai and Higashiyama: walkable, but different district names on the map"
+    ],
+    [
+     "floor",
+     "Inside store buildings, note the floor first; Laforet Harajuku even has a floor called 2.5F"
+    ],
+    [
+     "queue",
+     "Popular shops on release days may need a lottery win or a numbered ticket to get in; this comes from social media posts, so go by the brand's official notices"
+    ]
+   ]
+  },
+  {
+   "end_of": "Re-sorted by actual location",
+   "remind": [
+    [
+     "r-mapname",
+     "Search the map for the shop name, not the brand",
+     "WACKO MARIA's flagship is called PARADISE TOKYO, and the visvim shop is VISVIM GENERAL STORE; searching the brand name may find nothing."
+    ],
+    [
+     "r-close",
+     "Some close at 19:00",
+     "nonnative and HUMAN MADE TOKYO close at 19:00 on weekdays, an hour earlier than most; PARADISE TOKYO closes irregularly, so check its site before making it your last stop."
+    ]
+   ]
+  },
+  {
+   "end_of": "When you go affects what you spend more than which shops",
+   "remind": [
+    [
+     "r-passport",
+     "Buying for a friend? Tax-free is tied to your passport",
+     "The purchase is registered to the passport of the person who pays, and the official exit check is you showing your own passport; if one item from a receipt is missing, nothing on that receipt is refunded."
+    ]
+   ]
+  }
+ ]
+}
