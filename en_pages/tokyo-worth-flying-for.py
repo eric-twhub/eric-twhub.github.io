@@ -6,7 +6,7 @@
 # 這頁沒有 KKday／Klook 商品（中文段落本身也沒有），所以 en_foot() 不帶分潤揭露。
 if 'TP' in globals() and '_tp_n' in globals():
     import re as _etp_re
-    _ETP_OF = '391a75cd'
+    _ETP_OF = '9e86ecb4'
 
     _ETP_JA = _etp_re.compile(r'[　-ヿ㐀-鿿＀-￯]+')
 

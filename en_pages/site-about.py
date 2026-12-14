@@ -4,7 +4,7 @@
 # 中文那段改了要人工對一次；_EAB_OF 是中文區段原始碼的雜湊，對不上會印「英文版待更新」（英文照常產生）。
 # 分潤平台依英文頁實際有的版位寫：KKday（adbox_tickets en=True）；車站美食英文版在的話加 Trip.com。
 # 總覽頁的「About this site」分類排在最後（gen.py 英文總覽那段）。
-_EAB_OF = 'dbded9fc'
+_EAB_OF = 'cf3e9f4f'
 
 
 def _eab_check():
@@ -28,7 +28,7 @@ _eab_social = ' · '.join(f'<a href="{u}" target="_blank" rel="me noopener">{n}<
 write('en/about/index.html',
   en_head('About jptripcard.com: Who Writes It, Where the Facts Come From and How It Is Funded',
           'jptripcard.com is a one-person site about travel in Japan. How facts are checked against official sources, '
-          'how the English guides are made, how the site is funded, and how to report a mistake.',
+          'how check dates are shown, how the English guides are made, how the site is funded, which links are ads, and how to report a mistake.',
           '/about/', '<script type="application/ld+json">' + _eab_ld + '</script>')
   + en_topnav('/about/')
   + '<h1>About jptripcard.com</h1>'

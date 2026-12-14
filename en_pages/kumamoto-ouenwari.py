@@ -7,7 +7,7 @@
 # 中文版的「熊本機票（高雄、台南直飛）」連結是台灣出發的資訊，英文版不放；Klook 不在文字裡點名（Agoda、Booking.com、KKday 照列）。
 # 中文版沒有商品版位，英文版也不放訂房廣告。
 if 'KO' in globals() and '_ko_f' in globals():
-    _EKO_OF = '991b796d'
+    _EKO_OF = '3b00d348'
 
     _eko_md = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}'
     _eko_ymd = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}, {d.year}'
@@ -55,7 +55,7 @@ if 'KO' in globals() and '_ko_f' in globals():
      'NAVITIME（ナビタイムジャパン）': ('NAVITIME', '', 'ナビタイムジャパン', ''),
      '令和トラベル': ('Reiwa Travel', '', '令和トラベル', ''),
     }
-    _EKO_ST = {'完売': 'Sold out', '販売中': 'On sale', '販売開始前': 'Not on sale yet'}
+    _EKO_ST = {'完売': 'Sold out', '販売中': 'On sale', '販売開始前': 'Not on sale yet', '販売前': 'Not on sale yet'}
     # 官方沒寫或寫法不同的事：中文原句 → 英文
     _EKO_UNK = {
      '日本媒體寫「1 晚最多 2 萬日圓」，官方特設網站寫的是「每一份旅行契約、每人」2 萬日圓。以官方為準：上限算每人每趟，住幾晚都一樣。':
@@ -81,7 +81,7 @@ if 'KO' in globals() and '_ko_f' in globals():
     }
 
     _eko_src = {k: v for k, v in KO.items() if k not in ('checked', '_說明', 'hotels', 'ota')}
-    _eko_src['ota'] = [[n, u] for n, u, s in KO['ota']]
+    _eko_src['ota'] = [[o[0], o[1]] for o in KO['ota']]
     _eko_h = hashlib.sha1(json.dumps([_eko_src, [q for q, a in _ko_faq]], ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _eko_h != _EKO_OF:
         _en_todo.append(f'熊本補助：kumamoto-ouenwari.json 或中文 FAQ 改過（新雜湊 {_eko_h}），對照英文更新後改 _EKO_OF')
@@ -120,20 +120,48 @@ if 'KO' in globals() and '_ko_f' in globals():
                     + '</tbody></table></div>')
     _eko_ex_txt = '; '.join(f'{_eko_y(p)} per person, {_eko_y(d)} off, you pay {_eko_y(p - d)}' for p, d in _ko_ex)
 
+    def _eko_time(t):
+        # 中文資料寫「上午 10 點」「中午 12 點」「下午 2 點」（日本時間）
+        _m = re.search(r'(上午|中午|下午|晚上)?\s*(\d+)\s*點', t or '')
+        if not _m:
+            return ''
+        _h = int(_m.group(2))
+        if _m.group(1) == '中午' and _h == 12:
+            return '12 noon'
+        return f'{_h} p.m.' if _m.group(1) in ('下午', '晚上') else f'{_h} a.m.'
+
+    def _eko_s2(s):
+        # 第 2 彈欄位，與中文版 _ko_s2 同一套判斷：開賣時刻前寫幾點開賣，過了只寫哪天起開賣
+        if isinstance(s, dict):
+            _d = _alp_d(s['sale'])
+            if _ko_opened(s):
+                return f'On sale from {_eko_md(_d)}'
+            _t = _eko_time(s.get('time'))
+            return f'On sale {_eko_md(_d)}' + (f', {_t} Japan time' if _t else '')
+        return _EKO_ST.get(s)
+
     _eko_ota = []
-    for n, u, s in KO['ota']:
+    for n, u, s, s2 in KO['ota']:
         if n not in _EKO_OTA:
             _en_todo.append(f'熊本補助：訂房網站「{n}」沒有英文')
             continue
         if s not in _EKO_ST:
             _en_todo.append(f'熊本補助：販售狀態「{s}」沒有英文')
             continue
-        _eko_ota.append((_EKO_OTA[n], u, _EKO_ST[s]))
-    _eko_ota_tbl = (f'<div class="tw"><table><thead><tr><th>Booking site</th><th>{_eko_w1n}</th></tr></thead><tbody>'
-                    + ''.join(f'<tr><td>{_eko_lk(u, e[0], "")}{_eko_paren(e)}</td><td>{st}</td></tr>'
-                              for e, u, st in _eko_ota)
+        _st2 = _eko_s2(s2)
+        if _st2 is None:
+            _en_todo.append(f'熊本補助：販售狀態「{s2}」沒有英文')
+            continue
+        _eko_ota.append((_EKO_OTA[n], u, _EKO_ST[s], _st2))
+    _eko_ota_tbl = (f'<div class="tw"><table><thead><tr><th>Booking site</th><th>{_eko_w1n}</th><th>{_eko_wn}</th></tr></thead><tbody>'
+                    + ''.join(f'<tr><td>{_eko_lk(u, e[0], "")}{_eko_paren(e)}</td><td>{st}</td><td>{html.escape(st2)}</td></tr>'
+                              for e, u, st, st2 in _eko_ota)
                     + '</tbody></table></div>')
-    _eko_sold = [e[0] for e, u, st in _eko_ota if st == 'Sold out']
+    _eko_sold = [e[0] for e, u, st, st2 in _eko_ota if st == 'Sold out']
+    # 與中文版 _ko_w2open／_ko_w2out 同一套判斷
+    _eko_w2open = [_EKO_OTA[n][0] for n, u, s1, s2 in KO['ota']
+                   if n in _EKO_OTA and (s2 == '販売中' or (isinstance(s2, dict) and _ko_opened(s2)))]
+    _eko_w2out = [_EKO_OTA[n][0] for n, u, s1, s2 in KO['ota'] if n in _EKO_OTA and s2 == '完売']
     _eko_named = [_EKO_OTA[n][0] for n in ('樂天旅遊（楽天トラベル）', 'Jalan（じゃらん）', '一休', 'Rurubu Travel（るるぶトラベル，JTB）',
                                           'Trip.com 日本版（jp.trip.com）') if n in _EKO_OTA and any(n == o[0] for o in KO['ota'])]
 
@@ -166,7 +194,7 @@ if 'KO' in globals() and '_ko_f' in globals():
         (f'Can I still book {_eko_w1n}?',
          f'{_eko_w1n} covers stays from check-in on {_eko_ymd(_alp_d(_ko_w1["stay_from"]))} to check-out on {_eko_ymd(_alp_d(_ko_w1["stay_to"]))}. '
          + (f'{_eko_and(_eko_sold)} have sold out their allocation, and ' if _eko_sold else '')
-         + f'{_eko_H["w1_soldout"]} of the {_eko_H["count"]:,} participating accommodations have sold out.'),
+         + f'{_eko_H["w1_soldout"]} of the {_eko_H["count"]:,} participating accommodations have sold out (checked {_eko_ck}).'),
     ]
     _eko_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
                           'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _eko_faq]},
@@ -212,13 +240,19 @@ if 'KO' in globals() and '_ko_f' in globals():
         'participating travel agency, or on a participating booking site (OTA). In every case, choose a plan whose name includes '
         f'{_eko_ja("熊本ふっこう応援割")}.</p>'
       + f'<h3>Booking sites</h3><p>All {len(KO["ota"])} on the official list are Japanese websites or Japanese companies. '
-        f'When the official list was updated on November 27, none had started selling {_eko_wn}; the table shows their {_eko_w1n} status, '
-        'which gives an idea of which sell out fast.</p>'
+        + ((f'For {_eko_wn}, '
+            + '; '.join(([f'{_eko_and(_eko_w2open)} {"has" if len(_eko_w2open) == 1 else "have"} started selling'] if _eko_w2open else [])
+                        + ([f'{_eko_and(_eko_w2out)} {"has" if len(_eko_w2out) == 1 else "have"} already sold out'] if _eko_w2out else []))
+            + '. The table shows when the others start.')
+           if _eko_w2open or _eko_w2out else f'For {_eko_wn}, every site on the official list still shows {_eko_ja("販売前")} (not on sale yet).')
+        + '</p>'
       + _eko_ota_tbl
       + f'<p>({_eko_lk(KO["src"]["ota"], "Official booking-site list", ", in Japanese")}; check each site for the latest status)</p>'
       + f'<h3>Booking directly with an accommodation</h3><p>There are {_eko_H["count"]:,} participating accommodations, including in '
         'Kumamoto City, Aso, Minamioguni (where Kurokawa Onsen is), Hitoyoshi and Amakusa. '
-        f'In {_eko_w1n}, {_eko_H["w1_soldout"]} of them sold out. ({_eko_lk(KO["src"]["hotel"], "Official accommodation list", ", in Japanese")})</p>'
+        f'In {_eko_w1n}, {_eko_H["w1_soldout"]} of them sold out. In {_eko_wn}, {_eko_H["w2_on"]} are on sale, {_eko_H["w2_soldout"]} have sold out, '
+        f'{_eko_H["w2_dated"]} have announced a sale date, and {_eko_H["w2_none"]} have not yet listed a {_eko_wn} status. '
+        f'({_eko_lk(KO["src"]["hotel"], "Official accommodation list", ", in Japanese")}, checked {_eko_ck})</p>'
       + '<h3>Travel agencies</h3><p>All the agencies on the list are Japanese, mostly in Kumamoto Prefecture and elsewhere in Kyushu. '
         f'({_eko_lk(KO["src"]["agency"], "Official travel agency list", ", in Japanese")})</p>'
       + '<h2>At check-in</h2><p>The official site says you must sign the usage certificate when you check in for the discount to apply.</p>'
