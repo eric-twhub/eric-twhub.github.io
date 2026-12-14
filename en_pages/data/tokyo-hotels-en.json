@@ -1,0 +1,293 @@
+{
+ "_說明": "東京平價住宿（/tokyo/hostel/）與東京便宜旅館（/tokyo/budget-hotel/）英文版專用的日圓價格。中文頁是台幣、日期也不同，所以英文另查一份；2026-12-05 用內建瀏覽器查，Booking 是 en-gb、未登入、selected_currency=JPY，Trip.com 是 en-US、curr=JPY。Genius 會員折扣（要登入）記原價；公開優惠（Early 2027 Deal、Bonus savings）記折後價。Booking 價格欄多半註明 Additional charges may apply。key 是中文 json 的 name。重查時整份換掉並更新 checked。",
+ "checked": "2026-12-05",
+ "sample": {
+  "checkin": "2027-01-17",
+  "checkout": "2027-01-21",
+  "nights": 4,
+  "adult": 1
+ },
+ "airport_sample": {
+  "checkin": "2027-01-21",
+  "checkout": "2027-01-22",
+  "nights": 1
+ },
+ "hotels": {
+  "Hotel Tomariya Ueno": {
+   "en": "Hotel Tomariya Ueno",
+   "price": null,
+   "src": "Booking",
+   "score": 8.2,
+   "reviews": 2695,
+   "note": "這組日期 Booking 沒有可訂房型"
+  },
+  "plat hostel keikyu asakusa karin": {
+   "en": "plat hostel keikyu asakusa karin",
+   "room": "Bunk bed in a mixed dorm",
+   "price": 10800,
+   "src": "Booking",
+   "score": 8.7,
+   "reviews": 1282
+  },
+  "Akasaka Guesthouse HIVE": {
+   "en": "Akasaka Guesthouse HIVE",
+   "room": "Bunk bed in a mixed dorm",
+   "price": 14400,
+   "src": "Booking",
+   "score": 8.4,
+   "reviews": 1666
+  },
+  "明月酒店 Hotel Meigetsu": {
+   "en": "Hotel Meigetsu",
+   "room": "Single room, shared bathroom",
+   "price": 17400,
+   "src": "Booking",
+   "score": 8.8,
+   "reviews": 1420
+  },
+  "明月酒店": {
+   "en": "Hotel Meigetsu",
+   "room": "Single room, shared bathroom",
+   "price": 17400,
+   "src": "Booking",
+   "score": 8.8,
+   "reviews": 1420
+  },
+  "橫濱中華街 Global Cabin": {
+   "en": "global cabin Yokohama Chinatown",
+   "room": "Capsule, men only",
+   "price": 18900,
+   "src": "Booking",
+   "score": 8.5,
+   "reviews": 1237
+  },
+  "Wise Owl Hostels River Tokyo": {
+   "en": "Wise Owl Hostels River Tokyo",
+   "room": "Bunk bed in a mixed dorm",
+   "price": 10397,
+   "src": "Booking",
+   "deal": "Early 2027 Deal",
+   "score": 8.7,
+   "reviews": 3288
+  },
+  "可米旅館 Kimi Ryokan": {
+   "en": "Kimi Ryokan",
+   "room": "Japanese-style room",
+   "price": 30000,
+   "src": "Trip.com",
+   "score": 8.8,
+   "reviews": 134,
+   "score_src": "Trip.com",
+   "note": "Booking 搜不到這間，評分改用 Trip.com"
+  },
+  "嗨卡里飯店": {
+   "en": "Hotel Hikari",
+   "room": "Standard room, non-smoking (49 sq ft)",
+   "price": 16296,
+   "src": "Trip.com",
+   "score": 7.9,
+   "reviews": 12,
+   "score_src": "Trip.com"
+  },
+  "加優酒店": {
+   "en": "Juyoh Hotel",
+   "room": "Japanese-style economy single, shared bathroom",
+   "price": 14400,
+   "src": "Booking",
+   "score": 8.2,
+   "reviews": 2292
+  },
+  "日本宮殿飯店": {
+   "en": "Hotel Palace Japan",
+   "room": "Twin room with one bunk bed, non-smoking (64 sq ft)",
+   "price": 18624,
+   "src": "Trip.com",
+   "score": 9.3,
+   "reviews": 104,
+   "score_src": "Trip.com"
+  },
+  "丸忠中心飯店": {
+   "en": "Hotel Maruchu Centro",
+   "room": "Single room, non-smoking",
+   "price": 17940,
+   "src": "Trip.com",
+   "score": 9.2,
+   "reviews": 49,
+   "score_src": "Trip.com"
+  },
+  "Hostel LodgingTokyo Minowa": {
+   "en": "LodgingTokyo Minowa",
+   "room": "Standard single room",
+   "price": 10000,
+   "src": "Booking",
+   "score": 7.3,
+   "reviews": 910
+  },
+  "ZAITO 錦糸町 Economy Inn": {
+   "en": "ZAITO Tokyo Kinshicho Economy Inn",
+   "price": null,
+   "src": "Booking",
+   "score": 8.1,
+   "reviews": 339,
+   "note": "這組日期 Booking 沒有可訂房型"
+  },
+  "Sugoi Sauna & Stay 麻布十番": {
+   "en": "Sugoi Sauna & Stay Azabu-Juban",
+   "room": "Standard single room, men only",
+   "price": 18400,
+   "src": "Booking",
+   "score": 8.3,
+   "reviews": 268
+  },
+  "池袋賓館 House Ikebukuro": {
+   "en": "House Ikebukuro",
+   "room": "Single room",
+   "price": 30000,
+   "src": "Booking",
+   "score": 8.4,
+   "reviews": 1299
+  },
+  "OCICA 東京押上": {
+   "en": "OCICA OSHIAGE TOKYO",
+   "room": "Double room, shared bathroom",
+   "price": 31876,
+   "src": "Trip.com",
+   "score": 8.7,
+   "reviews": 920,
+   "booking_price": 31930
+  },
+  "東京上野新伊豆酒店": {
+   "en": "Tokyo Ueno New Izu Hotel",
+   "room": "Single room, shared bathroom, non-smoking",
+   "price": 34675,
+   "src": "Booking",
+   "deal": "Bonus savings",
+   "score": 8.4,
+   "reviews": 2546
+  },
+  "APA 六本木駅東": {
+   "en": "APA Hotel & Resort Roppongi Ekihigashi",
+   "room": "Single room, private bathroom",
+   "price": 36083,
+   "src": "Booking",
+   "score": 8.3,
+   "reviews": 5851
+  },
+  "新宿區役所前膠囊酒店": {
+   "en": "Shinjuku Kuyakusho-mae Capsule Hotel",
+   "room": "Capsule, men only",
+   "price": 16575,
+   "src": "Booking",
+   "score": 6.7,
+   "reviews": 4543
+  },
+  "東京環球飯店（男性膠囊）": {
+   "en": null,
+   "price": null,
+   "note": "Booking 用中英日文名都搜不到"
+  },
+  "ELE Cabin 歌舞伎町": {
+   "en": "ELE Cabin Shinjuku Kabukicho",
+   "room": "Bed in a men's dorm",
+   "price": 26641,
+   "src": "Booking",
+   "score": 7.4,
+   "reviews": 1602
+  },
+  "Hotel&Co. Sagami": {
+   "en": "Hotel&Co. Sagami",
+   "room": "Room with shared bathroom",
+   "price": 29147,
+   "src": "Booking",
+   "score": 3.7,
+   "reviews": 167
+  },
+  "Ryoma Ikebukuro（男性膠囊）": {
+   "en": "Ryoma Ikebukuro",
+   "room": "Capsule, men only",
+   "price": 19520,
+   "src": "Booking",
+   "score": 6.9,
+   "reviews": 402
+  },
+  "AN HOTEL": {
+   "en": null,
+   "price": null,
+   "note": "Booking 用中英日文名都搜不到"
+  },
+  "54Journey Roppongi": {
+   "en": "54Journey Roppongi",
+   "room": "Bed in a dorm",
+   "price": 17100,
+   "src": "Booking",
+   "score": 4.1,
+   "reviews": 318
+  },
+  "維拉芳泉羽田機場大飯店": {
+   "en": "Villa Fontaine Grand Haneda Airport",
+   "room": "Superior queen room (check-in from 18:00)",
+   "price": 21931,
+   "src": "Booking",
+   "deal": "Early 2027 Deal",
+   "score": 8.7,
+   "reviews": 31862
+  },
+  "Royal Park Hotel Tokyo Haneda（T3）": {
+   "en": "The Royal Park Hotel Tokyo Haneda (Terminal 3)",
+   "room": "Single room",
+   "price": 21622,
+   "src": "Booking",
+   "score": 8.5,
+   "reviews": 14327
+  },
+  "Haneda Excel Hotel Tokyu（T2）": {
+   "en": "Haneda Excel Hotel Tokyu (Terminal 2)",
+   "room": "Superior single, non-smoking",
+   "price": 22029,
+   "src": "Booking",
+   "score": 8.5,
+   "reviews": 3824
+  },
+  "First Cabin Haneda（T1）": {
+   "en": "First Cabin Haneda (Terminal 1)",
+   "room": "Business-class cabin, men only",
+   "price": 20400,
+   "src": "Booking",
+   "score": 7.7,
+   "reviews": 2898
+  }
+ },
+ "booking_slugs": {
+  "Hotel Tomariya Ueno": "hoterubo-wu-shang-ye",
+  "plat hostel keikyu asakusa karin": "plat-hostel-keikyu",
+  "Akasaka Guesthouse HIVE": "akasaka-guesthouse-hive",
+  "明月酒店": "hotel-meigetsu",
+  "橫濱中華街 Global Cabin": "global-cabin-yokohama-chukagai",
+  "Wise Owl Hostels River Tokyo": "wise-owl-hostels-river-tokyo",
+  "加優酒店": "juyoh",
+  "Hostel LodgingTokyo Minowa": "hostel-hideaway-dong-jing",
+  "ZAITO 錦糸町 Economy Inn": "zaito-skytree-economy-inn",
+  "Sugoi Sauna & Stay 麻布十番": "sugoisauna-amp-suteima-bu-shi-fan-yi-qian-gang-qu",
+  "池袋賓館 House Ikebukuro": "house-ikebukuro",
+  "東京上野新伊豆酒店": "tokyo-ueno-new-izu",
+  "APA 六本木駅東": "apahoteru-rizoto-liu-ben-mu-yi-dong",
+  "OCICA 東京押上": "ocica-oshiage-tokyo",
+  "新宿區役所前膠囊酒店": "shinjuku-kuyakusho-mae-capsule",
+  "ELE Cabin 歌舞伎町": "ele-cabin-shinjuku-kabukicho",
+  "Hotel&Co. Sagami": "business-hotel-sagami",
+  "Ryoma Ikebukuro（男性膠囊）": "long-ma-chi-dai-i",
+  "54Journey Roppongi": "54journey-roppongi",
+  "維拉芳泉羽田機場大飯店": "villa-fontaine-grand-haneda-airport",
+  "Royal Park Hotel Tokyo Haneda（T3）": "royal-park-the-haneda",
+  "Haneda Excel Hotel Tokyu（T2）": "haneda-excel-tokyu",
+  "First Cabin Haneda（T1）": "huasutokiyabinyu-tian-taminaru1-dong-jing"
+ },
+ "official": {
+  "加優酒店": {
+   "jpy_4n": 13600,
+   "booking": 14400,
+   "src": "https://juyoh.co.jp/rate/",
+   "_說明": "官網 ¥13,600 是中文 json 的 official_jpy（12/3 查）；Booking ¥14,400 是 12/5 這份"
+  }
+ }
+}
