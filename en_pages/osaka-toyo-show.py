@@ -309,6 +309,7 @@ if 'TS' in globals() and os.path.exists('toyo-show.json'):
             + (f'<li><b>Getting there.</b> {e(st)}.</li>' if st else '')
             + f'<li><b>Phone.</b> {tel} ({tel_intl} from outside Japan)</li>'
             '</ul></div>'
+          + _en_venue_stay('osaka/toyo-show')
           + (f"<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>{un}</ul></div>" if un else '')
           + faq_visible(faq, 'FAQ')
           + more(['/osaka/splash/', '/osaka/burlesque/', '/tokyo/rockza/', '/osaka/nightlife/'])

@@ -451,6 +451,7 @@ if 'AG' in globals() and 'ag_faq' in globals():
       + '<h3>The official site gives three different opening hours</h3>'
       + '<div class="tw narrow"><table><tr><th>Source</th><th>Hours given</th></tr>' + _eag_hours + '</table></div>'
       + "<p class=\"disc\">The three don't match, and we don't pick one. What matters for your plans is the show times, which have only one version, listed above.</p>"
+      + _en_venue_stay('tokyo/63angel')
       + "<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>" + _eag_un + '</ul></div>'
       + faq_visible(_eag_faq, 'FAQ')
       + _eag_ss

@@ -234,6 +234,7 @@ if 'JL' in globals() and os.path.exists('jolijo.json'):
           + f'<p class="lede">Official: <a href="{J["site"]}" rel="nofollow noopener" target="_blank" lang="ja">homepage</a>'
             f' · <a href="{J["system"]}" rel="nofollow noopener" target="_blank" lang="ja">price list</a> (in Japanese)'
             f' · <a href="{J["instagram"]}" rel="nofollow noopener" target="_blank">Instagram</a></p>'
+          + _en_venue_stay('sapporo/jolijo')
           + (f"<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>{un}</ul></div>" if un else '')
           + faq_visible(faq, 'FAQ')
           + more(['/sapporo/nightlife/', '/sapporo/snow-festival/', '/sapporo/observation-decks/', '/tokyo/63angel/'])

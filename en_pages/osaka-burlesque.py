@@ -315,6 +315,7 @@ if 'BQ' in globals() and os.path.exists('burlesque-osaka.json'):
             'target="_blank" rel="nofollow noopener">📍 Open in Google Maps</a></li>'
             + (f'<li><b>Hours.</b> {_ebq_hours}</li>' if _ebq_hours else '')
             + '</ul></div>'
+          + _en_venue_stay('osaka/burlesque')
           + (f"<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>{_ebq_un}</ul></div>" if _ebq_un else '')
           + faq_visible(_ebq_faq, 'FAQ')
           + _ebq_more(['/tokyo/63angel/', '/osaka/splash/', '/osaka/toyo-show/', '/nagoya/burlesque/', '/osaka/nightlife/',

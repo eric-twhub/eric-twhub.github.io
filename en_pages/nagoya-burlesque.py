@@ -399,6 +399,7 @@ if '_ng_faq' in globals() and os.path.exists('nagoya-shows.json'):
             f'In Japanese, to show a taxi driver: <span lang="ja">{e(ja_addr(bn))}</span>. {gmap(bn["map_q"])}'
             f'<br>Phone {bn["tel"]} ({intl(bn["tel"])} from outside Japan)</li>'
             '</ul></div>'
+          + _en_venue_stay('nagoya/burlesque')
           + (f"<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>{un}</ul></div>" if un else '')
           + faq_visible(faq, 'FAQ')
           + more(['/tokyo/63angel/', '/osaka/burlesque/', '/osaka/splash/', '/nagoya/nightlife/', '/nagoya/observation-decks/'])

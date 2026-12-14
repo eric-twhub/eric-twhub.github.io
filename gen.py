@@ -840,6 +840,36 @@ def _venue_stay(slug):
             '距離是 Trip.com 算的直線距離，不是走路距離。</p>')
 
 
+# 英文秀場頁的「看完住附近」：和 _venue_stay 同一組 Trip.com 代碼，改連英文站、日圓計價。2026-12-14 加。
+_VENUE_STAY_EN = {'tokyo/63angel': 'Roppongi Station', 'tokyo/superspark': 'Roppongi Station',
+                  'osaka/burlesque': 'Kitashinchi Station', 'okinawa/churasun6': 'Miebashi Station',
+                  'sapporo/jolijo': 'Susukino Station', 'nagoya/burlesque': 'Sakae Station',
+                  'tokyo/rockza': 'Asakusa Station', 'osaka/toyo-show': 'Temma Station'}
+
+
+def _en_venue_stay(slug):
+    v = _VENUE_STAY.get(slug)
+    st = _VENUE_STAY_EN.get(slug)
+    if not v or not st:
+        return ''
+    typ, _id, la, lo, jn, city, zh = v
+    sv = {'MT': f'11|{_id}*11*{la}|{lo}|{jn}|{_id}|0|1*1', 'LM': f'13|{_id}*13*{la}|{lo}|{jn}|{_id}|1*1',
+          'T': f'10|{_id}*10*{la}|{lo}|{jn}|{_id}|hcz|1*1'}[typ]
+    q = {'cityId': city, 'countryId': 78, 'searchType': typ, 'optionId': _id, 'searchWord': jn, 'destName': jn,
+         'searchValue': sv, 'listFilters': '17~5*17*5', 'crn': 1, 'adult': 2, 'curr': 'JPY', 'locale': 'en-US'}
+    q.update({k: w for k, w in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+              if k in ('Allianceid', 'SID', 'trip_sub3')})
+    q['trip_sub1'] = 'en_show_' + slug.replace('/', '_') + '_hotel'
+    u = 'https://www.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+    return ('<h2>Stay nearby after the show</h2>'
+            "<p class=\"lede\">If you stay within walking distance, you don't need to worry about the last train.</p>"
+            f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+            f'<span class="ci">🏨</span><span class="ct"><b>Stay near {html.escape(st)}</b>'
+            f'<s>Places to stay on Trip.com, nearest to {html.escape(st)} first; choose your dates there</s></span>'
+            '<span class="ca">→</span></a>'
+            '<p class="disc">Ad / affiliate link: the button opens a Trip.com accommodation search. If you book through it, this site may earn a commission; '
+            "your price doesn't change. Distances are Trip.com's straight-line distances, not walking distances.</p>")
+
 def venue_extras(V, slug, who=None):
     """秀場頁共用的三段：官網怎麼介紹表演、去過的人怎麼說、相似商品。
 

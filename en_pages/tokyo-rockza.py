@@ -249,6 +249,7 @@ if 'RZ' in globals() and '_rz_faq' in globals():
         + (f'<li><b>Getting there.</b> {_e(_erz_station)}.</li>' if _erz_station else '')
         + f'<li><b>Phone.</b> {_erz_tel} ({_erz_tel_intl} from outside Japan)</li>'
         '</ul></div>'
+      + _en_venue_stay('tokyo/rockza')
       + "<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>" + _erz_un + '</ul></div>'
       + faq_visible(_erz_faq, 'FAQ')
       + ('<h2>More nights out</h2><div class="cities">'

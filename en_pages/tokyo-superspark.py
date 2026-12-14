@@ -222,6 +222,7 @@ if 'SS' in globals() and '_ss_faq' in globals():
         '</ul></div>'
       + f'<p class="lede">Official (in Japanese): {_ess_lk(SS["site"], "superspark.tokyo")} · {_ess_lk(SS["system"], "prices")} · '
         f'{_ess_lk(SS["booking"], "online booking")} · {_ess_lk(SS["law"], "legal notice")}</p>'
+      + _en_venue_stay('tokyo/superspark')
       + "<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>" + _ess_un + '</ul></div>'
       + faq_visible(_ess_faq, 'FAQ')
       + ('<h2>Same building, B2F: 63 ANGEL</h2><div class="cities">'

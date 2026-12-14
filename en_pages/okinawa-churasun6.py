@@ -239,6 +239,7 @@ if 'CS' in globals() and os.path.exists('churasun6.json'):
           + f'<p class="lede">Official: <a href="{C["site"]}" rel="nofollow noopener" target="_blank">churasun6.com</a>'
             f' · <a href="{C["booking"]}" rel="nofollow noopener" target="_blank">online booking</a>'
             f' · <a href="{C["commerce"]}" rel="nofollow noopener" target="_blank" lang="ja">commerce law page</a> (in Japanese)</p>'
+          + _en_venue_stay('okinawa/churasun6')
           + (f"<h2>What we couldn't confirm</h2><div class=\"tldr\"><ul>{un}</ul></div>" if un else '')
           + faq_visible(faq, 'FAQ')
           + more(['/tokyo/63angel/', '/tokyo/superspark/', '/okinawa/nightlife/', '/okinawa/churaumi/', '/okinawa/observation-decks/'])
