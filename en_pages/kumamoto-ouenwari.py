@@ -7,7 +7,7 @@
 # 中文版的「熊本機票（高雄、台南直飛）」連結是台灣出發的資訊，英文版不放；Klook 不在文字裡點名（Agoda、Booking.com、KKday 照列）。
 # 中文版沒有商品版位，英文版也不放訂房廣告。
 if 'KO' in globals() and '_ko_f' in globals():
-    _EKO_OF = '3b00d348'
+    _EKO_OF = '9c04451c'
 
     _eko_md = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}'
     _eko_ymd = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}, {d.year}'

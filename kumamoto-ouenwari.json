@@ -1,6 +1,6 @@
 {
   "_說明": "熊本ふっこう応援割（熊本縣住宿補助）。只收熊本縣與官方特設網站寫明的事。OTA 名單的販售狀態會變，checked 超過 7 天建置時會提醒回查；第 2 彈 stay_to 過後頁面頂部自動改成已結束。",
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "src": {
     "site": "https://kumamoto-ouenwari.com/",
     "ota": "https://kumamoto-ouenwari.com/ota-list.html",
@@ -19,10 +19,10 @@
     {"name": "第 1 彈", "sale": "2026-09-15", "stay_from": "2026-10-01", "stay_to": "2026-12-26"},
     {"name": "第 2 彈", "sale": "2026-12-01", "stay_from": "2027-01-04", "stay_to": "2027-02-22"}
   ],
-  "hotels": {"count": 993, "w1_on": 714, "w1_soldout": 275, "w2_on": 550, "w2_soldout": 98, "w2_dated": 93, "w2_none": 251},
-  "_ota說明": "每筆是 [名稱, 網址, 第 1 彈狀態, 第 2 彈狀態]；第 2 彈公布了開賣時間的寫成 {sale, time}。依官方 12/13 版名單（10 家，J-TRIP、e-myholiday、NAVITIME、令和トラベル已不在名單上）。",
+  "hotels": {"count": 993, "w1_on": 707, "w1_soldout": 282, "w2_on": 535, "w2_soldout": 109, "w2_dated": 99, "w2_none": 250},
+  "_ota說明": "每筆是 [名稱, 網址, 第 1 彈狀態, 第 2 彈狀態]；第 2 彈公布了開賣時間的寫成 {sale, time}。依官方 12/15 版名單（10 家，J-TRIP、e-myholiday、NAVITIME、令和トラベル已不在名單上）。樂天第 2 彈官方名單仍寫「12月14日（月）10:00発売」，但樂天自己的活動頁 12/15 顯示 4 種應援割優惠券都已「先着利用上限に達しました」，所以標完売（樂天寫額滿後可能追加發券）。",
   "ota": [
-    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売", {"sale": "2026-12-14", "time": "上午 10 點"}],
+    ["樂天旅遊（楽天トラベル）", "https://travel.rakuten.co.jp/special/kyushuouen/kumamoto/", "完売", "完売"],
     ["Jalan（じゃらん）", "https://www.jalan.net/kyushu-shien/", "完売", "完売"],
     ["一休", "https://www.ikyu.com/", "完売", {"sale": "2026-12-10", "time": "中午 12 點"}],
     ["Rurubu Travel（るるぶトラベル，JTB）", "https://www.rurubu.travel/theme/kyushu_fukkou_campaign/", "完売", "完売"],

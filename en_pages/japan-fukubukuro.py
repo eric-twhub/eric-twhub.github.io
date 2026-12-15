@@ -4,7 +4,7 @@
 # _EFK_OF 是翻譯當時 fukubukuro.json（不含 _ 開頭的註解與 checked）的雜湊：中文改了會印「英文版待更新」。
 # 一晚怎麼排、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。中文版沒有平台商品，英文版也不放。
 if 'FKB' in globals():
-    _EFK_OF = 'a7099180'
+    _EFK_OF = '38c56bfb'
     _efk_src = {k: v for k, v in FKB.items() if not k.startswith('_') and k != 'checked'}
     _efk_h = hashlib.sha1(json.dumps(_efk_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _efk_h != _EFK_OF:
@@ -61,7 +61,8 @@ if 'FKB' in globals():
                          "are cancelled. Whether they'll be sold in store, and when, will be announced once decided.")},
      'daimaru-kyoto': {'name': 'Daimaru Kyoto',
                        'text': ("Closes at 18:00 on Dec 31, closed Jan 1 and 2, open from Jan 3. There's one way of buying that suits visitors: pay online, "
-                                'then pick up in the basement on Jan 3, 15:00 to 20:00. The order page only goes live on Dec 14, and the conditions will only be visible then.')},
+                                'then pick up at Umaimon-dokoro in the basement on Jan 3, 15:00 to 20:00. Orders close at 10:00 on Dec 26 (Japan time). '
+                                "Orders go through the Daimaru Matsuzakaya online store; the lucky bag page doesn't say whether overseas credit cards work or whether a Japanese address is needed.")},
      'bic': {'name': 'Bic Camera',
              'text': ('Last year (2026), lucky boxes went on sale from Jan 1, with items and start times varying by store; popular boxes such as iPhone and iPad '
                       'were drawn by lottery even in store. To enter the online lottery you needed a purchase history with Bic.')},
@@ -87,6 +88,7 @@ if 'FKB' in globals():
      'Mister Donut 東京、神奈川、千葉、埼玉開放網路預約（到 12/14）': 'Mister Donut online reservations open for Tokyo, Kanagawa, Chiba and Saitama (until Dec 14)',
      '大丸京都「網路付款、1/3 店頭取貨」訂購頁上線': "Daimaru Kyoto's 'pay online, pick up in store on Jan 3' order page goes live",
      'Mister Donut 關西開放網路預約（到 12/18）': 'Mister Donut online reservations open for Kansai (until Dec 18)',
+     '大丸京都「網路付款、1/3 店頭取貨」訂購 10:00 截止': "Daimaru Kyoto's 'pay online, pick up in store on Jan 3' orders close at 10:00",
      'Mister Donut 九州、沖縄、中四國開放網路預約（到 12/20）': 'Mister Donut online reservations open for Kyushu, Okinawa, Chugoku and Shikoku (until Dec 20)',
      'Mister Donut 店頭開賣（各店陸續）': 'Mister Donut in-store sales begin (store by store)',
      'Komeda、Disney Store 店頭開賣；多數百貨休館': 'Komeda and Disney Store in-store sales begin; most department stores are closed',
