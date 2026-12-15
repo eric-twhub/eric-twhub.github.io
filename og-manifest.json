@@ -21,13 +21,13 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,975 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$3,375 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,813 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$6,213 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜直飛要 NT$8,970，飛福岡轉乘只要 NT$8,017"
+   "title": "熊本機票｜直飛要 NT$8,970，飛福岡轉乘只要 NT$8,417"
   },
   {
    "slug": "oita",
@@ -728,14 +728,14 @@
   {
    "slug": "deals-2026-12-15-taipei-okinawa",
    "url": "/deals/2026-12-15-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,975 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,975 來回含稅｜台灣虎航 01/05 出發"
+   "h1": "台北飛沖繩 NT$3,375 來回含稅｜台灣虎航 01/12 出發",
+   "title": "台北飛沖繩 NT$3,375 來回含稅｜台灣虎航 01/12 出發"
   },
   {
    "slug": "deals-2026-12-15-taichung-okinawa",
    "url": "/deals/2026-12-15-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 01/04 出發",
-   "title": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 01/04 出發"
+   "h1": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 12/28 出發"
   },
   {
    "slug": "deals-2026-12-15-tainan-okinawa",
@@ -746,8 +746,8 @@
   {
    "slug": "deals-2026-12-15-taipei-fukuoka",
    "url": "/deals/2026-12-15-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,813 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台北飛福岡 NT$5,813 來回含稅｜台灣虎航 12/28 出發"
+   "h1": "台北飛福岡 NT$6,213 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台北飛福岡 NT$6,213 來回含稅｜台灣虎航 12/28 出發"
   },
   {
    "slug": "deals-2026-12-15-taipei-tokyo",
@@ -770,8 +770,8 @@
   {
    "slug": "deals-2026-12-15-transfer-fukuoka-kumamoto",
    "url": "/deals/2026-12-15-transfer-fukuoka-kumamoto/",
-   "h1": "飛福岡轉乘去熊本，比直飛省 NT$953",
-   "title": "飛福岡轉乘去熊本，比直飛省 NT$953"
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$553",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$553"
   },
   {
    "slug": "apple-japan-price",
@@ -909,7 +909,7 @@
    "slug": "japan-park-ticket",
    "url": "/japan-park-ticket/",
    "h1": "日本樂園門票，怎麼買比較便宜？",
-   "title": "日本樂園門票怎麼買？迪士尼 177 天逐日票價、USJ、哈利波特與寶可夢樂園"
+   "title": "日本樂園門票怎麼買？迪士尼 126 天逐日票價、USJ、哈利波特與寶可夢樂園"
   },
   {
    "slug": "japan-flight-good-times",
@@ -3561,7 +3561,7 @@
    "slug": "en-japan-park-ticket",
    "url": "/en/japan-park-ticket/",
    "h1": "Japan theme park tickets: which days are cheaper?",
-   "title": "Japan Theme Park Tickets: 177 Days of Tokyo Disney Prices, USJ, Harry Potter Studio Tour and PokéPark KANTO"
+   "title": "Japan Theme Park Tickets: 126 Days of Tokyo Disney Prices, USJ, Harry Potter Studio Tour and PokéPark KANTO"
   },
   {
    "slug": "en-japan-pokemon-cafe",
