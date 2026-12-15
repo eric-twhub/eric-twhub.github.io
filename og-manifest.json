@@ -15,7 +15,7 @@
    "slug": "osaka",
    "url": "/osaka/",
    "h1": "台灣飛大阪機票，票價每天更新",
-   "title": "大阪機票｜台灣飛大阪最低 NT$6,987 來回含稅（2026年更新）"
+   "title": "大阪機票｜台灣飛大阪最低 NT$6,984 來回含稅（2026年更新）"
   },
   {
    "slug": "okinawa",
@@ -39,7 +39,7 @@
    "slug": "sapporo",
    "url": "/sapporo/",
    "h1": "台灣飛札幌機票，票價每天更新",
-   "title": "札幌機票｜台灣飛札幌最低 NT$11,258 來回含稅（2026年更新）"
+   "title": "札幌機票｜台灣飛札幌最低 NT$11,253 來回含稅（2026年更新）"
   },
   {
    "slug": "sendai",
@@ -93,7 +93,7 @@
    "slug": "okayama",
    "url": "/okayama/",
    "h1": "台灣飛岡山機票，票價每天更新",
-   "title": "岡山機票｜台灣飛岡山最低 NT$6,299 單程含稅（2026年更新）"
+   "title": "岡山機票｜台灣飛岡山最低 NT$5,799 單程含稅（2026年更新）"
   },
   {
    "slug": "yonago",
@@ -726,50 +726,44 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-15-taipei-okinawa",
-   "url": "/deals/2026-12-15-taipei-okinawa/",
+   "slug": "deals-2026-12-16-taipei-okinawa",
+   "url": "/deals/2026-12-16-taipei-okinawa/",
    "h1": "台北飛沖繩 NT$3,375 來回含稅｜台灣虎航 01/12 出發",
    "title": "台北飛沖繩 NT$3,375 來回含稅｜台灣虎航 01/12 出發"
   },
   {
-   "slug": "deals-2026-12-15-taichung-okinawa",
-   "url": "/deals/2026-12-15-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台中飛沖繩 NT$4,329 來回含稅｜台灣虎航 12/28 出發"
-  },
-  {
-   "slug": "deals-2026-12-15-tainan-okinawa",
-   "url": "/deals/2026-12-15-tainan-okinawa/",
+   "slug": "deals-2026-12-16-tainan-okinawa",
+   "url": "/deals/2026-12-16-tainan-okinawa/",
    "h1": "台南飛沖繩 NT$4,390 來回含稅｜台灣虎航 12/27 出發",
    "title": "台南飛沖繩 NT$4,390 來回含稅｜台灣虎航 12/27 出發"
   },
   {
-   "slug": "deals-2026-12-15-taipei-fukuoka",
-   "url": "/deals/2026-12-15-taipei-fukuoka/",
+   "slug": "deals-2026-12-16-taichung-okinawa",
+   "url": "/deals/2026-12-16-taichung-okinawa/",
+   "h1": "台中飛沖繩 NT$4,829 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台中飛沖繩 NT$4,829 來回含稅｜台灣虎航 12/28 出發"
+  },
+  {
+   "slug": "deals-2026-12-16-taipei-fukuoka",
+   "url": "/deals/2026-12-16-taipei-fukuoka/",
    "h1": "台北飛福岡 NT$6,353 來回含稅｜台灣虎航 12/28 出發",
    "title": "台北飛福岡 NT$6,353 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-15-taipei-tokyo",
-   "url": "/deals/2026-12-15-taipei-tokyo/",
-   "h1": "台北飛東京 NT$8,739 來回含稅｜酷航 12/28 出發",
-   "title": "台北飛東京 NT$8,739 來回含稅｜酷航 12/28 出發"
+   "slug": "deals-2026-12-16-kaohsiung-tokyo",
+   "url": "/deals/2026-12-16-kaohsiung-tokyo/",
+   "h1": "高雄飛東京 NT$9,514 來回含稅｜台灣虎航 12/27 出發",
+   "title": "高雄飛東京 NT$9,514 來回含稅｜台灣虎航 12/27 出發"
   },
   {
-   "slug": "deals-2026-12-15-kaohsiung-tokyo",
-   "url": "/deals/2026-12-15-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,517 來回含稅｜台灣虎航 12/27 出發",
-   "title": "高雄飛東京 NT$9,517 來回含稅｜台灣虎航 12/27 出發"
-  },
-  {
-   "slug": "deals-2026-12-15-transfer-tokyo-sendai",
-   "url": "/deals/2026-12-15-transfer-tokyo-sendai/",
+   "slug": "deals-2026-12-16-transfer-tokyo-sendai",
+   "url": "/deals/2026-12-16-transfer-tokyo-sendai/",
    "h1": "飛東京轉乘去仙台，比直飛省 NT$10,306",
    "title": "飛東京轉乘去仙台，比直飛省 NT$10,306"
   },
   {
-   "slug": "deals-2026-12-15-transfer-fukuoka-kumamoto",
-   "url": "/deals/2026-12-15-transfer-fukuoka-kumamoto/",
+   "slug": "deals-2026-12-16-transfer-fukuoka-kumamoto",
+   "url": "/deals/2026-12-16-transfer-fukuoka-kumamoto/",
    "h1": "飛福岡轉乘去熊本，比直飛省 NT$413",
    "title": "飛福岡轉乘去熊本，比直飛省 NT$413"
   },
