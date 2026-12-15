@@ -4285,7 +4285,7 @@ _STK_PREFIX = sorted({
     '/sapporo/jolijo/': 'st/girl', '/osaka/splash/': 'st/girl', '/osaka/burlesque/': 'st/girl', '/nagoya/burlesque/': 'st/girl', '/tokyo/rockza/': 'st/girl', '/osaka/toyo-show/': 'st/girl', '/tokyo/samurai-restaurant/': 'st/samurai',
     '/japan-weather/': 'st/calendar', '/taiwan-weather/': 'st/calendar', '/airport-lounge/': 'st/plane',
     '/japan-burton-rental/': 'st/skier', '/japan-ski-': 'st/skier', '/japan-ski/': 'st/skier',
-    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
+    '/japan-sumo/': 'st/sumo', '/japan-kabuki/': 'st/samurai', '/japan-concert-ticket/': 'st/lights', '/japan-npb-ticket/': 'st/baseball', '/japan-tattoo-onsen/': 'st/rotenburo', '/japan-keiba/': 'st/horse', '/japan-maid-cafe/': 'st/omurice', '/tokyo/yakatabune/': 'st/yakata', '/japan-pachinko/': 'st/pachinko', '/japan-poker/': 'st/gamepad', '/japan-secondhand-shop/': 'st/shop', '/japan-game-center/': 'st/claw', '/japan-jr-pass/': 'st/shinkansen', '/japan-shinkansen-luggage/': 'st/shinkansen', '/japan-smart-ex/': 'st/shinkansen', '/japan-disney-dpa/': 'st/ferris', '/japan-tateyama-kurobe/': 'st/alps', '/japan-kamikochi/': 'st/alps', '/kumamoto/ouenwari/': 'st/hotel', '/tokyo/oshiage-food/': 'st/omurice', '/tokyo/kinshicho-food/': 'st/omurice', '/tokyo/shinjuku-food/': 'st/omurice', '/tokyo/shibuya-food/': 'st/omurice', '/tokyo/ikebukuro-food/': 'st/omurice', '/tokyo/ueno-food/': 'st/omurice', '/tokyo/asakusa-food/': 'st/omurice', '/tokyo/ginza-food/': 'st/omurice', '/tokyo/tokyo-station-food/': 'st/omurice', '/tokyo/akihabara-food/': 'st/omurice', '/osaka/umeda-food/': 'st/omurice', '/osaka/namba-food/': 'st/omurice', '/osaka/shinsaibashi-food/': 'st/omurice', '/osaka/tennoji-food/': 'st/omurice', '/osaka/shin-osaka-food/': 'st/omurice', '/osaka/tsuruhashi-food/': 'st/omurice', '/osaka/shinsekai-food/': 'st/omurice', '/osaka/nipponbashi-food/': 'st/omurice', '/kyoto/kyoto-station-food/': 'st/omurice', '/kyoto/kawaramachi-food/': 'st/omurice', '/kyoto/gion-shijo-food/': 'st/omurice', '/kyoto/shijo-food/': 'st/omurice', '/kyoto/sanjo-food/': 'st/omurice', '/kyoto/kiyomizu-gojo-food/': 'st/omurice', '/kyoto/nijo-food/': 'st/omurice', '/kyoto/fushimi-inari-food/': 'st/omurice', '/kyoto/demachiyanagi-food/': 'st/omurice', '/kyoto/arashiyama-food/': 'st/omurice', '/fukuoka/hakata-food/': 'st/omurice', '/fukuoka/tenjin-food/': 'st/omurice', '/nagoya/nagoya-station-food/': 'st/omurice', '/nagoya/sakae-food/': 'st/omurice', '/sapporo/sapporo-station-food/': 'st/omurice', '/sapporo/susukino-food/': 'st/omurice', '/tokyo/shinagawa-food/': 'st/omurice', '/tokyo/omotesando-food/': 'st/omurice', '/tokyo/kichijoji-food/': 'st/omurice', '/tokyo/nakameguro-food/': 'st/omurice', '/tokyo/shimokitazawa-food/': 'st/omurice', '/japan-ghibli-': 'st/forest', '/japan-pokemon-cafe/': 'st/cafe',
     '/japan-pokepark-kanto/': 'st/ferris', '/japan-park-ticket/': 'st/ferris',
     '/japan-nintendo-museum/': 'st/gamepad', '/japan-fujiko-museum/': 'st/museum',
     '/japan-harry-potter-tokyo/': 'st/owl', '/japan-shibuya-sky/': 'st/rooftop',
@@ -5159,7 +5159,7 @@ for slug,name,codes,reg,hotelcity in CITIES:
                      f'<a href="{U("/tokyo/worth-flying-for/")}">東京值得為它再飛一次的 45 家店</a>'
                      f'（Threads 上七千多則回覆挑出來的，每家都查過官方地址與公休，'
                      f'其中一家已經歇業）。</p>')
-        if slug in ('tokyo', 'osaka', 'kyoto') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
+        if slug in ('tokyo', 'osaka', 'kyoto', 'fukuoka', 'nagoya', 'sapporo') and os.path.exists('station-food.json') and any(F.get('city', 'tokyo') == slug for F in json.load(open('station-food.json', encoding='utf-8'))['stations'].values()):
             _fdp = {s: F for s, F in json.load(open('station-food.json', encoding='utf-8'))['stations'].items() if F.get('city', 'tokyo') == slug}
             body += (f'<p class="lede">住哪一站就吃哪一站：'
                      + '、'.join(f'<a href="{U(f"/{slug}/{s}-food/")}">{F.get("name", F["station"] + "站")}美食</a>' for s, F in _fdp.items())
@@ -43562,12 +43562,17 @@ _FD_HY = {'curry': '咖哩', 'french': '法式', 'sushi': '壽司', 'wagashi': '
           'toriryori': '雞料理', 'okonomiyaki': '大阪燒', 'gyoza': '餃子'}
 _FD_AW = {'gold': '金獎', 'silver': '銀獎', 'bronze': '銅獎'}
 _FD_TAG = (('提供多語言菜單', '多語言菜單'), ('有多語言服務人員', '多語言店員'), ('可信用卡付款', '可刷卡'))
-_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）', 'kawaramachi': '（四條河原町、錦市場一帶）', 'gion-shijo': '（祇園、先斗町一帶）', 'kiyomizu-gojo': '（往清水寺方向）', 'nijo': '（二條城一帶）', 'fushimi-inari': '（伏見稻荷大社）', 'demachiyanagi': '（下鴨神社一帶）', 'arashiyama': '（渡月橋一帶）'}
+_FD_TITLE = {'oshiage': '（晴空塔周邊）', 'asakusa': '（淺草寺周邊）', 'tokyo-station': '（丸之內、八重洲、日本橋）', 'namba': '（道頓堀、千日前）', 'nipponbashi': '（黑門市場周邊）', 'shinsekai': '（通天閣周邊）', 'tennoji': '（阿倍野）', 'kawaramachi': '（四條河原町、錦市場一帶）', 'gion-shijo': '（祇園、先斗町一帶）', 'kiyomizu-gojo': '（往清水寺方向）', 'nijo': '（二條城一帶）', 'fushimi-inari': '（伏見稻荷大社）', 'demachiyanagi': '（下鴨神社一帶）', 'arashiyama': '（渡月橋一帶）', 'omotesando': '（青山、明治神宮前一帶）', 'nakameguro': '（代官山一帶）'}
 _FD_RAMEN = ('拉麵', '沾麵', '油麵/拌麵', '乾擔擔麵')
 # 每個城市：中文名、Trip.com cityId、頁尾「也可以看」的連結
 _FD_CITY = {'tokyo': ('東京', 228, (('/tokyo/observation-decks/', '東京觀景台'), ('/tokyo/worth-flying-for/', '東京值得為它再飛一次的店'))),
             'osaka': ('大阪', 219, (('/osaka/observation-decks/', '大阪觀景台'), ('/osaka/amazing-pass/', '大阪周遊卡怎麼用'))),
-            'kyoto': ('京都', 734, (('/kyoto/observation-decks/', '京都觀景台'), ('/kyoto/nightlife/', '京都晚上去哪')))}
+            'kyoto': ('京都', 734, (('/kyoto/observation-decks/', '京都觀景台'), ('/kyoto/nightlife/', '京都晚上去哪'))),
+            'fukuoka': ('福岡', 248, (('/fukuoka/observation-decks/', '福岡觀景台'), ('/fukuoka/nightlife/', '福岡晚上去哪'))),
+            'nagoya': ('名古屋', 360, (('/nagoya/observation-decks/', '名古屋觀景台'), ('/nagoya/nightlife/', '名古屋晚上去哪'))),
+            'sapporo': ('札幌', 641, (('/sapporo/observation-decks/', '札幌觀景台'), ('/sapporo/nightlife/', '札幌晚上去哪')))}
+# Tabelog 網址裡的都道府縣代碼和本站城市代碼不同的
+_FD_PREF = {'nagoya': 'aichi', 'sapporo': 'hokkaido'}
 
 def _fd_yen(s):
     """Tabelog 台灣版的預算區間「1,000-1,999」「-999」「100,000-」寫成日圓。"""
@@ -43672,7 +43677,7 @@ def _fd_hotels(F, slug, checked, city):
 FD = json.load(open('station-food.json', encoding='utf-8')) if os.path.exists('station-food.json') else {'stations': {}}
 _FD_PAGES = [(s, F.get('city', 'tokyo'), F.get('name', F['station'] + '站')) for s, F in FD['stations'].items()]
 for _fd_slug, F in FD['stations'].items():
-    _ck = FD['checked']
+    _ck = F.get('checked', FD['checked'])  # 後來加的站有自己的查證日
     _st = F['station']
     _city = F.get('city', 'tokyo')
     _cz, _, _more = _FD_CITY[_city]
@@ -43751,11 +43756,11 @@ for _fd_slug, F in FD['stations'].items():
       + '<div class="tldr"><ul>' + ''.join(_tldr) + '</ul></div>'
       + f'<h2>正餐 {len(_main)} 家</h2><p>依 Tabelog 分數由高到低。距離是 Tabelog 標的「最近車站」直線距離，'
         f'最近的不是{_st}站時會寫出是哪一站。</p>'
-      + '<ul class="xl">' + ''.join(_fd_li(r, _st, _city) for r in _main) + '</ul>'
+      + '<ul class="xl">' + ''.join(_fd_li(r, _st, _FD_PREF.get(_city, _city)) for r in _main) + '</ul>'
       + _fd_hotels(F, _fd_slug, _ck, _city)
       + _fd_bus(_fd_slug, _st)
       + f'<h2>甜點、麵包、咖啡 {len(_sw)} 家</h2>'
-      + '<ul class="xl">' + ''.join(_fd_li(r, _st, _city) for r in _sw) + '</ul>'
+      + '<ul class="xl">' + ''.join(_fd_li(r, _st, _FD_PREF.get(_city, _city)) for r in _sw) + '</ul>'
       + '<h2>怎麼挑的</h2><ul class="pick">'
         f'<li>從 Tabelog「{html.escape(F["station_ja"])}」的店家排名依分數排序，正餐取前 30 家、甜點咖啡麵包取前 10 家（{_alp_lk(F["rank"], "Tabelog 排名")}）。</li>'
         '<li>排名前 100 名裡有 Tabelog 百名店標記的全部收，標記上的年份是 Tabelog 寫的入選年度。</li>'
@@ -43770,8 +43775,9 @@ for _fd_slug, F in FD['stations'].items():
       + foot())
     pages.append((f'/{_path}', 0.6))
     print(f'   {_nm}美食頁：', len(_main), len(_sw), '百名店', len(_hy), 'Award', len(_aw), '住宿', len(F['hotels']))
-if FD['stations'] and (_alp_today - _alp_d(FD['checked'])).days > 35:
-    print(f'   ⚠ 車站美食的 Tabelog 資料已經 {(_alp_today - _alp_d(FD["checked"])).days} 天沒回查（{FD["checked"]}），更新 station-food.json')
+_fd_old = min([FD['checked']] + [F['checked'] for F in FD['stations'].values() if F.get('checked')]) if FD['stations'] else None
+if _fd_old and (_alp_today - _alp_d(_fd_old)).days > 35:
+    print(f'   ⚠ 車站美食的 Tabelog 資料最舊的已經 {(_alp_today - _alp_d(_fd_old)).days} 天沒回查（{_fd_old}），更新 station-food.json')
 
 # ---------- 東京迪士尼尊享卡（DPA） ----------
 # 資料在 dpa.json，只收東京迪士尼官網與官方 FAQ。價格逐項列，有 to 的項目過期自動不顯示，
@@ -45619,6 +45625,17 @@ SEARCH_SYN = [
     ['伏見稻荷美食', '伏見稻荷 美食', '伏見稲荷 グルメ', '伏见稻荷美食', '稻荷站美食', '伏見稻荷 餐廳', '伏見稻荷附近 吃什麼', 'fushimi inari food', 'fushimi inari 美食'],
     ['出町柳美食', '出町柳 美食', '出町柳 グルメ', '下鴨神社美食', '下鴨神社 美食', '出町柳 餐廳', 'demachiyanagi food'],
     ['嵐山美食', '嵐山 美食', '岚山美食', '嵐山 グルメ', '嵐山 餐廳', '嵐山 午餐', '嵐山 tabelog', '渡月橋美食', '嵯峨野美食', 'arashiyama food', 'arashiyama 美食'],
+    ['博多站美食', '博多 美食', '博多美食', '博多車站美食', '博多駅 グルメ', '博多 餐廳', '博多 拉麵', '博多 tabelog', '博多 百名店', '博多站 餐廳', 'hakata food', 'hakata 美食'],
+    ['天神美食', '天神 美食', '天神站美食', '天神 グルメ', '天神 餐廳', '天神 拉麵', '天神 tabelog', '天神 百名店', '中洲美食', '中洲 美食', '大名美食', 'tenjin food', 'tenjin 美食'],
+    ['名古屋站美食', '名古屋 美食', '名古屋美食', '名古屋車站美食', '名駅 グルメ', '名古屋駅 グルメ', '名古屋 餐廳', '名古屋站 餐廳', '名古屋 tabelog', '名古屋 百名店', '名古屋 拉麵', 'nagoya food', 'nagoya station food', 'nagoya 美食'],
+    ['榮美食', '榮 美食', '荣美食', '栄 グルメ', '栄美食', '榮站美食', '名古屋榮 美食', '榮 餐廳', '榮 tabelog', '榮 百名店', 'sakae food', 'sakae 美食'],
+    ['札幌站美食', '札幌 美食', '札幌美食', '札幌車站美食', '札幌駅 グルメ', '札幌 餐廳', '札幌站 餐廳', '札幌 tabelog', '札幌 百名店', '札幌 拉麵', 'sapporo food', 'sapporo station food', 'sapporo 美食'],
+    ['薄野美食', '薄野 美食', 'すすきの グルメ', 'すすきの美食', '狸小路美食', '狸小路 美食', '薄野 餐廳', '薄野 拉麵', '薄野 湯咖哩', '薄野 tabelog', 'susukino food', 'susukino 美食'],
+    ['品川美食', '品川 美食', '品川站美食', '品川車站美食', '品川駅 グルメ', '品川 餐廳', '品川 拉麵', '品川 tabelog', '品川 百名店', 'shinagawa food', 'shinagawa 美食'],
+    ['表參道美食', '表參道 美食', '表参道美食', '表参道 グルメ', '表參道 餐廳', '表參道 咖啡', '青山美食', '青山 美食', '原宿美食', '表參道 tabelog', 'omotesando food', 'omotesando 美食'],
+    ['吉祥寺美食', '吉祥寺 美食', '吉祥寺站美食', '吉祥寺 グルメ', '吉祥寺 餐廳', '吉祥寺 拉麵', '吉祥寺 tabelog', '吉祥寺 百名店', '井之頭公園美食', 'kichijoji food', 'kichijoji 美食'],
+    ['中目黑美食', '中目黑 美食', '中目黒美食', '中目黒 グルメ', '中目黑 餐廳', '中目黑 咖啡', '代官山美食', '代官山 美食', '中目黑 tabelog', 'nakameguro food', 'nakameguro 美食'],
+    ['下北澤美食', '下北澤 美食', '下北沢美食', '下北沢 グルメ', '下北澤 餐廳', '下北澤 咖哩', '下北澤 湯咖哩', '下北澤 tabelog', '下北 美食', 'shimokitazawa food', 'shimokitazawa 美食'],
     ['熊本補助', '熊本 補助', '熊本補貼', '熊本住宿補助', '熊本旅遊補助', '熊本應援割', '熊本应援割', '熊本応援割', '熊本復興割', '熊本复兴割', '熊本復興應援割', 'ふっこう応援割', '熊本ふっこう応援割', '九州ふっこう応援割', '九州復興割', '九州應援割', '復興割', '應援割', '应援割', '応援割', '住宿補助', '旅遊補助', '旅行支援', 'ouenwari', 'kumamoto ouenwari'],
     ['上高地', 'かみこうち', 'kamikochi', '河童橋', '大正池', '沢渡', '澤渡', 'さわんど', 'あかんだな', '平湯', '釜トンネル', '明神池'],
     ['屋形船', 'やかたぶね', 'yakatabune', '屋型船', '東京灣遊船', '東京灣晚餐', '隅田川遊船', '隅田川屋形船', '晚餐遊船', '東京遊船晚餐'],
