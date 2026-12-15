@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-15-taichung-okinawa",
- "generated": "2026-12-15 20:15",
+ "generated": "2026-12-15 21:38",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4829,
+   "price": 4329,
    "dep": "2027-01-04",
    "ret": "2027-01-07",
    "dept": "07:10",
@@ -75,7 +75,7 @@
    "air": "JX",
    "airname": "星宇航空",
    "cls": "fsc",
-   "price": 6745,
+   "price": 6743,
    "dep": "2026-12-22",
    "ret": "2026-12-29",
    "dept": "13:15",
@@ -85,7 +85,7 @@
    "dur": 180,
    "dur_to": 90,
    "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/RMQ2212OKA29121?t=JX17979453001797954300000090RMQOKA17985783001798580100000090OKARMQ_939d8c3b33e44ce29fe6b94df5e95338_16945&search_date=15122026&expected_price_uuid=01a277cf-db42-8030-2dfa-9fe7d8c02cbe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QrwE_zckwt2_2ckCXQB_w&expected_price_source=share&expected_price_currency=twd&expected_price=6745&marker=775639"
+   "url": "https://www.aviasales.com/search/RMQ2212OKA29121?t=JX17979453001797954300000090RMQOKA17985783001798580100000090OKARMQ_939d8c3b33e44ce29fe6b94df5e95338_16945&search_date=15122026&expected_price_uuid=01a277cf-db42-8030-2dfa-9fe7d8c02cbe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QrwE_zckwt2_2ckCXQB_w&expected_price_source=share&expected_price_currency=twd&expected_price=6743&marker=775639"
   }
  ]
 }
