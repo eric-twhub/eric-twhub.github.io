@@ -4354,5 +4354,203 @@
   "end": "2026-12-14T23:59+08:00",
   "first_seen": "2026-12-14T23:37+08:00",
   "last_seen": "2026-12-14T23:37+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "景點門票&表演",
+  "value": 4,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "行程 體驗 郵輪",
+  "value": 4,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "Wi-Fi & SIM 卡",
+  "value": 10,
+  "base": null,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "體驗活動",
+  "value": 8,
+  "base": null,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "JR 日本鐵路",
+  "value": 4,
+  "base": null,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "住宿",
+  "value": 2.5,
+  "base": null,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "機票",
+  "value": 2.5,
+  "base": null,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "機場接駁",
+  "value": 15,
+  "base": 6,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "住宿",
+  "value": 12,
+  "base": 4.5,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "租車",
+  "value": 8,
+  "base": 5.5,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "交通・旅遊服務・休閒娛樂・美食飲食・戶外活動・Wi-Fi",
+  "value": 5,
+  "base": 2.5,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "機票(除中國境內外)",
+  "value": 4,
+  "base": 0.8,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "tripcom",
+  "label": "景點門票・玩樂景點",
+  "value": 3.5,
+  "base": 1.5,
+  "start": null,
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "agoda",
+  "label": "eSIM",
+  "value": 20,
+  "base": null,
+  "start": null,
+  "end": "2026-12-17T00:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "agoda",
+  "label": "活動（含機場接送）",
+  "value": 8,
+  "base": 3.5,
+  "start": null,
+  "end": "2026-12-17T00:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "line",
+  "id": "4747522",
+  "label": "KKday (體驗與票券) - LINE旅遊",
+  "value": 8,
+  "base": 2,
+  "start": "2026-12-15T00:00+08:00",
+  "end": "2026-12-15T21:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "line",
+  "id": "4747497",
+  "label": "agoda (住宿) - LINE旅遊",
+  "value": 9,
+  "base": 3,
+  "start": "2026-12-15T00:00+08:00",
+  "end": "2026-12-15T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
+ },
+ {
+  "src": "line",
+  "id": "880049493154",
+  "label": "Hotels.com(住宿)-LINE旅遊",
+  "value": 8.5,
+  "base": 3,
+  "start": "2026-12-15T00:00+08:00",
+  "end": "2026-12-16T23:59+08:00",
+  "first_seen": "2026-12-15T10:15+08:00",
+  "last_seen": "2026-12-15T10:15+08:00"
  }
 ]
