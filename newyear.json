@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13",
+ "checked": "2026-12-15",
  "_說明": "日本跨年 2026～27 店家、銀行、郵局、交通、付費景點 12/29～1/4 營業與班次。kind：announced＝業者自己的 2026-27 公告或官網日曆；rule＝官網常設規則或法令；unverified＝還沒公布或讀不到，days 留空，不可拿去年的時間填。days 只放來源寫明的日期；summary 裡標「推算」的是照常規推，不是公告。announced 為頁面標示的公告日，null 表示頁面沒寫日期。範圍依 12/2 協議只含營業時間與班次，不含倒數、初詣、除夜の鐘、初日の出特別營業、燈飾。 給讀者看的文字：announced／rule 用 summary，unverified 用 note（null 就自動寫「還沒公布」加去年公布日）。recheck 是回查日，建置時過期會提醒。",
  "items": [
   {
@@ -796,29 +796,41 @@
    "name": "西鐵電車、西鐵巴士",
    "jp": "西日本鉄道",
    "city": "fukuoka",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.nishitetsu.jp/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-31": "跨年夜通宵臨時電車：天神大牟田線各站～太宰府共 29 班，西鐵福岡（天神）～太宰府約 30 分一班",
+    "2027-01-01": "太宰府直通急行「初詣號」每天 29 班（西鐵福岡（天神）發 9 點多到 16 點多，30 分一班）",
+    "2027-01-02": "「初詣號」每天 29 班",
+    "2027-01-03": "「初詣號」每天 29 班"
+   },
+   "src": "https://www.nishitetsu.jp/userfiles/information/5f067258de4624bfd7db5b61bec1ff0a.pdf",
+   "announced": "2026-12-01",
    "last_year_src": "https://www.nishitetsu.co.jp/ja/news/news20251210/main/0/link/25_090.pdf",
    "last_year_announced": "2025-12-10",
-   "recheck": "2026-12-15",
-   "note": "去年有天神大牟田線往太宰府的跨年夜臨時電車；今年的還沒公布",
-   "short": "西鐵電車"
+   "recheck": "2026-12-17",
+   "short": "西鐵電車",
+   "summary": "12/31 末班車後到 1/1 首班車前，天神大牟田線各站～太宰府開 29 班臨時電車，西鐵福岡（天神）～太宰府約 30 分一班。1/1～1/3 開太宰府直通急行「初詣號」，每天 29 班。12/30～1/3 的一般班表和西鐵巴士的年末年始班次，官方寫 12/17 起公布。"
   },
   {
    "cat": "subway",
    "name": "橫濱市營地下鐵",
    "jp": "横浜市交通局",
    "city": "yokohama",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.city.yokohama.lg.jp/kotsu/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-30": "土休日ダイヤ",
+    "2026-12-31": "土休日ダイヤ",
+    "2027-01-01": "土休日ダイヤ",
+    "2027-01-02": "土休日ダイヤ",
+    "2027-01-03": "土休日ダイヤ",
+    "2027-01-04": "平日ダイヤ"
+   },
+   "src": "https://www.city.yokohama.lg.jp/kotsu/bus/oshirase/20261226.html",
+   "announced": "2026-12-14",
    "last_year_src": "https://www.city.yokohama.lg.jp/kotsu/bus/oshirase/20251121.files/0026_20251203.pdf",
    "last_year_announced": "2025-12-03",
-   "recheck": "2026-12-15",
-   "note": "去年 12/30～1/4 全線假日班表；今年的還沒公布"
+   "recheck": null,
+   "summary": "藍線、綠線 12/30～1/3 走假日班表，1/4 起恢復平日班表。"
   },
   {
    "cat": "rail",
@@ -851,7 +863,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-15",
+   "recheck": "2026-12-19",
    "note": "年末年始班表還沒公布"
   },
   {

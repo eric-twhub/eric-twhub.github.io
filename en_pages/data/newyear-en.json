@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "cec99326",
+ "_of": "3f281b6e",
  "items": {
   "LUMINE": {"_h": "a8b25d42",
    "name": "LUMINE",
@@ -227,16 +227,28 @@
    "days": {},
    "note": "Last year it ran the weekend/holiday timetable Dec 30 to Jan 4, with extra New Year trains between 0:00 and 2:00 on Jan 1 (not all night); this year's isn't announced yet"
   },
-  "西鐵電車、西鐵巴士": {"_h": "fca4a81d",
+  "西鐵電車、西鐵巴士": {"_h": "a58f5371",
    "name": "Nishitetsu trains and buses",
    "short": "Nishitetsu trains",
-   "days": {},
-   "note": "Last year there were extra New Year's Eve trains on the Tenjin Omuta Line toward Dazaifu; this year's aren't announced yet"
+   "days": {
+    "2026-12-31": "All-night extra trains: 29 trains between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu",
+    "2027-01-01": "\"Hatsumode\" through express to Dazaifu, 29 trains a day (from Nishitetsu Fukuoka (Tenjin) every 30 minutes, roughly 9:00 to 16:00)",
+    "2027-01-02": "\"Hatsumode\" express, 29 trains a day",
+    "2027-01-03": "\"Hatsumode\" express, 29 trains a day"
+   },
+   "summary": "From after the last train on Dec 31 until the first train on Jan 1, 29 extra trains run between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu. Jan 1 to 3, the \"Hatsumode\" through express to Dazaifu runs 29 trains a day. Nishitetsu says the regular Dec 30 to Jan 3 train timetable and the New Year bus schedules will be posted from Dec 17"
   },
-  "橫濱市營地下鐵": {"_h": "9cf3127d",
+  "橫濱市營地下鐵": {"_h": "b5d127b7",
    "name": "Yokohama Municipal Subway",
-   "days": {},
-   "note": "Last year all lines ran the weekend/holiday timetable Dec 30 to Jan 4; this year's isn't announced yet"
+   "days": {
+    "2026-12-30": "Weekend/holiday timetable",
+    "2026-12-31": "Weekend/holiday timetable",
+    "2027-01-01": "Weekend/holiday timetable",
+    "2027-01-02": "Weekend/holiday timetable",
+    "2027-01-03": "Weekend/holiday timetable",
+    "2027-01-04": "Weekday timetable"
+   },
+   "summary": "Blue and Green lines run the weekend/holiday timetable Dec 30 to Jan 3, back to the weekday timetable from Jan 4"
   },
   "京王電鐵": {"_h": "780309e2",
    "name": "Keio Electric Railway",
