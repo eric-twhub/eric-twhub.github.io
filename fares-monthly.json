@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 08:11",
+ "generated": "2026-12-16 12:15",
  "origin": "TPE",
  "dests": [
   "TYO",
@@ -25,7 +25,7 @@
   },
   "2027-01": {
    "n": 21,
-   "median": 10071,
+   "median": 10068,
    "low": 4465,
    "enough": true
   },
@@ -36,8 +36,8 @@
    "enough": true
   },
   "2027-03": {
-   "n": 4,
-   "median": 11479,
+   "n": 3,
+   "median": 11990,
    "low": 10092,
    "enough": false
   },
@@ -54,9 +54,9 @@
    "enough": false
   },
   "2027-07": {
-   "n": 3,
-   "median": 11232,
-   "low": 8517,
+   "n": 4,
+   "median": 9874,
+   "low": 6694,
    "enough": false
   },
   "2027-08": {
@@ -73,7 +73,7 @@
   },
   "2027-10": {
    "n": 4,
-   "median": 10008,
+   "median": 10006,
    "low": 9237,
    "enough": false
   },

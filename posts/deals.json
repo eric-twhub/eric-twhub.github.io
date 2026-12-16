@@ -1,12 +1,12 @@
 [
  {
   "slug": "2026-12-16-taipei-okinawa",
-  "title": "台北飛沖繩 NT$3,434 來回含稅｜台灣虎航 01/05 出發",
+  "title": "台北飛沖繩 NT$3,996 來回含稅｜台灣虎航 01/05 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 3434,
+  "price": 3996,
   "air": "台灣虎航",
   "dep": "2027-01-05",
   "ret": "2027-01-09",
@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$5,311（6 天有紀錄），這張低 35%"
+   "1 月出發的票，每天最便宜的平均要 NT$5,404（6 天有紀錄），這張低 26%"
   ],
   "med": 14195,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-05&inbound=OKA-TPE&returnDate=2027-01-09&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 9
   },
   "mbase": {
-   "avg": 5311,
+   "avg": 5404,
    "days": 6,
    "month": 1
   },
@@ -50,14 +50,14 @@
    "廉航低於 NT$6,000",
    "1 月出發的票，每天最便宜的平均要 NT$9,391（21 天有紀錄），這張低 54%"
   ],
-  "med": 9580,
+  "med": 9673,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 6744,
    "hi": 12173,
-   "days": 37
+   "days": 36
   },
   "mbase": {
    "avg": 9391,
@@ -65,7 +65,7 @@
    "month": 1
   },
   "rank": 1,
-  "n": 109
+  "n": 106
  },
  {
   "slug": "2026-12-16-tainan-okinawa",
@@ -165,19 +165,19 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "12 月出發的票，每天最便宜的平均要 NT$11,343（15 天有紀錄），這張低 16%"
+   "12 月出發的票，每天最便宜的平均要 NT$11,342（15 天有紀錄），這張低 16%"
   ],
   "med": 14819,
   "url": "https://www.aviasales.com/search/KHH2712NRT30121?t=GK17983584001798373400000190KHHNRT17986227001798635600000275NRTKHH_253d4b3171a0ee3351f6095971c9a190_23930&search_date=15122026&expected_price_uuid=01a27724-ad1b-8031-2317-5a68dc485985&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RaidziJI0WupUu64qHLA6Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9518&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 9979,
-   "hi": 14265,
+   "lo": 9975,
+   "hi": 14259,
    "days": 36
   },
   "mbase": {
-   "avg": 11343,
+   "avg": 11342,
    "days": 15,
    "month": 12
   },

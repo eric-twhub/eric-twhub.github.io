@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-16-taichung-okinawa",
- "generated": "2026-12-16 16:18",
+ "generated": "2026-12-16 20:21",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -28,8 +28,8 @@
   "廉航低於 NT$6,000",
   "1 月出發的票，每天最便宜的平均要 NT$9,391（21 天有紀錄），這張低 54%"
  ],
- "med": 9580,
- "n_rt": 109,
+ "med": 9673,
+ "n_rt": 106,
  "others": [
   {
    "o": "RMQ",
