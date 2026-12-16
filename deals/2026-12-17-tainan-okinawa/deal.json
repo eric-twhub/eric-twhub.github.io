@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-17-tainan-okinawa",
- "generated": "2026-12-17 06:48",
+ "generated": "2026-12-17 07:42",
  "kind": "fare",
  "origin": "tainan",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5459,
+  "price": 4896,
   "dep": "2026-12-27",
   "ret": "2026-12-31",
   "dept": "15:20",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 5459,
+ "med": 4896,
  "n_rt": 1,
  "others": []
 }
