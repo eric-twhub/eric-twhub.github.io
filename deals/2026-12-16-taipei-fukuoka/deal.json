@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-16-taipei-fukuoka",
- "generated": "2026-12-16 04:23",
+ "generated": "2026-12-16 15:39",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6353,
+  "price": 6363,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "dept": "06:45",
