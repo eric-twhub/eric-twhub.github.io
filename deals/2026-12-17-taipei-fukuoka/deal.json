@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-17-taipei-fukuoka",
- "generated": "2026-12-17 07:42",
+ "generated": "2026-12-17 15:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5313,
+  "price": 3826,
   "dep": "2027-01-05",
   "ret": "2027-01-10",
   "dept": "13:40",
@@ -25,31 +25,11 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "廉航低於 NT$6,000",
-  "這條航線平常最低落在 NT$5,822–NT$12,061，這張是近期 12 筆紀錄中第 1 低"
+  "廉航低於 NT$6,000"
  ],
- "med": 17378,
- "n_rt": 12,
+ "med": 22122,
+ "n_rt": 9,
  "others": [
-  {
-   "o": "TPE",
-   "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 5822,
-   "dep": "2026-12-28",
-   "ret": "2027-01-01",
-   "dept": "06:45",
-   "rett": "10:55",
-   "rt": true,
-   "tr": 0,
-   "dur": 300,
-   "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "FUK",
@@ -71,20 +51,38 @@
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "TW",
-   "airname": "德威航空",
+   "air": "IT",
+   "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 10511,
-   "dep": "2026-12-17",
-   "ret": "2026-12-21",
-   "dept": "14:25",
-   "rett": "10:55",
+   "price": 12061,
+   "dep": "2027-01-29",
+   "ret": "2027-02-01",
+   "dept": "06:35",
+   "rett": "08:10",
    "rt": true,
-   "tr": 1,
-   "dur": 1505,
-   "dur_to": 185,
-   "gate": "Vayama",
-   "url": "https://www.aviasales.com/search/TPE1712FUK21121?t=IT17975175001797601500001340TPECJUFUK17978505001797856800000165FUKTPE_6d250e349d925ec367063c2c64314863_26395&search_date=13122026&expected_price_uuid=01a26f9d-1b9f-8040-65bf-c33e04e6d513&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=geKCYV4Kr1gwYqeC0flkMw&expected_price_source=share&expected_price_currency=twd&expected_price=10511&marker=775639"
+   "tr": 2,
+   "dur": 1160,
+   "dur_to": 180,
+   "gate": "Gotogate",
+   "url": "https://www.aviasales.com/search/TPE2901FUK01021?t=UO18012045001801243200000585TPEISGFUK18014694001801500300000575FUKHKGTPE_97c8c80b088195191fc04b5e3b98e8fa_30037&search_date=10122026&expected_price_uuid=01a25fbb-d954-8040-a8f0-6810725b37d0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RhwvdhSJ1xxIdd1b7xkvpQ&expected_price_source=share&expected_price_currency=twd&expected_price=12061&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "UO",
+   "airname": "香港快運",
+   "cls": "lcc",
+   "price": 12635,
+   "dep": "2027-01-25",
+   "ret": "2027-01-30",
+   "dept": "14:50",
+   "rett": "20:45",
+   "rt": true,
+   "tr": 2,
+   "dur": 2580,
+   "dur_to": 310,
+   "gate": "Farera",
+   "url": "https://www.aviasales.com/search/TPE2501FUK30011?t=UO18008886001800964500001205TPEHKGFUK18013419001801420800001375FUKOKATPE_7a1db302e768ec2540e55b0f7f01f857_31523&search_date=10122026&expected_price_uuid=01a25f51-9c13-8040-6a78-ddb7664042d6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cXKtRlphwOeOFnuWn7lO5Q&expected_price_source=share&expected_price_currency=twd&expected_price=12635&marker=775639"
   }
  ]
 }

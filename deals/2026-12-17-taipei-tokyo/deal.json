@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-17-taipei-tokyo",
- "generated": "2026-12-17 07:42",
+ "generated": "2026-12-17 15:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,29 +24,11 @@
   "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984682001798482600000180TPENRT17988423001798853400000245NRTTPE_edf95e71d136db914a0228892b693f50_21933&search_date=13122026&expected_price_uuid=01a26dfd-c519-8030-aa68-12780767fc51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AX4IOEe9vsN0MXpMZGgBXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8739&marker=775639"
  },
  "reasons": [
-  "這條航線平常最低落在 NT$9,364–NT$12,956，這張是近期 33 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$10,074–NT$12,956，這張是近期 30 筆紀錄中第 1 低"
  ],
- "med": 13323,
- "n_rt": 33,
+ "med": 13860,
+ "n_rt": 30,
  "others": [
-  {
-   "o": "TPE",
-   "d": "TYO",
-   "air": "MM",
-   "airname": "樂桃航空",
-   "cls": "lcc",
-   "price": 9364,
-   "dep": "2027-01-15",
-   "ret": "2027-01-18",
-   "dept": "18:20",
-   "rett": "15:40",
-   "rt": true,
-   "tr": 2,
-   "dur": 2345,
-   "dur_to": 245,
-   "gate": "eSky",
-   "url": "https://www.aviasales.com/search/TPE1501NRT18011?t=GK18000372001800110700001165TPEOKANRT18002868001800354000001180NRTOKATPE_ad23470fc6888a0c49680402ef087bf2_23234&search_date=10122026&expected_price_uuid=01a25d45-28fb-8040-6378-d72d48a85d60&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OsQFTxsXWafXsviYnjllkQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9364&marker=775639"
-  },
   {
    "o": "TPE",
    "d": "TYO",
@@ -68,20 +50,38 @@
   {
    "o": "TPE",
    "d": "TYO",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 10074,
+   "dep": "2027-01-17",
+   "ret": "2027-01-21",
+   "dept": "18:20",
+   "rett": "14:00",
+   "rt": true,
+   "tr": 2,
+   "dur": 2820,
+   "dur_to": 230,
+   "gate": "eSky",
+   "url": "https://www.aviasales.com/search/TPE1701NRT21011?t=MM18002100001800306000001540TPEOKANRT18005400001800613200001280NRTOKATPE_8c1db3d03c97e284eaea61eb775adaa4_25239&search_date=16122026&expected_price_uuid=01a27c72-14f5-8040-6f65-95b6347d1aee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2LMnDNONxOLs0BKrg27ofw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=10074&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "TYO",
    "air": "VZ",
    "airname": "泰越捷航空",
    "cls": "lcc",
-   "price": 10016,
-   "dep": "2027-01-15",
-   "ret": "2027-01-18",
+   "price": 10081,
+   "dep": "2027-01-16",
+   "ret": "2027-01-26",
    "dept": "14:45",
-   "rett": "05:45",
+   "rett": "08:30",
    "rt": true,
    "tr": 1,
    "dur": 660,
-   "dur_to": 215,
+   "dur_to": 225,
    "gate": "Vayama",
-   "url": "https://www.aviasales.com/search/TPE1501HND18011?t=MM18000243001800052500000410TPEOKAHND18002511001800262500000250HNDTPE_0a1429df3ba58863f03a930db94e1577_24853&search_date=10122026&expected_price_uuid=01a25d45-28fb-8040-6378-d72d48a85d60&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OQxTFL25OwKMkeUZEizAVA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=10016&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1601NRT26011?t=GK18001107001800138300000400TPEOKANRT18009522001800964200000260NRTTPE_2366b77fd9f3797ff6a4fe0eb01c11ec_25144&search_date=11122026&expected_price_uuid=01a2636c-9299-8040-abe4-033b49f11046&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0hCaPpxmtuBg32S7N2gwXA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=10081&marker=775639"
   }
  ]
 }

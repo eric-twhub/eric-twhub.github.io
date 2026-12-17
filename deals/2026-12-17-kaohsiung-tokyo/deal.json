@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-17-kaohsiung-tokyo",
- "generated": "2026-12-17 07:42",
+ "generated": "2026-12-17 15:12",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH2712NRT30121?t=GK17983584001798373400000190KHHNRT17986227001798635600000275NRTKHH_253d4b3171a0ee3351f6095971c9a190_23930&search_date=15122026&expected_price_uuid=01a27724-ad1b-8031-2317-5a68dc485985&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RaidziJI0WupUu64qHLA6Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9518&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$11,344（15 天有紀錄），這張低 16%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,325（14 天有紀錄），這張低 16%"
  ],
- "med": 14820,
- "n_rt": 208,
+ "med": 14804,
+ "n_rt": 206,
  "others": [
   {
    "o": "KHH",
@@ -68,20 +68,20 @@
   {
    "o": "KHH",
    "d": "TYO",
-   "air": "GK",
-   "airname": "捷星日本",
+   "air": "IT",
+   "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 9893,
-   "dep": "2026-12-27",
-   "ret": "2027-01-03",
-   "dept": "15:10",
-   "rett": "09:25",
+   "price": 9552,
+   "dep": "2026-12-29",
+   "ret": "2027-01-05",
+   "dept": "08:00",
+   "rett": "13:30",
    "rt": true,
    "tr": 0,
-   "dur": 485,
-   "dur_to": 210,
-   "gate": "City.Travel",
-   "url": "https://www.aviasales.com/search/KHH2712NRT03011?t=GK17983842001798400400000210KHHNRT17989683001798981200000275NRTKHH_3770c8808f4e0b9a3d49960d3d5b8a5d_24906&search_date=14122026&expected_price_uuid=01a276f1-b564-8040-a3fe-c545154124fc&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gkwRPE7nY1rNXyb99wc9EQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9893&marker=775639"
+   "dur": 460,
+   "dur_to": 190,
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/KHH2912NRT05011?t=FD17985312001798546200000190KHHNRT17991558001799168400000270NRTKHH_fff3616130645c2c59fbed63eed3e01e_24165&search_date=16122026&expected_price_uuid=01a28140-6767-8030-22e7-f4f09333854a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZELWiYrKdD3C1tshor_oqw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9552&marker=775639"
   }
  ]
 }
