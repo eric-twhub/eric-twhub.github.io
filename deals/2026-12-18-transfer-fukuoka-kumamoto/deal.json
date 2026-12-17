@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-18-transfer-fukuoka-kumamoto",
- "generated": "2026-12-18 01:00",
+ "generated": "2026-12-18 01:25",
  "kind": "transfer",
  "city": "kumamoto",
  "via": "fukuoka",
@@ -12,7 +12,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4926,
+  "price": 5326,
   "dep": "2027-01-05",
   "ret": "2027-01-10",
   "dept": "13:40",
@@ -32,14 +32,14 @@
  "rate_at": "2026-12-17 08:02",
  "fare_gate": "Tigerair Taiwan",
  "tc_alt": {
-  "price": 31898,
+  "price": 31903,
   "airname": "日本航空",
   "dep": "2026-12-28",
-  "total": 34100
+  "total": 34105
  },
  "route": "博多 → 熊本",
  "mode": "九州新幹線",
  "tm": "約 40 分",
- "total": 7128,
- "save": 1842
+ "total": 7528,
+ "save": 1442
 }
