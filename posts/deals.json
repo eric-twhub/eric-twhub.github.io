@@ -55,7 +55,7 @@
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 6744,
+   "lo": 7491,
    "hi": 12173,
    "days": 36
   },
@@ -65,7 +65,7 @@
    "month": 12
   },
   "rank": 1,
-  "n": 103
+  "n": 101
  },
  {
   "slug": "2026-12-18-taipei-fukuoka",
@@ -131,20 +131,20 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$10,074–NT$12,956，這張是近期 33 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$10,074–NT$13,961，這張是近期 37 筆紀錄中第 1 低"
   ],
-  "med": 14012,
+  "med": 14397,
   "url": "https://www.aviasales.com/search/TPE2812NRT01011?t=GK17984682001798482600000180TPENRT17988423001798853400000245NRTTPE_edf95e71d136db914a0228892b693f50_21933&search_date=13122026&expected_price_uuid=01a26dfd-c519-8030-aa68-12780767fc51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AX4IOEe9vsN0MXpMZGgBXg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8739&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 10074,
-   "hi": 12956,
-   "days": 8
+   "hi": 13961,
+   "days": 9
   },
   "mbase": null,
   "rank": 1,
-  "n": 33
+  "n": 37
  },
  {
   "slug": "2026-12-18-kaohsiung-tokyo",
@@ -167,7 +167,7 @@
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 9778,
+   "lo": 9777,
    "hi": 14268,
    "days": 35
   },
