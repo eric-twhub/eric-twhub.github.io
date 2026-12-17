@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-18-taipei-tokyo",
- "generated": "2026-12-18 01:25",
+ "generated": "2026-12-18 03:56",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -26,7 +26,7 @@
  "reasons": [
   "這條航線平常最低落在 NT$10,074–NT$12,956，這張是近期 33 筆紀錄中第 1 低"
  ],
- "med": 14013,
+ "med": 14012,
  "n_rt": 33,
  "others": [
   {
