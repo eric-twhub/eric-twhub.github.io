@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "3f281b6e",
+ "_of": "b5369523",
  "items": {
   "LUMINE": {"_h": "a8b25d42",
    "name": "LUMINE",
@@ -222,10 +222,10 @@
    "days": {"2026-12-29": "Toden tram: holiday timetable", "2026-12-30": "Subway and Nippori-Toneri Liner: weekend/holiday timetable; Toden tram: holiday timetable", "2026-12-31": "Same as Dec 30; no all-night service, last trains not later", "2027-01-01": "Same as Dec 30", "2027-01-02": "Same as Dec 30", "2027-01-03": "Same as Dec 30"},
    "summary": "The Asakusa, Mita, Shinjuku and Oedo lines run the weekend/holiday timetable Dec 30 to Jan 3; no all-night service on New Year's Eve"
   },
-  "福岡市地下鐵": {"_h": "70b4ffeb",
+  "福岡市地下鐵": {"_h": "c4820f58",
    "name": "Fukuoka City Subway",
-   "days": {},
-   "note": "Last year it ran the weekend/holiday timetable Dec 30 to Jan 4, with extra New Year trains between 0:00 and 2:00 on Jan 1 (not all night); this year's isn't announced yet"
+   "days": {"2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable (New Year's Eve extra train times to be announced)", "2027-01-01": "Weekend/holiday timetable", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable"},
+   "summary": "Weekend/holiday timetable Dec 30 to Jan 3. The city says the times of the New Year's Eve extra trains will be posted on the subway website once decided (last year they ran between 0:00 and 2:00 on Jan 1, not all night)"
   },
   "西鐵電車、西鐵巴士": {"_h": "a58f5371",
    "name": "Nishitetsu trains and buses",
@@ -269,11 +269,11 @@
    "days": {"2026-12-31": "After the last trains and into Jan 1, extra trains on 6 lines in the Tokyo area (not all night)"},
    "summary": "Not all night: after the last trains, extra trains run on 6 lines in the Tokyo area. Each line's extra train times can be looked up in JR East's timetable search from Dec 7"
   },
-  "新幹線指定席預約狀況（JR 東日本、JR 東海）": {"_h": "bab9a101",
+  "新幹線指定席預約狀況（JR 東日本、JR 東海）": {"_h": "1f0a7a3f",
    "name": "Shinkansen reserved-seat bookings (JR East, JR Central)",
    "jp": "",
-   "days": {"2026-12-29": "Tokaido Shinkansen outbound peak", "2027-01-03": "Tokaido Shinkansen return peak"},
-   "summary": "JR Central announced on Dec 10 (bookings as of Dec 9): the Tokaido Shinkansen peaks outbound on Dec 29 and on the return on Jan 3. Nozomi and Hikari trains leaving Tokyo on the mornings of Dec 26, 29 and 30, and arriving in Tokyo on the afternoons of Jan 2 and 3, are the busiest; most other trains still have seats. From Dec 25 to Jan 5 every Nozomi car is reserved-seat only, with no unreserved cars. Last year JR East published its Tohoku and Hokuriku Shinkansen figures on Dec 16"
+   "days": {"2026-12-29": "Tokaido Shinkansen outbound peak", "2026-12-30": "JR East Shinkansen outbound peak", "2027-01-03": "Tokaido and JR East Shinkansen return peak"},
+   "summary": "Both railways published on Dec 10 (bookings as of Dec 9). Tokaido Shinkansen: outbound peak Dec 29, return peak Jan 3. Nozomi and Hikari trains leaving Tokyo on the mornings of Dec 26, 29 and 30, and arriving in Tokyo on the afternoons of Jan 2 and 3, are the busiest; most other trains still have seats. From Dec 25 to Jan 5 every Nozomi car is reserved-seat only, with no unreserved cars. JR East (Tohoku, Hokuriku, Joetsu and other Shinkansen): outbound peak Dec 30, return peak Jan 3. Outbound trains on Dec 29 and 30 are nearly full except in the evening and at night, and return trains on Jan 2 and 3 are nearly full all day"
   },
   "成田機場年末年始旅客推估": {"_h": "17847a8f",
    "name": "Narita Airport New Year passenger forecast",
@@ -358,10 +358,10 @@
    "days": {"2026-12-31": "Suspended from 21:00 (except the small ATMs inside convenience stores such as FamilyMart)", "2027-01-01": "Back from 7:00; Jan 1 to 3, ATMs in stations, shopping centres and convenience stores charge a fee all day", "2027-01-02": "Available", "2027-01-03": "Available"},
    "summary": "About 18,000 ATMs across Japan work as usual Jan 1 to 3 (hours vary by machine); regular ATMs stop from 21:00 on New Year's Eve until 7:00 the next morning"
   },
-  "郵局窗口": {"_h": "fec6904a",
+  "郵局窗口": {"_h": "365a49a9",
    "name": "Post office counters",
-   "days": {},
-   "note": "Mail counter hours aren't out yet; the Japan Post Bank savings counters inside post offices are closed Jan 1 to 3 (Dec 30 and 31 follow each office's hours)"
+   "days": {"2026-12-31": "Savings and insurance counters closed; mail counters vary by office", "2027-01-01": "Savings and insurance counters closed; mail counters vary by office", "2027-01-02": "Savings and insurance counters closed; mail counters vary by office", "2027-01-03": "Savings and insurance counters closed; mail counters vary by office"},
+   "summary": "Japan Post Bank savings and insurance counters close after Dec 30 and reopen Jan 4. Which mail counters open Dec 26 to Jan 3, and their hours, are in Japan Post's prefecture-by-prefecture hours list (regular mail counters and the after-hours Yu-Yu counters keep different hours). On Jan 1 to 3, only ATMs that normally run on Sundays and holidays are available"
   },
   "Seven 銀行 ATM": {"_h": "d8b64747",
    "name": "Seven Bank ATMs",

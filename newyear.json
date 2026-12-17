@@ -782,14 +782,20 @@
    "name": "福岡市地下鐵",
    "jp": "福岡市交通局",
    "city": "fukuoka",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://subway.city.fukuoka.lg.jp/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-30": "土休日ダイヤ",
+    "2026-12-31": "土休日ダイヤ（跨年臨時列車時刻之後公布）",
+    "2027-01-01": "土休日ダイヤ",
+    "2027-01-02": "土休日ダイヤ",
+    "2027-01-03": "土休日ダイヤ"
+   },
+   "src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/1215/0701.html",
+   "announced": "2026-12-15",
    "last_year_src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa7_dayori/1215/0701.html",
    "last_year_announced": "2025-12-15",
-   "recheck": "2026-12-16",
-   "note": "去年 12/30～1/4 跑假日班表，元旦 0～2 點有跨年臨時列車（不是通宵）；今年的還沒公布"
+   "recheck": "2026-12-24",
+   "summary": "12/30～1/3 跑假日班表。跨年臨時列車的時刻，市政府寫決定後會在地下鐵官網公布（去年是元旦 0～2 點加開，不是通宵）"
   },
   {
    "cat": "rail",
@@ -807,7 +813,7 @@
    "announced": "2026-12-01",
    "last_year_src": "https://www.nishitetsu.co.jp/ja/news/news20251210/main/0/link/25_090.pdf",
    "last_year_announced": "2025-12-10",
-   "recheck": "2026-12-17",
+   "recheck": "2026-12-20",
    "short": "西鐵電車",
    "summary": "12/31 末班車後到 1/1 首班車前，天神大牟田線各站～太宰府開 29 班臨時電車，西鐵福岡（天神）～太宰府約 30 分一班。1/1～1/3 開太宰府直通急行「初詣號」，每天 29 班。12/30～1/3 的一般班表和西鐵巴士的年末年始班次，官方寫 12/17 起公布。"
   },
@@ -879,7 +885,7 @@
    "announced": "2026-10-22",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-16",
+   "recheck": "2026-12-26",
    "summary": "不通宵；末班車之後首都圈 6 條路線開臨時車。各線臨時車的時刻 12/7 起可以在 JR 東日本的時刻查詢看到",
    "short": "JR 東日本"
   },
@@ -891,14 +897,15 @@
    "kind": "announced",
    "days": {
     "2026-12-29": "東海道新幹線下行預約高峰",
-    "2027-01-03": "東海道新幹線上行預約高峰"
+    "2026-12-30": "JR 東日本新幹線下行預約高峰",
+    "2027-01-03": "東海道、JR 東日本新幹線上行預約高峰"
    },
-   "src": "https://jr-central.co.jp/news/release/_pdf/000046246.pdf",
+   "src": "https://jr-central.co.jp/news/release/_pdf/000046246.pdf ; https://www.jreast.co.jp/press/2026/20261210_ho01.pdf",
    "announced": "2026-12-10",
    "last_year_src": "https://www.jreast.co.jp/press/2025/20251216_ho01.pdf ; https://jr-central.co.jp/news/release/_pdf/000044810.pdf",
    "last_year_announced": "2025-12-16",
-   "recheck": "2026-12-17",
-   "summary": "JR 東海 12/10 公布（12/9 的預約數）：東海道新幹線下行高峰 12/29、上行高峰 1/3，東京站 12/26、29、30 上午發車與 1/2、3 下午到站的「のぞみ」「ひかり」比較擠，其他班次多半還有位子。12/25～1/5「のぞみ」全車對號座，沒有自由座。JR 東日本（東北、北陸新幹線）的預約狀況去年是 12/16 公布。"
+   "recheck": "2026-12-26",
+   "summary": "兩家都在 12/10 公布（12/9 的預約數）。東海道新幹線：下行高峰 12/29、上行高峰 1/3，東京站 12/26、29、30 上午發車與 1/2、3 下午到站的「のぞみ」「ひかり」比較擠，其他班次多半還有位子；12/25～1/5「のぞみ」全車對號座，沒有自由座。JR 東日本（東北、北陸、上越等新幹線）：下行高峰 12/30、上行高峰 1/3；12/29～30 下行除了傍晚和晚上幾乎客滿，1/2～3 上行整天幾乎客滿"
   },
   {
    "cat": "airport",
@@ -1208,14 +1215,19 @@
    "name": "郵局窗口",
    "jp": "日本郵便",
    "city": "all",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.post.japanpost.jp/notification/index.html",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-31": "郵儲、保險窗口休；郵寄窗口看各局",
+    "2027-01-01": "郵儲、保險窗口休；郵寄窗口看各局",
+    "2027-01-02": "郵儲、保險窗口休；郵寄窗口看各局",
+    "2027-01-03": "郵儲、保險窗口休；郵寄窗口看各局"
+   },
+   "src": "https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html",
+   "announced": "2026-12-15",
    "last_year_src": null,
    "last_year_announced": "2025-12-16",
-   "recheck": "2026-12-17",
-   "note": "郵寄窗口的時間還沒公布；郵局裡的郵儲存款窗口 1/1～1/3 不營業（12/30、12/31 照各局時間）"
+   "recheck": null,
+   "summary": "郵儲、保險窗口 12/30 最後一天、1/4 恢復。12/26～1/3 有開的郵寄窗口與時間要看日本郵便各都道府縣的營業時間表（郵寄窗口和ゆうゆう窗口時間不同）。1/1～1/3 只有平常假日也開的 ATM 能用"
   },
   {
    "cat": "bank",
@@ -1228,7 +1240,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-16",
+   "recheck": "2026-12-26",
    "note": "沒有今年的專門公告；官網常設說明寫 ATM 照常運作，但能用的時段依發卡銀行而定"
   },
   {
