@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-18-transfer-fukuoka-kumamoto",
- "generated": "2026-12-18 05:38",
+ "generated": "2026-12-18 14:34",
  "kind": "transfer",
  "city": "kumamoto",
  "via": "fukuoka",
@@ -12,17 +12,17 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4926,
-  "dep": "2027-01-05",
-  "ret": "2027-01-10",
-  "dept": "13:40",
+  "price": 5072,
+  "dep": "2026-12-28",
+  "ret": "2027-01-01",
+  "dept": "06:45",
   "rett": "10:55",
   "rt": true,
   "tr": 0,
   "dur": 300,
   "dur_to": 135,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-05&inbound=FUK-TPE&returnDate=2027-01-10&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2026-12-28&inbound=FUK-TPE&returnDate=2027-01-01&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "fare_rt": true,
@@ -32,14 +32,14 @@
  "rate_at": "2026-12-17 08:02",
  "fare_gate": "Tigerair Taiwan",
  "tc_alt": {
-  "price": 31899,
+  "price": 31896,
   "airname": "日本航空",
   "dep": "2026-12-28",
-  "total": 34101
+  "total": 34098
  },
  "route": "博多 → 熊本",
  "mode": "九州新幹線",
  "tm": "約 40 分",
- "total": 7128,
- "save": 1842
+ "total": 7274,
+ "save": 1696
 }

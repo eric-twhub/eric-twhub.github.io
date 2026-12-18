@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-18-taichung-okinawa",
- "generated": "2026-12-18 05:38",
+ "generated": "2026-12-18 14:34",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 3920,
+  "price": 4426,
   "dep": "2026-12-28",
   "ret": "2026-12-31",
   "dept": "07:10",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$8,561（14 天有紀錄），這張低 54%"
+  "12 月出發的票，每天最便宜的平均要 NT$8,641（13 天有紀錄），這張低 49%"
  ],
- "med": 9708,
- "n_rt": 101,
+ "med": 10489,
+ "n_rt": 94,
  "others": [
   {
    "o": "RMQ",
@@ -37,7 +37,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 4420,
+   "price": 5337,
    "dep": "2027-01-04",
    "ret": "2027-01-07",
    "dept": "07:10",
@@ -48,6 +48,25 @@
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "RMQ",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 5964,
+   "dep": "2027-01-18",
+   "ret": "2027-01-21",
+   "dept": "07:10",
+   "rett": "21:05",
+   "rt": true,
+   "tr": 0,
+   "dur": 180,
+   "dur_to": 90,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-18&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   },
   {
@@ -67,24 +86,6 @@
    "dur_to": 90,
    "gate": "Kiwi.com",
    "url": "https://www.aviasales.com/search/RMQ2212OKA29121?t=JX17979453001797954300000090RMQOKA17985783001798580100000090OKARMQ_939d8c3b33e44ce29fe6b94df5e95338_16945&search_date=15122026&expected_price_uuid=01a277cf-db42-8030-2dfa-9fe7d8c02cbe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QrwE_zckwt2_2ckCXQB_w&expected_price_source=share&expected_price_currency=twd&expected_price=6744&marker=775639"
-  },
-  {
-   "o": "RMQ",
-   "d": "OKA",
-   "air": "JX",
-   "airname": "星宇航空",
-   "cls": "fsc",
-   "price": 7491,
-   "dep": "2026-12-21",
-   "ret": "2026-12-24",
-   "dept": "13:15",
-   "rett": "21:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 180,
-   "dur_to": 90,
-   "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/RMQ2112OKA24121?t=JX17978589001797867900000090RMQOKA17981463001798148100000090OKARMQ_d28638e0c77982c6e826b18822a1d719_18814&search_date=14122026&expected_price_uuid=01a272b9-f9a2-8031-6ef0-e7028ccef1f8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ubqGp2fACfTjD0aBdJLXqA&expected_price_source=share&expected_price_currency=twd&expected_price=7491&marker=775639"
   }
  ]
 }
