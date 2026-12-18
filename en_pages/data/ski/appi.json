@@ -1,0 +1,186 @@
+{
+ "name": "APPI Kogen",
+ "desc": "APPI Kogen lift tickets for the 2026-27 season: ¥9,500 for a regular-period 1-day ticket, the same online and at the window (including a ¥500 deposit); only ¥4,900 in the early season (Dec 12 to 18) and in spring from Mar 29. With the local bus from Morioka Station and the rules for children, each with a link to the official source.",
+ "lede": "APPI Kogen is in northern Iwate, about an hour by local bus from Morioka Station, with dry snow and a longest run of about 5.5 km; in 2026 it won Japan's Best Ski Resort at the World Ski Awards. Prices come in three periods: a 1-day ticket is ¥9,500 from Dec 19 to Mar 28, about half that at either end of the season, and the same whether you buy online or on site.",
+ "answer": "Online and the window cost the same (¥9,500 for a regular-period 1-day ticket), so to save you need to pick your dates: in the early season, Dec 12 to 18, and in spring from Mar 29, a 1-day ticket is ¥4,900, ¥4,600 less.",
+ "season": {
+  "text": "Opening was planned for Dec 5, 2026 but delayed to Dec 12 for lack of snow; early season until Dec 18, regular period Dec 19, 2026 to Mar 28, 2027, spring from Mar 29 until May 5 at the latest"
+ },
+ "tax": "The official price page says all prices include tax ([ja:すべて税込表示]); the asoview! product page also says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Dec 12 to 18, 2026; originally from Dec 5)"
+  },
+  {
+   "period": "Regular (Dec 19, 2026 to Mar 28, 2027)"
+  },
+  {
+   "period": "Spring (Mar 29, 2027 to May 5 at the latest)"
+  }
+ ],
+ "day_note": "This is the adult price for the BLUE PASS (all chairlifts and the gondola, valid until the last night-skiing lift at 7:30 pm); junior high school age and up pay the same. The price includes a ¥500 IC ticket card deposit, refunded when you return the card at the ticket office, so the ticket itself is ¥9,000 (¥4,400 in early season and spring). Official online sales are through asoview!, at the same price as the window.",
+ "other_tickets": [
+  {
+   "name": "BLUE PASS 2-day / 3-day (regular period, consecutive days)",
+   "price": "¥18,500 / ¥27,500 (same online and at the window)"
+  },
+  {
+   "name": "BLUE PASS 2-day / 3-day (early season and spring)",
+   "price": "¥9,300 / ¥13,700 (spring 2- and 3-day tickets on site only)"
+  },
+  {
+   "name": "GOLD PASS 1-day (priority boarding on the big lifts and gondola, summit lounge)",
+   "price": "¥14,500, sold only at the on-site ticket office or as an upgrade from a BLUE PASS"
+  },
+  {
+   "name": "BLACK PASS 1-day (30 a day, including the Nishimori snowcat and first tracks)",
+   "price": "¥33,500, on site only"
+  },
+  {
+   "name": "Night ticket",
+   "price": "¥4,000, sold at the ticket office only, from 4 pm; night skiing only on weekends, holidays, Dec 24 to 30, Feb 12 and Feb 22"
+  },
+  {
+   "name": "Season pass",
+   "price": "¥110,000 (same for adults, seniors and junior and senior high school students)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in the early season or spring",
+   "detail": "A 1-day ticket is ¥4,900 from Dec 12 to 18 and from Mar 29, against ¥9,500 in the regular period, a difference of ¥4,600. The early season was meant to start Dec 5 but was delayed to Dec 12 for lack of snow, and spring may end early depending on snow."
+  },
+  {
+   "way": "Official online tickets (asoview!)",
+   "detail": "The same price as the window; the advantage is skipping the ticket queue. No cancellations, refunds or date changes for personal reasons, and no refunds for the delayed opening: use the ticket after the resort opens."
+  },
+  {
+   "way": "Keep your IC ticket card and top it up online",
+   "detail": "If you already have an APPI IC ticket card, enter the WTP number on the card at asoview! to load a 1-day ticket for ¥9,000 (no deposit), then go straight through the gate without exchanging a ticket. The total is the same as buying a new card and returning it for the deposit; what you save is the queue."
+  },
+  {
+   "way": "Hotel early-bird plans with a lift ticket",
+   "detail": "The ANA InterContinental and ANA Crowne Plaza early-bird ([ja:早期割]) plans include a BLUE PASS 1-day ticket and are up to 10% cheaper than the standard plan if booked 7 days ahead; stays Dec 19 to Mar 28 (with blackout dates), paid in full when booking and non-refundable. Children's lift tickets aren't included."
+  }
+ ],
+ "deposit": {
+  "text": "The IC ticket card deposit is ¥500, included in the ticket price and refunded when you return the card at the ticket office. Children who ride free also pay the ¥500 deposit for a card. Cards issued with some free vouchers or complimentary tickets don't have their deposit refunded."
+ },
+ "kids_senior": {
+  "text": "Children 12 and under living in Tohoku's six prefectures ride free; for everyone else (including overseas visitors), each adult can bring one child 12 or under free, and from the second child it's ¥3,500 each (¥2,500 in early season and spring); children must be with an adult and pay the ¥500 deposit. Junior high school age and up pay adult prices. The official price page has no senior ticket."
+ },
+ "passes": {
+  "text": "Ikon Pass: the Ikon Pass site lists APPI Resort as a partner resort, and the APPI site has an Ikon Pass logo in the footer, but neither says how many days are included or how to redeem. The Epic Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (the official online ticket shop)",
+   "status": "On sale",
+   "price": "Regular-period 1-day ¥9,500, early season ¥4,900, 1-day top-up ¥9,000",
+   "cond": "Same as the window, including the ¥500 deposit; no cancellations or refunds. Has an English page."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 APPI's ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The resort list includes APPI Kogen, as a Tokyo to Morioka Shinkansen + hotel + lift ticket voucher package; prices have to be looked up by date in the booking system."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "12 results for [ja:安比], all summer activities, crafts and the like, no lift tickets."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:安比]."
+  }
+ ],
+ "access": [
+  {
+   "from": "Morioka Station",
+   "how": "Iwate Kenpoku Bus Morioka Station to APPI Kogen local bus, from stop 26 at Morioka Station west exit; about 8 a day from 7:40 to 16:00, Dec 18 to Mar 22 (only 9:00 and 10:05 from Dec 12 to 17)",
+   "time": "About 1 hour to APPI Kogen Ski Resort (for example, leaves 10:05, arrives 11:01)",
+   "price": "¥1,650 one way (children ¥830); Friday evening buses Jan 8 to Mar 19 ¥1,850",
+   "reserve": "No booking needed"
+  },
+  {
+   "from": "Morioka Station (APPI hotel guests)",
+   "how": "Chartered bus for guests, arranged by the hotels",
+   "time": "About 1 hr 10 min",
+   "price": "Adults ¥2,200 one way, ages 4 to 12 ¥1,100",
+   "reserve": "Booking required by 23:59 the day before; APPI hotel guests only"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Tohoku Shinkansen to Morioka Station, then the bus above",
+   "time": "From about 2 hr 10 min from Tokyo to Morioka, plus about 1 hour by bus",
+   "price": "Shinkansen fare not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Hanamaki Airport",
+   "how": "APPI Airport Liner (Iwate Kenpoku Bus local bus), once a day at 9:30, meeting the early flight from Osaka; returning from the resort at 15:51",
+   "time": "About 1 hr 30 min (leaves 9:30, arrives at the resort 10:54)",
+   "price": "¥3,000 one way (elementary school children ¥1,500)",
+   "reserve": "No booking needed; runs Dec 19 to Mar 22"
+  },
+  {
+   "from": "Sendai, Aomori, Hanamaki and Odate-Noshiro airports (APPI hotel guests)",
+   "how": "Chartered bus for guests, picking up and dropping off at the ANA Crowne Plaza",
+   "time": "About 3 hr 15 min from Sendai, about 2 hours from Aomori, about 1 hr 30 min from Hanamaki, about 1 hr 45 min from Odate-Noshiro",
+   "price": "Adults one way: ¥7,500 from Sendai or Aomori, ¥3,500 from Hanamaki, ¥4,500 from Odate-Noshiro",
+   "reserve": "Booking required, closing 4 days ahead; APPI hotel guests only; cancelling within 7 days costs 30%"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The 2026-27 opening was delayed from Dec 5 to Dec 12, and tickets and season passes already bought online aren't refunded: use them after the resort opens. If your trip is in early December, check the official site before you go."
+  },
+  {
+   "text": "Online and window tickets are both ¥9,500, and online tickets can't be cancelled, so on days with unsettled weather buying on site is more flexible."
+  },
+  {
+   "text": "The price includes a ¥500 IC ticket card deposit, so remember to return the card before going home. If you'll be back in a few days, keep the card and top it up on asoview! for ¥9,000 to go straight through the gate."
+  },
+  {
+   "text": "Overseas visitors with children: each adult can bring only one child 12 or under free, and from the second child it's ¥3,500 each in the regular period; only Tohoku residents' children all ride free."
+  },
+  {
+   "text": "Night skiing is only on weekends, holidays, Dec 24 to 30, Feb 12 and Feb 22, not on weekday evenings; a 1-day ticket is valid until night skiing ends, and a night-only ticket is ¥4,000."
+  }
+ ],
+ "unverified": [
+  "The early season was originally Dec 5 to 18; after the opening was delayed to Dec 12 the official price table still says from Dec 5, so the early season is actually only Dec 12 to 18",
+  "The Morioka Station local bus timetable for Dec 5 and 6 predates the opening delay, and it isn't stated whether buses run on those two days now",
+  "The Hanamaki Airport APPI Airport Liner timetable note says 'as of Oct 20, 2027', which looks like a typo for the year",
+  "The price page source code has a hidden line, 'online early-bird (to Dec 5) ¥7,000', that doesn't appear on the page; whether it was ever sold couldn't be confirmed",
+  "The official price page has no senior ticket; an older description mentions a senior ticket for 60 and over, but it no longer appears",
+  "Neither APPI's site nor the Ikon Pass destination page says how many Ikon Pass days are valid at APPI or how to redeem them",
+  "JR SKISKI package prices have to be looked up by date in the booking system and weren't read"
+ ],
+ "ov": {
+  "price": "¥4,900 (early season, spring) / ¥9,500 (regular period), same online and at the window, both including a ¥500 deposit",
+  "how": "Online and window are the same price; Dec 12 to 18 or from Mar 29 is cheapest",
+  "plat": "Klook has season passes"
+ },
+ "faq": [
+  [
+   "Where are APPI Kogen lift tickets cheapest?",
+   "Online on the official site (asoview!) and at the window cost the same: an adult 1-day ticket from Dec 19, 2026 to Mar 28, 2027 is ¥9,500 (including a ¥500 deposit refunded when you return the card). To pay less, pick your dates: the early season, Dec 12 to 18, and spring from Mar 29 are both ¥4,900. SURF&SNOW wasn't selling them on Dec 4."
+  ],
+  [
+   "How do I get from Morioka to APPI Kogen?",
+   "Take the Iwate Kenpoku Bus local bus from stop 26 at Morioka Station west exit: about 1 hour, ¥1,650 one way, no booking needed. About 8 buses a day from Dec 18 to Mar 22, the first at 7:40; from Dec 12 to 17 there are only two, at 9:00 and 10:05."
+  ],
+  [
+   "When can I start skiing at APPI Kogen in 2026?",
+   "The official site says the planned Dec 5, 2026 opening was delayed to Saturday Dec 12 for lack of snow. Dec 12 to 18 is the early season, with 1-day tickets at ¥4,900; from Dec 19 the regular period is ¥9,500."
+  ]
+ ],
+ "_h": "60cea59b"
+}

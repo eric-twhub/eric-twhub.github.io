@@ -1,0 +1,177 @@
+{
+ "name": "Shizukuishi Ski Resort",
+ "desc": "Shizukuishi Ski Resort lift tickets for the 2026-27 season: ¥6,800 for a 1-day ticket at the window, and a ¥5,900 Webket early-bird 1-day ticket sold only until Dec 18; Prince member prices, New Year prices, free for elementary school age and under, and getting there from Tokyo and Morioka, each with a link to the official source.",
+ "lede": "Shizukuishi Ski Resort is west of Morioka, run by the Seibu Prince group, with Shizukuishi Prince Hotel right beside the runs; it has hosted the Alpine World Ski Championships. A 1-day ticket is ¥6,800 at the window and elementary school age and under ride free, which suits families staying at the hotel. The season is fairly short, only running until late March.",
+ "answer": "Before Dec 18, the early-bird 1-day ticket on Webket is cheapest: ¥5,900, ¥900 less than ¥6,800 at the window, valid Dec 19 to Mar 22.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 22, 2027 (planned)"
+ },
+ "tax": "Every item on the official price page says prices include tax ([ja:料金は税込です]).",
+ "day_adult": [
+  {
+   "period": "Regular (Dec 19 to Mar 22, except the New Year period)"
+  },
+  {
+   "period": "New Year (Dec 26 to Jan 3)"
+  }
+ ],
+ "day_note": "A 1-day ticket valid on the gondola and chairlifts; adults are high school age and up. The online price is Webket's ¥5,900 early-bird 1-day ticket ([ja:早割 1 日券]), sold only until Dec 18 and valid Dec 19 to Mar 22; the product page doesn't say the New Year period is excluded. Seibu Prince members (SEIBU PRINCE GLOBAL REWARDS) pay ¥6,300 at the window (¥6,500 over New Year).",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "¥6,500 (¥6,700 over New Year), 4 hours from purchase"
+  },
+  {
+   "name": "Chairlift single ride / high-speed chairlift single ride",
+   "price": "¥1,500 / ¥2,000"
+  },
+  {
+   "name": "Shizukuishi gondola (non-skiers)",
+   "price": "¥2,000 one way, ¥3,000 return"
+  },
+  {
+   "name": "Season pass (new)",
+   "price": "¥68,000, Prince members ¥65,000; valid Dec 19 to Mar 22, with photo"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Webket early-bird 1-day ticket",
+   "detail": "¥5,900, ¥900 less than the regular window price of ¥6,800 and ¥1,100 less than the ¥7,000 New Year price. Sold only until Dec 18, valid Dec 19 to Mar 22. You need to log in to a Webket account, and only VISA, Mastercard and JCB are accepted; exchange the QR code you receive by email at the ticket office on the day. No date changes, cancellations or refunds."
+  },
+  {
+   "way": "Seibu Prince member price",
+   "detail": "SEIBU PRINCE GLOBAL REWARDS members pay ¥6,300 for a 1-day ticket at the window (¥6,500 over New Year), ¥500 less than the regular price; useful after Dec 18, when the early-bird ticket is no longer on sale."
+  },
+  {
+   "way": "JR East + Shizukuishi Prince Hotel",
+   "detail": "JR East's JR SKISKI has Tokyo to Morioka Shinkansen + Shizukuishi Prince Hotel packages, and there are also Prince Hotel discount coupons: apply by Dec 31 for ¥8,000 off stays Dec 4 to Feb 28, or ¥6,000 off stays in March, limited quantities, first come first served. Package prices have to be looked up by date."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the Webket product page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school age and under ride the gondola and chairlifts free; pick up a free ticket at the ticket office on the day. Seniors (60 and over, ID needed) and junior high school students pay the same for a 1-day ticket: ¥6,200, or ¥5,700 for Prince members (¥6,400 / ¥5,900 over New Year). There's also a promotion with free weekday skiing for 20-year-olds."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page doesn't mention the Ikon Pass, Epic Pass or Mountain Collective), and Shizukuishi isn't on the Ikon Pass site's list of Japanese resorts."
+ },
+ "jp_channels": [
+  {
+   "channel": "Webket (official online tickets)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,900",
+   "cond": "On sale until Dec 18; account required, card only, non-refundable; online tickets must be bought by 11 pm the day before use."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 Shizukuishi's ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The resort list includes Shizukuishi, as Tokyo to Morioka Shinkansen + hotel packages; prices have to be looked up by date in the booking system."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Shizukuishi Ski Resort page says there are no bookable plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:雫石]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No shop page for Shizukuishi Ski Resort found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Akita Shinkansen to Shizukuishi Station, then by car or taxi",
+   "time": "From 2 hr 28 min from Tokyo to Shizukuishi Station, then about 20 min by car",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Morioka Station",
+   "how": "Free shuttle bus for Shizukuishi Prince Hotel guests, from near stop 26 at Morioka Station west exit at 9:00, 11:10 (via Shizukuishi Station), 15:25 and 17:45; returning from the hotel at 10:05, 12:25, 14:20 and 16:30",
+   "time": "About 50 min",
+   "price": "Free",
+   "reserve": "Booking required, closing 3 days ahead; guests only, and it doesn't run on days with no bookings. Runs Dec 18 to Mar 28"
+  },
+  {
+   "from": "Morioka Station (not staying)",
+   "how": "By car or taxi",
+   "time": "About 50 min",
+   "price": "Not listed on the official site",
+   "reserve": "The official site lists no local bus that non-guests can take"
+  },
+  {
+   "from": "Hanamaki Airport",
+   "how": "Iwate Kotsu airport bus to Morioka Station, then the hotel shuttle or a taxi; or drive directly from the airport",
+   "time": "About 45 min by bus to Morioka Station + about 50 min; about 1 hour by car",
+   "price": "Airport bus ¥1,500 one way (as of July 2026)",
+   "reserve": "No booking needed for the airport bus"
+  },
+  {
+   "from": "Sendai",
+   "how": "Tohoku Shinkansen to Morioka Station (from 39 min) or Akita Shinkansen to Shizukuishi Station (from 55 min), then by car",
+   "time": "From about 1 hr 52 min from Sendai Airport to Morioka Station, plus about 50 min by car",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥5,900 early-bird 1-day ticket is only sold until Dec 18, and the season only opens on Dec 19, so buy it in advance; it's non-refundable, bad weather included."
+  },
+  {
+   "text": "The 4-hour ticket at ¥6,500 is only ¥300 less than a ¥6,800 1-day ticket, so if you're skiing more than half a day, a 1-day ticket is better value."
+  },
+  {
+   "text": "Elementary school age and under ride free, but an adult needs to take them to the ticket office on the day to pick up a free ticket before they can ride."
+  },
+  {
+   "text": "The free Morioka Station shuttle is only for Shizukuishi Prince Hotel guests and needs booking 3 days ahead; for non-guests the official site only mentions driving or a taxi, so plan your transport before a day trip."
+  },
+  {
+   "text": "Over New Year (Dec 26 to Jan 3) a 1-day ticket goes up to ¥7,000, so that's when the early-bird ticket saves the most (¥1,100)."
+  }
+ ],
+ "unverified": [
+  "Whether the Webket early-bird 1-day ticket is valid over New Year (Dec 26 to Jan 3): the product page says valid Dec 19 to Mar 22 and lists no blackout dates",
+  "Whether Webket will sell regular online tickets after Dec 18, and at what price, isn't on the official site",
+  "The price page doesn't say how to join Seibu Prince membership (SEIBU PRINCE GLOBAL REWARDS) or whether it costs anything",
+  "Details of the free weekday skiing for 20-year-olds promotion (eligible period, how to register) weren't read",
+  "The official site doesn't mention an IC ticket card deposit",
+  "The official 'coupons' page couldn't be read in the built-in browser",
+  "No information found on a local bus between Morioka Station and the resort that non-guests can take",
+  "JR SKISKI package prices have to be looked up by date in the booking system and weren't read"
+ ],
+ "ov": {
+  "price": "¥5,900 (Webket early-bird, buy by Dec 18) / ¥6,800 (window)",
+  "how": "Buy the early-bird 1-day ticket on Webket before Dec 18",
+  "plat": "No lift tickets found (lessons only)"
+ },
+ "faq": [
+  [
+   "Where are Shizukuishi lift tickets cheapest?",
+   "Before Dec 18, buy the early-bird 1-day ticket on Webket, linked from the official site, for ¥5,900, ¥900 less than ¥6,800 at the window; valid Dec 19, 2026 to Mar 22, 2027. After Dec 18, Seibu Prince members pay ¥6,300 at the window."
+  ],
+  [
+   "How do I get from Tokyo to Shizukuishi Ski Resort?",
+   "Take the Akita Shinkansen to Shizukuishi Station (from 2 hr 28 min), then about 20 minutes by car or taxi; or the Tohoku Shinkansen to Morioka Station (from 2 hr 10 min), then about 50 minutes. Shizukuishi Prince Hotel guests can book the free shuttle from Morioka Station (closing 3 days ahead)."
+  ],
+  [
+   "Do children need lift tickets at Shizukuishi?",
+   "Elementary school age and under ride the gondola and chairlifts free; pick up a free ticket at the ticket office on the day. Junior high school students and seniors 60 and over pay ¥6,200 for a 1-day ticket (¥6,400 over New Year)."
+  ]
+ ],
+ "_h": "9d7abe7d"
+}

@@ -1,0 +1,188 @@
+{
+ "name": "Hoshino Resorts NEKOMA Mountain",
+ "desc": "NEKOMA Mountain (Hoshino Resorts) lift tickets for the 2026-27 season: the official online early-bird 1-day ticket is ¥4,400 until Dec 13, then ¥5,900 online and ¥6,500 at the window; 7 days on the Ikon Pass and a ¥1,800 direct bus from Koriyama Station, each with a link to the official source.",
+ "lede": "NEKOMA is a big resort formed by linking the former Alts Bandai and Nekoma ski areas by chairlift, split into North and South areas: the North has dry snow and plenty of powder, the South views of Mt. Bandai and Lake Inawashiro. From Tokyo it's about 2.5 hours by Shinkansen to Koriyama and a direct bus, and it's one of the few Tohoku resorts on the Ikon Pass. Online and window prices differ a lot, so buy before you go.",
+ "answer": "The official online shop is cheapest: until Dec 13 the early-bird 1-day ticket is ¥4,400, ¥2,100 less than ¥6,500 at the window; from Dec 14 it's ¥5,900 online, still ¥600 less than the window. On your first purchase you also pay a ¥500 IC card deposit (refunded when you return the card).",
+ "season": {
+  "text": "Nov 28, 2026 to May 9, 2027 (planned); South area Dec 12, 2026 to Apr 4, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Bought online by Dec 13, 2026 (early-bird, valid any day of the season)"
+  },
+  {
+   "period": "Bought online from Dec 14, 2026"
+  }
+ ],
+ "day_note": "Adults are 19 and over; valid on all chairlifts in both areas, daytime only (not including first rides or night skiing). The online price is from the official WEB SHOP (run on asoview!); if you don't have a ticket card, buy the version 'with IC card deposit', so the early-bird 1-day ticket costs ¥4,900 and ¥500 is refunded when you return the card. At the window the ¥500 deposit is extra too. Online tickets can't be cancelled, refunded or changed.",
+ "other_tickets": [
+  {
+   "name": "Early-bird 3-day ticket (until Dec 13, days needn't be consecutive)",
+   "price": "¥12,300 (about ¥4,100 a day)"
+  },
+  {
+   "name": "Early-bird 5-day ticket (until Dec 13, days needn't be consecutive)",
+   "price": "¥20,000 (¥4,000 a day)"
+  },
+  {
+   "name": "Afternoon ticket (window)",
+   "price": "¥4,900"
+  },
+  {
+   "name": "Beginner chairlifts 1-day ticket (South area First Chair, North area Friendly Cat Express)",
+   "price": "¥2,500"
+  },
+  {
+   "name": "Night ticket, 4:30 pm to 8 pm (only Jan 9, 10, 16, 23 and 30, Feb 6, 13, 20 and 27, and Mar 6)",
+   "price": "¥2,500; ¥1,000 extra with a same-day 1-day or afternoon ticket"
+  },
+  {
+   "name": "First ride (Alts Express 15 minutes early)",
+   "price": "¥1,500 (needs a same-day 1-day ticket as well)"
+  },
+  {
+   "name": "Season pass holder's companion 1-day ticket",
+   "price": "¥4,900 (bought at the window together with the pass holder)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online early-bird before Dec 13",
+   "detail": "1-day ticket ¥4,400, ¥2,100 less than the ¥6,500 window price, valid any day of the season. For several days, the 3-day ticket is ¥12,300 and the 5-day ticket ¥20,000; days needn't be consecutive, but one card is for one person only."
+  },
+  {
+   "way": "Official online 1-day ticket from Dec 14",
+   "detail": "¥5,900, ¥600 less than the window. After buying, exchange the QR code (a screenshot works) at the ticket machines or windows in either area."
+  },
+  {
+   "way": "Already have a NEKOMA IC card? Top it up",
+   "detail": "The online shop has a 'charge' version: enter the 14-character WTP code on your card to load it, with no ¥500 deposit, and go straight through the gate."
+  },
+  {
+   "way": "Ikon Pass",
+   "detail": "For 2026-27 the Ikon Pass gives 7 days and the Ikon Base Pass 5 days, and the official site says there are no blackout dates; the Ikon Session Pass isn't valid. Show your pass at the ticket window each day to get that day's ticket."
+  },
+  {
+   "way": "Guest price at Hoshino Resorts Bandaisan Onsen Hotel",
+   "detail": "Hotel guests pay ¥5,500 for a 1-day ticket (window price ¥6,500), ¥400 less than the ¥5,900 online price from Dec 14. Guests also get the First Ride free (normally ¥1,500), full adult rental sets for ¥10,400 instead of ¥13,000, and free rentals and beginner chairlifts for elementary school age and under."
+  }
+ ],
+ "deposit": {
+  "text": "The IC card deposit is ¥500, charged on first purchase and on reissue, and refunded if you return the card within the same season; not refunded if the card is lost or damaged. Preschool children ride free but also pay the ¥500 deposit for a card."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: seniors 60 and over ¥6,000, junior and senior high school ¥4,500, elementary school ¥3,000, preschool free (with the ¥500 IC deposit). Online early-bird: junior and senior high school ¥3,200, elementary school ¥2,100; online from Dec 14: junior and senior high school ¥4,200, elementary school ¥2,700. There's no senior ticket online, so seniors buy adult tickets."
+ },
+ "passes": {
+  "text": "Ikon Pass: valid. The Ikon Pass site for 2026-27 gives 7 days on the Ikon Pass and 5 days on the Ikon Base Pass, with the Ikon Session Pass not valid, and check-in at the ticket window (Window Check-In). NEKOMA's Ikon page says neither has blackout dates and you exchange for that day's ticket at the window each day (the FAQ on that page still shows the 2025-26 season dates). The Epic Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official WEB SHOP (run on asoview!)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,400 (¥4,900 with deposit), until Dec 13",
+   "cond": "No cancellations, refunds or changes; exchange the QR code at a ticket machine or window on site."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,400 (until Dec 13); in-season early-bird 1-day ¥5,900 (Dec 13, 2026 to Mar 31, 2027)",
+   "cond": "Same as the official online price. Account required; the Smart Lift e-ticket ([ja:スマリフ]) must be verified and exchanged at the window, and the regular version posts a physical ticket, not overseas; 18 and over only. There's also a 1-day ticket + rental set for ¥9,400."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "JR SKISKI only lists JR + hotel packages for NEKOMA; it isn't on the list of packages with lift tickets."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Search only found nearby inns' stay + 1-day ticket plans, no lift tickets sold on their own."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from this machine, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Tohoku Shinkansen to Koriyama, then the Aizu Bus direct bus to the South area",
+   "time": "The official site says about 2.5 hours",
+   "price": "Shinkansen fare not on the official site; for the bus see the next row",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Koriyama Station",
+   "how": "Aizu Bus 'NEKOMA Mountain Koriyama service' from the west exit: daily at 8:45 and 9:15 (plus 8:00 on certain weekends and over New Year), arriving at the South area at 9:55 and 10:25; returning from the South area daily at 15:30, 17:30 and other times",
+   "time": "About 70 min",
+   "price": "¥1,800 one way (elementary school children ¥900)",
+   "reserve": "Booking required, prepaid by card or PayPay when booking, closing 15 minutes before departure; runs daily Dec 12, 2026 to Apr 4, 2027"
+  },
+  {
+   "from": "Aizu-Wakamatsu Station",
+   "how": "Aizu Bus local bus, leaving Aizu-Wakamatsu Station 8:00 and arriving at the South area 8:45; returning from the South area 17:05, arriving at Aizu-Wakamatsu Station 18:13",
+   "time": "About 45 min",
+   "price": "¥1,000 (cash, paid when getting off)",
+   "reserve": "No booking needed, first come first served; runs daily Dec 12, 2026 to Apr 4, 2027"
+  },
+  {
+   "from": "Urabandai hotels",
+   "how": "Free shuttle bus to the North area (about 55 min from Grandeco, about 35 min from Mercure, about 20 min from Urabandai Kogen Hotel)",
+   "time": "15 to 55 min",
+   "price": "Free",
+   "reserve": "Not needed; daily Dec 26 to Feb 28, weekends and holidays only Mar 6 to 28"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The online early-bird is only sold until Dec 13, 2026, after which the online 1-day price is ¥5,900; if you know you're going, buy early. The 3-day and 5-day tickets can be used on separate days."
+  },
+  {
+   "text": "The Koriyama direct bus stops at the South area, which only opens on Dec 12, 2026; in early December, when only the North area is open, you'll need to drive or take a shuttle from an Urabandai hotel."
+  },
+  {
+   "text": "The ¥500 IC card deposit is only refunded if you return the card within the same season, so remember to hand it back at the resort before you leave."
+  },
+  {
+   "text": "Ikon Pass holders must get that day's ticket at the window every day; the Ikon Session Pass isn't valid."
+  },
+  {
+   "text": "SURF&SNOW charges the same as the official online shop, so it isn't any cheaper, and the regular version posts a physical ticket to a Japanese address; for overseas visitors the official online shop is easier."
+  },
+  {
+   "text": "Staying at Hoshino Resorts Bandaisan Onsen Hotel next to the South area: check-out is extended to 2 pm, and after check-out you can still use the large baths (towels extra), so you can ski and then set off."
+  }
+ ],
+ "unverified": [
+  "On the official price page, the window 'regular 1-day ticket' says on sale Nov 4 to Dec 13, 2026 and the afternoon ticket Oct 1 to Nov 3, which look like copying errors; the window price after Dec 14 isn't given separately",
+  "The official price page doesn't say whether prices include tax",
+  "The online 1-day ticket at ¥5,900 from Dec 14 wasn't yet listed in the official WEB SHOP on Dec 4; the price was only seen on the official price page and SURF&SNOW",
+  "The FAQ on the official Ikon page still shows 2025-26 season dates; Ikon days follow the Ikon Pass site for 2026-27; Ikon friends and family discounts aren't on the official site",
+  "The official 2026-27 topics page says there will be a shuttle to Zao Onsen Ski Resort, but the timetable hasn't been published",
+  "After the North area opened on Nov 28, the official home page said it would reopen on Dec 2, so it closed in between; the reason isn't given",
+  "Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥4,400 (online early-bird until Dec 13) / ¥5,900 (online from Dec 14) / ¥6,500 (window), plus a ¥500 IC deposit the first time",
+  "how": "Buy the early-bird in the official online shop before Dec 13",
+  "plat": "No lift tickets found (Klook has the Ikon Pass)"
+ },
+ "faq": [
+  [
+   "Where are NEKOMA Mountain lift tickets cheapest?",
+   "The official online shop: until Dec 13, 2026 the early-bird 1-day ticket is ¥4,400, ¥2,100 less than ¥6,500 at the window; from Dec 14 it's ¥5,900 online. On your first purchase you also pay a ¥500 IC card deposit, refunded when you return the card. SURF&SNOW charges the same as the official site."
+  ],
+  [
+   "Can I use the Ikon Pass at NEKOMA Mountain?",
+   "Yes. The Ikon Pass site for 2026-27 gives 7 days on the Ikon Pass and 5 days on the Ikon Base Pass, with the Ikon Session Pass not valid; show your Ikon Pass at the ticket window each day to get that day's ticket."
+  ],
+  [
+   "How do I get from Tokyo to NEKOMA Mountain?",
+   "Take the Tohoku Shinkansen to Koriyama, then the Aizu Bus direct bus from the west exit to the South area, about 70 minutes and ¥1,800 one way, booking required; it runs daily Dec 12, 2026 to Apr 4, 2027, leaving at 8:45 and 9:15 in the morning. The official site says the whole trip from Tokyo takes about 2.5 hours."
+  ]
+ ],
+ "_h": "4e4f529c"
+}

@@ -1,0 +1,151 @@
+{
+ "name": "Amihari Onsen Ski Resort",
+ "desc": "Amihari Onsen Ski Resort lift tickets for the 2026-27 season: ¥5,800 for a 1-day ticket at the window, ¥5,220 bought in advance on SURF&SNOW, asoview! or WAmazing, 10% less; free for elementary school age and under, and a guest shuttle bus from Morioka Station for Kyukamura guests, each with a source.",
+ "lede": "Amihari Onsen Ski Resort is halfway up Mt. Iwate in Shizukuishi, a 2-minute walk from the Kyukamura Iwate-Amihari Onsen inn, so you can go straight from the slopes to the bath. It has 4 pair chairlifts, a longest run of 3,000 m and 600 m of vertical, with 85% of runs intermediate or advanced, which suits people who can already ski and want some steeper runs. A 1-day ticket is ¥5,800 at the window or ¥5,220 bought online in advance, and elementary school age and under ride free.",
+ "answer": "Buying online in advance is cheapest: the advance 1-day ticket on SURF&SNOW, asoview! and WAmazing is ¥5,220, ¥580 less than ¥5,800 at the window, sold until Mar 28, 2027 and non-refundable.",
+ "season": {
+  "text": "Planned for Dec 19, 2026 to Mar 28, 2027 (depending on snow), open 8:30 am to 4 pm"
+ },
+ "tax": "The asoview! product page gives the window price as 'adults ¥5,800, seniors ¥5,300, consumption tax included'; SURF&SNOW's price also says tax included. The official site was blocked and couldn't be read.",
+ "day_adult": [
+  {
+   "period": "All season (Dec 19, 2026 to Mar 28, 2027)"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up (WAmazing says 13 to 49), and 50 and over count as seniors. The window price is from the resort's product description on asoview! and SURF&SNOW's resort information; Kyukamura's official site was blocked by a Cloudflare check, so it couldn't be compared. The online price is the advance 1-day ticket on three sites, all at the same price.",
+ "other_tickets": [
+  {
+   "name": "Senior (50 and over) 1-day ticket",
+   "price": "Window ¥5,300; online advance ¥4,770"
+  },
+  {
+   "name": "Half-day, ride tickets, night skiing and other tickets",
+   "price": "The official site couldn't be read; SURF&SNOW and asoview! only sell 1-day tickets"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the advance 1-day ticket online",
+   "detail": "¥5,220 (seniors ¥4,770), 10% less than the window. SURF&SNOW, asoview! and WAmazing all charge the same, on sale until Mar 28, 2027; show the purchase screen at the ticket office on the day to get a 1-day ticket. All three say no cancellations or refunds, bad weather included."
+  },
+  {
+   "way": "WAmazing in your own currency",
+   "detail": "WAmazing has pages in several languages and shows prices converted from yen, so you don't need to sign up to a Japanese site."
+  },
+  {
+   "way": "Next season, buy early in September to November",
+   "detail": "For 2026-27 SURF&SNOW's super early-bird (September) was ¥4,060 and early-bird (October to November) ¥4,640, both now closed; keep an eye out for next season."
+  },
+  {
+   "way": "Bring the children",
+   "detail": "Lift tickets are free for elementary school age and under (SURF&SNOW resort information)."
+  }
+ ],
+ "deposit": {
+  "text": "The official site was blocked, so whether there's an IC card deposit couldn't be read; the asoview! and WAmazing product pages only say to exchange for a 1-day ticket at the ticket office, with no mention of a deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school age and under ride free; seniors 50 and over pay ¥5,300 for a 1-day ticket (¥4,770 online), showing a driving licence or other proof of age when exchanging the ticket."
+ },
+ "passes": {
+  "text": "The official site was blocked and couldn't be read; the SURF&SNOW and asoview! pages don't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Advance 1-day ¥5,220 (list price ¥5,800)",
+   "cond": "Smart Lift e-ticket ([ja:スマリフ]), account required; on sale Dec 1, 2026 to Mar 28, 2027, junior high school age and up."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Advance 1-day ¥5,220 (list price ¥5,800)",
+   "cond": "On sale until 4 pm on Mar 28, 2027; show the purchase screen at the ticket office, no cancellations."
+  },
+  {
+   "channel": "WAmazing",
+   "status": "On sale",
+   "price": "Advance 1-day ¥5,220",
+   "cond": "Pages in several languages; no cancellations, not valid for night skiing."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "'Winter Resort Iwate' is a Shinkansen + Morioka or Kitakami hotel + shared lift ticket voucher package, valid at resorts including Amihari Onsen; the price is on the eki-net booking page and couldn't be read."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's activity plan page showed an error."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Morioka Station",
+   "how": "Kyukamura Iwate-Amihari Onsen shuttle bus (guests only) from stop 27 at the west exit bus terminal",
+   "time": "About 1 hour; leaves Morioka Station 9:30, 11:30, 14:45 and 16:45, and Kyukamura 8:30, 10:30, 13:45 and 15:45",
+   "price": "Couldn't be read",
+   "reserve": "Booking required by phone or email to Kyukamura by 5 pm two days before"
+  },
+  {
+   "from": "Morioka Station (driving)",
+   "how": "Rent a car at Morioka Station on the Tohoku or Akita Shinkansen",
+   "time": "About 60 min",
+   "reserve": "Snow tires needed in winter"
+  },
+  {
+   "from": "Tohoku Expressway",
+   "how": "From Morioka IC take Route 46 toward Akita, turn right at Tsunagi Jumonji toward Koiwai Farm, and continue about 20 km to the end; about 35 min from Takizawa IC",
+   "time": "About 40 min from Morioka IC",
+   "price": "Free parking (500 spaces)",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The three online sites all charge the same (¥5,220), so pick whichever is easiest to pay on; WAmazing shows prices in other currencies."
+  },
+  {
+   "text": "The Kyukamura bus from Morioka Station is for guests only and must be booked by 5 pm two days ahead; for a day trip you'll need to rent a car or find other transport."
+  },
+  {
+   "text": "The runs are mostly intermediate and advanced (about 15% beginner), with the gentle slopes near the base; there are only 4 pair chairlifts."
+  },
+  {
+   "text": "The 2026-27 season is planned to open only on Dec 19 and end on Mar 28, so it isn't open in early December or April; check the dates before planning."
+  }
+ ],
+ "unverified": [
+  "Kyukamura's official site (qkamura.or.jp) shows a Cloudflare check from this computer, so the resort's official price page wasn't read; the window price and season dates are from the asoview! product description and SURF&SNOW's resort information",
+  "The IC deposit, half-day tickets, night skiing, ride tickets and passes such as Ikon couldn't be read",
+  "Whether the Morioka Station shuttle bus costs anything couldn't be read",
+  "The JR East 'Winter Resort Iwate' package price couldn't be read",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥5,220 (online) / ¥5,800 (window)",
+  "how": "Same price in advance on SURF&SNOW, asoview! and WAmazing",
+  "plat": "KKday has lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Amihari Onsen lift tickets cheapest?",
+   "For 2026-27 the advance 1-day ticket on SURF&SNOW, asoview! and WAmazing is ¥5,220, ¥580 less than ¥5,800 at the window, sold until Mar 28, 2027 and non-refundable. Elementary school age and under ride free."
+  ],
+  [
+   "How do I get from Morioka to Amihari Onsen?",
+   "Kyukamura Iwate-Amihari Onsen runs a shuttle bus from stop 27 at Morioka Station west exit, about 1 hour, leaving at 9:30, 11:30, 14:45 and 16:45; guests only, booked by 5 pm two days before. If you're not staying, it's about 60 minutes by rental car from Morioka Station."
+  ],
+  [
+   "When does Amihari Onsen open?",
+   "The 2026-27 season is planned for Dec 19, 2026 to Mar 28, 2027, adjusted for snow, open 8:30 am to 4 pm."
+  ]
+ ],
+ "_h": "25153a0c"
+}

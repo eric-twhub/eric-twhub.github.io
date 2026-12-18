@@ -1,0 +1,202 @@
+{
+ "name": "Geto Kogen",
+ "desc": "Geto Kogen lift tickets for the 2026-27 season: ¥6,900 for a 1-day ticket at the window, ¥5,300 in the opening period and spring, plus a refundable ¥500 IC deposit; the ¥5,800 early-bird was only sold until Dec 4, and the Kitakami Station shuttle now charges a fare. Each item with a link to the official source.",
+ "lede": "Geto Kogen is in the mountains of Kitakami, Iwate, calling itself the 'King of snow' and known for heavy snowfall and open tree skiing. Without a car, take the resort shuttle bus from the east exit of Kitakami Station on the Tohoku Shinkansen, about 50 minutes; from the 2026-27 season it costs ¥1,000 one way, cash only. Prices depend on the date: a 1-day ticket is ¥5,300 from opening to Dec 4 and from Mar 29, and ¥6,900 from Dec 5 to Mar 28, and every ticket needs a ¥500 IC card deposit.",
+ "answer": "Since the early-bird price closed on Dec 4, the official site only gives window prices: ¥6,900 for a 1-day ticket (plus a refundable ¥500 IC deposit). To save, go in spring from Mar 29 (¥5,300), or ski three days in a row on a ¥19,800 3-day ticket (¥6,600 a day on average).",
+ "season": {
+  "text": "The official site says opening as early as Nov 28, 2026; only the 1st gondola runs Nov 28 to Dec 4, the whole area is open Dec 5 to Mar 28, and spring skiing (some gondolas and chairlifts only) runs Mar 29 to May 5"
+ },
+ "tax": "The official price table doesn't say whether prices include tax; the early-bird page, the official online shop and SURF&SNOW's early-bird price all say tax included.",
+ "day_adult": [
+  {
+   "period": "Opening period (to Dec 4, 2026) and spring (Mar 29 to May 5, 2027)"
+  },
+  {
+   "period": "Regular (Dec 5, 2026 to Mar 28, 2027)"
+  }
+ ],
+ "day_note": "A 1-day ticket runs 8 consecutive hours from the first gate, on the day of purchase only. Every ticket also needs a ¥500 IC card deposit (refunded when you return the card). Online there was only the early-bird price (¥5,800, sold until Dec 4, 2026), and the official site doesn't say whether there's an online price from Dec 5.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "¥6,500 (opening period and spring ¥4,900)"
+  },
+  {
+   "name": "2-day / 3-day / 7-day tickets (consecutive days, night skiing included)",
+   "price": "¥13,400 / ¥19,800 / ¥41,000"
+  },
+  {
+   "name": "20-hour ticket (valid all season, repeated gate entries within an hour count once)",
+   "price": "¥28,000; holders can add 5 hours at the counter for ¥5,900"
+  },
+  {
+   "name": "Night ticket, 4 pm to 8 pm",
+   "price": "¥2,700 (only weekends and holidays Dec 12 to Feb 28 and Dec 26 to Jan 3, 1st pair chairlift only)"
+  },
+  {
+   "name": "Pair chairlift-only ticket",
+   "price": "¥4,300"
+  },
+  {
+   "name": "Points tickets",
+   "price": "1 point ¥500, 7 points ¥3,000 (pair chair 1 point, quad chair 2 points, gondola 3 points)"
+  },
+  {
+   "name": "Gondola sightseeing ticket (no skiing, one return trip)",
+   "price": "¥1,500"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in the opening period or spring",
+   "detail": "A 1-day ticket is ¥5,300 in the opening period (to Dec 4) and from Mar 29, ¥1,600 less than the ¥6,900 regular price; but fewer gondolas and chairlifts run in those periods."
+  },
+  {
+   "way": "Several days in a row: multi-day tickets",
+   "detail": "3-day ticket ¥19,800 (¥6,600 a day on average) and 7-day ticket ¥41,000 (about ¥5,857 a day), with night skiing included."
+  },
+  {
+   "way": "Half a day: 5-hour ticket",
+   "detail": "¥6,500, ¥400 less than a 1-day ticket; ¥4,900 in the opening period and spring."
+  },
+  {
+   "way": "Next season, buy the early-bird ticket early",
+   "detail": "The 2026-27 official early-bird 1-day ticket was ¥5,800 (plus deposit), bought through WAmazing's online tickets linked from the official site and exchanged on site for an IC card at a ticket machine with a QR code; sales closed on Dec 4, 2026, no cancellations or refunds. There's also an online shop that posts physical IC cards, but only to Japanese addresses, with ¥600 shipping."
+  },
+  {
+   "way": "Use the returned IC card for a hot spring discount",
+   "detail": "The ¥500 deposit can be refunded in cash at the ticket counter, or you can hand the card in at the hot spring counter to cut the ¥900 adult bath fee to ¥300, or get a discount on crepes at the café."
+  }
+ ],
+ "deposit": {
+  "text": "Every ticket needs a ¥500 IC card deposit, refunded when you return the card at the ticket counter, even in a later season; it isn't refunded if the card is bent, damaged or confiscated. Preschool children are free but also need an IC card and the deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: ages 13 to 18 (junior and senior high school) ¥4,500, ages 6 to 12 (elementary school) ¥3,500, 60 and over ¥5,500 (ID needed); preschool children free. The official site also has 'Yuki Oji 61' ([ja:雪オジ61]): people aged 61 (born Apr 2, 1965 to Apr 1, 1966) who show original photo ID ride free that day."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the Japanese price page, the early-bird page nor the English home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing (online tickets linked from the official site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,800 + ¥500 deposit",
+   "cond": "Early-bird only, sold until Dec 4, 2026; exchange the QR code on site, no cancellations. Has a Traditional Chinese page for Taiwan."
+  },
+  {
+   "channel": "Official online shop (GETO ONLINE SHOP)",
+   "status": "On sale",
+   "price": "Early-bird 1-day IC card ¥6,300 (including the ¥500 deposit)",
+   "cond": "Sold until Dec 4, 2026; posts a physical IC card, ¥600 shipping, Japanese delivery address required."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ticket (Smart Lift, [ja:スマリフ]) ¥5,800 plus ¥500 deposit; posted IC card version ¥6,300 (including deposit)",
+   "cond": "Same price as the official early-bird; sold until Dec 4, 2026, and the posted version isn't sent overseas."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "'Winter Resort Iwate' is a Shinkansen + Morioka or Kitakami hotel + shared lift ticket voucher package, valid at resorts including Geto Kogen; the price is on the eki-net booking page and couldn't be read."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Geto Kogen isn't on the list of Iwate lift tickets."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's plan page only has snowmobile, snowshoe and similar activities, no lift tickets."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Kitakami Station",
+   "how": "Resort shuttle bus from the east exit (run by Seihoku Kotsu)",
+   "time": "About 50 min (for example, leaves Kitakami Station east exit 9:10, arrives 10:00)",
+   "price": "¥1,000 one way, cash only; free for high school age and under (17 and under for overseas visitors)",
+   "reserve": "The official site doesn't say a booking is needed; when full, take the next bus or an extra one"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Tohoku Shinkansen to Kitakami Station, then the shuttle bus",
+   "time": "The service the official site lists: leaves Tokyo 6:04, arrives Kitakami 8:54 (about 2 hr 50 min)",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Sendai",
+   "how": "Tohoku Shinkansen to Kitakami Station, then the shuttle bus",
+   "time": "The service the official site lists: leaves Sendai 8:00, arrives Kitakami 8:54",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Hanamaki Airport",
+   "how": "A paid shuttle bus (another operator) from the airport to Kitakami Station, then the resort shuttle",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "About 25 min from the Tohoku Expressway Kitakami-Nishi IC, about 30 min from the Kitakami-Kanegasaki IC; snow tires needed in winter",
+   "time": "About 25 to 40 min",
+   "price": "The center car park is ¥500 on weekends, holidays and daily Dec 27 to Jan 4; other car parks are free",
+   "reserve": "Not needed; the road is closed 11 pm to 5 am for snow clearing"
+  }
+ ],
+ "tips": [
+  {
+   "text": "From the 2026-27 season the Kitakami Station shuttle charges a fare: ¥1,000 one way between Kitakami Station and the resort, cash only, no cards or e-money."
+  },
+  {
+   "text": "The extra ¥500 you pay when buying a ticket is an IC card deposit: return the card at the ticket counter before leaving to get it back. If you're using the resort's hot spring, return the card at the hot spring counter instead, and the adult bath fee drops from ¥900 to ¥300."
+  },
+  {
+   "text": "Night skiing is only on weekends and holidays from Dec 12 to Feb 28 and Dec 26 to Jan 3, 4 pm to 8 pm; there's none on weekdays."
+  },
+  {
+   "text": "The 2nd gondola only runs on weekends and holidays in the regular period (until Mar 22) and Dec 26 to Jan 3, so less terrain is open on weekdays."
+  },
+  {
+   "text": "Snow skates and sledges aren't allowed; only regular skis, snowboards, splitboards and snowscoots."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't say whether there's an online price from Dec 5; the home page says 'presale tickets on sale', but on Dec 4 WAmazing only listed early-bird products",
+  "The official price table doesn't say whether prices include tax",
+  "The early-bird page gives the super early-bird (to Nov 3) 1-day ticket as ¥5,800, while the online shop's early-bird (to Dec 4) is ¥6,300 including deposit; the two pages present prices differently",
+  "The JR East 'Winter Resort Iwate' package price is on the eki-net booking page and couldn't be read",
+  "The official site doesn't give Shinkansen fares or the Hanamaki Airport shuttle's timetable",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥6,900 (regular-period window); ¥5,300 in the opening period and from Mar 29, plus a ¥500 deposit",
+  "how": "The early-bird closed on Dec 4; buy at the window, or go in spring after Mar 29",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Geto Kogen lift tickets cheapest?",
+   "The 2026-27 early-bird 1-day ticket at ¥5,800 was only sold until Dec 4, 2026; after that the official site only gives window prices: ¥6,900 for a 1-day ticket from Dec 5 to Mar 28, and ¥5,300 in the opening period and from Mar 29, all plus a ¥500 IC deposit (refunded when you return the card). For three days in a row, a ¥19,800 3-day ticket is cheaper."
+  ],
+  [
+   "How do I get from Tokyo to Geto Kogen?",
+   "Take the Tohoku Shinkansen to Kitakami Station (the service the official site lists leaves Tokyo 6:04 and arrives 8:54), then the resort shuttle bus from the east exit, about 50 minutes. From the 2026-27 season the bus is ¥1,000 one way, cash only, and free for high school age and under."
+  ],
+  [
+   "Is there night skiing at Geto Kogen?",
+   "Yes, but only on weekends and holidays from Dec 12, 2026 to Feb 28, 2027 and Dec 26 to Jan 3, 4 pm to 8 pm, on the 1st pair chairlift only; a night ticket is ¥2,700, and there's no night skiing on weekdays."
+  ]
+ ],
+ "_h": "630c148c"
+}

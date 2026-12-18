@@ -1,0 +1,175 @@
+{
+ "name": "Tazawako Ski Resort",
+ "desc": "Tazawako Ski Resort lift tickets for the 2026-27 season: ¥5,800 for a 1-day ticket at the window (tax included), with no online sales on the official site; 5-hour ticket ¥5,300, 60 and over ¥4,800; the 5-ticket set closed on Nov 30. With buses from Tazawako Station and the overnight bus from Tokyo.",
+ "lede": "Tazawako Ski Resort is near Tazawako Station on the Akita Shinkansen, about half an hour by bus, and halfway down the runs you can see Lake Tazawa, Japan's deepest lake. Tickets are cheaper than at Tohoku's big resorts, ¥5,800 for a 1-day ticket with a senior price for 60 and over, so it fits nicely as a ski day in a trip to Kakunodate or Nyuto Onsen.",
+ "answer": "The official site only lists window prices: ¥5,800 for a 1-day ticket, or a ¥5,300 5-hour ticket for half a day; the 5-ticket set that saved more (¥4,800 a ticket) closed on Nov 30, 2026.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 28, 2027 (planned)"
+ },
+ "tax": "The official price page says prices include tax ([ja:料金は税込金額です]).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The price table on the official site is an image (updated Sep 30, 2026); the ¥5,800 1-day ticket matches the 'regular 1-day ticket ¥5,800' on the 2026-27 5-ticket set flyer. There are no online sales on the official site: buy at the resort ticket office, which takes credit cards, transit IC cards and QR code payments; the mid-mountain chairlift ticket office only opens on weekends and holidays. Tickets are non-refundable.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "Adults ¥5,300; 60 and over ¥4,400; junior and senior high school ¥3,400"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥500 (quad chairlifts take 2 rides)"
+  },
+  {
+   "name": "2026-27 1-day ticket 5-ticket set (closed)",
+   "price": "¥24,000 (¥4,800 a ticket), 300 sets, sold until Nov 30, 2026, delivered by courier"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥65,000 (early-bird Oct 1 to Nov 14 ¥45,000, closed)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Half a day: the 5-hour ticket",
+   "detail": "¥5,300, ¥500 less than a ¥5,800 1-day ticket. By the time the morning bus reaches the resort it's past 9, so it works well if you need to get back to Kakunodate or a hot spring in the afternoon."
+  },
+  {
+   "way": "60 and over: the senior ticket",
+   "detail": "A 1-day ticket for 60 and over is ¥4,800, ¥1,000 less than adults; 5-hour ticket ¥4,400."
+  },
+  {
+   "way": "The 5-ticket 1-day set (watch for it next year)",
+   "detail": "¥24,000 for 2026-27, ¥4,800 a ticket, ¥1,000 less than the window; orders from Oct 1, 2026 to Nov 30, 300 sets, ordered by email or fax with an application form and delivered by courier within Japan, cash on delivery, so it's hard for overseas visitors to buy."
+  },
+  {
+   "way": "JR East rail + hotel + lift ticket packages",
+   "detail": "JR SKISKI's 'Winter Resort Iwate' packages (staying in Morioka or Kitakami hotels) list Tazawako Ski Resort as a valid resort; package prices and lift ticket details are on the package page."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: 60 and over ¥4,800, junior and senior high school ¥3,600, elementary school ¥1,900. Preschool children ride free but must share a chairlift with an adult, and you need to take them to the ticket office for a ticket; 19-year-olds don't ride free. People with a disability certificate pay half for a 1-day ticket."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the home page, the price page, or the 5-ticket set and season pass flyers)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official site has no online ticket shop; the 5-ticket set and season passes are ordered by email or fax with an application form."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:たざわ湖] or [ja:田沢湖]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's a shop page for Tazawako Ski Resort, but no plans on sale on Dec 4."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Tazawako is a valid resort for the 'Winter Resort Iwate' JR + hotel + lift ticket packages; prices are on the package page."
+  },
+  {
+   "channel": "Activity Japan",
+   "status": "Not found",
+   "cond": "Search results show a 'Tazawako Ski Resort 1-day lift ticket & rental' plan page, but it returned 403 from this machine, so its contents and whether it's for this season couldn't be read."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Search only found nearby inns' 'stay + lift ticket' plans, no lift tickets sold on their own."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from this machine, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Akita Shinkansen to Tazawako Station, then a Ugo Kotsu bus",
+   "time": "Shinkansen journey time not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Tazawako Station",
+   "how": "Ugo Kotsu 'Nyuto line' bus to [ja:田沢湖スキー場前]; morning buses leave from in front of Tazawako Station at 8:45 and 9:40",
+   "time": "About 27 min",
+   "price": "¥650",
+   "reserve": "No booking needed; a taxi takes about 20 min"
+  },
+  {
+   "from": "Tokyo (overnight bus)",
+   "how": "Ugo Kotsu 'Lake & Port' ([ja:レイク＆ポート号]): leaves Shinjuku Station west exit 21:45 and Tokyo Station Yaesu south exit 22:30, arriving in front of Tazawako Station at 8:00 the next morning; returns from Tazawako Station at 20:20",
+   "time": "About 10 hours",
+   "price": "¥9,000 to ¥13,000 (varies by date)",
+   "reserve": "Booking required, opening 1 month before departure; all seats reserved"
+  },
+  {
+   "from": "Morioka or Akita (driving)",
+   "how": "About 1 hour from Morioka IC via Route 46; about 1 hr 30 min from Akita city via Kyowa IC and Route 46",
+   "time": "1 to 1.5 hours",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "There are no online sales or online discounts on the official site, so just buy at the resort ticket office; it takes cards, transit IC cards and QR code payments."
+  },
+  {
+   "text": "On the two quad chairlifts each ride takes 2 single rides, so ¥1,000; 6 rides already cost more than a ¥5,800 1-day ticket, so buy a 1-day or 5-hour ticket instead."
+  },
+  {
+   "text": "The Mizusawa lift doesn't run on weekdays from Feb 18, 2027; the Kuromoriyama lift only runs until noon at weekends."
+  },
+  {
+   "text": "Nyuto line buses back from the resort to Tazawako Station leave in the afternoon at about 15:01 and 16:01, taking about 27 minutes; the official site says some don't connect with the Shinkansen, so check the times before heading back."
+  },
+  {
+   "text": "Show your lift ticket at partner shops by Lake Tazawa and in Mizusawa Onsen for discounts on food or day-use hot springs (hot springs adults only)."
+  }
+ ],
+ "unverified": [
+  "The official price table and chairlift hours are images, so the figures were read from the images; the official site marks the season as 'planned'",
+  "The official site doesn't mention an IC ticket card deposit",
+  "The official package page's gear-free set and student set say Dec 20 (Fri) to Mar 31 (Tue), dates and weekdays that don't match 2026-27, so they may be old-season information, and their prices weren't used",
+  "The bus and Akita Airport Airport Liner timetables on the official access page are from 2019; the Tazawako Station bus times use Ugo Kotsu's timetable revised Apr 1, 2026 (extracted from a PDF, so check the original)",
+  "No winter timetable for the Nyuto line was seen on Ugo Kotsu's site, so extra or changed winter services aren't known",
+  "The JR SKISKI 'Winter Resort Iwate' package price and lift ticket details couldn't be read",
+  "The Activity Japan plan page returned 403 and couldn't be read",
+  "Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,800 (window; no online price on the official site)",
+  "how": "Buy at the ticket office on site; ¥5,300 5-hour ticket for half a day",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Tazawako Ski Resort lift tickets cheapest?",
+   "There are no online sales on the official site; a 1-day ticket is ¥5,800 (tax included) at the resort ticket office. For half a day there's a ¥5,300 5-hour ticket, and 60 and over pay ¥4,800 for a 1-day ticket. The 2026-27 5-ticket set at ¥4,800 a ticket closed on Nov 30, 2026."
+  ],
+  [
+   "How do I get from Tazawako Station to the ski resort?",
+   "Take the Ugo Kotsu Nyuto line bus from in front of Tazawako Station to [ja:田沢湖スキー場前], about 27 minutes and ¥650, with morning buses at 8:45 and 9:40, no booking needed; a taxi takes about 20 minutes."
+  ],
+  [
+   "When does Tazawako Ski Resort open for 2026-27?",
+   "The official site plans Saturday Dec 19, 2026 to Sunday Mar 28, 2027; chairlifts start at 9:00 on weekdays and 8:30 on weekends, holidays and over New Year."
+  ]
+ ],
+ "_h": "d34e80a5"
+}

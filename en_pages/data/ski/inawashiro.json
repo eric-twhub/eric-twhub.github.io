@@ -1,0 +1,190 @@
+{
+ "name": "Inawashiro Ski Resort",
+ "desc": "Inawashiro Ski Resort lift tickets for the 2026-27 season: join the free Inaski! Club and weekday 1-day tickets are ¥0 and weekends ¥3,300, against ¥6,600 for non-members; night skiing, multi-day tickets and the free shuttle from Koriyama Station, each with a link to the official source.",
+ "lede": "Inawashiro Ski Resort is on the slopes of Mt. Bandai in Fukushima, with Lake Inawashiro below the runs, and early-morning sessions on Sundays to watch the sea of clouds. The prices are what stand out: sign up free by email for the resort's membership, the Inaski! Club ([ja:いなスキ!クラブ]), and weekday 1-day tickets are free all season, with weekends at half price. From Tokyo, take the Tohoku Shinkansen to Koriyama and change to the Ban'etsu West line, and there's a free shuttle from Koriyama Station every day by reservation.",
+ "answer": "Join the Inaski! Club for free first: weekday 1-day tickets are ¥0 and weekends and holidays ¥3,300, while non-members pay ¥6,600 any day. On a weekday you effectively only pay for transport.",
+ "season": {
+  "text": "Dec 18, 2026 to Mar 22, 2027; night skiing every Saturday Dec 19 to Mar 13, plus Dec 30, Dec 31, Jan 1 and Jan 10; sea-of-clouds early sessions every Sunday Jan 24 to Mar 7"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; it says prices include a chairlift maintenance contribution ([ja:リフト整備協力金]).",
+ "day_adult": [
+  {
+   "period": "Weekdays (Inaski! Club members)"
+  },
+  {
+   "period": "Weekends, holidays and Dec 26, 2026 to Jan 3, 2027 (Inaski! Club members)"
+  },
+  {
+   "period": "All season (non-members, same price weekdays and weekends)"
+  }
+ ],
+ "day_note": "1-day tickets are valid 8:30 am to 4:30 pm. Even when weekday tickets are free for members, you must show your member QR code at the ticket office to get one. The 9 days of New Year, Dec 26 to Jan 3, count as weekends and holidays, so members pay ¥3,300. Members can pre-buy tickets for weekend dates online and pick them up at a priority window; the pre-order page doesn't show prices.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (non-members)",
+   "price": "¥5,600"
+  },
+  {
+   "name": "Day + night ticket ([ja:ナイター付ロング])",
+   "price": "Members ¥5,100; non-members ¥10,200"
+  },
+  {
+   "name": "Night ticket, 4 pm to 10 pm",
+   "price": "Members ¥3,600; non-members ¥7,200"
+  },
+  {
+   "name": "Snow fireworks night ticket, 1:45 pm to 7 pm",
+   "price": "Members ¥1,800; non-members ¥3,600"
+  },
+  {
+   "name": "Sea-of-clouds early ticket, 6:30 am to 8:30 am (Sundays Jan 24 to Mar 7)",
+   "price": "Members ¥1,800; non-members ¥3,600"
+  },
+  {
+   "name": "Priority queue 1-day ticket (500 a day)",
+   "price": "Members on weekdays: list price ¥4,700, trial price ¥1,000; weekends ¥4,300. Non-members: list price ¥8,000, trial price ¥7,600"
+  },
+  {
+   "name": "Multi-day tickets (2 or 3 consecutive days)",
+   "price": "Members 2 days ¥6,100, 3 days ¥8,900; non-members 2 days ¥12,100, 3 days ¥17,600"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥700"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Join the Inaski! Club for free",
+   "detail": "Sign up by email; no joining or annual fee. All season, weekday 1-day tickets are ¥0 and weekends and holidays ¥3,300 (non-members ¥6,600). Elementary school children: ¥0 on weekdays, ¥1,600 at weekends. Show your member QR code at the ticket office to get your ticket."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "Weekdays are free for members, while non-members pay ¥6,600 on weekdays and weekends alike; Dec 26 to Jan 3 counts as weekends and holidays, not weekdays."
+  },
+  {
+   "way": "Members: pre-buy weekend tickets online",
+   "detail": "Members can pre-buy tickets for weekend and holiday dates online, then pick them up at the priority window or ticket machine on the day, without queueing at the regular window. Cancelling by the day of use is free; if you don't cancel, 100% is charged after that day."
+  },
+  {
+   "way": "Buy night and sea-of-clouds sessions separately",
+   "detail": "For day plus night skiing, members pay ¥5,100 for the [ja:ナイター付ロング], half the ¥10,200 non-member price."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, the ticket machine page nor the FAQ mentions a lift ticket deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school children, 1-day: members ¥0 on weekdays and ¥1,600 at weekends; non-members ¥3,200. Preschool children are free but need to pick up a free ticket at the ticket office. Junior and senior high school students pay adult prices. There's no senior price on the official site."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the price page, operating information or FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Inaski! Club member pre-orders",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Only weekend and holiday dates are offered, and the pre-order page doesn't show prices; member login required."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:猪苗代]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's an attraction page, but no lift ticket plans on sale."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Around Inawashiro, only hotel + lift ticket packages for Listel, Grandeco and Nekoma were found, not Inawashiro Ski Resort."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No results."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com timed out, so it couldn't be read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Tohoku Shinkansen to Koriyama, then the JR Ban'etsu West line to Inawashiro Station",
+   "time": "About 1 hr 30 min by Shinkansen + about 40 min on the Ban'etsu West line",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "JR Inawashiro Station",
+   "how": "Free shuttle bus to Center House Bandai ([ja:センターハウスばんだい], the Chuo run), departing 9:15, 10:10, 11:00 and 12:10; returning 15:20, 16:20 and 17:20",
+   "time": "About 15 to 20 min",
+   "price": "Free",
+   "reserve": "No booking needed; runs daily Dec 18 to Mar 22"
+  },
+  {
+   "from": "JR Koriyama Station",
+   "how": "Free direct bus from the group bus stop at the west exit, leaving 9:00 and arriving 10:20; returning at 17:00",
+   "time": "About 80 min",
+   "price": "Free",
+   "reserve": "Booking required online by 4 pm the day before; one return trip a day; boards must be in a bag"
+  },
+  {
+   "from": "JR Niigata and Niitsu stations",
+   "how": "Free direct bus, from Niigata Station south exit at 8:00, arriving 10:45; returning at 17:00",
+   "time": "About 2 hr 45 min",
+   "price": "Free",
+   "reserve": "Booking required by 4 pm the day before; weekends, holidays and Dec 26 to Jan 3 only"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Join the Inaski! Club by email before you go, and weekday 1-day tickets are ¥0; the sign-up email may be blocked or land in your spam folder."
+  },
+  {
+   "text": "The 9 days from Dec 26 to Jan 3 count as weekends and holidays, so members also pay ¥3,300 for a 1-day ticket."
+  },
+  {
+   "text": "Night skiing is only on Saturdays and Dec 30, Dec 31, Jan 1 and Jan 10, so there's none on the free weekdays; there are snow fireworks on night skiing days."
+  },
+  {
+   "text": "The Inawashiro Station shuttle needs no booking, but the direct buses from Koriyama and Niigata stations must be booked online by 4 pm the day before, and boards must be in a bag."
+  },
+  {
+   "text": "There's no hot spring at the resort, and goggles, gloves and hats aren't rented, so bring your own or buy them at the shop."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't give the trial period for the priority queue 1-day ticket's trial price",
+  "The member pre-order page doesn't show prices, so whether they match the member window price wasn't confirmed",
+  "The official site doesn't say whether overseas visitors can join the Inaski! Club; it only says to sign up by email",
+  "The official site doesn't mention a lift ticket deposit",
+  "Lawson Ticket timed out, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "Free members: weekdays ¥0, weekends ¥3,300; non-members ¥6,600 (all at the window)",
+  "how": "Join the Inaski! Club for free and go on a weekday",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Inawashiro lift tickets cheapest?",
+   "First join the resort's membership, the Inaski! Club, free by email: in the 2026-27 season weekday 1-day tickets are ¥0 and weekends and holidays ¥3,300, while non-members pay ¥6,600 any day. Dec 26 to Jan 3 counts as weekends and holidays."
+  ],
+  [
+   "How do I get from Tokyo to Inawashiro Ski Resort?",
+   "Take the Tohoku Shinkansen to Koriyama (about 1 hr 30 min) and the Ban'etsu West line to Inawashiro Station (about 40 min); a free shuttle runs from the station, about 15 to 20 minutes, no booking needed. There's also one free direct bus a day from Koriyama Station west exit (9:00), booked online by 4 pm the day before."
+  ],
+  [
+   "Is there night skiing at Inawashiro?",
+   "Yes. Every Saturday from Dec 19, 2026 to Mar 13, 2027, plus Dec 30, Dec 31, Jan 1 and Jan 10, until 10 pm; a night ticket is ¥3,600 for members and ¥7,200 for non-members, and there are snow fireworks on night skiing days."
+  ]
+ ],
+ "_h": "6c375bd7"
+}
