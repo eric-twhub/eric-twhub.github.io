@@ -1,0 +1,166 @@
+{
+ "name": "Rokkosan Snow Park",
+ "desc": "Rokkosan Snow Park prices for the 2026-27 season: a ¥2,800 admission ticket plus a lift 1-day ticket, ¥1,600 on weekdays and ¥3,300 on holidays; Hanshin and Hankyu ski coupons including train fares and admission from ¥4,200, each with a link to the official source.",
+ "lede": "Rokkosan Snow Park is in the mountains behind Kobe; the official site says about 35 minutes' drive from Kobe and 60 from Osaka, making it the closest artificial-snow ski area for a same-day return from Osaka or Kobe. You must buy an admission ticket to enter, then a separate lift ticket to ski; the slopes are gentle and there's a snow play area, suiting first-time skiers or families playing in the snow.",
+ "answer": "Weekdays are cheapest: admission ¥2,800 + lift 1-day ticket ¥1,600 = ¥4,400 (holidays ¥6,100); going by train from Osaka, Hanshin's 'Rokkosan ski coupon' ([ja:六甲山スキークーポン]) at ¥4,200 includes return travel and admission, with lift tickets bought on site.",
+ "season": {
+  "text": "Dec 5, 2026 to Mar 7, 2027, open every day; weekdays 9 am to 5 pm, Saturdays, Sundays, holidays and the winter break Dec 25 to Jan 6 9 am to 8 pm (to 5 pm on Dec 5, Dec 31 and Jan 1; opens at 8 am on some days)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the weekday beginners' plan page says ¥10,000 tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays (plus ¥2,800 admission)"
+  },
+  {
+   "period": "Saturdays, Sundays, holidays and Dec 25 to Jan 6 (plus ¥2,800 admission)"
+  }
+ ],
+ "day_note": "These prices are for the lift 1-day ticket ([ja:リフト1日券]), the same for adults and children, charged from age 3. Entry always requires an admission ticket first (¥2,800 for junior high school age and up, ¥1,400 for age 3 to elementary school), so a full day of skiing for an adult is ¥4,400 on weekdays and ¥6,100 on holidays. The official site has no online lift tickets; all are bought on site.",
+ "other_tickets": [
+  {
+   "name": "Admission ticket (lifts not included)",
+   "price": "Junior high school age and up ¥2,800; age 3 to elementary school ¥1,400; students of junior high school age and up get ¥500 off with a student card (staffed counter)"
+  },
+  {
+   "name": "Single lift ride",
+   "price": "¥250"
+  },
+  {
+   "name": "12-ride lift ticket (holidays only)",
+   "price": "¥2,500; valid all season, shareable by several people (riding together)"
+  },
+  {
+   "name": "3-hour lift ticket (holidays only)",
+   "price": "¥2,800"
+  },
+  {
+   "name": "Weekday beginners' plan (admission + ski lesson + rental + lifts)",
+   "price": "¥10,000 (tax included), plus a ¥1,000 deposit; booking recommended by 4 pm the day before"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on a weekday",
+   "detail": "Lift 1-day ticket ¥1,600 on weekdays and ¥3,300 on holidays; with the ¥2,800 admission, a full day is ¥4,400 on weekdays and ¥6,100 on holidays. The winter break, Dec 25 to Jan 6, is charged at holiday prices."
+  },
+  {
+   "way": "Hanshin or Hankyu 'Rokkosan ski coupon'",
+   "detail": "Hanshin version ¥4,200, Hankyu version ¥4,300 (children 6 to 12 ¥2,100 / ¥2,150; admission for age 3 to preschool bought separately on site), including a 1-day pass on the whole Hanshin or Hankyu network, Kobe city bus route 16, the Rokko Cable Car, the Rokko mountain bus and admission, with lifts and rental bought separately. Only sold on the 'Surutto QRtto' ([ja:スルッとQRtto]) mobile site, on sale Dec 5, 2026 to Mar 7, 2027; refundable by yourself without fees before use. The official site says starting from Hanshin Osaka-Namba Station it saves ¥2,230 over buying separately."
+  },
+  {
+   "way": "'Rokko Cable Car ski coupon' ([ja:六甲ケーブルスキークーポン])",
+   "detail": "¥3,900 = Rokko Cable Car return + mountain bus + admission, which the official site says saves about ¥930 over buying separately. Buy first on Webket and exchange at the window of the cable car's lower station. Suits those going by JR."
+  },
+  {
+   "way": "Only a few runs? Buy single or 12-ride tickets",
+   "detail": "Single ride ¥250; the holiday 12-ride ticket at ¥2,500 can be shared by several people, better value than a 1-day ticket for a first try or with children."
+  },
+  {
+   "way": "Free in costume on opening day, Dec 5",
+   "detail": "On opening day, Dec 5, 2026, entering in full costume makes admission and lift tickets free (official event page)."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't say whether lift tickets carry a deposit; rental items each need a separate ¥1,000 deposit."
+ },
+ "kids_senior": {
+  "text": "Lift tickets are the same price for adults and children, charged from age 3. Admission for age 3 to elementary school is ¥1,400; students of junior high school age and up get ¥500 off admission with a student card. The official site doesn't give senior tickets."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (no Ikon Pass, Epic Pass or Mountain Collective on the price page or ticket explanation page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Surutto QRtto (Hanshin and Hankyu ski coupons)",
+   "status": "On sale",
+   "price": "Hanshin version ¥4,200; Hankyu version ¥4,300 (including travel and admission)",
+   "cond": "See how to buy above; free registration, credit cards only."
+  },
+  {
+   "channel": "Webket (Rokko Cable Car ski coupon)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The ticket page first goes through a queue system (Queue-it), so the product page wasn't read; price taken from the official event page at ¥3,900."
+  },
+  {
+   "channel": "Lawson Ticket, JTB Leisure tickets, 7-Eleven tickets",
+   "status": "Not found",
+   "cond": "The official site says these three channels sell season passes (advance sales Oct 5 to Dec 4, 2026); whether they sell regular admission or lift tickets wasn't found. The admission price on JTB's ski area list page is data as of Jan 22, 2026 and can't be taken as this season's price; Lawson Ticket timed out."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:六甲]."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "No Rokkosan Snow Park ticket plans found in search."
+  }
+ ],
+ "access": [
+  {
+   "from": "Osaka or Kobe (train)",
+   "how": "From Hanshin Mikage, JR Rokkomichi or Hankyu Rokko Station, take Kobe city bus route 16 to the Rokko Cable Car lower station, ride the cable car up about 10 min, then change to the Rokko mountain bus to [ja:スノーパーク前], about 1 min on foot",
+   "time": "City bus about 14 min from Hankyu Rokko, about 19 min from JR Rokkomichi, about 32 min from Hanshin Mikage; cable car about 10 min; total time from Osaka not on the official site",
+   "price": "Cable car return ¥1,500 + mountain bus ¥330 (calculation on the official event page); coupons see above",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Hanshin Mikage, JR Rokkomichi, Hankyu Rokko (direct bus)",
+   "how": "Official direct bus, no changes; outbound from Mikage 7:30 and 9:20, return 15:30 and 17:15",
+   "time": "About 35 min from Hankyu Rokko to the ski area",
+   "price": "Return + admission ¥4,900 (children ¥3,800)",
+   "reserve": "Reservation only, book online by 11:59 pm the day before, no one-way tickets; only runs on 17 days: Dec 29, Dec 30, Jan 2, Jan 3, Jan 9 to 11 and 10 weekend and holiday days in February"
+  },
+  {
+   "from": "By car",
+   "how": "The official site says about 35 min from Kobe and about 60 min from central Osaka",
+   "time": "About 35 min from Kobe, about 60 min from Osaka",
+   "price": "Parking ¥1,500 a day for a standard car (cash only)",
+   "reserve": "Not needed; the official site asks cars without snow tyres to carry chains"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Admission doesn't include lifts: just playing in the snow only needs admission, and skiing needs a lift ticket too; travel coupons also only include admission."
+  },
+  {
+   "text": "The ski area uses artificial snow, and the official group handbook says some facilities may be unusable before Jan 2 due to insufficient snow or poor conditions, so check the official operating status before going in December."
+  },
+  {
+   "text": "The entrance is at the top of the slope, so beginners need to ski down first after entering, or walk down the footpath to the beginner practice area at the bottom."
+  },
+  {
+   "text": "Rental items can't be booked and are limited, with a ¥1,000 deposit each; to be sure of gear, consider the weekday beginners' plan (booking required)."
+  }
+ ],
+ "unverified": [
+  "Admission prices differ in two places: the price page and the 2026 group handbook say ¥2,800 for adults, while the travel coupon page calculates the savings using ¥3,000 admission",
+  "The official price page doesn't state the year; lift prices match when cross-checked against the 2026 group handbook",
+  "The group handbook notes 'sold until 6 pm' beside the holiday 1-day and 3-hour tickets, which the individual price page doesn't mention",
+  "The official site doesn't say whether lift tickets carry a deposit, and the price page doesn't say whether prices include tax",
+  "The Webket ticket page has a queue system, so the product page wasn't read",
+  "Lawson Ticket timed out; the official site doesn't say whether regular admission tickets are sold in advance at convenience stores",
+  "The official site doesn't give the total train time from Osaka or Kobe to the ski area"
+ ],
+ "ov": {
+  "price": "¥1,600 (weekdays) / ¥3,300 (holidays) + ¥2,800 admission",
+  "how": "Buy on site on a weekday; going by Hanshin or Hankyu, buy a ski coupon including admission",
+  "plat": "KKday and Klook both have admission tickets"
+ },
+ "faq": [
+  [
+   "How much is Rokkosan Snow Park, and do I need a separate lift ticket?",
+   "Yes. For 2026-27, admission is ¥2,800 for junior high school age and up and ¥1,400 for age 3 to elementary school, lifts not included; the lift 1-day ticket is the same for adults and children, ¥1,600 on weekdays and ¥3,300 on holidays. A full weekday of skiing for an adult totals ¥4,400."
+  ],
+  [
+   "How do I get from Osaka to Rokkosan Snow Park?",
+   "Take Hanshin or Hankyu to Mikage or Rokko, change to Kobe city bus route 16 to the Rokko Cable Car lower station, then ride the cable car and change to the mountain bus. Hanshin's 'Rokkosan ski coupon' at ¥4,200 includes return travel and admission, sold Dec 5, 2026 to Mar 7, 2027 on the 'Surutto QRtto' mobile site."
+  ],
+  [
+   "When is Rokkosan Snow Park open in 2026-27?",
+   "The official site says Dec 5, 2026 to Mar 7, 2027, open every day; weekdays 9 am to 5 pm, and to 8 pm on Saturdays, Sundays, holidays and Dec 25 to Jan 6."
+  ]
+ ],
+ "_h": "a7ab58f5"
+}

@@ -1,0 +1,174 @@
+{
+ "name": "Biwako Hakodateyama Ski Resort",
+ "desc": "Hakodateyama lift tickets for the 2026-27 season: chairlift + gondola 1-day ticket at the window ¥4,900 on weekdays and ¥5,600 on holidays; the WINTER PLUS e-voucher at ¥4,000 is cheapest, and arriving by train with a JR Kansai area pass gets a rail discount, with access from Kyoto and official sources.",
+ "lede": "Hakodateyama is in Takashima city on the north shore of Lake Biwa: from Kyoto take the JR Kosei line about 48 minutes to Omi-Imazu, then a 20-minute bus and an 8-minute gondola up the mountain, where the ski area sits on top with a view of Lake Biwa. Prices use a weekday / holiday two-tier system, rare in Kansai, with a ¥4,900 weekday window 1-day ticket; the ski area has a Chinese-language guide page, and non-skiers can ride the gondola up to play in the snow.",
+ "answer": "The WINTER PLUS e-voucher 1-day ticket at ¥4,000 is cheapest (¥900 less than the window on weekdays, ¥1,600 less on holidays), bought by the day before; the SURF&SNOW six-resort shared ticket at ¥4,100 is also cheaper than the window, sold until Dec 25.",
+ "season": {
+  "text": "Dec 25, 2026 to Mar 22, 2027 (snow permitting)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the WINTER PLUS and SURF&SNOW product pages say tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays (Monday to Friday)"
+  },
+  {
+   "period": "Weekends, holidays and New Year"
+  }
+ ],
+ "day_note": "The chairlift + gondola 'set ticket' ([ja:セット券]) 1-day ticket, regular adult price. The online price is the WINTER PLUS e-voucher linked from the official ticket guide (checked out on the rezio ticket page), the same on weekdays and holidays, not usable on the day of purchase and non-refundable. The official site's own KKday advance hadn't listed winter 1-day tickets on Dec 4.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (from 12 pm)",
+   "price": "Adults ¥4,400 on weekdays, ¥5,000 on holidays"
+  },
+  {
+   "name": "Gondola return (no skiing, snow play and views)",
+   "price": "Adults and seniors ¥2,800, 18 and under ¥1,400, infants ¥1,000, 2 and under free; snow play area at the top free"
+  },
+  {
+   "name": "Chairlift ride tickets",
+   "price": "1 ride ¥400, 11 rides ¥4,000 (chairlifts only; gondola bought separately)"
+  },
+  {
+   "name": "Student discount (junior high school to university, with student card)",
+   "price": "Weekday ticket only ¥2,900; with ski gear rental ¥4,500 on weekdays, ¥7,600 on holidays (except Feb 13, 14, 20 and 21)"
+  },
+  {
+   "name": "SURF&SNOW Kansai six-resort shared 1-day ticket",
+   "price": "¥4,100 (list price ¥5,600), valid at Hakodateyama, Mineyama Kogen, Hyonosen Kokusai, Ojiro, Kannabe Banba and Chikusa, sold until Dec 25"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "WINTER PLUS e-voucher",
+   "detail": "1-day ticket ¥4,000, valid any day in the season, on sale Dec 1 to Feb 28; not usable on the day of purchase, non-refundable, redeemed by showing staff your phone at the window. The official ticket guide lists WINTER PLUS as an online advance channel."
+  },
+  {
+   "way": "SURF&SNOW six-resort shared ticket",
+   "detail": "¥4,100, ¥100 more than WINTER PLUS but also valid at five other Kansai ski areas; the 'Smart Lift' ([ja:スマリフ]) e-ticket must be verified and exchanged at the window, and paper tickets are posted to Japanese addresses; sold until Dec 25 while stocks last."
+  },
+  {
+   "way": "Rail discount (JR to Omi-Imazu)",
+   "detail": "On the day, show a JR return ticket to Omi-Imazu Station (or a one-way return ticket) at the base ticket office for an adult 1-day ticket at ¥5,000 and gondola return at ¥2,600, plus 20% off the directly run rental and 10% off souvenirs at the base. The winter Kansai 1-day pass, the JR Kansai Area Pass and the Kansai Wide Area Pass are all accepted; Dec 25 to Mar 22, except Feb 6, 7, 11, 13 and 14. At weekends it saves ¥600 over the window, but on weekdays it's more than the ¥4,900 window price, so on weekdays it's only worth it with gear rental."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "Weekday window 1-day ticket ¥4,900, ¥700 less than ¥5,600 at weekends and on holidays. On Jan 15, 'Ski Day', 1-day tickets are half price for everyone."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page and FAQ don't mention an IC ticket card deposit for Hakodateyama 1-day tickets. The SURF&SNOW six-resort shared ticket says Mineyama Kogen and Chikusa need a separate ¥500 deposit, without listing Hakodateyama."
+ },
+ "kids_senior": {
+  "text": "Window 1-day tickets: seniors 60 and over ¥4,000 on weekdays, ¥4,800 on holidays; 18 and under ¥3,800 on weekdays, ¥4,500 on holidays; infants (age 3 to school age) ¥2,300 on weekdays, ¥3,000 on holidays; 2 and under free. On seniors' days (Jan 12, 19, Feb 2, 16, Mar 2, 9, 16) senior 1-day tickets are half price with free parking; on ladies' days (Jan 13, 18, Feb 3, 15, Mar 3, 8, 17) women's 1-day tickets are half price."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or similar passes."
+ },
+ "jp_channels": [
+  {
+   "channel": "WINTER PLUS (e-voucher)",
+   "status": "On sale",
+   "price": "1-day ¥4,000 (list price ¥5,600)",
+   "cond": "On sale Dec 1 to Feb 28, not usable on the day of purchase, non-refundable; checked out on the rezio ticket page. There's also a ¥4,000 paper voucher that is posted."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Kansai six-resort shared 1-day ¥4,100",
+   "cond": "Sold until Dec 25; account required, 'Smart Lift' verified and exchanged at the window."
+  },
+  {
+   "channel": "Official KKday advance",
+   "status": "Not found",
+   "cond": "The official ticket guide says gondola tickets, 1-day tickets and rental packages can be bought; on Dec 4 the KKday page only had season passes, with winter 1-day tickets not yet listed."
+  },
+  {
+   "channel": "7-Eleven (Seven Ticket)",
+   "status": "Not found",
+   "cond": "Listed on the official site, but the product page couldn't be opened from the connection used for this check."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The official site says tickets can be bought at Lawson, but it couldn't be opened from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Kyoto",
+   "how": "JR Kosei line (limited express, Special Rapid and local trains all stop) to Omi-Imazu Station, then the Kokokuu Bus from stop 2 in front of the station to [ja:箱館山], about 40 m on foot to the gondola base station, and the gondola about 8 min up",
+   "time": "About 48 min Kyoto to Omi-Imazu, about 20 min by bus",
+   "price": "Bus adults ¥220, children ¥110; train fare not on the official site",
+   "reserve": "Not needed; 8 buses a day from Omi-Imazu Station, 8:15 to 16:56 (2025-26 season times)"
+  },
+  {
+   "from": "Osaka",
+   "how": "JR to Kyoto, then the Kosei line to Omi-Imazu Station and the bus (the official site only gives the route from Kyoto)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "By car (from Osaka or Kyoto)",
+   "how": "From Kyoto-Higashi IC on the Meishin Expressway via Route 161, leaving the Kosei road at the Hiokimae ramp, about 3 min to the gondola base station car park",
+   "time": "About 70 min",
+   "price": "Parking: cars ¥1,000",
+   "reserve": "Not needed, first come first served (1,100 spaces)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Arriving at Omi-Imazu with a JR Kansai Area Pass or Kansai Wide Area Pass, show it at the base ticket office on the day for the rail discount: adult 1-day ticket ¥5,000 and 20% off gear rental; but the weekday window is only ¥4,900, so on weekdays don't use the rail discount if you're only buying a ticket without rental."
+  },
+  {
+   "text": "The ¥4,000 WINTER PLUS e-voucher must be bought by the day before and is non-refundable; when the weather is uncertain, you can wait and buy at the window on the day."
+  },
+  {
+   "text": "The ski area is at the top, so you must take the gondola up; you can't walk. Non-skiing companions can buy a ¥2,800 gondola return to reach the free snow play area."
+  },
+  {
+   "text": "Gloves aren't rented and must be bought at the summit shop (from ¥1,300); snow boots, ski wear and sleds can be rented."
+  },
+  {
+   "text": "No night skiing; hours are 8:30 am to 5 pm."
+  }
+ ],
+ "unverified": [
+  "The official site's own KKday advance hadn't listed winter 1-day tickets on Dec 4; prices need rechecking once listed",
+  "The 7-Eleven (Seven Ticket) and Lawson Ticket product pages couldn't be opened from the connection used for this check",
+  "The WINTER PLUS e-voucher says 'all ages', and the product page doesn't say whether children pay the same or whether it's worthwhile for them",
+  "The official site notes the Kokokuu Bus timetable is for 2025-26; check the Kokokuu Bus website for this season's buses",
+  "The official site doesn't say whether prices include tax or mention an IC ticket card deposit for 1-day tickets; it doesn't give train fares from Kyoto or Osaka"
+ ],
+ "ov": {
+  "price": "¥4,000 (WINTER PLUS e-voucher) / ¥4,900 to ¥5,600 (window)",
+  "how": "WINTER PLUS e-voucher, bought by the day before",
+  "plat": "KKday and Klook have bus day trips"
+ },
+ "faq": [
+  [
+   "Where are Hakodateyama lift tickets cheapest?",
+   "The WINTER PLUS e-voucher 1-day ticket at ¥4,000 (on sale Dec 1 to Feb 28, bought by the day before), against ¥4,900 on weekdays and ¥5,600 on holidays at the window; the SURF&SNOW six-resort shared ticket at ¥4,100 is sold until Dec 25."
+  ],
+  [
+   "How do I get from Kyoto to Hakodateyama?",
+   "From Kyoto Station take the JR Kosei line to Omi-Imazu Station, about 48 minutes, then the Kokokuu Bus from stop 2 in front of the station, about 20 minutes to [ja:箱館山], ¥220 for adults, and the gondola about 8 minutes up the mountain."
+  ],
+  [
+   "Is there a discount at Hakodateyama with a JR Kansai pass?",
+   "Yes, the rail discount: on the day, show a JR ticket to Omi-Imazu Station at the base ticket office (the Kansai Area Pass, Kansai Wide Area Pass and winter Kansai 1-day pass all count) for an adult 1-day ticket at ¥5,000 and 20% off the directly run rental, Dec 25 to Mar 22 (except Feb 6, 7, 11, 13 and 14)."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2027-03-01",
+   "ov": {
+    "price": "¥4,900 (weekday window) / ¥5,600 (weekend and holiday window)",
+    "how": "Buy at the window on weekdays; at weekends with a JR Kansai pass, the ¥5,000 rail discount"
+   },
+   "answer": "The WINTER PLUS e-voucher stopped selling on Feb 28; now the ¥4,900 weekday window 1-day ticket is cheapest, ¥5,600 at weekends and on holidays, and with a JR Kansai Area or Kansai Wide Area Pass the ¥5,000 rail discount is better value at weekends."
+  }
+ ],
+ "_h": "2cc68c4d"
+}

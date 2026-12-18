@@ -1,0 +1,206 @@
+{
+ "name": "Hachi / Hachi-Kita Ski Resorts (Hachi Kogen + Hachi-Kita Kogen, shared ticket)",
+ "desc": "Hachi Kogen and Hachi-Kita lift tickets for the 2026-27 season: the two-resort shared 1-day ticket is ¥5,000 on weekdays and ¥6,000 on holidays; the WINTER PLUS early-bird at ¥4,800 is sold until Dec 13, plus ¥3,000 discount days and bus packages from Osaka and Kobe, each with a link to the official source.",
+ "lede": "Hachi Kogen and Hachi-Kita Kogen sit on the south and north faces of Mount Hachibuse in northern Hyogo, run by the same company with shared lift tickets, and when there's enough snow at the top you can ski across to the other side; the official site claims 25 runs in total, the largest in Kansai. It's a little over 2 hours' drive from Osaka, and those without a car mostly take bus tours from Shin-Osaka or Sannomiya. Prices only differ between weekdays and holidays, so saving money comes down to early-birds and the official discount days.",
+ "answer": "Before Dec 13 the WINTER PLUS early-bird is cheapest (any-day ¥4,800, weekday ¥3,900, saving ¥1,200 and ¥1,100 over the window), but the ticket is a physical IC card posted to an address in Japan; after that, pick the discount days of Jan 20, Feb 3, Feb 17 and Mar 3, with 1-day tickets at ¥3,000.",
+ "season": {
+  "text": "The official Q&A says usually late December to late March or the first Sunday of April; the Hachi-Kita tourist association announced on Nov 20, 2026 that Hachi-Kita Kogen plans to open Dec 19, while the official site doesn't give Hachi Kogen's opening date"
+ },
+ "tax": "The official price page states all prices include consumption tax; the early-bird and season pass pages also say tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Holidays (Saturdays, Sundays, public holidays, Dec 31 to Jan 3)"
+  }
+ ],
+ "day_note": "Adult 1-day ticket shared by Hachi and Hachi-Kita (junior high school age and up). The online price is the WINTER PLUS early-bird, only sold until 11:59 pm on Dec 13, 2026: the 'any day' ticket at ¥4,800 can be used on any day, and the 'weekday' ticket at ¥3,900 on weekdays only. At the window there's an extra ¥500 IC card deposit; early-bird tickets are disposable IC cards with no deposit. The ticket link for the official 'Direct In' online ticket (holidays ¥5,500, weekdays ¥4,500) still said COMING SOON on Dec 4.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (from 12 pm)",
+   "price": "Weekdays ¥4,500, holidays ¥5,000 (no afternoon ticket for seniors or children)"
+  },
+  {
+   "name": "Ride ticket (up to 5 rides)",
+   "price": "¥700 a ride, shared by adults, children and seniors"
+  },
+  {
+   "name": "Direct In online ticket (official, loaded onto an IC card)",
+   "price": "Holidays ¥5,500, weekdays ¥4,500, children ¥3,200"
+  },
+  {
+   "name": "Hachi Snow Land admission",
+   "price": "¥3,000 for age 4 and up (entry included with a 1-day or afternoon ticket)"
+  },
+  {
+   "name": "Conveyor + kids' land ticket",
+   "price": "¥1,500"
+  },
+  {
+   "name": "Crysta KAZAO meal ticket (non-skiing companions, including return chairlift + meal + drink)",
+   "price": "¥2,500"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥57,000, seniors ¥54,000, children ¥32,500 (plus ¥500 deposit)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "WINTER PLUS early-bird (until Dec 13)",
+   "detail": "Any-day ticket ¥4,800 (holiday window ¥6,000), weekday ticket ¥3,900 (weekday window ¥5,000). The official site says valid until Jan 31, 2028; the WINTER PLUS product field says valid for the 2026-27 season, while its notes guarantee it until Jan 31, 2028. A physical IC card is posted, shipping from ¥250 by Japan Post small packet, with delivery areas listed only within Japan; non-members pay an extra 10% fee (free members 0%). On Nov 14 WINTER PLUS announced early-bird shipping was queued, so contact them separately if you're in a hurry; no refunds or date changes."
+  },
+  {
+   "way": "Official discount days",
+   "detail": "Discount days Jan 20, Feb 3, Feb 17 and Mar 3, 2027 (all Wednesdays): 1-day tickets ¥3,000 for everyone. Kids' days Jan 11, Feb 11 and Feb 23: elementary school age and under, 1-day ticket ¥1,500."
+  },
+  {
+   "way": "Bus + lift ticket from Osaka, Kobe and Himeji (LIMON)",
+   "detail": "Shinki Kanko LIMON day trips including return bus and Hachi / Hachi-Kita shared 1-day ticket: from Shin-Osaka to Hachi Kogen, or from Shin-Osaka, Sannomiya and Himeji to the Hachi-Kita lodging area, Dec 26, 2026 to Mar 14, 2027, ¥9,700 to ¥12,700 (as of Dec 4, by date). The same route by bus only is ¥6,300 to ¥8,500, so adding a window 1-day ticket costs more than the package."
+  },
+  {
+   "way": "Official Direct In online ticket",
+   "detail": "Holidays ¥5,500, weekdays ¥4,500, ¥500 less than the window each; top up via Webket onto a Hachi / Hachi-Kita IC card you already have (first-timers need a card first, or buy a posted card on WINTER PLUS). On Dec 4 the official purchase link was still COMING SOON."
+  }
+ ],
+ "deposit": {
+  "text": "Window 1-day tickets are IC cards with a separate ¥500 deposit (the official site states it's charged separately). Early-bird tickets are disposable IC cards with no deposit; when you're done, put them in the collection box, not the card return machine."
+ },
+ "kids_senior": {
+  "text": "Children (age 4 to 6th grade) 1-day ticket ¥3,500, early-bird or Direct In ¥3,200; seniors 60 and over only have a weekday price of ¥4,500, buying adult tickets on holidays, with proof of age. The official site doesn't give prices for under-4s."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither on the Japanese nor the English home page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WINTER PLUS (official early-bird channel)",
+   "status": "On sale",
+   "price": "Any-day ¥4,800; weekday ¥3,900",
+   "cond": "Sold until 11:59 pm on Dec 13; posted to addresses in Japan; non-members pay a 10% fee."
+  },
+  {
+   "channel": "Official Direct In (Webket)",
+   "status": "On sale (price couldn't be read)",
+   "price": "Official site lists holidays ¥5,500, weekdays ¥4,500",
+   "cond": "The official purchase link was COMING SOON on Dec 4; the Webket page goes through a queue system first, so the product page wasn't read."
+  },
+  {
+   "channel": "LIMON (Shinki Kanko) bus + lift ticket",
+   "status": "On sale",
+   "price": "¥9,700 to ¥12,700",
+   "cond": "See how to buy above. The Himeji package sold on asoview!'s 'Hachi-Kita Ski com' page is the same price."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for both [ja:ハチ] and [ja:ハチ北]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The Hyogo lift ticket list has no Hachi / Hachi-Kita lift-ticket-only products, just bus packages."
+  },
+  {
+   "channel": "jalan activities, Lawson Ticket",
+   "status": "Not found",
+   "cond": "The jalan plan page showed a busy-connection error page; Lawson Ticket couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Osaka",
+   "how": "JR limited express (Fukuchiyama line via Fukuchiyama) to Yoka Station, then the Zentan Bus towards Hachibuse, about 55 min to Hachi Kogen Tando; for Hachi-Kita, take a bus towards Yumura, Akioka or Muraoka to Hachikita-guchi, walk to Fukuoka-yokocho and change to the bus to Hachi-Kita",
+   "time": "About 2 hr 20 min by limited express + about 1 hour by bus",
+   "price": "Limited express reserved seat ¥4,930 (non-reserved ¥4,400); bus to Hachi Kogen ¥930 to ¥960, to Hachi-Kita ¥1,110",
+   "reserve": "Reserve limited express seats separately; some Zentan Bus services don't run at weekends, and the official site asks you to check with the bus company first"
+  },
+  {
+   "from": "Kyoto or Sannomiya",
+   "how": "From Kyoto via the San'in main line and Fukuchiyama, from Sannomiya via the San'yo main line, Bantan line and Himeji, JR limited express to Yoka Station, then as above",
+   "time": "About 2 hours each by limited express",
+   "price": "Reserved seat from Kyoto ¥4,260, from Sannomiya ¥4,510",
+   "reserve": "As above"
+  },
+  {
+   "from": "Yoka Station (taxi)",
+   "how": "Zentan Taxi, Maruhachi Taxi",
+   "time": "About 45 min",
+   "price": "About ¥9,900 to Hachi, about ¥9,000 to Hachi-Kita",
+   "reserve": "Phone numbers on the official site"
+  },
+  {
+   "from": "Shin-Osaka, Sannomiya, Himeji (bus tour)",
+   "how": "LIMON day-trip bus, from Shin-Osaka to Hachi Kogen, or from Shin-Osaka, Sannomiya and Himeji to the Hachi-Kita lodging area",
+   "time": "Not listed on the official site",
+   "price": "Including 1-day ticket ¥9,700 to ¥12,700; bus only ¥6,300 to ¥8,500",
+   "reserve": "Book on the LIMON website; departures Dec 26 to Mar 14"
+  },
+  {
+   "from": "By car",
+   "how": "About 30 min from Yoka-Hyonosen IC on the Kita-Kinki Toyooka Expressway",
+   "time": "The official site doesn't give the total time from Osaka",
+   "price": "Parking: Hachi Kogen ski area car park ¥1,800, foot-of-mountain car parks from ¥1,000; Hachi-Kita ski area car park ¥1,500 on weekdays, ¥1,800 on holidays",
+   "reserve": "Not needed; snow tyres and chains required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Early-bird tickets are posted physical cards, the WINTER PLUS shipping table only lists destinations in Japan, and on Nov 14 it announced shipping was queued; from overseas you need a delivery address in Japan and should allow time."
+  },
+  {
+   "text": "The two sides are linked by chairlifts near the top, but the official site says there must be enough snow at the summit of Mount Hachibuse to cross, and in bad weather the chairlifts stop, so you may not get to the other side."
+  },
+  {
+   "text": "When booking lodging or gear rental on a bus tour, choose places near your bus drop-off point; the official site says without a car you can't move between Hachi and Hachi-Kita (except by skiing across)."
+  },
+  {
+   "text": "Senior tickets only have a weekday price, so at weekends those 60 and over also buy adult tickets."
+  },
+  {
+   "text": "No night skiing; chairlifts start at 8:30 on weekdays and 8:00 on holidays."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give Hachi Kogen's 2026-27 opening date; Hachi-Kita's Dec 19 is the planned date announced by the tourist association",
+  "Early-bird validity: the official site and the WINTER PLUS notes say until Jan 31, 2028, while the WINTER PLUS product field says 2026-27 season only",
+  "The official bus tour page says LIMON 'from ¥7,900', while the LIMON website showed from ¥9,700 on Dec 4",
+  "The official price page says chairlifts 7 to 11, run by the Hachi Kogen company, can't be used, without making clear whether this applies to all tickets",
+  "The official site doesn't say when Direct In online tickets go on sale; Webket went through a queue system and wasn't read",
+  "JR limited express and Zentan Bus fares are from the ski area's official access page, which has no update date; the Zentan Bus website couldn't be reached, so timetables weren't found",
+  "The Q&A says lifts run to 16:50, while another part of the same page says they close at 16:30",
+  "jalan couldn't be read, and Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥3,900 to ¥4,800 (early-bird, until Dec 13) / ¥5,000 to ¥6,000 (window)",
+  "how": "WINTER PLUS early-bird before Dec 13; after that, pick a ¥3,000 discount day",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Hachi Kogen and Hachi-Kita lift tickets cheapest?",
+   "Before Dec 13, 2026, the early-bird on WINTER PLUS, the official channel: any-day ¥4,800, weekday ¥3,900, against ¥6,000 on holidays and ¥5,000 on weekdays at the window. The early-bird is a physical IC card posted to an address in Japan. After that you can pick the discount days of Jan 20, Feb 3, Feb 17 and Mar 3, 2027, with 1-day tickets at ¥3,000."
+  ],
+  [
+   "Can I share lift tickets between Hachi Kogen and Hachi-Kita?",
+   "Yes; the two are run by the same company and 1-day tickets are shared. When there's enough snow at the top you can ski from one side to the other, but when bad weather stops the chairlifts you can't cross."
+  ],
+  [
+   "How do I get from Osaka to Hachi Kogen?",
+   "The simplest is a LIMON day-trip bus from Shin-Osaka, including a shared 1-day ticket for ¥9,700 to ¥12,700 (Dec 26, 2026 to Mar 14, 2027). By train, take the JR limited express to Yoka Station (about 2 hours 20 minutes, reserved seat ¥4,930), then the Zentan Bus about 55 minutes."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-14",
+   "ov": {
+    "price": "¥5,000 (weekday window) / ¥6,000 (holiday window); ¥3,000 on discount days",
+    "how": "Go on the discount days of Jan 20, Feb 3, Feb 17 or Mar 3"
+   },
+   "answer": "The WINTER PLUS early-bird closed on Dec 13; now the discount days of Jan 20, Feb 3, Feb 17 and Mar 3 are cheapest, with 1-day tickets at ¥3,000, against ¥5,000 on weekdays and ¥6,000 on holidays at the window normally.",
+   "desc": "Hachi Kogen and Hachi-Kita lift tickets for the 2026-27 season: the two-resort shared 1-day ticket is ¥5,000 on weekdays and ¥6,000 on holidays; ¥3,000 on the discount days of Jan 20, Feb 3, Feb 17 and Mar 3, plus bus packages from Osaka and Kobe, each with a link to the official source."
+  }
+ ],
+ "_h": "12c56bd5"
+}

@@ -1,0 +1,214 @@
+{
+ "name": "Osorakan Snow Park",
+ "desc": "Osorakan lift tickets for the 2026-27 season: window 1-day ticket ¥5,500 on weekdays and ¥6,200 on holidays; the SURF&SNOW early-bird bought before Dec 31 is ¥4,000 on weekdays, and Thursday ladies' day is ¥2,000; plus the bus from central Hiroshima and the free shuttle, each with a link to the official source.",
+ "lede": "Osorakan is on Mount Osorakan (1,346 m), the highest peak in Hiroshima Prefecture, a ski area relying entirely on natural snow, so the opening date depends on snowfall. There's no direct public transport: from the Hiroshima Bus Center take a Hiroden bus to Togouchi IC, then the ski area's free shuttle (booking required). Prices aren't high to begin with, and there are fixed discounts in the opening period, in spring, on Thursday ladies' days and on kids' days, so the day you choose makes a big difference.",
+ "answer": "The ¥2,000 Thursday ladies' day 1-day ticket is cheapest; from opening to Dec 18 and from Mar 15 the window 9-hour ticket is ¥3,900; on other days, buy the SURF&SNOW early-bird 9-hour ticket before Dec 31, ¥4,000 on weekdays and ¥4,900 any day, ¥1,300 to ¥1,500 less than the window.",
+ "season": {
+  "text": "The official site says opening in mid-December depending on snow; the Rakuten Ticket page linked from the official site gives the operating period as Dec 19, 2026 to Mar 14, 2027 (planned). A trial operation ran Nov 22 to 23, suspended from Nov 24 for lack of snow until heavy snow falls."
+ },
+ "tax": "The discount set section of the official price page, the event page and the season pass page all say tax included; the regular price table itself isn't marked. The SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Saturdays, Sundays and public holidays (Dec 31 to Jan 3 counts as holidays)"
+  }
+ ],
+ "day_note": "1-day tickets have no peak or off-peak seasons, only weekday and holiday prices. The official online ticket shop only sells 7-hour and 3-hour tickets (see below), with no online 1-day ticket. There's also a ¥500 IC ticket card deposit, refunded when you return the card.",
+ "other_tickets": [
+  {
+   "name": "7-hour ticket (online only)",
+   "price": "Weekdays ¥5,300; holidays ¥6,000"
+  },
+  {
+   "name": "5-hour ticket",
+   "price": "Weekdays ¥4,900; holidays ¥5,600"
+  },
+  {
+   "name": "3-hour ticket (online only)",
+   "price": "Weekdays ¥4,400; holidays ¥5,100"
+  },
+  {
+   "name": "2-day ticket",
+   "price": "¥10,500 (adult price only)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥600"
+  },
+  {
+   "name": "Unregistered 7-day ticket (can be shared in turns, limited to 100, sold until the end of December 2026)",
+   "price": "¥32,000"
+  },
+  {
+   "name": "Adult all-day season pass (shared by Osorakan, MEGAHIRA and Osa, regular price from Dec 1)",
+   "price": "¥80,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Thursday ladies' day",
+   "detail": "Every Thursday the women's 1-day ticket is ¥2,000 (regular weekday ¥5,500), and spending ¥600 or more at the Osorakan lodge, okonomiyaki shop or rest area gets a free soft-serve ice cream. Except Dec 31 and Feb 11."
+  },
+  {
+   "way": "Opening and spring discounts",
+   "detail": "From opening to Friday Dec 18 and from Monday Mar 15 to the end of the season, 9-hour tickets are ¥3,900 for adults and ¥1,000 for children, bought on site."
+  },
+  {
+   "way": "SURF&SNOW early-bird",
+   "detail": "E-ticket 9-hour ticket: any day ¥4,900 (list price ¥6,200), weekdays ¥4,000 (list price ¥5,500, not valid at weekends or Dec 31 to Jan 3), sold until Dec 31, 2026 or sold out, valid all season. Requires a SURF&SNOW account, verification and exchange at the window, and a separate ¥500 deposit."
+  },
+  {
+   "way": "Youth sets for 22 and under",
+   "detail": "1-day ticket ¥3,900 on weekdays and ¥5,300 on holidays; with a full gear rental set ¥5,500 on weekdays and ¥6,400 on holidays. Show ID with date of birth (student card, driving licence) at the Osorakan lodge or rest area. For 23 and over, the regular set of 1-day ticket plus gear is ¥8,000 on weekdays and ¥9,600 on holidays."
+  },
+  {
+   "way": "Ski area membership card",
+   "detail": "The membership card costs ¥300 to issue and gives ¥500 off lift tickets when shown (once a day, except single rides), with 1 point per ¥100 spent. For a single day the net saving is ¥200."
+  },
+  {
+   "way": "Bring a used lift ticket from another ski area",
+   "detail": "Showing a used ticket from another ski area gives ¥300 off, not combinable with other discounts."
+  }
+ ],
+ "deposit": {
+  "text": "IC ticket card deposit ¥500, refunded when you return the card on the way home; single rides need it too. Tickets bought on SURF&SNOW and Rakuten Ticket also need ¥500 paid separately on site."
+ },
+ "kids_senior": {
+  "text": "Children's tickets are for age 4 to high school, 1-day ticket ¥2,000 on weekdays and holidays; 3 and under free but must ride chairlifts with an adult. The first and third Saturdays of January and February are kids' days, with 1-day tickets at ¥1,000 for high school age and under. Seniors 60 and over 1-day ticket ¥4,500 on weekdays and ¥5,200 on holidays."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. The season pass is a three-resort pass shared with MEGAHIRA and Geihoku Kogen Osa."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 9-hour ticket any day ¥4,900, weekdays ¥4,000; with meal voucher any day ¥5,400, weekdays ¥4,700",
+   "cond": "Sold until Dec 31, 2026, ¥1,300 to ¥1,500 less than the window. The any-day meal voucher set also has a posted physical ticket version, not sent overseas; the e-ticket version is not posted, with a separate ¥500 deposit on site."
+  },
+  {
+   "channel": "Rakuten Ticket (linked from the official site)",
+   "status": "On sale",
+   "price": "9-hour ticket with meal voucher any day ¥5,400 (list price ¥7,200), weekdays ¥4,700 (list price ¥6,500)",
+   "cond": "Sold until Dec 31, 2026; the meal voucher covers one dish up to ¥1,000; separate ¥500 deposit on site. Same price as SURF&SNOW's meal voucher set."
+  },
+  {
+   "channel": "Official online tickets (Webket)",
+   "status": "Not found",
+   "cond": "The official price table says 7-hour and 3-hour tickets are online only, but the ticket page linked from the official site showed no products on sale on Dec 4, with the page text still on last season's spring event."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Osorakan's plan page showed no plans available to book."
+  },
+  {
+   "channel": "asoview!, Lawson Ticket",
+   "status": "Not found",
+   "cond": "No products found searching [ja:恐羅漢] on asoview!; Lawson Ticket wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Hiroshima Bus Center",
+   "how": "Hiroden Bus Sandankyo line express service, leaving 8:18, to Togouchi IC Bus Center (Michi-no-Eki Raimu Togouchi)",
+   "time": "Arrives 9:23 on weekdays and 9:21 at weekends, about 1 hour",
+   "price": "¥1,610 (via expressway)",
+   "reserve": "The official site doesn't mention booking"
+  },
+  {
+   "from": "Togouchi IC Bus Center",
+   "how": "Free ski area shuttle, leaving 9:40, arriving at the Osorakan lodge 10:30; return leaves 16:00, arriving 16:50",
+   "time": "About 50 min",
+   "price": "Free",
+   "reserve": "Booking required by 4 pm the day before, by phone or the official form (accepted from Dec 1); runs daily in season, may be cancelled in bad weather"
+  },
+  {
+   "from": "Togouchi IC Bus Center (back to Hiroshima)",
+   "how": "Hiroden Bus Sandankyo line ordinary-road service, leaving 18:23",
+   "time": "Arrives at the Hiroshima Bus Center 20:20 on weekdays and 20:17 at weekends",
+   "price": "¥1,380",
+   "reserve": "The official site doesn't mention booking"
+  },
+  {
+   "from": "Hiroshima Airport",
+   "how": "Airport limousine bus to the Hiroshima Bus Center, then the route above",
+   "time": "About 55 min to the Hiroshima Bus Center",
+   "price": "¥1,500 one way",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Hiroshima (ski bus tour)",
+   "how": "Hiroko Kanko day-trip ski bus from Hiroshima, planned to start on Dec 19 for 2026-27",
+   "time": "Not yet announced on the official site",
+   "price": "Not yet announced on the official site",
+   "reserve": "Booking required, opening mid-December"
+  },
+  {
+   "from": "By car",
+   "how": "From Togouchi IC on the Chugoku Expressway, about 33 km via Route 191 and the large-scale forest road (42 km from Hiroshima IC to Togouchi IC)",
+   "time": "Not listed on the official site",
+   "reserve": "Ordinary tyres can't go up the mountain, and two-wheel-drive cars with snow tyres must carry chains; setting navigation directly to the ski area leads to the old road, so the official site recommends its own map route"
+  }
+ ],
+ "tips": [
+  {
+   "text": "By public transport there's only one connection a day: the 8:18 highway bus from the Hiroshima Bus Center to the 9:40 free shuttle at Togouchi. The shuttle must be booked by 4 pm the day before, or you can't get up the mountain."
+  },
+  {
+   "text": "The return shuttle reaches Togouchi at 16:50 and the bus to Hiroshima only leaves at 18:23, so there's an hour and a half to eat and shop at the roadside station."
+  },
+  {
+   "text": "It's a natural-snow ski area, so the opening date depends on conditions: this year it suspended operation after a two-day trial from Nov 22 due to lack of snow. Check the official announcements before setting off in mid to late December."
+  },
+  {
+   "text": "The SURF&SNOW early-bird closes on Dec 31 and is valid all season; if your day falls in the opening period or after Mar 15, the ¥3,900 on-site price is actually cheaper than the early-bird."
+  },
+  {
+   "text": "If renting gear, look at the youth set or regular set (1-day ticket + gear) first, cheaper than buying separately; families can consider the ¥10,000 family set, limited to 20 a day."
+  }
+ ],
+ "unverified": [
+  "Operating period: the Rakuten Ticket page says to Mar 14, 2027 (planned), while the official spring discount says from Mar 15 to the end of the season, so follow official announcements for the closing date",
+  "Official online tickets (7-hour and 3-hour) weren't listed on Dec 4, so online prices couldn't be bought",
+  "The official free shuttle timetable image file is named for last season (2025), and the official site doesn't say whether 2026-27 times are the same",
+  "The Hiroden Bus timetable is the Apr 1, 2025 revision (the version currently posted on the official site); the fare table is the Feb 1, 2026 revision",
+  "In past seasons Hiroden offered a return bus + ski area discount package (¥1,500 last season), but no announcement has been seen for 2026-27",
+  "The official site hasn't announced the Hiroko Kanko ski bus times, prices or whether lift tickets are included",
+  "The regular price table itself doesn't say whether prices include tax (the set section on the same page and the event page say tax included)",
+  "Lawson Ticket wasn't checked"
+ ],
+ "ov": {
+  "price": "¥4,000 to ¥4,900 (SURF&SNOW early-bird) / ¥5,500 to ¥6,200 (window)",
+  "how": "Thursday ladies' day ¥2,000; ¥3,900 on site in the opening period and from Mar 15; other days, buy the SURF&SNOW early-bird before Dec 31",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Osorakan lift tickets cheapest?",
+   "It depends on the day: every Thursday the women's 1-day ticket is ¥2,000; from opening to Dec 18 and from Mar 15 the on-site 9-hour ticket is ¥3,900; on other days, buy the SURF&SNOW early-bird 9-hour ticket before Dec 31, 2026, ¥4,000 on weekdays and ¥4,900 any day. The window 1-day ticket is ¥5,500 on weekdays and ¥6,200 on holidays, plus a ¥500 IC ticket card deposit (refundable)."
+  ],
+  [
+   "How do I get from central Hiroshima to Osorakan?",
+   "From the Hiroshima Bus Center take the 8:18 Hiroden Bus Sandankyo line express service (¥1,610), reaching Togouchi IC Bus Center about 9:22, then the 9:40 free ski area shuttle, arriving 10:30. The shuttle must be booked by 4 pm the day before, by phone or the official form. From Hiroshima Airport, first take the limousine bus to the Hiroshima Bus Center (about 55 minutes, ¥1,500)."
+  ],
+  [
+   "Is there a ski bus to Osorakan from Hiroshima?",
+   "Yes. Hiroko Kanko's day-trip ski bus from Hiroshima is planned to start on Dec 19 for 2026-27, with booking opening in mid-December, but times and prices haven't been announced on the official site. If you don't want to wait, take the Hiroden route bus and change to the ski area's free shuttle."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2027-01-01",
+   "ov": {
+    "price": "¥5,500 (weekday window) / ¥6,200 (holiday window); ¥2,000 on Thursday ladies' days",
+    "how": "Thursday ladies' day is cheapest; from Mar 15 the on-site 9-hour ticket is ¥3,900"
+   },
+   "answer": "The SURF&SNOW early-bird closed on Dec 31; now the ¥2,000 Thursday ladies' day 1-day ticket is cheapest, with the window normally ¥5,500 on weekdays and ¥6,200 on holidays (plus a ¥500 IC deposit), and from Mar 15 the spring on-site 9-hour ticket is ¥3,900.",
+   "desc": "Osorakan lift tickets for the 2026-27 season: window 1-day ticket ¥5,500 on weekdays and ¥6,200 on holidays, ¥2,000 on Thursday ladies' days, ¥3,900 in spring from Mar 15; plus the bus from central Hiroshima and the free shuttle, each with a link to the official source."
+  }
+ ],
+ "_h": "49e8bc70"
+}
