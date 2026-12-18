@@ -1,0 +1,188 @@
+{
+ "name": "Sugadaira Kogen Snow Resort",
+ "desc": "Sugadaira Kogen lift tickets for the 2026-27 season: the official online advance 1-day ticket for the Davos / Taro area at ¥5,800 is ¥400 less than the window, and the early-season window price before Dec 11 is only ¥4,200; 1-day tickets for the two main areas aren't interchangeable, each with a link to the official source.",
+ "lede": "Sugadaira Kogen is in Ueda city, Nagano, about 2.5 hours' drive from Tokyo, or the Hokuriku Shinkansen to Ueda Station then about 55 minutes by bus; the official site says 60 runs in all and 80% clear days, and 2026-27 is its 100th anniversary. The ski area is divided into the Davos / Taro area and the Pine Beak area, each with its own 1-day tickets, so decide which area to ski before buying.",
+ "answer": "Skiing the Davos / Taro area from Dec 12 to Mar 31, the official online advance 1-day ticket is cheapest: ¥5,800, ¥400 less than ¥6,200 at the window; in early season before Dec 11 the window price is only ¥4,200.",
+ "season": {
+  "text": "Opened Nov 28, 2026 (only one run, Ura-Taro, at first); the official site plans to stay open until about mid-April 2027; Pine Beak area Dec 5, 2026 to Mar 28, 2027"
+ },
+ "tax": "Neither the official price page nor the online ticket page says whether prices include tax; the SURF&SNOW and asoview! product pages say tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (opening to Dec 11, 2026)"
+  },
+  {
+   "period": "Regular (Dec 12, 2026 to Mar 31, 2027)"
+  },
+  {
+   "period": "Spring (Apr 1, 2027 to closing)"
+  }
+ ],
+ "day_note": "This is the Davos / Taro area 1-day ticket (adults = junior high school age and up), not valid in the Pine Beak area. For Pine Beak buy a separate area 1-day ticket at ¥6,000 (adults 15 to 59). The official site has no 1-day ticket covering both areas; only season passes cover both. The online price is the official ticket site's advance price, valid only in the regular period.",
+ "other_tickets": [
+  {
+   "name": "Davos / Taro area 2-day ticket (regular period)",
+   "price": "Window ¥11,600"
+  },
+  {
+   "name": "Davos / Taro area half-day ticket (regular period, morning / afternoon split at 12:30)",
+   "price": "Window ¥5,100"
+  },
+  {
+   "name": "Davos / Taro area 5-ride ticket (valid opening to closing, including night skiing)",
+   "price": "¥3,500 (same for adults, seniors and children)"
+  },
+  {
+   "name": "Pine Beak area 1-day ticket (valid for early-morning opening)",
+   "price": "¥6,000"
+  },
+  {
+   "name": "Pine Beak area 3-hour ticket",
+   "price": "¥4,500"
+  },
+  {
+   "name": "Pine Beak area early-morning ticket (7 am to 9 am)",
+   "price": "¥3,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online advance 1-day ticket",
+   "detail": "Davos / Taro area adult 1-day ticket ¥5,800, ¥400 less than ¥6,200 at the regular-period window. On sale Dec 1, 2026 to Mar 31, 2027, used Dec 12, 2026 to Mar 31, 2027. On first purchase, exchange for an IC card at the window and pay a ¥500 deposit; after that, buy the 'top-up' ([ja:チャージ]) 1-day ticket (also ¥5,800) onto the card you have and go straight through the gates without queuing. No cancellations or refunds."
+  },
+  {
+   "way": "Go in early season or spring",
+   "detail": "Window 1-day ticket: opening to Dec 11 ¥4,200, from Apr 1 ¥5,200, regular period ¥6,200. Early season is just after opening, so few runs may be open (only Ura-Taro at the Nov 28 opening)."
+  },
+  {
+   "way": "Early-bird 1-day ticket (ended for this season)",
+   "detail": "¥5,400, sold Oct 1 to Nov 30, 2026, now ended; if you plan to go next season, watch for the early-bird in autumn."
+  },
+  {
+   "way": "Children free on the third Sunday of each month",
+   "detail": "'Kids' ski day' ([ja:スキーこどもの日]): on Dec 20, Jan 17, Feb 21 and Mar 21, elementary school age and under ride free in the Davos / Taro area."
+  }
+ ],
+ "deposit": {
+  "text": "IC card deposit ¥500, refunded when you return the card. The same for online and window tickets; SURF&SNOW and asoview! tickets also need ¥500 paid when exchanged at the window."
+ },
+ "kids_senior": {
+  "text": "Davos / Taro area regular-period window 1-day ticket: children (age 4 to elementary school) ¥3,800, seniors (60 and over, with ID) ¥5,600; 3 and under free but a ticket must be issued, and preschool children must ride with an adult aged 18 or over. Online there's a weekday-only senior 1-day ticket at ¥5,300, but it requires verification with a Japanese My Number card ([ja:マイナンバーカード]). Pine Beak area: elementary school ¥3,500, junior high school and seniors ¥5,500, age 4 to before elementary school ¥1,500."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Davos / Taro area 1-day ¥5,900 (list price ¥6,200)",
+   "cond": "¥100 more than the ¥5,800 official online price; used Dec 12 to Mar 31, adults (junior high school age and up), verified and exchanged at the window with a separate ¥500 deposit, not valid for night skiing."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Davos / Taro area advance 1-day ¥5,900",
+   "cond": "The product page says tax included, plus a ¥500 IC card deposit; ¥100 more than the official online price. There's also a top-up 1-day ticket for existing IC card holders whose title says ¥400 off, but the price field on the page shows ¥5,900, so the two don't match."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "Not found",
+   "cond": "The official site lists the early-bird 1-day ticket (¥5,600), and the page says sales ended Nov 30; no regular-period product was seen."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Ueda Station, then Ueda Bus 'Sugadaira Kogen line' (Ueda Station Oshiro exit, stop 3)",
+   "time": "About 1 hr 30 min by Shinkansen + about 55 min by bus",
+   "price": "Shinkansen non-reserved ¥6,370 (as of Nov 2026) + bus ¥700 (children ¥350, cash or TicketQR only)",
+   "reserve": "No booking for the bus; extra seasonal buses Dec 18 to Mar 31, 13 a day"
+  },
+  {
+   "from": "Ueda Station (weekends and holidays)",
+   "how": "Direct bus from Ueda Station Onsen exit, three buses at 8:05, 9:10 and 10:10, on Saturdays, Sundays and public holidays Jan 9 to Mar 28, 2027",
+   "time": "About 50 min to Ura-Taro",
+   "price": "¥1,000 (no children's fare)",
+   "reserve": "No booking, 42 people per bus, first come first served; if full, take the regular route bus"
+  },
+  {
+   "from": "Tokyo (Ikebukuro)",
+   "how": "Chikuma Bus / Seibu Bus highway bus to Ueda Station, then the route bus",
+   "time": "About 3 hr 25 min by highway bus + about 55 min by bus",
+   "price": "Highway bus ¥3,400 to ¥3,900 (by date) + bus ¥700",
+   "reserve": "The earliest bus only reaches Ueda at 11:45, so it suits staying a night"
+  },
+  {
+   "from": "Nagoya",
+   "how": "Chuo main line and Shinano Railway to Ueda Station, then the route bus",
+   "time": "About 3 hours to Ueda",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "1-day tickets for the Davos / Taro area and Pine Beak area aren't interchangeable, and you can't transfer between the two areas; decide which area to ski before buying."
+  },
+  {
+   "text": "The ¥5,900 1-day tickets on SURF&SNOW and asoview! are ¥100 more than the ¥5,800 official online price."
+  },
+  {
+   "text": "Luggage on route buses is limited to 10 kg in total and 1 m in length, and ski gear must be bagged; Ueda Bus recommends sending ski gear by courier."
+  },
+  {
+   "text": "The direct bus leaves from Ueda Station's 'Onsen exit' and the route bus from the 'Oshiro exit', different boarding points."
+  },
+  {
+   "text": "The weekday senior online ticket at ¥5,300 requires a Japanese My Number card; without one, plan on the ¥5,600 senior window price."
+  }
+ ],
+ "unverified": [
+  "Neither the official price page nor the online ticket page says whether prices include tax",
+  "The official site only gives the closing date as about mid-April 2027 (planned)",
+  "Ueda Bus's direct bus page still shows last season's times (January to March 2026: 8:35, 9:35, 11:00), different from the ski area's official 2027 times (8:05, 9:10, 10:10); the ski area's official site is used here",
+  "The asoview! top-up 1-day ticket's title says ¥400 off, but the page's price field shows ¥5,900",
+  "Whether jalan has Sugadaira lift tickets wasn't checked; Lawson Ticket couldn't be reached",
+  "The official site has no 1-day ticket covering both areas; only season passes cover both"
+ ],
+ "ov": {
+  "price": "¥5,800 (online) / ¥6,200 (window); ¥4,200 at the window before Dec 11",
+  "how": "Buy the official online advance 1-day ticket",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Sugadaira Kogen lift tickets cheapest?",
+   "Skiing the Davos / Taro area from Dec 12, 2026 to Mar 31, 2027, the official online advance 1-day ticket at ¥5,800 is cheapest, against ¥6,200 at the window; SURF&SNOW and asoview! are both ¥5,900. In early season before Dec 11 the window price is only ¥4,200."
+  ],
+  [
+   "Does a Sugadaira Kogen 1-day ticket cover the whole ski area?",
+   "No. Sugadaira is divided into the Davos / Taro area and the Pine Beak area, with separate 1-day tickets (Davos / Taro regular period ¥6,200, Pine Beak ¥6,000); you can't transfer between the two, and only season passes cover both."
+  ],
+  [
+   "How do I get from Tokyo to Sugadaira Kogen by public transport?",
+   "Take the Hokuriku Shinkansen to Ueda Station, about 1 hour 30 minutes, then Ueda Bus's Sugadaira Kogen line from stop 3 at the Oshiro exit, about 55 minutes, ¥700 one way. From Jan 9 to Mar 28, 2027, at weekends and on holidays, there's also a direct bus from the Onsen exit, ¥1,000 and about 50 minutes, no booking."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-12",
+   "ov": {
+    "price": "¥5,800 (online) / ¥6,200 (window); ¥5,200 at the window from Apr 1"
+   },
+   "answer": "Skiing the Davos / Taro area, the official online advance 1-day ticket is cheapest: ¥5,800, ¥400 less than ¥6,200 at the window, while SURF&SNOW and asoview! are both ¥5,900; from Apr 1 the spring window price is ¥5,200."
+  }
+ ],
+ "_h": "03fabe4c"
+}

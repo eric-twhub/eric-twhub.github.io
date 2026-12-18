@@ -1,0 +1,197 @@
+{
+ "name": "Meiho Ski Resort",
+ "desc": "Meiho Ski Resort lift tickets for 2026-27: window 1-day tickets ¥5,300 to ¥6,500; the official online early-bird before opening at ¥5,000 (including a ¥500 deposit) is cheapest, and bus tours from Nagoya including tickets start at ¥7,600, with a link to the official source.",
+ "lede": "Meiho is in Meiho, Gujo city, with a simple drive from Gujo-Hachiman interchange on the Tokai-Hokuriku Expressway, and its signature is the α5000, a 5,000 m long run all the way from the top. Prices come in three levels: weekdays, holidays in December, January, March and April, and February holidays (¥5,300 to ¥6,500); before opening the official online early-bird is best value, and after opening, weekdays are cheaper anyway.",
+ "answer": "Before opening (planned Dec 12), the official online early-bird is cheapest: ¥5,000 including a ¥500 IC card deposit, so ¥4,500 for the lift ticket itself, ¥800 less than ¥5,300 at the weekday window and ¥2,000 less than ¥6,500 on February holidays.",
+ "season": {
+  "text": "Opening planned Saturday Dec 12, 2026; the official site gives no closing date (the price table lists holiday prices into April)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Holidays (Saturdays, Sundays and public holidays in December, January, March and April, and Dec 30 to Jan 3)"
+  },
+  {
+   "period": "February holidays"
+  }
+ ],
+ "day_note": "Adults are 18 to 59. The official online ticket shop (run by Nippon Ski Resort Development) sells an early-bird 1-day ticket at ¥5,000 before opening (including a ¥500 IC card deposit), which the official site says is sold until the day before opening; the official site doesn't give the regular online price after opening. Lifts run 8 am to 4:30 pm on weekdays and holidays, from 7:30 am on February holidays.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (on sale from 11:30, valid from 12 pm)",
+   "price": "Weekdays ¥4,500; December, January, March and April holidays ¥5,500; February holidays ¥5,700"
+  },
+  {
+   "name": "Point ride ticket (quad lift 2 points, pair lift 1 point)",
+   "price": "1 point ¥650; 10 points ¥5,800"
+  },
+  {
+   "name": "Viewing deck return ticket (quad lifts 3 and 4, no ski gear)",
+   "price": "¥2,000"
+  },
+  {
+   "name": "Official online early-bird 1-day ticket + ¥1,200 meal voucher",
+   "price": "¥6,100 (including ¥500 deposit)"
+  },
+  {
+   "name": "NSD shared hourly ticket (valid at Nippon Ski Resort Development ski areas, including Meiho)",
+   "price": "15 hours ¥22,500; 25 hours ¥30,000 (2026-27 season only)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online early-bird (before opening)",
+   "detail": "1-day ticket ¥5,000, including the ¥500 IC card deposit (the official price page says the deposit is refunded when you return the card). VISA, Mastercard and JCB only, with free member registration first; after buying, the QR code is emailed to you and exchanged for an IC ticket at the skiosk machines on site, with nothing posted. The official site says it's sold until the day before opening; no changes, cancellations or refunds."
+  },
+  {
+   "way": "SURF&SNOW 'Smart Lift' early-bird",
+   "detail": "1-day ticket ¥4,600, sold until Dec 12, with a separate ¥500 deposit on site, verified and exchanged at the window. It's an e-ticket with nothing posted, but ¥100 more than the official early-bird (¥4,500 excluding the deposit)."
+  },
+  {
+   "way": "Mie Kotsu 'Tripal Tour' morning day-trip bus tours from Nagoya",
+   "detail": "Return bus from Nagoya Station + 1-day ticket, adults ¥7,600 to ¥10,100 (six levels by departure date), or ¥8,600 to ¥11,100 with a ¥1,200 lunch voucher. Departures Dec 11 to Mar 31, 2027, running with a minimum of 1 person."
+  },
+  {
+   "way": "After opening: SURF&SNOW meal voucher packages",
+   "detail": "1-day ticket + ¥1,200 meal voucher: weekdays ¥6,000 (from Dec 21, against a ¥5,300 window 1-day ticket), December and January holidays ¥7,000, February holidays ¥7,200, March ¥7,000. Verified and exchanged at the window, plus a separate ¥500 deposit."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "Weekday window 1-day ticket ¥5,300, ¥1,200 less than ¥6,500 on February holidays."
+  }
+ ],
+ "deposit": {
+  "text": "IC card tickets need a separate ¥500 deposit, refunded when you return the card. The official online early-bird's ¥5,000 already includes it. The IC tickets posted by WINTER PLUS are disposable with no deposit."
+ },
+ "kids_senior": {
+  "text": "Children (age 4 to elementary school) 1-day ticket ¥2,500 all season; junior and senior high school (13 to 18, student ID required) ¥4,300 on weekdays, ¥5,300 on holidays, ¥5,500 on February holidays; seniors (60 and over, proof of age required) ¥4,800 on weekdays, ¥5,800 on holidays, ¥6,000 on February holidays. Each adult may take one child aged 3 or under on the lifts; the official site doesn't give their price."
+ },
+ "passes": {
+  "text": "Neither the Japanese nor English official price page mentions the Ikon Pass, Epic Pass or Mountain Collective. Season pass holders get half price at Snow Birds Club member ski areas."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (Nippon Ski Resort Development)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,000 (including ¥500 deposit)",
+   "cond": "Sold until the day before opening; exchanged by QR code, nothing posted."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "'Smart Lift' early-bird ¥4,600; meal voucher packages from ¥6,000",
+   "cond": "Early-bird sold until Dec 12, valid to Mar 31, 2027; there's also a posted early-bird at ¥4,600 (not sent overseas)."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600",
+   "cond": "Sales stop Dec 12; physical IC tickets sent by Japan Post, Japanese address required; 18 and over."
+  },
+  {
+   "channel": "Mie Kotsu Tripal Tour",
+   "status": "On sale",
+   "price": "Return bus + 1-day ticket from ¥7,600",
+   "cond": "See how to buy above."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it couldn't be confirmed."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "No Meiho lift ticket plans found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagoya (bus tour)",
+   "how": "Mie Kotsu Tripal Tour: meet at the ESCA underground mall by JR Nagoya Station's Taiko-dori exit 7:10, depart 7:40, arrive about 9:50; return 17:00, back in Nagoya about 19:00",
+   "time": "About 2 hr 10 min each way",
+   "price": "Including 1-day ticket ¥7,600 to ¥10,100",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Nagoya (highway bus + free shuttle)",
+   "how": "Gifu Bus Nagoya - Shirakawa-go line to [ja:郡上八幡インター], then the Meiho-only free shuttle bus (leaves Gujo-Hachiman 8:35, arrives at the ski area 9:30; return leaves 16:45)",
+   "time": "Shuttle about 75 min",
+   "price": "Meitetsu Bus Center to Gujo-Hachiman Inter ¥2,400 one way; shuttle free",
+   "reserve": "Highway bus booking required; book the shuttle online by 3 pm two days before travel, and it doesn't run if there are 0 bookings the day before; runs mid-December to late March"
+  },
+  {
+   "from": "Osaka",
+   "how": "Quick Liner day-trip bus tours, overnight departure ¥10,800 to ¥16,300 (Dec 18 to Mar 20), morning departure ¥9,500 to ¥13,300 (Jan 2 to Mar 6)",
+   "time": "Not listed on the official site",
+   "price": "As left",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "By car",
+   "how": "Gujo-Hachiman interchange on the Tokai-Hokuriku Expressway",
+   "time": "About 1 hr 15 min from Ichinomiya, about 2 hours from Maibara",
+   "price": "Parking free on weekdays, ¥1,000 for a standard car on holidays",
+   "reserve": "Not needed (paid reserved spaces also available)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official online early-bird is only sold until the day before opening (planned Dec 12), and nothing is posted, so you can buy from abroad; pay with VISA, Mastercard or JCB."
+  },
+  {
+   "text": "Posted early-birds through Japanese channels (WINTER PLUS, SURF&SNOW posted version) aren't sent overseas; SURF&SNOW's 'Smart Lift' is an e-ticket, but must be verified and exchanged at the window."
+  },
+  {
+   "text": "The free shuttle from Gujo-Hachiman has only one morning bus out and one afternoon bus back, booked by 3 pm two days before travel."
+  },
+  {
+   "text": "Holidays include New Year, Dec 30 to Jan 3, and the ¥6,500 February holiday 1-day ticket is the most expensive of the season."
+  },
+  {
+   "text": "The official site has a Traditional Chinese page, and the online ticket page has an English version."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give the regular online price after opening",
+  "The official site doesn't give the closing date",
+  "The official price page doesn't say whether prices include tax or give infant prices for 3 and under",
+  "The official site doesn't make clear whether the shuttle's 'Gujo-Hachiman' stop is the highway bus's Gujo-Hachiman Inter stop; the Gifu Bus timetable PDF is an image and couldn't be read, so whether the early bus from Nagoya connects with the 8:35 shuttle couldn't be confirmed",
+  "Which dates the six Mie Kotsu bus tour price levels apply to: the departure calendar is colour-coded and couldn't be read",
+  "The Lawson Ticket site couldn't be reached, so whether it has Meiho tickets couldn't be confirmed",
+  "The list page doesn't say whether Quick Liner day-trip plans include lift tickets"
+ ],
+ "ov": {
+  "price": "¥5,000 including ¥500 deposit (official early-bird) / ¥5,300 to ¥6,500 (window)",
+  "how": "Buy the official online early-bird before opening",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Meiho lift tickets cheapest?",
+   "Before opening (planned Dec 12, 2026), the official online early-bird 1-day ticket, ¥5,000 including a ¥500 IC card deposit, so ¥4,500 for the lift ticket. At the window it's ¥5,300 on weekdays, ¥6,300 on holidays and ¥6,500 on February holidays."
+  ],
+  [
+   "How do I get from Nagoya to Meiho?",
+   "The easiest is a Mie Kotsu day-trip bus tour, leaving Nagoya Station at 7:40, arriving about 9:50 and back in Nagoya about 19:00, with return bus and 1-day ticket from ¥7,600. On your own, take the Gifu Bus to Gujo-Hachiman (¥2,400 one way), then the free shuttle bus, which must be booked two days ahead."
+  ],
+  [
+   "When does Meiho open in 2026-27?",
+   "The official site plans opening on Saturday Dec 12, 2026; follow the official announcements for the actual date."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-13",
+   "ov": {
+    "price": "¥5,300 (weekday window) / ¥6,300 to ¥6,500 (holiday window)",
+    "how": "Go on a weekday; the official site doesn't give the regular online price after opening"
+   },
+   "answer": "The official early-bird closed before opening; now the ¥5,300 weekday window 1-day ticket is cheapest, ¥6,300 on December, January, March and April holidays and ¥6,500 on February holidays, and from Nagoya you can join a Mie Kotsu bus tour including tickets from ¥7,600."
+  }
+ ],
+ "_h": "4dc27775"
+}
