@@ -1,0 +1,185 @@
+{
+ "name": "Karuizawa Prince Hotel Ski Resort",
+ "desc": "Karuizawa Prince Hotel Ski Resort lift tickets for the 2026-27 season: the official online advance 1-day ticket is ¥9,500, ¥500 less than ¥10,000 at the window, with four peak price levels; free for elementary school age and under, and JR East Shinkansen day-trip packages, each with a link to the official source.",
+ "lede": "Karuizawa Prince Hotel Ski Resort is about a 10-minute walk from the south exit of Karuizawa Station on the Hokuriku Shinkansen, right next to the Prince Shopping Plaza outlet, and the official site says it's about an hour from Tokyo, so it suits a day trip with some shopping after skiing. Snowmaking lets it open from Oct 31, and lift tickets are free all season for elementary school age and under, which makes it best value for families. Prices fall into five levels by date, opening, regular, peak, top peak and spring, and over New Year and three-day weekends a 1-day ticket is ¥13,000.",
+ "answer": "The official online advance shop (Webket) or the free SEIBU PRINCE CLUB membership is cheapest: a regular-period 1-day ticket is ¥9,500, ¥500 less than ¥10,000 at the window; for less still, go before Dec 18 or after Mar 23, when the online price is ¥7,500.",
+ "season": {
+  "text": "Ski Center and East area Oct 31, 2026 to Mar 31, 2027; West area Dec 19, 2026 to Mar 22, 2027 (planned)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Opening (Oct 31 to Dec 18, 2026)"
+  },
+  {
+   "period": "Regular (Dec 19, 2026 to Mar 22, 2027, except peak days)"
+  },
+  {
+   "period": "Peak (Dec 26 to 28, Jan 4, designated January and February weekends and other days, Mar 6 to 7, Mar 20 to 21)"
+  },
+  {
+   "period": "Top peak (Dec 29 to Jan 3, Jan 9 to 11, Feb 6 to 7, Feb 11 to 14, Feb 20 to 23)"
+  },
+  {
+   "period": "Spring (Mar 23 to 31, 2027)"
+  }
+ ],
+ "day_note": "The window price is the regular price; the online price is the official Webket advance price, the same as SEIBU PRINCE CLUB members pay at the window. Full list of peak days: Dec 26 to 28, Jan 4, Jan 16 to 17, Jan 23 to 24, Jan 30 to 31, Feb 1 to 5, Feb 8 to 10, Feb 15 to 19, Feb 27 to 28, Mar 6 to 7, Mar 20 to 21. Junior high school age and up pay adult prices.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (from noon)",
+   "price": "Regular period window ¥9,000, online ¥8,500; opening and spring window ¥7,000, online ¥6,500; peak window ¥11,000; top peak window ¥12,000"
+  },
+  {
+   "name": "Sightseeing chairlift return (no skiing, Dec 19, 2026 to Mar 31, 2027)",
+   "price": "Adults ¥3,000 (members ¥2,500); age 4 to elementary school ¥2,000 (members ¥1,500)"
+  },
+  {
+   "name": "Priority boarding ticket (skip the queue on the East and West high-speed chairlifts, weekends, holidays and New Year Dec 19 to Mar 22, 100 a day)",
+   "price": "Price not on the official site; a regular lift ticket is also needed, and children need a priority ticket at the same price"
+  },
+  {
+   "name": "Season pass (all days)",
+   "price": "New adult ¥95,000; weekdays ¥75,000; opening all-days pass (Oct 31 to Dec 18) ¥65,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online advance tickets (Webket)",
+   "detail": "Regular-period 1-day ticket ¥9,500, ¥500 less than the window; you can also buy on the day, up to 15 minutes before collecting. Pay by VISA, Mastercard, JCB or Alipay. No cancellations or refunds. Exchange the QR code at the dedicated machine on the ground floor of the Ski Center."
+  },
+  {
+   "way": "Join SEIBU PRINCE CLUB",
+   "detail": "Free to join; members pay ¥9,500 for a 1-day ticket at the window (regular period), the same as online; good if you'd rather not pay in advance and decide after checking the weather."
+  },
+  {
+   "way": "Go in the opening period or spring",
+   "detail": "Before Dec 18 or after Mar 23 an online 1-day ticket is ¥7,500, ¥2,000 less than the regular-period online price, but in the opening period only the runs with machine-made snow are open."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day-trip package",
+   "detail": "Return Shinkansen Tokyo to Karuizawa + lift ticket, departing Dec 15, ¥16,400 (as of Dec 3, 2026, adults only). The lift ticket can't be collected from ticket machines; take the QR code on your itinerary to the resort ticket office. JR East also has a 'Prince Snow Resorts day-trip discount coupon' with up to ¥6,500 off, covering Karuizawa Prince; check the conditions on JR's site."
+  },
+  {
+   "way": "Bring children of elementary school age or under",
+   "detail": "Lift tickets are free all season for elementary school age and under (at the window); online advance only charges a ¥100 fee, and the same child's ticket can be used all season."
+  }
+ ],
+ "deposit": {
+  "text": "Lift tickets are IC cards that can later be topped up online to go straight through the gate; the official price page and FAQ don't mention an IC card deposit."
+ },
+ "kids_senior": {
+  "text": "Lift tickets are free for elementary school age and under (free at the window, ¥100 fee online), and preschool children must ride with an adult. Junior high school age and up pay adult prices. There's no senior price for 1-day tickets, only for season passes (new, 60 and over)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the price page, advance purchase page or home page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket",
+   "status": "On sale",
+   "price": "Regular-period 1-day ¥9,500",
+   "cond": "See the ways to buy above; the ticket page sends you to a queue system (Queue-it) first, so cart prices weren't read; prices are from the official price page."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Tokyo return Shinkansen + lift ticket from ¥16,400",
+   "cond": "Price for departure on Dec 15 (as of Dec 3); adults only."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "All 37 results for [ja:軽井沢] are Karuizawa Snow Park (a different resort), none for Karuizawa Prince."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No Karuizawa Prince lift ticket plans found."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No results."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com timed out, so it couldn't be read."
+  },
+  {
+   "channel": "Official coupons",
+   "status": "Not found",
+   "cond": "The official coupon page says there are no coupons available at the moment (the bottom of the page shows old 2022-23 coupons)."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Karuizawa Station, then about 10 minutes on foot from the south exit or about 2 minutes by taxi",
+   "time": "The official site says about 1 hour from central Tokyo",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately; see above for Shinkansen packages"
+  },
+  {
+   "from": "Karuizawa Station south exit",
+   "how": "Free resort shuttle bus",
+   "time": "Not listed on the official site",
+   "price": "Free",
+   "reserve": "No booking needed; the timetable is a PDF image"
+  },
+  {
+   "from": "Driving",
+   "how": "About 13 km from Usui-Karuizawa IC on the Joshin-etsu Expressway",
+   "time": "Usually about 14 min",
+   "price": "Parking ¥1,000 on weekdays, ¥2,000 on weekends and holidays (Dec 28 to Jan 4 counts as holidays)",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online tickets can't be refunded or changed to another date; but you can still buy up to 15 minutes before collecting on the day, so you can check the weather on arrival and buy on your phone."
+  },
+  {
+   "text": "The price varies a lot by date: ¥10,000 at the window in the regular period, ¥13,000 at top peak over New Year and three-day weekends, so check the official date table before going."
+  },
+  {
+   "text": "In the opening period (Oct 31 to Dec 18) only machine-made snow is used; as of Dec 4, 2 of 14 runs and 2 of 8 chairlifts were open, and the West area only opens on Dec 19."
+  },
+  {
+   "text": "Elementary school age and under ride free, but preschool children can't ride the chairlifts alone and must be with an adult."
+  },
+  {
+   "text": "The ski area is right next to Prince Shopping Plaza, about 10 minutes on foot from Karuizawa Station, and there's a free shuttle bus with no booking needed."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax",
+  "The Webket ticket page sends you to a queue system, so cart prices weren't read",
+  "The official site doesn't give the priority boarding ticket's price",
+  "The free shuttle bus timetable is a PDF image, so the services couldn't be read",
+  "The official site doesn't say whether IC card lift tickets have a deposit",
+  "The conditions of JR East's 'Prince Snow Resorts day-trip discount coupon' weren't read",
+  "Lawson Ticket timed out, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥9,500 (online) / ¥10,000 (window)",
+  "how": "Buy online in advance on the official site, or join SEIBU PRINCE CLUB free and buy at the window",
+  "plat": "KKday and Klook both have lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Karuizawa Prince lift tickets cheapest?",
+   "Online in advance on the official site: for 2026-27 a regular-period (Dec 19 to Mar 22) 1-day ticket is ¥9,500, ¥500 less than ¥10,000 at the window; SEIBU PRINCE CLUB members (free to join) also pay ¥9,500 at the window. Before Dec 18 and after Mar 23 the online price is ¥7,500."
+  ],
+  [
+   "How do I get from Tokyo to Karuizawa Prince Hotel Ski Resort?",
+   "Take the Hokuriku Shinkansen to Karuizawa Station; it's about 10 minutes on foot from the south exit, and there's a free shuttle bus with no booking needed. The official site says about 1 hour from central Tokyo. JR East has day-trip packages with a return Shinkansen and lift ticket, ¥16,400 departing Dec 15 (as of Dec 3)."
+  ],
+  [
+   "Do children need lift tickets at Karuizawa Prince?",
+   "Lift tickets are free for elementary school age and under, collected at the window; online there's a ¥100 fee, and the same ticket can be used all season. Junior high school age and up pay adult prices."
+  ]
+ ],
+ "_h": "ba6dc616"
+}

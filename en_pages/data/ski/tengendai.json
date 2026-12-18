@@ -1,0 +1,196 @@
+{
+ "name": "Tengendai Kogen Ski Resort",
+ "desc": "Tengendai Kogen lift tickets for the 2026-27 season: a 1-day ticket including the ropeway is ¥6,000, the same on the official site online; the SURF&SNOW early-bird is ¥4,800 (until Dec 6), then ¥5,100 as a special discount, and women on weekdays and groups pay ¥4,800.",
+ "lede": "Tengendai Kogen is on the slopes of Mt. Nishiazuma above Yonezawa, Yamagata: you first take the ropeway up from Yumoto Station at the base, then chairlifts up to Hokubodai at 1,820 m. It's all natural snow, and the season runs to Golden Week in May. There's one price all season, ¥6,000 for a 1-day ticket including the ropeway, the same online on the official site; the savings come from SURF&SNOW and weekday discounts.",
+ "answer": "SURF&SNOW is cheapest: the early-bird 1-day ticket at ¥4,800 (until Dec 6), then a special discount at ¥5,100 from Dec 7, both less than ¥6,000 on the official site and at the window; women on weekdays and groups of 5 or more also pay ¥4,800 at the window.",
+ "season": {
+  "text": "Nov 28, 2026 to May 5, 2027 (the ropeway and chairlifts are closed all day for maintenance on Dec 9, Jan 6, Feb 3, Mar 10 and Apr 14)"
+ },
+ "tax": "The official price page says all prices include tax; the official online ticket page and the SURF&SNOW product page also say tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "This is the 'ropeway shared passport' ([ja:ロープウェイ共通パスポート]) 1-day ticket, valid on the ropeway and chairlifts. The official online price (SNOW ONE) is the same as the window, card only; exchange it at the ticket machine at Yumoto Station, and it's non-refundable after payment.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (from issue)",
+   "price": "¥5,500"
+  },
+  {
+   "name": "Afternoon ticket (from noon)",
+   "price": "¥4,900"
+  },
+  {
+   "name": "Ropeway return (no skiing)",
+   "price": "¥2,200; one way ¥1,100"
+  },
+  {
+   "name": "Ropeway + chairlift shared return (snow monsters, winter hiking)",
+   "price": "¥5,000"
+  },
+  {
+   "name": "Chairlift single ride",
+   "price": "¥650"
+  },
+  {
+   "name": "1-day ticket + lunch package (Dec 12 to Apr 4, except Dec 29 to Jan 3)",
+   "price": "¥6,500 (the official site says normally ¥7,200)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW e-ticket",
+   "detail": "Early-bird 1-day ticket ¥4,800 (sold until Dec 6, 2026), then a special discount at ¥5,100 from Dec 7 to Feb 28, 2027, valid any day of the season with no blackout dates, adult tickets only. You need a SURF&SNOW account, and issue the ticket from your account page after buying; a mistaken order can only be cancelled by 23:59 the same day."
+  },
+  {
+   "way": "Women on weekdays, groups of 5 or more",
+   "detail": "On weekdays (Dec 7 to Apr 23, except weekends, holidays and Dec 29 to Jan 3) women's 1-day tickets are ¥4,800; groups of 5 or more pay ¥4,800 each. Ask for the discount at the Yumoto Station window."
+  },
+  {
+   "way": "Parent and child set",
+   "detail": "1-day tickets for 1 adult + 1 elementary school child for ¥7,400 together (list price ¥10,600), up to 5 people from one family, adding ¥3,200 per elementary school child and ¥4,200 per adult; Dec 5 to Apr 4, except Dec 29 to Jan 3."
+  },
+  {
+   "way": "Kids ski days",
+   "detail": "On the third Sunday of each month (Dec 20, Jan 17, Feb 21, Mar 21 and Apr 18) elementary school children ride the ropeway and chairlifts free, and accompanying family adults pay ¥4,800 for a 1-day ticket."
+  },
+  {
+   "way": "Stay around Shirabu Onsen",
+   "detail": "Guests at Alb Tengendai, the pension village and Shirabu Onsen: ropeway + chairlift 1-day ticket 'Enjoy B ticket' ¥5,400, chairlifts-only 'Enjoy A ticket' ¥4,400."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the online ticket page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: students junior high school age and up (student ID needed) and seniors 60 and over ¥4,900, elementary school ¥4,600. The official price table doesn't cover preschool children."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor the deals page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,800 (until Dec 6); special discount ¥5,100 (Dec 7 to Feb 28)",
+   "cond": "Cheaper than the official ¥6,000; e-ticket, account required."
+  },
+  {
+   "channel": "Official online tickets (SNOW ONE)",
+   "status": "On sale",
+   "price": "1-day ¥6,000",
+   "cond": "Same as the window; card only, non-refundable after payment."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Tengendai isn't on JR SKISKI's Shinkansen ski or day-trip pages."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "Site search results couldn't be read."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Lawson Ticket couldn't be reached from this machine."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Yamagata Shinkansen Tsubasa to Yonezawa Station; for example, on weekdays Tsubasa 123 leaves Tokyo 7:12 and arrives Yonezawa 9:20",
+   "time": "About 2 hr 8 min",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately"
+  },
+  {
+   "from": "Sendai",
+   "how": "Tohoku Shinkansen to Fukushima Station, then the Yamagata Shinkansen Tsubasa to Yonezawa Station (the Fukushima 8:44 to Yonezawa 9:20 train takes about 36 min)",
+   "time": "Sendai to Fukushima wasn't checked on the JR pages",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately"
+  },
+  {
+   "from": "Yonezawa Station",
+   "how": "Yamako Bus toward Shirabu Onsen to the terminus [ja:湯元駅前], then the ropeway up; from Yonezawa Station at 8:30, 9:40, 10:40, then hourly from 12:30",
+   "time": "About 50 min (leaves 9:40, arrives 10:29)",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Yumoto Station (return)",
+   "how": "Yamako Bus from [ja:湯元駅前] to Yonezawa, in the afternoon at 13:50, 14:50, 15:50 and 16:50 (last)",
+   "time": "About 48 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "Drive to Yumoto Station at the base of the ropeway; the car park holds about 300 cars",
+   "time": "Driving times on the official site are an image and couldn't be read",
+   "price": "Free parking",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official online price is ¥6,000, the same as the window, so buying online only saves queueing; for a lower price, go to SURF&SNOW (¥4,800 before Dec 6, ¥5,100 after)."
+  },
+  {
+   "text": "On Dec 9, Jan 6, Feb 3, Mar 10 and Apr 14 (all Wednesdays) the ropeway and chairlifts are closed all day for maintenance, so avoid those days."
+  },
+  {
+   "text": "If the ropeway stops because of strong wind, the only way down is on foot; the last bus leaves [ja:湯元駅前] at 16:50, chairlifts run until 4 pm at the latest, and the last chairlift down from Hokubodai is at 3 pm."
+  },
+  {
+   "text": "The season runs until May 5, and the official site says you can ski into Golden Week, so there's still snow in April; on May 5 elementary school age and under ride the ropeway free."
+  },
+  {
+   "text": "Online tickets are exchanged at the ticket machine at Yumoto Station; if you only want to see the snow monsters without skiing, buy the ¥5,000 ropeway + chairlift shared return."
+  }
+ ],
+ "unverified": [
+  "The Yamako Bus fare from Yonezawa Station to [ja:湯元駅前]: the bus company's site only links to an external fare search and doesn't give it",
+  "Buses not running on New Year's Day: the bus page says the services listed below don't run, but doesn't say clearly which ones",
+  "Shinkansen times from Sendai to Fukushima and fares for each leg weren't checked",
+  "Driving times on the official access page are an image and couldn't be read",
+  "The 1-day ticket + lunch package gives a list price of ¥7,200, and the official site doesn't explain the amount above the ¥6,000 1-day ticket",
+  "The official price table doesn't give a price for preschool children",
+  "Whether asoview! or jalan activities sell Tengendai lift tickets couldn't be read from site search"
+ ],
+ "ov": {
+  "price": "¥4,800 to ¥5,100 (SURF&SNOW) / ¥6,000 (window, official online)",
+  "how": "SURF&SNOW e-ticket; the early-bird before Dec 6 is cheapest",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Tengendai Kogen lift tickets cheapest?",
+   "The SURF&SNOW early-bird 1-day ticket at ¥4,800 is sold until Dec 6, 2026, then a special discount at ¥5,100 from Dec 7 to Feb 28, 2027, both less than ¥6,000 on the official site and at the window. Women on weekdays and groups of 5 or more also pay ¥4,800 at the window."
+  ],
+  [
+   "How do I get from Tokyo to Tengendai Kogen?",
+   "Take the Yamagata Shinkansen Tsubasa to Yonezawa Station (for example, leave Tokyo 7:12 on weekdays and arrive Yonezawa 9:20), then the Yamako Bus toward Shirabu Onsen to the terminus [ja:湯元駅前] (leaves 9:40, arrives 10:29), and the ropeway up the mountain."
+  ],
+  [
+   "Does the Tengendai Kogen 1-day ticket include the ropeway?",
+   "Yes. For 2026-27 the ¥6,000 adult 1-day ticket covers both the ropeway and the chairlifts; for the ropeway only, without skiing, a return is ¥2,200."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-07",
+   "ov": {
+    "price": "¥5,100 (SURF&SNOW special discount) / ¥6,000 (window, official online)",
+    "how": "SURF&SNOW e-ticket; women on weekdays or groups of 5 or more pay ¥4,800 at the window"
+   },
+   "answer": "The SURF&SNOW early-bird closed on Dec 6; the SURF&SNOW special discount 1-day ticket at ¥5,100 (until Feb 28) is now cheapest, ¥900 less than ¥6,000 on the official site and at the window; women on weekdays or groups of 5 or more also pay ¥4,800 at the window.",
+   "desc": "Tengendai Kogen lift tickets for the 2026-27 season: a 1-day ticket including the ropeway is ¥6,000, the same on the official site online; SURF&SNOW special discount ¥5,100 (until Feb 28), and ¥4,800 at the window for women on weekdays and groups of 5 or more."
+  }
+ ],
+ "_h": "ebced7a5"
+}

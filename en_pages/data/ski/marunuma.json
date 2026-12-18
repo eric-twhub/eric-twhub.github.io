@@ -1,0 +1,189 @@
+{
+ "name": "Marunuma Kogen Ski Resort",
+ "desc": "Marunuma Kogen lift tickets for the 2026-27 season: the official online weekday 1-day ticket is ¥5,200, ¥800 less than ¥6,000 at the window; convenience store advance tickets on the way, the Gunma five-resort shared ticket and the direct bus from Shinjuku, each with a link to the official source.",
+ "lede": "Marunuma Kogen is in Katashina, Gunma; the Nikko-Shirane Ropeway takes you straight up to 2,000 m, and from the top there's a long run of about 4 km. The official site calls it the highest ski area in the area, and the season runs from early December to Golden Week on May 5. Prices are friendlier than the big resorts near Tokyo, with online peak 1-day tickets from ¥5,200 on weekdays, and a cheap 'Friendly Pass' for just the three lower chairlifts.",
+ "answer": "From the peak period starting Dec 19, buying online on the official site is cheapest: ¥5,200 on weekdays, ¥5,900 at weekends and ¥6,600 on designated days, ¥400 to ¥800 less than the window; in the opening period, Dec 3 to 18, the official site only gives the window price of ¥5,200.",
+ "season": {
+  "text": "Opened Dec 3, 2026 (a day earlier than the planned Dec 4), planned to May 5, 2027; opening period Dec 3 to 18, peak from Dec 19, and spring starting depending on snow"
+ },
+ "tax": "Neither the official price page nor the online ticket page says whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Opening period (Dec 3 to 18, 2026)"
+  },
+  {
+   "period": "Peak weekdays (from Dec 19)"
+  },
+  {
+   "period": "Peak weekends and public holidays"
+  },
+  {
+   "period": "Peak designated days (Dec 26 to Jan 3; Jan 9, 10, 16, 23 and 30; Feb 6, 13, 20 and 27)"
+  },
+  {
+   "period": "Spring weekdays (depending on snow, to May 5, 2027)"
+  },
+  {
+   "period": "Spring weekends and public holidays"
+  }
+ ],
+ "day_note": "Adults are high school age and up. The online price is for a first purchase, collecting an IC lift card from the ticket machines (Skiosk) at the resort; bring the same card back and top it up online next time (Direct In) for another ¥100 off per ticket, going straight through the gate without queueing. 1-day tickets include the ropeway. From the 2026-27 season the official online ticket shop moved to a new site, and on Dec 4 its '1-day ticket' category had no products yet, only hourly tickets.",
+ "other_tickets": [
+  {
+   "name": "Friendly Pass (lower Chuo, No. 1 and No. 4 chairlifts only)",
+   "price": "Peak ¥3,500 on weekdays, ¥3,800 at weekends and on designated days; elementary and junior high school ¥2,000. Upgrade to a 1-day ticket by paying the difference (¥2,600 weekdays, ¥3,000 weekends, ¥3,300 designated days)"
+  },
+  {
+   "name": "Same-day 5-hour ticket (5 consecutive hours from the first gate)",
+   "price": "Peak ¥5,400 on weekdays, ¥6,100 at weekends, ¥6,500 on designated days; spring ¥4,800 on weekdays, ¥5,600 at weekends"
+  },
+  {
+   "name": "Hourly tickets (usable in parts over the season)",
+   "price": "Window 10 hours ¥11,000, 20 hours ¥20,000; official online same price with bonus hours: 11 hours ¥11,000, 22 hours ¥20,000"
+  },
+  {
+   "name": "Chairlift 3-ride ticket",
+   "price": "¥2,400"
+  },
+  {
+   "name": "Ropeway one way (no skiing)",
+   "price": "Adults ¥2,600, elementary and junior high school ¥1,100"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online 1-day ticket",
+   "detail": "Peak ¥5,200 on weekdays, ¥5,900 at weekends and ¥6,600 on designated days, ¥800 / ¥800 / ¥400 less than the window; spring weekdays ¥4,900. Register on the online ticket site first; you can buy on the day, but can only exchange at the machine 5 minutes after paying. No cancellations or refunds, even if the resort shortens its hours or the car park is full."
+  },
+  {
+   "way": "Second visit on: top up your old card online",
+   "detail": "Keep the IC lift card from the resort ticket machine, and next time enter the card number on the official site to top it up, for another ¥100 off a 1-day ticket (¥5,100 on peak weekdays), going straight to the chairlift without the ticket office. Only for cards issued by Marunuma Kogen's Skiosk."
+  },
+  {
+   "way": "Convenience store advance tickets along Route 120",
+   "detail": "Driving up from Numata IC, 5 partner convenience stores on the way (FamilyMart Numata Kuyahara-machi and Numata Shirasawa, 7-Eleven Numata Kamikuya, Tone Oigami Onsen Iriguchi and Katashina Sukagawa) sell adult 1-day tickets: peak ¥5,600 on weekdays, ¥6,300 at weekends, ¥6,600 on designated days, from Dec 19; cheaper than the window, but ¥400 more than the official online price on weekdays and weekends."
+  },
+  {
+   "way": "Just practising at the bottom: the Friendly Pass",
+   "detail": "Beginners who only use the three lower chairlifts pay ¥3,500 on weekdays, ¥2,500 less than a ¥6,000 window 1-day ticket, and can pay the difference to upgrade if they want to go up the mountain."
+  },
+  {
+   "way": "Gunma five-resort shared hourly ticket (POWDER5 Gunma)",
+   "detail": "Valid at Marunuma Kogen, Kawaba, Hodaigi, Oze-Iwakura and Ogna Hotaka, deducted by the hour, usable on different days and at different resorts: 10 hours ¥16,500, 20 hours ¥30,000, plus a ¥500 IC card deposit."
+  }
+ ],
+ "deposit": {
+  "text": "An official announcement says no deposit was charged when early-bird online tickets were sold, and asks you to drop used cards in the collection boxes around the resort. The price page doesn't say whether regular window 1-day tickets have a deposit; it only says hikers using the ropeway pay a ¥1,000 IC card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary and junior high school 1-day ticket: ¥3,000 at the window any day (online ¥2,800); seniors are 60 and over: window ¥5,700 on weekdays, ¥6,400 at weekends, ¥6,700 on designated days, while online they pay the adult price (¥5,200 on weekdays, cheaper than the senior window price). Opening period: children ¥2,500, seniors ¥4,700. High school students pay adult prices. The official site doesn't give a preschool price, and the former free skiing for elementary school children has ended. Seniors need ID showing their date of birth. Separately, Nippon Ski Resort Development (NSD) has a kids' plan: ¥1,800 for unlimited skiing all season at 16 resorts (including Marunuma Kogen) for elementary school age and under; the official site doesn't say whether overseas visitors can apply."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. There are three shared tickets: the Gunma five-resort POWDER5 Gunma hourly ticket; the NSD ten-resort shared hourly ticket (15 hours ¥22,500, 25 hours ¥30,000); and Katashina village's hometown tax donation 'five-resort shared 1-day ticket' in the village (one ticket for a ¥19,000 donation, used at one of Marunuma Kogen, Katashina Kogen, Oze-Iwakura, Ogna Hotaka or Oze-Tokura, valid until Mar 31, 2027)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (marunuma.nippon-ski.com)",
+   "status": "On sale (price couldn't be read)",
+   "price": "Official price list: peak ¥5,200 on weekdays, ¥5,900 at weekends, ¥6,600 on designated days; 11-hour ticket ¥11,000, 22-hour ticket ¥20,000",
+   "cond": "On Dec 4 the online shop's '1-day ticket' category had no products yet (the peak period only starts on Dec 19), with only hourly tickets on sale; 1-day ticket prices follow the official online ticket information page. Account required."
+  },
+  {
+   "channel": "Convenience stores along Route 120 (5 stores)",
+   "status": "On sale",
+   "price": "Peak ¥5,600 on weekdays, ¥6,300 at weekends, ¥6,600 on designated days; spring ¥4,900 on weekdays, ¥5,600 at weekends",
+   "cond": "Adult 1-day tickets only, from Dec 19; only on the way if you're driving."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "A search for [ja:丸沼] only shows the NSD ten-resort shared hourly ticket (25 hours ¥30,000, 15 hours ¥22,500, posted physical tickets), with no 1-day ticket for Marunuma Kogen alone."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Only an attraction page (with old prices), no bookable plans."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Marunuma Kogen's attraction page has no bookable lift ticket plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com failed to connect, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Shinjuku)",
+   "how": "Kanetsu Kotsu 'Katashina Snow Express': leaves Busta Shinjuku 7:35 and arrives at Michi-no-Eki Oze Katashina 11:15, then a free shuttle arriving at the resort 11:45; returns from the resort 15:20, back in Shinjuku 19:45",
+   "time": "About 3 hr 40 min by bus + 30 min by shuttle",
+   "price": "¥4,500 one way, ¥8,000 return (children half price); shuttle free",
+   "reserve": "Book through WILLER TRAVEL by 3 pm the day before; choose Marunuma Kogen for the shuttle when booking the bus. The bus runs Dec 19, 2026 to Mar 28, 2027; the official site says the Marunuma shuttle runs until Mar 21"
+  },
+  {
+   "from": "Tokyo (driving)",
+   "how": "Kan-etsu Expressway Numata IC, then Route 120",
+   "time": "About 50 min from Numata IC",
+   "price": "Parking: ¥1,000 on weekends, public holidays and designated days (Dec 12 to Apr 4), free on weekdays",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Jomo-Kogen or Numata Station",
+   "how": "The official site doesn't say how to get there by local bus from the stations",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "On the direct bus from Shinjuku you only get about 3.5 hours of skiing, from 11:45 to 15:20, but a same-day 5-hour ticket at weekends (¥6,100) costs more than an online 1-day ticket (¥5,900), so just buy the online 1-day ticket."
+  },
+  {
+   "text": "Satnav set to Marunuma Kogen may route you via the Nikko side, which is closed in winter: you can't get past Nikko Yumoto Onsen and face a detour of about 3 hours, so always approach from the Numata side."
+  },
+  {
+   "text": "Card payments at the ticket office need a PIN, not a signature; if your card has no PIN set, check with your card issuer before you travel."
+  },
+  {
+   "text": "Senior tickets are for 60 and over, but online 1-day tickets are the same price for seniors and adults, so buying online is cheaper than the senior window price."
+  },
+  {
+   "text": "Going through the gate carrying two or more IC lift cards may mark them all as used; when you buy several online, each gets its own QR code, so keep them separate."
+  }
+ ],
+ "unverified": [
+  "In the opening period (Dec 3 to 18) the official site only gives the ¥5,200 window price and doesn't say whether there's an online price",
+  "On Dec 4 the online shop's 1-day ticket category was empty, and when the peak online 1-day tickets actually go on sale wasn't confirmed",
+  "The price page doesn't say whether regular window 1-day tickets have an IC card deposit; the announcement only says early-bird online tickets didn't",
+  "The official site doesn't give a preschool price",
+  "The official site says the peak period ends and spring begins 'depending on snow'",
+  "The Katashina village five-resort shared 1-day ticket is a hometown tax donation ([ja:ふるさと納税]) gift, one ticket for a ¥19,000 donation; the tax deduction only applies to Japanese taxpayers, and the official site doesn't say whether foreigners can apply. No generally sold five-resort shared ticket was found on the official sites",
+  "The official site doesn't say how to reach the resort by local bus from Jomo-Kogen or Numata station",
+  "The official site says the shuttle runs until Mar 21, 2027, while the bus company says the highway bus runs until Mar 28; whether the shuttle runs after Mar 22 wasn't confirmed",
+  "Lawson Ticket failed to connect, so it wasn't read"
+ ],
+ "ov": {
+  "price": "¥5,200 to ¥6,600 (online) / ¥6,000 to ¥7,000 (window); opening period window ¥5,200",
+  "how": "Buy online on the official site, saving ¥800 on weekdays from Dec 19",
+  "plat": "KKday has shared lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Marunuma Kogen lift tickets cheapest?",
+   "In the peak period from Dec 19, 2026, buying online on the official site is cheapest: ¥5,200 on weekdays, ¥5,900 at weekends and ¥6,600 on designated days, against ¥6,000 / ¥6,700 / ¥7,000 at the window. Convenience store advance tickets on the way are ¥5,600 on weekdays, more than online. In the opening period, Dec 3 to 18, the window price is ¥5,200."
+  ],
+  [
+   "How do I get to Marunuma Kogen from Tokyo without a car?",
+   "Take Kanetsu Kotsu's 'Katashina Snow Express': it leaves Busta Shinjuku at 7:35, you change at Michi-no-Eki Oze Katashina to a free shuttle, arrive at the resort at 11:45, and return at 15:20, back in Shinjuku at 19:45. ¥4,500 one way, ¥8,000 return, running from Dec 19, 2026; book through WILLER TRAVEL by 3 pm the day before, reserving the shuttle at the same time."
+  ],
+  [
+   "Can I share lift tickets between Marunuma Kogen and other Katashina resorts?",
+   "You can buy the Gunma five-resort shared hourly ticket POWDER5 Gunma (10 hours ¥16,500, 20 hours ¥30,000, plus a ¥500 deposit), valid at Marunuma Kogen, Kawaba, Hodaigi, Oze-Iwakura and Ogna Hotaka. Katashina village also has a five-resort shared 1-day ticket as a hometown tax donation gift (for a ¥19,000 donation), mainly for Japanese taxpayers."
+  ]
+ ],
+ "_h": "a047f0ff"
+}

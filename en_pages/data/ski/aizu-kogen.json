@@ -1,0 +1,178 @@
+{
+ "name": "Aizu Kogen Kita-Nikko Takatsue Ski Resort",
+ "desc": "Aizu Kogen (Takatsue) lift tickets for the 2026-27 season: no presale tickets and no discount vouchers this season, so a 1-day ticket is ¥6,000 at the window only; the nearby Daikura and Nango shared ticket is ¥3,700 on SURF&SNOW, with links to the official source.",
+ "lede": "Aizu Kogen in Minamiaizu, Fukushima has several ski areas, and this page covers the largest, Takatsue (renamed Aizu Kogen Kita-Nikko Takatsue Ski Resort in October 2026); the Tobu limited express Revaty Aizu runs from Asakusa to Aizukogen-Ozeguchi Station at the foot of the mountain without changing. Fine powder in January and February is the draw. This season the official site says there will be no presale tickets or discount vouchers, so a 1-day ticket is ¥6,000 at the window.",
+ "answer": "This season Takatsue only has on-site window prices: ¥6,000 for a 1-day ticket (4-hour ticket ¥5,500); the only way to pay less is to ski nearby Daikura and Nango instead, with a SURF&SNOW early-bird shared 1-day ticket at ¥3,700 (sold until Dec 18, not valid at Takatsue).",
+ "season": {
+  "text": "Planned for Dec 18, 2026 to Mar 22, 2027 (the official site says it may start or end earlier or later depending on snow)"
+ },
+ "tax": "The official price table says 'price (tax included)' ([ja:料金（税込）]), so prices include tax.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The price page heading says these are on-site purchase prices; adults are junior high school age and up, valid 8:30 am to 4 pm. The official site has announced no presale tickets this season, so there's no online price. The window takes cards and QR code payments; tickets are non-refundable.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket",
+   "price": "¥11,000"
+  },
+  {
+   "name": "4-hour ticket (valid until 4 pm at the latest)",
+   "price": "¥5,500"
+  },
+  {
+   "name": "10-ride ticket (same for adults and children)",
+   "price": "¥7,000"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥700 (Skyroad 1 takes 2)"
+  },
+  {
+   "name": "Season pass (joining in December)",
+   "price": "Adults ¥60,000; ages 50 to 59 ¥45,000; 60 and over ¥40,000; children ¥35,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Takatsue itself: no discount options",
+   "detail": "The official site announced on Nov 21, 2026: no lift ticket presales and no discount vouchers this season, and no special sales at events either. A 1-day ticket can only be bought on site for ¥6,000; for half a day there's a ¥5,500 4-hour ticket."
+  },
+  {
+   "way": "Ski nearby Daikura and Nango instead",
+   "detail": "SURF&SNOW sells the 'Aizu Kogen Daikura and Nango shared early-bird 1-day lift ticket' for ¥3,700 (list price ¥5,500), until Dec 18, 2026, valid any day of the season but not for night skiing; this ticket isn't valid at Takatsue. The product page says elementary school children are better off buying on site."
+  },
+  {
+   "way": "For many days, look at the season pass",
+   "detail": "Joining in December, adults ¥60,000, with an ID photo."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: children (age 5 to elementary school) ¥4,300, seniors 60 and over ¥5,000. The official site doesn't cover under 5."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the home page nor the price page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official site announced on Nov 21 that there are no presale tickets this season."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 Takatsue wasn't on the Fukushima lift ticket list; 0 results for [ja:高杖]. Only the nearby Daikura and Nango shared ticket at ¥3,700."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Takatsue isn't on JR SKISKI's Shinkansen ski or day-trip pages."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "Site search results couldn't be read."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Lawson Ticket couldn't be reached from this machine."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Asakusa)",
+   "how": "Tobu limited express Revaty Aizu direct to Aizukogen-Ozeguchi Station, then a taxi or the seasonal bus",
+   "time": "About 160 min by train + about 30 min by taxi",
+   "price": "Not listed on the official site",
+   "reserve": "Limited express ticket needed"
+  },
+  {
+   "from": "Tokyo (JR Shinjuku)",
+   "how": "Limited express Spacia Kinugawa or similar to Shimo-Imaichi or Kinugawa Onsen, change to the Tobu Kinugawa line toward Aizukogen-Ozeguchi, then a taxi",
+   "time": "About 130 min + 50 min + 30 min by taxi",
+   "price": "Not listed on the official site",
+   "reserve": "Limited express ticket needed"
+  },
+  {
+   "from": "Aizukogen-Ozeguchi Station",
+   "how": "Seasonal bus: daily Jan 1 to 3, 2027 and weekends Jan 9 to Mar 7 only (21 days in all), leaving 9:40 and arriving 10:10; returning from the resort 16:45, reaching the station 17:15",
+   "time": "About 30 min",
+   "price": "¥1,030",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "From Sendai (via Aizu-Wakamatsu)",
+   "how": "JR Tadami line from Aizu-Wakamatsu to Nishi-Wakamatsu, the Aizu Railway to Aizukogen-Ozeguchi Station, then a taxi; Sendai to Aizu-Wakamatsu isn't covered on the official site",
+   "time": "About 10 min + 90 min + 30 min by taxi",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "From Tokyo: Tohoku Expressway Nishinasuno-Shiobara IC, then Routes 400, 121 and 352; from Tohoku: Shirakawa IC, then Routes 289, 121 and 352",
+   "time": "About 63 km and 90 min from Nishinasuno-Shiobara IC; about 90 km and 105 min from Shirakawa IC",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "This season the official site has no presale tickets and no discount vouchers, so if you see cheap Takatsue tickets online, check they aren't old-season information; go by the official ¥6,000 window price."
+  },
+  {
+   "text": "The seasonal bus only runs Jan 1 to 3 and at weekends Jan 9 to Mar 7, with just one bus each way, at 9:40 and 16:45; in December and on weekdays take a taxi from Aizukogen-Ozeguchi Station, about 30 minutes."
+  },
+  {
+   "text": "Daikura and Nango, two ski areas also in Minamiaizu, share a ticket; the SURF&SNOW early-bird at ¥3,700 is sold until Dec 18 and is much cheaper than Takatsue, but tickets aren't interchangeable."
+  },
+  {
+   "text": "The resort was renamed Aizu Kogen Kita-Nikko Takatsue Ski Resort in October 2026; when looking up transport or hotels, the old name 'Aizu Kogen Takatsue' finds the same place."
+  },
+  {
+   "text": "A ski or snowboard rental set (with boots and poles) is ¥5,000 a day for adults and ski wear ¥4,500; buy a rental voucher at the ticket office first and show ID."
+  }
+ ],
+ "unverified": [
+  "The price page doesn't say which season the prices are for; the no-presale announcement is dated Nov 21, 2026",
+  "Daikura's old official site, daikura.net, no longer opens, so for Daikura and Nango the window price and season could only be seen as the ¥5,500 list price on the SURF&SNOW product page",
+  "The official access page doesn't give fares for each leg; Tobu's timetable PDF doesn't show which Revaty Aizu connects with the 9:40 seasonal bus",
+  "The official site doesn't say whether the seasonal bus needs booking or which bus company runs it",
+  "The official site doesn't give a price for children under 5",
+  "Whether Tobu Railway has packages including lift tickets wasn't checked",
+  "Whether asoview! or jalan activities sell Takatsue lift tickets couldn't be read from site search"
+ ],
+ "ov": {
+  "price": "¥6,000 (window; no online price this season)",
+  "how": "On-site window only; no presale tickets or discount vouchers this season",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Aizu Kogen Takatsue lift tickets cheapest?",
+   "For 2026-27 the official site has announced no presale tickets and no discount vouchers, so a 1-day ticket can only be bought at the on-site window for ¥6,000, or a 4-hour ticket for ¥5,500. The nearby Daikura and Nango shared early-bird 1-day ticket is ¥3,700 on SURF&SNOW (until Dec 18), but it isn't valid at Takatsue."
+  ],
+  [
+   "How do I get from Tokyo to Aizu Kogen Takatsue?",
+   "From Asakusa take the Tobu limited express Revaty Aizu direct to Aizukogen-Ozeguchi Station, about 160 minutes, then a taxi, about 30 minutes. On Jan 1 to 3, 2027 and at weekends Jan 9 to Mar 7 there's a seasonal bus at 9:40 from the station, fare ¥1,030."
+  ],
+  [
+   "When does Aizu Kogen Takatsue open?",
+   "The official site plans the 2026-27 season for Dec 18, 2026 to Mar 22, 2027, possibly starting or ending earlier or later depending on snow."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "answer": "This season Takatsue only has on-site window prices: ¥6,000 for a 1-day ticket (4-hour ticket ¥5,500), with no presale tickets or discount vouchers on the official site; the SURF&SNOW early-bird shared ticket for nearby Daikura and Nango closed on Dec 18.",
+   "desc": "Aizu Kogen (Takatsue) lift tickets for the 2026-27 season: no presale tickets and no discount vouchers this season, so a 1-day ticket is ¥6,000 and a 4-hour ticket ¥5,500 at the window only, with transport and links to the official source."
+  }
+ ],
+ "_h": "1fff7ff8"
+}

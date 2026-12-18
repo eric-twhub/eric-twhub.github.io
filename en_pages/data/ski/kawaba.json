@@ -1,0 +1,199 @@
+{
+ "name": "Kawaba Ski Resort",
+ "desc": "Kawaba lift tickets for the 2026-27 season: a 1-day ticket is ¥7,600 on weekdays and ¥7,900 on holidays, the same online as at the window; ¥5,900 in the opening period from Dec 5, and a Shinkansen + lift ticket + shuttle package from Tokyo from ¥10,500, each with a link to the official source.",
+ "lede": "Kawaba is in northern Gunma, the closest ski area to the Numata IC for drivers, with a 3.3 km long run from summit to base, and for 2026-27 a new terrain park produced by Reira Iwabuchi; it's a weekend regular for Tokyo skiers. Visitors without a car should note that the public shuttle from the stations to the resort no longer runs, so coming by Shinkansen you need a travel agency package to get a shuttle.",
+ "answer": "Since the early-bird ticket closed at 5 pm on Dec 4, the official online 1-day ticket costs the same as the window (¥7,600 on weekdays, ¥7,900 on holidays); the cheapest option is the opening period (¥5,900), and from Tokyo by Shinkansen, Big Holiday's Shinkansen + lift ticket + shuttle package from ¥10,500.",
+ "season": {
+  "text": "Opens Dec 5, 2026 (opening period, starting with the Sakuragawa high-speed chairlift and Sakuragawa run); the official site hasn't given the start of the peak period or the end of the season yet"
+ },
+ "tax": "The official announcements say tax included (opening period prices and early-bird tickets are both marked [ja:税込]); the lift ticket price page itself doesn't say.",
+ "day_adult": [
+  {
+   "period": "Opening period (from Dec 5, 2026; end date not on the official site)"
+  },
+  {
+   "period": "Peak weekdays"
+  },
+  {
+   "period": "Peak weekends and public holidays"
+  },
+  {
+   "period": "Peak designated days"
+  },
+  {
+   "period": "Spring (start date not on the official site)"
+  }
+ ],
+ "day_note": "Adults are high school age to 49. The official price page's 'WEB 1-day ticket' is ¥7,600 on weekdays and ¥7,900 at weekends, the same as the window; the advantage online is skipping the queue: exchange it at the machine beside the 7th-floor ticket counter, and only VISA, Mastercard and JCB are accepted. The 2026-27 window prices (¥7,600 weekdays / ¥7,900 holidays / ¥8,400 designated days) were given in the official announcement on Oct 1.",
+ "other_tickets": [
+  {
+   "name": "TEN FIVE (5 hours from 10 am on the day)",
+   "price": "Adults ¥7,000; elementary and junior high school ¥5,000; 50 and over ¥6,000"
+  },
+  {
+   "name": "Beginner area (First Step slope) 1-day ticket",
+   "price": "¥2,500 (free with a 1-day or TEN FIVE ticket)"
+  },
+  {
+   "name": "Ride tickets",
+   "price": "¥1,200 a ride"
+  },
+  {
+   "name": "Early-bird 1-day ticket + ¥1,000 food voucher (official online, closed 5 pm Dec 4)",
+   "price": "¥6,700 (plus a ¥500 IC card deposit, ¥7,200 at checkout)"
+  },
+  {
+   "name": "30-hour ticket (early-bird only, 25 hours plus 5 free)",
+   "price": "¥30,000; after the 30 hours, add 10 more for ¥9,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official early-bird 1-day ticket (closed 5 pm Dec 4, 2026)",
+   "detail": "¥5,800 (plus a ¥500 IC card deposit, refunded when you return the card), ¥2,600 less than the ¥8,400 designated-day window price. Cheaper in multiples: 2 for ¥11,500, 3 for ¥17,100, 4 for ¥22,600, 5 for ¥28,000 (plus ¥500 deposit each). Valid all season, no cancellations or refunds, exchanged only at the 7th-floor machines (Skiosk). Originally closing Nov 30, extended to 5 pm Dec 4."
+  },
+  {
+   "way": "Go in the opening period",
+   "detail": "From the Dec 5 opening, an adult opening-period 1-day ticket is ¥5,900, ¥1,700 less than peak weekdays; but only some runs are open (at opening, only the 1,300 m Sakuragawa run)."
+  },
+  {
+   "way": "Big Holiday Shinkansen + lift ticket + shuttle package (day trip from Tokyo)",
+   "detail": "The travel agency package linked from the official access page: return Joetsu Shinkansen + 1-day ticket + free shuttle from Jomo-Kogen Station. Adults ¥10,500 to ¥11,500 departing Dec 12 to 25, ¥10,700 to ¥16,000 departing Dec 26 to Mar 28, 2027 (by date, tax included; list prices on Dec 4). Departure stations include Tokyo, Ueno and Omiya."
+  },
+  {
+   "way": "Half price on your birthday",
+   "detail": "If the day you visit is your birthday, show ID with your date of birth for half off a 1-day ticket and a free towel; from Mar 1 to 31 it extends to 'the date matches your birthday' (for example, if you were born on the 15th, the 15th of the month)."
+  },
+  {
+   "way": "Gunma five-resort shared hourly ticket (POWDER5 Gunma)",
+   "detail": "Valid at Kawaba, Marunuma Kogen, Hodaigi, Oze-Iwakura and Ogna Hotaka, deducted by the hour, with leftover hours usable on another day or at another resort: 10 hours ¥16,500, 20 hours ¥30,000, plus a ¥500 IC card deposit. Good if you only ski half days or want to try several resorts."
+  }
+ ],
+ "deposit": {
+  "text": "The IC lift card deposit is ¥500, refunded at the 7th-floor ticket counter when you return the card; not refunded if the card is damaged or lost. Children 2 and under ride free but also pay the ¥500 deposit for an IC card."
+ },
+ "kids_senior": {
+  "text": "Elementary and junior high school 1-day ticket: ¥5,000 on weekdays, ¥5,200 at weekends, ¥5,800 on designated days; seniors are 50 and over: ¥7,100 on weekdays, ¥7,300 at weekends, ¥7,900 on designated days; preschool age 3 and up ¥2,500; 2 and under free. Opening period: children ¥3,500, seniors ¥5,700. Bring proof of age. Separately, Nippon Ski Resort Development (NSD) has a kids' plan: ¥1,800 for unlimited skiing all season at 16 resorts (including Kawaba and Marunuma Kogen) for elementary school age and under, applied for online through a parent's account; the official site doesn't say whether overseas visitors can apply."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither the Japanese nor English pages). There are two shared tickets: the Gunma five-resort POWDER5 Gunma hourly ticket, and the NSD ten-resort shared hourly ticket (15 hours ¥22,500, 25 hours ¥30,000)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Kawaba Web Shop",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,800 (plus ¥500 deposit); after the early-bird closed, the WEB 1-day ticket costs the same as the window, ¥7,600 / ¥7,900",
+   "cond": "Early-bird only until 5 pm Dec 4; VISA, Mastercard and JCB only; some products need Japanese My Number card (xID) verification to add to the cart, as weekday discounts for Gunma and Saitama residents only."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,900 (list price ¥8,400); early-bird 1-day + food voucher set ¥6,800",
+   "cond": "The product page says on sale until Nov 30, but on Dec 4 it could still be added to the cart; ¥100 more than the official early-bird at ¥5,800. The mobile lift ticket (Smart Lift, [ja:スマリフ]) version also needs a ¥500 deposit when exchanged. Tax included."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The official price page links to an asoview! '1-day ticket + ¥2,000 on-site voucher' set (adults ¥7,900), but on Dec 4 it showed no tickets on sale."
+  },
+  {
+   "channel": "Big Holiday (Shinkansen package)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket + shuttle from ¥10,500",
+   "cond": "See the ways to buy above; prices vary by departure date."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Kawaba isn't on JR SKISKI's resort list."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Kawaba's attraction page has no bookable lift ticket plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com failed to connect, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Shinkansen + package shuttle)",
+   "how": "Joetsu Shinkansen to Jomo-Kogen Station, then the shuttle bus to the resort; the shuttle is only for Big Holiday package buyers",
+   "time": "About 1 hr 20 min by Shinkansen + about 1 hour by shuttle, about 2 hr 20 min in all",
+   "price": "Package from ¥10,500 (Shinkansen, 1-day ticket and shuttle)",
+   "reserve": "Book the package on the Big Holiday site first"
+  },
+  {
+   "from": "Tokyo (driving)",
+   "how": "Kan-etsu Expressway Numata IC, then Route 120 and prefectural road 64, about 20 minutes",
+   "time": "About 2 hr 15 min",
+   "price": "Not on the official site; weekend and holiday parking: multi-storey ¥1,500, outdoor car park 1 ¥1,000, free on weekdays",
+   "reserve": "The multi-storey car park can be booked at weekends (¥3,500 including parking, 50 spaces)"
+  },
+  {
+   "from": "Kawaba Denen Plaza roadside station",
+   "how": "Park in car park 4 and take the free shuttle bus up",
+   "time": "Not listed on the official site",
+   "price": "Free",
+   "reserve": "Not needed; runs from Dec 12, 2026, so in opening week drive straight to the resort"
+  },
+  {
+   "from": "Haneda or Narita Airport",
+   "how": "Train to Jomo-Kogen Station, then the package shuttle bus",
+   "time": "About 2 hr 20 min from Haneda, about 3 hr 35 min from Narita (as the official English page puts it)",
+   "price": "Not listed on the official site",
+   "reserve": "The shuttle requires a Big Holiday package"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥5,800 early-bird 1-day ticket was only sold until 5 pm on Dec 4, 2026; after that the official online price is the same as the window, and buying online only saves queueing."
+  },
+  {
+   "text": "The public shuttle buses from Numata and Jomo-Kogen stations no longer run, so without a car you need a Big Holiday Shinkansen package for a shuttle; the package includes a 1-day ticket and often works out cheaper than buying a Shinkansen ticket and a window 1-day ticket yourself."
+  },
+  {
+   "text": "Don't go through the gate carrying two or more IC lift cards, as they may all be charged as that day's 1-day ticket, with no reissue or refund."
+  },
+  {
+   "text": "At Kawaba the 'senior ticket' starts at 50: ¥7,100 on weekdays, ¥500 less than adults, so bring your passport as proof of age."
+  },
+  {
+   "text": "Only regular skis and snowboards are allowed; snow bikes, sledges and the like can't go on the chairlifts, and children with sledges should use the beginner area."
+  }
+ ],
+ "unverified": [
+  "The official announcement on Oct 1 says 'some information on the site is still for the 2025-26 season'; the designated-day list on the price page (Jan 10, Jan 11, Jan 31, Feb 7, Feb 14, Feb 21, Feb 22, Feb 28, Mar 7, Mar 14) is word for word the same as last season's archived page, the dates fall on Saturdays in 2026 and mostly on Sundays in 2027, so it may not have been updated",
+  "The official site hasn't given the start of the peak period, the end of the opening period, the start of spring or the end of the season",
+  "The official FAQ says there are free reservation-only buses from Jomo-Kogen and Numata stations, the English page says they don't run this season and you need a Big Holiday package; the access page's shuttle text still says 'until Mar 22, 2026', last season's wording",
+  "The WEB 1-day ticket has no designated-day price; whether the official shop has a regular online ticket after the early-bird closed isn't clear, as the shop page only lists the early-bird and season passes",
+  "The official English page's price table is still for 2024-25",
+  "The official site doesn't make clear how many people the two family packs ([ja:ファミリーパック]) at ¥23,000 and ¥19,200 cover",
+  "The SURF&SNOW early-bird product page says on sale until Nov 30, but on Dec 4 it could still be added to the cart; whether it can actually be bought wasn't confirmed at checkout",
+  "Whether Big Holiday package prices vary by departure station; the list only shows the base price",
+  "Lawson Ticket failed to connect, so it wasn't read"
+ ],
+ "ov": {
+  "price": "¥7,600 to ¥8,400 (window, same online); ¥5,900 in the opening period",
+  "how": "Go in the opening period or on a weekday; from Tokyo, buy a Shinkansen + lift ticket package",
+  "plat": "KKday and Klook have day tours (with transfers)"
+ },
+ "faq": [
+  [
+   "Where are Kawaba lift tickets cheapest?",
+   "The official early-bird 1-day ticket at ¥5,800 (plus a ¥500 IC card deposit, refunded when you return the card) was cheapest, but it was only sold until 5 pm on Dec 4, 2026. After that the official online 1-day ticket costs the same as the window, ¥7,600 on weekdays and ¥7,900 at weekends; in the opening period from Dec 5 it's ¥5,900."
+  ],
+  [
+   "How do I get to Kawaba from Tokyo without a car?",
+   "Take the Joetsu Shinkansen to Jomo-Kogen Station, then a shuttle bus, about 1 hour. The public shuttle from the station no longer runs, so you need Big Holiday's Shinkansen + 1-day ticket + shuttle package, from ¥10,500 for adults departing Dec 12 to 25, 2026, and ¥10,700 to ¥16,000 from Dec 26."
+  ],
+  [
+   "When does Kawaba open for 2026-27?",
+   "The official site announced opening on Saturday Dec 5, 2026, starting with the Sakuragawa high-speed chairlift and the 1,300 m Sakuragawa run, with an adult opening-period 1-day ticket at ¥5,900; the season end date isn't on the official site yet."
+  ]
+ ],
+ "_h": "014d2ac8"
+}

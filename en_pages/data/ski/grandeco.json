@@ -1,0 +1,173 @@
+{
+ "name": "Grandeco Snow Resort (EN RESORT Grandeco)",
+ "desc": "Grandeco lift tickets for the 2026-27 season: the SURF&SNOW early-bird 1-day ticket is ¥3,600, valid any day of the season (sold until Dec 11); after that, official Webket online tickets are ¥500 less than the window, ¥3,800 on weekdays and ¥5,000 at weekends, each with a link to the official source.",
+ "lede": "Grandeco is high in Urabandai, Fukushima; the official site says about 40% of runs are beginner and 45% intermediate, and the EN RESORT Grandeco Hotel beside the slopes is ski-in ski-out. Prices are on the low side for Tohoku, ¥4,300 for an adult weekday 1-day ticket at the window, and senior tickets start at 50. From Tokyo, take the Shinkansen to Koriyama and the Ban'etsu West line to Inawashiro Station, where a free shuttle bus runs up the mountain by reservation.",
+ "answer": "Before Dec 11, the SURF&SNOW early-bird 1-day ticket at ¥3,600 is cheapest and valid any day of the season (¥5,500 at the window at weekends); if you missed it, buy online through the official Webket, ¥500 less than the window per ticket.",
+ "season": {
+  "text": "Opening was planned for Nov 21, 2026 but was delayed twice, for lack of snow and a power cut in heavy snow, and the resort opened on Dec 1, 2026 (open 8:30 am to 3 pm); the price table runs to Apr 11, 2027"
+ },
+ "tax": "The official price table says tax included ([ja:税込]); the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Nov 21 to Dec 11, 2026, same price weekdays and weekends)"
+  },
+  {
+   "period": "Peak weekdays (Dec 12 to Mar 22, 2027)"
+  },
+  {
+   "period": "Peak weekends and holidays (Dec 12 to Mar 22; Dec 26 to Jan 3 counts as holidays)"
+  },
+  {
+   "period": "Spring (Mar 23 to Apr 11, same price weekdays and weekends)"
+  }
+ ],
+ "day_note": "Adults are 13 to 49. The online price is the official Webket shop, which the official site says is ¥500 less than the regular price; card only, and you exchange the QR code at the ticket machines on site. Webket only shows prices after logging in, so the online prices in the table are the window price minus ¥500.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (peak weekends and holidays only, sold on site from 11:30)",
+   "price": "Adults ¥4,400; elementary school ¥3,200; seniors ¥4,000"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥900 (quad chair 1 ticket, gondola one way 2 tickets)"
+  },
+  {
+   "name": "Sightseeing gondola return (no skiing)",
+   "price": "¥2,500; hikers' gondola return ¥3,000"
+  },
+  {
+   "name": "Pet ticket (gondola only)",
+   "price": "¥1,000"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥60,000, seniors ¥57,000, elementary school ¥40,000 (now the regular price; the early-bird has ended)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW early-bird 1-day ticket",
+   "detail": "Adults (junior high school age and up) ¥3,600, tax included, valid any day of the 2026-27 season with no blackout dates; sold until Dec 11 or until sold out. Paper tickets aren't posted overseas, and the Smart Lift e-ticket ([ja:スマリフ]) needs a SURF&SNOW account and is verified and exchanged at the window."
+  },
+  {
+   "way": "Official Webket online tickets",
+   "detail": "¥500 less than the window per ticket: ¥3,800 on peak weekdays, ¥5,000 on weekends and holidays, ¥3,800 in the early season and spring. Card only, and you need to log in to a Webket account to buy; weekday and holiday tickets are separate products, so choose the right date."
+  },
+  {
+   "way": "Join The Court membership for free",
+   "detail": "Sign up free in EN RESORT's membership system and you get a QR code you can reuse all season: scan it at the ticket machines on site each time for ¥500 off a 1-day ticket, for the member only."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "In the peak season an adult 1-day ticket at the window is ¥4,300 on weekdays and ¥5,500 on weekends and holidays, a difference of ¥1,200."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the FAQ mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: elementary school (6 to 12) ¥3,000 on weekdays and ¥3,800 at weekends; seniors (50 and over) ¥3,800 on weekdays and ¥4,800 at weekends (early season and spring: elementary school ¥3,000, seniors ¥3,800). Preschool children don't need a ticket but must ride with someone 18 or over."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the price page or FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥3,600 (list price ¥5,500)",
+   "cond": "Sold until Dec 11; valid any day of the season; cheaper than the official online price (¥3,800 weekdays, ¥5,000 weekends)."
+  },
+  {
+   "channel": "Official Webket",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site says ¥500 less than the window; cart prices only show after logging in."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "JR + EN RESORT Grandeco Hotel stay + lift ticket, Tokyo to Inawashiro, departing Jan 16, ¥94,900 per person (2 to a room, as of Dec 3)",
+   "cond": "A transport + hotel package; the list doesn't say how many nights."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No lift tickets found searching for [ja:グランデコ]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (via Koriyama and Inawashiro)",
+   "how": "Tohoku Shinkansen to Koriyama, JR Ban'etsu West line to Inawashiro Station, then the free shuttle bus. For example: leave Koriyama 8:29, arrive Inawashiro 9:10, shuttle leaves 9:20 and arrives at the resort 10:05",
+   "time": "About 45 min from Inawashiro Station to the resort",
+   "price": "Shuttle bus free; JR fares not on the official site",
+   "reserve": "The shuttle needs booking by 5 pm the day before and can't be boarded once full; runs Nov 28, 2026 to Apr 11, 2027"
+  },
+  {
+   "from": "Koriyama Station",
+   "how": "Winter paid bus, leaving Koriyama Station 8:10 and arriving at the resort 9:55; returning from the resort 16:35, arriving at Koriyama Station 18:20",
+   "time": "About 1 hr 45 min",
+   "price": "Junior high school age and up ¥2,250, elementary school and under ¥1,130 (pay in cash, by contactless card or QR code when getting off)",
+   "reserve": "Booking required, opening 90 days ahead; you can also board on the day if seats are free; runs December 2026 to March 2027"
+  },
+  {
+   "from": "Return (resort to Inawashiro Station)",
+   "how": "Free shuttle bus from the resort at 11:05 and 15:50, connecting at Inawashiro Station with Ban'etsu West line trains to Koriyama and Aizu-Wakamatsu",
+   "time": "About 45 min",
+   "price": "Free",
+   "reserve": "Booking required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Senior tickets start at 50: a peak weekend 1-day ticket at the window is ¥4,800, ¥700 less than adults."
+  },
+  {
+   "text": "The New Year period, Dec 26 to Jan 3, is charged at weekend and holiday prices, ¥5,500 for adults at the window."
+  },
+  {
+   "text": "The free shuttle bus needs booking by 5 pm the day before, and you can't board once it's full."
+  },
+  {
+   "text": "Every day from Dec 26, 2026 to Feb 28, 2027 a free bus runs from Grandeco to the North area of NEKOMA Mountain, about 55 minutes, so you can spend a day at the big resort next door."
+  },
+  {
+   "text": "SURF&SNOW early-bird paper tickets aren't posted overseas; if you're buying from abroad, choose the e-ticket (Smart Lift) and verify it at the window on site."
+  }
+ ],
+ "unverified": [
+  "Webket online prices only show after logging in, so the online prices in the table are calculated from the official site's '¥500 less than the regular price'",
+  "The official site doesn't say whether The Court membership QR code discount can be combined with the Webket online price",
+  "The official site doesn't give Webket's refund rules",
+  "The official site doesn't say whether seniors and elementary school children have online prices on Webket",
+  "The season end date of Apr 11, 2027 is taken from the price table and the shuttle bus operating period; there's no separate official announcement",
+  "The official site says the ¥2,250 Koriyama paid bus fare is paid when getting off, but doesn't say clearly that it's one way",
+  "WAmazing Snow sells tickets (shown in US dollars, adults USD 31 at weekends, USD 24 on weekdays), but the yen prices couldn't be read",
+  "The resort's official site doesn't give Shinkansen times or fares from Tokyo to Koriyama"
+ ],
+ "ov": {
+  "price": "¥3,600 (SURF&SNOW early-bird, until Dec 11) / ¥3,800 to ¥5,000 (official online) / ¥4,300 to ¥5,500 (window)",
+  "how": "Buy the SURF&SNOW early-bird before Dec 11, then the official Webket after that",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Grandeco lift tickets cheapest?",
+   "Before Dec 11, 2026, the SURF&SNOW early-bird 1-day ticket at ¥3,600, valid any day of the season. After that, buy online through the official Webket, ¥500 less than the window per ticket: ¥3,800 on peak weekdays and ¥5,000 on weekends and holidays."
+  ],
+  [
+   "How do I get from Tokyo to Grandeco?",
+   "Take the Tohoku Shinkansen to Koriyama, change to the Ban'etsu West line to Inawashiro Station, then the free shuttle bus, about 45 minutes (book by 5 pm the day before). There's also a winter paid bus from Koriyama Station, leaving 8:10 and arriving 9:55, ¥2,250 for junior high school age and up."
+  ],
+  [
+   "How much is a 1-day ticket at Grandeco?",
+   "2026-27 adult window prices: in the peak season (Dec 12 to Mar 22) ¥4,300 on weekdays and ¥5,500 on weekends, holidays and Dec 26 to Jan 3; ¥4,300 in the early season and from Mar 23. Seniors 50 and over pay ¥3,800 on peak weekdays and ¥4,800 at weekends."
+  ]
+ ],
+ "_h": "2528079e"
+}
