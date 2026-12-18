@@ -1,0 +1,159 @@
+{
+ "name": "Naeba Ski Resort",
+ "desc": "Naeba Ski Resort lift tickets for the 2026-27 season: ¥9,800 at the window, ¥9,000 for free members, ¥7,800 on SURF&SNOW (not valid on the day of purchase); day-trip transport for those not staying at the Prince hotel and the Mt.Naeba shared ticket, each with a link to the official source.",
+ "lede": "Naeba is connected to the Naeba Prince Hotel, and the Dragondola gondola links it to Kagura. There's one price all season; for day visitors the main problem is transport.",
+ "answer": "Buying on SURF&SNOW by the day before is cheapest: a 1-day ticket is ¥7,800 (window ¥9,800). If you're buying on the day, join the Prince hotels' free membership and show it at the window for ¥9,000.",
+ "season": {
+  "text": "Dec 18, 2026 to Apr 4, 2027; the Dragondola runs Dec 26 to Mar 22"
+ },
+ "tax": "The official site says tax included.",
+ "day_adult": [
+  {
+   "period": "Naeba area 1-day ticket (all season)",
+   "online": "Not listed on the official site (the online advance purchase system was blocked from Taiwan)"
+  },
+  {
+   "period": "Mt.Naeba 1-day ticket (Naeba + Kagura, including the Dragondola)",
+   "online": "Not listed on the official site"
+  }
+ ],
+ "day_note": "Free members (Seibu Prince Global Rewards) showing their membership at the window: Naeba area 1-day ticket ¥9,000, Mt.Naeba 1-day ticket ¥10,800.",
+ "other_tickets": [
+  {
+   "name": "8 consecutive hours ticket (no Dragondola, not valid at Kagura)",
+   "price": "¥8,300"
+  },
+  {
+   "name": "4 consecutive hours ticket (same restrictions)",
+   "price": "¥6,300"
+  },
+  {
+   "name": "Flexible 20-hour ticket (20 × 1 hour, usable over several days, online only)",
+   "price": "First time with card ¥25,000; top-ups ¥24,000"
+  },
+  {
+   "name": "Dragondola return (sightseeing)",
+   "price": "¥4,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW e-ticket",
+   "detail": "1-day ticket ¥7,800, ¥2,000 less than the window; not valid on the day of purchase, only exchangeable from midnight the next day, so buy at least the day before. 18 and over, verified and exchanged at the window."
+  },
+  {
+   "way": "Prince hotels' free membership",
+   "detail": "Show your membership at the window: Naeba area 1-day ticket ¥9,000 (saving ¥800), Mt.Naeba 1-day ticket ¥10,800."
+  },
+  {
+   "way": "Official online advance purchase",
+   "detail": "Buy by 11 pm the day before use, receive a QR code and exchange it at a self-service machine; credit card only, no cancellations or refunds. The official site doesn't say how much the discount is, and the ticket system was blocked from Taiwan, so the price couldn't be read."
+  },
+  {
+   "way": "JR Shinkansen + lift ticket day-trip package",
+   "detail": "JR East's Naeba day trip: Tokyo Station to Echigo-Yuzawa Station Shinkansen + 1-day ticket ¥16,900 (departing Dec 18, variable price as of Dec 3). The package page doesn't say how to get from Echigo-Yuzawa to Naeba."
+  },
+  {
+   "way": "JR Shinkansen + hotel + lift ticket package",
+   "detail": "Naeba Prince Hotel packages, for example departing Jan 14, ¥51,000 per adult with 2 to a room (as of Dec 3). Hotel guests have a free shuttle bus."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the online advance purchase page mentions an IC ticket card deposit; for the flexible 20-hour ticket, returning the card doesn't get money back."
+ },
+ "kids_senior": {
+  "text": "Elementary school age and under are free at the window (¥200 fee for online advance purchase); adults are junior high school age and up. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page and online advance purchase page don't mention the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "1-day ¥7,800 (list price ¥9,800)",
+   "cond": "Not valid on the day of purchase; 18 and over; on sale until Mar 21, 2027. The same page also has a Kagura 1-day ticket at ¥7,000."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Shinkansen + 1-day ticket ¥16,900; hotel packages from ¥51,000",
+   "cond": "See the ways to buy above; variable pricing."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's a shop page, but no plans on Dec 4."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only a keyword search was done."
+  },
+  {
+   "channel": "Lawson Ticket, 7-Eleven and other convenience stores",
+   "status": "Not found",
+   "cond": "A search for [ja:リフト券] found nothing for Naeba."
+  }
+ ],
+ "access": [
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "In winter the official site only lists a free shuttle bus for hotel guests (booking required); for day visitors, express and local buses are listed as 'to be announced'",
+   "time": "Not listed on the official site",
+   "price": "Free for guests; a taxi costs about ¥11,000",
+   "reserve": "The guest shuttle needs booking"
+  },
+  {
+   "from": "Ikebukuro",
+   "how": "Naeba White Snow Shuttle (Sunshine City Prince Hotel Ikebukuro to Naeba Prince Hotel), Dec 19, 2026 to Mar 22, 2027",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site (the booking site showed outside service hours)",
+   "reserve": "Online advance booking only"
+  },
+  {
+   "from": "Narita Airport",
+   "how": "Highway bus between Narita Airport and Naeba Prince Hotel, Dec 12, 2026 to Mar 22, 2027",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Bookable from 1 month before travel"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Day visitors not staying at Naeba Prince need to plan transport first: the official site hasn't announced the regular winter buses from Echigo-Yuzawa to Naeba yet, and a taxi is about ¥11,000."
+  },
+  {
+   "text": "To take the Dragondola to Kagura you need a Mt.Naeba 1-day ticket (¥11,800); the 4- and 8-hour tickets aren't valid on it."
+  },
+  {
+   "text": "SURF&SNOW is ¥2,000 cheaper but not valid on the day you buy it, so buy by the day before you go."
+  }
+ ],
+ "unverified": [
+  "The official online advance purchase price and discount (the ticket system was blocked from Taiwan)",
+  "Winter express and local buses between Echigo-Yuzawa and Naeba (the official site says they'll be announced once decided)",
+  "Fares and journey times for the White Snow Shuttle and the Narita bus",
+  "The official site doesn't mention an IC ticket card deposit"
+ ],
+ "ov": {
+  "price": "¥9,800 (window)",
+  "how": "Buy on SURF&SNOW by the day before for ¥7,800",
+  "plat": "Bus + lift ticket and hotel packages available"
+ },
+ "faq": [
+  [
+   "Where are Naeba lift tickets cheapest?",
+   "SURF&SNOW's e-ticket 1-day ticket is ¥7,800, ¥2,000 less than ¥9,800 at the window, but it can't be used on the day of purchase. If you're buying on the day, join the Prince hotels' free membership and show it at the window for ¥9,000."
+  ],
+  [
+   "How do I get from Echigo-Yuzawa Station to Naeba if I'm not staying at the Naeba Prince Hotel?",
+   "In winter the official site only lists a free shuttle bus for hotel guests; for day visitors, express and local buses were 'to be announced' and still hadn't been published on Dec 4, 2026. A taxi is about ¥11,000."
+  ],
+  [
+   "Can I use a Naeba lift ticket at Kagura?",
+   "You need a Mt.Naeba 1-day ticket (¥11,800), which includes the Dragondola gondola to Kagura. The Naeba area 1-day ticket and the 4- and 8-hour tickets can't be used at Kagura."
+  ]
+ ],
+ "_h": "d504b01e"
+}

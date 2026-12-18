@@ -1,0 +1,175 @@
+{
+ "name": "Hunter Mountain Shiobara",
+ "desc": "Hunter Mountain Shiobara lift tickets for the 2026-27 season: the official SMART CLUB online weekday 1-day ticket is ¥5,000, ¥1,000 less than the window; prices come in weekday, holiday and designated-day levels. Free shuttle bus from Nasushiobara Station, each with a link to the official source.",
+ "lede": "Hunter Mountain Shiobara is in Nasushiobara, Tochigi; the official site gives 12 runs in all and a 3,000 m run all the way down, and the season runs from late November to Golden Week in May. A free shuttle bus (booking required) runs from Nasushiobara Station on the Tohoku Shinkansen, and on the way back you can stop at Nasu Garden Outlet. Prices come in three levels by date; weekdays online are cheapest, and elementary school children ride free on weekdays.",
+ "answer": "Buying on SMART CLUB, linked from the official site, is cheapest: a 1-day ticket is ¥5,000 on weekdays (window ¥6,000), ¥5,800 on holidays (window ¥6,500) and ¥6,800 on designated days (window ¥7,500), saving ¥700 to ¥1,000 a ticket.",
+ "season": {
+  "text": "Nov 28, 2026 to May 5, 2027 (depending on snow); New Year, Dec 26 to Jan 3, counts as designated days"
+ },
+ "tax": "The official lift ticket page doesn't say whether prices include tax; SMART CLUB online tickets say tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Holidays (weekends and public holidays in December and March to May)"
+  },
+  {
+   "period": "Designated days (New Year Dec 26 to Jan 3, weekends and public holidays in January and February)"
+  },
+  {
+   "period": "Opening period (from the Nov 28 opening; end date not on the official site)"
+  }
+ ],
+ "day_note": "Adults are junior high school age to 59. Which price applies on which day is shown by the color calendar on the official price page. Online tickets aren't for a specific date and can be used on any day of the same color; collect them at the unstaffed ticket machines on the day.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Weekdays ¥5,700; holidays ¥6,200; designated days ¥6,700 (window)"
+  },
+  {
+   "name": "10-point ride ticket (can be shared, valid this season)",
+   "price": "¥6,000; 1 point ¥700. Gondola return 3 points, Hunter quad chair 2 points, other chairlifts 1 point"
+  },
+  {
+   "name": "Priority boarding ticket (lift ticket also needed)",
+   "price": "Adults ¥5,000, elementary school ¥3,000; Dec 26 to Jan 3 and weekends and holidays Jan 9 to Mar 7, 50 a day, booked on asoview!"
+  },
+  {
+   "name": "Premium all-inclusive pass (summit lounge, priority boarding, first ride 10 minutes before opening, reserved parking; lift ticket also needed)",
+   "price": "Adults ¥10,000, children ¥5,000 (tax included)"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥87,000; weekdays ¥72,000; seniors ¥77,000; children (to high school) ¥57,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official SMART CLUB online tickets",
+   "detail": "¥5,000 on weekdays, ¥5,800 on holidays, ¥6,800 on designated days, saving ¥700 to ¥1,000 against the window. No cancellations, refunds or date changes; not for a specific date, so any day of the same color works, and you collect the ticket from the unstaffed ticket machines on the day."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "¥5,000 online on weekdays, ¥1,800 less than ¥6,800 on designated days (January and February weekends)."
+  },
+  {
+   "way": "60 and over: buy the online adult ticket on weekdays too",
+   "detail": "The senior window price on weekdays is ¥5,500, so the ¥5,000 online adult weekday ticket is actually ¥500 cheaper (there's no senior ticket online)."
+  },
+  {
+   "way": "Opening period tickets come with a voucher for next time",
+   "detail": "Opening period adult 1-day ticket ¥5,200; each 1-day ticket comes with a voucher for ¥1,000 off a 1-day ticket, valid Dec 19, 2026 to Jan 31, 2027 (for adults or children)."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, the online ticket page nor the FAQ mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket at the window: designated days ¥6,000, holidays ¥5,500, free on weekdays (except Dec 26 to Jan 3; pick up a children's ticket at the ticket office); online: designated days ¥5,300, holidays ¥4,800. Preschool children are free every day and need no ticket. Seniors (60 and over, with ID) 1-day ticket at the window: designated days ¥6,500, holidays ¥6,000, weekdays ¥5,500."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. Season pass holders can buy 1-day tickets for ¥3,000 at the Tokyu group's other ski areas (Tambara, Tangram, Fujimi Panorama, Tateshina Tokyu, Ski Jam Katsuyama)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SMART CLUB (online tickets linked from the official site)",
+   "status": "On sale",
+   "price": "Adult 1-day ¥5,000 to ¥6,800 (tax included)",
+   "cond": "¥700 to ¥1,000 less than the window; no cancellations or refunds."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "The early-bird 1-day ticket at ¥4,200 (including the SURF&SNOW e-ticket version) was only sold until Nov 27, and no regular tickets are on sale now."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The resort's asoview! page has free shuttle bus bookings, priority boarding tickets and the premium all-inclusive pass, but no lift 1-day tickets."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching the Japanese name only found one hotel, no lift ticket plans."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Only Shinkansen + hotel packages, and the resort isn't among the day-trip packages; whether lift tickets are included depends on the package."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from this machine, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Tohoku Shinkansen to Nasushiobara Station, then the free resort shuttle bus from the west exit",
+   "time": "Bus on weekdays leaves 8:30 and arrives 10:00; on weekends and holidays leaves 8:10 arriving 9:30, and 9:50 arriving 11:10; Shinkansen times not on the official site",
+   "price": "Shuttle bus free; Shinkansen fare not on the official site",
+   "reserve": "Bus is reservation only, booked on asoview!, and you can cancel yourself until noon the day before; runs Dec 12 to Mar 28"
+  },
+  {
+   "from": "Return",
+   "how": "Shuttle bus from the resort at 16:30, via Nasu Garden Outlet, back to Nasushiobara Station",
+   "time": "Arrives at Nasushiobara Station 17:45",
+   "price": "Free",
+   "reserve": "Book the return with the outbound; no separate return booking"
+  },
+  {
+   "from": "Utsunomiya Station or Kinugawa Onsen Station",
+   "how": "Free resort shuttle bus (leaving Utsunomiya Station 8:00, Kinugawa Onsen Station 9:10)",
+   "time": "Arrives 10:20; returns 16:40, reaching Kinugawa Onsen 17:45 and Utsunomiya 19:00",
+   "price": "Free",
+   "reserve": "Booking required; daily Dec 26 to Jan 3, weekends and holidays only Jan 9 to Mar 22"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online tickets are non-refundable but not for a specific date, so any day of the same color works; check the color on the official calendar before planning."
+  },
+  {
+   "text": "With elementary school children, go on a weekday: they ride free on weekdays (except Dec 26 to Jan 3), just pick up a children's ticket at the ticket office; preschool children are free all season."
+  },
+  {
+   "text": "You can't just board the free shuttle at Nasushiobara Station on the day; book on asoview! first. From Jan 1 to 3 the Nasu Garden Outlet stop is skipped."
+  },
+  {
+   "text": "The 'Hunter beginners' discount' for ages 19 to 22 is ¥2,000 to ¥4,000 on weekdays, but needs registration on Webket with a Japanese My Number card, so visitors can't use it."
+  },
+  {
+   "text": "January and February weekends are designated days, with online 1-day tickets at ¥6,800; on weekdays in the same period it's only ¥5,000."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't say when the ¥5,200 opening period 1-day ticket ends; the window calendar marks Dec 1 to 4 at the ¥6,000 weekday price, so the two don't match",
+  "The price page says children are age 4 to elementary school, while the same page says preschool children are free every day and the FAQ says tickets are needed from elementary school; how ages 4 to 6 are treated is inconsistent",
+  "The official price page still has a Thursday online ticket combo (1-day ticket + ice cream ¥4,800), but the weekdays given are last year's, and SMART CLUB doesn't currently have this product",
+  "The official site doesn't mention an IC ticket card deposit or give Shinkansen times and fares from Tokyo to Nasushiobara",
+  "Whether JR SKISKI hotel packages include lift tickets, and at what price, wasn't checked",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥5,000 (weekday online) / ¥6,000 (weekday window)",
+  "how": "Buy in advance on the official SMART CLUB; weekdays are cheapest",
+  "plat": "Klook has lift tickets + rentals"
+ },
+ "faq": [
+  [
+   "Where are Hunter Mountain Shiobara lift tickets cheapest?",
+   "SMART CLUB online tickets, linked from the official site, are cheapest: a 1-day ticket is ¥5,000 on weekdays (window ¥6,000), ¥5,800 on holidays (window ¥6,500) and ¥6,800 on designated days (window ¥7,500). Online tickets are non-refundable, but any day of the same color works. The ¥4,200 SURF&SNOW early-bird stopped selling on Nov 27."
+  ],
+  [
+   "How do I get from Tokyo to Hunter Mountain Shiobara by train?",
+   "Take the Tohoku Shinkansen to Nasushiobara Station, then the resort's free shuttle bus: on weekdays it leaves 8:30 and arrives 10:00, with two buses at 8:10 and 9:50 on weekends and holidays. Book the bus on asoview! first; it runs Dec 12, 2026 to Mar 28, 2027."
+  ],
+  [
+   "Do children need lift tickets at Hunter Mountain Shiobara?",
+   "Preschool children are free all season. Elementary school children are free on weekdays (except Dec 26 to Jan 3), with a children's ticket from the ticket office; at weekends and on holidays it's ¥5,500 at the window and ¥6,000 on designated days, ¥700 less each online."
+  ]
+ ],
+ "_h": "29ee5832"
+}

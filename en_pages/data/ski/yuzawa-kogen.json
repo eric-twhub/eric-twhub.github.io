@@ -1,0 +1,176 @@
+{
+ "name": "Yuzawa Kogen Ski Resort",
+ "desc": "Yuzawa Kogen lift tickets for the 2026-27 season: ¥7,500 for a 1-day ticket at the window, ¥5,000 to ¥6,800 online on KKday, the official online seller; the SURF&SNOW paper ticket at ¥4,900 must be posted to a Japanese address; and JR Shinkansen day trips, each with a link to the official source.",
+ "lede": "Yuzawa Kogen's base station is about 8 minutes' walk from Echigo-Yuzawa Station's west exit, and a large 166-passenger ropeway takes about 7 minutes up to the plateau area at about 1,000 m, so non-skiers can also go up to see the snow and play in it. A 1-day ticket is ¥7,500 at the window, and official online tickets are sold through KKday at prices that vary by date, up to ¥2,500 cheaper.",
+ "answer": "KKday online tickets, the official online seller, are cheapest from ¥5,000 (window ¥7,500, up to ¥6,800 depending on the date); with a Japanese delivery address, the SURF&SNOW paper ticket is ¥4,900 (plus ¥660 shipping, on sale until Dec 20).",
+ "season": {
+  "text": "Plateau area Dec 18, 2026 to Apr 4, 2027; base area Dec 25 to Mar 28, 2027. Dec 18 and Mar 29 to Apr 4 are first-snow and spring-snow prices"
+ },
+ "tax": "The official site says all prices include tax; the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "First snow (Dec 18), spring snow (Mar 29 to Apr 4, 2027)"
+  },
+  {
+   "period": "Regular (Dec 19, 2026 to Mar 28, 2027)"
+  }
+ ],
+ "day_note": "Online prices vary by date between ¥5,000 and ¥6,800; the table shows the lowest. Adults are junior high school age and up; 1-day tickets cover the ropeway and chairlifts and entry to the snow play park. Online tickets aren't sold for the first-snow and spring-snow periods, when 1-day tickets are window only.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (Dec 19 to Mar 28)",
+   "price": "Window ¥12,000; online ¥9,000 to ¥11,500"
+  },
+  {
+   "name": "4-hour ticket (Dec 19 to Mar 28)",
+   "price": "Window ¥5,400 (not sold online)"
+  },
+  {
+   "name": "Ropeway return (no skiing)",
+   "price": "Window ¥3,500; online ¥2,600 to ¥3,200"
+  },
+  {
+   "name": "Ropeway + snow play park ([ja:ゆきあそびパーク])",
+   "price": "Window ¥4,900; online ¥3,600 to ¥4,500"
+  },
+  {
+   "name": "YUZAWA SNOW LINK three-resort shared ticket (Yuzawa Kogen + GALA Yuzawa + Ishiuchi Maruyama, Dec 24 to Mar 22)",
+   "price": "Upgrade a 1-day ticket for ¥3,000; standalone price not yet announced on the official site"
+  },
+  {
+   "name": "Season pass",
+   "price": "¥49,000; from Feb 1 ¥39,000; from Mar 1 ¥29,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "KKday online tickets, as named on the official site",
+   "detail": "The official site names KKday as the official online seller: 1-day ticket ¥5,000 to ¥6,800 (by date), window ¥7,500. Buy by the day before for a set date; the date can be changed until the day before, no cancellations; collect at the ticket machines on the day without queuing at the window. Senior tickets aren't sold online."
+  },
+  {
+   "way": "SURF&SNOW paper 1-day ticket",
+   "detail": "Adults ¥4,900 (list price ¥7,500), on sale until Dec 20 while stocks last, valid all season, and the ticket card goes straight through the gates with no exchange. It's a posted paper ticket, ¥660 shipping per order, within Japan only, not overseas; SURF&SNOW account required."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day trip",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + 1-day ticket: ¥13,200 departing Dec 18; early-booking plan 25 days ahead ¥16,600 departing Jan 5 (both variable prices as of Dec 3, 2026). Niigata and Nagano day trips departing Dec 1 to 25 have a 15% off coupon (up to ¥20,000 off, limited). Exchange by scanning the 2D barcode at a ticket machine."
+  },
+  {
+   "way": "Choose a first-snow or spring-snow day",
+   "detail": "On Dec 18 and Mar 29 to Apr 4, 2027 a 1-day ticket is only ¥4,200 (window only)."
+  },
+  {
+   "way": "Children: pick a 'kids' ski day'",
+   "detail": "On Jan 17, Feb 21 and Mar 21, 2027, lift tickets are free for elementary school age and under."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says there's an IC gate system, but neither the price page nor the FAQ mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Regular-period 1-day ticket: elementary school ¥3,500 at the window, ¥3,000 to ¥3,200 online; seniors 65 and over ¥6,000 at the window (show ID with your date of birth; not sold online); preschool children age 4 to 6 'kids 1-day ticket' ([ja:キッズ 1 日券]) ¥1,800 at the window, ¥1,600 online. Age 3 and under free with a ticketed adult (one per adult)."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page and FAQ don't mention the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "KKday (official online seller)",
+   "status": "On sale",
+   "price": "1-day ¥5,000 to ¥6,800 (official price table)",
+   "cond": "Buy by the day before for a set date, no cancellations. The KKday product page blocked automated reading from this machine, so prices are from the official price table."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "1-day ¥4,900 (list price ¥7,500)",
+   "cond": "Posted paper ticket, ¥660 shipping, within Japan only; on sale until Dec 20. Children ¥2,500 also available."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥13,200",
+   "cond": "Variable pricing; some plans include rentals."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "Search results are generated by page scripts and weren't read."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page couldn't be reached, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station",
+   "time": "About 66 min at fastest",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately; see day-trip packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "From the west exit turn right and walk about 600 m to the ropeway base station; the ticket office is on floor LB",
+   "time": "About 8 to 9 min on foot",
+   "price": "Free",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Echigo-Yuzawa Station and nearby ski areas",
+   "how": "Four-company shared shuttle bus (loop through NASPA, Yuzawa Kogen, GALA Yuzawa and Ishiuchi Maruyama)",
+   "time": "Not listed on the official site",
+   "price": "¥100 a ride, or ¥100 paid in advance for unlimited rides that day (same for elementary school and up); contactless credit cards and barcode payments only, no transit IC cards",
+   "reserve": "Not needed; runs Dec 24 to Mar 22, 2027"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official site says you may be asked on site to show ID 'with a Japanese address', without saying how overseas visitors are handled; if in doubt, ask first through the official inquiry form."
+  },
+  {
+   "text": "You can't buy or exchange tickets at the ropeway or chairlift boarding points; go first to the ticket office or ticket machines on floor LB of the base station."
+  },
+  {
+   "text": "SURF&SNOW's ¥4,900 is a paper ticket posted to a Japanese address; for one person, adding ¥660 shipping makes ¥5,560, about the same as KKday's lowest ¥5,000, so it only pays off when several people buy together."
+  },
+  {
+   "text": "Senior tickets for 65 and over aren't sold online; buy at the window for ¥6,000, showing ID with your date of birth."
+  },
+  {
+   "text": "If services stop due to bad weather, tickets bought and exchanged that day are in principle not refunded."
+  }
+ ],
+ "unverified": [
+  "The KKday product page blocked automated reading, so online prices are the range from the official price table, and actual prices for each date weren't seen",
+  "The official site says 'you may be asked on site to show ID with a Japanese address', without saying how overseas visitors are handled",
+  "The official operating period table gives the base area end date as Mar 28, 2026, which should be Mar 28, 2027",
+  "The official FAQ still says the shuttle bus is free, but a Dec 4 announcement changed it to ¥100 a ride from 2026-27; the shuttle timetable linked from the official site is a 2022 file, and this season's timetable wasn't found",
+  "The standalone price and online tickets for the YUZAWA SNOW LINK three-resort shared ticket are still 'in preparation'",
+  "The official JR plan page still says 'in preparation', while JR East's day-trip page already has plans and prices",
+  "The product page doesn't say whether non-residents can register a SURF&SNOW account",
+  "Shinkansen fares aren't on the official site; asoview! and jalan weren't read; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥4,200 (first-snow and spring-snow, window); regular period ¥5,000 to ¥6,800 (online) / ¥7,500 (window)",
+  "how": "Buy by the day before on KKday, the official online seller",
+  "plat": "KKday has lift tickets (official seller)"
+ },
+ "faq": [
+  [
+   "Where are Yuzawa Kogen lift tickets cheapest?",
+   "The official online seller is KKday, with 1-day tickets at ¥5,000 to ¥6,800 depending on the date, against ¥7,500 at the window. The SURF&SNOW paper ticket is ¥4,900, but it's only posted within Japan, with ¥660 shipping, and on sale until Dec 20."
+  ],
+  [
+   "How do I get from Echigo-Yuzawa Station to Yuzawa Kogen?",
+   "From the west exit walk about 600 m, 8 to 9 minutes, to the ropeway base station. From Dec 24, 2026 to Mar 22, 2027 there's also a four-company shared shuttle bus at ¥100 a ride."
+  ],
+  [
+   "Can I go up to Yuzawa Kogen to see the snow without skiing?",
+   "Yes, buy a ropeway return ticket, ¥3,500 at the window or ¥2,600 to ¥3,200 online, up to the plateau area at about 1,000 m; there's also a ticket including the snow play park, ¥4,900 at the window."
+  ]
+ ],
+ "_h": "5971a0be"
+}
