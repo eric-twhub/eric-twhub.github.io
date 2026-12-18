@@ -1,0 +1,189 @@
+{
+ "name": "Kusatsu Onsen Ski Resort",
+ "desc": "Kusatsu Onsen Ski Resort lift tickets for the 2026-27 season: ¥6,000 for a 1-day ticket at the window, the same online in advance on the official site; only ¥3,500 on the opening discount days, Dec 18 to 25, and in spring skiing from Mar 23. With the highway bus from Tokyo and the bus from Karuizawa, each with a link to the official source.",
+ "lede": "Kusatsu Onsen Ski Resort is on Mt. Tengu, about 5 minutes by car from Kusatsu's famous hot spring town, so you can go straight to the baths after skiing; it suits people treating skiing as part of a hot spring trip. Lift tickets aren't IC cards, and there's one price for the regular season, ¥6,000 for an adult 1-day ticket; the best value is the discount days at either end of the season, when a 1-day ticket drops to ¥3,500.",
+ "answer": "Going on the opening discount days, Dec 18 to 25, 2026, or in spring skiing, Mar 23 to Apr 4, 2027, is cheapest: a 1-day ticket is ¥3,500, ¥2,500 less than the usual ¥6,000; on regular days, online advance and the window are the same at ¥6,000.",
+ "season": {
+  "text": "The official price page's opening discount days start Dec 18, 2026, and spring skiing runs to Apr 4, 2027; the official site doesn't give the 2026-27 operating period separately (the FAQ page still has last season's dates)"
+ },
+ "tax": "Neither the official price page nor the online ticket page says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Opening discount days (Dec 18 to 25, 2026)"
+  },
+  {
+   "period": "Regular (Dec 26, 2026 to Mar 22, 2027)"
+  },
+  {
+   "period": "Spring skiing (Mar 23 to Apr 4, 2027)"
+  }
+ ],
+ "day_note": "1-day tickets run from the start of operations to 4:30 pm, not including night skiing. Online tickets (Webket) can only be used Dec 26 to Mar 22, at the same price as the window; the ¥3,500 opening discount and spring skiing price is only listed on the official price page and isn't sold online. The official price table puts junior and senior high school students and 60 and over at the same discounted price.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (including night skiing on day 1)",
+   "price": "Adults ¥11,200"
+  },
+  {
+   "name": "4-hour ticket (from purchase)",
+   "price": "Adults ¥5,300"
+  },
+  {
+   "name": "Night ticket, 4:30 pm to 8 pm",
+   "price": "Adults ¥2,000; night skiing only on Saturdays Dec 29, 2026 to Mar 21, 2027, plus Dec 29 to Jan 3, Jan 10 and Mar 21"
+  },
+  {
+   "name": "11-ride ticket",
+   "price": "¥6,000 (shared by adults and children; an adult one-way ride on the Pulse Gondola Tengu takes 2)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥600"
+  },
+  {
+   "name": "Gear-free ski or snowboard set (1-day ticket + skis or board + ski wear + gloves, etc.)",
+   "price": "Online only: adults ¥14,300, children ¥7,600"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on the opening discount days or in spring skiing",
+   "detail": "Dec 18 to 25, 2026 and Mar 23 to Apr 4, 2027: adult 1-day ticket ¥3,500 (normally ¥6,000), children ¥1,500, seniors and junior and senior high school ¥3,000. Buy at the window."
+  },
+  {
+   "way": "Official online advance (Webket)",
+   "detail": "Adult 1-day ticket ¥6,000, the same as the window; the advantage is exchanging at a machine on site without queueing. Only valid Dec 26, 2026 to Mar 22, 2027; register a Webket account first, card or QR code payment only, non-refundable."
+  },
+  {
+   "way": "Two days in a row: the 2-day ticket",
+   "detail": "¥11,200, ¥5,600 a day on average, ¥800 less than two 1-day tickets, and you can ski the first night too."
+  },
+  {
+   "way": "No gear? Buy the set with rentals",
+   "detail": "Online only, ¥14,300 including a 1-day ticket, skis or snowboard, ski wear and gloves and other small items; book at least 2 days before your visit."
+  },
+  {
+   "way": "Season pass",
+   "detail": "The 2026-27 adult season pass is ¥60,000 from Dec 1 (¥54,000 if bought by the end of November, now closed)."
+  }
+ ],
+ "deposit": {
+  "text": "The official FAQ says lift tickets aren't IC cards and are checked visually by staff; the official site doesn't mention a deposit."
+ },
+ "kids_senior": {
+  "text": "Children (age 4 to elementary school) 1-day ticket ¥2,000, ¥1,500 on discount days; seniors (60 and over) and junior and senior high school students ¥5,200, ¥3,000 on discount days; 3 and under free. The official FAQ says adults are 18 and over."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the price page, online ticket page or FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket",
+   "status": "On sale",
+   "price": "Adult 1-day ¥6,000",
+   "cond": "Same as the window; only valid Dec 26 to Mar 22, non-refundable."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:草津]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's a shop page for Kusatsu Onsen Ski Resort, but no plans on sale."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "JR + hotel + lift ticket from ¥44,400",
+   "cond": "Kusatsu Now Resort Hotel, Ueno to Naganohara-Kusatsuguchi, departing Jan 26, price per adult with 2 to a room (as of Dec 3); no day-trip package found."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Shinjuku or Tokyo Station)",
+   "how": "JR Bus Kanto 'Joshu Yumeguri-go' direct to Kusatsu Onsen bus terminal, for example leaving Busta Shinjuku at 8:05",
+   "time": "About 4 hours (leaves 8:05, arrives 12:08)",
+   "price": "¥3,700 to ¥4,300 one way depending on the service (about 5% less booked online through Kosoku Bus Net; limited discount seats ¥2,800 to ¥3,900; ¥4,500 if you pay on boarding)",
+   "reserve": "Reserved seats, book in advance"
+  },
+  {
+   "from": "Naganohara-Kusatsuguchi Station (JR Agatsuma line)",
+   "how": "JR bus to Kusatsu Onsen",
+   "time": "Not listed on the official site",
+   "price": "¥900 to Kusatsu Onsen bus terminal (revised Dec 1, 2026, paid when getting off)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Karuizawa Station",
+   "how": "Kusakaru Kotsu bus from stop 2 at the north exit to Kusatsu Onsen",
+   "time": "The official PDF's layout couldn't be read clearly for each service's arrival time",
+   "price": "¥2,240 to Kusatsu Onsen",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Kusatsu Onsen bus terminal",
+   "how": "To the Mt. Tengu ski area: the official FAQ says the free shuttle bus only runs in busy periods such as Golden Week and the summer holidays; the official site also lists a town loop bus",
+   "time": "About 5 min by car",
+   "price": "The town loop bus fare isn't on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "From Dec 18 to 25 and Mar 23 to Apr 4 a 1-day ticket is only ¥3,500, ¥2,500 less than usual; online tickets can only be used from Dec 26, so in those periods just buy at the window."
+  },
+  {
+   "text": "Online advance and the window are the same ¥6,000, and online tickets are non-refundable, so when the weather is unsettled it's safer to buy at the window."
+  },
+  {
+   "text": "1-day tickets run until 4:30 pm; night skiing needs a separate ¥2,000 night ticket, and only runs on Saturdays and designated days such as New Year."
+  },
+  {
+   "text": "The Pulse Gondola Tengu is closed for maintenance Nov 24 to Dec 17, 2026, and reopens after the Dec 18 opening."
+  },
+  {
+   "text": "Before 2018 this was called 'Kusatsu Kokusai Ski Resort'; it's the same ski area."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give the 2026-27 operating period, so opening on Dec 18 and closing on Apr 4 are inferred from the discount days on the price page; the FAQ's operating period is still 2025-26",
+  "Neither the official price page nor Webket says whether prices include tax",
+  "The official home page says 'early-bird online lift tickets' went on sale on Oct 1, but the Webket product page's 1-day ticket is ¥6,000, the same as the window, and no early-bird price was seen",
+  "Whether 4-hour tickets are sold online, and at what price, couldn't be read (the product page wouldn't open)",
+  "Winter transport from Kusatsu Onsen bus terminal to the ski area: the official FAQ says the free shuttle only runs in busy periods, and Kusatsu town's loop bus timetable PDF couldn't be read",
+  "Bus journey times from Naganohara-Kusatsuguchi Station and from Karuizawa to Kusatsu Onsen weren't collected",
+  "Whether jalan sells Kusatsu Onsen lift tickets wasn't checked; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥3,500 (opening discount and spring skiing) / ¥6,000 (regular, same online)",
+  "how": "Go Dec 18 to 25 or after Mar 23, and buy at the window",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Kusatsu Onsen Ski Resort lift tickets cheapest?",
+   "For 2026-27 an adult 1-day ticket is ¥6,000 at the window and also ¥6,000 online in advance on the official site. Cheapest are the opening discount days, Dec 18 to 25, 2026, and spring skiing, Mar 23 to Apr 4, 2027, when a 1-day ticket is ¥3,500, bought at the window."
+  ],
+  [
+   "How do I get from Tokyo to Kusatsu Onsen Ski Resort?",
+   "Take the JR bus 'Joshu Yumeguri-go' from Shinjuku or Tokyo Station direct to Kusatsu Onsen bus terminal, about 4 hours, ¥3,700 to ¥4,300 one way depending on the service, booked in advance. Or take JR to Naganohara-Kusatsuguchi Station and a JR bus (¥900). From the bus terminal it's about 5 minutes by car to the ski area."
+  ],
+  [
+   "Is there night skiing at Kusatsu Onsen?",
+   "Yes, 4:30 pm to 8 pm, with an adult night ticket at ¥2,000. In 2026-27 night skiing is only on Saturdays from Dec 29 to Mar 21, plus Dec 29 to Jan 3, Jan 10 and Mar 21; 1-day tickets don't include night skiing, while a 2-day ticket covers the first night."
+  ]
+ ],
+ "_h": "fac27eea"
+}

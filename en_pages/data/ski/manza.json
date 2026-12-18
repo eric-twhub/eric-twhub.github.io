@@ -1,0 +1,186 @@
+{
+ "name": "Manza Onsen Ski Resort",
+ "desc": "Manza Onsen Ski Resort lift tickets for the 2026-27 season: ¥6,300 for a 1-day ticket at the window; the official Webket early-bird is ¥5,000 if bought by Dec 18 and the presale ¥5,500 after that, ¥300 less than SURF&SNOW; free for elementary school age and under, with the bus from Karuizawa and links to the official source.",
+ "lede": "Manza Onsen Ski Resort is high in the Gunma mountains at 1,800 m, right next to Manza Onsen, famous for milky water with a high sulfur content, and the Prince hotel connects directly to the slopes. The 2026-27 season is the first in three years with the whole area open; there's one price all season, ¥6,300 for a 1-day ticket at the window, and lift tickets are free for elementary school age and under, which suits families with children.",
+ "answer": "Buying in advance on the official Webket is cheapest: the early-bird 1-day ticket at ¥5,000 if bought by Dec 18, ¥1,300 less than ¥6,300 at the window; from Dec 19 the presale is ¥5,500. Online tickets can't be used on blackout days such as New Year, when free SEIBU PRINCE CLUB members pay ¥5,800 at the window.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 22, 2027 (planned, depending on snow); the first full opening in three years"
+ },
+ "tax": "The official price page says prices include tax ([ja:料金は税込です]); the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "Bought online by Dec 18 (valid Dec 19 to Mar 22, not on blackout days)"
+  },
+  {
+   "period": "Bought online from Dec 19 (presale, on sale until Mar 21)"
+  },
+  {
+   "period": "Blackout days (Dec 30 to Jan 3, Jan 9 to 11)"
+  }
+ ],
+ "day_note": "The window 1-day ticket is ¥6,300 all season, and junior high school age and up pay adult prices. The online early-bird and presale are both bought on Webket, linked from the official site, and exchanged at Manza's lift ticket office; not valid on blackout days. SEIBU PRINCE CLUB (Seibu Prince Global Rewards) members pay ¥5,800 at the window, and membership is free.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥5,800; members ¥5,300"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,000 (valid this season)"
+  },
+  {
+   "name": "Season pass",
+   "price": "From Dec 1, ¥63,000 regular, ¥60,000 for members (with free day-use hot springs at Manza Prince Hotel and Manza Kogen Hotel)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official Webket early-bird before Dec 18",
+   "detail": "1-day ticket ¥5,000, ¥1,300 less than ¥6,300 at the window; on sale until 23:59 on Dec 18, 2026, valid Dec 19 to Mar 22 (not on blackout days). Register a Webket account first, card only, no cancellations or refunds."
+  },
+  {
+   "way": "Webket presale from Dec 19",
+   "detail": "1-day ticket ¥5,500, saving ¥800; on sale until Mar 21, bought by the evening before use at the latest."
+  },
+  {
+   "way": "Join SEIBU PRINCE CLUB and buy at the window",
+   "detail": "Free to join; 1-day ticket ¥5,800, 4-hour ticket ¥5,300; also valid on the blackout days when online tickets can't be used."
+  },
+  {
+   "way": "Bring children of elementary school age or under",
+   "detail": "Lift tickets are free for elementary school age and under; pick up a dedicated ticket at the ticket office. Preschool children must ride with an adult."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the FAQ mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Free for elementary school age and under (pick up a dedicated ticket at the ticket office); preschool children can't ride alone and must be with an adult; junior high school age and up pay adult prices. The official price table has no senior ticket."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the price page, early-bird page or home page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket",
+   "status": "On sale",
+   "price": "Early-bird ¥5,000 (until Dec 18); presale ¥5,500 (Dec 19 to Mar 21)",
+   "cond": "See the ways to buy above; not valid on blackout days, non-refundable."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird ¥5,300 (until Dec 18); presale ¥5,800 (until Mar 21)",
+   "cond": "Each ¥300 more than Webket; also not valid on blackout days or for night skiing, and verified and exchanged at the window. The super early-bird at ¥4,800 stopped selling on Nov 30."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "From ¥5,300",
+   "cond": "'December only' early-bird 1-day ticket, ¥300 more than the Webket early-bird."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "JR + hotel + lift ticket from ¥37,000",
+   "cond": "Manza Prince Hotel, Tokyo to Karuizawa, departing Feb 10, price per adult with 2 to a room (as of Dec 3); no day-trip package found."
+  },
+  {
+   "channel": "Official coupons",
+   "status": "Not found",
+   "cond": "The official coupon page currently lists no coupons."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached, so it wasn't read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Karuizawa Station, then the Seibu Kanko bus from stop 1 at the north exit to Manza bus terminal",
+   "time": "The bus leaves daily at 11:50, arriving 13:37; on weekends and holidays also at 14:00, arriving 15:47 (winter timetable from Dec 1, 2026)",
+   "price": "The bus fare isn't in the official PDF",
+   "reserve": "Local bus; PASMO and Suica accepted"
+  },
+  {
+   "from": "Manza-Kazawaguchi Station (JR Agatsuma line)",
+   "how": "Seibu Kanko bus to Manza bus terminal",
+   "time": "Leaves 7:42 in the morning, arrives 8:25",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Kusatsu Onsen",
+   "how": "Seibu Kanko bus between Manza bus terminal and Kusatsu Onsen",
+   "time": "Not running in winter"
+  },
+  {
+   "from": "Driving",
+   "how": "Onioshi Highway and Manza Highway (toll roads)",
+   "time": "Not listed on the official site",
+   "price": "Car park for 400 cars, free",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥5,000 Webket early-bird is only sold until Dec 18, after which the presale is ¥5,500; neither can be refunded, and neither is valid Dec 30 to Jan 3 or Jan 9 to 11."
+  },
+  {
+   "text": "The ¥5,300 early-bird on SURF&SNOW and asoview! costs ¥300 more than ¥5,000 on the official Webket, so don't assume resellers are cheaper."
+  },
+  {
+   "text": "New Year and the January three-day weekend are blackout days for online tickets, so join the free SEIBU PRINCE CLUB on the official site first and pay ¥5,800 for a 1-day ticket at the window."
+  },
+  {
+   "text": "In winter the bus from Kusatsu Onsen doesn't run, and there are only 1 or 2 buses a day from Karuizawa, so plan your times in advance."
+  },
+  {
+   "text": "If you're driving a diesel car: the official site warns that diesel can freeze in winter, so fill up with winter-grade diesel in Tsumagoi before heading up."
+  }
+ ],
+ "unverified": [
+  "The official Webket online purchase deadline is given two ways: the price page says both '11:59 pm the day before' and '11:00 pm the day before', and the Webket product page says on sale until 23:59",
+  "The official site gives the Jan 11 blackout day as a Monday, the Webket product page writes it as 'Sunday or holiday'; same date, inconsistent weekday",
+  "The official site doesn't give the Seibu Kanko bus fare from Karuizawa to Manza or the distance from Manza bus terminal to the slopes",
+  "The official site doesn't mention an IC ticket card deposit",
+  "Whether jalan sells Manza lift tickets wasn't checked; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,000 (online early-bird, bought by Dec 18) / ¥6,300 (window)",
+  "how": "Buy the early-bird on the official Webket before Dec 18",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Manza Onsen lift tickets cheapest?",
+   "Webket, linked from the official site: the early-bird 1-day ticket at ¥5,000 if bought by Dec 18, 2026, then the presale at ¥5,500 from Dec 19, against ¥6,300 at the window. The ¥5,300 early-bird on SURF&SNOW and asoview! actually costs ¥300 more. Online tickets can't be used Dec 30 to Jan 3 or Jan 9 to 11."
+  ],
+  [
+   "How do I get from Tokyo to Manza Onsen?",
+   "Take the Hokuriku Shinkansen to Karuizawa Station, then the Seibu Kanko bus to Manza bus terminal. The winter timetable from Dec 1, 2026 has a bus daily at 11:50, arriving 13:37, plus one at 14:00 arriving 15:47 on weekends and holidays. In winter the bus from Kusatsu Onsen doesn't run."
+  ],
+  [
+   "When does Manza Onsen open for 2026-27?",
+   "The official site says Dec 19, 2026 to Mar 22, 2027 (depending on snow), the first full opening in three years. Lift tickets are free for elementary school age and under."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥5,500 (online presale) / ¥6,300 (window)",
+    "how": "Buy the presale on the official Webket by the day before; on blackout days use the ¥5,800 member price"
+   },
+   "answer": "Buying in advance on the official Webket is cheapest: the presale 1-day ticket at ¥5,500, ¥800 less than ¥6,300 at the window and ¥300 less than SURF&SNOW. Online tickets can't be used on blackout days such as New Year, when free SEIBU PRINCE CLUB members pay ¥5,800 at the window."
+  }
+ ],
+ "_h": "9dba8ecc"
+}

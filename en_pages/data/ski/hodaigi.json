@@ -1,0 +1,209 @@
+{
+ "name": "Gunma Minakami Hodaigi Ski Resort",
+ "desc": "Hodaigi (Minakami, Gunma) lift tickets for the 2026-27 season: the asoview! online tickets linked from the official site are ¥300 less than the window (¥6,800 on weekdays), the opening week Dec 12 to 18 is ¥4,500 for a 1-day ticket, and a bus + lift ticket package from Takasaki is ¥8,800, each with a link to the official source.",
+ "lede": "Hodaigi is a large ski area in the Minakami Onsen area; the resort's official bus leaflet says it has 16 runs, and every day in the season a free shuttle runs from Jomo-Kogen Station on the Joetsu Shinkansen and JR Minakami Station. Prices come in two levels, weekdays and weekends and holidays, ¥300 apart; what stands out is the ¥4,500 1-day ticket in opening week, Dec 12 to 18.",
+ "answer": "Opening week (Dec 12 to 18) is cheapest, ¥4,500 for a 1-day ticket; from Dec 19, buy by the day before on asoview!, linked from the official site: ¥6,800 on weekdays and ¥7,100 on weekends and holidays, both ¥300 less than the window.",
+ "season": {
+  "text": "Opening Dec 12, 2026 (planned), running to Mar 28, 2027 (planned)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! product page and the Takasaki bus tour leaflet say tax included.",
+ "day_adult": [
+  {
+   "period": "Opening week (Dec 12 to 18, 2026)"
+  },
+  {
+   "period": "Weekdays (Dec 19, 2026 to Mar 28, 2027)"
+  },
+  {
+   "period": "Weekends, holidays and New Year (Dec 29 to Jan 3)"
+  }
+ ],
+ "day_note": "1-day tickets are valid 8:30 am to 4:30 pm. The online price is the asoview! page that the official advance purchase discount links to; buy by the day before use, and the QR code only appears at midnight after purchase, so on the day you can only buy at the window at full price. The ¥4,500 opening week price is a special price in an official announcement, with free parking in the same period; asoview! 1-day tickets are only valid from Dec 19.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (5 consecutive hours from the first gate, on the day only)",
+   "price": "¥6,900 (same at the window and on asoview!)"
+  },
+  {
+   "name": "10-hour ticket (deducted by the hour, valid all season)",
+   "price": "¥12,200"
+  },
+  {
+   "name": "20-hour ticket",
+   "price": "¥22,500"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,100"
+  },
+  {
+   "name": "Kids Land admission (age 4 and up, magic carpet and sledging; not covered by a 1-day ticket)",
+   "price": "¥1,500"
+  },
+  {
+   "name": "POWDER5 Gunma five-resort shared 10-hour ticket",
+   "price": "¥16,500 (plus a ¥500 IC card deposit)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in opening week",
+   "detail": "Dec 12 to 18, 2026: adult 1-day ticket ¥4,500, children ¥3,000, free parking; the regular weekend window price is ¥7,400."
+  },
+  {
+   "way": "asoview! online tickets linked from the official site",
+   "detail": "1-day tickets for Dec 19 to Mar 28: ¥6,800 on weekdays (window ¥7,100), ¥7,100 on weekends, holidays and Dec 29 to Jan 3 (window ¥7,400), saving ¥300 each. Buy by the day before at the latest; no cancellations or refunds."
+  },
+  {
+   "way": "Day bus tour from Takasaki Station",
+   "detail": "Kanetsu Kotsu's day-return ski bus tour: leaves Takasaki Station east exit 7:20, arrives at the resort 9:15, returns 16:00, including return bus + 1-day ticket, adults ¥8,800 (tax included), only ¥1,400 more than a weekend window 1-day ticket. 24 weekend and holiday dates from January 2027 (except Feb 11 and Feb 23); book and pay in advance, no same-day bookings, runs with 20 passengers."
+  },
+  {
+   "way": "WINTER PLUS 'Kanto 10-resort shared' paper voucher",
+   "detail": "¥5,000, with ¥800 extra paid on site at Hodaigi, so ¥5,800 in all, valid every operating day. The catch is that the paper voucher must be posted to a Japanese address (Japan Post parcel ¥250); without logging in as a member there's a 10% fee."
+  },
+  {
+   "way": "Kids days",
+   "detail": "On the third Saturday of each month from December to March (Dec 19, Jan 16, Feb 20, Mar 20), elementary school 1-day tickets are ¥2,000."
+  }
+ ],
+ "deposit": {
+  "text": "Same-day window and advance 1-day tickets are IC tickets with no deposit; drop them in the collection boxes on site when done. The ¥500 IC card deposit only applies to season passes, refunded when the card is returned."
+ },
+ "kids_senior": {
+  "text": "1-day ticket (weekends and holidays / weekdays): junior and senior high school ¥5,700 / ¥5,400, elementary school ¥4,700 / ¥4,400, seniors 55 and over ¥6,800 / ¥6,500; seniors and junior and senior high school students need ID. Preschool children are free; pick up an IC ticket at the ticket office. asoview! online prices: junior and senior high school ¥5,400 / ¥5,100, elementary school ¥4,500 / ¥4,200, seniors ¥6,500 / ¥6,200."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither the Japanese price page nor the English site). The shared ticket that works is the Gunma five-resort POWDER5 hourly ticket."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (linked from the official site)",
+   "status": "On sale",
+   "price": "1-day ¥6,800 on weekdays, ¥7,100 on weekends and holidays; 5-, 10- and 20-hour tickets at window prices",
+   "cond": "Linked from the official price page and home page; buy by the day before, valid from Dec 19, no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥5,800 (list price ¥7,400)",
+   "cond": "On sale until Dec 4, 2026, while stocks last; the paper version is posted within Japan only (not overseas), and the SURF&SNOW e-ticket version is verified and exchanged at the window. 18 and over, not valid for night skiing."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "On sale",
+   "price": "Kanto 10-resort shared voucher ¥5,000 + ¥800 on site; Hodaigi early-bird IC ticket ¥5,800 (closed Dec 4)",
+   "cond": "Paper vouchers posted within Japan; 10% fee for non-members."
+  },
+  {
+   "channel": "Nippon Ski Resort Development official web shop",
+   "status": "Not found",
+   "cond": "The early-bird (September to November, ¥5,300 to ¥5,500) has sold out and ended, and on Dec 4 the page showed no products on sale."
+  },
+  {
+   "channel": "Kanetsu Kotsu (Takasaki bus tour)",
+   "status": "On sale",
+   "price": "Return bus + 1-day ticket ¥8,800",
+   "cond": "See the ways to buy above."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket plans for the keyword in Japanese kana."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from this machine, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Jomo-Kogen Station (Joetsu Shinkansen)",
+   "how": "Free resort shuttle bus via Kamimoku Station, Michi-no-Eki Mizukikokan and Minakami Station; the morning bus leaves 8:15 and arrives 9:40, with an extra midday bus at 10:55 on some days",
+   "time": "About 1 hr 25 min",
+   "price": "Free",
+   "reserve": "Passengers with bookings board first; on days marked blue on the official calendar there are only morning and evening buses, and they must be booked. Runs daily Dec 12 to Mar 28"
+  },
+  {
+   "from": "JR Minakami Station (Joetsu line)",
+   "how": "The same free shuttle passes Minakami Station at 8:55; returns from the resort at 16:40",
+   "time": "About 45 min",
+   "price": "Free",
+   "reserve": "As above"
+  },
+  {
+   "from": "Takasaki Station (on the Hokuriku and Joetsu Shinkansen from Tokyo)",
+   "how": "Kanetsu Kotsu day bus tour, leaving Takasaki Station east exit at 7:20",
+   "time": "About 1 hr 55 min",
+   "price": "Bus + 1-day ticket ¥8,800",
+   "reserve": "Book and pay in advance; weekends and holidays only"
+  },
+  {
+   "from": "Jomo-Kogen or Minakami Station (without the shuttle)",
+   "how": "Local bus or taxi",
+   "time": "About 45 min from Jomo-Kogen, about 30 min from Minakami",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "Kan-etsu Expressway Minakami IC toward Takaragawa Onsen and Yunokoya",
+   "time": "19 km, about 30 min",
+   "price": "Parking ¥1,000 on weekends and holidays, free on weekdays",
+   "reserve": "The official site recommends four-wheel snow tires and carrying chains"
+  }
+ ],
+ "tips": [
+  {
+   "text": "asoview! online tickets must be bought by the day before, and the QR code only appears at midnight after purchase; if you decide to go on the day, you can only buy at the window at full price."
+  },
+  {
+   "text": "The free shuttle leaves Jomo-Kogen Station at 8:15, which fits a morning Shinkansen from Tokyo; passengers with bookings board first, and on some days in the season there's no bus without a booking, so book on the official site before you go."
+  },
+  {
+   "text": "1-day tickets don't cover Kids Land (magic carpet and sledging area), so for children playing in the snow buy a separate ¥1,500 admission."
+  },
+  {
+   "text": "Driving at weekends, parking is ¥1,000; the official site says cars arriving before 6 am park in car park 5 first."
+  }
+ ],
+ "unverified": [
+  "The official price page says IC 1-day tickets are valid during the 2025-26 season, probably last season's text left unchanged; prices on the same page match the November 2026 announcement (adults ¥7,400)",
+  "The New Year dates for paid parking differ between two pages: the price page says Dec 29 to 31, the access page Dec 27 to Jan 4",
+  "The official digital brochure PDF is images and couldn't be read as text; the Mar 28 season end is taken from the validity periods on Nippon Ski Resort Development's web shop and asoview!",
+  "The Takasaki bus tour booking site (Kanetsu Kotsu) redirects to the home page and couldn't be read; dates and prices are from the leaflet PDF on the official site",
+  "The official site doesn't say whether the ¥4,500 opening week price is window-only or also online",
+  "The official Japanese pages don't give Shinkansen times or fares from Tokyo to Jomo-Kogen"
+ ],
+ "ov": {
+  "price": "¥4,500 (opening week Dec 12 to 18); then ¥6,800 (weekday online) / ¥7,100 (weekday window)",
+  "how": "Buy by the day before on asoview!, linked from the official site",
+  "plat": "KKday has two-day trips with accommodation"
+ },
+ "faq": [
+  [
+   "Where are Hodaigi lift tickets cheapest?",
+   "From Dec 19, buy by the day before on asoview!, linked from the official site: a 1-day ticket is ¥6,800 on weekdays and ¥7,100 on weekends and holidays, ¥300 less than the window. In opening week, Dec 12 to 18, a 1-day ticket is only ¥4,500, with free parking too."
+  ],
+  [
+   "How do I get from Tokyo to Hodaigi?",
+   "Take the Joetsu Shinkansen to Jomo-Kogen Station, then the free resort shuttle bus, leaving 8:15 and arriving at the resort 9:40; the shuttle runs daily Dec 12, 2026 to Mar 28, 2027, and passengers with bookings board first."
+  ],
+  [
+   "Is there a day package with a bus at Hodaigi?",
+   "Kanetsu Kotsu runs a day bus tour from Takasaki Station including the return bus and a 1-day ticket, ¥8,800 for adults, departing only on weekends and holidays from January to March 2027 (24 days), booked and paid in advance."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥6,800 (weekday online) / ¥7,100 (weekday window); weekends online ¥7,100"
+   },
+   "answer": "The opening week special has ended; now buying by the day before on asoview!, linked from the official site, is cheapest: ¥6,800 on weekdays and ¥7,100 on weekends and holidays, both ¥300 less than the window. From Takasaki you can join Kanetsu Kotsu's bus tour (weekends January to March, ¥8,800 including return bus and 1-day ticket).",
+   "desc": "Hodaigi (Minakami, Gunma) lift tickets for the 2026-27 season: the asoview! online tickets linked from the official site are ¥300 less than the window (¥6,800 on weekdays, ¥7,100 at weekends), and a bus + lift ticket package from Takasaki is ¥8,800, each with a link to the official source."
+  }
+ ],
+ "_h": "6c082c31"
+}
