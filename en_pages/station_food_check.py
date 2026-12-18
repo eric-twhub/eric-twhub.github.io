@@ -9,6 +9,7 @@ import hashlib, json, os, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 FD = json.load(open('station-food.json', encoding='utf-8'))
 E = json.load(open('en_pages/data/station-food-en.json', encoding='utf-8'))
+PREF = {'nagoya': 'aichi', 'sapporo': 'hokkaido'}  # 同 gen.py 的 _FD_PREF：Tabelog 網址的都道府縣代碼
 DAYS = {'星期一', '星期二', '星期三', '星期四', '星期五', '星期六', '星期日', '節假日', '節假日後'}
 
 
@@ -28,7 +29,7 @@ for s, F in FD['stations'].items():
     for r in F['main'] + F['sweets']:
         e = E['shops'].get(r['id'])
         if not e or e[0] != r['ja']:
-            print(f'[店] {s} {r["id"]} {r["ja"]}：https://tabelog.com/en/{city}/{r["area"][:5]}/{r["area"]}/{r["id"]}/'); n += 1
+            print(f'[店] {s} {r["id"]} {r["ja"]}：https://tabelog.com/en/{PREF.get(city, city)}/{r["area"][:5]}/{r["area"]}/{r["id"]}/'); n += 1
         for g in r['genre']:
             if g not in E['genres']:
                 print(f'[類型] {g}（{s} {r["id"]}）'); n += 1

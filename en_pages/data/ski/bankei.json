@@ -1,0 +1,193 @@
+{
+ "name": "Sapporo Bankei",
+ "desc": "Sapporo Bankei lift tickets for the 2026-27 season: ¥7,500 for a 1-day ticket at the window, with no online price on the official site; the Sapporo Ski Shuttle bus + 1-day ticket from Sapporo hotels for ¥8,000, ¥1,500 less than buying separately; and how to get there by subway and bus, each with a source.",
+ "lede": "Bankei is the closest ski resort to central Sapporo: about 15 minutes by local bus from Maruyama-Koen subway station, or about 20 minutes by taxi from Sapporo Station. A 1-day ticket is valid until night skiing ends (9 pm), so staying on after a day's skiing for the night view is good value. There's one price all season and no online price, so savings come from the bus package and combination tickets.",
+ "answer": "From a central Sapporo hotel, the Sapporo Ski Shuttle 'with lift ticket' plan is the best deal: outbound bus + 1-day ticket for ¥8,000, ¥1,500 less than the ¥2,000 bus plus a ¥7,500 window ticket (Dec 26 to Feb 28). If you take the subway and bus yourself, you can only buy at the window for ¥7,500.",
+ "season": {
+  "text": "The official site says opening in early to mid-December (depending on snow), with closing planned for late March; exact 2026-27 opening and closing dates aren't on the official site yet"
+ },
+ "tax": "The official price page doesn't say whether prices include tax (the online season pass product page says tax included).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "Regular adult price. There's also a Hokkaido resident discount ([ja:道民割]) at ¥6,300, for Hokkaido residents only with ID, so visitors can't use it. The official FAQ says 1-day tickets are valid until night skiing ends; night skiing is 4 pm to 9 pm. The official site doesn't sell 1-day tickets online.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "¥6,600"
+  },
+  {
+   "name": "Night ticket (from 4 pm, same price for adults and children)",
+   "price": "¥2,500"
+  },
+  {
+   "name": "Weekdays only: adult 4-hour ticket + meal",
+   "price": "¥6,300"
+  },
+  {
+   "name": "12-ride ticket / single ride",
+   "price": "¥5,700 / ¥500"
+  },
+  {
+   "name": "20-hour and 30-hour tickets (usable over several visits)",
+   "price": "¥32,000 and ¥45,000"
+  },
+  {
+   "name": "Parent and child ticket B (one adult and one junior high age or under 1-day ticket)",
+   "price": "¥12,000"
+  },
+  {
+   "name": "Group of 2 (two 4-hour tickets) / 3 (three)",
+   "price": "¥12,100 / ¥17,500"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥83,600; junior high age and under ¥25,300 (the ¥66,880 adult early-bird closed on Nov 30)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Sapporo Ski Shuttle 'with lift ticket' plan",
+   "detail": "A one-way direct bus from central Sapporo hotels plus a 1-day ticket for ¥8,000 (run by JTB); separately, it's ¥2,000 for the bus plus ¥7,500 at the window, ¥9,500. Outbound departures at 9:00 and 11:50 from Sapporo Hotel by Granbell; book the return separately (¥2,000). You get a voucher on the bus and exchange it for a lift ticket at the resort. Runs Dec 26 to Feb 28; the 9:00 bus takes bookings until 5:30 am on the day, and cancelling from 10 days before costs 20% to 100%."
+  },
+  {
+   "way": "Weekdays, half a day: 4-hour ticket + meal",
+   "detail": "The weekday-only 'adult 4-hour ticket + meal' is ¥6,300, ¥300 less than a 4-hour ticket alone at ¥6,600."
+  },
+  {
+   "way": "Day and night skiing on one 1-day ticket",
+   "detail": "A ¥7,500 1-day ticket is valid until night skiing ends (9 pm); if you only want to ski at night, the night ticket is ¥2,500 (from 4 pm)."
+  },
+  {
+   "way": "Parent and child, or 2 or 3 people: combination tickets",
+   "detail": "Parent and child ticket B (an adult and a junior high age or under 1-day ticket) is ¥12,000, ¥1,500 less than ¥7,500 + ¥6,000 separately; two 4-hour tickets are ¥12,100 (saving ¥1,100) and three are ¥17,500 (saving ¥2,300)."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page and FAQ don't mention a ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Junior high age and under: 1-day ¥6,000, 4-hour ¥4,800; tickets needed from age 4 (not under 4). There's no 1-day ticket for 65 and over, only a 4-hour ticket at ¥4,600 and single rides at ¥500; the official site says ID may be required. 70 and over get free entry to the [ja:わくわくスノーランド] snow play area."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective; only this resort's season pass holders can use [ja:シーズンネット] for discounted tickets at member resorts."
+ },
+ "jp_channels": [
+  {
+   "channel": "Sapporo Ski Shuttle (JTB, bus + lift ticket)",
+   "status": "On sale",
+   "price": "One-way bus + 1-day ticket ¥8,000",
+   "cond": "See the ways to buy above; Dec 26 to Feb 28, book online, credit card only."
+  },
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "Only season passes can be applied for online; the 1-day ticket price page only lists the on-site ticket office."
+  },
+  {
+   "channel": "WAmazing Snow (linked from the official home page)",
+   "status": "Not found",
+   "cond": "On Dec 4 the Bankei product page said 'no products'."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:ばんけい] in the shop."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No Bankei lift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Central Sapporo",
+   "how": "Tozai subway line to Maruyama-Koen Station, then the Bankei Bus Maruyama line ([ja:円山線]) from stop 4 at the bus terminal, getting off at [ja:さっぽろばんけいスキー場]",
+   "time": "About 15 min",
+   "price": "Adults ¥240, children ¥120 (flat fare)",
+   "reserve": "Not needed; winter timetable Dec 20 to Mar 31, 21 buses a day from Maruyama-Koen Station between 7:44 and 19:10, with special timetables on Dec 31 and Jan 1"
+  },
+  {
+   "from": "Hassamu-Minami and Makomanai subway stations",
+   "how": "Bankei Bus Hassamu-Minami line (Hassamu-Minami Station exit 1) or Makomanai line (the stop in front of Makomanai junior high school)",
+   "time": "About 20 min from Hassamu-Minami, about 25 min from Makomanai",
+   "price": "Hassamu-Minami ¥240, Makomanai ¥370",
+   "reserve": "Not needed; few buses (the official table shows 6 from Hassamu-Minami and 5 from Makomanai)"
+  },
+  {
+   "from": "Central Sapporo hotels",
+   "how": "Sapporo Ski Shuttle: from Sapporo Hotel by Granbell at 9:00 / 11:50, APA Susukino Ekimae at 9:15 / 12:05 and ibis Styles Sapporo at 9:30 / 12:20, arriving 10:15 / 13:05; returning from the resort at 14:00 and 17:00",
+   "time": "45 min to 1 hr 15 min",
+   "price": "¥2,000 one way",
+   "reserve": "Book online; if seats are left, until 7 am on the day. Runs Dec 26, 2026 to Feb 28, 2027"
+  },
+  {
+   "from": "Sapporo Station (taxi)",
+   "how": "Taxi",
+   "time": "About 20 min (about 10 min from Maruyama-Koen Station)",
+   "price": "About ¥3,000 (about ¥2,000 from Maruyama-Koen Station), the official site's estimate",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "The official site doesn't give a route from the airport; go to central Sapporo first, then as above",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "On weekdays, if you're only skiing half a day, the ¥6,300 '4-hour ticket + meal' is cheaper than a ¥6,600 4-hour ticket alone, so the meal is effectively free."
+  },
+  {
+   "text": "A 1-day ticket is valid until night skiing ends at 9 pm, so there's no need to buy a night ticket after skiing all day."
+  },
+  {
+   "text": "The Hokkaido resident discount ([ja:道民割]) on the price list is only for Hokkaido residents with ID; visitors pay the regular price."
+  },
+  {
+   "text": "The Sapporo Ski Shuttle 'with lift ticket' plan covers the outbound trip only. Book the ¥2,000 return bus separately; the last one leaves the resort at 17:00."
+  },
+  {
+   "text": "The local bus's winter timetable only starts on Dec 20; between an early-December opening and Dec 19 the summer timetable applies, so check the Bankei Bus site before you go."
+  }
+ ],
+ "unverified": [
+  "Exact 2026-27 opening and closing dates aren't on the official site yet (only 'opening early to mid-December, closing planned for late March')",
+  "Daytime opening hours aren't on the official site; night skiing hours (4 pm to 9 pm) come from the rental page",
+  "The official price page doesn't say whether prices include tax",
+  "Local bus fares: the official FAQ says ¥210 from Maruyama and Hassamu-Minami and ¥340 from Makomanai, but the bus company's site and the official access page table say ¥240 and ¥370 (this page uses the latter)",
+  "The English access page says Bankei Bus riders get a ¥300 adult lift ticket discount voucher; the Japanese page doesn't, so whether it still applies this season is unclear",
+  "The return columns of the Maruyama line winter timetable PDF are hard to read, so the last return bus time wasn't confirmed",
+  "For the Sapporo Ski Shuttle 'with lift ticket' plan, only the December calendar price of ¥8,000 was seen; January and February weren't checked day by day",
+  "asoview!'s site search can't filter by keyword, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥7,500 (window; no online 1-day ticket on the official site)",
+  "how": "From Sapporo hotels, take the Sapporo Ski Shuttle and buy the ¥8,000 bus + 1-day ticket",
+  "plat": "Klook has lift + rental"
+ },
+ "faq": [
+  [
+   "Where are Sapporo Bankei lift tickets cheapest?",
+   "There's no online price on the official site; a 1-day ticket is ¥7,500 at the window. From a central Sapporo hotel, the Sapporo Ski Shuttle 'with lift ticket' plan is the outbound bus plus a 1-day ticket for ¥8,000, ¥1,500 less than buying separately (¥2,000 bus + ¥7,500 ticket); it runs Dec 26, 2026 to Feb 28, 2027."
+  ],
+  [
+   "How do I get from central Sapporo to Bankei?",
+   "Take the Tozai subway line to Maruyama-Koen Station, then the Bankei Bus Maruyama line, about 15 minutes, adults ¥240, no booking needed. By taxi it's about 20 minutes and about ¥3,000 from Sapporo Station."
+  ],
+  [
+   "Can I ski at night at Bankei? Is a 1-day ticket valid in the evening?",
+   "Yes, night skiing runs 4 pm to 9 pm. The official site says 1-day tickets are valid until night skiing ends; if you only ski at night, a night ticket is ¥2,500."
+  ]
+ ],
+ "_h": "cf81731f"
+}

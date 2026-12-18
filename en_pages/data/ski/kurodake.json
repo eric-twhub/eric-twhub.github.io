@@ -1,0 +1,146 @@
+{
+ "name": "Daisetsuzan Sounkyo Kurodake",
+ "desc": "Daisetsuzan Kurodake lift tickets for the 2026-27 season: ¥5,200 for a 1-day ticket (ropeway return + chairlift for the day), sold only at the base window; for two runs or fewer, buying separately is cheaper. With getting there from Sounkyo and a link to the official source for each item.",
+ "lede": "Kurodake is right above Sounkyo Onsen: take the ropeway to the 5th station, then the only chairlift up to the 7th station, and ski natural powder between 1,300 and 1,520 m. The season runs from December to Golden Week. It's small, with just one chairlift, and suits people staying in Sounkyo who want to ski for half a day or a day. From the 2026-27 season the 1-day ticket comes as two tickets: a ropeway return ticket and a chairlift 1-day ticket.",
+ "answer": "There's no online price; buy a ¥5,200 1-day ticket at the window on site. If you only plan two runs or fewer, buying separately is cheaper: ropeway return ¥3,000 + chairlift single ride ¥800 × 2 = ¥4,600.",
+ "season": {
+  "text": "Dec 1, 2026 to May 5, 2027 (planned); chairlift 9:00 to 15:20; ropeway in winter 8:00 to 16:00"
+ },
+ "tax": "The official price table doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "The ski 1-day ticket ([ja:スキー場1日券]) = ropeway return ticket + chairlift 1-day ticket (issued as two tickets from the 2026-27 season). The ropeway is one ride up and one ride down; the chairlift is unlimited. Adults are junior high school age and up. There's no online sales on the official site.",
+ "other_tickets": [
+  {
+   "name": "Chairlift single ride ([ja:スキーリフト1回券])",
+   "price": "Adults ¥800, elementary school children ¥400"
+  },
+  {
+   "name": "Ropeway return (non-skiers can ride too)",
+   "price": "Adults ¥3,000, elementary school children ¥1,500; one way adults ¥1,800"
+  },
+  {
+   "name": "Disability discount 1-day ticket",
+   "price": "Adults ¥2,600, elementary school children ¥1,300 (show a disability certificate issued by a Japanese local government)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Only one or two runs? Buy separately",
+   "detail": "Ropeway return ¥3,000 + chairlift single ¥800: 1 run is ¥3,800 and 2 runs ¥4,600, both cheaper than a ¥5,200 1-day ticket; from the 3rd run (¥5,400) the 1-day ticket is better value."
+  },
+  {
+   "way": "Buy a 1-day ticket at the window on site",
+   "detail": "¥5,200 for a 1-day ticket, one price all season; there's no online sales, and the official online shop only sells merchandise."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price table nor the ski area page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school children: 1-day ¥2,600; junior high school age and up pay adult prices; preschool children are free (per the notes on the ropeway and chairlift price tables). There are no senior tickets."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price table nor the ski area page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 Kurodake's ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Kurodake ropeway plan list says there are no bookable plans."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No Kurodake lift ticket products found in the site search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Asahikawa Station",
+   "how": "Dohoku Bus from Asahikawa Station to Sounkyo; get off at the last stop and walk 5 min to the ropeway base station",
+   "time": "About 110 min",
+   "price": "Adults ¥2,140 one way (Dohoku Bus's official online ticket price)",
+   "reserve": "You can buy an online ticket on Dohoku Bus's official site in advance; the official timetable PDF couldn't be read"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR limited express to Asahikawa (about 1 hr 25 min), then another limited express to Kamikawa (about 45 min), then the Dohoku Bus Sounkyo-Kamikawa line from in front of Kamikawa Station to the last stop, Sounkyo, and walk 5 min",
+   "time": "About 30 to 35 min for the bus section",
+   "price": "Bus from Kamikawa Station to Sounkyo, adults ¥890 one way; JR fares not listed on the official site",
+   "reserve": "You can buy an online bus ticket in advance"
+  },
+  {
+   "from": "Sapporo (driving)",
+   "how": "Do-O Expressway, Pippu JCT, then the Asahikawa-Mombetsu Expressway to Kamikawa-Sounkyo IC, then Route 39 towards Kitami",
+   "time": "About 2 hr 30 min to the IC, then about 30 min more",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Asahikawa Airport (driving)",
+   "how": "Via Tohma and Aibetsu towns to Route 39 towards Kitami",
+   "time": "About 1 hr 30 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ropeway usually runs every 20 minutes, but the 12:20 departure never runs (staff lunch break), so avoid going up around midday."
+  },
+  {
+   "text": "Early closing on Dec 31, 2026 and Jan 1, 2027: last ropeway up at 14:20, last ropeway down at 15:00, last chairlift ride at 14:20."
+  },
+  {
+   "text": "The slope below the ropeway isn't a ski run, and the operator says accidents often happen to people skiing down there. The 1-day ticket covers the ropeway both ways, so ride it back down."
+  },
+  {
+   "text": "The 5th station is the last toilet: there are none at the chairlift stations or the 7th station. Skis and boards need metal edges and leashes; sledges, plastic mini skis and Airboards aren't allowed."
+  },
+  {
+   "text": "You can rent gear at the 5th station: a ski set (skis, poles, boots) for ¥4,500 a day and wear for ¥2,000, bookable the day before or on the day; numbers are limited, so phoning ahead is recommended. The official rental list doesn't include snowboards."
+  }
+ ],
+ "unverified": [
+  "The official price table doesn't say whether tax is included, or whether there's an IC card deposit",
+  "Dohoku Bus's site (dohokubus.com) couldn't be reached from this machine, so the timetable PDF wasn't read; travel times come from the Sounkyo tourism association page. The official ropeway page says about 30 min from Kamikawa to Sounkyo, the tourism association says about 35 min",
+  "JR fares from Sapporo and Asahikawa to Kamikawa weren't checked",
+  "An official notice says prices change from Jun 1, 2027; the new price table is an image and wasn't read. This season (to May 5) isn't affected",
+  "An official notice says the mont-bell member discount ends 'this year', but it isn't clear whether it still applies in winter",
+  "asoview!'s search page gave no readable results; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,200 (window)",
+  "how": "Window only; for two runs or fewer, buying separately is cheaper",
+  "plat": "There are day tours that include the Kurodake ropeway"
+ },
+ "faq": [
+  [
+   "How much are Kurodake lift tickets, and where can I buy them?",
+   "For 2026-27, an adult 1-day ticket is ¥5,200, including the ropeway both ways and unlimited chairlift rides for the day, sold only at the window on site; the official site has no online sales. Elementary school children pay ¥2,600 and preschool children are free. For one or two runs, buying a ¥3,000 ropeway return and ¥800 chairlift single rides separately is cheaper."
+  ],
+  [
+   "How do I get from Asahikawa to Kurodake?",
+   "Take the Dohoku Bus from Asahikawa Station to Sounkyo, about 110 minutes, ¥2,140 one way; or take JR to Kamikawa Station and change to the Dohoku Bus, about 30 to 35 minutes, ¥890. From the last stop at Sounkyo, it's a 5-minute walk to the Kurodake ropeway base station."
+  ],
+  [
+   "When is Kurodake open, and until what time?",
+   "The official site says Dec 1, 2026 to May 5, 2027 (planned), chairlift 9:00 to 15:20. It closes early on Dec 31, 2026 and Jan 1, 2027, with the last chairlift ride at 14:20."
+  ]
+ ],
+ "_h": "a73b87fa"
+}

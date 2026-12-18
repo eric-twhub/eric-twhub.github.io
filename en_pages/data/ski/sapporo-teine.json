@@ -1,0 +1,178 @@
+{
+ "name": "Sapporo Teine",
+ "desc": "Sapporo Teine lift tickets for the 2026-27 season: ¥8,800 for a 1-day ticket online, ¥1,000 less than the window (¥8,400 in early season, from ¥6,000 in spring); 25-hour tickets, the Bigruns bus + 7-hour ticket package, and getting there by JR and JR bus, each with a link to the official source.",
+ "lede": "Sapporo Teine is on Mt. Teine on the western edge of Sapporo: take JR from Sapporo Station to Teine Station, then a JR Hokkaido bus, for under ¥1,400 one way. It hosted events at the 1972 Sapporo Winter Olympics. The Highland area at the top is mostly intermediate and advanced runs, while the Olympia area at the bottom suits beginners and families and has night skiing. 1-day tickets come in four periods, and online is always ¥1,000 cheaper than the window.",
+ "answer": "Buying in advance on the official website is cheapest: a peak-season (Dec 19 to Mar 7) 1-day ticket is ¥8,800 (¥9,800 at the window), saving ¥1,000 a ticket. Skiing 4 days or more? Before Dec 10, the online-only '25-hour presale ticket + 5' (30 hours for ¥28,500) is better value.",
+ "season": {
+  "text": "The Highland area opened Nov 22, 2026, closed from Nov 24 and reopened Dec 3; the Olympia area is planned for early December to late March; the Highland area runs until May 5, 2027 (weekends and public holidays only from Apr 8)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season (opening to Dec 18, 2026)"
+  },
+  {
+   "period": "Peak (Dec 19 to Mar 7, 2027)"
+  },
+  {
+   "period": "Spring (Mar 8 to 28)"
+  },
+  {
+   "period": "Late spring (Mar 29 to May 5, Highland area only)"
+  }
+ ],
+ "day_note": "Adults are 19 to 64. 1-day tickets cover both the Highland and Olympia areas and are valid until night skiing ends (8 pm). The online price is the advance price in the official web shop, which needs an account; on Dec 4 only the early-season buy button was live, and the buttons for peak season onwards said 'in preparation'.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (5 consecutive hours on the day, peak)",
+   "price": "Window ¥7,600; online ¥6,600 (no 5-hour ticket from spring)"
+  },
+  {
+   "name": "Night ticket (4 pm to 8 pm, Olympia area, Dec 5 to Mar 28)",
+   "price": "Window ¥3,900; online ¥2,900"
+  },
+  {
+   "name": "25-hour ticket (deducted by the hour all season, can be spread over several days)",
+   "price": "¥28,500 (online only); 5 more hours for ¥5,600 when used up"
+  },
+  {
+   "name": "25-hour presale ticket + 5 (30 hours in total, online only, on sale until Dec 10)",
+   "price": "¥28,500 (about ¥950 an hour)"
+  },
+  {
+   "name": "12-point ticket (window only; gondola and Summit Express 3 points a ride, other chairs 1 point)",
+   "price": "¥7,500"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy in advance on the official website",
+   "detail": "Online prices for 1-day, 5-hour and night tickets are all ¥1,000 less than the window (peak 1-day ¥8,800 vs ¥9,800). Credit card only (VISA, Master, JCB, Diners, AMEX), and you need an account. You get a QR code to exchange for an IC ticket card at the machines on the 4th floor of the Highland ski center or the 3rd floor of the Olympia ski center. No cancellations, changes or postponements."
+  },
+  {
+   "way": "Skiing many days: the 25-hour presale ticket + 5",
+   "detail": "Online only until Dec 10: ¥28,500 for 30 hours, usable over several days all season, by the buyer only. At 7 hours a day that's about 4 days; 4 peak online 1-day tickets would be ¥35,200. After Dec 10 only the regular 25-hour ticket is left (¥28,500 for 25 hours). You upload a copy of ID to confirm your age when buying."
+  },
+  {
+   "way": "Bigruns bus + 7-hour ticket package",
+   "detail": "Return bus from central Sapporo hotels plus a 7-hour lift ticket, adults ¥11,000 (children ¥7,500); the return bus alone is ¥8,000, so the 7-hour ticket costs you ¥3,000 more. Runs Dec 5 to Mar 28. Book online by 6 pm 10 days before you ride as a rule, or until 9 am 2 days before if seats are left; phone or email bookings cost ¥500 more per person."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "Online 1-day: ¥6,600 from Mar 8 to 28 and ¥6,000 from Mar 29 to May 5, against ¥8,800 in peak season. From Mar 29 only the Highland area is open, and from Apr 8 only on weekends and public holidays."
+  }
+ ],
+ "deposit": {
+  "text": "The IC ticket card has no deposit. Keep the card to reload next time, or drop it in the collection box in the building."
+ },
+ "kids_senior": {
+  "text": "Peak 1-day: seniors (65 and over) and junior and senior high school students (13 to 18) ¥8,500 at the window, ¥7,500 online; children (4 to 12) ¥6,500 at the window, ¥5,500 online. Free for 3 and under. Seniors and students need ID showing their age (a passport, for example)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither the Japanese price page nor the English home page). There's also KWP, a shared season pass for the Kamori Kanko group's resorts."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official web shop (KAMORI IC ticket card)",
+   "status": "On sale",
+   "price": "Early-season 1-day ¥8,400; peak ¥8,800 (on Dec 4 the peak button said 'in preparation')",
+   "cond": "Needs an account, credit card only; the shop page loads dynamically, so prices are as shown in the official price table."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the Sapporo Teine lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "Bigruns bus package (Kamori Kanko)",
+   "status": "On sale",
+   "price": "Return bus + 7-hour ticket ¥11,000",
+   "cond": "See the ways to buy above; booking required."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No Sapporo Teine lift ticket listings found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page wouldn't load, so this couldn't be checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo",
+   "how": "JR Hakodate Main Line to Teine Station, then JR Hokkaido Bus Teine-yama line from stop 3 at the south exit",
+   "time": "JR from 11 min, then 16 min by bus to Olympia or 28 min to Highland",
+   "price": "JR ¥360 + bus ¥1,000 (children ¥500)",
+   "reserve": "Not needed; the bus runs Dec 5, 2026 to Mar 28, 2027. Pay cash on board, or use SAPICA or Kitaca"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "JR to Teine Station, then the same JR Hokkaido bus",
+   "time": "JR from 51 min, then 16 to 28 min by bus",
+   "price": "JR ¥1,400 + bus ¥1,000",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Central Sapporo hotels",
+   "how": "Bigruns bus (Kamori Kanko), from hotels such as Keio Plaza and Sapporo Prince between 7:55 and 8:35, returning from the Highland ski center at 16:00",
+   "time": "About 50 min direct",
+   "price": "Return ¥8,000, one way ¥4,000 (online prices)",
+   "reserve": "Booking required, by 6 pm 10 days before as a rule"
+  },
+  {
+   "from": "Central Sapporo hotels",
+   "how": "Sapporo Ski Shuttle (JTB), from Fairfield by Marriott at 9:00 and 12:00 via JR Tower Hotel Nikko Sapporo, stopping at the Olympia ski center; returning at 14:00 and 17:00",
+   "time": "About 45 min to 1 hour",
+   "price": "¥4,000 one way",
+   "reserve": "Book online; if seats are left, until 7 am on the day. Runs Dec 19, 2026 to Feb 28, 2027"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The cheapest way there is JR to Teine Station and then the JR Hokkaido bus: ¥1,360 one way from Sapporo. The direct Bigruns bus and Sapporo Ski Shuttle are both ¥4,000 one way."
+  },
+  {
+   "text": "The JR bus has two stops: for beginners, rentals or night skiing, get off at [ja:テイネオリンピア前] (16 min); for intermediate and advanced runs, ride to the last stop, [ja:テイネハイランド] (28 min)."
+  },
+  {
+   "text": "If you miss the last run of the 8-seat gondola in the Olympia area, you can't get back up to the Highland area, so decide in advance which area you'll catch the return bus from."
+  },
+  {
+   "text": "A 1-day ticket is valid until night skiing ends at 8 pm. If you only want to ski in the evening, the online night ticket is ¥2,900 (4 pm to 8 pm, Olympia area only)."
+  },
+  {
+   "text": "Online and window tickets are both non-refundable, so on days when the weather is unsettled, check the official site's operating status first. This season the resort closed from Nov 24, after opening, and only reopened on Dec 3."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax",
+  "On Dec 4 the official site's online buy buttons for peak season (from Dec 19) said 'in preparation'; the ¥8,800 peak online price is from the price table, and the cart price wasn't seen",
+  "The official web shop (teine.axess.shop) loads dynamically, so product prices couldn't be read",
+  "The JR Hokkaido Bus 2026-27 timetable is a PDF image, so departures couldn't be read",
+  "The official page for the '5-ticket presale 1-day set' still shows 2023-24 content, so whether it's sold in 2026-27 couldn't be confirmed",
+  "The Lawson Ticket search page wouldn't load, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥8,800 (online) / ¥9,800 (window)",
+  "how": "Buy in advance on the official site; for 4 days or more, see the 25-hour ticket",
+  "plat": "KKday and Klook have bus packages and lessons"
+ },
+ "faq": [
+  [
+   "Where are Sapporo Teine lift tickets cheapest?",
+   "Buy in advance on the official website: a 2026-27 peak-season (Dec 19 to Mar 7) 1-day ticket is ¥8,800, ¥1,000 less than ¥9,800 at the window; in early season (to Dec 18) it's ¥8,400 online. Skiing 4 days or more? Before Dec 10, the online-only '25-hour presale ticket + 5' gives you 30 hours for ¥28,500."
+  ],
+  [
+   "How do I get from Sapporo to Sapporo Teine?",
+   "The cheapest way is JR to Teine Station (from 11 min, ¥360), then the JR Hokkaido bus from stop 3 at the south exit: 16 min to Olympia or 28 min to Highland, ¥1,000, running Dec 5, 2026 to Mar 28, 2027. The direct Bigruns bus and Sapporo Ski Shuttle cost ¥4,000 one way and need a booking."
+  ],
+  [
+   "Can I ski at night at Sapporo Teine?",
+   "Yes. The Olympia area is open 4 pm to 8 pm daily from Dec 5, 2026 to Mar 28, 2027 (last ride 7:40 pm). A night ticket is ¥2,900 online and ¥3,900 at the window, and 1-day tickets are also valid until night skiing ends."
+  ]
+ ],
+ "_h": "1b37dc38"
+}

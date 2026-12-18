@@ -1,0 +1,157 @@
+{
+ "name": "Furano Ski Resort",
+ "desc": "Furano Ski Resort lift tickets for the 2026-27 season: ¥7,000 SURF&SNOW early-bird until Dec 31, ¥7,500 with the free Prince Hotels membership, official coupons and hotel guest add-on prices, each with a link to the official source.",
+ "lede": "Furano Ski Resort is run by Prince Hotels. The window price isn't high, and there are plenty of cheaper ways to buy: free membership, a Japanese site's early-bird ticket, official coupons and a hotel guest add-on, each with its own conditions.",
+ "answer": "Before Dec 31, buy the ¥7,000 early-bird 1-day ticket on SURF&SNOW; it's valid until Mar 31. After Dec 31, join the free Prince Hotels membership: a regular-period 1-day ticket is ¥7,500 (¥9,000 at the window).",
+ "season": {
+  "text": "Nov 28, 2026 to May 5, 2027"
+ },
+ "tax": "The official site says prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season (Nov 28 to Dec 4)",
+   "online": "The official site says ¥500 cheaper online"
+  },
+  {
+   "period": "Regular (Dec 5 to Mar 22, 2027)",
+   "online": "The official site says ¥500 cheaper online"
+  },
+  {
+   "period": "Spring (Mar 23 to May 5)",
+   "online": "The official site says ¥500 cheaper online"
+  }
+ ],
+ "day_note": "Free member (Seibu Prince Global Rewards) prices: ¥7,500 in the regular period and ¥6,000 in early season and spring, for the member plus up to 4 companions paying together. The online ticket system only shows prices after you log in, so this site didn't see them.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "¥8,200"
+  },
+  {
+   "name": "Night ticket, weekdays (4 pm to 6 pm)",
+   "price": "¥3,100"
+  },
+  {
+   "name": "Night ticket, New Year holidays and weekends (4 pm to 7:30 pm)",
+   "price": "¥3,900"
+  },
+  {
+   "name": "12-ride ticket (valid all season)",
+   "price": "¥10,500"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW early-bird (until Dec 31)",
+   "detail": "Adult 1-day ¥7,000, valid until Mar 31, 2027 with no blackout dates, night skiing included. Junior high age and up; you need a SURF&SNOW account and exchange the ticket at the window. Until sold out."
+  },
+  {
+   "way": "Free Prince Hotels membership",
+   "detail": "A regular-period 1-day ticket drops from ¥9,000 to ¥7,500, and to ¥6,000 in early season and spring, for the member plus 4 companions, 5 people in total."
+  },
+  {
+   "way": "Official coupons (Dec 5 to Mar 22)",
+   "detail": "Print them or show them on your phone: 1-day + hot spring ticket ¥9,300 (normally ¥10,700), 1-day + ¥1,000 resort voucher ¥9,500, 4-hour + hot spring ticket ¥8,500."
+  },
+  {
+   "way": "Add-on price for New Furano Prince Hotel guests",
+   "detail": "Book your room on the official site and add a 1-day ticket by 5 pm the day before check-in: ¥6,500 for members and ¥7,500 for others in the regular period. Rooms booked on other sites don't qualify. There are no room + lift packages this season."
+  },
+  {
+   "way": "Buy online on the official site",
+   "detail": "The official site says it's ¥500 cheaper, on sale until 15 minutes before tickets are issued on the day. Card only, no cancellations or refunds after payment. Children of elementary school age and under ride free at the window, but online they're charged a ¥100 fee."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention a ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Free for elementary school age and under (pick up a free ticket at the window on the day). Seniors 60 and over (ID needed): ¥8,500 in the regular period (members ¥7,200), ¥7,000 in early season and spring (members ¥5,700)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,000 (full price ¥9,000)",
+   "cond": "On sale until Dec 31, 2026 (while stocks last), valid until Mar 31, 2027 with no blackout dates; junior high age and up; needs an account and exchanging at the window."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The resort's plan list is empty."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching for [ja:富良野スキー場] only shows hot springs and rental shops."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:富良野]."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Hokkaido Access Network ski bus, New Chitose Airport to Furano (daily Dec 1 to Mar 30)",
+   "time": "Not in the official site's text (the timetable is an image)",
+   "price": "Adults ¥6,000, children ¥5,000",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Asahikawa Airport",
+   "how": "'Lavender' bus between Asahikawa Airport and New Furano Prince Hotel, 7 a day",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR from Sapporo, changing at Takikawa, to Furano in about 183 min, then about 12 min by taxi from Furano Station; also the 'Highway Furano' express bus, 7 a day, and the Access Network ski bus (Jan 4 to Mar 14, 2027)",
+   "time": "About 183 min by JR",
+   "price": "Access Network adults ¥6,000; JR and express bus fares not listed on the official site",
+   "reserve": "Access Network needs a booking"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The SURF&SNOW early-bird ticket is only sold until Dec 31, but you can buy it even if you're going later in the season: it's valid until Mar 31."
+  },
+  {
+   "text": "Children of elementary school age and under ride free: pick up their ticket at the window rather than buying online (online charges a fee)."
+  },
+  {
+   "text": "If you fly into Asahikawa Airport, there's a direct bus to New Furano Prince Hotel, which is closer than coming from New Chitose."
+  }
+ ],
+ "unverified": [
+  "The actual online price on the official site (the system needs a login and has a bot check, so it couldn't be read)",
+  "The official site doesn't mention a ticket card deposit",
+  "Airport bus travel times (the timetable is an image)",
+  "Fares for the Lavender bus and the Highway Furano bus"
+ ],
+ "ov": {
+  "price": "¥7,500 to ¥9,000",
+  "how": "SURF&SNOW early-bird before Dec 31; after that, join the free membership",
+  "plat": "No lift tickets found (bus and rental only)"
+ },
+ "faq": [
+  [
+   "What's the cheapest way to buy Furano lift tickets?",
+   "Before Dec 31, 2026, buy the ¥7,000 early-bird 1-day ticket on SURF&SNOW; it's valid until Mar 31, 2027. After that, join the free Prince Hotels membership: a regular-period 1-day ticket is ¥7,500 (¥9,000 at the window)."
+  ],
+  [
+   "Do children need a lift ticket at Furano?",
+   "Children of elementary school age and under ride free: just pick up a free ticket at the window on the day. Buying a child ticket online costs a ¥100 fee."
+  ],
+  [
+   "Do New Furano Prince Hotel guests get a lift ticket discount?",
+   "Guests who book on the official site can add a 1-day ticket by 5 pm the day before check-in: ¥6,500 for members and ¥7,500 for others in the regular period. Rooms booked on other sites don't qualify."
+  ]
+ ],
+ "_h": "d9fe4ad1"
+}

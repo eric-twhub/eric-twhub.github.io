@@ -1,0 +1,180 @@
+{
+ "name": "Kamui Ski Links",
+ "desc": "Kamui Ski Links lift tickets for the 2026-27 season: ¥5,300 for a 1-day ticket at the window, ¥4,600 for 4 hours and ¥4,500 for 65 and over; ¥1,000 one way by bus from Asahikawa Station and ¥2,000 one way by direct bus from Sapporo, each with a link to the official source.",
+ "lede": "Kamui Ski Links is on the outskirts of Asahikawa, about 40 minutes by bus from Asahikawa Station, with 26 runs and a gondola that takes about 8 minutes to the top. You can stay in central Asahikawa and go for the day. A 1-day ticket is ¥5,300 at the window, cheap for Hokkaido, and it's one price all season with no peak surcharge.",
+ "answer": "The official 1-day price is ¥5,300 (tax included, one price all season). For half a day, buy a 4-hour ticket for ¥4,600; 65 and over pay ¥4,500 for a 1-day ticket. The official web shop is under maintenance, so online prices can't be read.",
+ "season": {
+  "text": "The official site says opening in early December 2026 (date not set) until Mar 31, 2027; 9 am to 5 pm"
+ },
+ "tax": "The official price table says all prices include tax ([ja:価格は全て税込]).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "A 1-day ticket valid on the gondola and chairlifts; adults are junior high school age and up. The price table is titled 2026-27 but notes it applies 'from Oct 30, 2024', so prices haven't gone up for the last few seasons. The official web shop sells 1-day and 4-hour tickets, but has been under emergency maintenance since Nov 30, so online prices couldn't be read.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (4 consecutive hours from the first gate)",
+   "price": "Adults ¥4,600; 65 and over ¥4,100; elementary school children ¥1,600"
+  },
+  {
+   "name": "12-point ticket (1 point a chairlift ride, 3 points a gondola ride)",
+   "price": "Adults ¥4,300; 65 and over ¥3,800; elementary school children ¥1,400"
+  },
+  {
+   "name": "Single-ride tickets",
+   "price": "Chairlift ¥500; gondola ¥1,400 (elementary school children ¥200 / ¥400)"
+  },
+  {
+   "name": "20-hour ticket (used by the hour all season, by the buyer only)",
+   "price": "Adults ¥20,000; 65 and over ¥18,000; elementary school children ¥7,200"
+  },
+  {
+   "name": "Season pass (applications from Dec 1)",
+   "price": "Adults ¥68,000; 65 and over ¥60,000; elementary school children ¥24,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Half a day? Buy a 4-hour ticket",
+   "detail": "The 4-hour ticket is ¥4,600, ¥700 less than a ¥5,300 1-day ticket, and runs for 4 consecutive hours from the first gate. Arriving on the 8:40 bus and leaving on the 13:20 bus uses it up just right."
+  },
+  {
+   "way": "65 and over: buy the senior ticket",
+   "detail": "¥4,500 for a 1-day ticket (adults ¥5,300); bring ID showing your age."
+  },
+  {
+   "way": "Only a few rides? Buy a points ticket",
+   "detail": "12 points for ¥4,300: a chairlift ride is 1 point, a gondola ride 3 points. If you just want to ride the gondola up once for photos, a ¥1,400 single ride is enough."
+  },
+  {
+   "way": "Official web shop",
+   "detail": "The official site says you can buy IC card tickets in the web shop (1-day and 4-hour tickets only), but a Nov 30, 2026 notice says the shop is under emergency maintenance; on Dec 4 it still showed maintenance, so prices and discounts couldn't be read."
+  }
+ ],
+ "deposit": {
+  "text": "Because the resort has switched to automatic IC gates, each card needs a ¥500 deposit on top of the ticket price, refunded when you return it. Preschool children ride free but still need a card (¥500) to get through the gate."
+ },
+ "kids_senior": {
+  "text": "Elementary school children (12 and under): 1-day ¥1,800, 4-hour ¥1,600. Preschool children are free (but need a ¥500 card deposit to get through the gate). 65 and over: 1-day ¥4,500, ID required."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. It also says the Hokkaido ski season net pass ([ja:北海道スキーシーズンネット]) is no longer valid from the 2026-27 season."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official web shop",
+   "status": "On sale (price couldn't be read)",
+   "cond": "1-day and 4-hour tickets only; under emergency maintenance since Nov 30 and still unavailable on Dec 4."
+  },
+  {
+   "channel": "WAmazing Snow",
+   "status": "Not found",
+   "cond": "There's a Kamui lift ticket page, but it says sales for this season (usually Dec 1 to Mar 31) are being prepared."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Kamui wasn't on the lift ticket sales list on Dec 4."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No results for [ja:カムイスキーリンクス]."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only a resort profile and review page, no lift ticket listing."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page wouldn't open from Taiwan."
+  }
+ ],
+ "access": [
+  {
+   "from": "Asahikawa Station",
+   "how": "Dohoku Bus no. 455 'rapid Santa Links line' from stop 22 in front of Asahikawa Station (next to the Miyashita-dori station building); outbound every 30 min from 8:00 to 11:00, returning from the resort every 30 min from 13:20 to 16:50. Also stops at central hotels such as OMO7 Asahikawa",
+   "time": "About 40 min from Asahikawa Station",
+   "price": "Adults (junior high age and up) ¥1,000 one way, children ¥500 (tax included)",
+   "reserve": "Not needed; runs Dec 19, 2026 to Mar 31, 2027, and doesn't run on days the resort is closed"
+  },
+  {
+   "from": "Asahikawa Airport",
+   "how": "Airport shuttle bus, departing 9:00 and 10:00, returning from the resort at 14:00 and 16:30",
+   "time": "About 60 min",
+   "price": "¥3,500 one way (same for adults and children, tax included)",
+   "reserve": "Booking required by 5 pm the day before, paid in advance by credit card; runs Dec 19, 2026 to Mar 31, 2027"
+  },
+  {
+   "from": "Sapporo",
+   "how": "Direct bus from Hotel MyStays Sapporo Aspen at 8:00, returning from the resort at 16:00",
+   "time": "About 2 hours",
+   "price": "Adults (junior high age and up) ¥2,000 one way, children ¥1,500 (tax included)",
+   "reserve": "Booking required by 6 am on the day, paid in advance by credit card; runs only Jan 2 to Mar 7, 2027"
+  },
+  {
+   "from": "Sapporo (JR)",
+   "how": "JR limited express Kamui to Asahikawa Station, then a bus or taxi",
+   "time": "About 1 hr 25 min by limited express, then about 30 min by taxi from the north exit of Asahikawa Station (about 40 min by bus)",
+   "price": "Not listed on the resort's official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Furano",
+   "how": "Furano shuttle bus, stopping at Furano Natulux Hotel at 7:15, New Furano Prince Hotel at 7:30 and others, arriving at the resort at 9:00; returning from the resort at 16:00",
+   "time": "About 1 hr 30 min from New Furano Prince Hotel",
+   "price": "Adults ¥1,500 one way, children ¥1,000 (tax included)",
+   "reserve": "Booking required by 5 pm the day before, paid in advance by credit card; runs Dec 26, 2026 to Mar 7, 2027"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Bus 455 from Asahikawa Station only starts on Dec 19. If the resort opens in early December, for the first days you can only drive or take a taxi (about 30 min from the north exit of Asahikawa Station)."
+  },
+  {
+   "text": "On top of the ticket you pay a ¥500 IC card deposit: return the card when you're done to get it back. Preschool children need a card too."
+  },
+  {
+   "text": "The direct bus from Sapporo is only ¥2,000 one way, but it runs only from Jan 2 to Mar 7, 2027, once a day, and you have to book and pay online by 6 am on the day."
+  },
+  {
+   "text": "There's a bus between Asahikawa Airport and the resort (¥3,500 one way, book by 5 pm the day before), so you can ski for half a day on the day you arrive or leave."
+  },
+  {
+   "text": "The 4-hour ticket runs for 4 consecutive hours from the first gate, including breaks for lunch."
+  }
+ ],
+ "unverified": [
+  "The official web shop has been under emergency maintenance since Nov 30 and was still unavailable on Dec 4, so whether online is cheaper than the window couldn't be checked",
+  "The official site only says the season starts in early December (date not set)",
+  "WAmazing Snow says this season's sales are being prepared; whether tickets will be listed, and at what price, isn't known",
+  "The Lawson Ticket search page wouldn't open from Taiwan",
+  "The resort's official site doesn't give the JR fare from Sapporo to Asahikawa",
+  "The 20-hour ticket's description says to buy it with your own account, but the official site also says the web shop only sells 1-day and 4-hour tickets, which contradict each other",
+  "The times on the access map (1 hr 25 min by limited express, 30 min by taxi, 35 min by airport bus to Asahikawa Station) are in an image and could only be read by eye"
+ ],
+ "ov": {
+  "price": "¥5,300 (window, one price all season)",
+  "how": "Buy at the window; for half a day, a 4-hour ticket at ¥4,600",
+  "plat": "No lift tickets found (lessons only)"
+ },
+ "faq": [
+  [
+   "How much are Kamui Ski Links lift tickets?",
+   "2026-27 adult 1-day ticket: ¥5,300 (tax included), one price all season; 4-hour ticket ¥4,600, 1-day for 65 and over ¥4,500, elementary school children ¥1,800. Each IC card also needs a ¥500 deposit, refunded when you return it."
+  ],
+  [
+   "How do I get from Asahikawa Station to Kamui Ski Links?",
+   "Take Dohoku Bus no. 455 from stop 22 in front of Asahikawa Station: about 40 minutes, ¥1,000 one way, no booking needed. Runs Dec 19, 2026 to Mar 31, 2027, outbound 8:00 to 11:00 and returning 13:20 to 16:50, every 30 minutes."
+  ],
+  [
+   "Can I do a day trip from Sapporo to Kamui Ski Links?",
+   "Yes. From Jan 2 to Mar 7, 2027 there's a direct bus from Hotel MyStays Sapporo Aspen at 8:00, arriving 10:00 and returning at 16:00, ¥2,000 one way; book and pay by card by 6 am on the day. On other days, take the JR limited express to Asahikawa (about 1 hr 25 min) and change to the bus."
+  ]
+ ],
+ "_h": "905953fc"
+}

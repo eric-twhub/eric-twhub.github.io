@@ -1,0 +1,209 @@
+{
+ "name": "Snow Cruise ONZE",
+ "desc": "Snow Cruise ONZE lift tickets for the 2026-27 season: ¥5,600 for a 1-day ticket, sold only at the window with no online price on the official site; the ¥4,500 4-hour ticket also works at night, and a free shuttle bus runs about 5 minutes from JR Zenibako Station. Each item with a link to the official source.",
+ "lede": "ONZE is in Haruka-cho in Otaru, between Sapporo and Otaru: about 40 minutes by JR from Sapporo to Zenibako Station, then about 5 minutes on the resort's free shuttle bus. It's a small resort with mostly beginner and intermediate runs; from the panorama run you can see Ishikari Bay on a clear day and city lights at night. A 1-day ticket is ¥5,600 all season with no online discount on the official site, so savings come from hour tickets and spring prices.",
+ "answer": "There's no online price on the official site; a 1-day ticket is ¥5,600 at the window. For half a day or an evening, the ¥4,500 4-hour ticket (also valid at night) is the best value, saving ¥1,100 on a 1-day ticket.",
+ "season": {
+  "text": "Mid-December 2026 to Mar 28, 2027 (planned); the opening date isn't on the official site yet. Spring prices from Mar 8. 2026-27 operating hours aren't on the official site yet."
+ },
+ "tax": "The official price table says all prices include tax.",
+ "day_adult": [
+  {
+   "period": "Regular (mid-December 2026 to Mar 7, 2027)"
+  },
+  {
+   "period": "Spring (Mar 8 to 28)"
+  }
+ ],
+ "day_note": "The adult 1-day ticket covers the whole day (including night skiing). There's no online sales on the official site. From Mar 8 to 28, most tickets are about 10% cheaper than regular prices, but the official site doesn't list the actual spring prices, so the spring row is blank.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (also valid at night)",
+   "price": "¥4,500"
+  },
+  {
+   "name": "6-hour ticket (also valid at night)",
+   "price": "¥5,000"
+  },
+  {
+   "name": "After Nine ticket (on sale from 8:30 pm, valid until the last chairlift)",
+   "price": "¥3,000"
+  },
+  {
+   "name": "4-hour ticket + meal voucher",
+   "price": "¥5,300"
+  },
+  {
+   "name": "6-hour ticket + meal voucher",
+   "price": "¥5,800"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥800"
+  },
+  {
+   "name": "Family set (one adult and one child 4-hour ticket + two ¥1,500 meal vouchers)",
+   "price": "¥7,500; add an adult for ¥4,500 or a child for ¥3,000 when buying together"
+  },
+  {
+   "name": "Season pass holder companion 1-day ticket (with an ONZE season pass holder, up to 3 people)",
+   "price": "¥4,500"
+  },
+  {
+   "name": "Season pass / late-season pass (sold Feb 15 to Mar 7) / spring pass (sold Mar 8 to 28)",
+   "price": "¥54,000 / ¥25,000 / ¥13,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy a 4-hour ticket",
+   "detail": "¥4,500, saving ¥1,100 on a ¥5,600 1-day ticket, and also valid at night; the ¥5,000 6-hour ticket is also ¥600 less than a 1-day ticket."
+  },
+  {
+   "way": "Hour ticket + meal voucher sets",
+   "detail": "4-hour ticket + meal voucher ¥5,300, 6-hour ticket + meal voucher ¥5,800; the voucher covers one dish up to ¥1,500 (planned), on the day of purchase only, before the restaurant's last order. If you'd eat lunch at the resort anyway, it saves up to ¥700 on buying separately."
+  },
+  {
+   "way": "Parents and children: the family set",
+   "detail": "¥7,500 for one adult and one child 4-hour ticket plus two ¥1,500 meal vouchers; separately it's ¥4,500 + ¥2,800 plus up to ¥3,000 for meals."
+  },
+  {
+   "way": "Go from Mar 8",
+   "detail": "Mar 8 to 28 is the spring price period, with most tickets about 10% cheaper than regular prices (the official site doesn't list the actual prices)."
+  },
+  {
+   "way": "Last stretch only: the After Nine ticket",
+   "detail": "On sale from 8:30 pm, ¥3,000 until the last chairlift."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Seniors (55 and over) and junior and senior high school students: 1-day ¥4,700; children (elementary school) ¥3,700. Seniors and students need ID showing age. Preschool children are free but can't ride the chairlift alone and must ride with a guardian aged 16 or over."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor the home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official price page only lists window prices, with no link to buy online."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the ONZE lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "WAmazing Snow",
+   "status": "Not found",
+   "cond": "0 products on Dec 4; the page says this season's sales are being prepared."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Only an attraction page with old prices, no plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only attraction and review pages, no lift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo Station",
+   "how": "JR Hakodate Main Line towards Otaru to Zenibako Station, then the resort's free shuttle bus",
+   "time": "About 40 min by JR + about 5 min by shuttle",
+   "price": "The shuttle is free; the JR fare from Sapporo to Zenibako isn't on the official site (JR Hokkaido's main fare table: Sapporo to Teine ¥360, to Otaru ¥800, and Zenibako is between the two)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Otaru Station",
+   "how": "JR Hakodate Main Line towards Sapporo to Zenibako Station, then the free shuttle bus",
+   "time": "About 18 min by JR + about 5 min by shuttle",
+   "price": "The shuttle is free; JR fare not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Zenibako Station (free shuttle bus)",
+   "how": "Board in front of the station; it also stops next to the Katsuraoka bus stop. First bus from Zenibako Station 9:00, last bus from the resort 22:00, looping every 15 to 20 min",
+   "time": "About 5 min",
+   "price": "Free",
+   "reserve": "Not needed; each bus holds about 27 people, and when it's full you'll need a taxi (Zenibako Kotsu 0134-62-6262)"
+  },
+  {
+   "from": "JR Teine Station south exit",
+   "how": "JR Bus towards Otaru Station, get off at the Haruka bus stop, then walk about 15 min uphill",
+   "time": "About 25 min by bus + about 15 min on foot",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "By car on the Do-O Expressway; or JR to Zenibako Station and the shuttle bus",
+   "time": "About 1 hour by car; about 1 hr 30 min by JR",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Central Sapporo or Otaru (by car)",
+   "how": "Leave the Sasson Expressway at the Zenibako IC, about 10 min to the resort; free parking",
+   "time": "About 40 min",
+   "price": "Free parking",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The free shuttle bus requires skis and boards to be in a cover or bag, or you'll be refused; you also can't board in ski boots."
+  },
+  {
+   "text": "Since the 2025-26 season the free shuttle only runs to and from Zenibako Station; it no longer stops at Miyanosawa subway station or JR Shin-Kotoni Station as it used to."
+  },
+  {
+   "text": "4-hour and 6-hour tickets are also valid at night, so if you arrive in the afternoon there's no need for a 1-day ticket."
+  },
+  {
+   "text": "The panorama run is beginner to intermediate; on a clear day you can see Ishikari Bay, and at night the city lights in the distance."
+  },
+  {
+   "text": "The senior ticket on the price list is available from age 55 (¥4,700): bring a passport to prove age if you're taking older family members."
+  }
+ ],
+ "unverified": [
+  "2026-27 opening date and hours aren't on the official site yet (the home page only says opening from mid-December); last season's Mar 29 chairlift hours left on the home page, 9 am to 10:45 pm, can't be taken as this season's",
+  "The official site doesn't list actual spring (Mar 8 to 28) prices at about 10% off, or say which tickets aren't discounted",
+  "The free shuttle bus page doesn't say which season its schedule is for; it only gives first and last buses and the interval, not a full timetable",
+  "The official site doesn't give JR fares from Sapporo or Otaru to Zenibako, or the JR Bus fare from Teine Station to Haruka",
+  "The official site doesn't mention an IC ticket card deposit",
+  "jalan activities and Lawson Ticket weren't checked"
+ ],
+ "ov": {
+  "price": "¥5,600 (window, no online price)",
+  "how": "Buy at the window; for half a day or an evening, a ¥4,500 4-hour ticket",
+  "plat": "No lift tickets found (lessons only)"
+ },
+ "faq": [
+  [
+   "Where are ONZE lift tickets cheapest?",
+   "The official site has no online sales and SURF&SNOW isn't selling them yet, so a 1-day ticket is ¥5,600 at the window. For half a day or an evening, the ¥4,500 4-hour ticket is also valid at night and is ¥1,100 less than a 1-day ticket; from Mar 8, 2027 spring prices are about 10% cheaper."
+  ],
+  [
+   "How do I get from Sapporo to ONZE?",
+   "Take the JR Hakodate Main Line towards Otaru, about 40 minutes to Zenibako Station, then the resort's free shuttle bus, about 5 minutes. The first bus leaves Zenibako Station at 9:00 and the last leaves the resort at 22:00, every 15 to 20 minutes; skis and boards must be in a cover to board."
+  ],
+  [
+   "Is there night skiing at ONZE?",
+   "Yes. The 4-hour (¥4,500) and 6-hour (¥5,000) tickets are both valid at night, and from 8:30 pm there's also the ¥3,000 After Nine ticket; the last shuttle bus leaves the resort at 22:00. 2026-27 hours aren't on the official site yet; last season the chairlift ran until 10:45 pm."
+  ]
+ ],
+ "_h": "793b66af"
+}

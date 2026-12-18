@@ -1,0 +1,185 @@
+{
+ "name": "Fu's Snow Area",
+ "desc": "Fu's Snow Area lift tickets for the 2026-27 season: ¥3,200 for a 1-day ticket online on the official site, ¥3,300 at the window, plus a refundable ¥500 IC deposit; night tickets ¥1,600 online, and ¥520 by Jotetsu Bus from Sapporo Station to nearby. Each item with a link to the official source.",
+ "lede": "Fu's is in Fujino in Sapporo's Minami ward, about 30 minutes by car from the city center. It's a City of Sapporo outdoor sports facility, and the grounds include what the official site says is Japan's only luge track, open for trial runs in winter. A 1-day ticket is only ¥3,300 at the window, and it stays open until the last chairlift at 8:45 pm, which suits people staying in Sapporo who want a cheap half day or evening of skiing. The 2026-27 season was due to open on Dec 1, but on Dec 4 the official site announced a delay because of a lack of snow.",
+ "answer": "Buying online on the official site (Webket) is cheapest: a 1-day ticket is ¥3,200, just ¥100 less than ¥3,300 at the window; for evenings only, the night ticket is ¥1,600 online. Both need a ¥500 IC card deposit, refunded when you return the card.",
+ "season": {
+  "text": "The official site says winter operation runs December to March; opening was planned for Dec 1, 2026, but on Dec 4 a delay was announced because of a lack of snow, with no new date yet. Online tickets and the 15-hour ticket are planned to be sold until Mar 31, 2027. 1-day tickets 9 am to 4 pm, night skiing from 4 pm, last chairlift 8:45 pm."
+ },
+ "tax": "The price table itself doesn't say whether prices include tax; the note under the rental price list on the same page says all prices include consumption tax.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "Adults are high school age and up, and a 1-day ticket is valid 9 am to 4 pm. The online price is on Webket, linked from the official site; after buying, take the QR code to the dedicated machine on the 1st floor of the center building to get an IC card. Whether you buy at the window or online, a new card needs a ¥500 IC card deposit, refunded when you return it.",
+ "other_tickets": [
+  {
+   "name": "Night ticket (from 4 pm, last chairlift 8:45 pm)",
+   "price": "Window ¥1,700; online ¥1,600"
+  },
+  {
+   "name": "3-hour ticket",
+   "price": "Window ¥2,000; online ¥1,900"
+  },
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥2,400; online ¥2,300"
+  },
+  {
+   "name": "6-hour ticket",
+   "price": "Window ¥2,900; online ¥2,800"
+  },
+  {
+   "name": "15-hour ticket Fu's FLEX15 (online only, new for 2026-27)",
+   "price": "¥11,000; an hour is deducted each time you go through the gate, with no further deduction for the next hour, usable over several days until Mar 31"
+  },
+  {
+   "name": "Single ride / 12-ride ticket",
+   "price": "¥280 / ¥2,800"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy online on the official site (Webket)",
+   "detail": "1-day ticket ¥3,200, saving ¥100 on the window; hour tickets and night tickets are also ¥100 cheaper. Credit card only; at the resort, use the QR code at the dedicated machine on the 1st floor of the center building to get your card, without queueing at the ticket window. The official site says online purchases can't be changed or refunded, but also that lift tickets can be cancelled on your member page (until the end of the season). On sale until Mar 31, 2027 (planned)."
+  },
+  {
+   "way": "Evenings only: buy a night ticket",
+   "detail": "Valid from 4 pm, ¥1,600 online and ¥1,700 at the window, with the last chairlift at 8:45 pm; less than half the price of a 1-day ticket."
+  },
+  {
+   "way": "Half a day: buy an hour ticket",
+   "detail": "Online, a 3-hour ticket is ¥1,900, 4 hours ¥2,300 and 6 hours ¥2,800; hour tickets can be used into the evening."
+  },
+  {
+   "way": "Only consider the 15-hour ticket for many short sessions",
+   "detail": "Online only, ¥11,000, about ¥733 an hour, more than a 3-hour ticket (about ¥633 an hour) or a 1-day ticket. The advantage is that you can spread it over several days and only the hours you use are deducted, but it's only issued on a new card and unused hours aren't refunded at the end of the season."
+  }
+ ],
+ "deposit": {
+  "text": "The IC card deposit is ¥500, paid when you buy and refunded when you return the card; preschool children who ride free also need a card and the deposit. The 15-hour ticket also needs the ¥500 deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary and junior high school students: 1-day ¥2,600 at the window, ¥2,500 online (junior high school students need a student ID). Seniors 60 and over: ¥3,000 at the window, ¥2,900 online (ID showing age needed). Night tickets cost the same for adults and seniors; elementary and junior high school students ¥1,300 at the window, ¥1,200 online. Preschool children are free, but each must ride the chairlift with an adult aged 18 or over who has a ticket."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor the online ticket page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (Webket)",
+   "status": "On sale (price couldn't be read)",
+   "price": "1-day ¥3,200 (the online price in the official price table)",
+   "cond": "On Dec 4 the official buy link opened Webket asking for a dedicated authentication ID, so the product page couldn't be read; it may not be open before the season starts. Prices are as in the official price table."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the Fu's lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "WAmazing Snow",
+   "status": "Not found",
+   "cond": "0 products on Dec 4; the page says this season's sales are being prepared."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Only an attraction page, no plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Fu's lift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo Station",
+   "how": "From in front of Sapporo Station, take a Jotetsu Bus bound for Fujino 4-jo 11-chome, Fujino Nishi-dori or Toyotaki, get off at Fujino 4-jo 11-chome and walk 5 min; or take one bound for Misumai Danchi, Toyotaki or Jozankei, get off at Fujino 3-jo 11-chome and walk 15 min",
+   "time": "Not listed on the official site (about 30 min by car)",
+   "price": "Sapporo Station to Fujino 3-jo 11-chome ¥520 (fare from Dec 1, 2025)",
+   "reserve": "Not needed; timetables are on Jotetsu's site"
+  },
+  {
+   "from": "Makomanai subway station",
+   "how": "Jotetsu Bus from in front of the station, getting off at Fujino 4-jo 11-chome (5 min walk) or Fujino 3-jo 11-chome (15 min walk)",
+   "time": "Not listed on the official site",
+   "price": "Makomanai Station to Fujino 3-jo 11-chome ¥360; subway fare not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Central Sapporo (the resort's paid shuttle bus)",
+   "how": "Last season's (2025-26) route: from APA Hotel & Resort Sapporo at 8:45 and 11:15 via Makomanai Station at 9:00 and 11:30, arriving at the resort at 9:30 and 12:00; returning from the resort at 13:50 and 16:15, with no evening buses. The 2026-27 schedule isn't on the official site yet",
+   "time": "About 30 min from Makomanai Station to the resort (last season's schedule)",
+   "price": "Last season: adults ¥1,000 one way, elementary and junior high school students ¥300",
+   "reserve": "Last season no booking was needed; you paid at the center building's service desk on arrival. It ran daily Dec 27 to Jan 12 only, then on weekends and holidays"
+  },
+  {
+   "from": "Central Sapporo (taxi)",
+   "how": "Taxi",
+   "time": "About 30 min (the official site's driving time)",
+   "price": "About ¥7,000; about ¥5,000 from Makomanai Station",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "Go to Sapporo Station or Makomanai Station first, then the Jotetsu Bus",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The 2026-27 season was due to open on Dec 1, but on Dec 4 the official site announced a delay because of a lack of snow, and no new opening date has been given. If you're in Sapporo in early December, check the official site before going."
+  },
+  {
+   "text": "This is Japan's only luge track. In 2026-27 there are luge and skeleton trial sessions for elementary school age and up, ¥2,500 per person, with online registration opening at 1 pm on Dec 25, first come first served."
+  },
+  {
+   "text": "Online is only ¥100 cheaper than the window; the main advantage is skipping the ticket queue. Either way you pay an extra ¥500 IC card deposit, so return the card before you leave to get it back."
+  },
+  {
+   "text": "The resort has 6 runs: the longest, a beginner to intermediate run, is 1,800 m, and the steepest advanced run is 38 degrees, so there's something for beginners through to advanced skiers."
+  },
+  {
+   "text": "By bus from the city, buses bound for Fujino 4-jo 11-chome leave you just a 5-minute walk away; buses heading towards Jozankei and elsewhere stop at Fujino 3-jo 11-chome, a 15-minute walk, which is tiring with gear."
+  }
+ ],
+ "unverified": [
+  "The 2026-27 opening date isn't on the official site yet (the planned Dec 1 opening was delayed); the closing date is inferred from online ticket sales and the late-season pass running until Mar 31 (planned)",
+  "On Dec 4 the official Webket ticket page needed a dedicated authentication ID, so the online products and cancellation rules couldn't be read",
+  "The official online ticket page says in the same paragraph that purchases can't be changed or refunded and that lift tickets can be cancelled on the member page",
+  "The resort's paid shuttle bus page still shows 2025-26 schedules and fares; the official site doesn't say whether or how it will run in 2026-27",
+  "The official site doesn't give Jotetsu Bus travel times from Sapporo Station or Makomanai Station; Jotetsu's notice doesn't list the fare to Fujino 4-jo 11-chome (only Fujino 3-jo 11-chome), and Jotetsu has announced another fare change from Apr 1, 2027",
+  "The price table doesn't say whether tax is included (only the rental table says tax included)",
+  "Lawson Ticket and jalan activities weren't checked"
+ ],
+ "ov": {
+  "price": "¥3,200 (online) / ¥3,300 (window)",
+  "how": "Buy online on the official site (Webket), plus a refundable ¥500 deposit",
+  "plat": "No lift tickets found (lessons only)"
+ },
+ "faq": [
+  [
+   "Where are Fu's lift tickets cheapest?",
+   "Online on the official site (Webket): a 1-day ticket is ¥3,200, ¥100 less than ¥3,300 at the window; for evenings only, the night ticket is ¥1,600 online. Both need a ¥500 IC card deposit, refunded when you return the card."
+  ],
+  [
+   "How do I get from central Sapporo to Fu's?",
+   "Take a Jotetsu Bus from in front of Sapporo Station or Makomanai subway station, getting off at Fujino 4-jo 11-chome (5-minute walk) or Fujino 3-jo 11-chome (15-minute walk); it's ¥520 from Sapporo Station to Fujino 3-jo 11-chome and ¥360 from Makomanai Station. A taxi from the city center is about ¥7,000 and about 30 minutes."
+  ],
+  [
+   "Is there night skiing at Fu's? When does 2026-27 open?",
+   "Yes: night tickets are valid from 4 pm, with the last chairlift at 8:45 pm, ¥1,600 online. The 2026-27 season was due to open on Dec 1, 2026, but on Dec 4 the official site announced a delay because of a lack of snow, and no new date has been given yet."
+  ]
+ ],
+ "_h": "2ab5517f"
+}

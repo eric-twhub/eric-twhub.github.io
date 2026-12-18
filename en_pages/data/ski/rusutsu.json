@@ -1,0 +1,147 @@
+{
+ "name": "Rusutsu Resort",
+ "desc": "Rusutsu lift tickets for the 2026-27 season: ¥16,700 at the window in peak season but ¥13,200 in the app, a ¥3,500 difference; early-season tickets are window-only, Epic Pass holders ski 5 days free, and shuttle buses run from New Chitose and Sapporo. Each with a link to the official source.",
+ "lede": "Rusutsu has some of the highest window prices in Hokkaido: ¥16,700 for a peak-season 1-day ticket. But the online price is much lower: buy the same ticket in the app first and it's ¥3,500 cheaper.",
+ "answer": "In peak season, always buy online in the Rusutsu app first: ¥13,200 for a 1-day ticket (¥16,700 at the window). The cheapest time to go is before Dec 11, when a 1-day ticket is ¥7,900 at the window.",
+ "season": {
+  "text": "Nov 28, 2026 (planned) to Mar 31, 2027; night skiing mid-December to Mar 30, 4 pm to 8 pm"
+ },
+ "tax": "The lift ticket price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season 1 (Nov 28 to Dec 11)",
+   "online": "Window only"
+  },
+  {
+   "period": "Early season 2 (Dec 12 to 18)",
+   "online": "Window only"
+  },
+  {
+   "period": "Peak (Dec 19 to Mar 14, 2027)"
+  },
+  {
+   "period": "Spring (Mar 15 to 31)"
+  }
+ ],
+ "day_note": "Adults are 19 to 64. The online price is the price in the official Rusutsu app ([ja:ルスツアプリ]).",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (peak, 5 consecutive hours)",
+   "price": "Window ¥14,500; online ¥11,600"
+  },
+  {
+   "name": "25-hour ticket (counted by the hour, can span days, valid all season)",
+   "price": "Window ¥39,000; online ¥36,000"
+  },
+  {
+   "name": "2-day and 3-day tickets (peak)",
+   "price": "¥26,000 and ¥39,000 (the official site lists one price only)"
+  },
+  {
+   "name": "Night ticket (peak)",
+   "price": "¥4,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy online in the official app",
+   "detail": "Peak 1-day ¥13,200 (¥16,700 at the window, saving ¥3,500); 5-hour ticket ¥11,600, 25-hour ticket ¥36,000. Credit card only, and you upload a photo of ID showing your age. Use the QR code to collect your ticket card from the pickup machine, or load it onto an old ticket card and go straight to the gate."
+  },
+  {
+   "way": "Go in early season or spring",
+   "detail": "1-day at the window: ¥7,900 from Nov 28 to Dec 11, ¥10,500 from Dec 12 to 18 and ¥10,500 from Mar 15, all cheaper than peak season. Early-season tickets are window-only."
+  },
+  {
+   "way": "Presale 25-hour ticket",
+   "detail": "The '25 hours + 5' ticket (30 hours in total) is on sale until Dec 10, 2026: adults ¥39,000 at the window, ¥36,000 online. The official site works it out at ¥1,200 an hour."
+  },
+  {
+   "way": "5 free days with an Epic Pass",
+   "detail": "Epic Pass, Epic Local Pass and Epic Australia Pass holders ski 5 consecutive days free, with no blackout dates. Take your pass and photo ID to the ticket window to get a lift ticket."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says the ticket is an IC card with no deposit; you can reload a used card online next time."
+ },
+ "kids_senior": {
+  "text": "Peak 1-day: seniors 65 and over and ages 13 to 18 ¥12,500 (online ¥9,800), children 4 to 12 ¥8,300 (online ¥6,400); free for 3 and under. You need ID showing your age when you buy."
+ },
+ "passes": {
+  "text": "Epic Pass: yes, 5 consecutive free days (see above). The Ikon Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's a page for the resort, but the plan list is empty."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching for [ja:ルスツ] only shows lessons and the like, no lift tickets."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:ルスツ]."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Rusutsu official shuttle bus (from the domestic and international terminals), Nov 28, 2026 to Mar 30, 2027",
+   "time": "About 120 min",
+   "price": "¥5,000 booked online (one way, same for adults and children); ¥5,500 booked other ways",
+   "reserve": "Booking required; online up to 7 days before travel. Cancelling the day before costs 40%"
+  },
+  {
+   "from": "Sapporo",
+   "how": "Paid bus between Sapporo and Rusutsu, leaving Sapporo at 8:00, returning between 16:40 and 17:00",
+   "time": "About 105 min",
+   "price": "¥3,000 booked online (one way, same for adults and children)",
+   "reserve": "Booking required, until 3 pm the day before"
+  }
+ ],
+ "tips": [
+  {
+   "text": "In peak season the window and online prices are ¥3,500 apart. Download the app, sign up and upload your ID before you go, instead of buying at the window."
+  },
+  {
+   "text": "The airport shuttle has to be booked online 7 days before you travel; booking later costs ¥5,500."
+  },
+  {
+   "text": "With an Epic Pass you don't need to buy a ticket: take your pass and passport to the window."
+  }
+ ],
+ "unverified": [
+  "The lift ticket price page doesn't say whether prices include tax",
+  "Whether 2- to 5-day tickets have an online price (the official site lists one price only)",
+  "Official stay + lift packages (not on the deals page; individual hotels weren't checked)",
+  "The Nov 28 opening date is marked 'planned' on the official site"
+ ],
+ "ov": {
+  "price": "¥7,900 to ¥16,700",
+  "how": "In peak season, buy in the official app and save ¥3,500",
+  "plat": "Klook has lift + bus packages"
+ },
+ "faq": [
+  [
+   "Are Rusutsu lift tickets cheaper online?",
+   "In peak season (Dec 19 to Mar 14), an adult 1-day ticket is ¥16,700 at the window and ¥13,200 in the official app, ¥3,500 cheaper. Early-season tickets are window-only, and in spring online and window prices are the same."
+  ],
+  [
+   "Can I use the Epic Pass at Rusutsu?",
+   "Yes. The official site says Epic Pass, Epic Local Pass and Epic Australia Pass holders ski 5 consecutive days free at Rusutsu, with no blackout dates. Show your pass and photo ID at the ticket window."
+  ],
+  [
+   "How do I get from New Chitose Airport to Rusutsu?",
+   "Take the Rusutsu official shuttle bus, about 120 minutes: ¥5,000 if booked online 7 days before you travel, ¥5,500 otherwise. Booking required."
+  ]
+ ],
+ "_h": "e8031a04"
+}

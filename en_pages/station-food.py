@@ -26,8 +26,19 @@
 # page: /kyoto/fushimi-inari-food/ | Kyoto: Fushimi Inari (Inari Station) | Food near stations
 # page: /kyoto/demachiyanagi-food/ | Kyoto: Demachiyanagi | Food near stations
 # page: /kyoto/arashiyama-food/ | Kyoto: Arashiyama | Food near stations
+# page: /tokyo/shinagawa-food/ | Tokyo: Shinagawa | Food near stations
+# page: /tokyo/omotesando-food/ | Tokyo: Omotesando | Food near stations
+# page: /tokyo/kichijoji-food/ | Tokyo: Kichijoji | Food near stations
+# page: /tokyo/nakameguro-food/ | Tokyo: Nakameguro | Food near stations
+# page: /tokyo/shimokitazawa-food/ | Tokyo: Shimokitazawa | Food near stations
+# page: /fukuoka/hakata-food/ | Fukuoka: Hakata Station | Food near stations
+# page: /fukuoka/tenjin-food/ | Fukuoka: Tenjin | Food near stations
+# page: /nagoya/nagoya-station-food/ | Nagoya: Nagoya Station | Food near stations
+# page: /nagoya/sakae-food/ | Nagoya: Sakae | Food near stations
+# page: /sapporo/sapporo-station-food/ | Sapporo: Sapporo Station | Food near stations
+# page: /sapporo/susukino-food/ | Sapporo: Susukino | Food near stations
 #
-# 車站周邊美食英文版（28 頁）。資料同 station-food.json（中文段落讀進來的 FD），分數、預算、評論數、名次都直接用中文資料算，
+# 車站周邊美食英文版（39 頁）。資料同 station-food.json（中文段落讀進來的 FD），分數、預算、評論數、名次都直接用中文資料算，
 # 英文只負責「字」：翻譯放在 en_pages/data/station-food-en.json。
 #   stations：每站的英文站名、路線、標題補充；_of 是翻譯當時那一站 station／station_ja／lines／name／city 的雜湊，
 #             對不上（中文改了站名或路線）就印「英文版待更新」，英文頁先不寫路線。
@@ -39,12 +50,15 @@
 # 新增車站：中文 json 加站後，這裡要加 # page: 一行，data 檔 stations 加一筆，再跑 en_pages/station_food_check.py 補店名與類型。
 if 'FD' in globals() and FD.get('stations') and os.path.exists('en_pages/data/station-food-en.json'):
     _ESF = json.load(open('en_pages/data/station-food-en.json', encoding='utf-8'))
-    _ESF_CITY = {'tokyo': 'Tokyo', 'osaka': 'Osaka', 'kyoto': 'Kyoto'}
+    _ESF_CITY = {'tokyo': 'Tokyo', 'osaka': 'Osaka', 'kyoto': 'Kyoto', 'fukuoka': 'Fukuoka', 'nagoya': 'Nagoya', 'sapporo': 'Sapporo'}
     # 頁尾「也可以看」：只放有英文版的
     _ESF_MORE = {'tokyo': (('/tokyo/observation-decks/', 'Tokyo observation decks'),),
                  'osaka': (('/osaka/observation-decks/', 'Osaka observation decks'), ('/osaka/amazing-pass/', 'Osaka Amazing Pass'),
                            ('/osaka/nightlife/', 'Osaka nightlife')),
-                 'kyoto': (('/kyoto/observation-decks/', 'Kyoto observation decks'), ('/kyoto/nightlife/', 'Kyoto nightlife'))}
+                 'kyoto': (('/kyoto/observation-decks/', 'Kyoto observation decks'), ('/kyoto/nightlife/', 'Kyoto nightlife')),
+                 'fukuoka': (('/fukuoka/observation-decks/', 'Fukuoka observation decks'), ('/fukuoka/nightlife/', 'Fukuoka nightlife')),
+                 'nagoya': (('/nagoya/observation-decks/', 'Nagoya observation decks'), ('/nagoya/nightlife/', 'Nagoya nightlife')),
+                 'sapporo': (('/sapporo/observation-decks/', 'Sapporo observation decks'), ('/sapporo/nightlife/', 'Sapporo nightlife'))}
     _ESF_HY = {'curry': 'Curry', 'french': 'French', 'sushi': 'Sushi', 'wagashi': 'Japanese sweets', 'cafe': 'Cafe',
                'sweets': 'Sweets', 'bread': 'Bakery', 'kissaten': 'Kissaten', 'bar': 'Bar', 'chinese': 'Chinese',
                'asia_ethnic': 'Asian and ethnic', 'yakiniku': 'Yakiniku', 'japanese': 'Japanese', 'ramen': 'Ramen',
@@ -104,7 +118,7 @@ if 'FD' in globals() and FD.get('stations') and os.path.exists('en_pages/data/st
         return e
 
     def _esf_url(r, city):
-        return f'https://tabelog.com/en/{city}/{r["area"][:5]}/{r["area"]}/{r["id"]}/'
+        return f'https://tabelog.com/en/{_FD_PREF.get(city, city)}/{r["area"][:5]}/{r["area"]}/{r["id"]}/'
 
     def _esf_lk(u, t):
         return f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(t)}</a>'
@@ -197,7 +211,7 @@ if 'FD' in globals() and FD.get('stations') and os.path.exists('en_pages/data/st
         _lines_ok = S.get('_of') == _esf_of(F) and S.get('lines')
         if not _lines_ok:
             _en_todo.append(f'{_w}：中文的站名或路線改了（新雜湊 {_esf_of(F)}），英文頁先不寫路線')
-        _ck = FD['checked']
+        _ck = F.get('checked', FD['checked'])  # 後來加的站有自己的查證日
         _st = F['station']
         _nm, _sten = S['name'], S['station']
         _ce = _ESF_CITY[_city]

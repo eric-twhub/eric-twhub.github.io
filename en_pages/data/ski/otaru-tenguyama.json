@@ -1,0 +1,172 @@
+{
+ "name": "Otaru Tenguyama",
+ "desc": "Otaru Tenguyama Ski Resort for the 2026-27 season: ¥3,500 for a chairlift 1-day ticket and ¥500 a ride, sold on site only; skiers can only use the pair chairlift, and the sightseeing ropeway doesn't carry ski gear. Each item with a link to the official source.",
+ "lede": "Otaru Tenguyama is right behind central Otaru, about 20 minutes by local bus from Otaru Station, and as you ski down you look out over Otaru harbor and Ishikari Bay. The whole resort has a single pair chairlift, the slopes are mostly intermediate and advanced, and the steepest is 40 degrees. A 1-day ticket is ¥3,500, sold on site only; it suits half a day of skiing on an Otaru trip.",
+ "answer": "The chairlift 1-day ticket has one price at the window, ¥3,500 (the same for 60 and over; children ¥3,000), with no online discount on the official site or SURF&SNOW. For just a few runs, buy single rides at ¥500.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 22, 2027; daily 9 am to 3 pm from Dec 19 to 31, daily 9 am to 4 pm from Jan 1 to Feb 28, and from Mar 1 only on Saturdays, Sundays and public holidays; no night skiing"
+ },
+ "tax": "Neither the official ski area page nor the price page says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "This is the pair chairlift 1-day ticket (adults and junior and senior high school students pay the same, and so do 60 and over). Skiers and snowboarders can only ride the pair chairlift, not the sightseeing ropeway. There's no online sales on the official site; you can pay by credit card or e-money.",
+ "other_tickets": [
+  {
+   "name": "Chairlift single ride",
+   "price": "¥500 (children ¥300)"
+  },
+  {
+   "name": "Chairlift season pass (on sale from Dec 1)",
+   "price": "Adults and junior and senior high school students ¥30,000, 60 and over ¥23,000, children ¥20,000"
+  },
+  {
+   "name": "Sightseeing ropeway return (skiers can't ride)",
+   "price": "Adults (junior high age and up) ¥2,000, elementary school children ¥1,000; winter Nov 28, 2026 to Mar 28, 2027, 9 am to 8 pm"
+  },
+  {
+   "name": "Chuo Bus package (from Otaru: city bus 1-day pass + ropeway return)",
+   "price": "Adults ¥2,450, children ¥1,220 (from Nov 28, 2026), no chairlift ticket"
+  },
+  {
+   "name": "Chuo Bus package (from Sapporo: Sapporo to Otaru express bus return + city bus 1-day pass + ropeway return)",
+   "price": "Adults ¥3,380, children ¥1,690 (from Nov 28, 2026), no chairlift ticket"
+  },
+  {
+   "name": "Snow play area (sledges and snow tubes, no chairlift)",
+   "price": "Free entry; sledge rental ¥500 an hour, snow tube ¥1,000 an hour; Dec 19, 2026 to Mar 28, 2027, 10 am to 7 pm"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Just a few runs? Buy single rides",
+   "detail": "¥500 a ride, so 7 rides equal a ¥3,500 1-day ticket; if you only want two or three runs looking out over Otaru harbor, single rides are cheaper."
+  },
+  {
+   "way": "Take the local bus with a 1-day pass",
+   "detail": "Otaru city buses are ¥240 one way and ¥800 for a 1-day pass. Showing the 1-day pass at the ropeway window gets a ropeway discount (the official site doesn't say how much), and you can keep exploring central Otaru afterwards."
+  },
+  {
+   "way": "Season pass and the Hokkaido season pass network",
+   "detail": "The adult season pass is ¥30,000. Tenguyama is in the Hokkaido ski season net, so season pass holders can buy lift tickets at the other 26 member resorts at special prices (the official site doesn't give the discounts)."
+  }
+ ],
+ "deposit": {
+  "text": "The official ski area page and price page don't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Chairlift 1-day: adults and junior and senior high school students ¥3,500, 60 and over ¥3,500 (the same as adults), children ¥3,000; single ride ¥500 for adults and seniors, ¥300 for children. Seniors buying a senior ticket need proof of age (only the season pass has a senior price). The chairlift price table doesn't give the children's age range or say whether preschool children ride free."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official ski area page only lists on-site prices, with no link to buy chairlift tickets online."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the discount lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "Rakuten Travel experiences (linked from the official site)",
+   "status": "Not found",
+   "cond": "The official site links to a sightseeing ropeway return e-ticket, not a chairlift ticket."
+  },
+  {
+   "channel": "Hokkaido Chuo Bus packages",
+   "status": "Not found",
+   "cond": "Both Tenguyama packages include only the ropeway return, not a chairlift ticket."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "Not linked from the official site, and no chairlift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Otaru Station",
+   "how": "From stop 4 at the bus terminal in front of Otaru Station, take the Chuo Bus Tenguyama Ropeway line (route 9) to the last stop; the ropeway base station and the ski area are right there",
+   "time": "About 20 min",
+   "price": "¥240 one way (children ¥120); city bus 1-day pass ¥800",
+   "reserve": "Not needed; about 2 or 3 buses an hour during the day"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR rapid to Otaru Station, or the Sapporo to Otaru express bus, then the Tenguyama bus",
+   "time": "Sapporo to Otaru: about 40 min by JR rapid, about 60 min by express bus",
+   "price": "Express bus ¥730 one way (children ¥370); JR fare not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "JR rapid or express bus to Sapporo, then on to Otaru",
+   "time": "Airport to Sapporo: about 40 min by JR rapid, about 70 min by express bus, plus Sapporo to Otaru",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "By car",
+   "how": "About 15 min from the Otaru IC, about 55 min from the Sapporo-Minami IC",
+   "time": "See left",
+   "price": "Free car park at the base, about 100 spaces",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The sightseeing ropeway and the ski chairlift are separate: the ¥2,000 ropeway return is for sightseers going up for the night view and doesn't carry ski gear; to ski, buy a pair chairlift ticket."
+  },
+  {
+   "text": "Most of the slopes are intermediate and advanced, the steepest at 40 degrees, and beginners can only practise in the beginner area at the base; the official site suggests coming if you can ride a chairlift and ski down on your own."
+  },
+  {
+   "text": "From Mar 1 the chairlift only runs on Saturdays, Sundays and public holidays, so a weekday visit will find it closed; in late December it only runs until 3 pm each day."
+  },
+  {
+   "text": "If you can't ski down, you can take your skis off and walk down (free); if you can't walk, ask staff to call a snowmobile, ¥2,000 per person."
+  },
+  {
+   "text": "The Japanese official site says there's no night skiing this season. For the night view, buy a ropeway return; in winter the ropeway runs until 8 pm."
+  }
+ ],
+ "unverified": [
+  "The heading of the chairlift operating table on the Japanese official site says 'Sat Dec 20 to Sun Mar 22', last season's dates left unchanged; the dates in the table, Dec 19, 2026 to Mar 22, 2027, are this season's",
+  "The Chinese version of the official home page says night skiing is available, but the Japanese ski area page says there's no night skiing; this page follows the Japanese version",
+  "The official site doesn't say whether chairlift prices include tax, give the children's age range, or say whether preschool children ride free",
+  "The official site doesn't say how much the ropeway discount is when you show a city bus 1-day pass",
+  "The official site doesn't give the Hokkaido ski season net discounts",
+  "Lawson Ticket couldn't be reached, so whether it sells tickets wasn't confirmed"
+ ],
+ "ov": {
+  "price": "¥3,500 (window)",
+  "how": "On site only; for just a few runs, buy ¥500 single rides",
+  "plat": "No lift tickets found (lessons only)"
+ },
+ "faq": [
+  [
+   "How much are Otaru Tenguyama lift tickets? Can I buy online?",
+   "For 2026-27, a chairlift 1-day ticket is ¥3,500 (the same for 60 and over; children ¥3,000) and a single ride is ¥500, sold on site only. The official site has no online sales, and SURF&SNOW wasn't selling them on Dec 4 either."
+  ],
+  [
+   "Can I take my skis on the Otaru Tenguyama ropeway?",
+   "No. The official site says skiers and snowboarders can only ride the pair chairlift, not the sightseeing ropeway. The ¥2,000 ropeway return is for sightseeing; in winter (Nov 28, 2026 to Mar 28, 2027) it runs until 8 pm."
+  ],
+  [
+   "How do I get from Otaru Station to Tenguyama?",
+   "From stop 4 at the bus terminal in front of Otaru Station, take the Chuo Bus Tenguyama Ropeway line (route 9), about 20 minutes, ¥240 one way; a city bus 1-day pass is ¥800. From Sapporo, take the JR rapid (about 40 minutes) or the express bus (about 60 minutes) to Otaru first."
+  ]
+ ],
+ "_h": "c3a9f5d0"
+}

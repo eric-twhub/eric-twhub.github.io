@@ -1,0 +1,202 @@
+{
+ "name": "Hakodate Nanae Snow Park",
+ "desc": "Hakodate Nanae Snow Park lift tickets for the 2026-27 season: ¥5,800 for a 1-day ticket at the window, ¥5,300 on WAmazing, linked from the official site (valid from Dec 19); elementary school children with family ride free. Each item with a link to the official source.",
+ "lede": "Hakodate Nanae Snow Park is on Mt. Yokotsu, north of Onuma Quasi-National Park, about 50 minutes by car from central Hakodate. A 3,319 m gondola goes straight to the summit, and you can ski about 4 km from the top to the base on mostly gentle slopes, which suits beginners, intermediates and families. Elementary school children with family ride the lifts and gondola free all day, the biggest saving on this page.",
+ "answer": "For adults, the 1-day ticket on WAmazing, linked from the official site, is cheapest: ¥5,300 (¥5,800 at the window, saving ¥500), valid from Dec 19. From Dec 12 to 18 you can only buy at the window for ¥5,800.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 31, 2027 (planned), 9 am to 5 pm; night skiing on Fridays, Saturdays and Sundays from Jan 2 to Feb 28, 2027, 5 pm to 9 pm (planned)"
+ },
+ "tax": "The official 2026-2027 season guide says all prices include tax; the price table on the official home page doesn't say.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "Chairlift + gondola 1-day ticket, 9 am to 5 pm, not including night skiing. The general ticket is for ages 16 to 59. The online price is WAmazing's, linked from the official ticket page (adults 13 and over, valid Dec 19, 2026 to Mar 31, 2027, exchanged at the ticket office on site). The early-bird banner on the official home page gives the 1-day full price as ¥6,000, which doesn't match the ¥5,800 in the price table and season guide.",
+ "other_tickets": [
+  {
+   "name": "1DAY FREE PASS (day + night, 9 am to closing)",
+   "price": "Window ¥7,300 (60 and over and junior high school students ¥5,800); WAmazing '1-day + night' ¥6,800 (Jan 2 to Feb 28 only)"
+  },
+  {
+   "name": "5-hour ticket (from the time of purchase)",
+   "price": "¥5,300 (60 and over and junior high school students ¥4,200)"
+  },
+  {
+   "name": "Night ticket (5 pm to 9 pm, Fridays, Saturdays and Sundays)",
+   "price": "¥3,500"
+  },
+  {
+   "name": "Gondola one way (up)",
+   "price": "¥2,000"
+  },
+  {
+   "name": "Gondola return (no skiing, to see the rime ice)",
+   "price": "¥2,500"
+  },
+  {
+   "name": "Chairlift single ride",
+   "price": "¥800"
+  },
+  {
+   "name": "1-day ticket + lunch set (asoview!)",
+   "price": "¥6,300 (a ¥5,800 1-day ticket + one set meal up to ¥1,500, tax included)"
+  },
+  {
+   "name": "Reservation-only gear-free set (skis or board + boots + wear + 1-day ticket)",
+   "price": "General ¥15,000, 60 and over and junior high school students ¥13,000, children ¥7,000; book in advance, not available Dec 29 to Jan 3"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "WAmazing online 1-day ticket",
+   "detail": "¥5,300, saving ¥500 on the ¥5,800 window price. Valid Dec 19, 2026 to Mar 31, 2027, not including night skiing; exchange at the ticket office in the center building. Free cancellation until Mar 31 (not after 180 days from purchase). Bring a phone with internet access to exchange it on site. The official ticket page links to WAmazing."
+  },
+  {
+   "way": "Elementary school children with family ride free all day",
+   "detail": "Chairlifts and the gondola are free all day for elementary school age and under when with family; school trips and groups are charged separately."
+  },
+  {
+   "way": "60 and over and junior high school students: buy at the window",
+   "detail": "Their 1-day ticket is ¥4,600, cheaper than WAmazing's ¥5,300 adult price (WAmazing's adult covers 13 and over); ID required."
+  },
+  {
+   "way": "Early-bird 1-day ticket (ended)",
+   "detail": "The 2026-27 early-bird 1-day ticket was only sold in October (¥4,000) and November (¥5,000, 4,000 tickets, until Nov 30), and has ended; look out for it next autumn."
+  },
+  {
+   "way": "Day and night: the 1DAY FREE PASS",
+   "detail": "¥7,300 at the window, ¥2,000 less than a ¥5,800 1-day ticket plus a ¥3,500 night ticket (¥9,300); ¥6,800 on WAmazing (Jan 2 to Feb 28). Night skiing is on Fridays, Saturdays and Sundays only."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price table, the ticket page nor the season guide mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Chairlifts and the gondola are free for elementary school age and under when with family, and preschool children are free. 60 and over and junior high school students: 1-day ¥4,600, 1DAY FREE PASS ¥5,800, 5-hour ¥4,200, with ID or a student card. The general ticket is for ages 16 to 59."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the Japanese home page, the English page or the season guide)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing (linked from the official site)",
+   "status": "On sale",
+   "price": "1-day ¥5,300 (full price ¥5,800); 1-day + night ¥6,800 (full price ¥7,300)",
+   "cond": "See the ways to buy above; the 1-day ticket is valid Dec 19 to Mar 31, adults 13 and over."
+  },
+  {
+   "channel": "asoview! (linked from the official site)",
+   "status": "On sale",
+   "price": "1-day + lunch ¥6,300; 5-hour + lunch ¥5,800",
+   "cond": "No discount on the 1-day ticket alone; no cancellations, refunds or date changes; includes a ¥500 discount voucher for a rental set."
+  },
+  {
+   "channel": "Rakuten Ticket (linked from the official site)",
+   "status": "Not found",
+   "cond": "The October (¥4,000) and November (¥5,000) early-bird 1-day tickets sold out and ended; on Dec 4 the page said sales had ended."
+  },
+  {
+   "channel": "Webket (linked from the official site)",
+   "status": "Not found",
+   "cond": "On Dec 4 the page said nothing was on sale."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the discount lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not linked from the official site, and no lift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Shin-Hakodate-Hokuto Station (Hokkaido Shinkansen)",
+   "how": "The resort's free winter shuttle bus from the north exit, via Onuma-Koen Station; only one departure from Shin-Hakodate-Hokuto at 9:10, with returns to Shin-Hakodate-Hokuto at 13:45 and 16:20",
+   "time": "About 35 min (leaves 9:10, arrives 9:45)",
+   "price": "Free",
+   "reserve": "The official site doesn't say whether booking is needed or give this season's operating period"
+  },
+  {
+   "from": "Hakodate Station",
+   "how": "JR Hakodate Main Line local train to Onuma or Onuma-Koen Station, then the free shuttle bus (from Onuma-Koen Station at 9:30, 10:40 and 12:05; returning from the resort at 13:45, 15:10 and 16:20)",
+   "time": "About 40 min from Hakodate to Onuma, then about 15 min by bus",
+   "price": "JR fare not listed on the official site; the shuttle is free",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR limited express to Onuma-Koen Station, then the free shuttle bus",
+   "time": "About 2 hr 50 min from Sapporo to Onuma-Koen Station",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately"
+  },
+  {
+   "from": "Hakodate Airport",
+   "how": "By car",
+   "time": "About 1 hour (about 50 min from central Hakodate, about 15 to 20 min from the Onuma-Koen IC)",
+   "price": "Free parking, about 2,000 spaces, open 24 hours",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Hokkaido Shinkansen to Shin-Hakodate-Hokuto Station, then the free shuttle bus",
+   "time": "About 4 hours from Tokyo to Shin-Hakodate-Hokuto",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The free shuttle leaves Shin-Hakodate-Hokuto Station only once, at 9:10 am; all other departures are from Onuma-Koen Station. If you're coming by Shinkansen, time it carefully: miss it and you'll have to take JR to Onuma-Koen Station first."
+  },
+  {
+   "text": "The WAmazing 1-day ticket is only valid from Dec 19; during the opening week, Dec 12 to 18, you can only buy at the window for ¥5,800."
+  },
+  {
+   "text": "Family members who don't ski can take the gondola up and back for ¥2,500 to see the rime ice, and there's a restaurant, PEAK CAFE, at the top; elementary school age and under ride free with family."
+  },
+  {
+   "text": "Night skiing is only on Fridays, Saturdays and Sundays from Jan 2 to Feb 28; to ski from morning to night, the 1DAY FREE PASS saves ¥2,000 on a 1-day ticket plus a night ticket."
+  },
+  {
+   "text": "Junior high school students and 60 and over pay less at the window (¥4,600), so don't buy them WAmazing's ¥5,300 adult ticket along with the adults."
+  }
+ ],
+ "unverified": [
+  "The early-bird banner on the official home page gives the 1-day full price as ¥6,000, but the home page price table, the 2026-2027 season guide and Rakuten Ticket all say ¥5,800",
+  "The notes on the official ticket page still say 'valid from the 2025 opening day to the 2026 closing day', which looks like last season's text left unchanged",
+  "The official site doesn't give this season's free shuttle operating period or say whether booking is needed",
+  "The resort's official site doesn't give JR fares from Hakodate, Sapporo or Tokyo",
+  "The official site doesn't mention an IC ticket card deposit or the Ikon or Epic passes",
+  "Lawson Ticket couldn't be reached, so whether it sells tickets wasn't confirmed"
+ ],
+ "ov": {
+  "price": "¥5,300 (WAmazing) / ¥5,800 (window)",
+  "how": "Buy on WAmazing, linked from the official site; valid from Dec 19",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Hakodate Nanae lift tickets cheapest?",
+   "For adults, the 1-day ticket on WAmazing, linked from the official ticket page, is ¥5,300, ¥500 less than ¥5,800 at the window; valid Dec 19, 2026 to Mar 31, 2027, with free cancellation until Mar 31. Junior high school students and 60 and over pay even less at the window (¥4,600), and elementary school children with family ride free."
+  ],
+  [
+   "How do I get from Hakodate to Hakodate Nanae Snow Park?",
+   "Take the JR Hakodate Main Line from Hakodate Station to Onuma-Koen Station (about 40 minutes from Hakodate to Onuma), then the resort's free shuttle bus, about 15 minutes; it leaves Onuma-Koen Station at 9:30, 10:40 and 12:05. By car it's about 50 minutes from central Hakodate, with free parking."
+  ],
+  [
+   "When is Hakodate Nanae open in 2026-27? Is there night skiing?",
+   "The official site says it opens Dec 12, 2026 and runs until Mar 31, 2027 (planned). Night skiing is on Fridays, Saturdays and Sundays from Jan 2 to Feb 28, 2027, 5 pm to 9 pm; a night ticket is ¥3,500."
+  ]
+ ],
+ "_h": "b74386d3"
+}
