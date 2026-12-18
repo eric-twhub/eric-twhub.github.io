@@ -1,0 +1,196 @@
+{
+ "name": "Akakura Kanko Resort",
+ "desc": "Akakura Kanko lift tickets for the 2026-27 season: ¥7,000 for a window 1-day ticket, ¥6,500 online on WAmazing Snow, which can be bought on the day; from Mar 23 the spring 1-day ticket is ¥4,000, with links to the official source.",
+ "lede": "Akakura Kanko is in Myoko Kogen, Niigata, rising from the long-established runs in front of the Akakura Kanko Hotel, and also has the 2,607 m six-seat Myoko Kogen Sky Cable ([ja:妙高高原スカイケーブル]); it's about 8 minutes from Myoko-Kogen IC with 1,000 free parking spaces beside the slopes, so it's easy by car. There's one price all season, so what matters is where you buy, and the spring 1-day ticket from Mar 23 is only ¥4,000.",
+ "answer": "WAmazing Snow, linked from the official site, is cheapest: a 1-day ticket is ¥6,500, ¥500 less than ¥7,000 at the window, and you can buy until 6 pm Japan time on the day; from Mar 23 the spring 1-day ticket at the window is ¥4,000.",
+ "season": {
+  "text": "Opens Dec 19, 2026 (the official site says 'planned'), open until May 5, 2027; spring prices from Mar 23"
+ },
+ "tax": "The official price table doesn't say whether prices include tax; the SURF&SNOW early-bird product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Opening to Mar 22, 2027"
+  },
+  {
+   "period": "Spring (Mar 23 to May 5, the official site says 'planned')"
+  }
+ ],
+ "day_note": "The official site calls it the 'resort 1-day ticket' ([ja:リゾート1日券]), valid on the gondola and chairlifts. The online price is WAmazing Snow's, linked from the official ticket section, with 1-day tickets valid until Mar 22; after buying, generate the QR code by the day of use and exchange it for an IC ticket at the ticket machines beside the Sky Cable boarding area. The official early-birds (¥4,000 by Oct 31, ¥4,500 by Nov 30) have ended.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (opening to Mar 22)",
+   "price": "Window ¥5,400; WAmazing ¥5,000"
+  },
+  {
+   "name": "2-day ticket (consecutive)",
+   "price": "Window ¥12,300; WAmazing ¥11,800"
+  },
+  {
+   "name": "3-day ticket (consecutive)",
+   "price": "Window ¥17,200; WAmazing ¥16,700"
+  },
+  {
+   "name": "Akakura Kanko + Akakura Onsen two-resort shared 1-day ticket (opening to Mar 22)",
+   "price": "Adults and junior high school ¥10,000; seniors and children ¥8,000"
+  },
+  {
+   "name": "Sky Cable ([ja:スカイケーブル]) sightseeing return",
+   "price": "Adults ¥2,500, children ¥1,500"
+  },
+  {
+   "name": "Season pass",
+   "price": "¥75,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "WAmazing Snow online tickets",
+   "detail": "1-day ticket ¥6,500 (window ¥7,000), children ¥4,700 (window ¥5,200); 2-day, 3-day and 4-hour tickets are also ¥400 to ¥500 cheaper. You can buy until 6 pm Japan time on the day of use, and cancel free until the day of use before the QR code is generated; once the QR code is generated, no cancellations. Junior high school and senior tickets aren't sold online; buy them at the window. WAmazing shows prices in local currency on its regional pages."
+  },
+  {
+   "way": "Go from Mar 23",
+   "detail": "Spring 1-day ticket ¥4,000 at the window, ¥3,000 less than ¥7,000 from opening to Mar 22."
+  },
+  {
+   "way": "Family sets",
+   "detail": "1 adult + 1 child ¥9,400, 2 adults + 1 child ¥14,900, 2 adults + 2 children ¥18,800, each extra child ¥3,900 (opening to Mar 22). Bought separately, 2 adults + 2 children is ¥24,400."
+  },
+  {
+   "way": "Bring children on the third Sunday of each month",
+   "detail": "On 'kids' ski day' ([ja:スキーこどもの日]) lifts are free for elementary school age and under, on Dec 20, Jan 17 and other dates; pick up an IC ticket at the ticket office."
+  },
+  {
+   "way": "Early-bird (ended)",
+   "detail": "Super early-bird ¥4,000 (to Oct 31) and early-bird ¥4,500 (Nov 1 to 30) have sold out for 2026-27; check again next autumn."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit. The WAmazing product page says the QR code is exchanged for an IC ticket at the ticket machines, also without mentioning a deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket (opening to Mar 22): junior high school and seniors (60 and over, bring proof of age) ¥6,000, elementary school ¥5,200, preschool children free; spring 1-day ticket junior high school and seniors ¥3,500, elementary school ¥2,500. WAmazing children's 1-day ticket ¥4,700; junior high school and senior tickets are window only."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective, and Akakura Kanko isn't on the Ikon Pass official 26/27 resort list either."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing Snow",
+   "status": "On sale",
+   "price": "1-day ¥6,500 (window ¥7,000)",
+   "cond": "The partner site listed in the official ticket section; buyable until 6 pm on the day of use, free cancellation before the QR code is generated."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The asoview! page linked from the official ticket section showed 'no tickets currently on sale' on Dec 4."
+  },
+  {
+   "channel": "asoview! hometown tax ([ja:故郷納税])",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site says lift tickets can be obtained through hometown tax donations, only for people paying Japanese resident tax; the page showed a bot check from Taiwan and couldn't be read."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Only the ¥4,000 and ¥4,500 early-bird 1-day tickets, whose sales ended on Nov 30; no regular 1-day tickets on Dec 4."
+  },
+  {
+   "channel": "Snow Navi ([ja:スノーナビ], lift-ticket.jp)",
+   "status": "On sale",
+   "price": "Season pass ¥75,000 (tax included)",
+   "cond": "Only season pass products, until Dec 18; no 1-day tickets."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Shinkansen + Myoko Sunshine Hotel stay + lift ticket from ¥42,300",
+   "cond": "Per person with 2 to a room, departing Feb 17 (as of Dec 3); hotel packages only, no same-day return plans."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching [ja:赤倉観光] only finds a sightseeing page, no bookable plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the environment used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station, then the Shinano Railway Kita-Shinano line to Myoko-Kogen Station",
+   "time": "About 2 hr 30 min",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Osaka",
+   "how": "To Kanazawa, then the Hokuriku Shinkansen to Joetsumyoko Station, then the Myoko Haneuma line to Myoko-Kogen Station",
+   "time": "About 5 hours",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Myoko-Kogen Station",
+   "how": "Myoko city bus Akakura line to Akakura Onsen ([ja:赤倉温泉入口] or [ja:赤倉銀座]), then the free AKAKAN shuttle to the Myoko Kogen Sky Cable",
+   "time": "City bus about 13 min (for example 8:15 to 8:28, 9:27 to 9:40); the free shuttle loops continuously 8:00 to 10:00",
+   "price": "City bus ¥380; AKAKAN shuttle free (for ski area guests, Dec 19 to Mar 22)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Narita or Haneda Airport",
+   "how": "Myoko Shuttle airport bus, stopping at Akakura Kanko",
+   "time": "The official site hasn't published 2026-27 times yet",
+   "price": "The official site hasn't published 2026-27 fares yet (the page shows 2025-26 fares, Haneda ¥11,500, Narita ¥12,500)",
+   "reserve": "Booking required; it doesn't run on days with no bookings"
+  }
+ ],
+ "tips": [
+  {
+   "text": "WAmazing Snow's ¥6,500 1-day ticket is ¥500 less than the window and can still be bought until 6 pm Japan time on the day; but once the QR code is generated it can't be cancelled, so in unsettled weather wait until you're about to leave to generate it."
+  },
+  {
+   "text": "The spring 1-day ticket from Mar 23 is only ¥4,000, and the ski area is open until May 5 (the official site says 'planned'), so spring break is the cheapest time."
+  },
+  {
+   "text": "From Myoko-Kogen Station take the city bus Akakura line to Akakura Onsen for ¥380, then the free AKAKAN shuttle up to the slopes; it runs daily Dec 19 to Mar 22, looping continuously from 8 am to 10 am."
+  },
+  {
+   "text": "With elementary school children, the third Sunday of each month (Dec 20, Jan 17 and so on) is 'kids' ski day', with free lifts for elementary school age and under."
+  },
+  {
+   "text": "The official site warns against buying lift tickets resold by individuals; buy at the ticket windows or the websites listed on the official site."
+  }
+ ],
+ "unverified": [
+  "The official price table doesn't say whether prices include tax",
+  "Neither the official site nor WAmazing says whether IC ticket cards have a deposit",
+  "The official site doesn't give taxi times or fares from Myoko-Kogen Station, or how to get between the Akakura Onsen city bus stop and the AKAKAN shuttle stop",
+  "The Myoko Shuttle airport bus page still shows 2025-26 times and fares",
+  "The asoview! hometown tax page showed a bot check from Taiwan, so its content couldn't be read",
+  "Whether spring 1-day tickets are cheaper online is unknown; WAmazing had no spring products on Dec 4"
+ ],
+ "ov": {
+  "price": "¥6,500 (WAmazing) / ¥7,000 (window)",
+  "how": "Buy online on WAmazing Snow, linked from the official site, even on the day until 6 pm",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "Where are Akakura Kanko lift tickets cheapest?",
+   "WAmazing Snow, linked from the official ticket section, has 1-day tickets at ¥6,500, ¥500 less than ¥7,000 at the window, buyable until 6 pm Japan time on the day of use. The official early-birds (¥4,000 and ¥4,500) ended on Nov 30, 2026."
+  ],
+  [
+   "How do I get from Tokyo to Akakura Kanko?",
+   "Take the Hokuriku Shinkansen to Nagano Station, then the Shinano Railway Kita-Shinano line to Myoko-Kogen Station, about 2 hours 30 minutes according to the official site; then the Myoko city bus Akakura line to Akakura Onsen (¥380), and the free AKAKAN shuttle up to the slopes."
+  ],
+  [
+   "When is Akakura Kanko open in 2026-27, and can I ski in spring?",
+   "The official site plans opening on Dec 19, 2026 and staying open until May 5, 2027. Spring prices apply from Mar 23, with an adult 1-day ticket at ¥4,000."
+  ]
+ ],
+ "_h": "116eac30"
+}

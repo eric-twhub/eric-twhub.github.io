@@ -1,0 +1,189 @@
+{
+ "name": "Ikenotaira Onsen Alpen Blick Ski Resort",
+ "desc": "Ikenotaira (Ikenotaira Onsen Alpen Blick) lift tickets for the 2026-27 season: ¥7,400 for a window 1-day ticket, with the early-bird e-ticket at ¥5,200 on SURF&SNOW and Snow Navi before Dec 18 the cheapest, then the SURF&SNOW special discount at ¥6,600 from Dec 19; free shuttle bus from Myoko-Kogen Station, each with a link to the official source.",
+ "lede": "Ikenotaira sits at the foot of Mt. Myoko with views of Lake Nojiri; its standout feature is very wide gentle slopes, with a 4 km long run from top to bottom, so beginners and families with children can ski with confidence. A ¥7,400 window 1-day ticket is moderate for the Myoko area, and buying an e-ticket in advance on Japanese ticket sites saves over ¥2,000 more.",
+ "answer": "Before Dec 18, buy the early-bird e-ticket 1-day ticket on SURF&SNOW or Snow Navi for ¥5,200 (window ¥7,400, saving ¥2,200, plus a ¥500 IC deposit paid on site); from Dec 19, the SURF&SNOW special discount is ¥6,600.",
+ "season": {
+  "text": "Opens Dec 19, 2026 (planned); the official site doesn't give a closing date, but online tickets and the free shuttle bus both run until Mar 28, 2027"
+ },
+ "tax": "The official price table says all listed prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early-bird (sold online until Dec 18, 2026, valid all season)"
+  },
+  {
+   "period": "Special discount (sold online Dec 19, 2026 to Mar 28, 2027)"
+  }
+ ],
+ "day_note": "The window 1-day ticket is one price all season, adults ¥7,400, plus a ¥500 IC card deposit (refunded when you return the card). The online prices are from ticket sites listed on the official site: the SURF&SNOW [ja:スマリフ] e-ticket early-bird ¥5,200 and from Dec 19 the special discount ¥6,600, both for 16 and over, with the deposit paid separately on site. The official 'My Number discount' ([ja:マイナ割]) 1-day ticket at ¥6,900 requires showing a physical Japanese My Number card, so overseas visitors can't use it.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket",
+   "price": "Window ¥13,300"
+  },
+  {
+   "name": "3-day ticket",
+   "price": "Window ¥18,800"
+  },
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥5,900; asoview! early-bird ¥4,900 (including ¥500 deposit)"
+  },
+  {
+   "name": "Single / 5-ride ticket (5 rides usable any time in the season)",
+   "price": "¥800 / ¥3,600"
+  },
+  {
+   "name": "Family ticket A (1 adult + 1 elementary school child) / B (2 adults + 1 child)",
+   "price": "¥10,000 / ¥16,300; each extra elementary school child ¥3,700"
+  },
+  {
+   "name": "Season pass (list price from Dec 1)",
+   "price": "Adults ¥71,000 (sold at the window)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird e-ticket before Dec 18",
+   "detail": "SURF&SNOW [ja:スマリフ] early-bird 1-day ticket ¥5,200 (on sale Oct 1 to Dec 18, 2026, valid all season, 16 and over), and Snow Navi, listed on the official site, is also ¥5,200. The ¥500 deposit is paid separately on site, and you verify and exchange at the window. asoview! and WAmazing list the early-bird at ¥6,100, but asoview! states this includes the ¥500 deposit, so the lift ticket is ¥5,600. None can be cancelled or refunded."
+  },
+  {
+   "way": "From Dec 19, buy the SURF&SNOW special discount",
+   "detail": "E-ticket special discount 1-day ticket ¥6,600 (on sale Dec 19, 2026 to Mar 28, 2027), ¥800 less than ¥7,400 at the window. Register a SURF&SNOW account first, and issue the ticket from your member page after buying."
+  },
+  {
+   "way": "Stay at Hotel Alpen Blick and buy at the front desk",
+   "detail": "The official FAQ says hotel guests buying lift tickets at the hotel front desk pay roughly half price or less (it varies by season), in principle after check-in, though you can buy ahead with proof of that day's stay. There are also stay plans that include lift tickets."
+  },
+  {
+   "way": "Designated Wednesdays: 'Ike-men DAY / Ike-jo DAY'",
+   "detail": "Men-only days Jan 6, Jan 20, Feb 3, Feb 17, Mar 3 and Mar 17, women-only days Jan 13, Jan 27, Feb 10, Feb 24 and Mar 10: adult 1-day ticket ¥6,200, only sold at the Kayaba ski area ticket office, excluding public holidays."
+  }
+ ],
+ "deposit": {
+  "text": "IC card deposit ¥500, refunded in cash when you return the card. Window and SURF&SNOW prices exclude the deposit; the asoview! early-bird price includes it."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: junior high school and seniors (60 and over) ¥6,200, elementary school ¥4,400; preschool children free. Age is your actual age on the opening day, Dec 19, 2026."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. Season pass holders get reciprocal discounts at about 30 partner ski areas (planned)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "E-ticket early-bird ¥5,200 (until Dec 18); special discount ¥6,600 (Dec 19 to Mar 28)",
+   "cond": "16 and over, account required, ¥500 deposit paid on site; the same-price physical ticket is only posted within Japan, not overseas."
+  },
+  {
+   "channel": "Snow Navi ([ja:スノーナビ])",
+   "status": "On sale",
+   "price": "E-ticket early-bird 1-day ¥5,200; e-ticket special discount 1-day marked 'COMING SOON'",
+   "cond": "An online ticket site listed on the official site; the product page details weren't read."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥6,100 (including ¥500 deposit)",
+   "cond": "On sale Oct 1 to Dec 18, 2026, valid Dec 19 to Mar 28, no cancellations; scan the QR code at the machines on site to issue the ticket."
+  },
+  {
+   "channel": "WAmazing Snow",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥6,100 (list price shown as ¥7,900)",
+   "cond": "The ticket site for overseas visitors listed on the official site, with multilingual pages; on sale Oct 1 to Dec 18, 2026, 16 and over, no cancellations."
+  },
+  {
+   "channel": "Rakuten Ticket ([ja:楽天チケット])",
+   "status": "Not found",
+   "cond": "Listed on the official site as an online ticket site; the product page wasn't checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the environment used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Myoko-Kogen Station",
+   "how": "Free shuttle bus run by the ski area (to Hotel Alpen Blick), boarding in front of the Myoko Kogen tourist information office about 50 m to the right of the station",
+   "time": "About 18 min (for example, leaves 8:45, arrives 9:03); outbound 8:45, 10:20, 11:50, 14:15, 15:15 and 16:25; 6 return buses from the ski area 8:11 to 15:51",
+   "price": "Free",
+   "reserve": "Not needed; runs Dec 19, 2026 to Mar 28, 2027 (planned)"
+  },
+  {
+   "from": "Tokyo, Yokohama, Narita Airport, Haneda Airport",
+   "how": "Overnight highway bus SNOW LINER SL181 (to Madarao and Akakura), getting off at [ja:妙高池の平]",
+   "time": "Departs Narita 21:20, Tokyo 23:50 and elsewhere, arriving at Myoko Ikenotaira 7:40 the next day",
+   "price": "Adults ¥10,500 to ¥13,500 (by date and boarding point)",
+   "reserve": "Booking required; runs Dec 25, 2026 to Mar 21, 2027"
+  },
+  {
+   "from": "Myoko-Kogen Station (other options)",
+   "how": "Myoko city bus Suginosawa line to the [ja:アルペンブリックスパ] stop, then about 5 min on foot; or call Kogen Taxi (0255-86-3141)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Taxi by phone, 6:00 to 23:30"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The early-bird e-ticket closes Dec 18: SURF&SNOW and Snow Navi's ¥5,200 is the cheapest 1-day ticket of the season, ¥2,200 less than the window; but it's non-refundable, so weigh it up when snow conditions are uncertain."
+  },
+  {
+   "text": "Watch the deposit when comparing: asoview!'s ¥6,100 already includes the ¥500 IC deposit, while SURF&SNOW's ¥5,200 doesn't, so you still pay ¥500 on site (refunded when you return the card)."
+  },
+  {
+   "text": "The official 'My Number discount' at ¥6,900 is only sold to holders of a Japanese My Number card, and the smartphone version doesn't count, so overseas visitors can't buy it."
+  },
+  {
+   "text": "By train, a free shuttle bus runs from Myoko-Kogen Station direct to the slopes with no booking; the last bus leaves the ski area at 15:51, so don't ski too late."
+  },
+  {
+   "text": "Driving, Kayaba car parks 1 and 2 and Alpen car park 2 charge ¥1,000 for cars at weekends, on public holidays and over New Year, cash only; free on weekdays."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give a closing date; online ticket validity and the shuttle bus both run to Mar 28, 2027",
+  "The Ike-men / Ike-jo event page title says 'every Wednesday' and 'women ¥5,400', but the text gives designated dates and ¥6,200 for women too; Mar 3 and Mar 17 are Ike-men DAY on the event page but Ike-jo DAY on the annual event calendar, so go by the on-site notices",
+  "WAmazing's page doesn't make clear whether the ¥6,100 early-bird includes the ¥500 deposit (its list price is ¥7,900, which equals the ¥7,400 window price plus the deposit)",
+  "Snow Navi product page details (sales deadline, deposit) weren't read; the e-ticket special discount price is marked COMING SOON",
+  "The product page doesn't say whether SURF&SNOW registration accepts overseas addresses or foreign mobile numbers",
+  "Whether asoview! has regular-price online tickets after Dec 19 wasn't found",
+  "The ski area's official site doesn't give the route or fare from Tokyo by Shinkansen to Myoko-Kogen Station",
+  "The opening discount (Dec 19 to 25) and final campaign (Mar 20 to 28) listed on the official site haven't been announced yet",
+  "Rakuten Ticket and jalan activities weren't checked"
+ ],
+ "ov": {
+  "price": "¥5,200 (early-bird online, until Dec 18) / ¥7,400 (window)",
+  "how": "Buy the early-bird e-ticket on SURF&SNOW or Snow Navi before Dec 18, then the SURF&SNOW special discount at ¥6,600",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "Where are Ikenotaira (Alpen Blick) lift tickets cheapest?",
+   "Before Dec 18, 2026, the early-bird e-ticket 1-day ticket on SURF&SNOW or Snow Navi at ¥5,200 is cheapest, against ¥7,400 at the window; from Dec 19 the SURF&SNOW special discount is ¥6,600. The ¥500 deposit is paid separately on site and refunded when you return the card."
+  ],
+  [
+   "How do I get from Myoko-Kogen Station to Ikenotaira?",
+   "The ski area runs a free shuttle bus daily from Dec 19, 2026 to Mar 28, 2027 (planned), leaving from the tourist information office in front of Myoko-Kogen Station, about 18 minutes to the slopes, with no booking. The first outbound bus is 8:45, and the last return bus leaves the ski area at 15:51."
+  ],
+  [
+   "When is Ikenotaira open in 2026-27?",
+   "The official site announced opening on Saturday, Dec 19, 2026, subject to weather and snow. It doesn't give a closing date, but online ticket validity and the free shuttle bus both run to Mar 28, 2027."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥6,600 (SURF&SNOW special discount) / ¥7,400 (window)",
+    "how": "SURF&SNOW special discount e-ticket, plus a ¥500 IC deposit on site"
+   },
+   "answer": "The early-bird closed on Dec 18; the SURF&SNOW special discount 1-day ticket at ¥6,600 is now cheapest, ¥800 less than ¥7,400 at the window, plus a ¥500 IC deposit paid on site."
+  }
+ ],
+ "_h": "00f9ef53"
+}

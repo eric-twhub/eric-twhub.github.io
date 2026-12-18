@@ -1,0 +1,179 @@
+{
+ "name": "Akakura Onsen Ski Resort",
+ "desc": "Akakura Onsen lift tickets for the 2026-27 season: ¥7,000 for a window 1-day ticket, ¥6,000 for the asoview! super discount, saving ¥1,000; elementary school ¥2,500 all season, and the all-mountain ticket with Akakura Kanko ¥10,000, each with a link to the official source.",
+ "lede": "Akakura Onsen Ski Resort sits just above the Akakura Onsen hot spring town in Myoko Kogen, connected to the neighbouring Akakura Kanko Resort, about 8 minutes from Myoko-Kogen IC. Night skiing runs until 9 pm and an elementary school 1-day ticket is only ¥2,500 all season, so it suits families with children staying in the onsen town.",
+ "answer": "asoview!'s super discount 1-day ticket at ¥6,000 is cheapest, ¥1,000 less than ¥7,000 at the window; to ski over at neighbouring Akakura Kanko too, buy the all-mountain shared ticket for ¥10,000.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 31, 2027, 8:30 am to 4:30 pm; night skiing Dec 19 to Mar 14, 5 pm to 9 pm (the official site says there are rest days)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (1-day ticket, 8:30 am to 5 pm)"
+  },
+  {
+   "period": "All season (1day passport, 8:30 am to 9 pm including night skiing)"
+  }
+ ],
+ "day_note": "The 1-day ticket only covers Akakura Onsen Ski Resort's chairlifts, not neighbouring Akakura Kanko Resort. The ¥6,000 online price is asoview!'s 'super discount' ([ja:超特割]), on sale Dec 1 to Mar 31, for adults (high school and up), no cancellations. The WAmazing 1-day ticket linked from the official ticket page is priced at NT$1,436 on the Traditional Chinese page, about ¥7,000 at the page's rate, the same as the window.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "¥6,500"
+  },
+  {
+   "name": "Night ticket (5 pm to 9 pm)",
+   "price": "¥3,500"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥800 (valid until the day after purchase)"
+  },
+  {
+   "name": "Akakura all-mountain shared 1-day ticket (Akakura Onsen + Akakura Kanko)",
+   "price": "Adults ¥10,000; seniors and elementary school ¥8,000; on sale Dec 19 to Mar 22"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥70,000; seniors and junior high school ¥60,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "asoview! super discount 1-day ticket",
+   "detail": "Adults ¥6,000 (window ¥7,000), valid any day of the season, Dec 12 to Mar 31 (8:30 am to 4:30 pm), tax included; no cancellations, refunds or date changes, and not valid at Akakura Kanko. Show the e-ticket at the ticket office to exchange it for a lift ticket."
+  },
+  {
+   "way": "Elementary school ¥2,500 all season",
+   "detail": "Elementary school 1-day ticket and 1day passport both ¥2,500; preschool children free. The third Sunday of each month is 'kids' ski day' ([ja:スキーこどもの日]), when elementary school children ride free (the brochure lists December, January, February and March)."
+  },
+  {
+   "way": "Want to ski both Akakuras? All-mountain shared ticket",
+   "detail": "Akakura Onsen + Akakura Kanko shared 1-day ticket ¥10,000 (seniors and elementary school ¥8,000), on sale Dec 19 to Mar 22. Buying separately is ¥7,000 plus an Akakura Kanko ticket; if you only ski one side you don't need it."
+  },
+  {
+   "way": "Afternoon or evening only",
+   "detail": "5-hour ticket ¥6,500, night ticket ¥3,500 (5 pm to 9 pm); to ski from day into night, the 1day passport is ¥8,500."
+  },
+  {
+   "way": "Next year, remember the early-bird",
+   "detail": "This season's Rakuten Ticket early-bird 1-day ticket was ¥4,000 in September, ¥5,000 in October and ¥6,000 in November (list price ¥7,000), and ended on Nov 30."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says online tickets are exchanged at a ticket machine for an IC card lift ticket, but doesn't mention an IC card deposit."
+ },
+ "kids_senior": {
+  "text": "Seniors (60 and over) and junior high school 1-day ticket ¥5,600; elementary school (including 6th grade) ¥2,500; preschool children free. For non-adult tickets show proof of age. WAmazing's categories are adults 16 and over, junior high school 13 to 15, seniors 60 and over."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the Japanese home page, English page nor ticket page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Super discount 1-day ¥6,000 (list price ¥7,000)",
+   "cond": "On sale Dec 1 to Mar 31, tax included, no cancellations; not valid at Akakura Kanko. The dedicated asoview! page linked from the official ticket page currently says no tickets are on sale; the super discount is on the asoview! shop page."
+  },
+  {
+   "channel": "WAmazing (official foreign-language ticket entry)",
+   "status": "On sale",
+   "price": "1-day NT$1,436, 5-hour NT$1,333 (Traditional Chinese page)",
+   "cond": "About ¥7,000 and ¥6,500 at the page's rate, the same as the window; valid until Mar 22, no cancellations."
+  },
+  {
+   "channel": "Rakuten Ticket ([ja:楽天チケット])",
+   "status": "Not found",
+   "cond": "Linked from the official ticket page; the September to November early-bird 1-day tickets have ended, and only season passes are listed now."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Searching [ja:赤倉] only finds early-bird tickets for neighbouring Akakura Kanko Resort, not Akakura Onsen."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket plans for the keyword [ja:赤倉温泉スキー場]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached and no products were found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station, then the Shinano Railway Kita-Shinano line to Myoko-Kogen Station, then the Myoko city bus Akakura line",
+   "time": "About 1 hr 40 min by Shinkansen + about 40 min by rail + about 15 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Joetsumyoko Station (Hokuriku Shinkansen)",
+   "how": "Echigo Tokimeki Railway to Myoko-Kogen Station, then the city bus",
+   "time": "About 40 min by rail + about 15 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Myoko-Kogen Station (bus times)",
+   "how": "Myoko city bus Akakura line to the [ja:赤倉銀座] or [ja:赤倉温泉入口] stop",
+   "time": "About 15 to 20 min; 9 buses a day, departing 7:09 to 19:13",
+   "price": "Fare not on the timetable",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "Joshin-etsu Expressway Myoko-Kogen IC",
+   "time": "About 8 min",
+   "price": "Akakura and Ginrei car parks free (1,300 spaces in all)",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Akakura Onsen and neighbouring Akakura Kanko are two different ski areas and their tickets aren't interchangeable; check the resort name before buying online, as wrong purchases can't be refunded."
+  },
+  {
+   "text": "An elementary school 1-day ticket is ¥2,500 all season, and on the third Sunday of each month elementary school children ride free, which makes it good value with children."
+  },
+  {
+   "text": "A free loop bus runs from the Akakura car park to the Yodel and Kumado entrances, about every 20 minutes."
+  },
+  {
+   "text": "In winter (Dec 1 to Mar 31) the city bus doesn't run between the Akakura foot bath and [ja:赤倉銀座]; get off at [ja:赤倉銀座] or [ja:赤倉温泉入口]."
+  }
+ ],
+ "unverified": [
+  "Closing date: the official site says Mar 31, the Rakuten Ticket page Mar 28 (planned), and the WAmazing 1-day ticket is only valid to Mar 22",
+  "Number of runs: the official home page says 16, asoview! and the Akakura Onsen tourism association say 17",
+  "Night skiing rest days: the official site says 'there are rest days' without listing dates, while the Rakuten Ticket page says no closures during the season",
+  "The asoview! product page mentions a reservation-based shuttle from Myoko-Kogen Station (about 12 minutes), which isn't explained on the official access page",
+  "The city bus timetable doesn't give fares",
+  "The official price page doesn't say whether prices include tax or mention an IC card deposit",
+  "WAmazing only shows local-currency prices; yen amounts are converted at the page's rate (JPY100 = TWD20.51)"
+ ],
+ "ov": {
+  "price": "¥6,000 (asoview!) / ¥7,000 (window)",
+  "how": "Buy the super discount on asoview!, usable any time in the season",
+  "plat": "Klook has lift + lunch tickets"
+ },
+ "faq": [
+  [
+   "Where are Akakura Onsen lift tickets cheapest?",
+   "asoview!'s super discount 1-day ticket at ¥6,000, ¥1,000 less than ¥7,000 at the window, valid any day from Dec 12, 2026 to Mar 31, 2027, but non-cancellable and not valid at neighbouring Akakura Kanko."
+  ],
+  [
+   "Can I share lift tickets between Akakura Onsen and Akakura Kanko?",
+   "Single-resort tickets can't be shared. To ski both, buy the Akakura all-mountain shared 1-day ticket: adults ¥10,000, seniors and elementary school ¥8,000, on sale Dec 19, 2026 to Mar 22, 2027."
+  ],
+  [
+   "How do I get from Tokyo to Akakura Onsen?",
+   "Hokuriku Shinkansen to Nagano, about 1 hour 40 minutes, then the Shinano Railway to Myoko-Kogen Station, about 40 minutes, then the city bus Akakura line, about 15 minutes. Alternatively ride to Joetsumyoko Station and take the Echigo Tokimeki Railway, about 40 minutes, to Myoko-Kogen Station."
+  ]
+ ],
+ "_h": "81acb7c4"
+}

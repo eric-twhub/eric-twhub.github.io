@@ -1,0 +1,192 @@
+{
+ "name": "Madarao Kogen Ski Resort",
+ "desc": "Madarao Kogen lift tickets for the 2026-27 season: ¥9,000 for a window 1-day ticket, only ¥7,000 for the early-bird on GoNagano or SURF&SNOW before Dec 11, also valid at Tangram; plus how to take the bus from Iiyama Station.",
+ "lede": "Madarao Kogen is in northern Nagano by the Niigata border, about 20 to 30 minutes by bus from Iiyama Station on the Hokuriku Shinkansen; its snow is all natural, and the official site calls its number of tree runs among the largest in Japan, suiting anyone after ungroomed powder and tree skiing. The 1-day ticket is called the 'Mountain Pass' ([ja:マウンテンパス]) and covers both Madarao Kogen and neighbouring Tangram, so compare channels for both when pricing.",
+ "answer": "Before Dec 11 the early-bird is cheapest: a 1-day ticket on GoNagano or SURF&SNOW for ¥7,000, ¥2,000 less than ¥9,000 at the window; the same early-bird under the Tangram name is sold on SURF&SNOW until Dec 18.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 28, 2027 (not linked with Tangram Dec 12 to 18 and Mar 23 to 28)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Dec 12, 2026 to Mar 28, 2027; the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The 1-day ticket is the 'Mountain Pass' (Madarao all-mountain shared), valid on all Madarao Kogen and Tangram chairlifts 8:30 am to 4:30 pm, not night skiing; adults are junior high school age and up. The online column is the early-bird price: GoNagano sells until Dec 11, 2026, and SURF&SNOW says while stocks last; the online price on the official Webket after Dec 12 couldn't be read.",
+ "other_tickets": [
+  {
+   "name": "Mountain Pass 2-day ticket",
+   "price": "¥17,000"
+  },
+  {
+   "name": "Mountain Pass 3-day ticket",
+   "price": "¥24,000"
+  },
+  {
+   "name": "Madarao-area-only 5-hour ticket (not Tangram, night skiing OK, usable in parts all season)",
+   "price": "¥7,400"
+  },
+  {
+   "name": "Madarao-area-only afternoon 3-hour ticket (on sale from 12 pm)",
+   "price": "¥4,400"
+  },
+  {
+   "name": "Night ticket (from 4:30 pm, Madarao Kogen only)",
+   "price": "¥3,500; night skiing only on dates announced on the official site, such as Dec 26 to Jan 2, Jan 9 and Jan 10"
+  },
+  {
+   "name": "Single chairlift ride",
+   "price": "¥700"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird before Dec 11",
+   "detail": "GoNagano (run by the Nagano prefectural tourism organization, linked from the official ticket page) early-bird 1-day ticket ¥7,000, on sale until Dec 11, 2026, valid all season, exchanged at the Madarao Kogen ticket office with a ¥500 IC card deposit. SURF&SNOW's Madarao Kogen early-bird is also ¥7,000, sold while stocks last, and the product page says it goes straight through the gates with no exchange. Neither is refundable."
+  },
+  {
+   "way": "SURF&SNOW tickets entering from Tangram",
+   "detail": "Madarao all-mountain 1-day ticket under the Tangram name: early-bird ¥7,000 until Dec 18; from Dec 19, 2026 to Mar 22, 2027 an advance ticket at ¥8,500, ¥500 less than the window. Both must enter from Tangram, verified and exchanged at the window, with a ¥500 IC card deposit."
+  },
+  {
+   "way": "Official Webket online tickets",
+   "detail": "The official site says buying online skips the queue and you can still buy up to 15 minutes before collection on the day, then exchange for an IC card at the Madarao Kogen ticket machines (not at Tangram); credit card, PayPay or Alipay, no cancellations or refunds. The Webket page was blocked from Taiwan, so prices couldn't be read."
+  },
+  {
+   "way": "Half a day? Buy an hourly ticket",
+   "detail": "Madarao-area-only afternoon 3-hour ticket ¥4,400, 5-hour ticket ¥7,400, deducted by the hour and usable in parts all season, including night skiing; but not valid on Tangram's chairlifts."
+  }
+ ],
+ "deposit": {
+  "text": "IC card deposit ¥500, added on top of the ticket price and refunded when you return the card (it must be reusable). Return it at any ticket office; there's also an automatic card return machine at the coffee truck in day-visitor car park 7."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: seniors (55 and over) ¥8,500, children (6 to 12) ¥6,000, age 5 and under ¥1,000 (not free). From December 2026 to March 2027, the third Sunday of each month is 'kids' ski day' ([ja:スキーこどもの日]), free for elementary school age and under, but you need a voucher from a dedicated website first (not yet published)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. Shared season passes include Madarao all-mountain, Mt.3 Pass (Madarao, Shiga Kogen Yakebitaiyama, Okushiga Kogen) and NAGANO 7 (7 Kita-Shinshu ski areas); there's also the Madarao + Myoko Suginohara shared 5-day ticket (5 Days Snow Pass, sold on WAmazing, price couldn't be read)."
+ },
+ "jp_channels": [
+  {
+   "channel": "GoNagano Smart Pass ([ja:スマートパス], linked from the official site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,000 (list price ¥9,000)",
+   "cond": "On sale until Dec 11, 2026, valid all season; junior high school age and up; exchanged at the Madarao Kogen ticket office with a ¥500 IC card deposit; non-refundable."
+  },
+  {
+   "channel": "SURF&SNOW (Madarao Kogen)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,000 (list price ¥9,000, tax included)",
+   "cond": "While stocks last; junior high school age and up; must enter from Madarao Kogen, straight through the gates; not valid for night skiing."
+  },
+  {
+   "channel": "SURF&SNOW (Tangram name)",
+   "status": "On sale",
+   "price": "Early-bird ¥7,000 (until Dec 18); advance ¥8,500 (Dec 19 to Mar 22, 2027)",
+   "cond": "SURF&SNOW account required; must enter from Tangram, verified and exchanged at the window; ¥500 IC card deposit."
+  },
+  {
+   "channel": "Official Webket",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Listed on the official site as the online ticket method; the Webket page was blocked from Taiwan (403)."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Madarao Kogen only has a sightseeing page with outdated prices and no plans on sale; asoview! also has a Tangram early-bird 1-day ticket whose title doesn't say it's Madarao all-mountain."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Madarao Kogen lift ticket plans found in search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from the connection used for this check, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen 'Hakutaka' to Iiyama Station, then a bus",
+   "time": "About 110 min by Shinkansen (for example, Tokyo 6:28 to Iiyama 8:16)",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Iiyama Station",
+   "how": "From stop 1 at the Chikumagawa exit, take the express Madarao line, express Madarao Kogen - Tangram line or community bus Madarao line to Madarao Kogen Hotel",
+   "time": "Express about 20 to 25 min, community bus about 30 min",
+   "price": "Express ¥800 one way, community bus ¥500 (children half price), paid to the driver",
+   "reserve": "Not needed; runs Dec 12, 2026 to Mar 31, 2027 (express Madarao line to Mar 28), with few buses, so check the timetable first"
+  },
+  {
+   "from": "Iiyama Station (taxi)",
+   "how": "Taxi direct",
+   "time": "About 30 min",
+   "price": "About ¥5,000",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Kanazawa (from Osaka or Nagoya via the Hokuriku Shinkansen)",
+   "how": "Hokuriku Shinkansen 'Hakutaka' to Iiyama Station, then a bus",
+   "time": "For example, Kanazawa 8:16 to Iiyama 9:32",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Narita or Haneda Airport",
+   "how": "Myoko Shuttle direct airport bus (via Iiyama Station to Madarao, Tangram and Shin-Akakura)",
+   "time": "For example, Haneda 10:40 to Madarao 15:50",
+   "price": "The official site says from ¥11,000",
+   "reserve": "Booking required (operator's website)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The 1-day ticket (Mountain Pass) includes neighbouring Tangram's chairlifts, but the two aren't linked Dec 12 to 18 and Mar 23 to 28; even if you only want to ski Madarao, tickets under the Tangram name must be exchanged entering from Tangram."
+  },
+  {
+   "text": "The official 'My Number linked discount' 1-day ticket at ¥7,500 needs a Japanese My Number card to buy, and showing one at the ticket office doesn't count, so overseas visitors can't use it."
+  },
+  {
+   "text": "Madarao Kogen has no ATM or convenience store; the nearest ATMs are down in Iiyama city (within about 15 km), so withdraw cash first; the ticket offices take cards."
+  },
+  {
+   "text": "Buses at Iiyama Station leave from stop 1 at the 'Chikumagawa exit', not the 'Madarao exit'; from the Shinkansen ticket gates turn right and take the escalator down."
+  },
+  {
+   "text": "Age 5 and under still pay ¥1,000 for a 1-day ticket, it isn't free; to save, pick 'kids' ski day' on the third Sunday of each month, free for elementary school age and under (voucher needed first)."
+  }
+ ],
+ "unverified": [
+  "The official Webket ticket page was blocked from Taiwan (403), so whether the official online price after Dec 12 is cheaper than the window couldn't be read",
+  "SURF&SNOW's Madarao Kogen early-bird gives no sales deadline, only 'while stocks last'",
+  "The official price page doesn't say whether prices include tax",
+  "The official list of night skiing days breaks off after 'Jan 9, Jan 10,', so it's unclear whether more dates follow",
+  "The Myoko Shuttle 'from ¥11,000' is from the official access page; the linked operator page URL is still for the 22-23 season, and this season's prices weren't checked",
+  "The price of the Madarao + Suginohara 5 Days Snow Pass on WAmazing couldn't be read",
+  "The official site doesn't give Shinkansen fares from Tokyo or Kanazawa to Iiyama"
+ ],
+ "ov": {
+  "price": "¥7,000 (early-bird, until Dec 11) / ¥9,000 (window)",
+  "how": "Buy the early-bird on GoNagano or SURF&SNOW before Dec 11; after that, the SURF&SNOW advance ticket at ¥8,500 (entering from Tangram)",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Madarao Kogen lift tickets cheapest?",
+   "Before Dec 11, 2026, the early-bird 1-day ticket on GoNagano or SURF&SNOW at ¥7,000, ¥2,000 less than ¥9,000 at the window. The same early-bird under the Tangram name is sold on SURF&SNOW until Dec 18; from Dec 19, 2026 to Mar 22, 2027 it switches to an advance ticket at ¥8,500, exchanged entering from Tangram."
+  ],
+  [
+   "How do I get from Tokyo to Madarao Kogen?",
+   "Take the Hokuriku Shinkansen 'Hakutaka' to Iiyama Station, about 110 minutes, then the bus from stop 1 at the Chikumagawa exit to Madarao Kogen Hotel: the express takes about 20 to 25 minutes, ¥800 one way, and the community bus about 30 minutes, ¥500, running from Dec 12, 2026."
+  ],
+  [
+   "Can I ski Tangram with a Madarao Kogen 1-day ticket?",
+   "Yes. The 1-day 'Mountain Pass', ¥9,000 for adults, covers all Madarao Kogen and Tangram chairlifts 8:30 am to 4:30 pm; but the two aren't linked Dec 12 to 18, 2026 and Mar 23 to 28, 2027."
+  ]
+ ],
+ "_h": "c706e57d"
+}

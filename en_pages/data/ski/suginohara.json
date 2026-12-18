@@ -1,0 +1,167 @@
+{
+ "name": "Myoko Suginohara Ski Resort",
+ "desc": "Suginohara lift tickets for the 2026-27 season: ¥9,000 for a window 1-day ticket, with no early-bird or advance sales this year; the free member price is ¥8,200 and a 5-day shared ticket ¥40,000, with links to the official source.",
+ "lede": "Suginohara is a Myoko ski area run by Prince Hotels, with 1,124 m of vertical and long runs for anyone who wants to cruise all the way down, and it's an Ikon Pass partner. For 2026-27 it has stopped selling season passes, early-bird and advance tickets, and cut parking from about 1,800 spaces to about 370, all paid, which the official site says is to keep the slopes less crowded; a 1-day ticket is one price all season.",
+ "answer": "For a single day you can only buy at the window, ¥9,000 for a 1-day ticket; with the free SEIBU PRINCE CLUB membership it's ¥8,200, ¥800 less. For several days, WAmazing Snow's Madarao & Suginohara 5-day shared ticket is ¥40,000 (¥8,000 a day on average).",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 28, 2027 (the official site lists only one 'on season' period)"
+ },
+ "tax": "The official price table says prices include tax.",
+ "day_adult": [
+  {
+   "period": "All season (Dec 19, 2026 to Mar 28, 2027)"
+  }
+ ],
+ "day_note": "A 1-day ticket valid on the gondola and chairlifts, 8:30 am to 4 pm. For 2026-27 the official site has stopped early-bird and advance 1-day ticket sales; the official ticket page only lists WAmazing Snow, which only has the 5-day shared ticket, no single-day tickets. SEIBU PRINCE CLUB member 1-day ticket ¥8,200.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (from 10 am)",
+   "price": "¥8,000 (no member price listed on the official site)"
+  },
+  {
+   "name": "2-day ticket",
+   "price": "¥17,000"
+  },
+  {
+   "name": "Point tickets (valid all season)",
+   "price": "Chairlift ride ¥1,100, high-speed chairlift ride ¥2,200, gondola up ¥3,300"
+  },
+  {
+   "name": "Madarao & Suginohara shared 5Days Snow Pass",
+   "price": "Adults ¥40,000 (any 5 days at Suginohara or Madarao Kogen / Tangram)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Join SEIBU PRINCE CLUB",
+   "detail": "The official site says there's no joining or annual fee and you can join straight away; member 1-day ticket ¥8,200 (regular ¥9,000), seniors and junior and senior high school members ¥7,800 (regular ¥8,400). The page explaining how to use the member price was blocked by a bot check from Taiwan, so confirm again before you go."
+  },
+  {
+   "way": "Madarao & Suginohara 5Days Snow Pass",
+   "detail": "¥40,000 for any 5 days at Suginohara or Madarao Kogen + Tangram, ¥8,000 a day on average, ¥1,000 less than a Suginohara window 1-day ticket. Only sold on WAmazing Snow, with no cancellations, refunds or date changes. On a Suginohara day collect the ticket with the QR code, no deposit; on a Madarao day exchange it at the Madarao Kogen ticket office with a ¥500 deposit."
+  },
+  {
+   "way": "Ikon Pass",
+   "detail": "26/27 Ikon Pass 7 days, Ikon Base Pass 5 days (not the Session Pass). No reservation; just scan at the gates."
+  },
+  {
+   "way": "Elementary school children free",
+   "detail": "The official site says lift tickets are free for elementary school age and under, so families only pay for adults."
+  }
+ ],
+ "deposit": {
+  "text": "1-day tickets collected at Suginohara with the 5Days Snow Pass have no deposit; the official price page doesn't say whether window 1-day tickets have a deposit."
+ },
+ "kids_senior": {
+  "text": "Seniors (55 and over, with proof) and junior and senior high school 1-day ticket ¥8,400, members ¥7,800; 4-hour ticket ¥7,500; 2-day ticket ¥15,800. Elementary school age and under free."
+ },
+ "passes": {
+  "text": "Ikon Pass: 26/27 Ikon Pass 7 days, Ikon Base Pass 5 days, no reservation. The Epic Pass and Mountain Collective aren't mentioned on the official site. The Mt.Myoko super season pass ([ja:スーパーシーズン券]) sold by the Myoko tourism management company is also valid (the official site doesn't give its price)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing Snow",
+   "status": "On sale",
+   "price": "Madarao & Suginohara 5Days Snow Pass ¥40,000",
+   "cond": "The only online channel listed on the official ticket page; on Dec 4 it only had this 5-day ticket, no Suginohara single-day ticket; no cancellations or refunds."
+  },
+  {
+   "channel": "Official early-bird and advance sales",
+   "status": "Not found",
+   "cond": "A Sep 17 official announcement said season passes, early-bird and advance 1-day tickets wouldn't be sold for 2026-27."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:杉ノ原]."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching [ja:杉ノ原] only finds a sightseeing page, no bookable plans."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Shinkansen + Myoko Sunshine Hotel stay + lift ticket from ¥42,300",
+   "cond": "Per person with 2 to a room, departing Feb 17 (as of Dec 3), choosing Akakura Kanko, Suginohara or both; hotel packages only, no same-day return plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the environment used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station (80 min), then the Shinano Railway Kita-Shinano line to Myoko-Kogen Station (47 min), then a taxi of about 10 min",
+   "time": "About 146 min (official diagram)",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Osaka",
+   "how": "JR Thunderbird to Tsuruga, then the Hokuriku Shinkansen to Joetsumyoko Station, then the Myoko Haneuma line to Myoko-Kogen Station",
+   "time": "About 262 min (official diagram)",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Myoko-Kogen Station",
+   "how": "Myoko city bus Suginosawa line, with some buses going into the Suginohara ski area (gondola station car park side): 8:15 to 8:31, 9:30 to 9:57, 11:45 to 12:12; returning from the ski area at 12:30, 14:55, 16:12 and 17:33",
+   "time": "About 16 to 27 min",
+   "price": "¥480 (children half price)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Akakura Onsen or Ikenotaira",
+   "how": "Mt. Myoko Local Shuttle, Akakura - Ikenotaira - Suginohara line (Dec 19 to Mar 24), for example Myoko Bus Terminal 7:50 to Suginohara 8:27",
+   "time": "About 37 min",
+   "price": "¥1,100 one way, cash or card on board",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "This year parking has been cut from about 1,800 spaces to about 370, paid all day: car park 1 is ¥2,000 and only bookable online for a set date, car park 2 is ¥1,000; a Nov 30 announcement postponed the booking system's launch. If you're driving, check the official announcements first."
+  },
+  {
+   "text": "The official 'deals and coupons' page still has 2025-26 coupons (valid to Mar 29, 2026), which don't apply to this year's prices."
+  },
+  {
+   "text": "The city bus Suginosawa line from Myoko-Kogen Station reaches the ski area for ¥480, but only some buses go in: outbound at 8:15, 9:30 and 11:45, so check the timetable first."
+  },
+  {
+   "text": "If you're staying in Akakura Onsen, the Mt. Myoko Local Shuttle goes direct to Suginohara for ¥1,100 a ride, also stopping at Akakura Kanko and Ikenotaira, so you can ski a different area each day."
+  }
+ ],
+ "unverified": [
+  "How to use the SEIBU PRINCE CLUB member price and whether overseas visitors can join: the explanation page was blocked by a bot check from Taiwan",
+  "The official site doesn't say whether window 1-day tickets have an IC deposit",
+  "The official site doesn't say whether there's spring operation after Mar 28",
+  "The city bus fare table PDF has no date",
+  "No usable search results were found for whether asoview! has Suginohara products",
+  "The official site doesn't give the price or sales points for the Mt.Myoko super season pass"
+ ],
+ "ov": {
+  "price": "¥9,000 (window) / ¥8,200 (member)",
+  "how": "Buy at the window, ¥800 less with the free membership; for several days, the 5-day shared ticket",
+  "plat": "No lift tickets found (Klook has the Ikon Pass)"
+ },
+ "faq": [
+  [
+   "Where are Suginohara lift tickets cheapest?",
+   "For 2026-27 the official site has stopped early-bird and advance sales, so single-day tickets are window only, ¥9,000 for a 1-day ticket; the SEIBU PRINCE CLUB member price is ¥8,200. For 5 days, WAmazing Snow's Madarao & Suginohara 5Days Snow Pass is ¥40,000, ¥8,000 a day on average."
+  ],
+  [
+   "How do I get from Myoko-Kogen Station to Suginohara?",
+   "Take the Myoko city bus Suginosawa line; some buses go into the ski area, leaving Myoko-Kogen Station at 8:15, 9:30 and 11:45, fare ¥480. By taxi, the official site says about 10 minutes."
+  ],
+  [
+   "Can I use the Ikon Pass at Suginohara?",
+   "Yes. The Ikon Pass official site for 26/27 says the Ikon Pass gets 7 days and the Ikon Base Pass 5 days, with no reservation; just scan at the gates."
+  ]
+ ],
+ "_h": "51a07cd1"
+}

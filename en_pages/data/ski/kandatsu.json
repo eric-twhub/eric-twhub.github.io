@@ -1,0 +1,213 @@
+{
+ "name": "Kandatsu Snow Resort",
+ "desc": "Kandatsu lift tickets for the 2026-27 season: the official early-bird 1-day ticket at ¥4,500 was only sold until Dec 10; after that, buying online by the day before is ¥5,300 on weekdays against ¥5,800 at the window, with a separate Saturday price, each with a link to the official source.",
+ "lede": "Kandatsu is only about 1 km from Yuzawa IC on the Kan-etsu Expressway and about 7 minutes by free shuttle bus from Echigo-Yuzawa Station's east exit, and on Fridays, Saturdays and days before holidays night skiing runs until 2 am, so it suits a same-day trip from Tokyo and skiing late into the night. Prices come in two levels, weekdays (including Sundays, public holidays and New Year) and Saturdays; online is cheaper than the window, and there's a weekday ladies' offer.",
+ "answer": "Before Dec 10, the early-bird 1-day ticket on the official site (asoview! ticket page) at ¥4,500 saved ¥1,300 against the ¥5,800 weekday window price and ¥2,300 against ¥6,800 on Saturdays; if you missed it, from Dec 19 buy online by the day before: ¥5,300 on weekdays and ¥5,800 on Saturdays.",
+ "season": {
+  "text": "Trial operation Dec 11 to 18, 2026; full operation Dec 19, 2026 to Mar 28, 2027; spring operation Mar 29 to Apr 11 (planned). Night skiing 6 pm to 2 am the next day, only on Fridays, Saturdays and days before holidays"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the 25-hour ticket page says tax included; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays, Sundays, public holidays, New Year (Dec 30 to Jan 3)"
+  },
+  {
+   "period": "Saturdays and designated days (Jan 10, Mar 21)"
+  },
+  {
+   "period": "40th anniversary price (Jan 12 to 15, Mar 23 to 26)"
+  },
+  {
+   "period": "Price test period (Jan 18 to 22, Feb 1 to 5)"
+  },
+  {
+   "period": "Trial operation (Dec 11 to 18)"
+  }
+ ],
+ "day_note": "The online price is on the asoview! ticket page linked from the official site, on sale from Dec 19; buying by the day before is cheaper, and on the day it's ¥5,500 on weekdays and ¥6,000 on Saturdays. For the 40th anniversary price, price test period and trial operation, the official site only lists window prices for 1-day tickets, not online prices. Sundays and public holidays are at the weekday price.",
+ "other_tickets": [
+  {
+   "name": "Early-bird 1-day ticket (bought by Dec 10)",
+   "price": "¥4,500 (adults only, Saturdays included, valid Dec 11 to Mar 28)"
+  },
+  {
+   "name": "Weekday ladies' offer ([ja:レディースデイ])",
+   "price": "¥3,800 = 1-day ticket + a crepe or Kami-no-Yu bath ticket + a face mask, window only"
+  },
+  {
+   "name": "Daytime 4-hour ticket",
+   "price": "Weekdays ¥4,700; Saturdays and designated days ¥4,900 (from the first gate)"
+  },
+  {
+   "name": "Night ticket, 6 pm to 2 am",
+   "price": "¥4,900; night 4-hour ticket ¥3,900"
+  },
+  {
+   "name": "Online weekday 1-day ticket + ¥1,200 on-site voucher",
+   "price": "¥6,400"
+  },
+  {
+   "name": "Online weekday 1-day ticket + 2 hours at Kami-no-Yu",
+   "price": "¥6,500"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,000 (valid on the day of purchase)"
+  },
+  {
+   "name": "25-hour ticket (deducted by the hour)",
+   "price": "¥25,000, limited to 100, and the official site says sold out"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird 1-day ticket before Dec 10",
+   "detail": "¥4,500, the same on weekdays, Saturdays and New Year, valid Dec 11, 2026 to Mar 28, 2027, best value on Saturdays (window ¥6,800). Only sold on the asoview! page linked from the official site, not by phone or at the window; adults only. Collect at the ticket machines on the 2nd floor of GROUND BASE by scanning the QR code. No cancellations, refunds or date changes, even if the season opens late or ends early."
+  },
+  {
+   "way": "Buy a 1-day ticket online by the day before (from Dec 19)",
+   "detail": "Weekdays, Sundays, public holidays and New Year ¥5,300 (window ¥5,800), Saturdays and Jan 10 and Mar 21 ¥5,800 (window ¥6,800); buying online on the day costs ¥200 more each."
+  },
+  {
+   "way": "Weekday ladies' offer",
+   "detail": "Women buying at the window on weekdays pay ¥3,800 for a 1-day ticket, a crepe or Kami-no-Yu bath ticket and a face mask, cheaper even than the online weekday price. From Mar 29 Kami-no-Yu closes, and the offer comes with a crepe and face mask instead."
+  },
+  {
+   "way": "Choose a 40th anniversary price day",
+   "detail": "Jan 12 to 15 and Mar 23 to 26: window 1-day ticket ¥4,400; on the other hand Jan 18 to 22 and Feb 1 to 5 are a price test period at ¥6,300 at the window, more than a regular weekday."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day-trip package",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + Kandatsu 1-day ticket, ¥14,200 departing Dec 23 (adult price as of Dec 3, 2026, varying by day); there's also a Tuesday to Thursday early-booking plan 25 days ahead, and plans that include rentals."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page and FAQ don't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket at the window ¥3,500 on weekdays, ¥4,000 on Saturdays, online ¥3,000 / ¥3,500. Children below elementary school age ride free; pick up a free ticket at the window (per the official asoview! ticket page). The price table only has adults and elementary school, with no separate junior high school price; there's no senior ticket on the official site. Ages 19 and 20 have a special discount (¥3,000 on weekdays, ¥3,500 on Saturdays and holidays, with photo ID); on your birthday the 1-day ticket is free."
+ },
+ "passes": {
+  "text": "The official site doesn't mention international passes such as the Ikon Pass or Epic Pass (not on the home page, price page or FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official site (asoview! ticket page)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,500",
+   "cond": "On sale until Dec 10; regular online 1-day tickets go on sale Dec 19, and on Dec 4 the ticket page showed no tickets currently on sale. There's also a multilingual ticket page."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale (price couldn't be read)",
+   "price": "Early-bird ¥4,500; weekdays ¥5,500, Saturdays ¥5,800 (listed prices)",
+   "cond": "On Dec 4 all four products showed sold out (the early-bird sold out or paused, regular tickets on sale from Dec 19); ¥5,500 on weekdays is more than the official ¥5,300 online by the day before."
+  },
+  {
+   "channel": "JR East (JR SKISKI day trips)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥14,200",
+   "cond": "Variable pricing; see the ways to buy above."
+  },
+  {
+   "channel": "Tobu Top Tours ([ja:東武トップツアーズ]) Shinkansen + lift ticket",
+   "status": "On sale",
+   "price": "The page lists ¥9,100 to ¥24,100 (by plan and date)",
+   "cond": "Linked from the official home page; the page says departures Dec 12 to Mar 31 without saying which season, so check dates and prices on the booking page before booking. Closes 3 days before departure."
+  },
+  {
+   "channel": "jalan activities, Lawson Ticket",
+   "status": "Not found",
+   "cond": "No Kandatsu lift ticket product page was found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then the free shuttle bus from the east exit",
+   "time": "About 66 min by Shinkansen + about 7 min by bus",
+   "price": "Shinkansen not on the official site; shuttle bus free",
+   "reserve": "Reserve Shinkansen seats separately; see JR packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station (east exit)",
+   "how": "Free shuttle bus, daily in the season",
+   "time": "About 7 min; first bus 8:05 on weekdays and 7:45 at weekends and on holidays, roughly every 15 to 20 minutes in the daytime; on night skiing days roughly hourly from 18:05 to 24:15",
+   "price": "Free",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Niigata",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station",
+   "time": "About 36 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "About 1 km from Yuzawa IC on the Kan-etsu Expressway",
+   "time": "About 3 min",
+   "price": "Parking free (about 2,000 spaces); priority spaces near the slopes ¥2,000, booked online",
+   "reserve": "Not needed for regular spaces"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥4,500 early-bird was only sold until Dec 10 and is also valid on Saturdays, so those going on a Saturday save the most (window ¥6,800); it's non-refundable."
+  },
+  {
+   "text": "Jan 18 to 22 and Feb 1 to 5 are a price test period, with the window 1-day ticket at ¥6,300, more than the regular weekday ¥5,800; Jan 12 to 15 and Mar 23 to 26 have the ¥4,400 40th anniversary price."
+  },
+  {
+   "text": "Night skiing is only on Fridays, Saturdays and days before holidays, until 2 am; on night skiing days the shuttle from Echigo-Yuzawa Station's east exit runs until 24:15."
+  },
+  {
+   "text": "Women going on a weekday can buy the ¥3,800 ladies' offer at the window, with a 1-day ticket and a bath ticket or crepe, cheaper than online tickets, window only."
+  },
+  {
+   "text": "Kami-no-Yu in principle doesn't admit people with tattoos; the ticket windows, restaurants and rentals take cards and transit IC cards such as Suica."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax (only the 25-hour ticket page says tax included)",
+  "The FAQ gives the 1-day ticket as ¥5,900 and the night ticket as ¥4,800, unlike ¥5,800 and ¥4,900 on the price page, probably left over from last season; this page uses the price page",
+  "The birth dates for the 19/20 discount differ: the price page table says Apr 2, 2006 to Apr 1, 2008, the card below says Apr 2, 2005 to Apr 1, 2007",
+  "The ladies' offer page title says ¥3,500, while its text and the price page say ¥3,800",
+  "The official site doesn't say whether the 40th anniversary price, price test period or trial operation have online prices",
+  "The official site hasn't listed 1-day ticket prices for spring operation (Mar 29 to Apr 11) yet",
+  "The shuttle timetable is an image with no season marked; the first buses and frequency were read from the image",
+  "The Tobu Top Tours page doesn't say which season its prices are for; the tracking parameter on the official link says 2025-2026",
+  "SURF&SNOW showed everything as sold out, so it's unclear whether tickets sold out or haven't gone on sale yet",
+  "The official site doesn't mention an IC ticket card deposit"
+ ],
+ "ov": {
+  "price": "¥4,500 (early-bird, until Dec 10) / ¥5,300 (online weekdays) / ¥5,800 (window weekdays)",
+  "how": "Buy the early-bird on the official site before Dec 10; after that, online by the day before",
+  "plat": "KKday and Klook both have lift + rental"
+ },
+ "faq": [
+  [
+   "Where are Kandatsu lift tickets cheapest?",
+   "Before Dec 10, 2026, the early-bird 1-day ticket at ¥4,500 on the asoview! ticket page linked from the official site, valid on weekdays and Saturdays. After that, from Dec 19 buy online by the day before: ¥5,300 on weekdays and ¥5,800 on Saturdays, cheaper than ¥5,800 and ¥6,800 at the window. Women on weekdays can buy the ¥3,800 ladies' offer at the window, which is cheaper still."
+  ],
+  [
+   "How do I get from Tokyo to Kandatsu?",
+   "Take the Joetsu Shinkansen to Echigo-Yuzawa Station, about 66 minutes, then the free shuttle bus from the east exit, about 7 minutes. JR East has a package with a return Shinkansen and a 1-day ticket, ¥14,200 departing Dec 23 (as of Dec 3, 2026)."
+  ],
+  [
+   "Is there night skiing at Kandatsu, and what are the hours?",
+   "Yes, on Fridays, Saturdays and days before holidays from Dec 18, 2026 to Mar 27, 2027, from 6 pm until 2 am, with five nights in a row over Dec 29 to Jan 2. A night ticket is ¥4,900, and on night skiing days the free shuttle from Echigo-Yuzawa Station's east exit runs until 24:15."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-11",
+   "ov": {
+    "price": "¥5,300 (online weekdays) / ¥5,800 (online Saturdays) / ¥5,800 (window weekdays)",
+    "how": "Buy online on the official site (asoview! ticket page) by the day before, on sale from Dec 19"
+   },
+   "answer": "The early-bird closed on Dec 10; from Dec 19, buying online on the official site by the day before is ¥5,300 on weekdays and ¥5,800 on Saturdays, cheaper than ¥5,800 on weekdays and ¥6,800 on Saturdays at the window. Women on weekdays also have a ladies' offer at the window."
+  }
+ ],
+ "_h": "420bdab6"
+}
