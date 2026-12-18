@@ -1,0 +1,181 @@
+{
+ "name": "Kashimayari Ski Resort Family Park",
+ "desc": "Kashimayari Ski Resort lift tickets for the 2026-27 season: ¥6,200 for a window 1-day ticket, ¥5,800 online on asoview! (plus a ¥1,000 deposit); Tuesday ladies' days and ¥3,000 weekdays for students and service-industry workers, plus the free shuttle from Shinano-Omachi Station.",
+ "lede": "Kashimayari is in Omachi city at the far south of the Hakuba valley, reached by free shuttle from JR Shinano-Omachi Station, one of the few ski areas around Hakuba you don't have to go to Hakuba village for. There's a Pokémon snow park at the base and a family focus; prices are fixed every day, ¥6,200 for a window 1-day ticket, with many ¥3,000 discount days.",
+ "answer": "On regular days asoview! online is cheapest: a 1-day ticket for ¥5,800 (¥6,800 paid, including a ¥1,000 deposit), ¥400 less than ¥6,200 at the window; women on Tuesdays and students and service-industry workers on weekdays pay only ¥3,000 at the window.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 22, 2027, chairlifts 8:30 am to 4 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! product page says tax included, and the Hakuba Valley all-mountain ticket page also says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "Adults are university students and up. The online price is asoview!'s 'lift 1-day ticket' ([ja:リフト1日券]); the ¥6,800 checkout amount includes a ¥1,000 IC ticket card deposit, refunded when you return the card; buying at the window also requires the same deposit. The official site says there are no half-day or ride tickets.",
+ "other_tickets": [
+  {
+   "name": "Student 1-day ticket (junior and senior high school)",
+   "price": "¥5,000 (show a student card at the window; asoview! says junior and senior high school students do better buying on site)"
+  },
+  {
+   "name": "Parent-and-child set (1 adult + 1 elementary school child)",
+   "price": "¥7,500; each extra adult ¥5,000, elementary school child ¥2,500"
+  },
+  {
+   "name": "Hakuba Valley all-mountain shared 1-day ticket (10 ski areas)",
+   "price": "¥11,100 (tax included), with free HV shuttle bus rides that day"
+  },
+  {
+   "name": "Nippon Ski Resort Development shared lift hour ticket",
+   "price": "25 hours ¥30,000, 15 hours ¥22,500; shared across 10 ski areas including Tsugaike, Hakuba Iwatake and Kashimayari, unused hours not refunded"
+  },
+  {
+   "name": "Season pass (early-bird, asoview!)",
+   "price": "Adults ¥41,000 (including ¥1,000 deposit)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on a discount day",
+   "detail": "Every Tuesday (except public holidays and New Year) is ladies' day with ¥3,000 1-day tickets; on weekdays (except public holidays and New Year), students and service-industry workers pay ¥3,000; on Dec 12 and in Christmas week, Dec 13 to 25, a couple ticket for two is ¥6,000."
+  },
+  {
+   "way": "Buy a 1-day ticket online on asoview!",
+   "detail": "¥5,800 (¥6,800 at checkout including the ¥1,000 deposit), ¥400 less than the window; exchange the QR code for a card at the window; no cancellations, refunds or date changes."
+  },
+  {
+   "way": "With elementary school children, pick the third Sunday of the month",
+   "detail": "'Lift tickets free for elementary school children too' ([ja:小学生もリフト券無料]): preschool and elementary school children are free (the ¥1,000 deposit still applies), for example Dec 20, 2026."
+  },
+  {
+   "way": "Parent-and-child set",
+   "detail": "Adult + elementary school child ¥7,500, ¥2,200 less than buying separately (¥6,200 + ¥3,500 = ¥9,700)."
+  }
+ ],
+ "deposit": {
+  "text": "IC ticket card deposit ¥1,000, refunded when you return an undamaged card (within the season)."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥3,500, junior and senior high school ¥5,000 (student card required), preschool children free; on the third Sunday of each month elementary school children are free too. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "Epic Pass, Epic Local Pass and Epic Australia Pass holders can claim a Hakuba Valley 5-consecutive-day ticket at the Central PLAZA 1130 ticket office. The Ikon Pass isn't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (official tickets)",
+   "status": "On sale",
+   "price": "1-day ticket ¥5,800 + ¥1,000 deposit = ¥6,800",
+   "cond": "Adults only (university students and up); no cancellations."
+  },
+  {
+   "channel": "WAmazing Snow",
+   "status": "Not found",
+   "cond": "The official 'WEB 1-day ticket' links here, but on Dec 4 the lift ticket category showed no products (only Pokémon snow park admission)."
+  },
+  {
+   "channel": "Nippon Ski Resort Development web shop",
+   "status": "Not found",
+   "cond": "The 1-day ticket category showed no products on Dec 4."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:鹿島槍]."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found"
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found"
+  }
+ ],
+ "access": [
+  {
+   "from": "JR Shinano-Omachi Station",
+   "how": "Free ski area shuttle bus (via Omachi Onsenkyo and Jiigatake), leaving the station at 7:15, 8:30, 9:30, 11:30 and 15:30; returning from the ski area to the station at 8:30, 10:20, 13:00, 14:40 and 16:45",
+   "time": "About 45 min",
+   "price": "Free",
+   "reserve": "Not needed; runs Dec 12 to Mar 22"
+  },
+  {
+   "from": "Shinjuku",
+   "how": "Alpico / Keio highway bus Shinjuku - Azumino / Omachi / Hakuba line, Busta Shinjuku 7:35 to Shinano-Omachi Station 12:06 (in winter also 9:35, 10:25, 15:05 and others), then the free shuttle above",
+   "time": "About 4 hr 30 min to Shinano-Omachi",
+   "price": "Shinjuku to Shinano-Omachi fixed fares ¥5,800 to ¥7,200 (by weekday and peak days); online variable fares from ¥6,000",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Tokyo or Nagoya",
+   "how": "JR Chuo main line to Shinano-Omachi Station, then the free shuttle",
+   "time": "About 3 hours (official diagram)",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Hakuba village (Misorano, Echoland and others)",
+   "how": "Line R free shuttle (run by the ski area), leaving Misorano at 7:55 and 9:40 for the Nakatsuna slope; returning 14:30 and 16:20",
+   "time": "About 1 hour",
+   "price": "Free",
+   "reserve": "Not needed; runs Dec 19 to Mar 22"
+  },
+  {
+   "from": "Hakuba Happo bus terminal",
+   "how": "Hakuba Valley shuttle bus Line V (Happo to Jiigatake), leaving 8:00, arriving at the Kashimayari Nakatsuna slope 8:43",
+   "time": "About 43 min",
+   "price": "Adults ¥1,000 (no cash on board); free that day with a Hakuba Valley all-mountain ticket",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "A ¥1,000 IC card deposit is added when you buy a ticket; remember to return the card for a refund before you leave."
+  },
+  {
+   "text": "Tuesday ladies' days and weekday student and service-industry days are ¥3,000 for a 1-day ticket, nearly half the online price; not on public holidays or over New Year."
+  },
+  {
+   "text": "From Hakuba village, Line R or the HV shuttle bus arrives at the Nakatsuna slope, and you ride a chairlift up to Central PLAZA 1130; by car it's about 40 minutes from the Nakatsuna car park to the center."
+  },
+  {
+   "text": "Driving, the central car park charges ¥1,000 at weekends, on public holidays and Dec 29 to Jan 3, while the Kurosawa and Nakatsuna car parks are free; the official site recommends 4WD."
+  },
+  {
+   "text": "With junior or senior high school students, asoview! says buying on site is better value (window student price ¥5,000)."
+  }
+ ],
+ "unverified": [
+  "Deposit: the ski area's official site says ¥1,000, while the Hakuba Valley page says ¥500 for Kashimayari single-resort tickets",
+  "Free age: the ski area's official site says preschool children are free, while the Hakuba Valley page says under 3 is free at Kashimayari",
+  "The official site doesn't say what proof is needed for the student and service-industry discounts or whether overseas students can use them",
+  "Exact ladies' and student days follow the official calendar, and individual days marked on the calendar may differ from the rules in the announcement",
+  "The official early-bird announcement (adults ¥4,500, sold in person at a mall in Matsumoto) shows a publication date of Mar 15, 2026, with November and December dates in its content",
+  "Neither WAmazing nor the Nippon Ski Resort Development web shop, linked from the official 'WEB 1-day ticket', had 1-day ticket products on Dec 4",
+  "Hakuba Valley shuttle fares: the web page says adults ¥800, the 2026-27 timetable PDF ¥1,000",
+  "The official price page doesn't say whether prices include tax",
+  "jalan and Lawson Ticket weren't found"
+ ],
+ "ov": {
+  "price": "¥5,800 (online) / ¥6,200 (window); ¥3,000 on discount days",
+  "how": "Buy online on asoview!; women on Tuesdays and students on weekdays ¥3,000 at the window",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Kashimayari lift tickets cheapest?",
+   "On regular days, a 1-day ticket on asoview!, linked from the official site, at ¥5,800 (¥6,800 at checkout including a ¥1,000 deposit), against ¥6,200 plus deposit at the window. On Tuesday ladies' days and weekday student and service-industry days, the window 1-day ticket is ¥3,000."
+  ],
+  [
+   "How do I get from Shinano-Omachi Station to Kashimayari?",
+   "From Dec 12, 2026 to Mar 22, 2027 a free shuttle bus runs with no booking, leaving the station at 7:15, 8:30, 9:30, 11:30 and 15:30, about 45 minutes to the ski area; the last return bus leaves the ski area at 16:45."
+  ],
+  [
+   "Does Kashimayari have discounts for women, students or couples?",
+   "Yes. Every Tuesday (except public holidays and New Year), women's 1-day tickets are ¥3,000; on weekdays students and service-industry workers pay ¥3,000; and on Dec 12 and in Christmas week, Dec 13 to 25, there's a ¥6,000 couple ticket for two."
+  ]
+ ],
+ "_h": "00e71ebc"
+}

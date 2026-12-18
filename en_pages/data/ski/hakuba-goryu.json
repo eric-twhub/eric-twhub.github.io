@@ -1,0 +1,227 @@
+{
+ "name": "Hakuba Goryu & Hakuba47",
+ "desc": "Hakuba Goryu & 47 lift tickets for the 2026-27 season: the two-resort shared 1-day ticket is ¥10,000 at the window; the online early-bird before Dec 15 is ¥7,500, valid all season (including a ¥500 IC card deposit); the window youth ticket for ages 13 to 22 is ¥6,500, each with a link to the official source.",
+ "lede": "Hakuba Goryu and Hakuba47 are linked at the top, so one shared ticket covers three areas and two gondolas; it's about 1 hour by express bus from Nagano Station, the closest large ski area in the Hakuba valley to Nagano Station. The Toomi area at the base has night skiing, and over New Year and at weekends from January to March it opens at 7 am for sunrise skiing. All prices include a ¥500 IC card deposit, ages are divided finely, and there's a window-only youth ticket for ages 13 to 22.",
+ "answer": "Before Dec 15, the online early-bird on the official site or asoview! is cheapest: a 1-day ticket for ¥7,500 (including the ¥500 deposit), valid all season, ¥2,500 less than ¥10,000 at the window in the regular period; ages 13 to 22 can buy the window youth ticket for even less, ¥6,500.",
+ "season": {
+  "text": "Opened Nov 21, 2026; the Toomi base area usually runs to around the first week of April and Alps-daira at the top to Golden Week (online early-bird valid to May 5, 2027); night skiing Dec 19, 2026 to late March 2027"
+ },
+ "tax": "Goryu's official price page doesn't say whether prices include tax; the asoview! official channel and SURF&SNOW product pages both say tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (opening to Dec 15, 2026)"
+  },
+  {
+   "period": "Regular (Dec 16, 2026 to Mar 14, 2027)"
+  },
+  {
+   "period": "Spring (Mar 15, 2027 to closing)"
+  }
+ ],
+ "day_note": "Adults are 23 to 64. All window prices and online new-purchase prices include the ¥500 IC card deposit, refunded when you return the card, so the regular-period window price actually costs ¥9,500. The early-season online price is the early-bird 1-day ticket: buy by Dec 15 and use any time Nov 21, 2026 to May 5, 2027 (same price for ages 23 to 79); on Dec 4 the official online shop only showed this early-bird for new purchases. Online new purchase is ¥9,500 in the regular period and ¥8,500 in spring; those who already have a Goryu / 47 IC card can top up a 1-day ticket online for ¥8,200 (early-bird top-up ¥7,000).",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (need not be consecutive)",
+   "price": "Window ¥18,500; online new ¥17,500; online top-up ¥16,200"
+  },
+  {
+   "name": "3-day ticket (need not be consecutive)",
+   "price": "Window ¥26,000; online new ¥25,000; online top-up ¥23,700"
+  },
+  {
+   "name": "Half-day ticket (opening to 1 pm or 12 pm to closing)",
+   "price": "Window ¥8,500 (not sold online)"
+  },
+  {
+   "name": "Night ticket (Toomi and Iimori areas, 6 pm to 9:30 pm)",
+   "price": "¥6,500; spring night skiing from Mar 8 ¥2,500 (daytime 1-day tickets aren't valid for night skiing)"
+  },
+  {
+   "name": "12-point ticket (chairlift 1 point, gondola 2 points)",
+   "price": "¥10,000"
+  },
+  {
+   "name": "Goryu Telecabin return (sightseeing)",
+   "price": "¥4,000 (plus ¥500 deposit at the window)"
+  },
+  {
+   "name": "Hakuba47 gondola return (sightseeing)",
+   "price": "¥4,500"
+  },
+  {
+   "name": "Hakuba Valley all-mountain shared 1-day ticket (valid at 10 Hakuba ski areas)",
+   "price": "¥11,100 (tax included, no deposit)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the online early-bird before Dec 15",
+   "detail": "1-day ticket ¥7,500 (including ¥500 deposit), ¥2,500 less than ¥10,000 at the window in the regular period, valid all season (to May 5, 2027); only 1-day tickets, so for several days buy several. The official online shop only takes Visa and Mastercard; the asoview! official channel takes credit cards or PayPay, also ¥7,500. No cancellations or refunds."
+  },
+  {
+   "way": "Ages 13 to 22: buy the youth ticket at the window",
+   "detail": "Youth ([ja:ユース]) 1-day ticket ¥6,500 (including deposit), cheaper even than the adult early-bird; based on age, not student status, window only, showing photo ID that confirms your age."
+  },
+  {
+   "way": "After Dec 15, for several days buy a multi-day ticket",
+   "detail": "Online new 2-day ticket ¥17,500 and 3-day ticket ¥25,000, cheaper than a ¥9,500 1-day ticket each day, and they need not be used consecutively."
+  },
+  {
+   "way": "Keep your IC card and top it up next time",
+   "detail": "With an existing Goryu / 47 IC card, online top-ups are ¥8,200 for a 1-day ticket and ¥16,200 for a 2-day ticket, cheaper than new purchases, and you go straight through the gates on the day; top-ups are online only, not at the window. One card holds only one ticket at a time."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "From opening to Dec 15 and from Mar 15, the window 1-day ticket is ¥9,000, ¥1,000 less than ¥10,000 in the regular period; spring online new purchase ¥8,500."
+  }
+ ],
+ "deposit": {
+  "text": "The ¥500 IC card deposit is included in window and online new-purchase prices; return the card at the collection machines at the Goryu base (Escal Plaza, Iimori) or the Hakuba47 base for a cash refund; cards taken home or lost aren't refunded. The Hakuba Valley shared ticket has no deposit."
+ },
+ "kids_senior": {
+  "text": "Regular-period window 1-day ticket: children 6 to 12 ¥4,500, youth 13 to 22 ¥6,500, seniors 65 to 79 ¥9,500, 80 and over and 5 and under ¥500 (deposit only). Online new purchase: children ¥4,300, seniors ¥9,000; early-bird children ¥3,800. On 'kids' ski day' ([ja:スキーこどもの日]), the third Sunday of each month December to April and May 5, elementary school age and under are free, but the child's own Japanese My Number card must be shown (a passport doesn't count)."
+ },
+ "passes": {
+  "text": "Epic Pass holders (including Epic Local and Epic Australia) can claim one free Hakuba Valley shared 5-consecutive-day ticket in 2026-27, valid at both Goryu and 47, processed at Goryu's ticket center. The Ikon Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online shop (Wasabiya)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,500 (including deposit); top-up for existing IC card holders ¥7,000",
+   "cond": "Sold until Dec 15, valid all season; Visa and Mastercard only; after buying you get a QR code, exchanged for a card at the ticket machines in front of the ticket office on the 2nd floor of Escal Plaza; non-refundable."
+  },
+  {
+   "channel": "asoview! (official channel linked from the official site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,500 (including deposit and tax)",
+   "cond": "On sale until 11:59 pm on Dec 15, 2026, valid Nov 21, 2026 to May 5, 2027; credit card or PayPay; no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥7,500 (including deposit and tax)",
+   "cond": "Same price as official; the regular product posts a physical ticket, not overseas, so overseas visitors should choose the [ja:スマリフ] e-ticket (same price, verified and exchanged at the window); on sale until Dec 15, for ages 23 to 79."
+  },
+  {
+   "channel": "Hakuba Valley official online shop",
+   "status": "On sale",
+   "price": "All-mountain shared 1-day ¥11,100",
+   "cond": "Valid at 10 Hakuba ski areas, no deposit; online purchases are exchanged for a physical card at the Goryu ticket window."
+  },
+  {
+   "channel": "Go NAGANO Smart Pass (Shinshu experience discount)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The Nagano prefectural tourism organization's 'Shinshu experience discount' said on Dec 2 that Goryu & 47 was on sale, 20% off for residents outside the prefecture, usable only until Dec 25, 2026; prices are only visible after logging in, and it doesn't say whether overseas visitors can buy."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Only Shinkansen (Tokyo to Nagano) + hotel packages for the Hakuba / Omachi area, no Goryu lift ticket plans."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The search page returned no readable results, so it wasn't confirmed."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from the connection used for this check, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagano Station",
+   "how": "Alpico express bus Nagano - Hakuba line from the east exit, getting off at [ja:白馬五竜] or [ja:五竜エスカルプラザ] (at the base, only some buses stop)",
+   "time": "About 1 hr 5 min (for example, leaves 7:55, arrives Hakuba Goryu 9:00; leaves 8:05, arrives Goryu Escal Plaza 9:10)",
+   "price": "¥3,500 one way",
+   "reserve": "Reservation only in winter (Dec 12, 2026 to Mar 26, 2027), booked on Highway Bus.com, opening 2 months before travel"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station, then the express bus above",
+   "time": "About 1 hr 40 min by Shinkansen + about 1 hr by bus",
+   "price": "Shinkansen fare not on the official site",
+   "reserve": "The bus must be booked in winter"
+  },
+  {
+   "from": "Tokyo (Shinjuku)",
+   "how": "Alpico / Keio highway bus Shinjuku - Hakuba line, direct from Busta Shinjuku",
+   "time": "For example, leaves 7:35, arrives Hakuba Goryu 12:36 (Dec 19 to Mar 31); leaves 9:35, arrives Goryu Escal Plaza 14:40 (Dec 5 to Mar 7)",
+   "price": "Winter fixed fares ¥6,400 to ¥7,800 (by weekday and peak days), online variable fares from ¥6,600",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Osaka or Kyoto",
+   "how": "Alpico overnight highway bus Osaka - Hakuba line",
+   "time": "Osaka (Hankyu Sanbangai) 22:40 to Hakuba Goryu 6:35; Dec 18, 2026 to Mar 6, 2027",
+   "price": "¥9,500 to ¥14,000 (five levels, S to D, by date)",
+   "reserve": "Booking required, opening 2 months before travel"
+  },
+  {
+   "from": "Hakuba Station and within Hakuba village",
+   "how": "Goryu free shuttle bus; Hakuba Valley shuttle Line G (to Escal Plaza and Iimori), Line L (47 to Goryu)",
+   "time": "The official shuttle timetable is an image and couldn't be read",
+   "price": "Goryu shuttle free; Hakuba Valley inter-resort Line V adults ¥1,000, free with a Hakuba Valley shared ticket, no cash on board",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The youth ticket for ages 13 to 22 is only sold at the window, ¥6,500 for a 1-day ticket, cheaper even than the adult early-bird; it's by age, not student card, so bring photo ID."
+  },
+  {
+   "text": "The official online shop only takes Visa and Mastercard, not JCB or other cards; the asoview! official channel takes other credit cards or PayPay, at the same ¥7,500 early-bird price."
+  },
+  {
+   "text": "All prices include a ¥500 IC card deposit, so return the card at a base collection machine before you leave to get it back; if you'll come again, keep the card and top it up online next time, where a 1-day ticket is ¥8,200, cheaper than buying new."
+  },
+  {
+   "text": "Arriving on the Osaka overnight bus after 6 am, Escal Plaza has an overnight rest area (Dec 19 to Mar 28, entry 4 am to 8 am, adults ¥2,200, with pillows and blankets, no booking); over New Year and at weekends January to March, the Toomi area opens at 7 am for skiing on a 1-day ticket."
+  },
+  {
+   "text": "Escal Plaza has no ATM or change machine; most shops inside take cards or QR payments, and coin lockers need your own coins."
+  }
+ ],
+ "unverified": [
+  "The official site gives no exact closing date, only that the Toomi area runs to around the first week of April and the top to Golden Week",
+  "Three official pages disagree on when spring prices start: the Goryu site says Mar 15, goryu47.com's online prices Mar 9, and the Hakuba47 site Mar 10 online and Mar 15 at the window",
+  "The Goryu early-bird announcement says 'adults normally ¥9,000', which doesn't match the official online new-purchase 1-day ticket at ¥9,500",
+  "The regular-period online new-purchase 1-day ticket at ¥9,500 wasn't listed in the online shop yet on Dec 4, and the official site doesn't give its sales start date",
+  "The Alpico winter fare table PDF is titled 'revised Dec 13, 2025', but the official site lists it as the 2026-27 winter fares, and the amounts weren't confirmed separately",
+  "The Goryu free shuttle timetable PDF is an image, so the buses couldn't be read; the Hakuba Valley website says inter-resort buses are ¥800 for adults, while the 2026-27 timetable PDF says ¥1,000, so the PDF is used here",
+  "The Go NAGANO Shinshu experience discount price is only visible after logging in, and it doesn't say whether overseas visitors can use it",
+  "jalan and Lawson Ticket weren't confirmed"
+ ],
+ "ov": {
+  "price": "¥7,500 (online early-bird, bought by Dec 15) / ¥10,000 (regular-period window; both include ¥500 deposit)",
+  "how": "Buy the early-bird on the official site or asoview! before Dec 15, valid all season; ages 13 to 22, the ¥6,500 window youth ticket",
+  "plat": "KKday and Klook both have lift + rental"
+ },
+ "faq": [
+  [
+   "Where are Hakuba Goryu lift tickets cheapest?",
+   "Before Dec 15, 2026, the early-bird 1-day ticket in the official online shop or on the asoview! official channel at ¥7,500 (including a ¥500 IC card deposit), valid all season until May 5, 2027; a regular-period window 1-day ticket is ¥10,000. Ages 13 to 22 can buy the window youth ticket for even less, ¥6,500."
+  ],
+  [
+   "Can I share lift tickets between Hakuba Goryu and Hakuba47?",
+   "Yes. The two are linked at the top, and the 2026-27 tickets are Goryu & 47 shared tickets: ¥10,000 for a window 1-day ticket, covering three areas and two gondolas. Only to visit other Hakuba ski areas such as Happo or Tsugaike do you need the Hakuba Valley all-mountain shared ticket (¥11,100 for 1 day)."
+  ],
+  [
+   "How do I get from Nagano Station to Hakuba Goryu?",
+   "Take the Alpico express bus Nagano - Hakuba line from the east exit, about 1 hour 5 minutes to [ja:白馬五竜] or [ja:五竜エスカルプラザ], ¥3,500 one way. From Dec 12, 2026 to Mar 26, 2027 it's reservation only, so book on Highway Bus.com first."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-16",
+   "ov": {
+    "price": "¥9,500 (regular-period online) / ¥10,000 (window; both include ¥500 deposit)",
+    "how": "Buy online on the official site; ages 13 to 22, the ¥6,500 window youth ticket"
+   },
+   "answer": "The online early-bird closed on Dec 15; in the regular period the official online 1-day ticket is ¥9,500 (including ¥500 deposit), ¥500 less than ¥10,000 at the window; ages 13 to 22 can buy the window youth ticket for even less, ¥6,500."
+  }
+ ],
+ "_h": "c33fa084"
+}

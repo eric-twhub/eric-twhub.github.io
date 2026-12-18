@@ -1,0 +1,209 @@
+{
+ "name": "Ryuoo Ski Park",
+ "desc": "Ryuoo Ski Park lift tickets for the 2026-27 season: window 1-day ticket ¥6,000 on weekdays and ¥6,200 on holidays (plus a ¥500 IC deposit); the SURF&SNOW e-ticket early-bird at ¥4,500 until Dec 18, then ¥5,000 in advance, each with a link to the official source.",
+ "lede": "Ryuoo is in Kita-Shiga Kogen next to Yudanaka-Shibu Onsen, where a large 166-person ropeway runs straight up to the 1,770 m top station, with a sea of clouds on clear days (around SORA terrace). Prices come in two bands, early season / spring and the regular period, and the question is when you buy ahead on SURF&SNOW.",
+ "answer": "Before Dec 18, the SURF&SNOW 'Smart Lift' ([ja:スマリフ]) e-ticket early-bird 1-day ticket at ¥4,500 (valid all season) saves ¥1,500 or more over ¥6,000 to ¥6,200 at the regular-period window; from Dec 19 to Jan 31 it becomes an advance ticket at ¥5,000.",
+ "season": {
+  "text": "Dec 5, 2026 to Apr 4, 2027; from opening until about Dec 18 only the summit area is open (reached by ropeway), night skiing Dec 22 to Mar 21 (planned)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (opening to Dec 18) and spring (Mar 23 to closing), weekdays"
+  },
+  {
+   "period": "Early season and spring, Saturdays, Sundays and holidays"
+  },
+  {
+   "period": "Regular period (Dec 19 to Mar 22), weekdays"
+  },
+  {
+   "period": "Regular period, Saturdays, Sundays and holidays"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up; a 1-day ticket runs from opening to 5 pm and excludes night skiing. Window prices also need a ¥500 IC card deposit (cash, refunded when you return the card). The official online advance 1-day ticket is ¥6,500, which is the ¥6,000 lift ticket + ¥500 deposit; the official site doesn't say whether the lower early-season and spring prices apply.",
+ "other_tickets": [
+  {
+   "name": "Night ticket (5 pm to 8 pm)",
+   "price": "¥2,600"
+  },
+  {
+   "name": "Official advance 10-hour ticket",
+   "price": "¥13,500 (including ¥500 deposit)"
+  },
+  {
+   "name": "Official advance 20-hour ticket",
+   "price": "¥25,500 (including ¥500 deposit)"
+  },
+  {
+   "name": "SURF&SNOW early-bird 1-day tickets, set of 3",
+   "price": "¥12,900 (¥4,300 each, until Dec 18)"
+  },
+  {
+   "name": "SURF&SNOW advance 1-day tickets, set of 3",
+   "price": "¥14,100 (¥4,700 each, Dec 19 to Jan 31)"
+  },
+  {
+   "name": "Winter ropeway sightseeing only (no skiing)",
+   "price": "No winter price on the official site; the green-season page says rides end from Nov 9"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW 'Smart Lift' e-ticket early-bird",
+   "detail": "1-day ticket ¥4,500 (list price ¥6,000), on sale until Dec 18, valid throughout the 2026-27 season; set of 3 ¥12,900. After buying, issue the e-ticket from your SURF&SNOW account page, verify and exchange at the window, and pay the ¥500 cash deposit (refundable)."
+  },
+  {
+   "way": "SURF&SNOW 'Smart Lift' advance",
+   "detail": "On sale Dec 19 to Jan 31, 1-day ticket ¥5,000, set of 3 ¥14,100, ¥1,000 to ¥1,200 less than the regular-period window."
+  },
+  {
+   "way": "Official online advance",
+   "detail": "1-day ticket ¥6,500 (including ¥500 deposit), which is a ¥6,000 lift ticket, only ¥200 less than the holiday window; exchange at the machines on the 2nd floor of the service center or the 1st floor of THE BASE."
+  },
+  {
+   "way": "Choose early season or spring",
+   "detail": "From opening to Dec 18 and from Mar 23, the window 1-day ticket is ¥4,700 on weekdays and ¥4,900 on holidays; but early in the season only the summit area is open."
+  },
+  {
+   "way": "Komaruyama reciprocal discount",
+   "detail": "Bring a Komaruyama lift ticket valid that day to the Ryuoo ticket office for a ¥3,000 1-day ticket."
+  }
+ ],
+ "deposit": {
+  "text": "IC card deposit ¥500, paid in cash; before going home or after using up an hourly ticket, get ¥500 cash back at the card return machine on the 2nd floor of the service center. Official advance prices already include the deposit; SURF&SNOW tickets need it paid separately on site."
+ },
+ "kids_senior": {
+  "text": "Children (4 and over) regular-period 1-day ticket ¥3,000 on weekdays and ¥3,200 on holidays, early season and spring ¥2,500 on weekdays and ¥2,700 on holidays; night ¥1,600. The official site doesn't give prices for under-4s or seniors."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass or Epic Pass. The Kita-Shinshu seven-resort shared season pass 'NAGANO7 Powder Dream Pass' is valid (Shiga Kogen, Nozawa Onsen, Madarao, Ryuoo, Tangram, Togakushi, The Cupid of Romance), regular price from December adults ¥160,000, excluding the IC card deposit."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW (Smart Lift e-ticket)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,500 (until Dec 18); advance ¥5,000 (Dec 19 to Jan 31)",
+   "cond": "Junior high school age and up; verified and exchanged at the window, with a separate ¥500 deposit. ¥1,000 to ¥1,500 cheaper than the official online advance."
+  },
+  {
+   "channel": "SURF&SNOW (posted physical ticket)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,500",
+   "cond": "Posted, not overseas."
+  },
+  {
+   "channel": "Official online advance",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site gives the 1-day ticket as ¥6,500 (including deposit); the ticket site couldn't be reached from the machine used for this check, so the cart price wasn't read."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Has 'JR + accommodation' plans (Tokyo to Iiyama); prices are on Eki-net."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The official site only links to an asoview! hometown-tax advance 1-day ticket; no regular ticket plan was found."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Ryuoo lift ticket plans found in site search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached, so nothing was found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Iiyama Station (Hokuriku Shinkansen)",
+   "how": "'Iiyama Station - Ryuoo shuttle bus' from the Madarao exit",
+   "time": "About 35 min",
+   "price": "¥1,600 one way (online booking by noon the day before); ¥2,600 on the day at the tourist information office on the 1st floor of Iiyama Station (from 9:00, only if seats remain)",
+   "reserve": "Booking required; runs Dec 26 to Mar 7, only Saturdays, Sundays and holidays Jan 4 to Jan 29"
+  },
+  {
+   "from": "Nagano Station",
+   "how": "Nagano Electric Railway to Yudanaka Station (limited express all non-reserved), then the free shuttle bus",
+   "time": "About 30 min from Yudanaka to the ski area; train time not on the official site",
+   "price": "Nagano Electric Railway ¥1,660 + limited express ¥100; shuttle bus free",
+   "reserve": "Not needed; shuttle runs Dec 19 to Mar 28"
+  },
+  {
+   "from": "Shibu Onsen",
+   "how": "Free shuttle bus (leaves Shibu Onsen Yumeguri car park 10:00, returns from the ski area 16:00)",
+   "time": "About 40 min",
+   "price": "Free",
+   "reserve": "Not needed; Saturdays, Sundays and holidays Dec 19 to Mar 22"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥4,500 SURF&SNOW early-bird is only sold until Dec 18 but is valid all season; if you plan to go in January or February, buy it first and save ¥1,500 to ¥1,700 over the regular-period window."
+  },
+  {
+   "text": "The ¥6,500 official online advance actually includes the ¥500 deposit, so it's almost the same as the weekday window and not really cheap."
+  },
+  {
+   "text": "From opening until about Dec 18 only the summit area is open, reached by ropeway from the base station; there's a shuttle bus from the service center to the ropeway base station."
+  },
+  {
+   "text": "The Iiyama Station shuttle is ¥1,600 booked online by noon the day before and ¥2,600 bought on the day, and the 8:30 bus can't be booked on the day."
+  },
+  {
+   "text": "The ¥500 IC card deposit is paid in cash; remember to get it back at the card return machine on the 2nd floor of the service center before leaving."
+  }
+ ],
+ "unverified": [
+  "The official ticket site (geekoutsnow) couldn't be reached from the machine used for this check, so the online advance price is from the official explanation page",
+  "The official price page doesn't say whether prices include tax",
+  "SURF&SNOW e-tickets require an account, and whether overseas credit cards can pay wasn't checked",
+  "Night skiing dates: the operating period says from Dec 22, while the night skiing notice says it runs daily Dec 23 to Jan 3, so the two dates don't match",
+  "The dates of the free four-resort loop bus are given as January to March 2026, possibly last season's information",
+  "Nagano Station to Yudanaka Station train time: the Nagano Electric Railway timetable PDF only has departure times, so journey time wasn't matched",
+  "The official site doesn't give prices for children under 4 or seniors",
+  "The official site doesn't say whether the official online advance 1-day ticket can be used at the lower early-season and spring prices"
+ ],
+ "ov": {
+  "price": "¥4,700 to ¥6,200 (window, plus ¥500 deposit)",
+  "how": "Buy the ¥4,500 e-ticket early-bird on SURF&SNOW before Dec 18",
+  "plat": "KKday and Klook both have lift + rental"
+ },
+ "faq": [
+  [
+   "Where are Ryuoo lift tickets cheapest?",
+   "SURF&SNOW's 'Smart Lift' e-ticket early-bird 1-day ticket at ¥4,500, sold until Dec 18, 2026 and valid all season; from Dec 19 to Jan 31 it becomes an advance ticket at ¥5,000. The regular-period window is ¥6,000 on weekdays and ¥6,200 on holidays, plus a ¥500 IC card deposit."
+  ],
+  [
+   "How do I get from Tokyo to Ryuoo?",
+   "Take the Hokuriku Shinkansen to Iiyama Station and change to the reservation-only Iiyama Station - Ryuoo shuttle bus, about 35 minutes, ¥1,600 one way booked online by noon the day before, running Dec 26 to Mar 7. Or go to Nagano Station, take the Nagano Electric Railway to Yudanaka Station (¥1,660 + ¥100 limited express), then a free shuttle bus about 30 minutes."
+  ],
+  [
+   "When is Ryuoo open in 2026-27?",
+   "It opens Dec 5, 2026 and runs until Apr 4, 2027; from opening until about Dec 18 only the summit area is open, and night skiing is planned for Dec 22 to Mar 21."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥5,000 (SURF&SNOW advance, until Jan 31) / ¥6,000 to ¥6,200 (window, plus ¥500 deposit)",
+    "how": "Buy the e-ticket advance on SURF&SNOW before Jan 31"
+   },
+   "answer": "The SURF&SNOW e-ticket early-bird closed on Dec 18; from Dec 19 to Jan 31 the advance 1-day ticket is ¥5,000, ¥1,000 or more less than ¥6,000 to ¥6,200 at the regular-period window; from Mar 23 the spring window price is ¥4,700."
+  },
+  {
+   "from": "2027-02-01",
+   "ov": {
+    "price": "¥6,000 to ¥6,200 (window, plus ¥500 deposit); ¥4,700 from Mar 23",
+    "how": "Go in spring from Mar 23, when the window is cheapest"
+   },
+   "answer": "The SURF&SNOW advance closed on Jan 31; the regular-period window is ¥6,000 on weekdays and ¥6,200 on holidays, and from Mar 23 the spring window at ¥4,700 is cheapest (all plus a ¥500 IC deposit)."
+  }
+ ],
+ "_h": "f11e55d1"
+}
