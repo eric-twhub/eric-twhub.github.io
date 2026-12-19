@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-19-taipei-fukuoka",
- "generated": "2026-12-19 05:26",
+ "generated": "2026-12-19 19:17",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5772,
+  "price": 5777,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "dept": "06:45",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 16723,
+ "med": 16861,
  "n_rt": 8,
  "others": [
   {
@@ -72,7 +72,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 11324,
+   "price": 11601,
    "dep": "2027-01-01",
    "ret": "2027-01-31",
    "dept": "06:45",
@@ -81,9 +81,8 @@
    "tr": 1,
    "dur": 545,
    "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-01&inbound=FUK-TPE&returnDate=2027-01-31&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
+   "gate": "Vayama",
+   "url": "https://www.aviasales.com/search/TPE0101FUK31011?t=IT17987859001798797600000135TPEFUK18014004001801421400000410FUKOKATPE_bae02268f381d513e322bf3746ea1200_29073&search_date=18122026&expected_price_uuid=01a288c5-b623-8040-2c54-95a753993dc7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-WKlJxFY9nf75xagzNPVAQ&expected_price_source=share&expected_price_currency=twd&expected_price=11601&marker=775639"
   }
  ]
 }

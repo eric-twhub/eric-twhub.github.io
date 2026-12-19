@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-19-taichung-okinawa",
- "generated": "2026-12-19 14:11",
+ "generated": "2026-12-19 19:17",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,9 +11,9 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5904,
-  "dep": "2026-12-28",
-  "ret": "2026-12-31",
+  "price": 5969,
+  "dep": "2027-01-11",
+  "ret": "2027-01-14",
   "dept": "07:10",
   "rett": "21:05",
   "rt": true,
@@ -21,35 +21,16 @@
   "dur": 180,
   "dur_to": 90,
   "gate": "Tigerair Taiwan",
-  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2026-12-28&inbound=OKA-RMQ&returnDate=2026-12-31&type=return&adult=1&language=zh-TW",
+  "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-11&inbound=OKA-RMQ&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
   "ta_rt_sum": true
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "12 月出發的票，每天最便宜的平均要 NT$8,706（13 天有紀錄），這張低 32%"
+  "1 月出發的票，每天最便宜的平均要 NT$9,381（21 天有紀錄），這張低 36%"
  ],
- "med": 10674,
- "n_rt": 89,
+ "med": 10661,
+ "n_rt": 90,
  "others": [
-  {
-   "o": "RMQ",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 5969,
-   "dep": "2027-01-11",
-   "ret": "2027-01-14",
-   "dept": "07:10",
-   "rett": "21:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 180,
-   "dur_to": 90,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-11&inbound=OKA-RMQ&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "RMQ",
    "d": "OKA",
@@ -86,6 +67,24 @@
    "dur_to": 90,
    "gate": "Kiwi.com",
    "url": "https://www.aviasales.com/search/RMQ2212OKA29121?t=JX17979453001797954300000090RMQOKA17985783001798580100000090OKARMQ_939d8c3b33e44ce29fe6b94df5e95338_16945&search_date=15122026&expected_price_uuid=01a277cf-db42-8030-2dfa-9fe7d8c02cbe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QrwE_zckwt2_2ckCXQB_w&expected_price_source=share&expected_price_currency=twd&expected_price=6744&marker=775639"
+  },
+  {
+   "o": "RMQ",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 7201,
+   "dep": "2026-12-28",
+   "ret": "2026-12-31",
+   "dept": "07:10",
+   "rett": "21:05",
+   "rt": true,
+   "tr": 0,
+   "dur": 180,
+   "dur_to": 90,
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/RMQ2812OKA31121?t=IT17984418001798450800000090RMQOKA17987511001798752900000090OKARMQ_246c445206b0b9a62eb7dd49a6f9bfae_18044&search_date=16122026&expected_price_uuid=01a27c2c-31aa-8030-6476-10dfad52ffc5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7201&marker=775639"
   }
  ]
 }

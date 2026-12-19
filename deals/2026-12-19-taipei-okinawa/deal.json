@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-19-taipei-okinawa",
- "generated": "2026-12-19 14:11",
+ "generated": "2026-12-19 19:17",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -26,7 +26,7 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$5,471（9 天有紀錄），這張低 37%"
+  "1 月出發的票，每天最便宜的平均要 NT$5,483（9 天有紀錄），這張低 37%"
  ],
  "med": 14195,
  "n_rt": 26,
@@ -34,20 +34,20 @@
   {
    "o": "TPE",
    "d": "OKA",
-   "air": "MM",
-   "airname": "樂桃航空",
+   "air": "VZ",
+   "airname": "泰越捷航空",
    "cls": "lcc",
-   "price": 4465,
+   "price": 4571,
    "dep": "2027-01-02",
    "ret": "2027-01-14",
-   "dept": "18:20",
-   "rett": "09:45",
+   "dept": "14:45",
+   "rett": "18:10",
    "rt": true,
    "tr": 0,
    "dur": 185,
-   "dur_to": 90,
+   "dur_to": 85,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE0201OKA14011?t=IT17989140001798923000000090TPEOKA17999199001799922000000095OKATPE_9a77f67551368c9712c5d074eedfe2b4_11210&search_date=14122026&expected_price_uuid=01a27304-bd5e-8040-2c85-7ae66846ec64&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lRqMJ2oO-yLTtTIKjsQoyw&expected_price_source=share&expected_price_currency=twd&expected_price=4465&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE0201OKA14011?t=VZ17989011001798909800000085TPEOKA17999502001799952600000100OKATPE_7cfad62b73de1f0db26704f9ac08f19c_11486&search_date=19122026&expected_price_uuid=01a28df5-8a8d-8040-a55a-11ff8f12617d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Whop4xwUkKSBo1h5RPXuBw&expected_price_source=share&expected_price_currency=twd&expected_price=4571&marker=775639"
   },
   {
    "o": "TPE",
