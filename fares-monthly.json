@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 03:19",
+ "generated": "2026-12-19 06:05",
  "origin": "TPE",
  "dests": [
   "TYO",
@@ -42,8 +42,8 @@
    "enough": false
   },
   "2027-04": {
-   "n": 9,
-   "median": 10559,
+   "n": 10,
+   "median": 10562,
    "low": 7992,
    "enough": true
   },
