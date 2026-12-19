@@ -1,0 +1,155 @@
+{
+ "name": "Asahidake (Daisetsuzan Asahidake Ropeway)",
+ "desc": "Asahidake ropeway tickets for winter 2026-27: ¥7,000 for a ski 1-day ticket, ¥5,600 from Mar 16, sold on site only; for 3 rides or fewer, ¥1,800 single tickets are cheaper, and the ¥8,200 6-ride ticket is valid all season. With bus times from Asahikawa and a link to the official source for each item.",
+ "lede": "Asahidake isn't a regular ski resort: a single ropeway runs from 1,100 m to Sugatami Station at 1,600 m, the runs are in a special protection zone of a national park, there's no ski patrol and no rentals, and the operator says plainly that it's only for advanced winter mountain skiers. The powder is the draw. It's about an hour by local bus from Asahikawa Airport, and in most years you can ski until Golden Week in May.",
+ "answer": "There's no online price; tickets are sold on site only. If you'll ride 4 or more times in a day, buy a ¥7,000 1-day ticket (¥5,600 from Mar 16); for 3 rides or fewer, ¥1,800 single tickets are cheaper. If you're skiing over two days, the ¥8,200 6-ride ticket is valid all season.",
+ "season": {
+  "text": "The ropeway is closed for maintenance Nov 16 to Dec 10, 2026 and resumes Dec 11; the first ride up is 9:00, and the last ride down is 15:40 from Dec 11 to Feb 28, 16:00 from Mar 1 to 15 and 17:00 from Mar 16. You can only take skis or a board on the ropeway once the operator has checked the snow with the authorities and declared the runs open; the 2026-27 opening date isn't on the official site yet. Winter operation usually runs until around the last day of the Golden Week holidays in May"
+ },
+ "tax": "The official fare table says fares include tax ([ja:運賃（税込）]) for return and single tickets; the winter page's tables for 1-day, 4-hour and 6-ride tickets don't say.",
+ "day_adult": [
+  {
+   "period": "From the runs' opening to Mar 15, 2027"
+  },
+  {
+   "period": "From Mar 16, 2027"
+  }
+ ],
+ "day_note": "This is the 2026-2027 winter ropeway 1-day ticket; adults are junior high school age and up. It's valid on uphill rides only (not downhill), and only sold while the runs are open; the official site has no online sales. The operator says a 1-day ticket doesn't guarantee many rides, and there are no date changes, extensions or refunds when strong winds stop the ropeway.",
+ "other_tickets": [
+  {
+   "name": "Single ticket",
+   "price": "¥1,800"
+  },
+  {
+   "name": "Return ticket (sightseeing)",
+   "price": "¥3,000"
+  },
+  {
+   "name": "4-hour ticket (uphill only)",
+   "price": "¥5,800; ¥4,500 from Mar 16"
+  },
+  {
+   "name": "6-ride ticket (uphill only, valid the season you buy it)",
+   "price": "¥8,200"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "3 rides or fewer: buy single tickets",
+   "detail": "¥1,800 a ride, so 3 rides are ¥5,400, less than a ¥7,000 1-day ticket; only on the 4th ride (¥7,200) does the 1-day ticket pay off. The ropeway takes about 10 minutes one way and runs every 20 minutes in winter, with the last ride down at 15:40 until the end of February."
+  },
+  {
+   "way": "Skiing over two days or more: the 6-ride ticket",
+   "detail": "¥8,200 for 6 rides up, about ¥1,367 a ride, valid all winter and doesn't have to be used in one day; 6 single tickets would be ¥10,800."
+  },
+  {
+   "way": "Go after Mar 16",
+   "detail": "The 1-day ticket drops from ¥7,000 to ¥5,600 and the 4-hour ticket from ¥5,800 to ¥4,500."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Children (elementary school): 1-day ¥4,500 (¥3,900 from Mar 16), 4-hour ¥3,800 (¥3,200 from Mar 16), 6-ride ¥5,200, single ¥1,100, return ¥1,750. Each adult can bring one preschool child free. There are no senior tickets. The operator warns that children must not ski the runs alone."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official site and winter page only list on-site prices, with no link to buy online."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:旭岳] in the site search."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's an attraction page for the Asahidake ropeway, but no plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The activity plan page shows an error page."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from where this was checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Asahikawa Airport",
+   "how": "Asahikawa Denki Kido bus no. 66 'Ideyu-go' ([ja:いで湯号], via Asahikawa Airport, Asahidake line) to the last stop, [ja:旭岳]",
+   "time": "About 1 hour (departing 8:00, 10:00, 13:00 and 15:00)",
+   "price": "Adults ¥1,650",
+   "reserve": "Not needed; the local bus doesn't wait for flights, and there's a ticket machine at the airport"
+  },
+  {
+   "from": "Asahikawa Station",
+   "how": "Bus no. 66 'Ideyu-go' from stop 9 at Asahikawa Station to [ja:旭岳]",
+   "time": "About 1 hr 48 min (departing 7:15, 9:15, 12:15 and 14:15); returning from Asahidake at 9:55, 11:55, 14:55 and 16:55",
+   "price": "Adults ¥2,300 (no return discount; buy two tickets for a round trip)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Sapporo",
+   "how": "By car; by public transport, go to Asahikawa Station first and change to the 'Ideyu-go' bus",
+   "time": "About 3 hours by car; JR times and fares from Sapporo to Asahikawa aren't on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "No booking needed for the bus"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Asahidake isn't a groomed ski resort: it's in a special protection zone of a national park, with no ski patrol and no rescue outside the runs, and the operator asks everyone except advanced winter mountain skiers to stay out. If you get lost, you have to call the police (110) yourself."
+  },
+  {
+   "text": "The ropeway station doesn't rent skis, snowshoes or cold-weather clothing, so bring your own."
+  },
+  {
+   "text": "Make sure you catch the last ride down (15:40 until Feb 28): the official site says missing it will be reported to the police as a mountain accident, and extra runs cost extra."
+  },
+  {
+   "text": "1-day and 4-hour tickets don't guarantee many rides, and there are no refunds or date changes when strong winds or lightning stop the ropeway, so check the weather before you buy."
+  },
+  {
+   "text": "The last 'Ideyu-go' bus back to Asahikawa leaves Asahidake at 16:55, so don't leave it too late after coming down."
+  }
+ ],
+ "unverified": [
+  "The 2026-27 date when the runs open (when you can take skis on the ropeway) isn't on the official site yet; 1-day and other ski tickets go on sale only after that",
+  "The official operating table marks May 10 to 21, 2027 as closed; the actual end of winter skiing depends on official notices (the official site says it's usually around the last day of the May holidays)",
+  "The winter page's 1-day, 4-hour and 6-ride tickets don't say whether tax is included",
+  "The 'Ideyu-go' timetable is the Oct 1, 2025 version, and the official site doesn't say whether winter times change, or whether skis and boards are allowed on the bus",
+  "JR times and fares from Sapporo weren't checked",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥7,000 (window; ¥5,600 from Mar 16)",
+  "how": "On site only; for 3 rides or fewer, ¥1,800 single tickets",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much is the Asahidake ropeway ski 1-day ticket?",
+   "For winter 2026-2027, an adult (junior high school age and up) 1-day ticket is ¥7,000, or ¥5,600 from Mar 16, 2027; it's valid on uphill rides only and sold on site only while the runs are open. For 3 rides or fewer, ¥1,800 single tickets are cheaper."
+  ],
+  [
+   "How do I get from Asahikawa to Asahidake to ski?",
+   "Take Asahikawa Denki Kido bus no. 66 'Ideyu-go' from stop 9 at Asahikawa Station: about 1 hr 48 min to Asahidake, adults ¥2,300. From Asahikawa Airport it's about 1 hour and ¥1,650. 4 buses a day, no booking needed."
+  ],
+  [
+   "Can I ski at Asahidake in December?",
+   "The ropeway is closed for maintenance Nov 16 to Dec 10, 2026 and resumes Dec 11. You can only take skis on the ropeway once the Ministry of the Environment, Higashikawa town and others have checked the snow on site and declared the runs open; the 2026-27 opening date isn't on the official site yet."
+  ]
+ ],
+ "_h": "672663bb"
+}

@@ -1,0 +1,175 @@
+{
+ "name": "Snow Resort Romance no Kamisama (formerly Kijimadaira Ski Resort)",
+ "desc": "Kijimadaira (now called Romance no Kamisama) lift tickets for the 2026-27 season: ¥5,500 for a weekday 1-day ticket and ¥6,200 at weekends and on holidays, so weekdays save most; plus JR East's Tokyo return Shinkansen + lift ticket day-trip package, each with a link to the official source.",
+ "lede": "The former Kijimadaira Ski Resort is now called 'Snow Resort Romance no Kamisama' ([ja:スノーリゾート ロマンスの神様]), in Kita-Shinshu next to Nozawa Onsen, with a free shuttle bus from Iiyama Station on the Hokuriku Shinkansen. The main run is up to 250 m wide, comfortable for beginners and families, while the top has what the official site calls Japan's steepest 46-degree slope. Prices come in two kinds, weekday and weekend / holiday, ¥700 apart.",
+ "answer": "Weekdays are cheapest: adult 1-day ticket ¥5,500 at the window, ¥700 less than ¥6,200 at weekends and on holidays; the official site currently has no online discount tickets.",
+ "season": {
+  "text": "Opens Dec 12, 2026; the official events calendar marks Apr 4, 2027 as 'close'"
+ },
+ "tax": "The official price table doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Saturdays, Sundays and public holidays (including New Year, Dec 26 to Jan 3)"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up. There are no peak or off-peak seasons, only weekdays and weekends / holidays; which days count as weekdays is shown on the official events calendar. The official 'online lift ticket booking' links to asoview!, which showed no tickets on sale on Dec 4.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (from 12 pm)",
+   "price": "¥5,000"
+  },
+  {
+   "name": "2-day ticket",
+   "price": "2 weekdays ¥10,500; weekday + holiday ¥11,200; 2 holidays ¥11,900"
+  },
+  {
+   "name": "3-day ticket",
+   "price": "3 weekdays ¥15,500; up to (3 holidays) ¥17,600"
+  },
+  {
+   "name": "Ride ticket (10 rides)",
+   "price": "¥5,800 (same for adults, seniors and children)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥700"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on a weekday",
+   "detail": "Adult 1-day ticket ¥5,500 on weekdays, ¥6,200 at weekends and on holidays, ¥700 apart. New Year, Dec 26 to Jan 3, isn't marked as weekdays on the official calendar, so expect holiday prices."
+  },
+  {
+   "way": "Skiing several days? Buy a multi-day ticket",
+   "detail": "Weekday 3-day ticket ¥15,500, about ¥5,167 a day, less than a ¥5,500 weekday 1-day ticket each day; weekday 2-day ticket ¥10,500, ¥5,250 a day."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day-trip package",
+   "detail": "The 'day trip + lift ticket' ([ja:日帰り・リフト券]) plan: return Shinkansen Tokyo Station to Iiyama Station + 1-day ticket, adults ¥19,400 departing Monday Dec 21, 2026 (as of Dec 3; prices vary). Exchange the 2D code on your itinerary for the lift ticket at the ski area ticket office."
+  },
+  {
+   "way": "Afternoon only? Buy the afternoon ticket",
+   "detail": "From 12 pm ¥5,000, ¥500 less than a weekday 1-day ticket."
+  },
+  {
+   "way": "Discount days in opening week and spring break",
+   "detail": "The official calendar marks Dec 12 to 20 as 'OPEN Dash WEEK' ([ja:OPENダッシュWEEK]) with discounts, plus couples' days, ladies' days and other discount days, but the official site doesn't give the discounts; around Mar 24 to Apr 2, junior high school age and under are free."
+  }
+ ],
+ "deposit": {
+  "text": "All tickets carry an extra ¥500 IC card deposit, refunded only if the card is undamaged and reusable, at the card return machines before 5 pm."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥3,000 (same on weekdays and holidays), 2-day ticket ¥4,000, 3-day ticket ¥5,000. Seniors (60 and over) 1-day ticket ¥5,000 on weekdays and ¥5,700 on holidays, with proof of age when buying. Preschool children are free with a free ticket from the ticket office, but pay the ¥500 IC card deposit. Around Mar 24 to Apr 2 on the calendar, junior high school age and under are free."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. NAGANO7 holders get 30% off ski equipment and wear rental (themselves + 1 companion)."
+ },
+ "jp_channels": [
+  {
+   "channel": "JR East (day trip + lift ticket)",
+   "status": "On sale",
+   "price": "Return Shinkansen Tokyo - Iiyama + 1-day ticket from ¥19,400",
+   "cond": "See how to buy above; as of Dec 3, variable pricing, adult price example only."
+  },
+  {
+   "channel": "asoview! (official ticket link)",
+   "status": "Not found",
+   "cond": "The asoview! page linked from the official 'online lift ticket booking' showed 'no tickets currently on sale' on Dec 4."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Only the 'Kita-Shinshu four-resort 1-day ticket set' (one day each at Nozawa Onsen, Madarao, Togari and Romance no Kamisama) at ¥14,400, shown as sold out on Dec 4; no Kijimadaira-only product."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Iiyama Station, then the ski area's free shuttle bus",
+   "time": "The official site says about 2 hours by Shinkansen",
+   "price": "Shinkansen fare not on the official site; shuttle free",
+   "reserve": "Book the Shinkansen separately; JR East day-trip package above"
+  },
+  {
+   "from": "Iiyama Station",
+   "how": "Ski area free shuttle bus from stop 4 at the Chikumagawa exit plaza of Iiyama Station, leaving 8:40 and 10:05; returning from in front of the ski area ticket office at 15:30, 16:30 and 17:30",
+   "time": "About 20 min",
+   "price": "Free",
+   "reserve": "The official site doesn't mention booking; it says the bus runs daily"
+  },
+  {
+   "from": "By car",
+   "how": "Car park with 1,500 spaces, right beside the slopes",
+   "time": "The official site says about 3 hours' drive from Tokyo",
+   "price": "Free parking",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Nozawa Onsen (guests of the SBC RESORT Kijimadaira hotel)",
+   "how": "Free transfer between Romance no Kamisama and Nozawa Onsen Ski Resort's Nagasaka gondola station, leaving 8:30, returning 16:00",
+   "time": "About 30 min",
+   "price": "Free",
+   "reserve": "Advance booking required, daily from Dec 20"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ski area has been renamed: formerly [ja:木島平スキー場], its official site now uses [ja:スノーリゾート ロマンスの神様], so recognise both names when looking up Japanese information or buying tickets."
+  },
+  {
+   "text": "Weekends and holidays cost ¥700 more than weekdays, and New Year, Dec 26 to Jan 3, is at holiday prices; go on a weekday if you can."
+  },
+  {
+   "text": "The free shuttle from Iiyama Station has only two morning buses, 8:40 and 10:05, so plan around them."
+  },
+  {
+   "text": "The two expert runs at the top, Pioneer and Woodrun, are at-your-own-risk areas requiring an avalanche beacon check; beacons can be rented at the ski area."
+  },
+  {
+   "text": "Return the IC card for the ¥500 deposit at the card return machines before 5 pm, or you can't get it back that day."
+  }
+ ],
+ "unverified": [
+  "The official price table doesn't say whether prices include tax",
+  "The official access page has no year, so it couldn't be confirmed that the Iiyama Station shuttle times are for 2026-27",
+  "The official site doesn't give the discounts for 'OPEN Dash WEEK', couples' days, ladies' days and other discount days on the calendar",
+  "The closing date only appears as 'close' on Apr 4 on the calendar, not in the official text",
+  "The official site doesn't give the Shinkansen fare from Tokyo to Iiyama; the JR East package has variable pricing",
+  "Whether jalan has Kijimadaira lift tickets wasn't checked; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,500 (weekdays) / ¥6,200 (weekends and holidays), window only",
+  "how": "Go on a weekday and buy at the window",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much are Kijimadaira lift tickets, and where are they cheapest?",
+   "Kijimadaira Ski Resort is now called 'Snow Resort Romance no Kamisama'. For 2026-27 an adult 1-day ticket is ¥5,500 on weekdays and ¥6,200 at weekends and on holidays; the official site currently has no online discount tickets, so buying at the window on a weekday is cheapest, plus a ¥500 IC card deposit (refunded when you return the card)."
+  ],
+  [
+   "How do I get from Tokyo to Kijimadaira?",
+   "Take the Hokuriku Shinkansen to Iiyama Station (about 2 hours according to the official site), then the ski area's free shuttle bus, about 20 minutes, leaving Iiyama Station at 8:40 and 10:05. JR East also has a Tokyo - Iiyama Shinkansen + 1-day ticket day-trip package, ¥19,400 departing Dec 21, 2026 (as of Dec 3)."
+  ],
+  [
+   "When is Kijimadaira open?",
+   "The official site says it opens Saturday Dec 12, 2026, and the events calendar marks Apr 4, 2027 as 'close'; Dec 12 to 20 is the opening discount week."
+  ]
+ ],
+ "_h": "8d744705"
+}

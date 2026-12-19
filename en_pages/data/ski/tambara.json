@@ -1,0 +1,188 @@
+{
+ "name": "Tambara Ski Park",
+ "desc": "Tambara lift tickets for the 2026-27 season: official online presale tickets save ¥500 on every date type, ¥5,000 on weekdays; free for elementary school age and under on weekdays, a free shuttle from Numata Station and a bus package from Takasaki, with links to the official source.",
+ "lede": "Tambara Ski Park in Numata, Gunma is run by the Tokyu group, and the official site pitches it as a 'family and kid-friendly day-trip ski area', with a family run averaging 5 degrees and free lift tickets for elementary school age and under on weekdays. The season runs from late November to Golden Week on May 5. Prices come in five date types, with weekdays and spring cheapest and New Year and February weekends most expensive.",
+ "answer": "Buying a web presale ticket through the official SMART CLUB is cheapest: ¥500 less than the window on every date type, ¥5,000 on weekdays (A dates; window ¥5,500) and ¥6,500 on February weekends (C dates; window ¥7,000).",
+ "season": {
+  "text": "Nov 28, 2026 to May 5, 2027; opening period Nov 28 to Dec 11, main season Dec 12 to Apr 4, spring from Apr 5, Golden Week from Apr 24 (the operating information page says Apr 26); no night skiing"
+ },
+ "tax": "The SMART CLUB online tickets and official operating announcements say tax included; the lift ticket price page itself doesn't say.",
+ "day_adult": [
+  {
+   "period": "A dates (every day Nov 28 to Dec 11, then weekdays to Apr 2, except C dates)"
+  },
+  {
+   "period": "B dates (weekends and holidays Dec 12 to 27, Jan 16 to 31 and Mar 6 to Apr 4)"
+  },
+  {
+   "period": "C dates (Dec 28 to Jan 3, Jan 9 to 11, February weekends, Feb 11 and Feb 23)"
+  },
+  {
+   "period": "Spring a dates (weekdays Apr 5 to 30)"
+  },
+  {
+   "period": "Spring b dates (weekends and holidays Apr 10 to May 5)"
+  }
+ ],
+ "day_note": "Adults are junior high school age to 59. Date types follow the official calendar: the Dec 5 and 6 weekend still counts as A; Dec 26 and 27 are B, and C from Dec 28. The online price is the Tokyu SMART CLUB 'web presale ticket' linked from the official site; A, a and b dates share one ¥5,000 ticket, exchanged by scanning the QR code at the unstaffed ticket machines on site.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (from noon)",
+   "price": "Window A ¥5,000 / B ¥6,000 / C ¥6,500 (not in spring)"
+  },
+  {
+   "name": "No. 1 chairlift only ticket",
+   "price": "Window ¥4,900 (same on every date type)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,000"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥68,000, 60 and over ¥63,000, elementary school ¥36,000, young children ¥23,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official SMART CLUB web presale",
+   "detail": "Adults pay ¥500 less than the window on every date type: A and spring ¥5,000, B ¥5,800, C ¥6,500; elementary school B ¥3,400, C ¥3,500, young children ¥2,200. Over-60s pay the same as adults online, so seniors only save ¥200 to ¥300. No cancellations, refunds or date changes; on the day, scan the QR code at an unstaffed ticket machine (usable about 5 minutes after the QR code arrives)."
+  },
+  {
+   "way": "Go on an A date (weekday)",
+   "detail": "Adults ¥5,000 online, ¥1,500 less than C dates; on A dates elementary school children and preschool children 4 and over ride free (bring ID), and 3 and under are free all season."
+  },
+  {
+   "way": "Bus + lift ticket package from Takasaki Station",
+   "detail": "Kanetsu Kotsu's return bus from JR Takasaki Station east exit + 1-day ticket: adults ¥8,900, elementary school ¥5,400. Runs Dec 19 to Mar 29 on weekends, holidays, Mondays and Thursdays, and Dec 28 to 31; meet at 7:50, leave 8:00, arrive 9:30, return 16:00. Return only; cancelled if no one has booked 5 days before; lift tickets already bought can't be credited."
+  },
+  {
+   "way": "Discount voucher with opening-period tickets",
+   "detail": "The Dec 5 and 6 operating announcement says: buy a 1-day ticket in the opening period (A dates, adults ¥5,500) and get a voucher for ¥1,000 off a full-price 1-day ticket, valid until Dec 25."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official lift ticket page nor the web presale page mentions a deposit or IC card deposit."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: 60 and over A ¥5,300, B ¥6,100, C ¥6,700, spring ¥5,300 (proof needed); elementary school A free, B ¥3,900, C ¥4,000, spring weekdays free, spring weekends ¥3,700; preschool children 4 and over free on A dates and spring weekdays, otherwise ¥2,700; 3 and under free. Show ID for free tickets."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or other international passes. Tambara season pass holders can buy 1-day tickets for ¥3,000 at the Tokyu group's Hunter Mountain Shiobara, Tangram, Fujimi Panorama, Tateshina Tokyu and Ski Jam Katsuyama."
+ },
+ "jp_channels": [
+  {
+   "channel": "SMART CLUB (online tickets linked from the official site)",
+   "status": "On sale",
+   "price": "Adult 1-day ¥5,000 to ¥6,500 (tax included)",
+   "cond": "¥500 less than the window; no cancellations or refunds."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "The early-bird 1-day ticket at ¥4,300 (including the Smart Lift e-ticket version, [ja:スマリフ]) was only sold until Nov 27, and no regular tickets are on sale now."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The early-bird 1-day ticket at ¥4,300 was only sold until Nov 27 and shows 'not currently on sale'; no other plans on sale on the resort page."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's plan page shows no bookable plans."
+  },
+  {
+   "channel": "NEXCO East 'Doraware Kan-etsu Nonbiri Pass' lift ticket set",
+   "status": "On sale",
+   "price": "Adults ¥5,200 on weekdays (list price ¥5,500)",
+   "cond": "You must buy an ETC expressway pass first to exchange it; more expensive than the ¥5,000 official online price, so only for drivers."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The page couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Numata Station",
+   "how": "Free resort shuttle (via the former Salad Park). Weekdays leaves 9:30, arrives 10:20; designated days leaves 7:20, 8:40 and 9:20, arriving 8:20, 9:40 and 10:20. Returns 15:00 on weekdays, and 15:00 and 16:30 on designated days",
+   "time": "About 50 to 60 min",
+   "price": "Free",
+   "reserve": "Booking required, 18 seats per bus, first come first served, by 4 pm the day before; runs Dec 19, 2026 to Apr 4, 2027"
+  },
+  {
+   "from": "Jomo-Kogen Station (Joetsu Shinkansen)",
+   "how": "Free resort shuttle, designated days only (weekends, holidays and Dec 28 to 31), leaving 9:30 and arriving 10:40; returning 16:00, arriving at Jomo-Kogen 17:10",
+   "time": "About 70 min",
+   "price": "Free",
+   "reserve": "Booking required, as above"
+  },
+  {
+   "from": "Numata Station (local bus)",
+   "how": "Kanetsu Kotsu Kashozan line, only on weekends, holidays and Dec 29 to Jan 3, leaving Numata Station 9:20, 12:26 and 15:28; from Nov 1 to Apr 30 it terminates at Tambara Lavender Park (arriving 10:13), returning 13:58 and 16:45",
+   "time": "About 53 min",
+   "price": "¥1,200 from Numata Station to Tambara (fare table dated Apr 1, 2024)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Takasaki Station",
+   "how": "Kanetsu Kotsu bus + lift ticket package, meeting at the east exit 7:50, arriving 9:30; returning 16:00, arriving in Takasaki 17:30",
+   "time": "About 1 hr 30 min",
+   "price": "Adults ¥8,900 (return bus and 1-day ticket)",
+   "reserve": "Booking required, return only"
+  },
+  {
+   "from": "Tokyo (driving)",
+   "how": "Kan-etsu Expressway Numata IC, about 19 km",
+   "time": "About 2 hours from Tokyo, about 30 min from Numata IC",
+   "price": "Parking: ¥1,000 for regular cars on weekends and holidays Dec 19 to Mar 28 and Dec 28 to 31 (car park 2 ¥500, car park 3 free), free on weekdays",
+   "reserve": "Snow tires required, and the official site recommends carrying chains; no overnight parking"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Web presale saves a fixed ¥500 on every date type, and weekday A dates are only ¥5,000, the cheapest 1-day ticket on the official site; it's non-refundable, so check the weather first."
+  },
+  {
+   "text": "With children, go on a weekday: on A dates elementary school children and preschool children 4 and over ride free, so bring ID showing their date of birth, such as a passport."
+  },
+  {
+   "text": "The free Numata Station shuttle only takes 18 people per bus and closes at 4 pm the day before; when it's full you can take the weekend Kashozan line local bus instead (¥1,200)."
+  },
+  {
+   "text": "If you're staying in Takasaki, the Kanetsu Kotsu bus + 1-day ticket at ¥8,900 is only ¥1,900 more than a ¥7,000 C-date window 1-day ticket, with the return trip included."
+  }
+ ],
+ "unverified": [
+  "The description of B dates says 'weekends and holidays Mar 6 to 28', while the calendar also marks Apr 3 and 4 as B",
+  "The boundary between spring and Golden Week: the lift ticket page says Golden Week starts Apr 24, the operating information page says Apr 26",
+  "The official site doesn't say whether SMART CLUB online tickets can be bought on the day or how late",
+  "The online purchase page for b dates (spring weekends) currently has no products, so the price is taken from the official presale page",
+  "The official site doesn't mention a deposit or IC card deposit",
+  "'No night skiing' comes from the official FAQ, whose other content is still for 2024-25",
+  "The Kashozan line fare table is dated Apr 1, 2024; Kanetsu Kotsu announced on Oct 21 that it's applying to change the maximum fares on its local buses",
+  "The resort's official site doesn't give train times or fares from Tokyo to Numata or Jomo-Kogen station"
+ ],
+ "ov": {
+  "price": "¥5,000 (online, weekdays) / ¥5,500 (window, weekdays)",
+  "how": "Tokyu SMART CLUB online presale linked from the official site, on a weekday",
+  "plat": "KKday and Klook have bus day tours"
+ },
+ "faq": [
+  [
+   "Where are Tambara lift tickets cheapest?",
+   "The SMART CLUB web presale linked from the official site is ¥500 less than the window on every date type: for 2026-27, ¥5,000 on weekdays (A dates), ¥5,800 on B dates and ¥6,500 on C dates. The ¥4,300 early-bird on SURF&SNOW and asoview! was only sold until Nov 27."
+  ],
+  [
+   "How do I get from Tokyo to Tambara?",
+   "Take the train to Numata Station, then the free resort shuttle, about 50 minutes, running Dec 19, 2026 to Apr 4, 2027; book by 4 pm the day before, 18 seats per bus. On weekends and holidays there's also a 9:30 shuttle from Jomo-Kogen Station."
+  ],
+  [
+   "Do children need tickets at Tambara?",
+   "On A dates (weekdays) and spring weekdays, elementary school children and preschool children 4 and over ride free, with ID; 3 and under are free all season. Elementary school children pay ¥3,900 at the window on B dates and ¥4,000 on C dates."
+  ]
+ ],
+ "_h": "8b79dd82"
+}

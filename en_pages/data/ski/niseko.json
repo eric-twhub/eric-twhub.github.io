@@ -1,0 +1,165 @@
+{
+ "name": "Niseko United",
+ "desc": "Niseko United lift tickets for the 2026-27 season: window and online prices for the All Mountain pass in all five periods, single-area tickets if you only ski one area, and the bus + All Mountain package from Sapporo and New Chitose Airport, each with a link to the official source.",
+ "lede": "Niseko is four resorts joined together (Grand HIRAFU, HANAZONO, Niseko Village and Annupuri). You can buy an All Mountain pass that covers all four, or a ticket for just one or two of them. Prices change across five periods, and peak season costs twice as much as the end of the season.",
+ "answer": "If you'll only ski one area, buy a single-area ticket (peak-season 1-day: Annupuri ¥7,800, All Mountain at the window ¥13,500). For a day trip by bus from Sapporo or New Chitose, buy Chuo Bus's bus + All Mountain package for ¥17,000.",
+ "season": {
+  "text": "From Nov 28, 2026; HIRAFU and Annupuri until May 5, 2027, Niseko Village until Apr 4 and HANAZONO until Apr 11"
+ },
+ "tax": "Neither the All Mountain price page nor the individual resorts' pages say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season (Nov 28 to Dec 11, 2026)",
+   "online": "The All Mountain site says not sold online; HIRAFU's price table lists ¥8,300 (the two pages don't match)"
+  },
+  {
+   "period": "Regular (Dec 12 to 23, and Mar 1 to 22, 2027)"
+  },
+  {
+   "period": "Peak (Dec 24 to Feb 28)"
+  },
+  {
+   "period": "Spring (Mar 23 to Apr 4)"
+  },
+  {
+   "period": "End of season (Apr 5 to May 5)"
+  }
+ ],
+ "day_note": "This is the All Mountain 1-day pass, valid at all four resorts; adults are 16 to 64. The All Mountain site only says online is 'about 5% cheaper', so the online figures come from Grand HIRAFU's official price table.",
+ "other_tickets": [
+  {
+   "name": "Grand HIRAFU + HANAZONO 1-day (peak)",
+   "price": "Window ¥12,500; online ¥11,800"
+  },
+  {
+   "name": "Niseko Village only, 1-day (peak)",
+   "price": "¥10,700 (the official site doesn't split window and online)"
+  },
+  {
+   "name": "Annupuri only, 1-day (peak)",
+   "price": "¥7,800 (the official site doesn't split window and online)"
+  },
+  {
+   "name": "Annupuri + Niseko Village 1-day (peak)",
+   "price": "¥11,600"
+  },
+  {
+   "name": "HIRAFU + HANAZONO night ticket, 4 pm to 7 pm (peak)",
+   "price": "Window ¥6,900; online ¥6,200 (the All Mountain pass doesn't cover night skiing)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Only skiing one area? Buy a single-area ticket",
+   "detail": "Peak-season 1-day: Annupuri ¥7,800, Niseko Village ¥10,700, HIRAFU + HANAZONO ¥12,500 at the window, All Mountain ¥13,500 at the window. HIRAFU has no ticket of its own: only the All Mountain pass and the HIRAFU + HANAZONO ticket."
+  },
+  {
+   "way": "Chuo Bus 'bus + All Mountain' package",
+   "detail": "¥17,000 for a return bus between Sapporo or New Chitose Airport and Niseko plus an All Mountain 1-day pass (adult price only), sold Dec 12 to Mar 22. Bought separately, that's ¥10,000 for the return bus plus ¥13,500 for a peak window ticket, ¥23,500. Book the return bus first, then buy the package at the Sapporo Station north exit, the Chuo Bus counter at New Chitose Airport, or on the bus. The English and Chinese booking forms can't sell the package: book a seat on the Japanese booking site and ask for the package when you pay."
+  },
+  {
+   "way": "Buy online on the official site",
+   "detail": "About 5% cheaper (¥12,800 in peak season), and you can buy on the day. The first time, you also pay ¥500 for the dedicated ticket card (yours to keep, not refunded, and reloadable). Online tickets can't be cancelled, refunded or changed, even for bad weather or transport delays. Not sold online in early season (according to the official site); card payment only."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "All Mountain at the window: ¥8,800 in early season and spring, ¥6,300 from Apr 5, against ¥13,500 in peak season."
+  },
+  {
+   "way": "25% off with a friend's Ikon Pass",
+   "detail": "A friend with an Ikon Pass can get you an All Mountain 1-day pass at 25% off. Not sold online: they have to go to a ticket window in person."
+  }
+ ],
+ "deposit": {
+  "text": "The ¥500 card for online tickets is a purchase, not a deposit, and isn't refunded. The All Mountain and resort price pages don't say whether window 1-day tickets need a deposit."
+ },
+ "kids_senior": {
+  "text": "All Mountain peak 1-day at the window: children 4 to 12 ¥8,100, junior high students 13 to 15 and seniors 65 and over ¥11,500; online, children ¥7,600 and junior high students and seniors ¥10,900. Free for children 3 and under: bring the child to the window to get a free ticket. Junior high students and seniors need ID."
+ },
+ "passes": {
+  "text": "Ikon Pass: accepted directly for the All Mountain pass; the number of days depends on your Ikon Pass type, no reservation needed (the official page's title still says 2025-26). Mountain Collective: the official site has its own page. The Epic Pass isn't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4, the ticket pages for HIRAFU, Niseko Village and Annupuri all said no lift tickets were on sale."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "HANAZONO has a page, but no plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Searching for [ja:ニセコ] only shows snowshoeing, lessons and the like, no lift tickets."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:ニセコ]."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Hokkaido Chuo Bus ski bus, Chitose to Niseko line (domestic terminal 1st floor, stop 8), departing 10:00, 13:40, 14:40 and 15:30",
+   "time": "About 2 hr 56 min to Annupuri, about 3 hr 33 min to HIRAFU",
+   "price": "¥6,000 one way, ¥10,000 return (children half price, tax included)",
+   "reserve": "Booking required, until 6 pm the day before (the English and Chinese forms close at noon the day before); runs Dec 12 to Mar 22"
+  },
+  {
+   "from": "Sapporo",
+   "how": "Hokkaido Chuo Bus, Sapporo to Niseko line, departing the Sapporo Station north exit at 7:50 and 9:20",
+   "time": "About 3 hr 6 min to HIRAFU",
+   "price": "Same as above; you can mix the Sapporo and Chitose lines for a return trip",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "New Chitose Airport and Sapporo (other operators)",
+   "how": "White Liner, Hokkaido Resort Liner",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "The official site says reservations required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The All Mountain pass isn't always worth it: the four resorts are connected, but covering all of them in a day is tiring. Decide which one or two areas you'll ski, then look at the single-area tickets."
+  },
+  {
+   "text": "Online tickets are about 5% cheaper but non-refundable, and the first time you pay an extra ¥500 for the card. On days when the weather looks unsettled, buying at the window is safer."
+  },
+  {
+   "text": "Chuo Bus needs a booking and seats aren't assigned. Bookings made on the Japanese site can't be paid online: pay in cash at the counter or on the bus on the day."
+  }
+ ],
+ "unverified": [
+  "Whether the All Mountain pass can be bought online in early season (Nov 28 to Dec 11): the All Mountain site and HANAZONO say no, but HIRAFU's price table lists an online price of ¥8,300",
+  "The All Mountain online shop is behind a bot check, so the online prices come from HIRAFU's official table; the shopping cart price wasn't seen",
+  "Whether Niseko Village and Annupuri single-area tickets have a separate online discount",
+  "None of the price pages say whether tax is included",
+  "Last day of the Chuo Bus service: the bus company's site says Mar 22, the All Mountain site says Mar 21"
+ ],
+ "ov": {
+  "price": "¥6,300 to ¥13,500 (All Mountain)",
+  "how": "Only skiing one area? Buy a single-area ticket. Day trip by bus? Buy the bus + All Mountain package",
+  "plat": "Klook has lift + bus packages"
+ },
+ "faq": [
+  [
+   "How much is the Niseko All Mountain pass?",
+   "2026-27 adult 1-day at the window: ¥8,800 in early season and spring, ¥12,600 in the regular period, ¥13,500 in peak season (Dec 24 to Feb 28) and ¥6,300 from Apr 5. Online on the official site is about 5% cheaper."
+  ],
+  [
+   "What ticket should I buy if I only ski one resort at Niseko?",
+   "A single-area ticket is cheaper. Peak-season 1-day: Annupuri ¥7,800, Niseko Village ¥10,700, Grand HIRAFU + HANAZONO ¥12,500 at the window; All Mountain at the window is ¥13,500."
+  ],
+  [
+   "Is there a package from Sapporo or New Chitose Airport to Niseko?",
+   "Hokkaido Chuo Bus sells a 'bus + All Mountain' package for ¥17,000, including the return bus and an All Mountain 1-day pass. Sold Dec 12 to Mar 22, adult price only. Book the bus first, then buy at Sapporo Station, the New Chitose Airport counter or on the bus."
+  ]
+ ],
+ "_h": "53236c02"
+}

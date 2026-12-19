@@ -1,0 +1,184 @@
+{
+ "name": "Daisen Mountain Resort (formerly Daisen White Resort)",
+ "desc": "Tottori Daisen (Daisen Mountain Resort, formerly Daisen White Resort) lift tickets for the 2026-27 season: ¥6,300 for a window 1-day ticket; WINTER PLUS's December-only set of 5 for ¥23,000, ¥4,600 each, shareable with friends, each with a source.",
+ "lede": "Daisen's ski area is in Daisen town, Tottori, where the official site says you can see the Sea of Japan from the top, about 50 minutes' drive from Yonago Airport or about 50 minutes by bus from Yonago Station. The former Daisen White Resort ended operation by the Nihon Kotsu group at the end of March 2026, and for 2026-27 operates as 'Daisen Mountain Resort'. The official site only has window prices; the cheaper route is the 5-ticket voucher sets on Japanese ticket sites.",
+ "answer": "Buy WINTER PLUS's December-only set of 5 for ¥23,000 (¥4,600 each), ¥1,700 a ticket less than the ¥6,300 window 1-day ticket, but it's only sold until Dec 31 and posted to an address in Japan; otherwise it's ¥6,300 at the window.",
+ "season": {
+  "text": "Opening Dec 18, 2026 (planned), operating until late March 2027, 8:30 am to 4:30 pm, no night skiing"
+ },
+ "tax": "The official price page says all prices include tax; the WINTER PLUS product page also gives tax-inclusive totals.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The official site only lists window prices, and no official online ticket shop was found. The official FAQ says buying online in advance or early-bird is cheaper, and the early-bird announcement on the home page links to WINTER PLUS. Junior high school age and up buy adult tickets (the WINTER PLUS adult ticket says junior high school and up).",
+ "other_tickets": [
+  {
+   "name": "2-day ticket",
+   "price": "¥11,500"
+  },
+  {
+   "name": "5-hour ticket",
+   "price": "¥5,800"
+  },
+  {
+   "name": "PM 3-hour ticket (on sale from 1 pm)",
+   "price": "¥4,000"
+  },
+  {
+   "name": "Parent-and-child ticket",
+   "price": "¥9,000 (eligibility not given on the official site)"
+  },
+  {
+   "name": "Season hour tickets (20 hours / 30 hours)",
+   "price": "¥16,000 / ¥21,000"
+  },
+  {
+   "name": "Kids' snow land (snow play only, no chairlifts)",
+   "price": "¥1,000 (same for adults and elementary school children)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "WINTER PLUS 5-ticket voucher set",
+   "detail": "Adult 1-day tickets, 5 for ¥23,000 (¥4,600 each, list price ¥31,500), on sale 12 pm Dec 1 to Dec 31, 2026, valid to the end of the 2028 season (two seasons). They can be shared among family and friends, exchanged one at a time, so even 4 people skiing one day pay less than 4 window tickets at ¥25,200. Paper vouchers are sent by Japan Post, shipping from ¥650 (Hokkaido and Okinawa ¥980), shipped within 3 business days of ordering; a ¥1,000 IC card deposit is paid when exchanging (refunded when you return the card). Non-members pay a 10% fee, free members 0%. No refunds or changes."
+  },
+  {
+   "way": "November early-bird set of 5 (ended)",
+   "detail": "'Daisen Special 5', 5 for ¥21,500 (¥4,300 each), was only sold until Nov 30, 2026 and is no longer available."
+  },
+  {
+   "way": "Arriving late? Buy an hour ticket",
+   "detail": "5-hour ticket ¥5,800, PM 3-hour ticket ¥4,000 (on sale from 1 pm), cheaper than the ¥6,300 1-day ticket."
+  },
+  {
+   "way": "Groups of 15 or more",
+   "detail": "¥500 off per person; not for ride tickets or season passes."
+  }
+ ],
+ "deposit": {
+  "text": "Not given on the official price page. WINTER PLUS vouchers say a ¥1,000 IC card deposit is paid when exchanging, refunded when you return the card."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥4,500 (including kids' snow land entry), 2-day ticket ¥8,000, 5-hour ticket ¥3,500, PM 3-hour ticket ¥3,000; WINTER PLUS elementary school 1-day voucher ¥3,500, sold until Dec 31. Junior high school age and up buy adult tickets. The official site gives neither preschool prices nor a senior 1-day ticket (seniors only have season passes)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither on the price page nor the FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WINTER PLUS",
+   "status": "On sale",
+   "price": "Adult set of 5 ¥23,000 (¥4,600 each); elementary school 1-day ¥3,500",
+   "cond": "See how to buy above; paper vouchers posted to addresses in Japan, closes Dec 31."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:大山] and the kana spelling."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The San'in / San'yo ski lift ticket list has 0 shops."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only an attraction page under the old name Daisen White Resort was found, and searching 'Daisen Mountain Resort' found no lift ticket plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The Lawson Ticket website couldn't be opened from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Osaka (Namba OCAT, Umeda)",
+   "how": "Nihon Kotsu highway bus Yonago - Kobe / Osaka line to [ja:米子駅前], then a route bus",
+   "time": "About 3 hr 35 min (for example, leaves Namba 7:20 arriving 10:55; leaves Umeda 8:30 arriving 12:05)",
+   "price": "¥5,400 one way (children half price)",
+   "reserve": "Booking required, opening 1 month before travel, by phone only on the day"
+  },
+  {
+   "from": "Yonago Station",
+   "how": "Nihon Kotsu route bus via the sightseeing road, Hongu / Daisen line, towards [ja:大山寺]",
+   "time": "About 52 min; from Yonago Station to Daisenji at 7:20, 9:30, 14:00, 16:50 and 18:10",
+   "price": "¥730",
+   "reserve": "Route bus; the timetable doesn't mention booking"
+  },
+  {
+   "from": "Yonago Kitaro Airport",
+   "how": "By car; or airport bus then route bus",
+   "time": "About 50 min by car; about 90 min by bus with a change",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "By car",
+   "how": "From Yonago IC on the Yonago Expressway via Route 181 and Prefectural Road 45; set navigation to [ja:博労座] or [ja:県営大山第1駐車場]",
+   "time": "About 15 min from Yonago IC; about 210 min from Osaka",
+   "price": "Winter parking ¥1,000 per car (about 1,500 spaces)",
+   "reserve": "Not needed; snow tyres or chains required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The old official site daisen-resort.jp now shows a notice that it has closed, so check the new official site daisen-mountain.jp for 2026-27 prices and opening dates; products on Japanese sites under the old name 'Daisen White Resort' are mostly old information."
+  },
+  {
+   "text": "The WINTER PLUS set of 5 can be shared with companions, exchanging one at a time: 4 people skiing one day pay ¥2,200 less than at the window (shipping extra). It must be sent to an address in Japan first (a hotel, for example), with about 3 business days to ship plus 1 to 2 days in transit."
+  },
+  {
+   "text": "Of the route buses from Yonago Station to Daisenji, only the 7:20 and 9:30 get you there in time for a morning start; the official site warns that icy winter roads may cause delays or cancellations."
+  },
+  {
+   "text": "Arriving in the afternoon, buy the ¥4,000 PM 3-hour ticket (on sale from 1 pm); it's open to 4:30 pm with no night skiing."
+  },
+  {
+   "text": "Driving in winter requires snow tyres or chains, the Yonago Expressway may close in snow, and parking is ¥1,000 per car."
+  }
+ ],
+ "unverified": [
+  "The official FAQ says buying online in advance is discounted, but the price page has no online price and no official ticket page was found",
+  "The official site doesn't give eligibility or combinations for the ¥9,000 parent-and-child ticket",
+  "The route bus timetable PDF is marked 'as of Sep 1, 2024', with some return buses not running at weekends (● mark), which couldn't be read clearly after converting the PDF to text; it doesn't say whether there's a separate winter timetable",
+  "The WINTER PLUS website doesn't say whether it ships overseas, only listing domestic shipping fees",
+  "The official site gives neither preschool prices nor a senior 1-day ticket",
+  "The official site doesn't give the exact last day in late March",
+  "Yonago Airport bus fares and times weren't checked"
+ ],
+ "ov": {
+  "price": "¥6,300 (window); WINTER PLUS set of 5 ¥4,600 each",
+  "how": "WINTER PLUS December set of 5, shareable with companions",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Daisen lift tickets cheapest?",
+   "The official site only has window prices, ¥6,300 for a 1-day ticket (tax included). WINTER PLUS sells adult sets of 5 for ¥23,000 from Dec 1 to Dec 31, 2026, ¥4,600 each, shareable with companions, but they must be posted to an address in Japan. The ¥21,500 November early-bird closed on Nov 30."
+  ],
+  [
+   "How do I get from Osaka to Tottori Daisen for skiing?",
+   "Take the Nihon Kotsu highway bus to Yonago Station, ¥5,400 one way and about 3 hours 35 minutes, booking required; then a route bus towards [ja:大山寺], about 52 minutes, ¥730. By car it's about 210 minutes from Osaka."
+  ],
+  [
+   "Is Daisen White Resort still operating?",
+   "The old official site announced that Daisen White Resort ended operation by the Nihon Kotsu group at the end of March 2026; Daisen's ski area operates for 2026-27 as 'Daisen Mountain Resort', planned to open on Dec 18, 2026, with a ¥6,300 1-day ticket."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2027-01-01",
+   "ov": {
+    "price": "¥6,300 (window)",
+    "how": "Buy at the window; the official site has no online price"
+   },
+   "answer": "WINTER PLUS's December-only set of 5 stopped selling on Dec 31; now the 1-day ticket only has a window price of ¥6,300 (plus an IC deposit), and the official site has no online discount.",
+   "desc": "Daisen (Daisen Mountain Resort, formerly Daisen White Resort) lift tickets for the 2026-27 season: window 1-day ticket ¥6,300, with the WINTER PLUS set of 5 no longer sold; plus the highway bus from Osaka and official sources."
+  }
+ ],
+ "_h": "48a31ccb"
+}

@@ -1,0 +1,216 @@
+{
+ "name": "Washigatake Ski Resort",
+ "desc": "Washigatake lift tickets for the 2026-27 season: ¥5,900 for a window 1-day ticket, half price at ¥2,950 every Tuesday, and the SURF&SNOW e-ticket at ¥4,200 sold until Dec 15; plus the Nagoya bus package, each with a link to the official source.",
+ "lede": "Washigatake is in Takasu, Gujo city, Gifu, about 5 minutes' drive from Takasu IC on the Tokai-Hokuriku Expressway, the closest of the TAKASU MOUNTAINS ski areas to the interchange, opening in late November. It's linked at the top to Whitepia Takasu, and for ¥500 more a shared ticket covers both; on Saturdays in February it's open all night. The single-resort 1-day ticket is ¥5,900, half price on Tuesdays.",
+ "answer": "Tuesdays are cheapest: the single-resort 1-day ticket at half price, ¥2,950 (normally ¥5,900 at the window); on other days, the SURF&SNOW e-ticket at ¥4,200 (sold until Dec 15, 2026) saves ¥1,700.",
+ "season": {
+  "text": "Opened Nov 21, 2026; the official operating calendar runs to Mar 28, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Washigatake single-resort 1-day ticket, 8 am to 4:30 pm)"
+  },
+  {
+   "period": "Washigatake half-price day every Tuesday (except Dec 29 and Feb 23)"
+  }
+ ],
+ "day_note": "Official prices don't differ between weekdays and holidays, plus a ¥500 IC ticket card deposit. The official online ticket page (LIPACA) still has 2025-26 announcements and products, and on Dec 4 the ticket system showed no tickets on sale. The SURF&SNOW product page also gives the list price as ¥5,900 (2026-27 season).",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (from the first gate)",
+   "price": "¥5,000"
+  },
+  {
+   "name": "Early-morning 1-day ticket (6 am to 4:30 pm, Whitepia Takasu also skiable)",
+   "price": "¥6,400"
+  },
+  {
+   "name": "Afternoon + night ticket (12 pm to 10:30 pm) / night ticket (4 pm to 10:30 pm)",
+   "price": "¥5,400 / ¥3,900 (sold only on night skiing days)"
+  },
+  {
+   "name": "All-night ticket (4 pm to 6 am next day, Saturdays in February)",
+   "price": "¥5,600"
+  },
+  {
+   "name": "Parent-and-child ticket (1 adult + 1 child)",
+   "price": "¥6,900 (deposit for 2 cards ¥1,000)"
+  },
+  {
+   "name": "Beginner-only ticket (Pair Lift 2 and the 50 m conveyor only)",
+   "price": "¥3,300"
+  },
+  {
+   "name": "Washigatake + Whitepia Takasu shared 1-day ticket",
+   "price": "¥6,400"
+  },
+  {
+   "name": "TAKASU MOUNTAINS six-resort shared 1-day / 2-day / 3-day ticket",
+   "price": "¥6,900 / ¥12,600 / ¥18,300 (excluding night skiing)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Washigatake half-price Tuesdays",
+   "detail": "Every Tuesday the single-resort 1-day ticket is ¥2,950 (except Dec 29 and Feb 23); to ski Whitepia too, the shared 1-day ticket is ¥3,450 (¥500 more). Other tickets aren't discounted."
+  },
+  {
+   "way": "SURF&SNOW e-ticket ('Smart Lift', [ja:スマリフ])",
+   "detail": "Single-resort 1-day ticket ¥4,200 (list price ¥5,900), sold until Dec 15, 2026 while stocks last, valid any day in the 2026-27 season. Register with SURF&SNOW first, verify and exchange at the window, and pay a separate ¥500 deposit; junior high school age and up, not valid for night skiing. The physical ticket at the same price is only posted within Japan."
+  },
+  {
+   "way": "Gifu Bus 'Takasu Mountains ski ticket' ([ja:タカスマウンテンズスキーきっぷ])",
+   "detail": "Return highway bus Meitetsu Bus Center (Nagoya) to Kosoku Hirugano Kogen + Washigatake 1-day ticket ¥9,200 (one way ¥6,800); separately, the bus is ¥2,800 one way × 2 + ¥5,900 = ¥11,500. Valid Dec 19, 2026 to Mar 22, 2027, adult price only. Change at the bus stop to the free shuttle to Washigatake; Gifu Bus states that connections aren't guaranteed."
+  },
+  {
+   "way": "Day-trip bus tours from Nagoya (Sanco Tripal Tour)",
+   "detail": "Leaving from Nagoya Station's Taiko-dori exit, including return bus + Washigatake single-resort 1-day ticket, adults ¥7,800 to ¥10,300 (weekdays ¥9,600, weekends and holidays ¥10,300); add ¥500 for the Whitepia shared ticket. Departures Dec 12, 2026 to Mar 21, 2027, running with a minimum of 1 person; '55th anniversary departure days' at ¥5,500 exclude the lift ticket, with 1-day tickets half price on site."
+  }
+ ],
+ "deposit": {
+  "text": "Each lift ticket carries an extra ¥500 IC ticket card deposit (two cards ¥1,000 for the parent-and-child ticket), refunded when returned."
+ },
+ "kids_senior": {
+  "text": "Children (elementary school) 1-day ticket ¥2,200; infant ticket from age 3 to before elementary school ¥1,200; junior and senior high school 'high teen' 1-day ticket ¥4,000; seniors 60 and over 1-day ticket ¥4,500. Seniors and junior and senior high school students must buy in person with original photo ID showing date of birth. The official site doesn't cover under-3s."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. There are local Japanese season passes: the Washigatake pass, the TAKASU MOUNTAINS pass and the MACEARTH JAPAN pass."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Single-resort 1-day ¥4,200 (list price ¥5,900)",
+   "cond": "E-ticket ('Smart Lift') and physical ticket at the same price, both sold until Dec 15, 2026; physical tickets aren't sent overseas, and e-tickets need an account and verification at the window."
+  },
+  {
+   "channel": "Official online tickets (LIPACA, asoview! system)",
+   "status": "Not found",
+   "cond": "The page still has 2025-26 announcements and old prices; the ticket page showed no tickets on sale (Dec 4)."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The shop page has no plans."
+  },
+  {
+   "channel": "Gifu Bus highway bus + lift ticket package",
+   "status": "On sale",
+   "price": "Return from Nagoya ¥9,200, one way ¥6,800 (including Washigatake 1-day ticket)",
+   "cond": "See how to buy above; valid Dec 19 to Mar 22."
+  },
+  {
+   "channel": "Sanco Tripal Tour bus tours",
+   "status": "On sale",
+   "price": "¥7,800 to ¥10,300 (including return bus + single-resort 1-day ticket)",
+   "cond": "From Nagoya, see how to buy above."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Washigatake lift ticket plans found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The page couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagoya (by car)",
+   "how": "About 5 min from Takasu IC on the Tokai-Hokuriku Expressway",
+   "time": "About 1 hr 30 min (Nagoya to TAKASU MOUNTAINS, about 110 km)",
+   "price": "Parking ¥1,000",
+   "reserve": "Not needed; snow tyres or chains required"
+  },
+  {
+   "from": "Nagoya (highway bus + free shuttle)",
+   "how": "Gifu Bus Nagoya - Shirakawa-go line from the Meitetsu Bus Center at 7:50, arriving at the [ja:高速蛭野高原] down-line stop at 9:32, then the Washigatake LINE shuttle leaving 9:55, arriving at Washigatake 10:50; returning from Washigatake 15:05 to the up-line stop at 16:05, taking the 16:42 bus back to Nagoya at 18:41",
+   "time": "About 3 hours (including the change)",
+   "price": "Highway bus ¥2,800 one way; shuttle free (runs Dec 19, 2026 to Mar 22, 2027)",
+   "reserve": "Highway bus can be booked online; the shuttle connection isn't guaranteed, and early and late shuttles in February may be fully booked"
+  },
+  {
+   "from": "Nagoya (bus tour)",
+   "how": "Sanco Tripal Tour: meet at JR Nagoya Station Taiko-dori exit 7:20, depart 7:50, arrive about 9:50; leave 17:10, back in Nagoya about 19:10",
+   "time": "About 2 hours",
+   "price": "¥7,800 to ¥10,300 (including 1-day ticket)",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Takayama",
+   "how": "Gifu Bus Gifu - Takayama line from Takayama Nohi Bus Center to [ja:高速蛭野高原], then the free shuttle bus; the official site also lists a Tripal Tour from Hida-Takayama",
+   "time": "About 40 min by highway bus, plus the shuttle",
+   "price": "Highway bus ¥2,000 one way",
+   "reserve": "Highway bus can be booked online"
+  },
+  {
+   "from": "Osaka",
+   "how": "The official site lists Quick Liner (Rad Kanko) night and morning bus tours from Osaka; about 3 hr 20 min by car",
+   "time": "Not listed on the official site",
+   "price": "2026-27 prices to be confirmed",
+   "reserve": "Booking required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "SURF&SNOW's ¥4,200 is only sold until Dec 15; overseas visitors need the e-ticket ('Smart Lift'), as physical tickets are only posted within Japan."
+  },
+  {
+   "text": "Regular 1-day tickets start at 8 am; to go up at the 6 am early-morning opening, buy the ¥6,400 early-morning 1-day ticket; night and all-night skiing also need their own tickets."
+  },
+  {
+   "text": "On Saturdays in February it's open all night (Saturday 6 am to Sunday 10:30 pm, with lifts stopped for grooming 10:30 pm to midnight), all-night ticket ¥5,600."
+  },
+  {
+   "text": "Going by highway bus and shuttle, Gifu Bus states that connections aren't guaranteed; the shuttle to Washigatake goes via Whitepia, taking about 55 minutes."
+  },
+  {
+   "text": "Dec 29 to Jan 3 counts as weekends and holidays; the Tuesday half-price day doesn't apply on Dec 29 or Feb 23."
+  }
+ ],
+ "unverified": [
+  "Some text on the official price page looks unchanged from last season: the 10-point ticket says 'during the 25-26 season', and the period linked with Whitepia at the top says late December 2025 to early March 2026; but the Tuesday half-price exclusions on the same page, Dec 29 and Feb 23, are both Tuesdays in 2026-27, and SURF&SNOW's 2026-27 product also gives a ¥5,900 list price, so the 1-day ticket price is treated as this season's",
+  "The official site hasn't updated the 2026-27 period linked with Whitepia at the top",
+  "The official price page doesn't say whether prices include tax",
+  "The official online ticket page still has 2025-26 content, with no tickets on sale on Dec 4, and the official site doesn't say whether they'll be listed later",
+  "Night skiing days are in an image calendar on the official site and weren't read day by day",
+  "The official site doesn't say whether under-3s need a ticket",
+  "The Osaka bus tour period on the official access page still says 2025-26, and Quick Liner's 2026-27 prices are to be confirmed",
+  "Which days are Tripal Tour's 55th anniversary departure days wasn't read",
+  "Nothing was found on jalan activities, and the Lawson Ticket page couldn't be reached",
+  "Whether the 'Yuki Maji' ([ja:雪マジ]) offer for ages 19 to 22 is available to overseas visitors wasn't checked"
+ ],
+ "ov": {
+  "price": "¥5,900 (window); ¥2,950 on Tuesdays; SURF&SNOW ¥4,200 (until Dec 15)",
+  "how": "On Tuesdays buy the half-price ticket; on other days, the SURF&SNOW e-ticket",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Washigatake lift tickets cheapest?",
+   "Tuesdays are cheapest: the single-resort 1-day ticket at half price, ¥2,950 (except Dec 29 and Feb 23). On other days the window 1-day ticket is ¥5,900; the SURF&SNOW e-ticket at ¥4,200 is sold until Dec 15, 2026, requiring an account and verification and exchange at the window."
+  ],
+  [
+   "How do I get from Nagoya to Washigatake?",
+   "About 1 hour 30 minutes by car, about 5 minutes from Takasu IC. Without a car, take a Sanco Tripal Tour bus tour, leaving Nagoya Station at 7:50 and arriving about 9:50, ¥7,800 to ¥10,300 including a 1-day ticket; or take the highway bus to Kosoku Hirugano Kogen and change to the free shuttle, arriving about 10:50, with a return bus + 1-day ticket package at ¥9,200 from Dec 19, 2026 to Mar 22, 2027."
+  ],
+  [
+   "Can I ski Washigatake and Whitepia Takasu together?",
+   "Yes, with the Washigatake + Whitepia shared 1-day ticket at ¥6,400 (¥3,450 on Tuesdays); the summit link runs 8:30 am to 4 pm, and when it isn't open you can still ski both by car or shuttle."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-16",
+   "ov": {
+    "price": "¥5,900 (window); ¥2,950 on Tuesdays",
+    "how": "On Tuesdays buy the half-price ticket; from Nagoya, use the Gifu Bus package"
+   },
+   "answer": "Tuesdays are cheapest: the Washigatake single-resort 1-day ticket at half price, ¥2,950 (except Dec 29 and Feb 23), against ¥5,900 at the window normally; going by bus from Nagoya, the Gifu Bus package at ¥9,200 includes the return highway bus and a 1-day ticket (Dec 19 to Mar 22)."
+  }
+ ],
+ "_h": "76c3b80a"
+}

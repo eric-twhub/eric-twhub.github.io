@@ -1,0 +1,173 @@
+{
+ "name": "Hakuba Happo-one Ski Resort",
+ "desc": "Hakuba Happo-one lift tickets for the 2026-27 season: online advance purchase is the same price as the window, and only topping up an existing IC card saves ¥300; the HAKUBA VALLEY shared ticket, the Epic Pass, and buses from Nagano Station and Shinjuku, each with a link to the official source.",
+ "lede": "Happo-one is the largest ski area in Hakuba village. At many ski areas buying online in advance is cheaper than the window, but not at Happo: the adult online price for a new ticket is the same as the window. What really changes the price is which period you go in.",
+ "answer": "To save money, go before Dec 18 or from Mar 23: a 1-day ticket is ¥6,400, against ¥9,800 in peak season. Online advance purchase is the same price as the window; it just saves queuing.",
+ "season": {
+  "text": "Trial operation Nov 21, 2026, full opening Nov 22; price periods run to May 5, 2027"
+ },
+ "tax": "Happo's official price page doesn't say whether prices include tax; asoview!, an official partner channel, says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Dec 1 to 18, 2026)",
+   "online": "¥6,400 (existing IC card top-up ¥6,200)"
+  },
+  {
+   "period": "Peak season (Dec 19, 2026 to Mar 22, 2027)",
+   "online": "¥9,800 (existing IC card top-up ¥9,500)"
+  },
+  {
+   "period": "Spring (Mar 23 to May 5, 2027)",
+   "online": "¥6,400 (existing IC card top-up ¥6,200)"
+  }
+ ],
+ "day_note": "Adults are 18 to 64. The 'existing IC card top-up' requires entering the card number of a Happo IC ticket card you already have, so first-time visitors without a card can't use it.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (peak season, need not be consecutive)",
+   "price": "Window and online ¥19,600; existing IC card top-up ¥18,900"
+  },
+  {
+   "name": "3-day ticket (peak season, online top-up of an existing IC card only)",
+   "price": "¥28,200"
+  },
+  {
+   "name": "Morning or afternoon ticket (peak season window, split at 12 pm)",
+   "price": "¥8,100"
+  },
+  {
+   "name": "Beginner ticket (peak season window, designated base chairlifts only)",
+   "price": "¥4,900"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go early in the season or in spring",
+   "detail": "Dec 1 to 18 and from Mar 23 a 1-day ticket is ¥6,400, ¥3,400 less than ¥9,800 in peak season. This is Happo's biggest price difference, though fewer runs are open early in the season."
+  },
+  {
+   "way": "Official online tickets",
+   "detail": "The adult price for a new ticket is the same as the window (¥9,800 in peak season either way); the benefit is no queuing: you receive a QR code after buying and exchange it for a card at a ticket machine. No cancellations, date changes or refunds, even if lifts stop for weather."
+  },
+  {
+   "way": "Online top-up of an existing IC card",
+   "detail": "If you already have a Happo IC ticket card, topping up a 1-day ticket online is ¥300 cheaper (¥9,500 in peak season). Top-ups are online only, not at the window."
+  },
+  {
+   "way": "HAKUBA VALLEY shared ticket (to ski several areas)",
+   "detail": "Valid at 10 ski areas around Hakuba, ¥11,100 for a 1-day ticket (the official site says tax included), ¥1,300 more than a Happo-only peak ticket, but you can switch ski areas on the day and ride the shared shuttle buses free. Buy it in the HAKUBA VALLEY official online shop."
+  },
+  {
+   "way": "Japanese My Number card discounts (not for overseas visitors)",
+   "detail": "The online-only 'My Number' ([ja:マイナ]) tickets need a Japanese My Number card, and some are also limited to residents of Nagano and other prefectures."
+  },
+  {
+   "way": "Early-bird (ended)",
+   "detail": "Early-bird tickets such as the ¥16,600 early-bird 2-day ticket are past their sales period."
+  }
+ ],
+ "deposit": {
+  "text": "Happo's official site doesn't give the deposit or price of IC ticket cards. The HAKUBA VALLEY official site says there's no deposit for shared tickets."
+ },
+ "kids_senior": {
+  "text": "Children (6 to 17) peak 1-day ticket ¥4,900; seniors (65 and over) ¥9,500 at the window, with no senior tickets online, so buy at the window; age 5 and under free, but bring the child and ID to the window to get a ticket."
+ },
+ "passes": {
+  "text": "Epic Pass: yes. Epic Pass holders ski HAKUBA VALLEY free for 5 consecutive days (once per person, exchanged at designated windows, including the shuttle buses). The Ikon Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Early-season 1-day ¥6,400",
+   "cond": "Listed on the official site as a partner seller; no cancellations or refunds for your own reasons. On Dec 4 no peak-season products were visible yet."
+  },
+  {
+   "channel": "Rakuten Travel experiences",
+   "status": "On sale",
+   "price": "Page shows ¥6,400 by default",
+   "cond": "Listed on the official site as a partner seller; peak-season prices weren't confirmed."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "The Hakuba section of early-bird lift tickets has Goryu, 47 and Iwatake, but not Happo."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Hakuba Happo isn't on the lift ticket package or same-day return pages."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No 2026-27 products found in site search."
+  },
+  {
+   "channel": "Lawson Ticket, 7-Eleven and other convenience stores",
+   "status": "Not found",
+   "cond": "A search for [ja:リフト券] found nothing for Happo."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station, then the express bus",
+   "time": "About 2 hr 50 min at fastest",
+   "price": "Shinkansen not on the official site",
+   "reserve": "Book the Shinkansen separately"
+  },
+  {
+   "from": "Nagano Station east exit",
+   "how": "Alpico express bus Nagano - Hakuba line to Hakuba Happo bus terminal",
+   "time": "1 hr 10 min to 2 hr 5 min",
+   "price": "¥3,500 one way, children half price",
+   "reserve": "The winter timetable (Dec 12 to Mar 26) requires booking, made 30 minutes before departure"
+  },
+  {
+   "from": "Shinjuku (Busta Shinjuku)",
+   "how": "Highway bus Shinjuku - Hakuba line to Hakuba Happo bus terminal",
+   "time": "About 5 hr 13 min by day, 7 hr 23 min overnight",
+   "price": "From ¥6,400 on weekdays, more at weekends and on peak days; overnight buses ¥2,000 extra",
+   "reserve": "Booking required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "For first-time visitors, buying online in advance isn't cheaper, it just saves queuing, and it's non-refundable; if the weather is uncertain, buying at the window on the day costs the same."
+  },
+  {
+   "text": "Senior tickets are only sold at the window, not online."
+  },
+  {
+   "text": "The winter express bus from Nagano Station to Hakuba must be booked in advance, or you may not get on."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't give the price or deposit for IC ticket cards",
+  "The official site doesn't say whether the HAKUBA VALLEY shared ticket can be bought at the ski area windows",
+  "The Nagano - Hakuba winter fare table PDF is headed 'revised Dec 13, 2025' and is listed under this winter's timetable on the official site; no newer revision notice was seen",
+  "Night ticket prices weren't checked"
+ ],
+ "ov": {
+  "price": "¥6,400 to ¥9,800",
+  "how": "Go before Dec 18 or from Mar 23; online and window prices are the same",
+  "plat": "Happo-only not found (other Hakuba ski areas available)"
+ },
+ "faq": [
+  [
+   "Are Hakuba Happo-one lift tickets cheaper online?",
+   "Not for adults. The official online price for a new ticket is the same as the window, ¥9,800 in peak season; only people who already have a Happo IC ticket card and top it up online save ¥300. Buying online saves queuing, but it can't be cancelled or refunded."
+  ],
+  [
+   "When are Happo-one lift tickets cheapest?",
+   "From Dec 1 to 18, 2026 and from Mar 23, 2027, a 1-day ticket is ¥6,400; in peak season, Dec 19 to Mar 22, it's ¥9,800."
+  ],
+  [
+   "Is the HAKUBA VALLEY shared ticket worth it?",
+   "A 1-day ticket is ¥11,100, ¥1,300 more than a Happo-only peak ticket, but you can ski any of the 10 ski areas around Hakuba that day and ride the shared shuttle buses free. If you're only skiing Happo, a single-resort ticket is enough."
+  ]
+ ],
+ "_h": "3fb98daa"
+}

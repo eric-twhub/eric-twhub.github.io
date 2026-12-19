@@ -1,0 +1,147 @@
+{
+ "name": "Biwako Valley Ski Resort",
+ "desc": "Biwako Valley lift tickets for the 2026-27 season: sightseeing opens first on Dec 18, with skiing planned from Dec 25; the official site hasn't announced this season's ski 1-day ticket prices, while last season's window price was ¥6,800 and online advance from ¥4,400, plus how to get there from Kyoto by JR Kosei line and bus, with official sources.",
+ "lede": "Biwako Valley is on the Hira mountains northeast of Kyoto, reached by a 10-minute bus from JR Shiga Station and then a ropeway up the mountain, with the ski area right beside the 'Biwako Terrace' overlooking Lake Biwa, an easy day trip from Kyoto or Osaka. The lift ticket is a 'facility pass' ([ja:施設利用券]) bundling the ropeway return, chairlifts and terrace entry; last season online advance prices varied by date and were up to ¥2,400 cheaper than the window, but this season's ski prices haven't been announced on the official site.",
+ "answer": "The official site hasn't announced 2026-27 ski 1-day ticket prices; last season's online advance (sold through KKday) started at ¥4,400, ¥2,400 less than ¥6,800 at the window, but on Dec 4 the ticket page linked from the official site was marked as for residents of Japan only.",
+ "season": {
+  "text": "Sightseeing operation (ropeway, Biwako Terrace) from Dec 18, 2026, skiing planned from Dec 25 (snow permitting); open until Mar 22, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "2026-27 season (the official site hasn't announced ski 1-day ticket prices)"
+  }
+ ],
+ "day_note": "The official site hasn't announced the price of the 2026-27 ski 'facility pass (ski / snowboard)' 1-day ticket. Last season's (2025-26) official prices for reference: adults ¥6,800 at the window; online advance ¥4,400 to ¥6,500, varying by date, higher at weekends and in peak season; including the ropeway return, chairlifts and Biwako Terrace entry. Last season's afternoon ticket (from 12 pm) was ¥5,800 at the window. These are all last season's prices, not this season's.",
+ "other_tickets": [
+  {
+   "name": "Ski 8-day ticket (in preparation)",
+   "price": "Adults ¥40,000, children ¥25,000 (excluding parking, sold through KKday)"
+  },
+  {
+   "name": "Ski season pass",
+   "price": "Adults ¥60,000, children (elementary school and under) ¥35,000, including parking, ropeway and chairlifts, sold online on asoview!"
+  },
+  {
+   "name": "Sightseeing / snow play facility pass (opening offer, Dec 18 until skiing starts)",
+   "price": "Window adults ¥4,000 (normally ¥5,000); online advance adults ¥3,500, bought by the day before"
+  },
+  {
+   "name": "Sightseeing annual pass, 1 Year Pass (no skiing)",
+   "price": "Adults ¥9,900, elementary school ¥4,900, infants ¥3,100, sold online on asoview!"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online advance (sold through KKday)",
+   "detail": "Last season the online advance for adults was ¥4,400 to ¥6,500, up to ¥2,400 less than ¥6,800 at the window, bought by the day before and usable from the day after purchase. 2026-27 ski tickets aren't listed yet; the KKday Japanese ticket page linked from the official site was marked 'residents of Japan only' on Dec 4, and you may need ID with a Japanese address at entry."
+  },
+  {
+   "way": "Avoid weekends and peak season",
+   "detail": "Last season's online advance was ¥4,400 to ¥5,800 on weekdays and at the start and end of the season, ¥4,400 to ¥6,500 at weekends and in peak season. The official site says there are no designated days this season (last season designated days cost ¥500 more)."
+  },
+  {
+   "way": "Skiing many days? Buy the 8-day ticket",
+   "detail": "Adults ¥40,000, an average of ¥5,000 a day, any 8 days in the season, excluding parking; still in preparation on Dec 4."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit for 1-day tickets."
+ },
+ "kids_senior": {
+  "text": "The official site hasn't announced children's prices for 2026-27 ski tickets. Last season's window prices were elementary school ¥5,200 and infants (from age 3) ¥2,700. The sightseeing facility pass opening offer at the window is elementary school ¥2,000 and infants ¥1,300. There are no senior tickets on the official site."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or similar passes."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online advance (KKday Japanese site)",
+   "status": "Not found",
+   "cond": "The official 'buy discount tickets' links to KKday, which on Dec 4 only had sightseeing opening tickets, with ski 1-day tickets not yet listed; the page is marked residents of Japan only."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site says season passes and sightseeing annual passes are sold on asoview!; it doesn't say asoview! sells 1-day tickets."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:びわ湖]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be opened from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Kyoto",
+   "how": "JR Kosei line to Shiga Station (no change; only local trains stop at Shiga), then the Kojak Kotsu route bus to the terminus [ja:びわ湖バレイ前], then the ropeway up the mountain",
+   "time": "About 10 min by bus; train time not on the official site",
+   "price": "Bus adults ¥410, elementary school ¥210 one way; train fare not on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Osaka",
+   "how": "JR Special Rapid to Kyoto, change at Kyoto to a Kosei line local train to Shiga Station, then the bus",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "By car (from Kyoto)",
+   "how": "From Kyoto-Higashi IC on the Meishin Expressway via the Nishi-Otsu bypass and Kosei road to Shiga IC, about 5 min from the exit",
+   "time": "About 5 min from Shiga IC",
+   "price": "Parking ¥1,000 (cash only)",
+   "reserve": "Not needed; may be full and controlled during long holidays"
+  }
+ ],
+ "tips": [
+  {
+   "text": "On Dec 4 the online advance page linked from the official site said 'residents of Japan only', and you may be asked for ID with a Japanese address at entry; overseas visitors should check before buying."
+  },
+  {
+   "text": "Online advance tickets must be bought by the day before and are usable from the day after purchase; tickets bought at the window are only valid that day (last season's explanation)."
+  },
+  {
+   "text": "From Dec 18 until skiing starts it's sightseeing operation only, riding the ropeway up to see Lake Biwa; skiing is planned from Dec 25, depending on snow."
+  },
+  {
+   "text": "Parking at ¥1,000 is cash only; by train from Osaka, the Special Rapid doesn't stop at Shiga, so change to a Kosei line local train at Kyoto."
+  },
+  {
+   "text": "Non-skiing companions only need the sightseeing facility pass; it doesn't allow taking a board on the chairlifts."
+  }
+ ],
+ "unverified": [
+  "The official site hasn't announced 2026-27 ski 1-day ticket prices (adults and children); last season's prices are from an archived copy of the official web page dated Jan 18, 2026",
+  "The KKday ticket page linked from the official site is marked residents of Japan only, and the official site doesn't say whether overseas visitors have another way to buy",
+  "Skiing start date: the home page says Dec 25 (planned), while the price page only says late December",
+  "The Shiga Station bus timetable PDF is marked 'revised Dec 20, 2025', with no separate announcement of this winter's times; the official site doesn't give the train time or fare from Kyoto to Shiga Station",
+  "The official site doesn't say whether prices include tax or mention an IC ticket card deposit for 1-day tickets",
+  "jalan activities wasn't checked"
+ ],
+ "ov": {
+  "price": "Not yet announced (last season window ¥6,800, online from ¥4,400)",
+  "how": "Wait for the official online advance to be listed, and buy by the day before",
+  "plat": "KKday has facility passes"
+ },
+ "faq": [
+  [
+   "Where are Biwako Valley lift tickets cheapest?",
+   "The official site hasn't announced 2026-27 ski 1-day ticket prices. Last season the official online advance (sold through KKday) was ¥4,400 to ¥6,500 for adults, up to ¥2,400 less than ¥6,800 at the window, bought by the day before; on Dec 4 the ticket page linked from the official site was marked residents of Japan only."
+  ],
+  [
+   "How do I get from Kyoto to Biwako Valley?",
+   "From Kyoto Station take the JR Kosei line to Shiga Station with no change, then the Kojak Kotsu bus about 10 minutes to [ja:びわ湖バレイ前], ¥410 one way for adults, and ride the ropeway up the mountain."
+  ],
+  [
+   "When can I ski at Biwako Valley?",
+   "The official site says sightseeing operation of the ropeway and Biwako Terrace starts on Dec 18, 2026, with skiing planned from Dec 25 (snow permitting), open until Mar 22, 2027."
+  ]
+ ],
+ "_h": "741dd81c"
+}

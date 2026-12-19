@@ -1,0 +1,177 @@
+{
+ "name": "Spring Valley Sendai Izumi",
+ "desc": "Spring Valley Sendai Izumi lift tickets for the 2026-27 season: there's no regular 1-day ticket; the longest, an 8-hour ticket, is ¥6,000 at the window and from ¥4,700 as an official web presale ticket (bought by the day before); with the free direct bus package from Sendai Station, night skiing and spring 1-day tickets, each with a link to the official source.",
+ "lede": "Sendai Izumi is a city ski area about 40 minutes by car from central Sendai, with night skiing until 10 pm every day (11 pm on Fridays and Saturdays) and three all-night days. It's small (4 chairlifts, 12 runs, 272 m of vertical), and suits people visiting Sendai who want half a day or an evening on the snow. Tickets are timed, 4, 6 or 8 hours; web presale tickets are cheaper than the window, but can't be bought on the day.",
+ "answer": "Web presale is cheapest: an 8-hour ticket from ¥4,700 (¥6,000 at the window, saving up to ¥1,300), bought by 23:59 the day before; if you're starting from Sendai Station, buy the 'Sendai Station return direct bus + timed ticket' package instead, and the bus is free.",
+ "season": {
+  "text": "Opening Dec 17, 2026 (planned) until Apr 4, 2027; night skiing Dec 17 to Mar 6, with spring tickets from Mar 23."
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Regular season (Dec 17, 2026 to Mar 22, 2027) 8-hour ticket (no 1-day ticket)"
+  },
+  {
+   "period": "Spring (Mar 23 to Apr 4, 2027) spring 1-day ticket"
+  }
+ ],
+ "day_note": "There's no 1-day ticket in the regular season; the longest is an 8-hour ticket, counted from your first gate entry, which can run on into night skiing. The official site gives the web presale 8-hour ticket as 'from ¥4,700', with prices varying by date, and doesn't say which days are cheapest. Web presale opens in early December and must be bought by 23:59 the day before use; it can't be bought on the day.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥5,400; web presale from ¥4,200"
+  },
+  {
+   "name": "6-hour ticket",
+   "price": "Window ¥5,700; web presale from ¥4,400"
+  },
+  {
+   "name": "Spring 4-hour ticket (from Mar 23)",
+   "price": "Window ¥4,300; web presale ¥3,900"
+  },
+  {
+   "name": "Night ticket, 5 pm to 10 pm (11 pm on Fridays and Saturdays)",
+   "price": "Window ¥3,900; web presale ¥3,600"
+  },
+  {
+   "name": "Late night ticket, 8 pm to 10 pm",
+   "price": "Window ¥3,000; web presale ¥2,800"
+  },
+  {
+   "name": "All-night ticket, 5 pm to 5 am (Jan 16, Feb 20 and Mar 6 only)",
+   "price": "¥5,100 (same for adults and children)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥500 (same for adults and children); the high-speed quad takes 2 per ride"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official web presale (linked to KKday's Japanese site)",
+   "detail": "8-hour ticket from ¥4,700, up to ¥1,300 less than the ¥6,000 window price; 4-hour ticket from ¥4,200 (window ¥5,400). Buy by 23:59 the day before use and exchange at the ticket machines on site. The KKday product page says no cancellations or refunds, but you can change the date twice up to 4 pm the day before; on Dec 4 the product page said the 2026-27 season was 'in preparation' and would go on sale in December."
+  },
+  {
+   "way": "Sendai Station return direct bus + timed ticket",
+   "detail": "Buyers of the bus package ride free on the direct bus from Sendai Station east exit: Dec 19 to Mar 6 it leaves 8:10 and arrives about 9:10, returning at 17:30 and reaching Sendai Station about 18:40; Mar 7 to 28 the return bus leaves at 16:40. No service Dec 29 to Jan 3. You book the bus within the package; ordinary web presale tickets don't let you board. The KKday package page shows the 8-hour ticket package from ¥5,800, but the same page says the contents may still be last season's."
+  },
+  {
+   "way": "Family set (until Mar 22 only)",
+   "detail": "6-hour tickets for 1 adult + 1 elementary school child ¥8,600, against ¥10,000 bought separately (window); 2 adults + 2 children ¥17,200. Family members only."
+  },
+  {
+   "way": "Evenings only",
+   "detail": "Night ticket ¥3,600 by web presale (window ¥3,900), 5 pm to 10 pm, until 11 pm on Fridays and Saturdays; only until 9 pm on Dec 31."
+  }
+ ],
+ "deposit": {
+  "text": "Tickets are IC cards; drop them in the red collection boxes on site when you're done. The official site doesn't mention a deposit."
+ },
+ "kids_senior": {
+  "text": "Children (elementary school) 8-hour ticket: window ¥4,500, web presale from ¥3,300; seniors (60 and over): window ¥5,600, web presale from ¥4,300, with proof of age shown at the ticket window when exchanging. Junior and senior high school students only get a discount on the 6-hour ticket (window ¥4,400). Preschool children on skis or a board need a ¥1,000 preschool 1-day ticket. The 3rd Sunday of each month is kids ski day ([ja:スキーこどもの日]), with elementary school 1-day tickets at ¥1,500 (buy the dedicated plan on KKday)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "KKday Japanese site (official web presale)",
+   "status": "On sale (price couldn't be read)",
+   "price": "The official site says 8-hour ticket from ¥4,700",
+   "cond": "The web presale button on the official price page links to KKday; on Dec 4 the product page said the 2026-27 season was in preparation and would go on sale in December, so the prices shown may be last season's."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 product results for [ja:スプリングバレー]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The official site says season passes are applied for on asoview!; no timed ticket plans for a day's skiing were found, and Sendai Izumi isn't on the Miyagi resort list."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's booking plan page says there are no bookable plans at the moment."
+  },
+  {
+   "channel": "JTB activities",
+   "status": "Not found",
+   "cond": "On Dec 4 the spring 4-hour ticket product page said it wasn't on sale."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Lawson Ticket couldn't be reached from this machine."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sendai Station",
+   "how": "Direct bus from the sightseeing bus stop at the east exit (free with the bus + timed ticket package)",
+   "time": "Leaves 8:10, arrives about 9:10; returns at 17:30 (16:40 from Mar 7)",
+   "price": "Free (with the package)",
+   "reserve": "Booking required; runs Dec 19 to Mar 28, no service Dec 29 to Jan 3"
+  },
+  {
+   "from": "Izumi-Chuo Station (end of the Sendai subway Namboku line)",
+   "how": "Sendai city bus route 10 from stop 2, extended to the resort on designated days",
+   "time": "About 50 min (KKday product page)",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed; for extended service days see the transport bureau's calendar PDF (between Dec 19 and Mar 28; the color coding couldn't be read)"
+  },
+  {
+   "from": "Driving",
+   "how": "Tohoku Expressway Izumi PA Smart IC (ETC only) or Izumi IC",
+   "time": "About 35 to 40 min; about 60 min from Sendai Station",
+   "price": "Parking: free on weekdays; for weekends and holidays see the notes below",
+   "reserve": "Not needed; about 600 spaces"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Web presale tickets must be bought by 23:59 the day before, so if you decide to go on the day you'll pay the window price."
+  },
+  {
+   "text": "Timed tickets start at your first gate entry, and 4-, 6- and 8-hour tickets all run on into night skiing, so if you arrive in the afternoon a 4-hour ticket takes you into the evening."
+  },
+  {
+   "text": "The Sendai Station direct bus is only for bus package buyers; ordinary web presale tickets don't let you board. No service Dec 29 to Jan 3."
+  },
+  {
+   "text": "The high-speed quad takes 2 single-ride tickets per ride, so decide which chairlift you'll use before buying single rides."
+  },
+  {
+   "text": "The resort rents skis, boards and clothing, and there's a weekday-only student rental + ticket set, 'Tebura de GO!' ([ja:手ぶらdeGO!]), with a student ID."
+  }
+ ],
+ "unverified": [
+  "Web presale 'from ¥4,700' is a variable price, and the official site doesn't say which days are cheapest; on Dec 4 the KKday product was still in preparation, so actual 2026-27 prices couldn't be seen",
+  "Sendai Station direct bus package price: the KKday package page shows the 8-hour ticket package from ¥5,800, and the same page says it may include last season's information",
+  "Weekend parking differs between two pages: the home page says ¥800 per car, the opening hours page says ¥500 (free after 4 pm)",
+  "Sendai city bus extended service days: the calendar PDF marks them with red boxes, and the dates couldn't be read as text; the bus fare isn't on the official site",
+  "The official price page doesn't say whether prices include tax or mention an IC ticket card deposit",
+  "Kids ski day at ¥1,500 for elementary school children was only seen on the KKday product page, not on the official site"
+ ],
+ "ov": {
+  "price": "From ¥4,700 (web presale 8 hours) / ¥6,000 (window)",
+  "how": "Buy the official web presale (KKday) by the day before",
+  "plat": "KKday has them (the official online presale)"
+ },
+ "faq": [
+  [
+   "Where are Sendai Izumi lift tickets cheapest?",
+   "The official web presale (linked to KKday's Japanese site) is cheapest: 8-hour tickets from ¥4,700, against ¥6,000 at the window; buy by 23:59 the day before use, as they can't be bought on the day. Web presale for the 2026-27 season opens in early December."
+  ],
+  [
+   "How do I get from Sendai Station to Sendai Izumi?",
+   "Buy the 'Sendai Station return direct bus + timed ticket' package and ride the direct bus free, leaving Sendai Station east exit at 8:10 and arriving about 9:10; it runs Dec 19, 2026 to Mar 28, 2027 (no service Dec 29 to Jan 3), booking required. Or take the subway to Izumi-Chuo Station and change to Sendai city bus route 10 (extended to the resort on designated days, about 50 minutes)."
+  ],
+  [
+   "Is there night skiing at Sendai Izumi, and how much is a night ticket?",
+   "From Dec 17, 2026 to Mar 6, 2027 night skiing runs every day until 10 pm, and until 11 pm on Fridays and Saturdays. A night ticket is ¥3,900 at the window or ¥3,600 by web presale; on Jan 16, Feb 20 and Mar 6 the resort is open all night until 5 am the next day, with an all-night ticket at ¥5,100."
+  ]
+ ],
+ "_h": "fbfe47cc"
+}

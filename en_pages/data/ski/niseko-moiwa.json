@@ -1,0 +1,193 @@
+{
+ "name": "Niseko Moiwa",
+ "desc": "Niseko Moiwa lift tickets for the 2026-27 season: about 10% cheaper online on the official site, ¥11,700 for a regular-period 1-day ticket (¥13,000 at the window); the Niseko All Mountain pass isn't valid here. Each item with a link to the official source.",
+ "lede": "Moiwa is a small resort in the Niseko area run by its own company, with just three chairlifts and a focus on powder; the official site says snowfall often reaches 4 m, and you can see Mt. Yotei from the slopes. It isn't one of the four resorts on the Niseko All Mountain pass, so you need a separate ticket. A peak 1-day ticket is ¥13,000 at the window, about the same as the ¥13,500 All Mountain pass, but elementary and junior high school students pay only ¥3,000, which makes it good value with children.",
+ "answer": "Buying online on the official site is cheapest, about 10% less than the window: peak season (Dec 19 to Feb 28) 1-day ticket ¥11,700 online, ¥13,000 at the window; from Mar 1, spring online ¥7,500.",
+ "season": {
+  "text": "Nov 28, 2026 to Apr 4, 2027 (two pair chairlifts); quad chairlift Dec 12, 2026 to Mar 21, 2027. Chairlifts 8:30 am to 3:30 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season (Nov 28 to Dec 18, 2026)"
+  },
+  {
+   "period": "Regular (Dec 19 to Feb 28, 2027)"
+  },
+  {
+   "period": "Spring (Mar 1 to Apr 4, 2027)"
+  }
+ ],
+ "day_note": "Adults are 19 to 64. The online price is the official ticket site's, card only; after buying you get a QR code to scan at the ticket window in the center lodge. If you already have a Moiwa IC ticket card, you can reload it online and go straight through the chairlift gate.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (regular period)",
+   "price": "Window ¥24,700; online ¥22,200 (early season online ¥17,700, spring online ¥14,400)"
+  },
+  {
+   "name": "3-day ticket (regular period)",
+   "price": "Window ¥36,200; online ¥32,500 (early season online ¥26,000, spring online ¥21,100)"
+  },
+  {
+   "name": "4-hour ticket (4 consecutive hours, regular period)",
+   "price": "¥12,000 (early season ¥9,600, spring ¥7,800; no online price listed on the official site)"
+  },
+  {
+   "name": "12-point ticket (valid all season)",
+   "price": "Adults ¥10,000; quad chair 3 points, pair chair 1 2 points, pair chair 2 1 point"
+  },
+  {
+   "name": "30-hour ticket (valid all season, deducted by the hour)",
+   "price": "Online ¥52,000 (same for adults, seniors and high school students)"
+  },
+  {
+   "name": "Season pass (adult)",
+   "price": "Window ¥91,000; online ¥81,900; spring pass (from Mar 1) ¥28,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy online on the official site",
+   "detail": "Online 1-day tickets are about 10% cheaper: ¥11,700 in the regular period (window ¥13,000), ¥9,300 in early season (window ¥10,400) and ¥7,500 in spring (window ¥8,400). Card only; the official price page doesn't give refund or date change rules."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "In spring (Mar 1 to Apr 4) an online 1-day ticket is ¥7,500, ¥4,200 less than the regular-period online price; but the quad chair stops on Mar 21, leaving only the two pair chairs."
+  },
+  {
+   "way": "Three days in a row: buy a 3-day ticket",
+   "detail": "A regular-period online 3-day ticket is ¥32,500, about ¥10,833 a day, about ¥870 a day less than a ¥11,700 online 1-day ticket."
+  },
+  {
+   "way": "Just a few runs: the 12-point ticket",
+   "detail": "Adults ¥10,000, valid all season and usable over several days; the quad chair is 3 points a ride, so that's up to 4 quad chair rides."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says no deposit has been charged on lift tickets since the 2023-24 season. Deposits on old cards from 2022-23 and earlier are refunded if you return the card before the end of the 2027-28 season."
+ },
+ "kids_senior": {
+  "text": "Regular-period 1-day: elementary and junior high school students ¥3,000 at the window, ¥2,700 online; high school students (15 to 18) ¥11,000 at the window, ¥9,900 online; seniors 65 and over ¥12,000 at the window, ¥10,800 online. Preschool children are free. Students and seniors need ID such as a student card, driving licence or passport. The English price page's age bands (students 16 to 18, children 7 to 15) differ from the Japanese page; this page follows the Japanese version."
+ },
+ "passes": {
+  "text": "Niseko All Mountain pass: Niseko United's official site lists only four resorts on the All Mountain pass (Grand HIRAFU, HANAZONO, Niseko Village and Annupuri), and Moiwa's price page doesn't mention it either, so the All Mountain pass isn't valid at Moiwa and you need a separate ticket. Ikon Pass, Epic Pass and Mountain Collective: not mentioned on Moiwa's official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "The resort's official online tickets",
+   "status": "On sale (price couldn't be read)",
+   "price": "The price page's online price: regular-period 1-day ¥11,700",
+   "cond": "The ticket site shop.niseko-moiwa.jp showed a bot check from this machine, so the cart wasn't seen; prices are from the official price page."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 Moiwa's ticket page said no lift tickets were on sale; 0 results searching the shop for the Japanese name."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "jalan has a Moiwa attraction page, but on Dec 4 the activity plan page showed an error, so whether it sells lift tickets couldn't be read."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The site search returned no readable keyword results, and no Moiwa shop page or plans were found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Lawson Ticket couldn't be reached from this machine."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Hokkaido Resort Liner (New Chitose Airport to Rusutsu and Niseko), getting off at the Kanro no Mori hotel stop, then about 3 min by taxi or about 15 min on foot",
+   "time": "The official site says about 3 hours by bus",
+   "price": "To Niseko, adults (12 and over) ¥6,000 one way, children ¥5,000",
+   "reserve": "Reservations only, and it doesn't stop where no one has booked; New Chitose to Niseko runs daily Dec 1, 2026 to Mar 30, 2027"
+  },
+  {
+   "from": "Central Sapporo",
+   "how": "Hokkaido Resort Liner, central Sapporo to Niseko line (Moiwa's official site says to get off at the Kanro no Mori hotel stop here too)",
+   "time": "The official site says about 3 hours",
+   "price": "Adults ¥6,000 one way, children ¥5,000",
+   "reserve": "Booking required; runs Dec 2, 2026 to Mar 31, 2027"
+  },
+  {
+   "from": "New Chitose Airport and Sapporo (JR)",
+   "how": "JR to Otaru, change to the Hakodate Main Line to Niseko Station, then about 10 min by taxi or the Niseko loop bus",
+   "time": "About 3 hours from New Chitose Airport to Niseko Station, about 2 hr 30 min from Sapporo Station",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "JR Niseko Station",
+   "how": "Niseko loop bus (run by Niseko town, operated by Niseko Bus), morning departures from the station at 7:34 and 9:58, about 20 min to the 'Moiwa ski resort' stop; returning from the Moiwa ski resort stop at 13:49, 16:09, 18:20 and 20:40",
+   "time": "About 20 min",
+   "price": "¥100 a ride, children free, contactless credit card payment accepted",
+   "reserve": "Not needed; runs Nov 28, 2026 to Mar 22, 2027"
+  },
+  {
+   "from": "Other Niseko resorts (HIRAFU, HANAZONO, Niseko Village, Annupuri)",
+   "how": "The Niseko United Shuttle only runs between HANAZONO, HIRAFU, Hilton Niseko Village and Annupuri and doesn't stop at Moiwa; change to the Niseko loop bus at Hilton Niseko Village or the Annupuri ski resort stop. The loop bus only runs towards Moiwa in the afternoon: from the Annupuri ski resort at 13:36, 15:56, 18:07 and 20:27, about 13 min to Moiwa; morning buses run from Moiwa to Annupuri (departing 7:54 and 10:18)",
+   "time": "About 13 min from Annupuri ski resort to Moiwa (afternoon buses)",
+   "price": "United Shuttle ¥200 to ¥1,100 depending on the section; loop bus ¥100 a ride",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Kutchan Station",
+   "how": "Neither the official site nor the Niseko Bus timetable has a direct bus from Kutchan Station to Moiwa. Take the JR Hakodate Main Line to Niseko Station, then the loop bus or a taxi; or take the Niseko Bus Kutchan line to Hilton Niseko Village (from Kutchan Station at 9:55, 12:45 and 15:40, about 47 min), but loop buses from Hilton to Moiwa only run in the afternoon, from 13:15",
+   "time": "The official site doesn't give the total time",
+   "price": "Kutchan line to Hilton Niseko Village ¥800; loop bus ¥100",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The Niseko All Mountain pass isn't valid at Moiwa. If you're staying in HIRAFU and skiing several resorts, buy a separate ticket for your Moiwa day."
+  },
+  {
+   "text": "Towards Moiwa, the loop bus only has two morning departures, both from Niseko Station (7:34 and 9:58); from Annupuri or Niseko Village there are only afternoon buses. For a morning start, leaving from Niseko Station or taking a taxi is more practical."
+  },
+  {
+   "text": "The quad chair only opens on Dec 12 and stops on Mar 21, so in early season and late March only the two pair chairs run, with less terrain and lower prices."
+  },
+  {
+   "text": "Elementary and junior high school students pay only ¥2,700 online for a regular-period 1-day ticket, and preschool children are free; for a family, that's far cheaper than the All Mountain pass child ticket (¥8,100 at the window in peak season)."
+  },
+  {
+   "text": "The Hokkaido Resort Liner needs a booking, and this season the Kanro no Mori pickup point has moved to near the main entrance of the 2nd floor lobby in the main building, so check before you ride."
+  }
+ ],
+ "unverified": [
+  "The official ticket site shop.niseko-moiwa.jp was blocked by a bot check, so online prices come only from the price page, and the cart price and refund rules weren't seen",
+  "The official price page doesn't say whether tax is included",
+  "The English price page says spring starts Mar 3 while the Japanese page says Mar 1, and the English age bands also differ; this page follows the Japanese version",
+  "The official site doesn't say whether the 4-hour ticket has an online price",
+  "The Hokkaido Resort Liner Sapporo line page doesn't list its stops; the Kanro no Mori stop comes from Moiwa's official site",
+  "asoview! and jalan activities returned nothing readable (site search and plan pages couldn't be read), and Lawson Ticket couldn't be reached",
+  "Connections between JR Niseko Station and the loop bus weren't checked departure by departure"
+ ],
+ "ov": {
+  "price": "¥11,700 (online) / ¥13,000 (window), regular period",
+  "how": "Buy online on the official site, about 10% cheaper",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Can I use the Niseko All Mountain pass at Moiwa?",
+   "No. Niseko United's official site lists only four resorts on the All Mountain pass (Grand HIRAFU, HANAZONO, Niseko Village and Annupuri), so you need a separate ticket for Moiwa. A 2026-27 regular-period (Dec 19 to Feb 28) 1-day ticket is ¥11,700 online on the official site and ¥13,000 at the window."
+  ],
+  [
+   "Where are Niseko Moiwa lift tickets cheapest?",
+   "Online on the official site, about 10% cheaper: ¥11,700 for a regular-period 1-day ticket (¥13,000 at the window), ¥9,300 in early season (to Dec 18) and ¥7,500 in spring from Mar 1. On Dec 4 SURF&SNOW wasn't selling Moiwa lift tickets."
+  ],
+  [
+   "How do I get to Moiwa from Niseko Station or HIRAFU?",
+   "From JR Niseko Station, take the Niseko loop bus, departing 7:34 and 9:58 in the morning, about 20 minutes, ¥100 a ride (Nov 28, 2026 to Mar 22, 2027), or a taxi, about 10 minutes. From HIRAFU, take the United Shuttle to Annupuri or Hilton Niseko Village first and change to the loop bus, but it only runs towards Moiwa in the afternoon."
+  ]
+ ],
+ "_h": "27df5d78"
+}

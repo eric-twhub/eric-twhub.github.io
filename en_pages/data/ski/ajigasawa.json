@@ -1,0 +1,183 @@
+{
+ "name": "Aomori Spring Ski Resort (Ajigasawa)",
+ "desc": "Ajigasawa (Aomori Spring) lift tickets for the 2026-27 season: online and window prices are the same, with a 1-day ticket at ¥9,400 in the regular period and ¥7,000 in spring from Mar 8, the cheapest, and only 1,200 sold a day; the airport shuttle bus is ¥10,000 return.",
+ "lede": "Aomori Spring Ski Resort in Ajigasawa is on the northern foot of Mt. Iwaki, the northernmost big resort on Honshu, with a longest run of 3.5 km and 545 m of vertical, and the Rockwood hot spring hotel beside the slopes. From the 2026-27 season only 1,200 lift tickets are sold a day, with hotel guests exempt. Prices come in three periods, the cheapest being spring from Mar 8, and the local resident discounts are only for people living in Tohoku.",
+ "answer": "There's no separate online discount on the official site; online and the window cost the same. To save, go in spring from Mar 8, 2027: a 1-day ticket is ¥7,000, ¥2,400 less than ¥9,400 in the regular period and ¥3,800 less than ¥10,800 at peak.",
+ "season": {
+  "text": "Dec 12, 2026 to Apr 4, 2027. Regular period Dec 12 to Jan 22 and Feb 15 to Mar 7; peak Jan 23 to Feb 14; spring Mar 8 to Apr 4. No night skiing."
+ },
+ "tax": "The lift ticket price page doesn't say whether prices include tax; the official season ticket leaflet gives the list price of five 1-day tickets as ¥47,000 (tax included), which is 5 × the ¥9,400 regular-period price, so 1-day ticket prices appear to include tax.",
+ "day_adult": [
+  {
+   "period": "Regular (Dec 12, 2026 to Jan 22, 2027, and Feb 15 to Mar 7)"
+  },
+  {
+   "period": "Peak (Jan 23 to Feb 14, 2027)"
+  },
+  {
+   "period": "Spring (Mar 8 to Apr 4, 2027)"
+  }
+ ],
+ "day_note": "The official price table lists only one price, with no separate online discount; for online tickets (Webket) you choose the date first, the ticket is only valid that day, and it can't be cancelled. Only 1,200 are sold a day; Rockwood Hotel guests, season passes and presale tickets don't count toward the limit. The online ticket page was blocked from Taiwan (403), so actual online prices couldn't be read.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (regular period, peak)",
+   "price": "Adults ¥6,800"
+  },
+  {
+   "name": "Afternoon ticket (spring)",
+   "price": "Adults ¥5,500"
+  },
+  {
+   "name": "Sightseeing gondola return (no ski gear)",
+   "price": "¥1,000"
+  },
+  {
+   "name": "Online-only presale 1-day ticket set of 5 (sold until Nov 3, 2026, closed)",
+   "price": "Any day ¥30,000; weekdays only ¥25,000 (¥6,000 / ¥5,000 a ticket, can be shared with others)"
+  },
+  {
+   "name": "Season pass (regular price from Dec 1)",
+   "price": "Adults ¥106,000; early-bird ¥69,000 by Oct 31 and ¥85,000 by Nov 30 (both closed)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in spring from Mar 8",
+   "detail": "Adult 1-day ticket ¥7,000, afternoon ticket ¥5,500; ¥2,400 less than a ¥9,400 regular-period 1-day ticket and ¥3,800 less than ¥10,800 at peak."
+  },
+  {
+   "way": "Half a day: afternoon ticket",
+   "detail": "¥6,800 in both the regular period and peak, saving ¥4,000 against a peak 1-day ticket. The official site doesn't say what time afternoon tickets start."
+  },
+  {
+   "way": "JR East rail + hotel + lift ticket packages",
+   "detail": "Return Shinkansen Tokyo to Shin-Aomori + 1 night at Rockwood Hotel + lift ticket: as of Dec 3, 2026, departing Jan 30, 2 to a room, ¥69,700 per person (variable pricing). Transport from Shin-Aomori Station to the resort must be arranged separately."
+  },
+  {
+   "way": "Next year, catch the online presale 5-ticket set",
+   "detail": "For 2026-27, the any-day 5-ticket set was ¥30,000 (¥6,000 a ticket) and the weekday set ¥25,000, sold until Nov 3 and now closed; the tickets can be shared with your companions and aren't subject to the 1,200-a-day limit."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, the season pass page nor the English price page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Regular-period 1-day ticket: seniors (60 and over) ¥7,800, children (elementary school and under) ¥5,500; peak seniors ¥9,000, children ¥6,300; spring seniors ¥5,500, children ¥4,100. Each paying adult can bring one preschool child free. Seniors need to show ID."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the Japanese and English price pages nor the resort page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (Webket)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official price page links to Webket; choose the date first, no cancellations, and collect the ticket on site at a ticket machine with a QR code; the ticket page was blocked from Taiwan (403)."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "JR + hotel + lift ticket, departing Jan 30, ¥69,700 per person",
+   "cond": "Tokyo to Shin-Aomori return, staying at Rockwood Hotel, 2 to a room; variable pricing."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the resort's ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket product pages found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the connection used for checking."
+  }
+ ],
+ "access": [
+  {
+   "from": "Shin-Aomori Station",
+   "how": "Ski shuttle bus 'Aomori Spring Liner' via Aomori Airport direct to the resort and Rockwood Hotel, once a day: leaves Shin-Aomori Station 15:30; returns from the resort 11:00, arriving at Shin-Aomori Station 12:30",
+   "time": "About 1 hr 30 min",
+   "price": "¥6,000 one way; ¥10,000 if you buy the return at the same time. Ages 6 and up pay the adult price; ages 0 to 5 without a seat ¥1,500; 2 bags per person, ¥4,000 per extra bag",
+   "reserve": "Reservation only, booked with the operator YKT by email or phone (03-5627-7878); cancel by 1 week before travel, after which the full fare is charged; winter 2026-27 only"
+  },
+  {
+   "from": "Aomori Airport",
+   "how": "The same shuttle bus, leaving the airport 16:00 and arriving at the resort 17:00; returning from the resort 11:00, arriving at the airport 12:00",
+   "time": "About 1 hour",
+   "price": "As above, ¥6,000 one way, ¥10,000 return",
+   "reserve": "Booking required, as above"
+  },
+  {
+   "from": "Aomori Airport or Shin-Aomori Station (taxi)",
+   "how": "The hotel has no paid transfer; the official site lists three taxi companies, and you phone to book a chartered taxi yourself, saying you're staying at Rockwood Hotel",
+   "time": "About 80 min",
+   "price": "Not listed on the official site (charged as a chartered taxi)",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Hirosaki Station",
+   "how": "By car or taxi; the official site lists no bus",
+   "time": "About 40 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Ajigasawa Station (JR Gono line)",
+   "how": "By car or taxi",
+   "time": "About 20 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "From the 2026-27 season only 1,200 lift tickets are sold a day, and you must choose the date when buying; for a peak weekend, buy online before you go. Rockwood Hotel guests aren't affected by the limit."
+  },
+  {
+   "text": "The Tohoku and Seihoku-go discounts on the price table are only for people living in the Tohoku region (or the five Seihoku municipalities), with ID showing your address, and don't apply to overseas visitors."
+  },
+  {
+   "text": "The shuttle bus runs only once a day, leaving Shin-Aomori and Aomori Airport in the afternoon and returning from the resort in the morning, so a day trip isn't possible; buying the return together for ¥10,000 saves ¥2,000 against two singles."
+  },
+  {
+   "text": "The ticket office by the quad chairlift only has ticket machines, which only issue tickets bought online; to buy at a window, go to the gondola station."
+  },
+  {
+   "text": "Lift tickets can't be refunded or reissued, and online tickets can't be cancelled."
+  }
+ ],
+ "unverified": [
+  "The official online ticket shop (Webket) was blocked from Taiwan (403), so whether online prices match the window couldn't be read",
+  "The Japanese price page says online tickets are only valid on the chosen date, while the English page says they're valid all season; the two don't match",
+  "The lift ticket price page doesn't say tax is included; this was inferred from the season ticket leaflet's 5-ticket set list price of ¥47,000 (tax included)",
+  "The official site doesn't give the shuttle bus's start and end dates, only 'winter 2026-27 only'",
+  "The official site doesn't say whether there's a bus from Hirosaki Station to the resort, or give taxi fares",
+  "The price page doesn't say what time afternoon tickets start or the gondola's operating hours (the English page only says the gondola station ticket office opens at 8:15)",
+  "JAL's ski hotel package page was blocked from Taiwan, so whether there are packages including lift tickets couldn't be read",
+  "The official site doesn't mention an IC ticket card deposit or passes such as Ikon"
+ ],
+ "ov": {
+  "price": "¥9,400 (regular) / ¥10,800 (peak) / ¥7,000 (spring from Mar 8)",
+  "how": "Online and the window are the same price; spring is cheapest",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Aomori Spring (Ajigasawa) lift tickets cheapest?",
+   "Online and the window cost the same on the official site: for 2026-27 an adult 1-day ticket is ¥9,400 in the regular period, ¥10,800 at peak (Jan 23 to Feb 14, 2027) and ¥7,000 in spring from Mar 8. SURF&SNOW wasn't selling them on Dec 4, and the online-only 5-ticket set (¥6,000 a ticket) closed on Nov 3."
+  ],
+  [
+   "How do I get from Shin-Aomori Station or Aomori Airport to Aomori Spring?",
+   "Take the reservation-only shuttle bus 'Aomori Spring Liner', leaving Shin-Aomori Station at 15:30 and Aomori Airport at 16:00 and arriving at the resort at 17:00, ¥6,000 one way or ¥10,000 if you buy the return together; or book a taxi, about 80 minutes."
+  ],
+  [
+   "Do Aomori Spring lift tickets sell out?",
+   "Yes. From the 2026-27 season only 1,200 are sold a day, and tickets are bought for a chosen date; guests at Rockwood Hotel next to the resort, season passes and presale tickets aren't subject to the limit."
+  ]
+ ],
+ "_h": "c89b354e"
+}

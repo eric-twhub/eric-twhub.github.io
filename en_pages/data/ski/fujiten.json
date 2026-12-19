@@ -1,0 +1,187 @@
+{
+ "name": "Fujiten Snow Resort",
+ "desc": "Fujiten Snow Resort lift tickets for the 2026-27 season: the official Webket online weekday 1-day ticket is ¥5,300, ¥500 less than the window; holiday and designated-day prices, the IC deposit and the shuttle bus from Kawaguchiko Station, each with a link to the official source.",
+ "lede": "Fujiten is in Narusawa on the northern foot of Mt. Fuji, where you ski facing the mountain; take the highway bus from Shinjuku to Kawaguchiko and then the shuttle, making it one of the closest Fuji-view ski areas to Tokyo. Prices come in three levels, weekdays, holidays and 7 designated days, each ¥500 cheaper online than at the window, and each IC ticket card needs a ¥500 deposit.",
+ "answer": "The official Webket online shop is cheapest: 1-day tickets ¥5,300 on weekdays (window ¥5,800) and ¥6,300 on holidays (window ¥6,800), plus a ¥500 IC ticket card deposit each, refunded when you return the card.",
+ "season": {
+  "text": "Planned to open in mid-December 2026 (the official site hasn't confirmed the date) and run to early April 2027; night skiing Dec 26, 2026 to Mar 7, 2027 on weekends, holidays and over New Year (except Dec 31 and Jan 1). From Dec 5 only the Mt. Fuji view chairlift runs, for sightseeing, not skiing"
+ },
+ "tax": "Neither the official price page nor the online ticket page says whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Weekends, holidays and New Year"
+  },
+  {
+   "period": "Designated days (Jan 9, Jan 10, Feb 11, Feb 13, Feb 20, Feb 21 and Feb 23, 2027)"
+  }
+ ],
+ "day_note": "1-day tickets are valid 9 am to 4:30 pm (from 8:30 am on designated days), on the day of purchase only. Prices don't include the ¥500 IC ticket card deposit, refunded when you drop the card in the return machine on the ground floor of the center building on your way home. If you already have a Fujiten character IC card, you can top it up online (Direct In): ¥5,000 on weekdays, ¥6,000 on holidays, ¥6,500 on designated days.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (from the first gate)",
+   "price": "Window ¥4,800 on weekdays; ¥5,800 on holidays; ¥6,300 on designated days"
+  },
+  {
+   "name": "Night ticket, 4 pm to 9 pm",
+   "price": "¥3,000 (same for adults, children and seniors)"
+  },
+  {
+   "name": "Super 1-day ticket (including night skiing)",
+   "price": "¥7,800; ¥8,300 on designated days. On night skiing days, a 1-day ticket can also be extended into the night for ¥1,000"
+  },
+  {
+   "name": "Super afternoon ticket, 1 pm to 9 pm",
+   "price": "¥6,800; ¥7,300 on designated days"
+  },
+  {
+   "name": "Single ride (1 ride, valid for night skiing too)",
+   "price": "Window ¥1,000; online ¥900. Valid all season but can't be shared"
+  },
+  {
+   "name": "10-hour ticket (valid for night skiing, online only)",
+   "price": "¥13,000"
+  },
+  {
+   "name": "Mt. Fuji view chairlift return (running early from Dec 5, no skiing)",
+   "price": "¥3,300 (same for adults and children, 3 and under free)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official Webket online tickets",
+   "detail": "1-day ticket ¥5,300 on weekdays, ¥6,300 on holidays and ¥6,800 on designated days, each ¥500 less than the window; children ¥3,500 on weekdays. Credit card only; exchange the QR code for an IC card at the dedicated machine on the ground floor of the center building. You can cancel unused tickets yourself on your account page, but once one ticket bought together has been used, none can be cancelled. Online tickets can't be combined with other discounts."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "A window 1-day ticket is ¥5,800 on weekdays, ¥6,800 on holidays and ¥7,300 on designated days, a ¥1,500 difference between weekdays and designated days. Parking is also free on weekdays (¥1,000 for a regular car on holidays, free after 3 pm)."
+  },
+  {
+   "way": "Fujiten Members",
+   "detail": "¥500 to join; show your member page at the window for ¥500 off 1-day, super 1-day, super afternoon and night tickets, up to 4 tickets per account. The discounted window price is the same as online, and the first visit also costs the joining fee, so for a single visit buying online is better value; member discounts can't be used on online tickets."
+  },
+  {
+   "way": "Early-bird tickets (sold out)",
+   "detail": "The official 40th anniversary early-bird 1-day ticket at ¥4,000 (any day, same for adults and children) has sold out; SURF&SNOW's early-bird 1-day ticket at ¥5,500 (including the ¥500 IC deposit) was on sale until Nov 30, 2026 and has also ended."
+  }
+ ],
+ "deposit": {
+  "text": "All tickets are IC ticket cards, with a ¥500 deposit each; drop the card in the return machine on the ground floor of the center building on your way home to get it back. Not refunded if the card is lost, damaged or obviously dirty."
+ },
+ "kids_senior": {
+  "text": "Children (age 4 to elementary school) 1-day ticket at the window: ¥4,000 on weekdays, ¥5,500 on holidays, ¥6,000 on designated days, each ¥500 less online; seniors (60 and over) at the window: ¥5,000 on weekdays, ¥6,300 on holidays, ¥6,800 on designated days, with ID; the online price table has no senior ticket. 3 and under are free, but must go through the gate with an adult."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page, online ticket page nor FAQ mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The ticket page sends you to a queue system (Queue-it) first, so cart prices weren't read; prices follow the official online price table (¥5,300 on weekdays)."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "A search for [ja:ふじてん] only shows 2 early-bird 1-day tickets at ¥5,500 (including deposit), on sale Oct 13 to Nov 30, 2026, now expired."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The asoview! pages the official site links to are ski school and private lessons, with no lift tickets sold on their own."
+  },
+  {
+   "channel": "Chuo Expressway Yamura PA (outbound) and Fuji Midori no Kyukamura",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official access page says these two places sell advance tickets that go straight through the gate without exchanging, in limited numbers; prices aren't on the official site. Only on the way if you're driving."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Fujiten lift ticket plans found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com timed out, so it couldn't be read."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Shinjuku)",
+   "how": "Highway bus from Shinjuku Expressway Bus Terminal to Kawaguchiko Station, then the Fujiten shuttle bus",
+   "time": "About 1 hr 45 min by highway bus, about 30 min by shuttle",
+   "price": "Highway bus ¥2,200 one way; for the shuttle see the next row",
+   "reserve": "The highway bus is a popular route, and booking early is recommended"
+  },
+  {
+   "from": "Kawaguchiko Station",
+   "how": "Fujiten's official shuttle bus, meeting at the special counter on the ground floor of the Fuji Kanko Kaihatsu building in front of the station; outbound 9:50 and 11:15, returning 15:45 and 16:45",
+   "time": "About 30 min",
+   "price": "¥4,400 return (same for age 4 and up; no one-way tickets)",
+   "reserve": "Booking required online by 8:30 am on the day, credit card only; sold on site only if seats are left. Runs Dec 25, 2026 to Feb 28, 2027 only"
+  },
+  {
+   "from": "Kawaguchiko Station (days without the shuttle)",
+   "how": "Taxi",
+   "time": "About 20 min",
+   "price": "About ¥4,000 to ¥5,000 one way (official estimate)",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "From Chuo Expressway Kawaguchiko IC, about 8 km on Route 139 toward Fujinomiya, turn left at Tenjinyama entrance and continue about 5 km",
+   "time": "Not listed on the official site",
+   "price": "Holiday parking ¥1,000 for a regular car, free on weekdays",
+   "reserve": "Not needed; snow tires or chains needed in winter"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The shuttle bus only runs Dec 25, 2026 to Feb 28, 2027, not from opening to Dec 24 or from March, when the only option from Kawaguchiko Station is a taxi (about ¥4,000 to ¥5,000 one way)."
+  },
+  {
+   "text": "The last outbound shuttle is at 11:15, and highway buses can be late in traffic, so the resort suggests the 7:15 bus from Shinjuku (arriving at Kawaguchiko Station 9:00). The connection isn't guaranteed, and there are no refunds if you're late."
+  },
+  {
+   "text": "Jan 9, Jan 10, Feb 11, Feb 13, Feb 20, Feb 21 and Feb 23 are designated days, with 1-day tickets ¥500 more than holidays, so choose the right ticket type when buying online."
+  },
+  {
+   "text": "From Dec 5 only the Mt. Fuji view chairlift runs (¥3,300 return), with no skiing yet; full opening is planned for mid-December, so check the official announcements before going."
+  },
+  {
+   "text": "Remember to drop your IC card in the return machine for the ¥500 deposit before heading home; the car park gate opens at 7:30 am and the center building at 8:30 am."
+  }
+ ],
+ "unverified": [
+  "The official site only says the 2026-27 season will open in 'mid-December', with no confirmed date yet",
+  "The official Webket ticket page has a queue system (Queue-it), so cart prices and refund details weren't read",
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't give prices for the advance tickets at Chuo Expressway Yamura PA and Fuji Midori no Kyukamura, and the linked page's title still says 2025-26",
+  "The online price table only has adults and children, and the official site doesn't say whether seniors have an online price",
+  "The ¥13,000 10-hour ticket only appears in the online price table, and the official site doesn't give its rules (such as whether it can be used over several days)",
+  "Lawson Ticket timed out and jalan wasn't checked, so whether they sell tickets isn't certain"
+ ],
+ "ov": {
+  "price": "¥5,300 to ¥6,800 (online) / ¥5,800 to ¥7,300 (window)",
+  "how": "Buy online through the official Webket, saving ¥500 a ticket",
+  "plat": "Klook has day tours (with transfers)"
+ },
+ "faq": [
+  [
+   "Where are Fujiten lift tickets cheapest?",
+   "The official Webket online price is cheapest: for 2026-27 an adult 1-day ticket is ¥5,300 on weekdays, ¥6,300 on holidays and ¥6,800 on designated days, each ¥500 less than the window. Each IC ticket card also needs a ¥500 deposit, refunded when you return the card."
+  ],
+  [
+   "How do I get from Tokyo to Fujiten?",
+   "Take the highway bus from Shinjuku to Kawaguchiko Station (about 1 hr 45 min, ¥2,200 one way), then Fujiten's official shuttle bus (about 30 minutes, ¥4,400 return, booking required). The shuttle only runs Dec 25, 2026 to Feb 28, 2027; on other days take a taxi, about ¥4,000 to ¥5,000 one way."
+  ],
+  [
+   "When can I start skiing at Fujiten in 2026-27?",
+   "The official site plans to open in mid-December 2026 and run until early April 2027. From Dec 5 only the Mt. Fuji view chairlift runs (¥3,300 return), for the view only, not for skiing."
+  ]
+ ],
+ "_h": "af4b6304"
+}

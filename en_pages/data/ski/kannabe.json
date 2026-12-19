@@ -1,0 +1,196 @@
+{
+ "name": "Up Kannabe (Kannabe Kogen)",
+ "desc": "Kannabe Kogen Up Kannabe lift tickets for the 2026-27 season: ¥5,800 for a window 1-day ticket, only ¥4,500 on weekdays when you show the official LINE friend screen; Shinki Bus LIMON day trips from Shin-Osaka and Sannomiya, return bus plus 1-day ticket from ¥6,900, each with a source.",
+ "lede": "Kannabe Kogen in northern Hyogo has several ski areas, Up Kannabe among them, about two and a half hours' drive from Osaka or Kobe. Runs are mainly beginner and intermediate, plus a kids' conveyor the official site calls Japan's longest at 150 m, suiting first-time skiers and families with children. The 1-day ticket is the same price all season; the keys to saving are the weekday LINE discount or a bus tour from Osaka that includes lift tickets.",
+ "answer": "On weekdays, show the official LINE friend screen at the window for a ¥4,500 1-day ticket, ¥1,300 less than the regular ¥5,800; from Osaka, buy Shinki Bus LIMON's return bus + 1-day ticket from ¥6,900, about ¥1,100 more than the return bus alone on the same day.",
+ "season": {
+  "text": "Opening Saturday Dec 19, 2026 (planned, may change with snow); the official operating calendar runs to Mar 14, 2027, closed on weekdays Mar 8 to 12"
+ },
+ "tax": "The lift ticket price page doesn't say whether prices include tax; the season pass page on the same official site says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "Adults are high school age and up; the 1-day ticket runs 8:30 am to 4:40 pm and covers all chairlifts, the kids' conveyor and the snow play area. On weekdays (white dates on the official operating calendar), add the official LINE account as a friend and show the screen when buying for ¥4,500. The official site has no online ticket sales.",
+ "other_tickets": [
+  {
+   "name": "Half-day ticket (morning 8:30 am to 1 pm or afternoon 12 pm to 4:40 pm)",
+   "price": "¥5,100; weekday LINE price ¥3,900"
+  },
+  {
+   "name": "2-day ticket (2 consecutive days, daytime only)",
+   "price": "¥9,000 (adults only)"
+  },
+  {
+   "name": "Night ticket (only on Friday and Saturday operating days, 6 pm to 9:30 pm)",
+   "price": "¥3,500"
+  },
+  {
+   "name": "All-day pass (day + night, sold only on night skiing days)",
+   "price": "¥8,300"
+  },
+  {
+   "name": "Half-day + night ticket",
+   "price": "¥6,900"
+  },
+  {
+   "name": "11-ride ticket",
+   "price": "¥6,000 (single ride ¥600, valid on chairlifts and the kids' conveyor)"
+  },
+  {
+   "name": "Kids' area ticket (non-skiing snow play area)",
+   "price": "¥2,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Weekday LINE friend price",
+   "detail": "Add the official LINE account as a friend and show the screen when buying on a weekday: 1-day ticket ¥4,500 (regular ¥5,800), half-day ticket ¥3,900. See the official price calendar for applicable dates; New Year, Dec 28 to Jan 3, counts as holidays and doesn't qualify."
+  },
+  {
+   "way": "Shinki Bus LIMON return bus + 1-day ticket",
+   "detail": "Leaves Shin-Osaka at 7:30 (Dec 26 to Mar 7) and Sannomiya at 7:30 (Jan 1 to Mar 7), ¥6,900 to ¥9,900, the same for adults and children, with variable pricing. From Shin-Osaka, for example, weekdays Jan 4 to 22 cost ¥6,900 for bus + 1-day ticket and ¥5,800 for the return bus alone, so the lift ticket only adds ¥1,100. The lift ticket is an e-voucher collected on the day."
+  },
+  {
+   "way": "Free 1-day tickets for ages 19 to 22",
+   "detail": "Those born Apr 2, 2004 to Apr 1, 2008 who add the official LINE account and show the coupon with a student card or photo ID at the ticket office get a free 1-day ticket, up to twice a season, not valid for night skiing. The 'Yuki Maji' ([ja:雪マジ]) scheme also gives ages 19 to 22 two free days, after registering on the Yuki Maji website. The official site doesn't say whether overseas visitors can use them."
+  },
+  {
+   "way": "Group 1-day ticket",
+   "detail": "15 people or more, booked in advance, holiday 1-day ticket ¥4,600."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, notes page nor English page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Children (age 3 to junior high school) 1-day ticket ¥3,500, weekday LINE price ¥3,000, and children's 1-day tickets come with a this-season-only 'come again' voucher (next 1-day ticket ¥1,900); half-day ticket ¥3,100. The price table doesn't list lift tickets for under-3s; the kids' area is free for under-3s, but an adult with a ticket must accompany them. The official site has no senior 1-day ticket (only season passes have a 60-and-over price)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither on the price page nor the English page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Shinki Bus LIMON (bus + lift ticket)",
+   "status": "On sale",
+   "price": "Return bus from Shin-Osaka or Sannomiya + 1-day ticket ¥6,900 to ¥9,900",
+   "cond": "See how to buy above; booking required, and cancellation for lack of snow is decided the day before departure."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:かんなべ]; [ja:神鍋] only finds the Kansai six-resort shared ticket, which covers neighbouring Banba Ski Resort, not Up Kannabe."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The Kansai lift ticket list has Banba Ski Resort, not Up Kannabe."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "Not found",
+   "cond": "Up Kannabe isn't on the Hyogo ski area list."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The ski area's attraction page exists, but no lift ticket plans were found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The Lawson Ticket website couldn't be opened from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Osaka (Shin-Osaka)",
+   "how": "Shinki Bus LIMON ski day trip, leaving the bus parking on the south side of JR Shin-Osaka Station at 7:30, returning from the ski area at 16:10",
+   "time": "About 3 hours out (arriving around 10:30), back in Shin-Osaka about 19:30",
+   "price": "Including 1-day ticket ¥6,900 to ¥9,900; return bus only ¥5,800 to ¥8,000",
+   "reserve": "Booking required; departures Dec 26 to Mar 7"
+  },
+  {
+   "from": "Kobe (Sannomiya)",
+   "how": "Shinki Bus LIMON ski day trip, leaving Sannomiya at 7:30, returning from the ski area at 16:00",
+   "time": "About 2 hr 50 min out (arriving around 10:20), back in Sannomiya about 19:00",
+   "price": "Including 1-day ticket ¥6,900 to ¥9,900",
+   "reserve": "Booking required; departures Jan 1 to Mar 7"
+  },
+  {
+   "from": "Osaka (JR)",
+   "how": "Limited express Kounotori or Kinosaki-bound trains to Ebara Station on the San'in main line, then the Zentan Bus Kannabe Kogen line to [ja:神鍋温泉ゆとろぎ前], about 5 min on foot to the central ski area",
+   "time": "About 3 hours by JR + 25 to 35 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve JR seats separately"
+  },
+  {
+   "from": "Kyoto",
+   "how": "JR limited express Kinosaki to Ebara Station, then the Zentan Bus Kannabe Kogen line",
+   "time": "About 2 hr 30 min by JR + 25 to 35 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve JR seats separately"
+  },
+  {
+   "from": "Osaka Umeda (highway bus)",
+   "how": "Zentan Bus highway bus from Osaka Umeda (Hankyu Sanbangai) towards Kinosaki, getting off at [ja:日高], then a bus to Kannabe Kogen",
+   "time": "About 2 hr 30 min + change",
+   "price": "Not listed on the official site",
+   "reserve": "Reserved seat booking system"
+  },
+  {
+   "from": "By car",
+   "how": "11 km from Hidaka-Kannabe Kogen IC on the Kita-Kinki Toyooka Expressway",
+   "time": "About 15 min (the official site says about 2.5 hours from Osaka or Kobe)",
+   "price": "Parking ¥1,500 per car on Saturdays, Sundays, public holidays and Dec 29 to Jan 2; free on weekdays and for night skiing",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Going on a weekday, add the official LINE account first, and the 1-day ticket drops from ¥5,800 to ¥4,500; not at weekends or over New Year."
+  },
+  {
+   "text": "Getting there yourself from Osaka by JR plus bus means two changes, while the LIMON bus tour goes straight to the ski area, and plans including a 1-day ticket are mostly only ¥1,100 more than bus only."
+  },
+  {
+   "text": "Kannabe Kogen has several ski areas: SURF&SNOW's Kansai six-resort shared ticket (¥4,100) and the Kannabe online tickets on asoview! are both for neighbouring Banba Ski Resort and can't be used at Up Kannabe."
+  },
+  {
+   "text": "The Dec 19 opening is planned and depends on snow; LIMON bus tours cancelled for lack of snow are notified by email the day before departure. Lift tickets bought can't be refunded or changed to another ticket type."
+  },
+  {
+   "text": "Night skiing is only on Fridays, Saturdays and other designated days (in December: Dec 19, 25, 26, 29 and 30), and the ¥8,300 day + night all-day pass is only sold on night skiing days."
+  }
+ ],
+ "unverified": [
+  "The Zentan Bus website couldn't be opened from the connection used for this check, so fares and times for the route bus from Ebara Station to Kannabe Kogen and the highway bus from Osaka Umeda to Hidaka couldn't be read",
+  "The lift ticket price page doesn't say whether prices include tax (the season pass page says tax included)",
+  "LIMON's ski area page gives regular 1-day prices of ¥4,000 on weekdays and ¥4,800 at weekends and on holidays, which doesn't match the official 2026-27 price of ¥5,800, possibly old data",
+  "The price table doesn't say whether under-3s need a lift ticket",
+  "The official site doesn't say whether overseas visitors can use the weekday LINE price or the free tickets for ages 19 to 22",
+  "The official site doesn't mention an IC ticket card deposit",
+  "The operating calendar marks dates after Mar 15 as closed, which is the planned schedule"
+ ],
+ "ov": {
+  "price": "¥4,500 (weekday LINE) / ¥5,800 (window)",
+  "how": "On weekdays show the LINE friend screen; from Osaka buy the LIMON bus + 1-day ticket",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Kannabe Kogen (Up Kannabe) lift tickets cheapest?",
+   "The official site has no online ticket sales. On weekdays, show the official LINE friend screen at the window for a 1-day ticket at ¥4,500, ¥1,300 less than the regular ¥5,800; at weekends and over New Year it's ¥5,800. From Osaka, Shinki Bus LIMON's return bus + 1-day ticket starts at ¥6,900."
+  ],
+  [
+   "How do I get from Osaka to Kannabe Kogen for skiing?",
+   "The simplest is the Shinki Bus LIMON ski day trip: leaving Shin-Osaka at 7:30, arriving about 10:30 and back in Shin-Osaka about 19:30, ¥6,900 to ¥9,900 including a 1-day ticket, departing Dec 26, 2026 to Mar 7, 2027. On your own, take the JR limited express to Ebara Station, about 3 hours, then the Zentan Bus 25 to 35 minutes."
+  ],
+  [
+   "When can I start skiing at Kannabe Kogen in 2026-27?",
+   "Up Kannabe plans to open on Saturday Dec 19, 2026, depending on snow; the official operating calendar runs to Mar 14, 2027. Night skiing is only on Fridays, Saturdays and other designated days."
+  ]
+ ],
+ "_h": "27ea021e"
+}

@@ -1,0 +1,181 @@
+{
+ "name": "Shiga Kogen Ski Resort",
+ "desc": "Shiga Kogen lift tickets for the 2026-27 season: the all-mountain shared ticket is ¥1,000 cheaper online than at the window, a single-area ticket is cheaper if you only ski Yakebitaiyama, the Ikon Pass scans straight in, and a direct bus runs from Nagano Station, each with a link to the official source.",
+ "lede": "Shiga Kogen is a huge ski region of 18 linked ski areas; you can buy an all-mountain shared ticket valid across the whole region, or a single-area ticket for one of them (such as Yakebitaiyama). If you only ski one area, the single-area ticket is cheaper.",
+ "answer": "To ski across areas, buy the all-mountain shared ticket online: ¥8,500 for a 1-day ticket (window ¥9,500). If you only ski Yakebitaiyama, its single-area ticket is ¥7,500 online, and the early-bird on Japanese resellers is cheaper at ¥6,500.",
+ "season": {
+  "text": "Shared ticket operation Dec 5, 2026 to May 5, 2027; Yakebitaiyama opens first on Dec 4"
+ },
+ "tax": "The lift association page doesn't say whether prices include tax; the Yakebitaiyama (Prince Hotels) page says tax included.",
+ "day_adult": [
+  {
+   "period": "All-mountain: opening (Dec 5 to 6, 2026)"
+  },
+  {
+   "period": "All-mountain: early season (Dec 5 to 18)"
+  },
+  {
+   "period": "All-mountain: regular (Dec 19, 2026 to Mar 31, 2027)"
+  },
+  {
+   "period": "All-mountain: spring (Apr 1 to May 5)"
+  },
+  {
+   "period": "Yakebitaiyama only: early season (Dec 4 to 18)"
+  },
+  {
+   "period": "Yakebitaiyama only: regular (Dec 19 to Mar 31)"
+  },
+  {
+   "period": "Yakebitaiyama only: spring (Apr 1 to May 5)"
+  }
+ ],
+ "day_note": "All-mountain adults are 18 to 59. Yakebitaiyama's online price is the online advance sale on the Prince Hotels official site.",
+ "other_tickets": [
+  {
+   "name": "All-mountain 2-day ticket (need not be consecutive)",
+   "price": "Window ¥18,500; online ¥16,500"
+  },
+  {
+   "name": "All-mountain 3-day ticket (need not be consecutive)",
+   "price": "Window ¥27,500; online ¥24,500"
+  },
+  {
+   "name": "All-mountain 4-hour ticket (window only)",
+   "price": "¥7,500"
+  },
+  {
+   "name": "Yakebitaiyama night ticket (designated Saturdays and other days)",
+   "price": "Window ¥3,000; online ¥2,800"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online tickets (all-mountain shared ticket)",
+   "detail": "Regular-period 1-day ticket ¥8,500, ¥1,000 less than the window; 2-day tickets save ¥2,000 and 3-day tickets ¥3,000. Exchange the QR code for a card at the machines. The official ticket link goes to WAmazing, which on Dec 4 still showed 0 products and 'in preparation', so check whether sales have started before you go."
+  },
+  {
+   "way": "Only skiing Yakebitaiyama? Buy the single-area ticket",
+   "detail": "Yakebitaiyama regular-period 1-day ticket ¥8,500 at the window and ¥7,500 online, both cheaper than ¥9,500 for the all-mountain ticket at the window, but only valid at Yakebitaiyama."
+  },
+  {
+   "way": "Yakebitaiyama early-bird on Japanese resellers",
+   "detail": "The asoview! and SURF&SNOW Yakebitaiyama early-bird 1-day ticket is ¥6,500 (list price ¥8,500); see the channel table below."
+  },
+  {
+   "way": "Parent-and-child sets",
+   "detail": "Adult + child 1-day tickets ¥12,000 at the window, ¥11,000 online; adult + junior or senior high school student ¥14,500 at the window, ¥13,500 online."
+  },
+  {
+   "way": "Free days for children",
+   "detail": "On Dec 20, Jan 17, Feb 21, Mar 21 and Apr 18, 1-day tickets are free for elementary school age and under. Online parent-and-child sets aren't automatically discounted, so don't buy one for those days."
+  },
+  {
+   "way": "JR Shinkansen + hotel + lift ticket package",
+   "detail": "JR East's Shiga Kogen Prince Hotel package (Tokyo to Nagano, including Yakebitaiyama lift tickets), for example departing Feb 23, ¥75,700 per adult with 2 to a room (as of Dec 3, variable pricing)."
+  }
+ ],
+ "deposit": {
+  "text": "All-mountain ticket cards have no deposit; you can take the card home after use and next time top it up online and scan straight through the gates. Yakebitaiyama also says the ticket card deposit has been abolished."
+ },
+ "kids_senior": {
+  "text": "All-mountain regular-period 1-day ticket: junior and senior high school ¥6,500 (online ¥6,000), elementary school and under ¥4,000 (online ¥3,500), seniors 60 and over ¥8,000 (online ¥7,500, with ID); one preschool child free with each paying adult. Yakebitaiyama single-area tickets are free all season for elementary school age and under."
+ },
+ "passes": {
+  "text": "Ikon Pass: yes. The official site says Shiga Kogen joined from the 2025/26 season, and the Ikon Pass can be scanned straight at the gates as an all-mountain ticket, with no reservation; Ikon friends-and-family discount tickets can't be bought at Shiga Kogen. The Epic Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (Yakebitaiyama official channel)",
+   "status": "On sale",
+   "price": "Yakebitaiyama early-bird 1-day ¥6,500 (list price ¥8,500)",
+   "cond": "Yakebitaiyama area only; adults 19 to 59."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Yakebitaiyama early-bird 1-day ¥6,500 (list price ¥8,500)",
+   "cond": "Yakebitaiyama area only; no all-mountain tickets."
+  },
+  {
+   "channel": "JTB (convenience stores, online)",
+   "status": "On sale",
+   "price": "Central area 1-day ¥6,500 (list price ¥7,000); Yokoteyama and Shibutoge early-season 1-day ¥5,500",
+   "cond": "Single-area tickets, bought at convenience stores or online."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Shinkansen + hotel + lift ticket from ¥75,700",
+   "cond": "Hotel packages; see the ways to buy above; variable pricing."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only a keyword search was done."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "A search for [ja:リフト券] found nothing for Shiga Kogen."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station",
+   "time": "1 hr 19 min",
+   "price": "Not listed on the official site"
+  },
+  {
+   "from": "Nagano Station east exit",
+   "how": "Nagaden Bus express Nagano - Shiga Kogen line (direct)",
+   "time": "For example, leaves 9:10, arrives at Shiga Kogen Yama-no-Eki 10:28",
+   "price": "¥3,000, children half price",
+   "reserve": "Not needed for regular buses; the Friday night reservation-only bus must be booked"
+  },
+  {
+   "from": "Nagano Station (train + bus)",
+   "how": "Nagano Electric Railway to Yudanaka Station, then a local bus up the mountain",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The all-mountain ticket is cheaper online than at the window, but on Dec 4 the official ticket link had no products yet, so check again a week before you go."
+  },
+  {
+   "text": "With 18 ski areas the region is too big for one day; if you'll stay in one or two areas, price the single-area tickets first, which are often cheaper than the all-mountain ticket."
+  },
+  {
+   "text": "The direct bus from Nagano Station is ¥3,000 with no booking for regular buses, and around Yudanaka Onsen at the foot of the mountain is Jigokudani Monkey Park (the snow monkeys)."
+  }
+ ],
+ "unverified": [
+  "The official online tickets (WAmazing) had no products on Dec 4, so the actual sales start date isn't confirmed",
+  "Adult age: the Japanese page says 18 to 59, the English page 19 to 59, which don't match",
+  "Official prices for single-area tickets other than Yakebitaiyama (Okushiga, Yokoteyama, Kumanoyu, the central area and others) weren't checked one by one",
+  "The lift association page doesn't say whether prices include tax"
+ ],
+ "ov": {
+  "price": "¥7,500 to ¥9,500 (all-mountain)",
+  "how": "Buy the online shared ticket for the whole region; for Yakebitaiyama only, the early-bird single-area ticket",
+  "plat": "KKday and Klook both have them"
+ },
+ "faq": [
+  [
+   "Is the Shiga Kogen all-mountain ticket cheaper online?",
+   "In the regular period (Dec 19 to Mar 31), an online 1-day ticket is ¥8,500 against ¥9,500 at the window, ¥1,000 cheaper; in early season and spring, online and window prices are the same."
+  ],
+  [
+   "Can I use the Ikon Pass at Shiga Kogen?",
+   "Yes. The official site says Shiga Kogen joined the Ikon Pass from the 2025/26 season, and you can scan it straight at the gates as an all-mountain ticket, with no reservation."
+  ],
+  [
+   "What ticket should I buy if I only ski Yakebitaiyama?",
+   "The Yakebitaiyama single-area ticket: ¥8,500 at the window or ¥7,500 online in the regular period; the asoview! and SURF&SNOW early-bird 1-day ticket is ¥6,500. The all-mountain ticket is ¥9,500 at the window."
+  ]
+ ],
+ "_h": "d714a00d"
+}

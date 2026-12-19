@@ -1,0 +1,168 @@
+{
+ "name": "Arai Mountain Resort (Lotte Arai Resort)",
+ "desc": "Arai Mountain Resort lift tickets for the 2026-27 season: the economy 1-day ticket is ¥7,777 at the window and ¥5,500 from Mar 22, the SURF&SNOW spring two-ticket set is ¥7,500, plus the first-class priority ticket and the Ikon Pass, each with a link to the official source.",
+ "lede": "Arai is in Myoko, Niigata; the ski area's official site now calls it Arai Mountain Resort, while the hotel is still Lotte Arai Resort. It has 951 m of vertical and 1.6 square km of ungroomed terrain alone, a place powder and freeride skiers travel to specially, and the second ski area in Japan to join the Ikon Pass. Lift tickets come in two classes, economy and first class; first class is limited each day, with lifts from 8 am and dedicated gates.",
+ "answer": "In peak season (Dec 12 to Mar 21) the economy 1-day ticket is ¥7,777 at the window, and the official site wasn't selling 1-day tickets online on Dec 4; from Mar 22, the SURF&SNOW spring two-ticket set is ¥7,500 (¥3,750 each), ¥1,750 less than the ¥5,500 spring window price.",
+ "season": {
+  "text": "Opens Dec 12, 2026; peak season to Mar 21, 2027, spring Mar 22 to May 9 (the official site says 'planned')"
+ },
+ "tax": "The 1-day ticket price page doesn't say whether prices include tax; the season pass page says 'all prices include tax'; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Peak season (Dec 12, 2026 to Mar 21, 2027)"
+  },
+  {
+   "period": "Spring (Mar 22 to May 9, 2027, planned)"
+  }
+ ],
+ "day_note": "This is the economy 1-day ticket; adults are 19 to 49, with lifts from 8:30 am. The official site says buying online is cheaper than on site, but on Dec 4 the official online ticket page (asoview!) only sold season passes, with no 1-day tickets yet, so the online price can't be seen.",
+ "other_tickets": [
+  {
+   "name": "First-class 1-day ticket (from 8 am, priority boarding through dedicated gates, limited each day)",
+   "price": "Peak ¥12,777; spring ¥7,500. Upgrade from economy on site: peak ¥5,000, spring ¥2,000 (19 and over)"
+  },
+  {
+   "name": "Economy PM ticket (from 11 am, peak season)",
+   "price": "¥6,800"
+  },
+  {
+   "name": "Base ticket (base chairlifts 1 and 2 only)",
+   "price": "Peak ¥5,500; spring ¥4,000"
+  },
+  {
+   "name": "Economy multi-day tickets (peak season)",
+   "price": "2-day ¥15,000, 3-day ¥22,000, 5-day ¥36,000; also a 20-hour ticket ¥30,000"
+  },
+  {
+   "name": "Night ticket (Fridays and Saturdays, Dec 12 to Mar 21)",
+   "price": "¥3,333"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in spring with the SURF&SNOW spring two-ticket set",
+   "detail": "Two economy 1-day tickets for ¥7,500 (list price ¥11,000), usable by one person on two days or two people on the same day, ¥3,750 each. Valid Mar 22 to May 9, 2027, on sale until Feb 28 while stocks last, not valid for night skiing. Available as a paper ticket (posted; SURF&SNOW doesn't post overseas) or the [ja:スマリフ] e-ticket, which is verified and exchanged at the window; both need a SURF&SNOW account."
+  },
+  {
+   "way": "SURF&SNOW 1-day ticket + onsen + lunch",
+   "detail": "Adults (19 to 49) ¥8,600 (list price ¥10,077), including an economy 1-day ticket, a ¥1,000 meal voucher and onsen admission, ¥823 more than the ¥7,777 window 1-day ticket. On sale until Mar 20; the e-ticket is verified and exchanged at the window."
+  },
+  {
+   "way": "Parent and child together",
+   "detail": "SURF&SNOW parent-and-child 1-day ticket (one adult + one child aged 7 to 18) ¥11,300, against ¥7,777 + ¥5,555 = ¥13,332 bought separately at the window. On sale until Mar 20. Age 6 and under are free anyway."
+  },
+  {
+   "way": "50 and over: buy the 50+ ticket",
+   "detail": "Peak economy 1-day ticket ¥7,300 (¥477 less than adults), spring ¥5,000, with ID."
+  },
+  {
+   "way": "Got an Ikon Pass? Just use it",
+   "detail": "Ikon Pass up to 7 days, Ikon Base / Base Plus up to 5 days, no blackout dates, 10% off rentals."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says that once online tickets are exchanged for a ticket card, you return the card after use and get a discount voucher for the onsen and restaurants in the building; the official site doesn't give a deposit amount. The SURF&SNOW product page says there's no deposit."
+ },
+ "kids_senior": {
+  "text": "Economy 1-day ticket: age 7 to 18 peak ¥5,555, spring ¥3,500; 50 and over peak ¥7,300, spring ¥5,000 (with ID). Age 6 and under are free, but bring the child to the ticket counter so the ticket can be issued in person."
+ },
+ "passes": {
+  "text": "Ikon Pass partner (the official site says the second in Japan, after Niseko): Ikon Pass up to 7 days, Ikon Base / Base Plus up to 5 days, no blackout dates, 10% off rentals. The Epic Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Spring two-ticket set ¥7,500; 1-day ticket + onsen + lunch ¥8,600; parent-and-child 1-day ticket ¥11,300",
+   "cond": "Account required; paper tickets not posted overseas; the [ja:スマリフ] e-ticket is verified and exchanged at the window."
+  },
+  {
+   "channel": "asoview! (official online seller)",
+   "status": "Not found",
+   "cond": "On Dec 4 only 2026-27 season passes were on sale (economy full season ¥120,000, early-bird ¥80,000 and so on), with no 1-day tickets yet."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "JR + hotel + lift ticket from ¥84,500 (as of Dec 3, 2026, Tokyo to Joetsumyoko, departing Jan 20, per adult with two to a room)",
+   "cond": "Hotel packages only; no same-day Shinkansen + lift ticket package."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket products for this ski area found in search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Joetsumyoko Station, then the resort's free shuttle bus from the west exit",
+   "time": "Shinkansen time not on the official site; shuttle about 30 min (the first bus, arriving 9:10 to 9:15, meets the train arriving from Tokyo at 8:27)",
+   "price": "Shinkansen not on the official site; shuttle bus free",
+   "reserve": "Shuttle is reservation only, booked on asoview! by 7 am on the day at the latest; the official site says it's for guests using the hotel facilities"
+  },
+  {
+   "from": "Niigata Airport",
+   "how": "MKK Tour airport shuttle, passing Arai on the way",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "See the MKK Tour website"
+  },
+  {
+   "from": "Joetsu area (taxi)",
+   "how": "The official site lists [ja:頸城ハイヤー] (025-524-2525) and [ja:アイエムタクシー] (0120-46-3188, with fixed-fare plans)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official site says the free shuttle from Joetsumyoko Station is for guests using the hotel facilities and is reservation only, booked by 7 am on the day; whether a day of skiing counts, call 0255-75-1100 before you go."
+  },
+  {
+   "text": "You can't board the shuttle in ski boots, and skis, boards and poles must be in a proper bag; the resort isn't responsible for damage."
+  },
+  {
+   "text": "First class at ¥12,777 is ¥5,000 more than economy, buying an 8 am start (economy 8:30) and dedicated gates on the Arai gondola and the [ja:膳棚] and [ja:小毛無] chairlifts, limited each day; it's only worth it on a powder day when you want the first ride."
+  },
+  {
+   "text": "If even one gondola or chairlift is running, or you've ridden once, tickets aren't refunded for bad weather; only if everything stops all day are that day's purchases and unused tickets refunded."
+  }
+ ],
+ "unverified": [
+  "The official online 1-day ticket (asoview!) wasn't listed yet on Dec 4, so the online price can't be seen; the official site only says it's cheaper than on site",
+  "The 1-day ticket price page doesn't say whether prices include tax (the season pass page says tax included)",
+  "The official site doesn't give an IC ticket card deposit amount (it only says to return the card after use)",
+  "The free shuttle from Joetsumyoko Station is for 'guests using the hotel facilities'; the official site doesn't make clear whether skiers who aren't staying can ride",
+  "The rail tab on the official access page is empty, and the official site doesn't say how to go via Arai Station or give times and fares from Tokyo to Joetsumyoko",
+  "Night skiing: the price page says Fridays and Saturdays Dec 12 to Mar 21, while the asoview! night season pass says valid from Dec 26, so the start dates don't match",
+  "The Shinetsu Shizenkyo Super Value Ticket (5 tickets ¥32,000) listed under this ski area on SURF&SNOW showed sold out on Dec 4",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥7,777 (peak window) / ¥5,500 (spring window)",
+  "how": "Buy at the window in peak season; from Mar 22, the SURF&SNOW spring two-ticket set",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "How much are Arai lift tickets?",
+   "2026-27 economy adult 1-day ticket at the window: ¥7,777 in peak season, Dec 12, 2026 to Mar 21, 2027, and ¥5,500 in spring, Mar 22 to May 9. First-class 1-day ticket ¥12,777 in peak season. Age 7 to 18 ¥5,555 in peak season, 6 and under free."
+  ],
+  [
+   "What's the difference between economy and first-class lift tickets at Arai?",
+   "First class can ride from 8 am (economy 8:30), with dedicated priority gates on the Arai gondola and the [ja:膳棚] and [ja:小毛無] chairlifts, limited each day. A peak first-class 1-day ticket is ¥12,777, ¥5,000 more than economy, and you can also upgrade on site for ¥5,000."
+  ],
+  [
+   "How do I get from Tokyo to Arai?",
+   "Take the Hokuriku Shinkansen to Joetsumyoko Station; a free resort shuttle bus from the west exit takes about 30 minutes. The shuttle is reservation only, booked by 7 am on the day at the latest, and the official site says it's for guests using the hotel facilities."
+  ]
+ ],
+ "_h": "cc3209d0"
+}

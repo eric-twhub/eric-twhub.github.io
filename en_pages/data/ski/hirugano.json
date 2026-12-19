@@ -1,0 +1,211 @@
+{
+ "name": "Hirugano Kogen Ski Resort",
+ "desc": "Hirugano Kogen Ski Resort lift tickets for the 2026-27 season: ¥5,200 for a window 1-day ticket, ¥3,700 for the early-bird online ticket on SURF&SNOW and asoview! (deposit extra), and a ¥9,200 package of return bus from Nagoya plus 1-day ticket, each with a link to the official source.",
+ "lede": "Hirugano Kogen is in Gujo city, Gifu, about 5 minutes from the Hirugano Kogen SA smart interchange on the Tokai-Hokuriku Expressway, with a direct bus from Nagoya, and from Takayama the highway bus reaches the nearby SA bus stop in about 40 minutes. The slopes are mainly 300 to 800 m beginner and intermediate runs, plus a fenced kids' snow park, suiting first-time skiers and families with children. A window 1-day ticket is ¥5,200, and buying the online early-bird before late December saves another ¥1,500.",
+ "answer": "Before late December, the early-bird 1-day ticket on SURF&SNOW (until Dec 20) or asoview! (until Dec 25) is cheapest: ¥3,700, ¥1,500 less than ¥5,200 at the window (both plus a ¥500 IC card deposit, refunded when you return the card).",
+ "season": {
+  "text": "The official site says opening Dec 23, 2026 (planned); no closing date on the official site, while the asoview! early-bird says valid until Mar 22, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! and SURF&SNOW product pages say tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The adult 1-day ticket includes the admission fee, and adults are 19 and over (per asoview!). The online price is the early-bird online ticket: ¥3,700 on SURF&SNOW, sold until Dec 20, and ¥4,200 on asoview! (including the ¥500 IC card deposit, so ¥3,700 for the ticket), sold until Dec 25, both while stocks last. The official site doesn't say whether there's an online price after the early-bird period. Every ticket also needs a ¥500 IC card deposit, refunded when you return the card.",
+ "other_tickets": [
+  {
+   "name": "Morning ticket (8:30 am to 12 pm, from 8 am at weekends and on holidays)",
+   "price": "Adults ¥4,900; children ¥2,800"
+  },
+  {
+   "name": "Afternoon ticket (12 pm to 4:30 pm)",
+   "price": "Adults ¥4,000; children ¥2,600"
+  },
+  {
+   "name": "Quad Lift 1 fast-pass 1-day ticket (80 a day)",
+   "price": "Adults ¥7,200; children ¥5,000; junior and senior high school ¥5,800; seniors ¥6,300 (adult afternoon ticket ¥5,500)"
+  },
+  {
+   "name": "Family ticket (1 adult + 1 child 1-day ticket)",
+   "price": "¥7,000"
+  },
+  {
+   "name": "Pair lift ticket (not valid on quad lifts)",
+   "price": "¥2,000; free on weekdays, but an admission ticket at ¥1,000 is required"
+  },
+  {
+   "name": "Admission ticket (includes the kids' snow park, age 4 and over)",
+   "price": "¥1,000"
+  },
+  {
+   "name": "TAKASU MOUNTAINS six-resort shared 1-day ticket (valid at six ski areas around Takasu)",
+   "price": "Adults ¥6,900; 2-day ticket ¥12,600"
+  },
+  {
+   "name": "Single-resort season pass (bought in December)",
+   "price": "All days ¥38,000; weekdays ¥33,000; children ¥10,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Early-bird online ticket",
+   "detail": "SURF&SNOW 'Smart Lift' ([ja:スマリフ]) e-ticket, adult 1-day ticket ¥3,700 (list price ¥5,200), sold until Dec 20, 2026, junior high school age and up, requiring a SURF&SNOW account, verification and exchange at the window, and a separate ¥500 deposit. The asoview! early-bird 1-day ticket is ¥4,200 (including the ¥500 deposit), sold until Dec 25, with the card collected at the on-site ticket machines by QR code; no cancellations, refunds or date changes. Both come to the same ticket price, ¥1,500 less than the window."
+  },
+  {
+   "way": "Gifu Bus 'Takasu Mountains ski ticket' ([ja:タカスマウンテンズスキーきっぷ])",
+   "detail": "Return highway bus from the Meitetsu Bus Terminal + Hirugano Kogen 1-day ticket ¥9,200 (one way ¥6,800), plus a ¥1,000 meal voucher for the ski area restaurant. Separately it's bus ¥2,800 one way × 2 + window 1-day ticket ¥5,200 = ¥10,800, saving ¥1,600. Valid Dec 19, 2026 to Mar 22, 2027, only from Nagoya or Meitetsu Gifu, no children's price. Bookable online, but seat reservations require phoning or going to the window."
+  },
+  {
+   "way": "Thursday ladies' day",
+   "detail": "Every Thursday, lifts are free for women, who only need an admission ticket at ¥1,000 (except Dec 31 and Feb 11)."
+  },
+  {
+   "way": "Family ticket",
+   "detail": "1 adult + 1 child ¥7,000, ¥1,200 less than buying separately (¥5,200 + ¥3,000 = ¥8,200)."
+  },
+  {
+   "way": "On weekdays, ride only the pair lift",
+   "detail": "The pair lift is free on weekdays with just a ¥1,000 admission ticket; but quad lifts aren't included, so it suits practising only in the beginner area."
+  }
+ ],
+ "deposit": {
+  "text": "Every ticket carries an extra ¥500 IC card deposit, refunded when you return the card. The asoview! early-bird price already includes this ¥500."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: children (age 4 to elementary school) ¥3,000, junior and senior high school ¥3,800, seniors (60 and over) ¥4,300; junior and senior high school students and seniors must show photo ID, and children may be asked to confirm their age. The official site doesn't give prices for under-4s (the admission ticket says it's charged from age 4). The early-bird online ticket is adults only (SURF&SNOW says junior high school age and up)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. From 2026-27 it has left the Mac Earth shared season pass and joined the TAKASU MOUNTAINS shared season pass."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥3,700 (list price ¥5,200)",
+   "cond": "Sold until Dec 20 while stocks last; junior high school age and up; account required, verified and exchanged at the window, with a separate ¥500 deposit."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,200 (including ¥500 deposit)",
+   "cond": "Sold until Dec 25; valid Dec 23 to Mar 22, 2027; collect the card at the ticket machines with the QR code; no cancellations or refunds."
+  },
+  {
+   "channel": "Official ticket page (asoview! system)",
+   "status": "Not found",
+   "cond": "The ticket page linked from the official site showed 'no tickets currently on sale' on Dec 4."
+  },
+  {
+   "channel": "Gifu Bus (bus + lift ticket package)",
+   "status": "On sale",
+   "price": "Return from Nagoya + 1-day ticket ¥9,200",
+   "cond": "See how to buy above."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only an attraction page was found, no lift ticket plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagoya",
+   "how": "Gifu Bus Nagoya - Gujo - Hirugano line 'Hirugano Kogen Ski Resort direct' ([ja:ひるがの高原スキー場直通便]), from the Meitetsu Bus Terminal straight to the ski area",
+   "time": "About 2 hr 29 min",
+   "price": "¥2,800 one way (children half price)",
+   "reserve": "Reserved seats with booking priority; runs only on set days, see the operating calendar"
+  },
+  {
+   "from": "Nagoya (with shuttle)",
+   "how": "Gifu Bus Shirakawa-go line to [ja:高速ひるがの高原] (bus stop inside the SA), then the free Takasu Snow Shuttle. Official example: Meitetsu Bus Terminal 7:50, arriving 9:32, shuttles leave 9:55 to 10:40; return leaves 16:42, arriving in Nagoya 18:41",
+   "time": "About 1 hr 40 min by highway bus, plus the shuttle",
+   "price": "Highway bus ¥2,800 one way; shuttle free",
+   "reserve": "Highway bus booking required; early and late shuttles in February may be fully booked"
+  },
+  {
+   "from": "Takayama",
+   "how": "Gifu Bus Gifu - Takayama line to [ja:高速ひるがの高原], then the free shuttle. Official example: Takayama Nohi Bus Center 6:50, arriving 7:29; return leaves 16:33, arriving in Takayama 17:20",
+   "time": "About 40 min by highway bus, plus the shuttle",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Osaka",
+   "how": "The official site only gives driving directions: Meishin Expressway towards Nagoya, then the Tokai-Hokuriku Expressway, about 50 min from Mino-Seki JCT to the Hirugano Kogen SA smart interchange (ETC only), then 5 km",
+   "time": "The official site doesn't give the total time",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Kosoku Hirugano Kogen bus stop",
+   "how": "Takasu Snow Shuttle (free), running Dec 19, 2026 to Mar 22, 2027",
+   "time": "Depends on the bus",
+   "price": "Free",
+   "reserve": "The official site says early and late buses in February may be fully booked"
+  }
+ ],
+ "tips": [
+  {
+   "text": "From this season the car park can't be used overnight (6 am to 5:30 pm, from 5 am at weekends, on holidays and over New Year), and you need an IC card even to enter and use the toilets; ticket windows only open at 8:20 on weekdays and 7:40 at weekends, so buy online in advance to enter earlier."
+  },
+  {
+   "text": "Early-bird online tickets are only sold until Dec 20 (SURF&SNOW) and Dec 25 (asoview!); after that you can only buy at the window for ¥5,200."
+  },
+  {
+   "text": "For a same-day return from Nagoya, Gifu Bus's ¥9,200 bus + 1-day ticket package saves ¥1,600 over buying separately and includes a ¥1,000 meal voucher; the direct bus only runs on set days, so check the calendar before booking."
+  },
+  {
+   "text": "Holding a child while riding the quad lifts is not allowed; with small children, the beginner area's pair lift is more convenient."
+  },
+  {
+   "text": "Payment by cash, credit card, PayPay or QUICPay."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say which season it's for; it's judged to be 2026-27 prices from the asoview! product page (normally ¥5,200 for adults, valid Dec 23, 2026 to Mar 22, 2027) and the price page's mention of Dec 29, 2026 to Jan 3, 2027",
+  "The official site doesn't give the closing date",
+  "The official price page doesn't say whether prices include tax",
+  "The Nagoya direct bus timetable PDF is an image and the June version, so winter times and operating days couldn't be read",
+  "The TAKASU MOUNTAINS shared ticket page doesn't state the season (page published Oct 20, 2026)",
+  "The official site doesn't give prices for children under 4",
+  "The NEXCO Central Japan 'Hayatabi' driving package page couldn't be read",
+  "The official site doesn't give public transport from Osaka",
+  "Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥3,700 (early-bird online) / ¥5,200 (window)",
+  "how": "Buy the early-bird on SURF&SNOW before Dec 20 or asoview! before Dec 25",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Hirugano Kogen lift tickets cheapest?",
+   "For 2026-27, early-bird online tickets are cheapest: SURF&SNOW adult 1-day ticket ¥3,700 (sold until Dec 20), asoview! ¥4,200 including a ¥500 deposit (sold until Dec 25), both ¥1,500 less than ¥5,200 at the window."
+  ],
+  [
+   "How do I get from Nagoya to Hirugano Kogen?",
+   "Take the Gifu Bus Nagoya - Gujo - Hirugano line direct bus, about 2 hours 29 minutes from the Meitetsu Bus Terminal, ¥2,800 one way; the return bus + 1-day ticket package is ¥9,200, valid Dec 19, 2026 to Mar 22, 2027."
+  ],
+  [
+   "When does Hirugano Kogen open in 2026?",
+   "The official site says opening Dec 23, 2026 (planned), with an adult 1-day ticket at ¥5,200 at the window and children (age 4 to elementary school) ¥3,000."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-26",
+   "ov": {
+    "price": "¥5,200 (window)",
+    "how": "Buy at the window; from Nagoya, the ¥9,200 Gifu Bus package"
+   },
+   "answer": "The online early-bird closed on Dec 25; now the window 1-day ticket is ¥5,200 (plus a ¥500 IC card deposit), and for a same-day return from Nagoya, Gifu Bus's ¥9,200 return highway bus + 1-day ticket package saves ¥1,600 over buying separately."
+  }
+ ],
+ "_h": "4f9c7e15"
+}

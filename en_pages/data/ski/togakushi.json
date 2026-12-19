@@ -1,0 +1,188 @@
+{
+ "name": "Togakushi Ski Resort",
+ "desc": "Togakushi Ski Resort lift tickets for the 2026-27 season: the online 1-day ticket at ¥6,500 is ¥500 less than the window; ¥3,500 on the Dec 12 opening day and ¥5,000 in service week, Dec 13 to 18; and the return bus + 1-day ticket package from Nagano Station at ¥7,100, each with a link to the official source.",
+ "lede": "Togakushi is in the mountains north of Nagano city, reached directly by local bus from Nagano Station, and from the 1,748 m top you face the Togakushi peaks head on. There's one price all season; the cheap options are opening week, buying online, or the bus package from Nagano Station.",
+ "answer": "From Nagano Station the Alpico bus package is best value: return bus + 1-day ticket for ¥7,100, only ¥100 more than a ¥7,000 window 1-day ticket; getting there yourself, buy online for ¥6,500 (window ¥7,000), and on the Dec 12 opening day it's only ¥3,500.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 31, 2027 (planned); the Chusha area only opens on Saturdays, Sundays and holidays Dec 26 to Mar 7 (closed Feb 11 and Feb 23)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! ticket page says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Opening day (Dec 12, 2026)"
+  },
+  {
+   "period": "Early-season service week (Dec 13 to 18)"
+  },
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "Adults are high school age and up (asoview! says 16 to 59). The online price is available on Webket, asoview! and the official LINE ticket shop, all at the same WEB price. The opening day and service week are window special prices; the official site doesn't say whether they're available online, and they can't be combined with other discounts.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket",
+   "price": "Window ¥13,000; online ¥12,500"
+  },
+  {
+   "name": "3-day ticket",
+   "price": "Window ¥18,000; online ¥17,500"
+  },
+  {
+   "name": "Half-day ticket (morning 8:30 am to 1 pm / afternoon 12 pm to closing)",
+   "price": "¥5,000"
+  },
+  {
+   "name": "Single rides (choose the number)",
+   "price": "¥700 a ride"
+  },
+  {
+   "name": "POW donation 1-day ticket (including donation)",
+   "price": "Window ¥7,300; online ¥6,600"
+  },
+  {
+   "name": "Family sets (1-day tickets + meal vouchers)",
+   "price": "1 adult + 1 child + ¥2,200 of meal vouchers ¥9,400; 2 adults + 2 children + ¥4,400 of meal vouchers ¥18,800"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Alpico bus package (from Nagano Station)",
+   "detail": "Return local bus + 1-day ticket: adults ¥7,100, with ¥1,100 of lunch ¥8,000; high school, vocational and university students and seniors ¥6,700. Buy at the Alpico bus information office in front of Nagano Station (6:20 to 19:00, same-day purchase OK), valid for 7 days; then take the local bus from stop 7, whose terminus is the ski area, with no need to exchange the lift ticket."
+  },
+  {
+   "way": "Buy online (Webket, asoview!, official LINE)",
+   "detail": "1-day ticket ¥6,500, ¥500 less than the window; 2- and 3-day tickets are also ¥500 less each. On your first purchase, exchange the QR code for an IC ticket card at the ticket machine beside the ski area service center; with an existing Togakushi IC ticket card you can top it up and ride the chairlifts with no exchange. asoview! says no cancellations, refunds or date changes for your own reasons."
+  },
+  {
+   "way": "Choose opening week",
+   "detail": "Opening day, Dec 12: 1-day ticket ¥3,500; service week, Dec 13 to 18: ¥5,000 (window prices), not combinable with other discounts or packages."
+  },
+  {
+   "way": "Seniors' days",
+   "detail": "From February, on the first and third Monday of each month, seniors' (60 and over) 1-day tickets are ¥3,800."
+  },
+  {
+   "way": "Season pass",
+   "detail": "Adults regular price ¥85,000; the early-bird closed on Oct 31."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the online ticket page mentions an adult IC ticket card deposit; preschool children are free but pay a ¥200 issuing fee (the event page says it covers IC issuing and insurance)."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: children (junior high school and under) ¥4,500, seniors (60 and over) ¥6,000; online children ¥4,000, seniors ¥5,500. Preschool children free, with only the ¥200 issuing fee. Bus package elementary school ¥4,800, junior high school ¥5,900."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass or Epic Pass. The Kita-Shinshu seven-resort shared season pass 'NAGANO7 Powder Dream Pass' is valid (Shiga Kogen, Nozawa Onsen, Madarao, Ryuoo, Tangram, Togakushi, The Cupid of Romance), regular price from December adults ¥160,000, excluding the IC card deposit."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "1-day ¥6,500 (list price ¥7,000)",
+   "cond": "The officially linked ticket page, the same as the official online price; on first purchase exchange for an IC ticket card at the ski area ticket machines; no cancellations or refunds."
+  },
+  {
+   "channel": "Webket (official online tickets)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official price page gives the online price as ¥6,500; the ticket page requires login, so the cart price wasn't read. Credit cards only."
+  },
+  {
+   "channel": "Official LINE ticket shop",
+   "status": "On sale (price couldn't be read)",
+   "cond": "New for 2026-27, no account registration, and the official site says it's the WEB price; collect at the SKIOSK in the service center. The LINE mini-app page wasn't read."
+  },
+  {
+   "channel": "Alpico bus package",
+   "status": "On sale",
+   "price": "Return bus + 1-day ticket ¥7,100",
+   "cond": "Only sold at the Alpico bus information office in front of Nagano Station."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "There's a product page for an early-bird 1-day ticket at ¥6,000, but its sales period of Oct 1 to 31 has passed, and it posts a physical ticket, not overseas."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Togakushi lift ticket plans found in site search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached, so nothing was found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagano Station",
+   "how": "Alpico route [70] Togakushi line via the loop bridge, from stop 7 in front of Nagano Station to the terminus [ja:戸隠スキー場]",
+   "time": "Winter timetable: leaves 7:00 arrives 8:17, leaves 8:30 arrives 9:47 (about 1 hr 17 min; the ski area's official site says about 60 min)",
+   "price": "The single fare couldn't be read clearly from the official fare table PDF; bus package with return bus + 1-day ticket ¥7,100",
+   "reserve": "No booking (local bus)"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Nagano Station, then the local bus above",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Hotels in Nagano city",
+   "how": "Snow HUB Nagano City chartered taxi transfer (hotels within 2 km of Nagano Station; IC lift tickets can be added and handed over directly)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Booking required, by the day before skiing"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Staying in Nagano city, the ¥7,100 bus package already includes the return bus and a 1-day ticket, only ¥100 more than a window 1-day ticket, much better value than buying bus fares and a lift ticket yourself."
+  },
+  {
+   "text": "The Dec 12 opening day 1-day ticket at ¥3,500 is the cheapest day of the season; but the official site says the runs open on opening day depend on snow."
+  },
+  {
+   "text": "The first time, online tickets must be exchanged for an IC card at a ticket machine on site; after that you can top up the same card online and go straight to the chairlifts."
+  },
+  {
+   "text": "The ski area's rental shop doesn't rent goggles, gloves or hats, so bring your own."
+  },
+  {
+   "text": "The student package (1-day ticket + full rental ¥9,500) is only sold at the information office in front of Nagano Station, with a student card, and the rental excludes small items such as gloves and goggles."
+  }
+ ],
+ "unverified": [
+  "The single bus fare from Nagano Station to Togakushi Ski Resort: the official fare table PDF is laid out as a matrix and couldn't be read clearly",
+  "Bus journey time: the ski area's official site says about 60 minutes, while Alpico's winter timetable shows about 1 hour 17 minutes",
+  "The official price page doesn't say whether prices include tax; asoview! says tax included",
+  "Adult age: the official site says high school age and up, asoview! says 16 to 59",
+  "The official site doesn't say whether adult IC ticket cards have a deposit",
+  "Prices on the Webket and official LINE ticket pages weren't read; the online price is from the official price page and asoview!",
+  "The official site doesn't say whether opening day and service week special prices can be bought online",
+  "The bus package page on Alpico's site is a dead link (404), so the package price is only from the ski area's official site"
+ ],
+ "ov": {
+  "price": "¥6,500 (online) / ¥7,000 (window)",
+  "how": "Buy the bus package at Nagano Station; getting there yourself, buy online",
+  "plat": "No lift tickets found (charter transfers available)"
+ },
+ "faq": [
+  [
+   "Where are Togakushi lift tickets cheapest?",
+   "For 2026-27 the online 1-day ticket is ¥6,500 (asoview!, Webket, official LINE), ¥500 less than ¥7,000 at the window. On the Dec 12 opening day the window price is only ¥3,500, and in service week, Dec 13 to 18, ¥5,000."
+  ],
+  [
+   "How do I get from Nagano Station to Togakushi?",
+   "Take Alpico route 70, the Togakushi line, from stop 7 in front of Nagano Station to the terminus, about 1 hour 17 minutes in the winter timetable, no booking. Buy the bus package at the Alpico information office in front of Nagano Station: return bus plus 1-day ticket ¥7,100, available on the day too."
+  ],
+  [
+   "When is Togakushi open in 2026-27?",
+   "The official site plans opening on Dec 12, 2026 and running until Mar 31, 2027; the Chusha area only opens on Saturdays, Sundays and holidays from Dec 26 to Mar 7."
+  ]
+ ],
+ "_h": "ac56ea31"
+}

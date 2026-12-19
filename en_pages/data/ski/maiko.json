@@ -1,0 +1,198 @@
+{
+ "name": "Maiko Snow Resort",
+ "desc": "Maiko lift tickets for the 2026-27 season: ¥7,300 for a window 1-day ticket, only ¥4,600 for the official early-bird before Dec 18; after that, WAmazing, the officially linked seller, has weekday tickets at about ¥6,500 and weekend tickets at about ¥6,800, each with a link to the official site and ticket pages.",
+ "lede": "Maiko is 1 minute from Shiozawa-Ishiuchi IC on the Kan-etsu Expressway, with a free shuttle bus from Echigo-Yuzawa Station too; its 26 runs are split into three areas, the longest about 6 km, with something for everyone from families to advanced skiers. There's one price all season, and the biggest difference is whether you buy the early-bird before Dec 18.",
+ "answer": "Before Dec 18, buy the official early-bird 1-day ticket for ¥4,600, ¥2,700 less than ¥7,300 at the window; if you miss it, WAmazing, linked from the official site's foreign-language ticket page, has weekday tickets at about ¥6,500 and weekend tickets at about ¥6,800 (priced in local currency).",
+ "season": {
+  "text": "The official site says opening Dec 19, 2026 (planned); the official ticket page says open until Mar 28, 2027. Night skiing only Dec 29 to Jan 1 and on Saturdays and Sundays from Jan 2 to Mar 13"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the asoview! and SURF&SNOW product pages say tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "The 1-day ticket covers chairlifts and the gondola. The ¥4,600 online price is the early-bird, only sold until Dec 18, 2026 and valid on any day of the season; from Dec 19 the official Japanese ticket site, Smile Ticket, has no regular online 1-day ticket.",
+ "other_tickets": [
+  {
+   "name": "2-day / 3-day ticket",
+   "price": "¥13,300 / ¥19,100"
+  },
+  {
+   "name": "4-day / 5-day ticket",
+   "price": "¥24,700 / ¥30,100"
+  },
+  {
+   "name": "5-hour ticket",
+   "price": "¥6,800"
+  },
+  {
+   "name": "Night ticket (from 3:30 pm)",
+   "price": "¥2,300"
+  },
+  {
+   "name": "Point tickets",
+   "price": "3 points ¥2,100, 6 points ¥4,200 (chairlift 1 point, gondola 3 points, gondola down free)"
+  },
+  {
+   "name": "Gondola priority boarding (with a lift ticket)",
+   "price": "¥2,500 per person per day, only sold at the ticket office on the 1st floor of the day-visitor ski center"
+  },
+  {
+   "name": "Smile Resort shared 10-day ticket (Maiko, Yuzawa Nakazato, Muika, 10 consecutive days)",
+   "price": "Adults ¥45,000, elementary school ¥25,000"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥53,000; 60 and over, junior and senior high school ¥48,000; elementary school ¥20,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird 1-day ticket before Dec 18",
+   "detail": "Adults ¥4,600 (window ¥7,300), elementary school ¥2,800 (window ¥3,600), valid on any day of the 2026-27 season, night skiing included. The same price on the official Smile Ticket, asoview! and SURF&SNOW; no cancellations, refunds or date changes."
+  },
+  {
+   "way": "WAmazing weekday and weekend 1-day tickets (the official site's foreign-language ticket entry)",
+   "detail": "The official site's foreign-language ticket page links to WAmazing. On the Traditional Chinese page on Dec 4, weekday tickets were NT$1,333 and weekend and holiday tickets NT$1,395, about ¥6,500 and ¥6,800 at the page's rate, saving ¥800 and ¥500 against the window. Weekday tickets exclude Dec 29 to Jan 3 and are for a set date, with free cancellation until the day of use (not once you've got the QR code); exchange the QR code at a ticket machine on site."
+  },
+  {
+   "way": "JR East Shinkansen day-trip package",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + 1-day ticket: ¥14,700 departing Dec 23; early-booking plan 25 days ahead ¥16,600 departing Jan 5 (both variable prices as of Dec 3)."
+  },
+  {
+   "way": "Visiting several ski areas: Smile Resort five-resort shared early-bird",
+   "detail": "SURF&SNOW's phone e-ticket ([ja:スマリフ]) ¥4,700, valid for one day at any one of Maiko, Yuzawa Nakazato, Muika, Ninox and Cupid Valley, on sale until Dec 18; SURF&SNOW account required, verified and exchanged at the window."
+  },
+  {
+   "way": "With young children",
+   "detail": "Each adult can bring 2 preschool children free (pick up tickets at the ticket office)."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: junior and senior high school ¥6,300, elementary school ¥3,600; each adult can bring 2 preschool children free. There's no senior 1-day ticket on the official site (only a season pass for 60 and over). WAmazing's weekday and weekend tickets also have junior and senior high school (about ¥5,500 / ¥5,800) and child (about ¥3,000 / ¥3,200) prices."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor the winter home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Smile Ticket (official ticket site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600, shared 10-day ticket ¥45,000",
+   "cond": "Japanese site, only name and email needed to buy; early-bird on sale until Dec 18, non-refundable. Sales resumed after stopping on Dec 1 when the server was attacked."
+  },
+  {
+   "channel": "WAmazing (official foreign-language ticket entry)",
+   "status": "On sale",
+   "price": "Early-bird NT$944, weekdays NT$1,333, weekends NT$1,395 (Traditional Chinese page)",
+   "cond": "Priced in local currency; the early-bird can't be cancelled, while weekday and weekend tickets can be cancelled free until the day of use."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600",
+   "cond": "Same price as official, on sale until 11:59 pm on Dec 18, tax included, no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600 (phone e-ticket)",
+   "cond": "Same price as official; paper tickets only posted within Japan. Account required, verified and exchanged at the window."
+  },
+  {
+   "channel": "JR East (JR SKISKI day trips)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥14,700",
+   "cond": "Variable pricing; see the ways to buy above."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Maiko lift tickets for the keyword [ja:舞子スノーリゾート]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached and no products were found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then the free shuttle bus from the regional tourist car park about 80 m to the right of the east exit",
+   "time": "About 70 min by Shinkansen; shuttle about 30 min to the day-visitor ski center, about 20 min to Maiko Kogen Hotel",
+   "price": "Shuttle bus free; Shinkansen fare not on the official site",
+   "reserve": "No booking for the shuttle (the official site doesn't say one is needed)"
+  },
+  {
+   "from": "Echigo-Yuzawa Station (timetable)",
+   "how": "Shuttle bus route B to the day-visitor ski center (where the gondola is)",
+   "time": "Dec 25 to Mar 22, from 8:10 on weekdays and 7:50 on holidays, every 20 minutes in the morning and about hourly around midday",
+   "price": "Free",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Tokyo (driving)",
+   "how": "Kan-etsu Expressway from Nerima IC to Shiozawa-Ishiuchi IC",
+   "time": "About 2 hours, then 1 minute from the exit to the ski area",
+   "price": "Parking free on weekdays and Sundays; ¥1,000 a car on Saturdays, Dec 29 to Jan 3, Jan 10 and Mar 21",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "If your date is definitely between Dec 19 and Mar 28, buy the ¥4,600 early-bird before Dec 18 and save ¥2,700 on the window; but it's non-refundable, even in poor snow."
+  },
+  {
+   "text": "Night skiing is only on Saturdays, Sundays and over New Year, not on weekdays or holidays; until 8 pm on Saturdays and 7 pm on Sundays."
+  },
+  {
+   "text": "WAmazing weekday tickets are for a set date and can only be exchanged that day; if you don't get the QR code before the day of use they expire, and weekday tickets don't cover Dec 29 to Jan 3."
+  },
+  {
+   "text": "From Echigo-Yuzawa Station, the shuttle to the ski center (route B) and to the hotel (route A) are different routes; day visitors take route B."
+  }
+ ],
+ "unverified": [
+  "The official site only says opening Dec 19, without an end date; Mar 28 is taken from the asoview! product page and WAmazing's validity period",
+  "The official price page doesn't say whether prices include tax",
+  "WAmazing only shows local-currency prices; yen amounts are converted at the page's rate (JPY100 = TWD20.51) and may be off by a few yen",
+  "WAmazing's product notes mention 'enter your address and register a photo' and 'IC card top-up only', which conflicts with the product description's QR code exchange, possibly a shared template",
+  "Whether the official Smile Ticket will list Japanese weekday and weekend online tickets after Dec 19 is unknown; none at the moment",
+  "The official site doesn't mention an IC ticket card deposit"
+ ],
+ "ov": {
+  "price": "¥4,600 (early-bird, until Dec 18) / ¥7,300 (window)",
+  "how": "Buy the early-bird before Dec 18; after that, WAmazing weekday tickets",
+  "plat": "KKday and Klook both have lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Maiko lift tickets cheapest?",
+   "Before Dec 18, 2026, the early-bird 1-day ticket at ¥4,600 (window ¥7,300), the same price on the official Smile Ticket, asoview! and SURF&SNOW. After that, WAmazing, linked from the official site's foreign-language ticket page, has weekday tickets at about ¥6,500 and weekend tickets at about ¥6,800."
+  ],
+  [
+   "How do I get from Tokyo to Maiko?",
+   "Take the Joetsu Shinkansen to Echigo-Yuzawa Station, about 70 minutes; a free shuttle bus from the east exit takes about 30 minutes to the day-visitor ski center. JR East also has a day-trip package with a return Shinkansen and a 1-day ticket, from ¥14,700 as of Dec 3."
+  ],
+  [
+   "Is there night skiing at Maiko?",
+   "Yes, but only Dec 29, 2026 to Jan 1, 2027 and on Saturdays and Sundays from Jan 2 to Mar 13: 3:30 pm to 8 pm on Saturdays and 3:30 pm to 7 pm on Sundays, with an adult night ticket at ¥2,300."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "About ¥6,500 (WAmazing weekdays) / ¥7,300 (window)",
+    "how": "WAmazing weekday tickets, linked from the official foreign-language ticket page"
+   },
+   "answer": "The early-bird closed on Dec 18; WAmazing, linked from the official site's foreign-language ticket page, has weekday tickets at about ¥6,500 and weekend tickets at about ¥6,800 (priced in local currency), cheaper than ¥7,300 at the window."
+  }
+ ],
+ "_h": "603314b5"
+}

@@ -1,0 +1,223 @@
+{
+ "name": "Sahoro Resort",
+ "desc": "Sahoro lift tickets for the 2026-27 season: ¥9,300 for a 1-day ticket at the window in the regular period, but only ¥4,700 for the opening and closing tickets at the start and end of the season, and ¥200 less in the official online shop; the direct bus from New Chitose is for hotel guests only. Each item with a link to the official source.",
+ "lede": "Sahoro is in Shintoku in the Tokachi region, right in the middle of Hokkaido: about 1 hr 50 min by car from New Chitose Airport and 2 hr 40 min from Sapporo. It's further than the resorts around Sapporo, and most people go to stay at the base hotel and ski several days. Prices come in five periods: a 1-day ticket is ¥9,300 in the regular period (Dec 14 to Mar 22), while the opening and closing tickets at the start and end of the season are about half that. There's also a 25-hour ticket you can spread over several days, which suits families skiing only two or three hours a day.",
+ "answer": "In the regular period (Dec 14 to Mar 22) there's only the ¥9,300 window price for a 1-day ticket. To save, go at the start or end of the season: the opening 1-day ticket is ¥4,500 in the official online shop until Dec 6 (¥4,700 at the window), and the closing 1-day ticket, Mar 29 to Apr 4, is ¥4,700 at the window.",
+ "season": {
+  "text": "The official site says Dec 1, 2026 to Apr 4, 2027; 9 am to 4 pm, extended to 6 pm on weekends and public holidays from Dec 19 to Mar 22"
+ },
+ "tax": "The lift ticket price page doesn't say whether prices include tax; the rental page on the same official site says 'all prices include tax'. The official online shop's prices don't say either.",
+ "day_adult": [
+  {
+   "period": "Opening (Dec 1 to 6, 2026)"
+  },
+  {
+   "period": "Early season (Dec 7 to 13)"
+  },
+  {
+   "period": "Regular (Dec 14 to Mar 22, 2027)"
+  },
+  {
+   "period": "Spring (Mar 23 to 28)"
+  },
+  {
+   "period": "Closing (Mar 29 to Apr 4)"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up (child tickets only go up to elementary school). Regular-period prices come from the official 2026-27 price table; opening, early season, spring and closing are limited-period prices from the official 'discount lift tickets' section, split by the dates the official site gives. The official site says the online shop sells 1-day, 4-hour and points tickets, but on Dec 4 it only listed the opening 1-day ticket, the afternoon ticket and the 30-hour ticket, so the online price for a regular-period 1-day ticket couldn't be found.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Adults ¥7,400; children and seniors ¥5,900"
+  },
+  {
+   "name": "Afternoon ticket (from 1 pm)",
+   "price": "Window: adults ¥5,300, children ¥4,200; official online shop only: adults ¥5,100, children ¥4,000"
+  },
+  {
+   "name": "25-hour ticket (can be spread over days in the same season, deducted by the hour)",
+   "price": "Adults ¥33,000; children ¥17,600; seniors ¥26,400"
+  },
+  {
+   "name": "4-hour top-up (25-hour ticket buyers only)",
+   "price": "Adults ¥5,000; children ¥2,800; seniors ¥4,000"
+  },
+  {
+   "name": "10-point ticket (gondola 3 points, Sahoro Express chair 2 points, other chairs 1 point)",
+   "price": "Adults ¥6,000; children ¥4,800"
+  },
+  {
+   "name": "Gondola one way / return (non-skiers can ride too)",
+   "price": "Adults ¥2,250 one way, ¥3,750 return"
+  },
+  {
+   "name": "Limited chairlift 4-hour ticket (only the 1st and 2nd high-speed chairs and the 6th, 6th pair and 7th chairs)",
+   "price": "Adults ¥4,600; children and seniors ¥3,600"
+  },
+  {
+   "name": "Beginner park magic carpet 1-day ticket",
+   "price": "Adults ¥3,000; children ¥2,000 (adults accompanying children ¥1,000)"
+  },
+  {
+   "name": "Empty-handed set (1-day ticket + full rental)",
+   "price": "Adults ¥12,600; children and seniors ¥10,080"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "Opening (Dec 1 to 6) and closing (Mar 29 to Apr 4) 1-day tickets are ¥4,700 at the window, early season (Dec 7 to 13) and spring (Mar 23 to 28) ¥7,000, and the regular period ¥9,300. The opening ticket is ¥4,500 in the official online shop. The price page doesn't say how much of the mountain is open at the start and end of the season."
+  },
+  {
+   "way": "Official online shop",
+   "detail": "The three products listed on Dec 4 are all cheaper than the window: opening 1-day ticket ¥4,500 (window ¥4,700), afternoon ticket ¥5,100 (window ¥5,300) and 30-hour ticket ¥33,000 (the same price as the window 25-hour ticket, with 5 more hours). You get a voucher to exchange at the window, or you can load it onto a used IC ticket card. The online shop has a Traditional Chinese interface."
+  },
+  {
+   "way": "Skiing only a few hours a day? Buy a 25-hour ticket",
+   "detail": "¥33,000 for 25 hours, usable over several days in the same season; an hour is deducted each time you go through the gate, about ¥1,320 an hour, against ¥1,850 an hour for a ¥7,400 4-hour ticket. The official site says buying on asoview! or 7-Eleven ticketing before Dec 21 gets an early-bird '25 hours + 5' bonus."
+  },
+  {
+   "way": "Gondola closure compensation",
+   "detail": "If the gondola stops for 3 hours or more because of weather or similar, bring that day's 1-day or 4-hour ticket next time and get the same ticket at half price. Limited-period price tickets such as opening and spring tickets don't qualify."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit; it only says online vouchers are exchanged at the window and used IC ticket cards can be reloaded."
+ },
+ "kids_senior": {
+  "text": "Children are 4 to elementary school age: regular-period 1-day ¥7,400. Seniors 60 and over: 1-day also ¥7,400, ID needed. Free for 3 and under with a parent. Junior high school students pay adult prices. For ticket types with no senior price, seniors pay the adult price."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. Kamori Kanko's shared season pass, the K-Winter Pass, covers Sahoro, Rusutsu, Teine and Nakayama Pass."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online shop",
+   "status": "On sale",
+   "price": "Opening 1-day ¥4,500; afternoon ticket ¥5,100; 30-hour ticket ¥33,000",
+   "cond": "On Dec 4 only these three were listed; the regular-period 1-day ticket wasn't. Exchanged at the window."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The official site says asoview! sells the 25-hour ticket and the empty-handed set, but on Dec 4 the ticket page the official site links to said nothing was on sale."
+  },
+  {
+   "channel": "7-Eleven ticketing",
+   "status": "Not found",
+   "cond": "The official site says it sells the 25-hour ticket and the empty-handed set, payable at 7-Eleven stores; the ticketing site couldn't be opened from where this was checked."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for the resort name."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket plans found searching for the resort name."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The Lawson Ticket site couldn't be opened from where this was checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Sahoro Express direct bus (run by Club Med), from the domestic terminal at 12:00 and 16:00 and the international terminal at 12:15 and 16:15, to Sahoro Resort Hotel at the base",
+   "time": "About 2 hr 55 min there, about 2 hr 40 min back",
+   "price": "Adults ¥11,300 one way, 11 and under ¥9,100 (one seat per person)",
+   "reserve": "Sahoro Resort Hotel guests only; book by phone with the hotel 10 days ahead; cancellation fees from the day before; outbound runs Dec 5 to Mar 30"
+  },
+  {
+   "from": "Obihiro Airport",
+   "how": "Sahoro Express direct bus, departing about 11:00 to meet JAL flight JAL573",
+   "time": "Travel time not listed on the official site",
+   "price": "Adults ¥8,600 one way, 11 and under ¥7,000",
+   "reserve": "Guests only; book by phone 10 days ahead"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR limited express Ozora or Tokachi to Shintoku Station (all stop there), then a taxi or the free shuttle bus for hotel guests",
+   "time": "JR time not listed on the official site; about 15 min from Shintoku Station to the hotel",
+   "price": "Taxi about ¥4,800 in winter; the free shuttle is for guests only",
+   "reserve": "Book the free shuttle by phone by 5 pm the day before"
+  },
+  {
+   "from": "Driving",
+   "how": "166 km from Sapporo, 154 km from New Chitose Airport, 54 km from Obihiro",
+   "time": "About 2 hr 40 min from Sapporo, 1 hr 50 min from New Chitose Airport, 60 min from Obihiro",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The direct airport bus and the free shuttle from Shintoku Station are only for Sahoro Resort Hotel guests. If you aren't staying, drive, or take JR to Shintoku Station and a taxi (about ¥4,800 in winter)."
+  },
+  {
+   "text": "Book the New Chitose direct bus by phone 10 days before you ride; the official site says bookings via social media messages aren't accepted."
+  },
+  {
+   "text": "The start and end of the season make a big difference: opening and closing 1-day tickets are ¥4,700, against ¥9,300 in the regular period, half the price."
+  },
+  {
+   "text": "If the gondola stops for 3 hours or more because of weather, keep that day's 1-day or 4-hour ticket: next time the same ticket is half price."
+  },
+  {
+   "text": "The official online shop has a Traditional Chinese interface, and the online afternoon ticket at ¥5,100 is ¥200 less than the window."
+  }
+ ],
+ "unverified": [
+  "On Dec 4 the official online shop hadn't listed the regular-period 1-day ticket, so its online price couldn't be found",
+  "The resort home page says weekend extended hours run Dec 19 to Mar 22, while the price page gives ticket window hours for Dec 12 to Mar 22; the two pages differ",
+  "The 25-hour ticket explanation page still says ¥27,500 and ¥6,600 for the 4-hour ticket (old prices), while the price table on the same page and the price page say ¥33,000",
+  "The official site says asoview! and 7-Eleven ticketing sell the 25-hour ticket, but on Dec 4 the asoview! ticket page showed nothing on sale, and the 7-Eleven ticketing site couldn't be reached",
+  "The online shop's 30-hour ticket product page doesn't say whether it's the early-bird '25 hours + 5' the official site mentions, or give a deadline",
+  "Hotel guest discounted 1-day, 2-day and afternoon ticket prices aren't on the official site",
+  "The season pass table header only has senior and child columns (¥77,000 and ¥44,000); the adult price column is missing",
+  "The lift ticket price page doesn't say whether tax is included or mention an IC ticket card deposit",
+  "JR times and fares from Sapporo to Shintoku Station weren't checked on JR Hokkaido's site",
+  "The Obihiro Airport direct bus's travel time isn't on the official site",
+  "The price page doesn't say which runs and lifts are open at the start and end of the season"
+ ],
+ "ov": {
+  "price": "¥4,500 (online opening ticket until Dec 6) / ¥9,300 (regular-period window)",
+  "how": "Go at the start or end of the season; buy the opening ticket in the official online shop",
+  "plat": "Klook has Club Med all-inclusive packages"
+ },
+ "faq": [
+  [
+   "How much are Sahoro lift tickets, and where are they cheapest?",
+   "For 2026-27, a regular-period (Dec 14 to Mar 22) 1-day ticket is ¥9,300 at the window. The cheapest times are the start and end of the season: the opening 1-day ticket, Dec 1 to 6, is ¥4,700 at the window and ¥4,500 in the official online shop, and the closing 1-day ticket, Mar 29 to Apr 4, is ¥4,700."
+  ],
+  [
+   "How do I get from New Chitose Airport to Sahoro?",
+   "If you're staying at Sahoro Resort Hotel, take the direct bus from the New Chitose domestic terminal at 12:00 or 16:00, about 2 hr 55 min, adults ¥11,300 one way, booked by phone 10 days ahead. If you aren't staying there, drive (about 1 hr 50 min) or take JR to Shintoku Station and a taxi."
+  ],
+  [
+   "When is Sahoro open in 2026-27?",
+   "The official site says Dec 1, 2026 to Apr 4, 2027, 9 am to 4 pm, extended to 6 pm on weekends and public holidays from Dec 19 to Mar 22."
+  ]
+ ],
+ "after": [
+  {
+   "ov": {
+    "price": "¥7,000 (early season Dec 7 to 13) / ¥9,300 (window from Dec 14); closing ticket ¥4,700",
+    "how": "Go at the start or end of the season; the closing 1-day ticket, Mar 29 to Apr 4, is cheapest"
+   },
+   "answer": "The opening ticket ended on Dec 6. A 1-day ticket is ¥7,000 in the early season (Dec 7 to 13), only ¥9,300 at the window in the regular period (Dec 14 to Mar 22), ¥7,000 in spring (Mar 23 to 28), and ¥4,700 for the closing ticket (Mar 29 to Apr 4), the cheapest."
+  },
+  {
+   "ov": {
+    "price": "¥9,300 (window); spring ¥7,000, closing ticket ¥4,700",
+    "how": "Window price only in the regular period; to save, wait for the spring and closing tickets after Mar 23"
+   },
+   "answer": "In the regular period (Dec 14 to Mar 22) a 1-day ticket is only sold at the window for ¥9,300. To save, go at the end of the season: the spring 1-day ticket (Mar 23 to 28) is ¥7,000 and the closing 1-day ticket (Mar 29 to Apr 4) is ¥4,700.",
+   "desc": "Sahoro lift tickets for the 2026-27 season: ¥9,300 for a 1-day ticket at the window in the regular period, ¥7,000 in spring from late March and ¥4,700 for the closing 1-day ticket; the direct bus from New Chitose is for hotel guests only. Each item with a link to the official source."
+  }
+ ],
+ "_h": "e0638460"
+}

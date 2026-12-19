@@ -3332,6 +3332,83 @@ for _f in sorted(glob.glob('en_pages/*.py')):
         _eu, _lab, _grp = [x.strip() for x in _h.split('|')]
         EN_HUB.append((_grp, _eu, _lab))
 
+# 雪場纜車票英文版（en_pages/japan-ski.py）：一場一個翻譯檔 en_pages/data/ski/<slug>.json，只放文字欄位，
+# 結構（清單長度、順序）和中文那一場一樣，數字、出處網址建置時從中文那一場拿（_ski_en_merge）。
+# 檔內 _h 是翻譯當時中文那一場（不含 ads）的雜湊；對得上、合併後也沒有漏掉的中文，才算有英文版，
+# 中文頁才補 hreflang 與切換鈕。英文裡要留的日文漢字寫成 [ja:国内]，頁面上變成 lang="ja" 的 span。
+def _ski_zh_h(R):
+    return hashlib.sha1(json.dumps({k: v for k, v in R.items() if k != 'ads'}, ensure_ascii=False,
+                                   sort_keys=True).encode('utf-8')).hexdigest()[:8]
+
+_SKI_KEEP = {'jp', 'zh', 'region', 'slug', 'official_url', 'ticket_url', 'src', 'url', 'trip_lm', 'ads', 'checked', 'from_date', '_h'}
+
+_SKI_BAD = '（清單長度和中文不同）'
+
+def _ski_en_merge(zh, en):
+    """中文結構＋英文文字。清單逐筆疊，英文沒給的欄位留中文（之後 _ski_en_left 會抓出來）。"""
+    if isinstance(zh, dict) and isinstance(en, dict):
+        out = dict(zh)
+        for k, v in en.items():
+            if k.startswith('_'):
+                continue
+            out[k] = _ski_en_merge(zh.get(k), v) if k in zh else v
+        return out
+    if isinstance(zh, list) and isinstance(en, list):
+        if len(zh) != len(en):
+            return _SKI_BAD
+        return [_ski_en_merge(a, b) for a, b in zip(zh, en)]
+    return en
+
+def _ski_en_left(x, path=''):
+    """合併後還留著的中文（[ja:…] 裡的不算），回傳第一個位置；沒有就回傳空字串。"""
+    if x is None:
+        return ''
+    if x == _SKI_BAD:
+        return (path or '') + _SKI_BAD
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k in _SKI_KEEP or (k == 'from' and isinstance(v, str) and re.fullmatch(r'\d{4}-\d\d-\d\d', v)):
+                continue
+            r = _ski_en_left(v, f'{path}.{k}')
+            if r:
+                return r
+        return ''
+    if isinstance(x, list):
+        for i, v in enumerate(x):
+            r = _ski_en_left(v, f'{path}[{i}]')
+            if r:
+                return r
+        return ''
+    if isinstance(x, str) and re.search(r'[\u4e00-\u9fff\u3000-\u303f\uff01-\uff5e]', re.sub(r'\[ja:[^\]]*\]', '', x)):
+        return path
+    return ''
+
+_SKI_EN = {}       # slug → 合併好的英文那一場
+_SKI_EN_TODO = []  # 有翻譯檔但不能用的（建置時印出來）
+if os.path.exists('ski-resorts.json') and os.path.isdir('en_pages/data/ski'):
+    _skr_raw = json.load(open('ski-resorts.json', encoding='utf-8'))
+    for _s in _skr_raw['order']:
+        _f = f'en_pages/data/ski/{_s}.json'
+        if not os.path.exists(_f):
+            continue
+        _e = json.load(open(_f, encoding='utf-8'))
+        _zr = _skr_raw['resorts'][_s]
+        if _e.get('_h') != _ski_zh_h(_zr):
+            _SKI_EN_TODO.append(f'雪場英文版 {_s}：中文改過（新雜湊 {_ski_zh_h(_zr)}），英文頁先不放')
+            continue
+        _m = _ski_en_merge(_zr, _e)
+        _left = _ski_en_left(_m)
+        if _left:
+            _SKI_EN_TODO.append(f'雪場英文版 {_s}：{_left} 還是中文，英文頁先不放')
+            continue
+        _SKI_EN[_s] = _m
+        EN_PAGES[f'/japan-ski/{_s}/'] = f'/en/japan-ski/{_s}/'
+    del _skr_raw
+# 一場都還沒有英文版的話，總覽也不算有英文版（en_pages/japan-ski.py 檔頭登錄的）
+if not _SKI_EN or not os.path.exists('en_pages/data/ski/_top.json'):
+    EN_PAGES.pop('/japan-ski/', None)
+    EN_HUB[:] = [h for h in EN_HUB if h[1] != '/en/japan-ski/']
+
 def en_alt(zh_url):
     """中英兩版互加的 hreflang；x-default 指中文版"""
     en_url = EN_PAGES.get(zh_url)

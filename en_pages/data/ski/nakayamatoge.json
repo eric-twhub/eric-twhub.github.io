@@ -1,0 +1,141 @@
+{
+ "name": "Nakayama Pass (Nakayamatoge)",
+ "desc": "Nakayamatoge Ski Area is open for spring skiing only in 2026-27 (Apr 1 to May 9, 2027): adult 1-day ticket ¥5,200, 4-hour ticket ¥4,400, with no online price on the official site; the Donan Bus from Sapporo doesn't stop at Nakayama Pass from Dec 1 to Mar 31. Each item with a link to the official source.",
+ "lede": "Nakayamatoge Ski Area is beside Route 230 between Sapporo and Lake Toya, on a mountain pass at 830 m; the official site says it's about 60 minutes by car from Sapporo. For 2026-27 it isn't open in winter, only for spring skiing from early April to early May 2027, with one pair chairlift and two runs. It suits people visiting Hokkaido in April who still want to ski. Prices are window-only, with no online or early-bird discounts on the official site.",
+ "answer": "The official site only has window prices: ¥5,200 for a 1-day ticket; for half a day, a ¥4,400 4-hour ticket; for 10 or more, a ¥4,600 group 1-day ticket.",
+ "season": {
+  "text": "Spring skiing only: Thursday Apr 1 to Sunday May 9, 2027, 9 am to 4 pm; snow play area Apr 3 to May 9, 10 am to 3:30 pm. Closed in winter (December to March)."
+ },
+ "tax": "The lift ticket price page doesn't say whether prices include tax; the rental page says tax included.",
+ "day_adult": [
+  {
+   "period": "Spring (Apr 1 to May 9, 2027)"
+  }
+ ],
+ "day_note": "The official price page has only one 1-day ticket, the same on weekdays and holidays; there's no online sales on the official site.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "¥4,400"
+  },
+  {
+   "name": "11-ride ticket",
+   "price": "¥4,900"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥600"
+  },
+  {
+   "name": "Group 1-day ticket (10 or more)",
+   "price": "¥4,600"
+  },
+  {
+   "name": "Spring season pass (valid during spring skiing only, all ages)",
+   "price": "¥28,000 (download and fill in the application form and bring 2 photos to apply on site)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Half a day: buy a 4-hour ticket",
+   "detail": "A 4-hour ticket is ¥4,400, ¥800 less than a 1-day ticket."
+  },
+  {
+   "way": "Group price for 10 or more",
+   "detail": "¥4,600 per person for a 1-day ticket, ¥600 less than the regular price; ¥4,100 for children and seniors in a group."
+  },
+  {
+   "way": "Spring season pass",
+   "detail": "¥28,000; against a ¥5,200 1-day ticket it only pays off from the 6th day, so it suits people living in Sapporo who go often through April."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention a ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Children and seniors 60 and over: 1-day ¥4,600, 4-hour ¥3,900; preschool children are free. Seniors and people with disabilities need proof; the disability 1-day ticket is ¥3,400. The official site doesn't give the age range for 'children'."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official site only lists window prices, with no link to buy online."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Nakayamatoge isn't in SURF&SNOW's list of Hokkaido resorts."
+  },
+  {
+   "channel": "asoview!, jalan activities and Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo",
+   "how": "Drive on Route 230; the resort is right beside the road",
+   "time": "About 60 min (about 1 hr 15 min from Otaru, about 1 hr 30 min from New Chitose Airport, about 30 min from Rusutsu)",
+   "reserve": "Free car park, 250 spaces"
+  },
+  {
+   "from": "In front of Sapporo Station",
+   "how": "Donan Bus Sapporo to Lake Toya line (via Nakayama Pass), getting off at Nakayama Pass and walking about 15 min. Times until Nov 30: from Sapporo Station at 7:40, 11:30, 14:10 and 16:10; returning from Nakayama Pass at 8:25, 11:14, 14:14 and 18:34",
+   "time": "About 1 hr 23 min",
+   "price": "¥1,700",
+   "reserve": "Booking required, until 2 hours before the first stop's departure on the day; the Nakayama Pass stop is suspended Dec 1, 2026 to Mar 31, 2027, and times from April aren't on the official site yet"
+  },
+  {
+   "from": "Jozankei",
+   "how": "The same Donan Bus, boarding at Jozankei. Times until Nov 30: from Jozankei at 8:30, 12:20, 15:00 and 17:10; returning from Nakayama Pass at 8:25, 11:14, 14:14 and 18:34",
+   "time": "About 33 min (about 18 to 28 min on the return)",
+   "price": "¥810",
+   "reserve": "Booking required; the Nakayama Pass stop is suspended Dec 1 to Mar 31"
+  }
+ ],
+ "tips": [
+  {
+   "text": "For 2026-27 the resort only opens for spring skiing, Apr 1 to May 9, 2027; if you're in Hokkaido from December to March, plan on another resort."
+  },
+  {
+   "text": "The Donan Bus's Nakayama Pass stop is suspended Dec 1, 2026 to Mar 31, 2027; for buses after the resort opens in April, check Donan Bus's notices before you go."
+  },
+  {
+   "text": "The Donan Bus is reservation-only: by phone 9 am to 5 pm, or online 24 hours. After getting off, it's still about a 15-minute walk to the resort."
+  },
+  {
+   "text": "Rentals must be booked the day before: a 1-day 3-piece ski set is ¥6,000 and a full set (including gloves, hat and goggles) ¥14,000, rental hours 9:30 am to 3:30 pm."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't explain that it's closed in winter; it only gives spring skiing as the 2026-27 operating period",
+  "Donan Bus departures and times at Nakayama Pass from April 2027 haven't been announced; the times above are the version valid until Nov 30",
+  "The Donan Bus fare table PDF was uploaded in February 2025 (the fare page says 'as of Oct 1, 2026'); ¥1,700 and ¥810 were read from that table",
+  "The lift ticket price page doesn't say whether tax is included, mention a ticket card deposit or give the age range for 'children'",
+  "asoview!, jalan activities and Lawson Ticket weren't checked"
+ ],
+ "ov": {
+  "price": "¥5,200 (window, spring only)",
+  "how": "Window price only; for half a day, a ¥4,400 4-hour ticket",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Is Nakayamatoge Ski Area open in winter?",
+   "Not in the 2026-27 season. The official site only announces spring skiing: Apr 1 to May 9, 2027, 9 am to 4 pm."
+  ],
+  [
+   "How much are Nakayamatoge lift tickets?",
+   "Adult 1-day ticket ¥5,200, 4-hour ticket ¥4,400; children and 60 and over ¥4,600 for a 1-day ticket, preschool children free. Group 1-day tickets for 10 or more are ¥4,600. There's no online sales on the official site."
+  ],
+  [
+   "How do I get to Nakayamatoge from Sapporo or Jozankei?",
+   "By car on Route 230, about 60 minutes from Sapporo. By public transport, take the Donan Bus Sapporo to Lake Toya line to Nakayama Pass and walk about 15 minutes: about 1 hr 23 min and ¥1,700 from Sapporo Station, or ¥810 from Jozankei, booking required. But the Nakayama Pass stop is suspended Dec 1, 2026 to Mar 31, 2027, so check Donan Bus's notices for April buses."
+  ]
+ ],
+ "_h": "9617e4e6"
+}

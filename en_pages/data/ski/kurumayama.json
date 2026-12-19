@@ -1,0 +1,212 @@
+{
+ "name": "Kurumayama Kogen SKYPARK Ski Resort",
+ "desc": "Kurumayama Kogen SKYPARK lift tickets for the 2026-27 season: the official CLOUD PASS and Rakuten early-bird 1-day ticket at ¥4,600 is ¥900 less than ¥5,500 at the window, with the Rakuten early-bird sold until Dec 31; plus how to take the direct bus from Ueno and the route bus from Chino Station, each with a link to the official source.",
+ "lede": "Mount Kurumayama's summit is 1,925 m, the official site says 80% of days are clear, and on fine days you can see the Yatsugatake range, Mount Fuji and the Southern Alps. New for 2026-27 is a direct bus from Ueno Station, ¥4,400 one way, so you can make a same-day return from Tokyo with no changes. There's one window price all season; the difference is how much you save buying online ahead.",
+ "answer": "Before Dec 11, the early-bird on the official CLOUD PASS or Rakuten Ticket is cheapest: a 1-day ticket for ¥4,600, ¥900 less than ¥5,500 at the window; Rakuten's early-bird is sold until Dec 31, and from Jan 1, 2027 Rakuten's advance price is ¥4,900.",
+ "season": {
+  "text": "Dec 12, 2026 to Mar 31, 2027 (planned), daily 8:30 am to 4:30 pm; night skiing only on Dec 31 and Feb 20, 2027, 6 pm to 9 pm"
+ },
+ "tax": "Neither the official price page, CLOUD PASS nor the Rakuten Ticket page says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early-bird (sold on the official site until Dec 11, 2026 and on Rakuten Ticket until Dec 31), valid all season"
+  },
+  {
+   "period": "Bought Jan 1 to Mar 30, 2027 (Rakuten Ticket advance price)"
+  }
+ ],
+ "day_note": "Adults are junior high school age to 59. The ¥5,500 window price is the regular price from Dec 12. Official CLOUD PASS online tickets for the regular period (Dec 12 to Mar 30) weren't on sale yet on Dec 4, and the official site doesn't give the price. Online tickets come as a QR code, exchanged at the ski area's ticket machines 8 am to 3 pm on the day.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (two consecutive days)",
+   "price": "Window ¥9,000; early-bird ¥7,600; Rakuten advance (from Jan 1) ¥8,100"
+  },
+  {
+   "name": "Half-day ticket (morning 8:30 am to 12 pm or afternoon 12 pm to 4:30 pm)",
+   "price": "Window ¥4,500"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,500"
+  },
+  {
+   "name": "Summit return ticket (no skiing, chairlift up for the view only)",
+   "price": "Window ¥2,500; Rakuten early-bird ¥2,100"
+  },
+  {
+   "name": "Night ticket (Dec 31 and Feb 20 only)",
+   "price": "¥3,500"
+  },
+  {
+   "name": "Season pass (excluding night skiing)",
+   "price": "Early-bird ¥49,500 (sold until Dec 11)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official CLOUD PASS early-bird",
+   "detail": "1-day ticket ¥4,600, 2-day ticket ¥7,600, sold until 11:59 pm on Dec 11, 2026, valid all season. Pay by card, at a convenience store or with PayPay. No changes or refunds. Buy tickets for the same day together, as the ski area issues them per order."
+  },
+  {
+   "way": "Rakuten Ticket ([ja:楽天チケット]) early-bird and advance",
+   "detail": "Early-bird 1-day ticket ¥4,600 sold until Dec 31, 20 days longer than the official site; from Jan 1 to Mar 30, 2027 it becomes the ¥4,900 advance price, still ¥600 less than the window. On the day, show the payment page at reception to exchange."
+  },
+  {
+   "way": "Direct bus from Ueno + online ticket",
+   "detail": "Return bus ¥7,700 + early-bird 1-day ticket ¥4,600 = ¥12,300, a combination the official site works out itself; the bus ticket doesn't include a lift ticket, so buy them separately."
+  },
+  {
+   "way": "Non-skiing companions: summit return ticket",
+   "detail": "Window ¥2,500, riding chairlifts 1 and 3 to the summit for the view only, no skiing."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, the ticket page nor CLOUD PASS mentions a deposit for lift ticket cards."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥3,500 at the window, ¥2,900 official early-bird; seniors (60 and over) ¥4,500 at the window, ¥3,800 early-bird. Preschool children don't need a lift ticket. Elementary school children and seniors must show ID on asoview!."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (no Ikon Pass, Epic Pass or Mountain Collective on the price page, home page or FAQ)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official CLOUD PASS",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600",
+   "cond": "Sold until Dec 11; regular online tickets for Dec 12 to Mar 30 weren't on sale on Dec 4, price not announced; non-refundable."
+  },
+  {
+   "channel": "Rakuten Ticket ([ja:楽天チケット])",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,600; advance from Jan 1 ¥4,900",
+   "cond": "Early-bird sold until Dec 31, advance Jan 1 to Mar 30; double Rakuten points promotion running; exchange the payment page at reception."
+  },
+  {
+   "channel": "Rakuten Travel experiences ([ja:楽天トラベル 観光体験])",
+   "status": "On sale",
+   "price": "1-day ¥4,600 (as of Dec 4)",
+   "cond": "E-ticket, shown by logging in to the booking account on the day; same-day booking possible."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "1-day ¥4,900",
+   "cond": "¥300 more than the official early-bird; on sale Nov 1 to Dec 11; non-refundable."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:車山]."
+  },
+  {
+   "channel": "Go NAGANO Smart Pass ([ja:スマートパス])",
+   "status": "Not found",
+   "cond": "The Kurumayama page said on Dec 4 that no tickets are currently on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Kurumayama plan page said no plans are available to book."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "The JR + accommodation + lift ticket list only has Ikenotaira Hotel (Ikenotaira Snow Park) around Shirakaba Lake, not Kurumayama."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from the connection used for this check, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Ueno)",
+   "how": "Miyaura Kanko Bus Ueno - Kurumayama Kogen direct bus, leaving Ueno Park entrance 7:00, arriving Kurumayama Kogen (ski area) 10:50 and Kurumayama Kogen Sky Park Hotel 11:00; returning from Kurumayama Kogen 16:00, arriving Ueno 20:20",
+   "time": "About 3 hr 50 min",
+   "price": "Adults ¥4,400 one way, ¥7,700 return; elementary school age and under half price (lift ticket not included)",
+   "reserve": "Online booking required, up to 11:45 pm 3 days before travel; buses with fewer than 10 passengers are cancelled with a full refund; runs Fridays, Saturdays, Sundays, public holidays and New Year, Dec 12 to Mar 28, 2027"
+  },
+  {
+   "from": "Chino Station",
+   "how": "Alpico Kotsu Shirakaba Lake / Kurumayama Kogen line (west exit, stop 3), getting off at [ja:車山高原]. Weekdays from Chino Station at 9:35 and 13:35; extra 10:35 and 15:25 at weekends, on holidays and Dec 29 to Jan 4",
+   "time": "About 58 min",
+   "price": "Adults ¥2,300 one way (cash only on board, or buy a web ticket)",
+   "reserve": "Not needed (first come, first seated)"
+  },
+  {
+   "from": "Chino Station (taxi)",
+   "how": "Alpico Taxi",
+   "time": "About 40 min",
+   "price": "About ¥8,000 in the daytime",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Tokyo (Shinjuku) or Nagoya",
+   "how": "JR Chuo main line to Chino Station, then the route bus; travel agencies also run day-trip ski buses (Kanto: from Ikebukuro, Shinjuku, Machida, Yokohama; Chukyo: from Nagoya) including a 1-day ticket",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site; see each travel agency",
+   "reserve": "Travel agency buses must be booked"
+  }
+ ],
+ "tips": [
+  {
+   "text": "On weekdays there are only two buses from Chino Station to Kurumayama, 9:35 and 13:35, and the last weekday return leaves Kurumayama Kogen at 14:55; a same-day return by route bus leaves little skiing time on weekdays, and only at weekends is there a 16:35 last bus."
+  },
+  {
+   "text": "After Dec 11 the official early-bird stops, but Rakuten Ticket's ¥4,600 early-bird is sold until Dec 31, and from Jan 1 there's the ¥4,900 advance price, both cheaper than ¥5,500 at the window."
+  },
+  {
+   "text": "The direct bus from Ueno only runs with at least 10 passengers, and you only learn whether it's cancelled at 11:45 pm 3 days before travel; keep a backup plan."
+  },
+  {
+   "text": "For ages 19 to 22, Japan's jalan 'Majibu' ([ja:マジ部]) free 1-day ticket campaign runs until Mar 31, 2027, requiring registration with jalan's Majibu first, linked from the official home page."
+  },
+  {
+   "text": "On Dec 31 there's night skiing, a torchlight descent and New Year fireworks, and at 6 am on Jan 1, 2027 the 'New Year sunrise chairlift' opens."
+  }
+ ],
+ "unverified": [
+  "On Dec 4 the official price page and ticket site page still showed internal proofreading notes ('to confirm', 'test display'), so content may change",
+  "Elementary school early-bird 1-day ticket: ¥2,900 on the official site, ¥3,000 on Rakuten Ticket, ¥3,100 on asoview!, three different prices",
+  "Early-bird sales end: the official site says Dec 11, Rakuten Ticket Dec 31; sales start: the official site says Sep 18, Rakuten's announcement Sep 1",
+  "The official site says 'New Year is charged at holiday prices', but the price table has only one price, and the holiday price isn't given",
+  "The price of official CLOUD PASS regular-period (Dec 12 to Mar 30) online tickets hasn't been announced",
+  "No price page says whether prices include tax or mentions a lift ticket card deposit",
+  "The direct bus from Ueno's operating calendar is an image, so only the text description (Friday to Sunday, public holidays, New Year) was read",
+  "The 'kids' ski day' (elementary school free on the third Sunday, December to March) on the official site is last season's description; whether it applies this season needs rechecking",
+  "The ski area's official site doesn't give the JR time or fare from Tokyo to Chino Station",
+  "Lawson Ticket wasn't found"
+ ],
+ "ov": {
+  "price": "¥4,600 (online early-bird) / ¥5,500 (window)",
+  "how": "Buy the early-bird on the official site or Rakuten, which sells until Dec 31",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Kurumayama Kogen lift tickets cheapest?",
+   "Before Dec 11, 2026, the early-bird on the official CLOUD PASS or Rakuten Ticket, a 1-day ticket for ¥4,600, ¥900 less than ¥5,500 at the window. Rakuten Ticket's early-bird is sold until Dec 31, and from Jan 1 to Mar 30, 2027 it becomes the ¥4,900 advance price. asoview! sells it for ¥4,900, which is more expensive."
+  ],
+  [
+   "How do I get from Tokyo to Kurumayama Kogen?",
+   "From 2026-27 there's a direct bus from Ueno Station, leaving Ueno Park entrance at 7:00 am and arriving at the ski area at 10:50, returning at 4 pm and reaching Ueno at 8:20 pm; adults ¥4,400 one way, ¥7,700 return, booked online up to 3 days before travel, and it only runs with at least 10 passengers."
+  ],
+  [
+   "How long is the bus from Chino Station to Kurumayama Kogen?",
+   "The Alpico Kotsu Shirakaba Lake / Kurumayama Kogen line takes about 58 minutes, adults ¥2,300 one way. On weekdays there are only two buses from Chino Station, 9:35 and 13:35, with extra 10:35 and 15:25 buses at weekends, on holidays and Dec 29 to Jan 4."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2027-01-01",
+   "ov": {
+    "price": "¥4,900 (Rakuten, asoview! advance) / ¥5,500 (window)",
+    "how": "Buy the advance ticket online on Rakuten Ticket or asoview!"
+   },
+   "answer": "The early-bird closed on Dec 31; now the ¥4,900 advance 1-day ticket on Rakuten Ticket or asoview! is cheapest, ¥600 less than ¥5,500 at the window, sold until Mar 30."
+  }
+ ],
+ "_h": "89971697"
+}

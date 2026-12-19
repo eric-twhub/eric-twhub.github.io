@@ -1,0 +1,207 @@
+{
+ "name": "Norn Minakami Ski Resort",
+ "desc": "Norn Minakami lift tickets for the 2026-27 season: a 1-day ticket is ¥6,300 at the window, and the SURF&SNOW and WINTER PLUS early-bird is ¥4,700 until Dec 17; the opening price Dec 18 to 20 is ¥3,800, and night skiing runs until 10 pm Friday to Sunday, each with a link to the official source.",
+ "lede": "Norn Minakami is only 3 km from Minakami IC on the Kan-etsu Expressway, and a free shuttle from JR Minakami Station takes about 25 minutes, making it one of the easiest Gunma ski areas to reach from Tokyo. From Jan 8 to Mar 21 it's open until 10 pm every Friday, Saturday and Sunday, so you can ski for a long time even arriving in the afternoon. There's one price all season, and the cheap options are the three opening days and the early-bird before Dec 17.",
+ "answer": "Before Dec 17, buy the early-bird 1-day ticket on SURF&SNOW or WINTER PLUS for ¥4,700 (¥1,600 less than ¥6,300 at the window), but paper vouchers are only posted within Japan; on the three opening days, Dec 18 to 20, the window price is only ¥3,800.",
+ "season": {
+  "text": "Opens Dec 18, 2026, with regular prices to Mar 22, 2027; night skiing until 10 pm every Friday to Sunday, Jan 8 to Mar 21"
+ },
+ "tax": "The official price page says 10% consumption tax included; the SURF&SNOW and WINTER PLUS product pages also say tax included.",
+ "day_adult": [
+  {
+   "period": "Opening price (Dec 18 to 20, 2026)"
+  },
+  {
+   "period": "Regular (Dec 21, 2026 to Mar 22, 2027)"
+  }
+ ],
+ "day_note": "1-day tickets run from opening to 4:30 pm; adults are junior high school age and up. The official online shop (Webket) only sells season passes, not 1-day tickets; the 1-day tickets cheaper than the window are early-birds from Japanese resellers such as SURF&SNOW and WINTER PLUS (¥4,700, until Dec 17), exchanged for that day's ticket at the unstaffed machines in the center building.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "¥5,800"
+  },
+  {
+   "name": "Early morning ticket, 7 am to 10 am (weekends and holidays Jan 9 to Mar 21)",
+   "price": "¥3,800"
+  },
+  {
+   "name": "Twilight ticket, 1 pm to 8 pm (Friday to Sunday, Jan 8 to Mar 21)",
+   "price": "¥5,800"
+  },
+  {
+   "name": "Night ticket, 4:30 pm to 10 pm (Friday to Sunday, Jan 8 to Mar 21)",
+   "price": "¥3,000"
+  },
+  {
+   "name": "11-ride ticket",
+   "price": "¥7,000"
+  },
+  {
+   "name": "1-day ticket + ¥1,500 food voucher",
+   "price": "¥7,000 (show the offer screen from the official home page at the ticket office)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Early-bird 1-day ticket (Japanese resellers)",
+   "detail": "¥4,700 on both SURF&SNOW and WINTER PLUS (list price ¥6,300), on sale until Dec 17, 2026 while stocks last, valid all season with no blackout dates. Both post paper vouchers to Japanese addresses only, exchanged at the unstaffed machines on site. WINTER PLUS charges a 10% fee if you buy without logging in as a member."
+  },
+  {
+   "way": "The three opening days",
+   "detail": "Dec 18 to 20, 2026: adult 1-day ticket ¥3,800, children ¥2,300."
+  },
+  {
+   "way": "Arriving late? Buy a night or twilight ticket",
+   "detail": "Friday to Sunday, Jan 8 to Mar 21: night 4:30 pm to 10 pm ¥3,000, twilight 1 pm to 8 pm ¥5,800; parking is free after 1 pm, and free for weekend night skiing."
+  },
+  {
+   "way": "WINTER PLUS 'Kanto 10-resort shared' voucher",
+   "detail": "¥5,000, with nothing extra to pay at Norn, on sale until Mar 31, 2027, valid every operating day; after the early-bird ends on Dec 17 it's still ¥1,300 less than the window. Paper voucher posted within Japan."
+  },
+  {
+   "way": "1-day ticket + food voucher set",
+   "detail": "Offer on the official home page: adult 1-day ticket + ¥1,500 food voucher = ¥7,000, against ¥7,800 separately; show it at the ticket office."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't say whether 1-day tickets have a deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: elementary school ¥4,000, 55 and over ¥5,300, senior ticket for 70 and over ¥4,700 (seniors need ID), preschool children free (with a preschool ticket). Opening price: children ¥2,300, 55 and over ¥3,300. Early-bird children's tickets on SURF&SNOW and WINTER PLUS ¥3,000."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (not on the Japanese price page or the English and Chinese information pages)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,700, children ¥3,000, Friday to Sunday night ticket ¥2,500",
+   "cond": "On sale until Dec 17, 2026; paper vouchers posted, not overseas; adult tickets usable from age 12."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,700 (closes Dec 17); Kanto 10-resort shared voucher ¥5,000 (until Mar 31)",
+   "cond": "Paper vouchers posted within Japan (Japan Post parcel ¥250); 10% fee for non-members; also adult + child and adult + night sets."
+  },
+  {
+   "channel": "Official online shop (Webket)",
+   "status": "Not found",
+   "cond": "On Dec 4 only early-bird season passes, no 1-day tickets."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Tokyo to Jomo-Kogen Shinkansen + Minakami Onsen hotel + lift ticket, from ¥45,000 per person with 2 to a room",
+   "cond": "Reference price for departure on Jan 29 (as of Dec 3); variable pricing."
+  },
+  {
+   "channel": "7-Eleven tickets, winter sports ticket sites and Snow Navi",
+   "status": "Not found",
+   "cond": "The official early-bird announcement lists these as sales channels, but their products and prices couldn't be read."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The keyword in Japanese kana only finds other activities, no lift tickets."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from this machine, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "JR Minakami Station (Joetsu line)",
+   "how": "Free resort shuttle bus from Minakami Station at 7:45, 8:45, 9:45 and 10:45; returning at 16:00, 17:00 and other times",
+   "time": "About 25 min",
+   "price": "Free",
+   "reserve": "No booking needed; when full, wait for the next bus or take a taxi at your own cost"
+  },
+  {
+   "from": "Jomo-Kogen Station (Joetsu Shinkansen)",
+   "how": "Reservation-only shuttle bus at 9:30 (daily), with an extra 8:10 bus on weekends and holidays",
+   "time": "About 30 to 40 min",
+   "price": "The official site says free shuttle",
+   "reserve": "Book online by 3 pm the day before; it doesn't run if no one has booked"
+  },
+  {
+   "from": "Jomo-Kogen or Minakami Station (taxi)",
+   "how": "Taxi",
+   "time": "About 30 min from Jomo-Kogen, about 20 min from Minakami",
+   "price": "About ¥4,700 from Jomo-Kogen, about ¥3,300 from Minakami",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "Kan-etsu Expressway Minakami IC",
+   "time": "3 km",
+   "price": "Parking free on weekdays; ¥1,000 over New Year and on weekends and holidays (planned Dec 30 to Mar 14), free after 1 pm",
+   "reserve": "The official site says snow tires or chains are required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥4,700 early-bird is only sold until Dec 17, and it's a posted paper voucher, not sent overseas; if you're still abroad, you'll need a Japanese delivery address (such as a hotel that will accept it) to buy one."
+  },
+  {
+   "text": "The shuttle from Jomo-Kogen Station must be booked online by 3 pm the day before; the Minakami Station shuttle needs no booking and runs more often."
+  },
+  {
+   "text": "Friday to Sunday from Jan 8 to Mar 21 you can ski until 10 pm, so if you arrive in the afternoon, a ¥5,800 twilight ticket or ¥3,000 night ticket is better value than a 1-day ticket."
+  },
+  {
+   "text": "People without skis or a snowboard can't ride the chairlifts, and sledges and snowscoots can't go on them either."
+  }
+ ],
+ "unverified": [
+  "The English information page gives the 4-hour ticket as ¥5,500, the Japanese price page as ¥5,800; the Japanese page is used here",
+  "The return times in the Jomo-Kogen and Minakami shuttle tables don't line up, so check the official site for which buses run only on Saturdays or weekends",
+  "The official site doesn't mention an IC deposit for 1-day tickets",
+  "Whether 7-Eleven tickets, winter sports ticket sites and Snow Navi are selling tickets, and at what price, couldn't be read",
+  "No Norn shop page was found on asoview!, so whether it has products couldn't be confirmed",
+  "The official home page doesn't give the validity period for the 1-day ticket + food voucher set"
+ ],
+ "ov": {
+  "price": "¥3,800 (opening Dec 18 to 20); then ¥6,300 (window), early-bird ¥4,700",
+  "how": "Buy the early-bird on SURF&SNOW or WINTER PLUS before Dec 17 (paper vouchers posted within Japan only)",
+  "plat": "KKday has tickets"
+ },
+ "faq": [
+  [
+   "Where are Norn Minakami lift tickets cheapest?",
+   "Before Dec 17, the early-bird 1-day ticket on SURF&SNOW or WINTER PLUS at ¥4,700, ¥1,600 less than ¥6,300 at the window, but paper vouchers are only posted within Japan. On the three opening days, Dec 18 to 20, a window 1-day ticket is only ¥3,800."
+  ],
+  [
+   "How do I get from Tokyo to Norn Minakami?",
+   "Take the Joetsu Shinkansen to Jomo-Kogen Station, then the shuttle bus booked by 3 pm the day before, about 30 to 40 minutes; or go to JR Minakami Station and take the free shuttle, which needs no booking, about 25 minutes."
+  ],
+  [
+   "Is there night skiing at Norn Minakami?",
+   "Yes. From Jan 8 to Mar 21, 2027 it's open until 10 pm every Friday, Saturday and Sunday; a night ticket for 4:30 pm to 10 pm is ¥3,000, and a twilight ticket for 1 pm to 8 pm is ¥5,800."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-18",
+   "ov": {
+    "price": "¥3,800 (opening Dec 18 to 20); then ¥6,300 (window)",
+    "how": "Go on the three opening days; after that, use the WINTER PLUS Kanto 10-resort shared voucher (paper, posted within Japan only)"
+   },
+   "answer": "The early-bird closed on Dec 17; on the three opening days, Dec 18 to 20, a window 1-day ticket is only ¥3,800, then ¥6,300 at the window. If you have a Japanese delivery address, the WINTER PLUS Kanto 10-resort shared voucher at ¥5,000 is cheaper."
+  },
+  {
+   "from": "2026-12-21",
+   "ov": {
+    "price": "¥6,300 (window); WINTER PLUS shared voucher ¥5,000",
+    "how": "WINTER PLUS Kanto 10-resort shared voucher (paper, posted within Japan only); Friday to Sunday night ticket ¥3,000"
+   },
+   "answer": "A 1-day ticket is now ¥6,300 at the window; if you have a Japanese delivery address, the WINTER PLUS Kanto 10-resort shared voucher at ¥5,000 (on sale until Mar 31) is cheapest, and for evenings only, the Friday to Sunday night ticket is ¥3,000.",
+   "desc": "Norn Minakami lift tickets for the 2026-27 season: a 1-day ticket is ¥6,300 at the window, the WINTER PLUS Kanto 10-resort shared voucher ¥5,000, and night skiing until 10 pm Friday to Sunday with a ¥3,000 night ticket, each with a link to the official source."
+  }
+ ],
+ "_h": "cfdb14dd"
+}

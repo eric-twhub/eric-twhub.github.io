@@ -1,0 +1,185 @@
+{
+ "name": "Iwappara Ski Resort",
+ "desc": "Iwappara Ski Resort admission tickets for the 2026-27 season: before Dec 18, the early-bird '1-day admission +' on the official asoview! is ¥3,900 (list price ¥5,800); after that, the daytime ticket at the window is ¥5,500, each with a link to the official source.",
+ "lede": "Iwappara is right next to Echigo-Yuzawa Station, about 10 minutes by free shuttle bus; the main run, up to 200 m wide, and large gentle slopes suit beginners and families, and there's also a 634 m sledge run and a fenced kids' snow park. Lift tickets are now called 'admission tickets', with the same prices as Joetsu Kokusai, unchanged this season; the cheapest is the pre-season early-bird, and for three days in a row the window 3-day ticket works out lower per day.",
+ "answer": "Before Dec 18, the early-bird '1-day admission +' on asoview!, the official partner, is cheapest: ¥3,900, ¥1,900 less than the ¥5,800 list price; after the early-bird ends, for daytime only buy the window 1-day admission ticket at ¥5,500.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 28, 2027; night skiing every day Dec 19 to Mar 27 (none on Mar 28), until 8 pm on Saturdays and 7 pm on weekdays and Sundays"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (1-day admission, 8 am to 5 pm)"
+  },
+  {
+   "period": "All season (1-day admission +, including night skiing)"
+  }
+ ],
+ "day_note": "Iwappara now calls lift tickets 'admission tickets', and the official site says prices are unchanged this season. The '1-day admission +' covers skiing until night skiing ends; the ¥3,900 online price is the early-bird, which the official site says runs until Dec 18 in limited numbers, and outside the early-bird the official site has no separate online price. The official site says Iwappara and Joetsu Kokusai can be used interchangeably 'by the day'.",
+ "other_tickets": [
+  {
+   "name": "Afternoon & night admission (from 1 pm)",
+   "price": "¥4,500"
+  },
+  {
+   "name": "Night admission (from 5 pm)",
+   "price": "¥1,500"
+  },
+  {
+   "name": "2-day admission / 2-day admission +",
+   "price": "¥8,800 / ¥9,200"
+  },
+  {
+   "name": "3-day admission / 3-day admission +",
+   "price": "¥11,500 / ¥12,000"
+  },
+  {
+   "name": "Single admission ([ja:いっかい入場券])",
+   "price": "¥800, one ticket per chairlift ride"
+  },
+  {
+   "name": "Kids' snow park admission",
+   "price": "A ¥1,000; B (with a single admission ticket) ¥1,500; free with a valid admission ticket for the day (except single tickets)"
+  },
+  {
+   "name": "Early-bird 1-day admission + set of 8",
+   "price": "¥30,400 (¥3,800 each, list price ¥46,400), until Dec 18"
+  },
+  {
+   "name": "Early-bird rental set (1-day admission + with one day of adult gear rental)",
+   "price": "¥8,400 (list price ¥10,800), until Dec 18"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official early-bird (asoview!)",
+   "detail": "'1-day admission +' adults ¥3,900 (list price ¥5,800), children ¥2,200; the official site says it's on sale until Dec 18 in limited numbers. From this season official online tickets are sold on asoview!: register a free account first, and on the day show asoview!'s 'My page' (visible from Dec 12). No cancellations, refunds or date changes. Also valid at Joetsu Kokusai."
+  },
+  {
+   "way": "Early-bird set of 8",
+   "detail": "¥30,400, ¥3,800 each. On your first visit you receive the tickets used that day, and the rest become vouchers for next time; each person can redeem once a day (up to 8). Good for groups or several days."
+  },
+  {
+   "way": "Three days in a row? Buy the window 3-day ticket",
+   "detail": "3-day admission ¥11,500 (daytime), about ¥3,833 a day; the 3-day admission + with night skiing is ¥12,000. 2-day ticket ¥8,800. Available after the early-bird ends too."
+  },
+  {
+   "way": "Choose by time of day",
+   "detail": "For daytime only, the 1-day admission ticket at ¥5,500 is ¥300 less than the +; arriving in the afternoon, the afternoon & night admission at ¥4,500 (from 1 pm); night only ¥1,500."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page and FAQ don't say what form the ticket card takes or whether there's a deposit."
+ },
+ "kids_senior": {
+  "text": "Junior high school age and up count as adults. Children (age 3 to elementary school) 1-day admission ¥3,500, + ¥3,800, early-bird + ¥2,200; under 3, the official site says no admission ticket is needed. Seniors (called 'Master' on the official site, 60 and over) 1-day admission ¥4,300, + ¥4,600, with proof of age at the window."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page, FAQ nor home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (official online sales)",
+   "status": "On sale",
+   "price": "Early-bird 1-day admission + ¥3,900 (list price ¥5,800)",
+   "cond": "The official site says until Dec 18, limited numbers; asoview! account required; no cancellations or refunds. Valid at both Joetsu Kokusai and Iwappara."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day admission + ¥3,900 (tax included)",
+   "cond": "Same price as the official asoview!. On sale until Dec 18; junior high school age and up. The regular version posts a paper ticket, not overseas; the [ja:スマリフ] phone ticket version is verified and exchanged at the window."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "No Iwappara plan on the day-trip package page."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Iwappara listing found was out of date, with no admission ticket plans on sale."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for the keyword."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then the free shuttle bus from the east exit",
+   "time": "The official site says about 1.5 hours by Shinkansen from Tokyo",
+   "price": "Shinkansen fare not on the official site; shuttle bus free",
+   "reserve": "Reserve Shinkansen seats separately; no booking for the shuttle bus"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "Free shuttle bus from in front of the east exit information office, to [ja:山麓リゾートセンター1] (base) and [ja:中腹リゾートセンター2] (mid-mountain)",
+   "time": "About 9 min to Resort Center 1, 15 min to Resort Center 2",
+   "price": "Free",
+   "reserve": "No booking needed. First bus 7:40 on Saturdays, Sundays, holidays and New Year; first bus 7:45 on weekdays, with fewer buses. The last return bus leaves Resort Center 2 at 17:30 on weekdays and 18:20 at weekends"
+  },
+  {
+   "from": "Joetsu Kokusai Ski Resort",
+   "how": "Free shuttle bus between Iwappara and Joetsu Kokusai",
+   "time": "Not listed on the official site",
+   "price": "Free",
+   "reserve": "Reservation only every day: phone Hotel Green Plaza Joetsu by 5 pm the day before; it doesn't run if no one has booked"
+  },
+  {
+   "from": "Driving",
+   "how": "About 3 km from Yuzawa IC on the Kan-etsu Expressway",
+   "time": "Minutes not listed on the official site",
+   "price": "Parking free on weekdays; P1 and P2 are paid at weekends and over New Year (reservable P2 '[ja:いわっパ]' ¥2,000 a day)",
+   "reserve": "[ja:いわっパ] bookings open Dec 5 (planned)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥3,900 early-bird is only sold until Dec 18, in limited numbers and non-refundable; buy once your plans are fixed, and register an asoview! account first and check you can log in."
+  },
+  {
+   "text": "For three days in a row you don't need to chase the early-bird: the window 3-day admission ticket is ¥11,500, about ¥3,833 a day, slightly cheaper than the early-bird, but the three days must be consecutive."
+  },
+  {
+   "text": "Beginners and families should enter from [ja:中腹リゾートセンター2] (mid-mountain); the area around [ja:山麓リゾートセンター1] (base) has intermediate runs."
+  },
+  {
+   "text": "Night skiing only runs to 7 pm on weekdays and Sundays and 8 pm on Saturdays; the last free bus back to Echigo-Yuzawa Station is 17:30 on weekdays and 18:20 at weekends, so by bus you can't ski until night skiing ends."
+  },
+  {
+   "text": "For daytime only, the ¥5,500 1-day admission ticket is enough; the + with night skiing is ¥5,800."
+  }
+ ],
+ "unverified": [
+  "None of the official price page, asoview! or SURF&SNOW say whether admission tickets are IC cards or whether there's a deposit",
+  "The official price page doesn't say whether prices include tax",
+  "The official site says Iwappara and Joetsu Kokusai can be used interchangeably 'by the day', but doesn't make clear whether you can go back and forth on the same day",
+  "The official pages don't say whether asoview! registration needs a Japanese phone number or address",
+  "The official site doesn't say whether there's any other official online price after the early-bird ends (from Dec 19)",
+  "The official site doesn't give a taxi fare from Echigo-Yuzawa to Iwappara",
+  "The official shuttle timetable also has a PDF (file name 2026-2027); the HTML table and the PDF weren't checked against each other bus by bus"
+ ],
+ "ov": {
+  "price": "¥3,900 (early-bird, until Dec 18) / ¥5,500 (window, daytime)",
+  "how": "Buy the early-bird admission + on the official asoview! before Dec 18",
+  "plat": "KKday and Klook both have lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Iwappara lift tickets cheapest?",
+   "Before Dec 18, the early-bird '1-day admission +' on asoview!, the official partner, at ¥3,900 (list price ¥5,800), in limited numbers and non-refundable; SURF&SNOW has the same price. After the early-bird ends, buy the window 1-day admission ticket at ¥5,500 for daytime only, or the 3-day admission ticket at ¥11,500 for three days in a row."
+  ],
+  [
+   "How do I get from Echigo-Yuzawa Station to Iwappara?",
+   "A free shuttle bus runs from Echigo-Yuzawa Station's east exit with no booking, about 9 minutes to Resort Center 1 (base) and 15 minutes to Resort Center 2 (mid-mountain). The first bus at weekends is 7:40, and the last return bus leaves Resort Center 2 at 17:30 on weekdays and 18:20 at weekends."
+  ],
+  [
+   "Can I use an Iwappara ticket at Joetsu Kokusai?",
+   "Yes. The early-bird admission ticket is stated as valid at both Joetsu Kokusai and Iwappara, and the official site says the two can be used interchangeably by the day. There's a free shuttle bus between them, but it's reservation only every day: phone Hotel Green Plaza Joetsu by 5 pm the day before."
+  ]
+ ],
+ "_h": "58093c30"
+}

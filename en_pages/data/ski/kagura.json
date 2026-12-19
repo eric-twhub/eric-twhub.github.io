@@ -1,0 +1,184 @@
+{
+ "name": "Kagura Ski Resort",
+ "desc": "Kagura Ski Resort lift tickets for the 2026-27 season: ¥8,500 for a 1-day ticket at the window and ¥7,700 for free members, with the SURF&SNOW e-ticket cheapest at ¥7,000 but bought by the day before; JR Shinkansen day-trip packages and Prince coupons, each with a link to the official source.",
+ "lede": "Kagura is about 20 minutes by bus from Echigo-Yuzawa Station, split into the Kagura, Mitsumata and Tashiro areas, and the season runs from early December all the way to May 16, 2027, suiting anyone who wants to ski in spring. There's one price all season and elementary school age and under are free, so saving money is about where you buy.",
+ "answer": "The SURF&SNOW e-ticket 1-day ticket at ¥7,000 is cheapest (window ¥8,500, free members ¥7,700), but it must be bought by the day before and is for 18 and over.",
+ "season": {
+  "text": "Kagura and Mitsumata areas Dec 2, 2026 to May 16, 2027; Tashiro area Dec 19 to May 5, 2027; the Dragondola linking to Naeba runs Dec 26 to Mar 22, 2027"
+ },
+ "tax": "The official price table says tax included; the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Nov 28, 2026 to May 16, 2027; the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "Valid across the Kagura, Mitsumata and Tashiro areas, including chairlifts, the ropeway ([ja:ロープウェー]) and the Kagura gondola, but not the Dragondola. Adults are junior high school age and up. The free Seibu Prince Global Rewards (SEIBU PRINCE CLUB) member price is ¥7,700. The official online ticket price (Webket) couldn't be read, so online is left blank.",
+ "other_tickets": [
+  {
+   "name": "Morning ticket (8 am to 1 pm)",
+   "price": "¥6,700"
+  },
+  {
+   "name": "Afternoon ticket (11:45 am to 4:30 pm)",
+   "price": "¥6,200"
+  },
+  {
+   "name": "2-day ticket",
+   "price": "¥15,500 (no member 2- or 3-day tickets)"
+  },
+  {
+   "name": "Mt.Naeba 1-day ticket (Naeba + Kagura, including the Dragondola, Dec 18 to Apr 5, 2027)",
+   "price": "¥11,800"
+  },
+  {
+   "name": "Official coupon: 1-day ticket + ¥1,500 on-site voucher",
+   "price": "¥9,200 (show the official coupon page at the window)"
+  },
+  {
+   "name": "Official coupon: 1-day ticket + gear rental (3-piece ski or 2-piece snowboard)",
+   "price": "¥13,100"
+  },
+  {
+   "name": "Official coupon: 1-day ticket + full gear and clothing rental",
+   "price": "¥16,800"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW e-ticket ([ja:スマリフ])",
+   "detail": "1-day ticket ¥7,000 (list price ¥8,500), on sale until May 4, 2027 while stocks last. 18 and over, with a SURF&SNOW account first; not valid on the day of purchase, issuable from midnight the next day, and verified and exchanged at the window. Cancellation only by contacting them before 11:59 pm on the day of the order."
+  },
+  {
+   "way": "Join the free membership",
+   "detail": "Seibu Prince Global Rewards (SEIBU PRINCE CLUB) member 1-day ticket ¥7,700, ¥800 less than the window; membership is free."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day trip",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + Kagura 1-day ticket, ¥17,100 departing Dec 17 (variable price as of Dec 3, 2026, adults only). JR East's coupon page also has Prince ski resort discount coupons: departing by Dec 25, ¥6,500 off for 2 or more people, ¥3,000 off for one; from Jan 5, 2027 on weekdays, ¥6,000 off for 2 or more, ¥2,500 off for one; ¥2,000 off on holidays and the day before; and for Niigata and Nagano day trips departing Dec 1 to 25, a 15% off coupon (up to ¥20,000 off). All are limited, first come first served, and coupons of the same type can't be combined."
+  },
+  {
+   "way": "Free on weekdays at age 20",
+   "detail": "People born Apr 2, 2006 to Apr 1, 2007 ride free on weekdays (not weekends or holidays) Jan 4 to Mar 31, 2027. Download the Seibu Prince Global Rewards app to get the coupon, and show it with ID (a passport works) at the ticket office."
+  },
+  {
+   "way": "Bonuses at the start and end of the season",
+   "detail": "Buy a full-price 1-day or 2-day ticket Nov 28 to Dec 18, 2026 or May 6 to 16, 2027 and get a ¥1,000 on-site voucher (not for half-day, early-bird or discounted tickets)."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page, the online ticket page nor the rental page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school age and under are free every day; pick up a dedicated ticket at the ticket office. The official price table has no senior ticket."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page doesn't mention the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "1-day ¥7,000 (list price ¥8,500)",
+   "cond": "E-ticket, 18 and over, account required, not valid on the day of purchase. A separate Naeba + Kagura Mt.Naeba early-bird 1-day ticket at ¥8,500 stopped selling on Nov 15."
+  },
+  {
+   "channel": "Official online tickets (Webket)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site has two entries, 'advance purchase (until the day before)' and 'same-day purchase'; VISA, Mastercard and JCB only, no cancellations or refunds; the ticket page has a queue system, and prices weren't read."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket ¥17,100 (departing Dec 17)",
+   "cond": "Variable pricing, adults only; can be combined with the Prince discount coupons above."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "Search results are generated by page scripts and weren't read."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page couldn't be reached, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station",
+   "time": "About 66 min at fastest",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately; see day-trip packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "Local bus toward [ja:西武クリスタル] from the east exit, getting off at [ja:かぐら三俣スキー場] (Mitsumata stop). Express buses at 7:40, 9:00 and 10:00 (11:30 at weekends and holidays only), about 20 min; regular buses about 18 min",
+   "time": "About 18 to 20 min",
+   "price": "Adults ¥400, children ¥200; boards and large luggage ¥100 each (free for children)",
+   "reserve": "Not needed; the official site has only published the timetable for Nov 28 to Dec 10 so far"
+  },
+  {
+   "from": "Naeba",
+   "how": "Take the Dragondola ([ja:ドラゴンドラ]) to the Tashiro area; you need a Mt.Naeba ticket that includes the Dragondola",
+   "time": "Not listed on the official site",
+   "price": "Mt.Naeba 1-day ticket ¥11,800",
+   "reserve": "Not needed; the Dragondola runs Dec 26 to Mar 22, 2027"
+  },
+  {
+   "from": "Driving",
+   "how": "Winter car park",
+   "time": "Not listed on the official site",
+   "price": "Free on weekdays, ¥1,500 a car at weekends and on holidays",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "SURF&SNOW's ¥7,000 is cheapest, but it's not valid on the day of purchase, so buy by the day before at the latest; under 18s can't buy it."
+  },
+  {
+   "text": "Regular buses stop on National Route 17 and don't enter the car park; express buses go direct to the Mitsumata stop, which is closer."
+  },
+  {
+   "text": "Lift tickets are free for elementary school age and under, so families only pay for adults; remember to pick up the children's dedicated tickets at the ticket office."
+  },
+  {
+   "text": "Online tickets can't be cancelled or refunded after payment; on days with unsettled weather, buying at the window is safer."
+  },
+  {
+   "text": "Snow is thin early in the season: at the Dec 2 opening only the main Kagura run is open and the Mitsumata area is just for access, so check the official site for the day's operations before you go."
+  }
+ ],
+ "unverified": [
+  "The official online tickets (Webket) have a queue system, so online prices couldn't be read",
+  "The official price page doesn't say whether the ¥7,700 member price applies by showing membership at the window or by buying online",
+  "The official price page FAQ says online sales run until 11 pm the day before, while the online ticket page says you can buy up to 15 minutes before collection on the day (the two entries may be different products)",
+  "The price table says valid from Nov 28, but the actual opening was Dec 2; the official site says the Tashiro area opens Dec 19, the SURF&SNOW product page Dec 26",
+  "The official site hasn't published the local bus timetable after Dec 11 yet",
+  "The JR East day-trip package list doesn't say whether the bus from Echigo-Yuzawa Station to the resort is included",
+  "The product page doesn't say whether non-residents can register a SURF&SNOW account",
+  "The coupon pop-up on the official price page says '1-day ticket + lunch voucher', while the coupon page says '1-day ticket + ¥1,500 on-site voucher'; the coupon page is used here",
+  "Shinkansen fares aren't on the official site; asoview! and jalan weren't read; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥7,700 (free member) / ¥8,500 (window); SURF&SNOW ¥7,000",
+  "how": "Buy the SURF&SNOW e-ticket by the day before",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Kagura lift tickets cheapest?",
+   "The SURF&SNOW e-ticket 1-day ticket at ¥7,000, ¥1,500 less than ¥8,500 at the window, but it's for 18 and over and not valid on the day of purchase. With the free Prince membership it's ¥7,700."
+  ],
+  [
+   "How do I get from Echigo-Yuzawa Station to Kagura?",
+   "Take the local bus toward [ja:西武クリスタル] from the east exit to [ja:かぐら三俣スキー場], about 20 minutes by express, ¥400 for adults. The official site has only published the timetable for Nov 28 to Dec 10, 2026 so far."
+  ],
+  [
+   "Do children need lift tickets at Kagura?",
+   "Elementary school age and under are free every day; just pick up a dedicated ticket at the ticket office. Adults are junior high school age and up, ¥8,500 for a 1-day ticket at the window."
+  ]
+ ],
+ "_h": "2bf461ea"
+}

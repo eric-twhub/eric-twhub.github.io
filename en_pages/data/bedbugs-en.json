@@ -1,0 +1,256 @@
+{
+ "_說明": "英文床蝨頁（en_pages/japan-hotel-bedbugs.py）用。_of 是翻譯當時 bedbugs.json（去掉 _說明）的雜湊，中文改了英文頁先不放。英文頁不放台灣環境部的段落（英文頁不放台灣相關內容），改用日本官方說法；BED BUGS JAPAN 的介面照英文版 2026-12-18 讀到的寫。",
+ "_of": "2f751281",
+ "checked": "2026-12-18",
+ "title": "How to Check a Japanese Hotel for Bed Bugs: Using BED BUGS JAPAN, What to Check at Check-in, and What to Do at Home",
+ "desc": "BED BUGS JAPAN maps hotels in Japan where guests have reported bed bugs, searchable by hotel name in English or Japanese, but nobody checks the reports on site. How to search it, how to read what you find, and what the Tokyo Metropolitan Government and Japan's health ministry say about spotting bed bugs, checking your room and cleaning your clothes afterwards.",
+ "h1": "How to check a Japanese hotel for bed bugs, and what a report really means",
+ "why": "This page has two halves. The first covers how to search BED BUGS JAPAN and how to read what you find. The second is what Japanese public health authorities say about bed bugs: what they look like, how to check your room, what to tell the front desk, and how to deal with your luggage and clothes when you get home.",
+ "headline": {
+  "q": "Can I find out whether a Japanese hotel has bed bugs before I book?",
+  "a": "You can find guest reports. BED BUGS JAPAN puts hotels mentioned in public reviews, news and reader reports about bed bugs on a map, searchable by hotel name in English or Japanese.",
+  "sub": "Nobody checks the reports on site. A pin does not mean the hotel still has bed bugs, and no pin does not mean it has none."
+ },
+ "site": {
+  "title": "What BED BUGS JAPAN is",
+  "intro": "A map site that collects reports of bed bugs at places to stay in Japan, in English, Japanese, Korean and traditional Chinese. The points below are all from its own About page.",
+  "facts": [
+   "Run by one person.",
+   "Reports come from four sources: public reviews on booking and review sites, news articles, public social media posts and reports sent in by readers. The site says it does not inspect hotels itself and cannot confirm every report.",
+   "Every pin shows the report date and links to its source. When a hotel sends a response, it is shown next to the reports, and the site says hotels cannot pay to have reports removed, changed or hidden.",
+   "The site has affiliate links to hotel booking sites such as Trip.com, and its travel guides are drafted with AI tools and then fact-checked by an editor. It says both of these on the About page too."
+  ]
+ },
+ "how": {
+  "title": "How to check the hotel you plan to stay at",
+  "intro": "Go to bedbugsjapan.com and open the bed bug map.",
+  "steps": [
+   {
+    "t": "Type the hotel name",
+    "b": "The search box above the map says \"Search hotel name (EN / 日本語)\". If the English name finds nothing, copy the Japanese name from the booking page and try again."
+   },
+   {
+    "t": "Choose which pins to show",
+    "b": "The checkboxes are Bed bug reports, Mite reports, Pending review, No source yet, Safe stay reports and Hotel safety measures. By default bed bug reports, mite reports and hotel safety measures are on; to see only bed bugs, untick mite reports."
+   },
+   {
+    "t": "Narrow the dates",
+    "b": "The date menu has all dates, last 12 months and last 3 years. Older reports are marked as past reports."
+   },
+   {
+    "t": "Open the pin and read the source",
+    "b": "Each pin shows the report date, a summary and a link to the original review, plus the hotel's response if it sent one."
+   }
+  ],
+  "list": "If you'd rather not use the map, Tokyo, Osaka, Kyoto, Hokkaido, Fukuoka and Okinawa each have a list page, under Areas at the top of the site."
+ },
+ "read": {
+  "title": "What a report means, and what it doesn't",
+  "points": [
+   {
+    "t": "One report is one guest describing one stay",
+    "b": "The site's About page says a report means someone said they saw bed bugs at that hotel at that time. It does not mean the hotel has bed bugs today, as many hotels treat the problem quickly, and a hotel with no report is not guaranteed to be free of them. Look at the date, and at the reviews written after it."
+   },
+   {
+    "t": "Mite reports are not bed bug reports",
+    "b": "Bed bugs are not mites. A Kyoto City leaflet says bed bugs cannot be dealt with by mite control, and are not related to mites. Kawasaki City says 80 to 90% of indoor mites are house dust mites, which don't bite but whose remains and droppings can trigger asthma and other allergies. When a review says \"bitten by mites\", it is usually the guest's own guess after waking up itchy; nobody collected and identified the bug."
+   },
+   {
+    "t": "More pins in an area does not mean it is dirtier",
+    "b": "The pins come from public reviews. Places with lots of hotels and lots of reviews, like Tokyo and Osaka, naturally have more. When comparing two hotels in the same area, the dates and number of reports tell you more than whether there is a pin at all."
+   },
+   {
+    "t": "Hotel safety measures are announced by the hotel",
+    "b": "These pins mark hotels that have publicly said they take preventive measures. They are not guest reports, and they don't mean bed bugs can't turn up there."
+   }
+  ]
+ },
+ "official": {
+  "title": "What Japanese authorities say",
+  "stats": "A December 2025 leaflet from the Tokyo Metropolitan Government's Bureau of Public Health has a chart of bed bug enquiries received by health centers in Tokyo: 165 in fiscal 2009, a peak of 537 in fiscal 2023 and 486 in fiscal 2024. The numbers went up and down along the way, dropping to 320 and 281 in fiscal 2020 and 2021.",
+  "stats_note": "A separate Tokyo Q&A for hotel operators points out that these are counts of enquiries and do not show the actual extent of bed bug damage or infestations.",
+  "rule": "On Dec 22, 2023, Japan's Ministry of Health, Labour and Welfare wrote to local health authorities reminding hotel operators to keep up hygiene measures under the Hotel Business Act, and to work with professional pest control companies if they find bed bugs. That notice was written for hotels; Japanese authorities have not published a separate guide for guests on what to do if they find bed bugs.",
+  "disease": "Do bed bugs spread disease? The Tokyo Metropolitan Government says no firm evidence has been found so far that they transmit disease. The trouble is the itching: scratching can lead to infection, and a few people have allergic reactions."
+ },
+ "look": {
+  "title": "What bed bugs look like and where they hide",
+  "rows": [
+   [
+    "Size",
+    "Adults are 5 to 8 mm; Hokkaido's prefectural page compares them to a watermelon seed"
+   ],
+   [
+    "Appearance",
+    "Brown, round, flat and very thin"
+   ],
+   [
+    "Signs",
+    "Small black dots near where they hide, which are droppings after feeding; there may be blood spots on the sheets"
+   ],
+   [
+    "Where they hide",
+    "Cracks in and under the bed, inside the mattress, between the headboard and the wall, in curtain folds, sofa seams, between furniture and the wall, behind picture frames; Hokkaido also lists suitcase wheels"
+   ],
+   [
+    "When they come out",
+    "At night, crawling out of cracks to feed"
+   ],
+   [
+    "Bites",
+    "Usually on exposed skin such as arms, legs and neck, and very itchy. Some people itch straight away, some after 1 to 3 days, and people bitten for the first time may not notice at all"
+   ]
+  ],
+  "src": "Tokyo Metropolitan Government leaflet (December 2025), Tokyo Q&A for hotel operators, Hokkaido Government, Osaka City."
+ },
+ "checkin": {
+  "title": "A few minutes of checking when you check in",
+  "intro": "At a February 2024 training session for health inspectors run by the Ministry of Health, Labour and Welfare, a speaker from the Japan Environmental Sanitation Center listed what to do when staying in a hotel. Summarized from those slides:",
+  "steps": [
+   {
+    "t": "Keep your luggage off the bed",
+    "b": "Put your bag on the luggage rack or in the bathroom, and keep worn clothes in a sealed plastic bag."
+   },
+   {
+    "t": "Check around the bed first",
+    "b": "Look for signs around the bed, sofa and wardrobe. Lift the sheet and check the mattress seams and corners, and the gap between the headboard and the wall, for black dots or live bugs."
+   },
+   {
+    "t": "Ask for another room if in doubt",
+    "b": "The slide says: if anything looks suspicious, ask to change rooms, ideally to another floor."
+   },
+   {
+    "t": "Turn the light back on after lights out",
+    "b": "The last item on the slide: after turning the lights off, switch them on again once and look for anything crawling."
+   }
+  ]
+ },
+ "ja": {
+  "title": "What to say at the front desk",
+  "intro": "The Japanese word for bed bug is トコジラミ (tokojirami), also known as 南京虫 (nankinmushi). Mites are ダニ (dani), which is a different thing.",
+  "rows": [
+   [
+    "I think there are bed bugs in my room",
+    "部屋にトコジラミがいるようです"
+   ],
+   [
+    "Could I change rooms? Another floor if possible",
+    "部屋を替えていただけますか。できれば別の階でお願いします"
+   ],
+   [
+    "There are small black dots on the sheets",
+    "シーツに黒い点があります"
+   ],
+   [
+    "I think I've been bitten. Is there a dermatologist nearby?",
+    "刺されたみたいです。近くに皮膚科はありますか"
+   ]
+  ],
+  "note": "Take a photo of the bug or the marks before going to the desk; it makes it much easier to explain."
+ },
+ "home": {
+  "title": "After you get home: luggage and clothes",
+  "intro": "Bed bugs travel in luggage, so check your bags and wash your clothes as soon as you get home. Japanese authorities give different temperatures and times for killing them with heat; use whichever you can manage:",
+  "heat_rows": [
+   [
+    "Kyoto City",
+    "Soak clothes in water at 81°C or hotter for at least 5 minutes, or use a large hot-air dryer for at least 20 minutes, with the middle of the load reaching 60°C or more; don't overfill it"
+   ],
+   [
+    "Tokyo Metropolitan Ogasawara Health Center",
+    "Soak in water at 60°C or hotter, or iron the whole garment thoroughly"
+   ]
+  ],
+  "bite": "If you have been bitten, Hokkaido's prefectural page advises seeing a doctor, and warns that a whole-body allergic reaction is possible."
+ },
+ "chains": {
+  "title": "Hotels that announce bed bug prevention on their official site",
+  "route": "Route Inn Hotels (ルートインホテルズ) announced on its official site on Oct 1, 2026 that every room at all its properties has a bed bug prevention program: rooms are treated in advance, and if bed bugs are brought in they are removed quickly to stop them breeding. The notice says \"even if they are brought in\", meaning guests' luggage can still carry them in.",
+  "other": "On Dec 12, 2026, no similar chain-wide notice was found on the official sites of other large chains. To find out whether a particular hotel does anything, ask it before you book.",
+  "valpas": "BED BUGS JAPAN also keeps a list of hotels in Japan using Valpas anti-bed-bug bed legs: 19 as of November 2026, mostly in Kyoto and Osaka."
+ },
+ "unverified": [
+  "Individual reports on the map are not checked one by one by anyone, so this page names no hotels.",
+  "The Tokyo enquiry chart only has bars and number labels; the years were read by matching each label to the axis. Figures for fiscal 2025 have not been published yet.",
+  "The Ministry of Health, Labour and Welfare notice of Dec 22, 2023 was not found on the ministry's own site; this page cites the original as reposted by the Japan Building Maintenance Association."
+ ],
+ "sources": [
+  [
+   "Tokyo Metropolitan Government, Bureau of Public Health: Bed bug leaflet (December 2025, Japanese)",
+   "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/yomimono/nezukon/tokojirami_leaf"
+  ],
+  [
+   "Tokyo Metropolitan Government: Bed bug Q&A for hotel operators (February 2020, Japanese)",
+   "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/tokopanhu"
+  ],
+  [
+   "Ministry of Health, Labour and Welfare: Watch out for bed bugs when traveling (Japanese)",
+   "https://www.mhlw.go.jp/content/11130500/001304973.pdf"
+  ],
+  [
+   "Ministry of Health, Labour and Welfare notice (Dec 22, 2023, reposted by the Japan Building Maintenance Association, Japanese)",
+   "https://cdn.j-bma.or.jp/wp-content/uploads/2023/12/20231222_mhlw_2.pdf"
+  ],
+  [
+   "Ministry of Health, Labour and Welfare training slides: Measures against bed bugs (Feb 16, 2024, Japanese)",
+   "https://www.mhlw.go.jp/content/10900000/001208090.pdf"
+  ],
+  [
+   "Hokkaido Government: Bed bugs (Mar 25, 2026, Japanese)",
+   "https://www.pref.hokkaido.lg.jp/hf/kse/sei/173647a.html"
+  ],
+  [
+   "Osaka City: Bed bugs (Jan 6, 2026, Japanese)",
+   "https://www.city.osaka.lg.jp/kenko/page/0000200245.html"
+  ],
+  [
+   "Kyoto City: Bed bug leaflet (Japanese)",
+   "https://www.city.kyoto.lg.jp/hokenfukushi/cmsfiles/contents/0000319/319681/tokojirami.pdf"
+  ],
+  [
+   "Tokyo Metropolitan Ogasawara Health Center: Bed bugs (Japanese)",
+   "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/tokojirami_ogasawarahc"
+  ],
+  [
+   "Kawasaki City: Mites (Japanese)",
+   "https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/dani.pdf"
+  ],
+  [
+   "Route Inn: Room hygiene (Oct 1, 2026, Japanese)",
+   "https://www.route-inn.co.jp/news/397/"
+  ],
+  [
+   "BED BUGS JAPAN: About",
+   "https://bedbugsjapan.com/about/"
+  ]
+ ],
+ "faq": [
+  [
+   "Can I search BED BUGS JAPAN by hotel name?",
+   "Yes. The search box above the map says \"Search hotel name (EN / 日本語)\". If the English name finds nothing, copy the Japanese name from the booking page and search again."
+  ],
+  [
+   "Should I avoid a hotel with a pin on the map?",
+   "Not necessarily. The site itself says a report only means one guest said this at one point in time, not that the hotel has bed bugs now. Check the report date, how many reports there are and whether the hotel replied, then compare with reviews written since. Equally, no pin is no guarantee."
+  ],
+  [
+   "What is the difference between bed bugs and mites?",
+   "Bed bugs (トコジラミ) are blood-feeding insects, 5 to 8 mm as adults and visible to the naked eye, that come out at night to bite exposed skin. Kyoto City says bed bugs are not related to mites and mite control won't get rid of them. The most common indoor mites, house dust mites, don't bite; the problem with them is allergies."
+  ],
+  [
+   "Are bed bugs increasing in Japan?",
+   "Bed bug enquiries in Tokyo rose from 165 in fiscal 2009 to 537 in fiscal 2023, and were 486 in fiscal 2024. The Tokyo Metropolitan Government notes these are enquiries, not a measure of actual infestations."
+  ],
+  [
+   "Do bed bugs spread disease?",
+   "The Tokyo Metropolitan Government says no firm evidence has been found so far that they transmit disease. The problems are the itching, infection from scratching, and allergic reactions in a few people."
+  ],
+  [
+   "What should I do with my luggage and clothes after a trip to Japan?",
+   "Check your bags and wash your clothes as soon as you get home. Kyoto City advises soaking clothes in water at 81°C or hotter for at least 5 minutes, or a large hot-air dryer for at least 20 minutes; Tokyo's Ogasawara Health Center says water at 60°C or hotter, or ironing the whole garment."
+  ],
+  [
+   "What is bed bug in Japanese?",
+   "The standard name is トコジラミ (tokojirami), also called 南京虫 (nankinmushi). Mites are ダニ (dani), which are different. To tell the front desk you think there are bed bugs in your room, say 部屋にトコジラミがいるようです."
+  ]
+ ]
+}

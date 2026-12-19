@@ -1,0 +1,165 @@
+{
+ "name": "Yubari Mount Racey",
+ "desc": "Yubari Mount Racey lift tickets for the 2026-27 season: a ¥5,400 1-day ticket on asoview! until Dec 18, ¥600 less than the window; the gondola is closed all season. With getting there from New Chitose and Sapporo and a link to the official source for each item.",
+ "lede": "Yubari Mount Racey is about 55 km from New Chitose Airport, about 50 to 60 minutes by car, and calls itself the closest ski resort to the airport, with no steep mountain roads on the way. For the 2026-27 season the summit gondola, Shuttle 6 ([ja:シャトル６]), is closed all season and only three chairlifts run, so you have to hike up to ski the summit area. There's one price all season: ¥6,000 for a 1-day ticket at the window, or ¥600 less if you buy in advance on asoview! before Dec 18.",
+ "answer": "The presale 1-day ticket on asoview! before Dec 18 is cheapest: ¥5,400 (¥6,000 at the window, saving ¥600). After Dec 18, only the window price is left.",
+ "season": {
+  "text": "Dec 5, 2026 to Mar 28, 2027 (planned), 9 am to 4 pm; the Shuttle 6 gondola is closed all season"
+ },
+ "tax": "The official price page says all prices include consumption tax ([ja:上記料金はすべて消費税を含みます]).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "The online price is asoview!'s presale 1-day ticket, on sale Dec 1 to 18, 2026 and valid until Mar 28. In November the official site also sold a ¥4,800 early-bird 1-day ticket (for people living outside Hokkaido), which closed on Nov 30.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Adults ¥4,800 (valid for 4 hours from purchase)"
+  },
+  {
+   "name": "Afternoon ticket (from 1 pm)",
+   "price": "Adults ¥3,500"
+  },
+  {
+   "name": "Hokkaido resident 1-day ticket",
+   "price": "Adults ¥4,800 (for people living or working in Hokkaido, with proof)"
+  },
+  {
+   "name": "Stay plan 1-day ticket (Hostel Himawari and others)",
+   "price": "Adults ¥3,500"
+  },
+  {
+   "name": "Group 1-day ticket (10 or more)",
+   "price": "Adults ¥5,400"
+  },
+  {
+   "name": "Season pass",
+   "price": "Early-bird ¥48,000 (sold on site until 4 pm on Dec 18); ¥55,000 from Dec 19"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "asoview! presale 1-day ticket",
+   "detail": "Adults ¥5,400, saving ¥600 on the ¥6,000 window price; on sale until 23:59 on Dec 18, 2026 and valid until Mar 28, 2027. Show your purchase screen at the ticket office on the 1st floor of the Shuttle Base to exchange it for a 1-day ticket for the day. No cancellations, refunds or date changes, and it can't be combined with other discounts."
+  },
+  {
+   "way": "Arriving late? Buy a 4-hour or afternoon ticket",
+   "detail": "If you come by JR and bus you usually won't arrive first thing, and a ¥4,800 4-hour ticket or a ¥3,500 afternoon ticket (from 1 pm) is cheaper than a ¥6,000 1-day ticket."
+  },
+  {
+   "way": "Stay at a partner property",
+   "detail": "The price list's stay plan 1-day ticket ([ja:宿泊プラン１日券]) is ¥3,500 for adults, for stay plans at the operator's own properties such as Hostel Himawari."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit for 1-day tickets."
+ },
+ "kids_senior": {
+  "text": "Junior and senior high school students and seniors 60 and over: 1-day ¥5,100; elementary school children ¥3,000 (asoview! presale: ¥4,600 and ¥2,700). Preschool children are free but must ride the chairlift with a parent who has a ticket. Students and seniors need proof of age when buying."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor the resort overview mentions the Ikon Pass, Epic Pass or Mountain Collective). The price list has a special ¥4,200 price for holders of season passes from resorts in the Hokkaido ski season net ([ja:北海道スキーシーズンネット])."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Presale 1-day ticket ¥5,400 (full price ¥6,000)",
+   "cond": "On sale Dec 1 to 18, valid until Mar 28; no cancellations; exchanged on site. The ¥4,800 November early-bird has closed."
+  },
+  {
+   "channel": "Official easy my shop",
+   "status": "Not found",
+   "cond": "The official site only says season passes are sold there, and says nothing about 1-day tickets."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's plan list page shows an error screen."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "JR Rapid Airport to Minami-Chitose, change to the Sekisho line via Oiwake to Shin-Yubari Station, then the Yutetsu Bus Yubari city line ([ja:夕張市内線]), getting off at [ja:レースイリゾート前]",
+   "time": "Not listed on the official site (it links to JR Hokkaido's journey planner)",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR to Shin-Yubari Station, either direct or with one change at Minami-Chitose or Tomamu, then the Yutetsu Bus",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Shin-Yubari Station",
+   "how": "Yutetsu Bus Yubari city line, getting off at [ja:レースイリゾート前]",
+   "time": "Not listed on the official site",
+   "price": "The official site lists ¥760 from Shin-Yubari Station to the Yubari Coal Mine Museum (as of October 2025); the fare to [ja:レースイリゾート前] isn't listed",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "New Chitose Airport and Sapporo (driving)",
+   "how": "From the airport, Routes 337 and 274 via prefectural road 3 through Yuni; from Sapporo, Routes 12 and 274 via Naganuma and Yuni; or about 20 min from the Yubari IC on the Doto Expressway",
+   "time": "About 50 to 60 min from New Chitose, about 90 min from Sapporo",
+   "price": "Free parking (about 1,500 spaces)",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "For the 2026-27 season the Shuttle 6 summit gondola is closed and only three chairlifts run (Beginners 4, Dancers 4 and Swingers 2); you have to hike up to ski the summit area."
+  },
+  {
+   "text": "The ¥4,800 Hokkaido resident discount needs proof of living or working in Hokkaido, so it doesn't apply to visitors."
+  },
+  {
+   "text": "Tickets can't be refunded or reissued; the window takes cards, cash and QR code payments."
+  },
+  {
+   "text": "A full rental set is ¥8,000 for adults and ¥6,000 for elementary school age and under; gloves, hats and goggles aren't rented for hygiene reasons, so bring your own."
+  }
+ ],
+ "unverified": [
+  "The official access page doesn't give JR and Yutetsu Bus travel times or JR fares; the Yutetsu Bus timetable on the official site is the Apr 1, 2025 version, and its layout makes the full schedule unreadable",
+  "The Yutetsu Bus fare to [ja:レースイリゾート前] isn't on the official site; it only lists ¥760 to the Coal Mine Museum",
+  "The early-bird season pass notice gives the sale period as 'Nov 1, 2025' while the price page says 2026; the former looks like a typo",
+  "Hostel Himawari's 'shared room with lift ticket' plan (room only from ¥7,400) comes from a 2023 notice; this season's price wasn't found",
+  "The official site doesn't mention an IC ticket card deposit for 1-day tickets",
+  "The jalan plan page shows an error; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,400 (asoview!, until Dec 18) / ¥6,000 (window)",
+  "how": "Buy the presale ticket on asoview! before Dec 18",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Yubari lift tickets cheapest?",
+   "Before Dec 18, 2026, the presale 1-day ticket on asoview! is ¥5,400, ¥600 less than ¥6,000 at the window; it's valid until Mar 28, 2027 but can't be cancelled. After Dec 18 only the window price is left; if you arrive in the afternoon, the afternoon ticket from 1 pm is ¥3,500."
+  ],
+  [
+   "How do I get from New Chitose Airport to Yubari Mount Racey?",
+   "Take the JR Rapid Airport to Minami-Chitose, change to the Sekisho line to Shin-Yubari Station, then the Yutetsu Bus Yubari city line to [ja:レースイリゾート前]. By car it's about 50 to 60 minutes, and the resort has about 1,500 free parking spaces."
+  ],
+  [
+   "Is the Yubari Mount Racey gondola running in 2026-27?",
+   "No. The official site says the Shuttle 6 summit gondola is closed for the whole 2026-27 season for maintenance, aiming to reopen in December 2027; this season only three chairlifts run, and the resort is open Dec 5, 2026 to Mar 28, 2027 (planned)."
+  ]
+ ],
+ "_h": "ac3b9871"
+}

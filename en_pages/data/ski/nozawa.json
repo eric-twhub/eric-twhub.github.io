@@ -1,0 +1,160 @@
+{
+ "name": "Nozawa Onsen Ski Resort",
+ "desc": "Nozawa Onsen Ski Resort lift tickets for the 2026-27 season: the ¥5,600 1-day ticket before Dec 18 is cheapest, plus online-only sets with a lunch voucher, the guest discount and how to get there from Iiyama Station, each with a link to the official source.",
+ "lede": "Nozawa Onsen is a village where the ski area and the hot spring town run into each other. Prices come in three periods, with the biggest gap early in the season; online tickets go on sale on Dec 18, and online prices haven't been published yet.",
+ "answer": "Before Dec 18 the ¥5,600 1-day ticket is cheapest (¥7,800 from Dec 19); in peak season look at the online-only '1-day ticket + ¥1,000 lunch voucher' at ¥8,300.",
+ "season": {
+  "text": "Open from Nov 28, 2026 (season pass period), to the end of the season on May 5, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Early season (opening to Dec 18, 2026)",
+   "online": "No online price on the official site (online only sells peak season)"
+  },
+  {
+   "period": "Regular (Dec 19, 2026 to Mar 28, 2027)",
+   "online": "Not listed on the official site (online sales planned from Dec 18)"
+  },
+  {
+   "period": "Spring (Mar 29 to May 5, 2027)",
+   "online": "Not listed on the official site"
+  }
+ ],
+ "day_note": "1-day tickets are for the day of purchase only, not valid for night skiing.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (2 consecutive days)",
+   "price": "Regular ¥14,500; early season ¥10,400; spring ¥11,300"
+  },
+  {
+   "name": "3-day ticket (3 consecutive days)",
+   "price": "Regular ¥21,200; early season ¥15,200; spring ¥16,500"
+  },
+  {
+   "name": "4-hour ticket",
+   "price": "Regular ¥6,700; early season ¥4,800; spring ¥5,200"
+  },
+  {
+   "name": "Night ticket (on night skiing days)",
+   "price": "¥2,850"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go early in the season or in spring",
+   "detail": "Early season 1-day ticket ¥5,600, spring ¥6,100, ¥2,200 / ¥1,700 less than ¥7,800 in the regular period. Early-season 2-day tickets are only sold until Dec 17 and 3-day tickets until Dec 16."
+  },
+  {
+   "way": "Online-only set (1-day ticket + lunch voucher)",
+   "detail": "Dec 19 to Mar 28: 1-day ticket plus ¥1,000 lunch voucher ¥8,300 (only ¥500 more than a 1-day ticket), ¥7,800 on Wednesdays; adding an onsen bath ticket makes it ¥9,000, ¥8,500 on Wednesdays. Print it or show a screenshot at the window. On Dec 4 the button on the page still said 'ended', so check again before you go."
+  },
+  {
+   "way": "Official online tickets",
+   "detail": "Planned to go on sale on Dec 18, 2026, only selling 1- to 3-day tickets for the regular period, credit card only, with no cancellations or refunds. The official site doesn't say how much cheaper online is than the window."
+  },
+  {
+   "way": "Guest discount",
+   "detail": "Dec 19 to Mar 28, bought at accommodation that's a member of the Nozawa Onsen tourism association, not at the ski area windows; the official site doesn't list the amount, so ask your accommodation."
+  },
+  {
+   "way": "Spring break parent-and-child set",
+   "detail": "Mar 1 to 28, 2027: 1 adult + 1 elementary or junior high school child 1-day tickets ¥10,000 (normally ¥12,500); 1 adult + 2 children ¥13,700."
+  }
+ ],
+ "deposit": {
+  "text": "1- to 3-day tickets, 4-hour tickets and night tickets use no-deposit IC tickets; return them to the window or a collection box when done. Season passes, ride tickets and anyone wanting a hard card pay a ¥500 deposit, refunded when the card is returned in the same season."
+ },
+ "kids_senior": {
+  "text": "Children (junior high school and under) regular 1-day ticket ¥4,700; seniors (60 and over, with ID) ¥6,300; preschool children with an adult, one free per adult."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page, the season pass page nor the English home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale (currently sold out)",
+   "price": "Kita-Shinshu four-resort 1-day ticket set ¥14,400",
+   "cond": "One day each at Nozawa, Togari, Madarao and Kijimadaira; showed sold out on Dec 4."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No plans on the shop page at the moment."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Nozawa Onsen isn't on the lift ticket package or same-day return pages."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only a keyword search was done."
+  },
+  {
+   "channel": "Lawson Ticket, 7-Eleven and other convenience stores",
+   "status": "Not found",
+   "cond": "A search for [ja:リフト券] found nothing for Nozawa."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Hokuriku Shinkansen to Iiyama Station, then the direct bus 'Nozawa Onsen Liner' ([ja:野沢温泉ライナー])",
+   "time": "About 25 min from Iiyama Station to Nozawa",
+   "price": "Bus adults ¥600, children ¥300",
+   "reserve": "The official site doesn't say booking is needed; at some times the Shinkansen and bus don't connect"
+  },
+  {
+   "from": "Iiyama Station",
+   "how": "Nagaden Bus route 9 Nozawa line (regular local bus)",
+   "time": "Timetable on the official site",
+   "price": "Not on the timetable page",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Nagano Station",
+   "how": "No direct bus found at the moment: the Alpico Nagano - Nozawa line says 'not currently running', and Nagaden Bus's winter notice has no direct Nagano - Nozawa service either"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Early season is cheapest, but snow is thin and few runs are open (on Dec 3 the official site showed only one)."
+  },
+  {
+   "text": "No direct bus from Nagano Station was found at the moment, so take the Shinkansen to Iiyama and change to the bus."
+  },
+  {
+   "text": "Online prices weren't published before sales opened on Dec 18; if online is the same as the window, in peak season look at the online-only set with a lunch voucher."
+  }
+ ],
+ "unverified": [
+  "Official online ticket prices (not published before sales opened on Dec 18)",
+  "The online-only sets and online ticket button were both marked 'ended', possibly left over from last season, so whether they can actually be used needs checking again",
+  "The official site doesn't list the guest discount amount",
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't say whether the Nozawa Onsen Liner needs booking"
+ ],
+ "ov": {
+  "price": "¥5,600 to ¥7,800",
+  "how": "Go before Dec 18; in peak season look at the online-only lunch voucher set",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "When are Nozawa Onsen lift tickets cheapest?",
+   "Early in the season, from opening to Dec 18, 2026, a 1-day ticket is ¥5,600; from Dec 19 the regular period is ¥7,800, and spring from Mar 29 is ¥6,100."
+  ],
+  [
+   "Can I buy Nozawa Onsen lift tickets online?",
+   "The official site says 2026-27 online sales are planned to open on Dec 18, only for 1- to 3-day tickets in the regular period, credit card only and non-refundable. Online prices weren't published before sales opened."
+  ],
+  [
+   "How do I get from Nagano Station to Nozawa Onsen?",
+   "No direct bus from Nagano Station was found at the moment. The official recommendation is the Hokuriku Shinkansen to Iiyama Station, then the Nozawa Onsen Liner (adults ¥600, about 25 minutes)."
+  ]
+ ],
+ "_h": "8843fe2b"
+}

@@ -1,0 +1,61 @@
+{
+ "_說明": "雪場英文總覽的文字。_h 是中文 ski-resorts.json 的 checked、season、desc、lede、answer、ways、faq 的雜湊（en_pages/japan-ski.py 算）。",
+ "_h": "8bfa7842",
+ "regions": {
+  "北海道": "Hokkaido",
+  "東北": "Tohoku",
+  "新潟": "Niigata",
+  "長野": "Nagano",
+  "關東・富士山": "Kanto and the Mt. Fuji area",
+  "關西・中國": "Kansai and Chugoku",
+  "岐阜・福井": "Gifu and Fukui",
+  "九州": "Kyushu"
+ },
+ "desc": "Lift ticket prices for the 2026-27 season at Japanese ski resorts from Hokkaido, Tohoku, Kanto, Niigata, Nagano and Gifu to Kansai and Kyushu: ticket window prices, online prices, Japanese ticket sites, bus and lift packages and free membership prices, checked on each official website with sources.",
+ "lede": "The same lift ticket often costs a different amount at the ticket window, on the resort's website, on Japanese ticket sites and in bus packages, sometimes by ¥3,000 to ¥4,000. Below, each resort's official price page is read one by one and every way to buy is listed.",
+ "answer": "No single way to buy is cheapest everywhere: at Rusutsu, buying online in peak season saves ¥3,500 over the window; at Inawashiro, a free member's weekday 1-day ticket is ¥0; at Hakuba Happo-one and APPI, online and window prices are the same; and at GALA Yuzawa a Japanese ticket site costs more than the resort's own website. Check the resort you're going to.",
+ "ways": [
+  {
+   "way": "At the ticket window",
+   "detail": "Usually the most expensive, but you can decide on the day if the weather is bad. At some resorts, senior tickets and the cheaper early- and late-season tickets are sold only at the window."
+  },
+  {
+   "way": "Online on the resort's website",
+   "detail": "At most resorts a few hundred to over ¥2,000 cheaper, but usually non-refundable. At Hakuba Happo-one and APPI, online and window prices are the same; at some resorts, the official online shop is actually a link to asoview! or KKday."
+  },
+  {
+   "way": "Early-bird tickets and Japanese ticket sites (SURF&SNOW, asoview! and others)",
+   "detail": "Early-bird tickets are often the cheapest, but most close or sell out by mid-December. Some can't be used on the day you buy them, need a member account, or have to be exchanged at the window."
+  },
+  {
+   "way": "Bus and lift packages",
+   "detail": "Good value for a day trip from Sapporo, Tokyo, Nagoya or Osaka. Valid only on the day you ride the bus."
+  },
+  {
+   "way": "Free membership prices",
+   "detail": "At Prince Hotels resorts, Inawashiro and others, joining a free membership and showing it at the window gets you a discount. But the [ja:マイナ割] discount needs a Japanese My Number card, and 'domestic' online prices are only for people who live in Japan, so most visitors can't buy them."
+  },
+  {
+   "way": "KKday and Klook",
+   "detail": "Mostly lift and bus, lift and rental, or lift and hotel packages; lift-only tickets are available for some resorts only. Prices are as shown on each platform."
+  }
+ ],
+ "faq": [
+  [
+   "Is buying a Japanese lift ticket online always cheaper?",
+   "No. At Rusutsu, buying online in peak season is ¥3,500 cheaper than the window, but at Hakuba Happo-one the adult online price for a new ticket is the same as at the window, and at APPI Kogen online and window prices are the same. Online tickets are also usually non-refundable."
+  ],
+  [
+   "Is the SURF&SNOW early-bird ticket always the cheapest?",
+   "No. At Furano and Naeba, SURF&SNOW is cheaper than the official site, but at GALA Yuzawa the SURF&SNOW ticket (¥7,500) costs more than the official online price (¥7,000), and Naeba's SURF&SNOW ticket can't be used on the day you buy it."
+  ],
+  [
+   "Can visitors buy the [ja:マイナ割] or 'domestic' online prices?",
+   "No. The [ja:マイナ割] discount at Madarao Kogen and Tsugaike Kogen needs a Japanese My Number card, and Ishiuchi Maruyama's 'advance web (domestic)' price is only for people who live in Japan. Visitors should look at the regular online or window price."
+  ],
+  [
+   "Which resorts take the Ikon Pass or Epic Pass?",
+   "According to each resort's official site: Niseko and Shiga Kogen take the Ikon Pass, and the Ikon Pass website also lists APPI Kogen; at Rusutsu and Hakuba (the HAKUBA VALLEY resorts), Epic Pass holders get 5 free days. For other resorts, see 'Multi-resort passes' on each page."
+  ]
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "name": "Muikamachi Hakkaisan Ski Resort",
+ "desc": "Muikamachi Hakkaisan lift tickets for the 2026-27 season: ¥7,000 for a 1-day ticket at the window, ¥6,000 for Seibu Prince members, the SURF&SNOW early-bird two-use ticket ¥9,000 (closes Dec 18), and elementary school age and under free all season, each with a link to the official source.",
+ "lede": "Hakkaisan is the Prince group's ski area in Minamiuonuma, Niigata; an 81-passenger ropeway climbs straight to the top in 7 minutes, with a longest run of 5,280 m and 820 m vertical, and lots of steep slopes, moguls and powder for intermediate and advanced skiers. There's one price all season; joining the free Seibu Prince membership saves ¥1,000, and lifts are free for elementary school age and under, which is good value for families.",
+ "answer": "If you have a Japanese delivery address and buy before Dec 18, the SURF&SNOW early-bird two-use ticket at ¥9,000 (¥4,500 a use) is cheapest; otherwise join the free Seibu Prince membership for the ¥6,000 member price, ¥1,000 less than ¥7,000 at the window.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 28, 2027 (the official site says 'planned')"
+ },
+ "tax": "The official price table says tax included; the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Dec 19, 2026 to Mar 28, 2027; the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "A 1-day ticket valid on the ropeway and chairlifts; adults are junior high school age and up. The Seibu Prince Global Rewards (SEIBU PRINCE CLUB) member price is ¥6,000. The official online tickets link to KKday, but on Dec 4 the product page still had last season's content (valid Dec 20, 2025 to Mar 29, 2026, last season's ¥6,000 list price sold at ¥5,600), so the 2026-27 online price can't be seen yet.",
+ "other_tickets": [
+  {
+   "name": "Morning ticket (opening to 12:30 pm)",
+   "price": "¥6,000"
+  },
+  {
+   "name": "Afternoon ticket (12 pm to closing, on sale from 11:30 am)",
+   "price": "¥5,500"
+  },
+  {
+   "name": "Ropeway return (no skiing)",
+   "price": "¥3,500 (one way ¥2,500)"
+  },
+  {
+   "name": "Single chairlift ride",
+   "price": "¥1,000"
+  },
+  {
+   "name": "SURF&SNOW Hakkaisan + Okutadami Maruyama shared season pass (every day, adults)",
+   "price": "¥86,000 (list price ¥122,000, on sale until Jan 31, 2027)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "SURF&SNOW early-bird 1-day two-use ticket",
+   "detail": "¥9,000 (list price ¥14,000), usable by one person on two days or two people on the same day, so ¥4,500 a use. On sale until Dec 18, 2026 while stocks last, valid Dec 19, 2026 to Mar 28, 2027, from opening to 4 pm. It's a posted paper ticket and SURF&SNOW doesn't post overseas, so you need an account and a Japanese delivery address."
+  },
+  {
+   "way": "Join the Seibu Prince membership for the member price",
+   "detail": "Seibu Prince Global Rewards (SEIBU PRINCE CLUB) member 1-day ticket ¥6,000, ¥1,000 less than the regular ¥7,000. The official site says there's no joining or annual fee and you can join straight away."
+  },
+  {
+   "way": "Official online tickets (KKday)",
+   "detail": "The official online tickets link to a KKday product page, on sale until 11 pm the day before use, paid by credit card or PayPay, with no changes, cancellations or refunds. On Dec 4 the product page was still last season's (last season's ¥6,000 list price sold at ¥5,600), so the 2026-27 price will appear when the product is updated."
+  },
+  {
+   "way": "Bring children of elementary school age or under",
+   "detail": "Lifts are free all season for elementary school age and under; pick up a dedicated ticket at the ticket office."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school age and under are free all season; pick up a dedicated ticket at the ticket office. Preschool children can't ride the chairlifts alone and must be with an adult. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page nor home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day two-use ticket ¥9,000 (list price ¥14,000)",
+   "cond": "On sale until Dec 18 while stocks last; posted paper ticket, not overseas, account required."
+  },
+  {
+   "channel": "KKday (official online seller)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "On Dec 4 the product page still had 2025-26 content (¥5,600, expiring Mar 29, 2026), and the 2026-27 price couldn't be read."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No Hakkaisan lift ticket products found in search."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Hakkaisan lift ticket products found in search."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "Hakkaisan isn't on JR SKISKI's lift ticket package page or home page."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa, then the JR Joetsu line or the Hokuetsu Express Hokuhoku line to Muikamachi Station; the ski area is about 13 km from Muikamachi Station",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Muikamachi Station",
+   "how": "The extended local bus service to the ski area stopped running on Oct 1, 2026; on weekdays you can use Minamiuonuma city's reservation-based shared ride MOSS, but MOSS doesn't allow skis or snowboards on board; at weekends and on public holidays both the local bus (only as far as Yamaguchi) and MOSS don't run",
+   "time": "Not listed on the official site",
+   "price": "MOSS ¥300 to ¥1,000 by distance",
+   "reserve": "Book MOSS by app or phone (from a week to 30 minutes before)"
+  },
+  {
+   "from": "Driving",
+   "how": "Kan-etsu Expressway: 12 km from Muikamachi IC (usually about 20 min), 17 km from Yamato Smart IC, 22 km from Uonuma IC; parking for 1,000 cars",
+   "time": "About 20 min (from Muikamachi IC)",
+   "price": "Winter parking fee not on the official site (it only says free in the green season)",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "It's barely reachable by public transport: the local bus to the ski area stopped on Oct 1, 2026, its replacement MOSS only runs on weekdays and doesn't take ski gear, and nothing runs at weekends. Without a car, work out how to get there from Muikamachi Station first."
+  },
+  {
+   "text": "Seibu Prince membership has no joining fee and saves ¥1,000 on a 1-day ticket, so join before you go."
+  },
+  {
+   "text": "Online tickets (KKday) are only sold until 11 pm the day before use, can't be bought online on the day, and are non-refundable."
+  },
+  {
+   "text": "Lifts are free all season for elementary school age and under, but pick up a dedicated ticket at the ticket office; young children can't ride the chairlifts alone."
+  }
+ ],
+ "unverified": [
+  "The official online tickets (KKday) were still last season's product on Dec 4, so the 2026-27 online price couldn't be read",
+  "The official coupon page (1-day ticket + ¥1,000 on-site voucher, regular ¥7,000, special ¥6,800) gives the period as Dec 20 to Mar 29, last season's dates, possibly not updated, so it isn't used",
+  "How to show Seibu Prince membership and whether overseas residents can join: the membership page on seibuprince.com was blocked by a Cloudflare check and couldn't be read",
+  "The official site doesn't give winter parking fees or taxi fares and times from Muikamachi Station",
+  "The official site doesn't mention an IC ticket card deposit or passes such as the Ikon Pass",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥6,000 (member) / ¥7,000 (window)",
+  "how": "Join the free Seibu Prince membership for the member price",
+  "plat": "KKday has them (the official online seller; this season's content not yet updated)"
+ },
+ "faq": [
+  [
+   "Where are Hakkaisan lift tickets cheapest?",
+   "For 2026-27 a window 1-day ticket is ¥7,000, or ¥6,000 if you join the free Seibu Prince membership. The SURF&SNOW early-bird two-use ticket at ¥9,000 (¥4,500 a use) is cheaper, but it's only sold until Dec 18, 2026 and is a paper ticket posted to a Japanese address."
+  ],
+  [
+   "How do I get from Tokyo to Muikamachi Hakkaisan?",
+   "Take the Joetsu Shinkansen to Echigo-Yuzawa, then the Joetsu line or Hokuhoku line to Muikamachi Station; the ski area is about 13 km from the station. The local bus to the ski area stopped on Oct 1, 2026, and there's no public transport at weekends; by car it's about 20 minutes from Muikamachi IC on the Kan-etsu Expressway."
+  ],
+  [
+   "Do children need lift tickets at Hakkaisan?",
+   "Elementary school age and under are free all season; pick up a dedicated ticket at the ticket office. Preschool children can't ride the chairlifts alone and must be with an adult."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "answer": "Joining the free Seibu Prince membership for the ¥6,000 member price is cheapest, ¥1,000 less than ¥7,000 at the window; the SURF&SNOW early-bird two-use ticket closed on Dec 18."
+  }
+ ],
+ "_h": "999111b4"
+}

@@ -1,0 +1,215 @@
+{
+ "name": "Dynaland",
+ "desc": "Dynaland lift tickets for the 2026-27 season: shared 1-day ticket ¥6,400 at the window, Dynaland-only ticket ¥5,900, and every Wednesday the Dynaland-only ticket is half price at ¥2,950; plus the Nagoya bus + lift ticket package, each with a link to the official source.",
+ "lede": "Dynaland is in Takasu, Gujo city, Gifu, linked at the top to neighbouring Takasu Snow Park, about 1 hour 30 minutes' drive from Nagoya, with direct day-trip bus tours from Nagoya Station every day. From Dec 26 there's night skiing almost every day until 11 pm, so you can carry on after a day's skiing. There are two kinds of ticket: the shared ticket covering both areas and the Dynaland-only ticket, which is half price on Wednesdays.",
+ "answer": "Wednesdays are cheapest: the Dynaland-only 1-day ticket at half price, ¥2,950 (weekday window shared ticket ¥6,400, Dynaland-only ¥5,900); going by bus from Nagoya, the Gifu Bus package at ¥9,200 includes the return highway bus and a shared 1-day ticket, ¥2,800 less than buying separately.",
+ "season": {
+  "text": "Full operation from Dec 5, 2026 (only Pair Lift 1 open Dec 5 to 11); the official site gives no closing date. Night skiing daily Dec 26, 2026 to Mar 21, 2027 (except Dec 31 and Jan 1)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Takasu Snow Park + Dynaland shared 1-day ticket)"
+  },
+  {
+   "period": "All season (Dynaland-only 1-day ticket, Dynaland only)"
+  },
+  {
+   "period": "Dynaland half-price day every Wednesday (except Dec 30, Dynaland-only 1-day ticket)"
+  },
+  {
+   "period": "Opening period Dec 5 to 11, 2026 (only Pair Lift 1 and a 650 m beginner run)"
+  }
+ ],
+ "day_note": "Official prices don't differ between weekdays and holidays: window 1-day tickets are ¥6,400 shared and ¥5,900 Dynaland-only, plus a ¥500 IC ticket card deposit. The official online ticket shop (LIPACA) sold a shared early-bird 1-day ticket at ¥4,500 in November, which ended on Nov 30, and on Dec 4 the ticket page showed no tickets on sale.",
+ "other_tickets": [
+  {
+   "name": "Shared 2-day ticket",
+   "price": "¥10,600 (excluding night skiing)"
+  },
+  {
+   "name": "Shared afternoon ticket (12 pm to 4:30 pm)",
+   "price": "¥5,200"
+  },
+  {
+   "name": "Dynaland-only 5-hour ticket (weekends and holidays only)",
+   "price": "¥5,100"
+  },
+  {
+   "name": "Afternoon + night ticket (12 pm to 11 pm, Takasu also skiable before 4:30 pm)",
+   "price": "¥5,700"
+  },
+  {
+   "name": "Night ticket (6 pm to 11 pm) / late night ticket (9 pm to 11 pm)",
+   "price": "¥3,900 / ¥2,500"
+  },
+  {
+   "name": "Parent-and-child 1-day ticket (1 adult + 1 child)",
+   "price": "Shared ¥7,100; Dynaland-only ¥6,800"
+  },
+  {
+   "name": "Pair-lift-only 1-day ticket (Pair Lift 1 and the beginner lift, Jan 4 to Mar 14 only)",
+   "price": "¥3,800"
+  },
+  {
+   "name": "TAKASU MOUNTAINS six-resort shared 1-day ticket (Takasu, Dynaland, Hirugano Kogen, Washigatake, Whitepia Takasu, Gujo Vacance Village)",
+   "price": "¥6,900 (excluding night skiing)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Dynaland half-price Wednesdays",
+   "detail": "Every Wednesday the Dynaland-only 1-day ticket is ¥2,950 (except Dec 30), valid only in the Dynaland area and not upgradable to a shared ticket."
+  },
+  {
+   "way": "Only skiing Dynaland? Buy the Dynaland-only ticket",
+   "detail": "Dynaland-only 1-day ticket ¥5,900, ¥500 less than the ¥6,400 shared ticket; Dynaland-only tickets, Dynaland-only 5-hour tickets, half-price day tickets and night tickets aren't valid at Takasu Snow Park."
+  },
+  {
+   "way": "Gifu Bus 'Takasu Mountains ski ticket' ([ja:タカスマウンテンズスキーきっぷ])",
+   "detail": "Return highway bus Meitetsu Bus Center (Nagoya) to Kosoku Hirugano Kogen + Takasu / Dynaland shared 1-day ticket ¥9,200 (one way ¥6,800); separately, the bus is ¥2,800 one way × 2 + ¥6,400 = ¥12,000. Valid Dec 19, 2026 to Mar 22, 2027, adult price only. Book online on Highway Bus.com (no seat selection), or buy at the Meitetsu Bus Center window or by phone; pay the ¥500 IC deposit when exchanging for the lift ticket. Change at the bus stop to the free shuttle to the ski area."
+  },
+  {
+   "way": "Day-trip bus tours from Nagoya (Sanco Tripal Tour)",
+   "detail": "Leaving from Nagoya Station's Taiko-dori exit, including return bus + Dynaland-only 1-day ticket, adults ¥7,800 to ¥10,300 (weekdays ¥9,600, weekends and holidays ¥10,300); add ¥500 for a shared ticket. Departures Dec 5, 2026 to Mar 27, 2027, running with a minimum of 1 person."
+  },
+  {
+   "way": "Opening period 1-day ticket",
+   "detail": "Dec 5 to 11, 2026, 1-day ticket ¥4,900, but only Pair Lift 1 and a 650 m beginner run are open, with free parking."
+  }
+ ],
+ "deposit": {
+  "text": "IC ticket cards such as 1-day tickets carry an extra ¥500 deposit, refunded when returned; not refunded if bent or lost. If you forget to return it, you can still get the refund on your next visit within the season."
+ },
+ "kids_senior": {
+  "text": "Children (age 4 to elementary school) shared 1-day ticket ¥2,400, under 4 no ticket needed; junior high school to 18 'junior and senior high school discount' ¥4,200; 60 and over 'senior discount' ¥5,400 at weekends and on holidays, ¥4,800 on weekdays. Junior and senior high school students and seniors must show ID with date of birth."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. There are local Japanese season passes: the TAKASU MOUNTAINS five-resort pass and the MACEARTH JAPAN shared pass (advance sales only)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (LIPACA, asoview! system)",
+   "status": "Not found",
+   "cond": "Sold a shared early-bird 1-day ticket at ¥4,500 (list price ¥6,400) in November, ending Nov 30; on Dec 4 the ticket page showed no tickets on sale. On Nov 27 the official site announced LIPACA sales were suspended due to a gate system problem."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Takasu / Dynaland shared 1-day ¥4,500 (list price ¥6,400)",
+   "cond": "Only sold until Dec 4, 2026, while stocks last; a posted physical ticket card (straight through the gates, no deposit), not sent overseas; junior high school age and up, account required."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The shop page still lists the ¥4,500 early-bird, but the ticket page shows no tickets on sale (Dec 4)."
+  },
+  {
+   "channel": "Gifu Bus highway bus + lift ticket package",
+   "status": "On sale",
+   "price": "Return from Nagoya ¥9,200, one way ¥6,800 (including shared 1-day ticket)",
+   "cond": "See how to buy above; valid Dec 19 to Mar 22."
+  },
+  {
+   "channel": "Sanco Tripal Tour bus tours",
+   "status": "On sale",
+   "price": "¥7,800 to ¥10,300 (including return bus + Dynaland-only 1-day ticket)",
+   "cond": "From Nagoya, see how to buy above."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Dynaland attraction page has no activity plan page."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The page couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagoya (by car)",
+   "how": "About 10 min from Takasu IC on the Tokai-Hokuriku Expressway",
+   "time": "About 1 hr 30 min (about 110 km)",
+   "price": "Parking ¥1,000 (free in the opening period, Dec 5 to 11)",
+   "reserve": "Not needed; snow tyres or chains required"
+  },
+  {
+   "from": "Nagoya (highway bus + free shuttle)",
+   "how": "Gifu Bus Nagoya - Shirakawa-go line from the Meitetsu Bus Center to [ja:高速蛭野高原] (Hirugano Kogen service area), then the TAKASU free shuttle bus. Official example: leave Nagoya 7:50, arrive 9:32, shuttles leave 9:55 to 10:40; return leaves 16:42, back in Nagoya 18:41",
+   "time": "About 1 hr 40 min by highway bus, plus the shuttle",
+   "price": "Highway bus ¥2,800 one way; shuttle free (runs Dec 19, 2026 to Mar 22, 2027)",
+   "reserve": "Highway bus can be booked online; early and late shuttles in February may be fully booked"
+  },
+  {
+   "from": "Nagoya (bus tour)",
+   "how": "Sanco Tripal Tour: meet at JR Nagoya Station Taiko-dori exit 7:20, depart 7:50, arrive about 9:50; leave 17:10, back in Nagoya about 19:10",
+   "time": "About 2 hours",
+   "price": "¥7,800 to ¥10,300 (including 1-day ticket)",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Takayama",
+   "how": "Gifu Bus Gifu - Takayama line from Takayama Nohi Bus Center to [ja:高速蛭野高原], then the free shuttle bus",
+   "time": "About 40 min by highway bus, plus the shuttle",
+   "price": "¥2,000 one way",
+   "reserve": "Highway bus can be booked online"
+  },
+  {
+   "from": "Osaka",
+   "how": "The official site lists Quick Liner (Rad Kanko) night and morning bus tours from Shin-Osaka; about 3 hr 20 min by car",
+   "time": "Morning tour leaves Shin-Osaka 7:00, arrives about 11:00",
+   "price": "2026-27 prices to be confirmed",
+   "reserve": "Booking required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥4,500 November early-bird has ended, and on Dec 4 the official ticket page had no tickets on sale, so for now you basically buy at the window."
+  },
+  {
+   "text": "Wednesday half-price tickets and Dynaland-only tickets are only valid at Dynaland; to ski neighbouring Takasu, buy the shared ticket; in bad weather the two may not be connected at the top."
+  },
+  {
+   "text": "Night skiing, 'Yoru Dyna' ([ja:ヨルダイナ]), runs daily until 11 pm from Dec 26 to Mar 21 (except Dec 31 and Jan 1, last ride 10:30 pm); 1-day tickets, shared tickets and six-resort shared tickets don't include night skiing, which must be bought separately."
+  },
+  {
+   "text": "At weekends and on holidays Dec 19 to Mar 14, and Dec 29 to Jan 3, it opens at 6 am (7 am on Jan 1), so arrive early for a few extra hours of skiing."
+  },
+  {
+   "text": "Going by highway bus, change to the free shuttle at the Hirugano Kogen service area; the driver won't remind you. To return to Nagoya, board at the 'up line' ([ja:上り線]) stop."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give the 2026-27 closing date",
+  "The official price page doesn't say whether prices include tax",
+  "The official online ticket shop (LIPACA) had no tickets on sale on Dec 4, and the official site doesn't say whether regular 1-day tickets will be listed later",
+  "The asoview! shop page still lists the ¥4,500 early-bird, but the ticket page shows no tickets on sale, so the two don't match",
+  "The departure calendar on the Quick Liner bus tour page from Osaka looks like last season's (it marks Jan 12 as a holiday), so 2026-27 prices are to be confirmed",
+  "The Lawson Ticket page couldn't be reached, and nothing was found on jalan activities",
+  "The official ticket page says 19 to 22 year olds who register as free members can get half-price tickets; eligibility, and whether overseas visitors can use it, weren't checked",
+  "Official news mentions a TAKASU MOUNTAINS 10-hour ticket, but the price page doesn't give its price",
+  "The shuttle bus timetable towards Dynaland is complex, so follow the official timetable"
+ ],
+ "ov": {
+  "price": "¥5,900 (Dynaland-only, window) / ¥6,400 (shared with Takasu, window); ¥2,950 on Wednesdays",
+  "how": "On Wednesdays buy the half-price Dynaland-only ticket; from Nagoya, use the Gifu Bus package",
+  "plat": "KKday has bus + lift ticket packages"
+ },
+ "faq": [
+  [
+   "Where are Dynaland lift tickets cheapest?",
+   "Wednesdays are cheapest: the Dynaland-only 1-day ticket at half price, ¥2,950 (except Dec 30). On other days the window shared 1-day ticket is ¥6,400 and the Dynaland-only ticket ¥5,900. The official ¥4,500 November early-bird ended on Nov 30, and SURF&SNOW's ¥4,500 was only sold until Dec 4, 2026, as a physical ticket posted to a Japanese address."
+  ],
+  [
+   "How do I get from Nagoya to Dynaland?",
+   "About 1 hour 30 minutes by car. Without a car, take a Sanco Tripal Tour bus tour, leaving Nagoya Station at 7:50 and arriving about 9:50, ¥7,800 to ¥10,300 including a 1-day ticket; or take the Gifu Bus highway bus to Kosoku Hirugano Kogen and change to the free shuttle, with a return bus + shared 1-day ticket package at ¥9,200 from Dec 19, 2026 to Mar 22, 2027."
+  ],
+  [
+   "Can I share lift tickets between Dynaland and Takasu Snow Park?",
+   "The ¥6,400 shared 1-day ticket covers both, which are linked at the top; the ¥5,900 Dynaland-only ticket, Wednesday half-price tickets and night tickets are only valid at Dynaland. In bad weather or poor snow the two may not be connected."
+  ]
+ ],
+ "_h": "802dd599"
+}

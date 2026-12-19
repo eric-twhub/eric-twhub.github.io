@@ -1,0 +1,197 @@
+{
+ "name": "Zao Onsen",
+ "desc": "Zao Onsen Ski Resort lift tickets for the 2026-27 season: the all-mountain 1-day ticket comes in four periods, ¥9,000 at the window in peak season and ¥8,800 on asoview!, linked from the official site; from opening to Dec 18 and from Apr 1 it's only ¥4,800. Each item with a link to the official source.",
+ "lede": "Zao Onsen Ski Resort sits above a hot spring town in Yamagata city, about 40 minutes by bus from JR Yamagata Station, with direct buses from Sendai Station too, so you can soak in a hot spring after skiing. The area near the summit is famous for its snow monsters (rime-covered trees), and the ropeways and chairlifts are all covered by the all-mountain ticket. Prices come in opening, regular, peak and spring periods, and a 1-day ticket at the start and end of the season is less than half the peak price.",
+ "answer": "From the regular period through peak season, buying on asoview!, linked from the official site, is cheapest: ¥200 less than the window for a 1-day ticket (peak ¥8,800, window ¥9,000). To save more, go between opening and Dec 18 or from Apr 1, when it's ¥4,800 at the window.",
+ "season": {
+  "text": "Opening planned for Dec 12, 2026 (part of the Chuo run has been open since Nov 28); opening to Dec 18 is the opening period. The season runs at most until May 5, 2027 (the end-of-season period from Apr 1), depending on snow"
+ },
+ "tax": "The official price table says consumption tax included ([ja:消費税込み]).",
+ "day_adult": [
+  {
+   "period": "Opening (opening to Dec 18)"
+  },
+  {
+   "period": "Regular (Dec 19 to 25, Jan 4 to 29 and Mar 1 to 14, 2027)"
+  },
+  {
+   "period": "Peak (Dec 26 to Jan 3 and Jan 30 to Feb 28)"
+  },
+  {
+   "period": "Spring (Mar 15 to 31)"
+  },
+  {
+   "period": "End of season (Apr 1 to May 5)"
+  }
+ ],
+ "day_note": "All-mountain 1-day ticket, valid on the ropeways ([ja:ロープウェイ]), the [ja:蔵王スカイケーブル] and the chairlifts; on night skiing days it also covers night skiing on the Uenodai run. At the window adults are high school age (16) up to 59; asoview! says adults are 18 to 59. The online price is from the asoview! booking page linked from the official price page, which only sells tickets for Dec 19 to Mar 31.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (regular / peak / spring)",
+   "price": "Adults and seniors ¥6,600 / ¥7,400 / ¥5,700 (not sold in the opening and end-of-season periods)"
+  },
+  {
+   "name": "2-day ticket (2 consecutive days, regular / peak / spring)",
+   "price": "Window ¥15,900 / ¥17,900 / ¥13,900; asoview! ¥15,500 / ¥17,500 / ¥13,500"
+  },
+  {
+   "name": "3-day ticket (3 consecutive days, regular / peak / spring)",
+   "price": "Window ¥23,800 / ¥26,800 / ¥20,800; asoview! ¥23,200 / ¥26,200 / ¥20,200"
+  },
+  {
+   "name": "Night ticket (Uenodai run 5 pm to 9 pm, daily Dec 25 to Feb 28, plus Mar 6 and 7)",
+   "price": "Adults ¥3,000; junior high age and under ¥1,500"
+  },
+  {
+   "name": "Points ticket (1 to 8 points) / 10-point ticket",
+   "price": "¥600 a point; ¥4,800 for 10 points (a ropeway ride is 3 points)"
+  },
+  {
+   "name": "Monster Pass (chairlift + ropeway 1-day ticket with extras, sold on asoview!)",
+   "price": "Price not on the official site and couldn't be read on asoview!"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go in the opening or end-of-season period",
+   "detail": "From opening to Dec 18 and Apr 1 to May 5, a 1-day ticket is ¥4,800 for adults and ¥2,400 for junior high age and under, about half the ¥9,000 peak price. But whether you can ski, and how many runs are open, depends on the snow."
+  },
+  {
+   "way": "Book on asoview!, linked from the official site",
+   "detail": "1-day ticket ¥7,800 in the regular period, ¥8,800 in peak season and ¥6,800 in spring, each ¥200 less than the window; 2-day and 3-day tickets are ¥400 to ¥600 cheaper (adults only). You need an asoview! account; after buying, take the QR code to the ticket machine at the ticket office. Cancellations are requested through a form."
+  },
+  {
+   "way": "With children, pick a 'Kids ski day'",
+   "detail": "1-day tickets for junior high age and under are ¥1,000 on these 2027 dates: Jan 16, 17, 23, 24; Feb 11, 23; Mar 6, 7, 13, 14, 20, 21, 22, 27, 28. Valid for night skiing too."
+  },
+  {
+   "way": "60 and over and high school students: senior or high school tickets",
+   "detail": "1-day ¥7,200 in the regular period, ¥8,100 in peak season and ¥6,300 in spring; bring ID showing age or student status."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says tickets are IC cards that go straight through the gates, but doesn't mention an IC card deposit."
+ },
+ "kids_senior": {
+  "text": "Children (junior high age and under) 1-day: ¥4,000 regular, ¥4,500 peak, ¥3,500 spring, ¥2,400 in the opening and end-of-season periods; on asoview! ¥3,900 regular, ¥4,400 peak and ¥3,400 spring. ¥1,000 on Kids ski days. Seniors are 60 and over: 1-day ¥7,200 regular, ¥8,100 peak and ¥6,300 spring. The official site doesn't say whether preschool children ride free."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective (neither the price page nor the home page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (linked from the official site)",
+   "status": "On sale",
+   "price": "1-day ¥6,800 to ¥8,800",
+   "cond": "¥200 less than the window; tickets for Dec 19 to Mar 31, account required. There's also a Monster Pass whose price couldn't be read."
+  },
+  {
+   "channel": "WAmazing Snow (linked from the official site)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site says 1-, 2- and 3-day tickets are sold Nov 1, 2026 to Mar 31, 2027; the WAmazing product page price couldn't be read, and its Q&A still says this season is being prepared."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the only Yamagata resort on the lift ticket sales list was Tengendai Kogen, not Zao Onsen."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "The JR SKISKI page lists Zao Onsen, but it links to dynamic Shinkansen + hotel packages that don't say they include lift tickets."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only a resort profile, reviews and hotel plans, no lift ticket products."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page wouldn't open from Taiwan."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Yamagata Shinkansen to JR Yamagata Station, then a bus to Zao Onsen",
+   "time": "From 2 hr 22 min by Shinkansen, then about 40 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately"
+  },
+  {
+   "from": "Yamagata Station",
+   "how": "Bus from stop 1 at JR Yamagata Station to the Zao Onsen bus terminal",
+   "time": "About 40 min",
+   "price": "Not listed on the resort's official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Sendai Station",
+   "how": "Express bus direct from stop 76 at Sendai Station east exit to the Zao Onsen bus terminal (Yamako Bus and Miyagi Kotsu), departing 8:00, 9:00 and 10:00, plus 7:00 on weekends, holidays and Dec 29 to Jan 3; returning 15:30, 16:30 and 17:30 (extra departure 10:30)",
+   "time": "About 1 hr 25 min",
+   "price": "Adults ¥2,800 one way, children ¥1,400, no return discount",
+   "reserve": "Booking required, opening 1 month ahead, via [ja:発車オーライネット] or by phone; runs Dec 19, 2026 to Mar 14, 2027"
+  },
+  {
+   "from": "Yamagata Airport",
+   "how": "Airport shuttle bus via JR Yamagata Station to the resort, or the [ja:おいしい山形空港観光ライナー] sightseeing liner",
+   "time": "Shuttle about 1 hr 5 min; sightseeing liner about 1 hour",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Sendai Airport",
+   "how": "Sendai Airport line to JR Sendai Station, the JR Senzan line to Yamagata Station, then the bus",
+   "time": "About 1 hr 57 min to Yamagata Station",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "In the opening period (to Dec 18) and from Apr 1 a 1-day ticket is only ¥4,800, but open runs depend on the snow; in early December only part of the Chuo run is open."
+  },
+  {
+   "text": "asoview! online tickets are only ¥200 cheaper per day and need a Japanese account first; if you decide at short notice, buying at the window makes little difference."
+  },
+  {
+   "text": "The direct bus from Sendai is ¥2,800 one way with no return discount, needs a booking (opening a month ahead) and only runs Dec 19 to Mar 14."
+  },
+  {
+   "text": "On night skiing days a 1-day ticket also covers the Uenodai run until 9 pm (daily Dec 25 to Feb 28, plus Mar 6 and 7), so there's no need for a separate night ticket."
+  },
+  {
+   "text": "Credit cards, e-money and PayPay are only accepted at some ticket windows (Uenodai Sky Cable station, Jupia, the Zao Ropeway base station, the Chuo Ropeway Onsen station and a few chairlift windows); bring cash for the others."
+  }
+ ],
+ "unverified": [
+  "The Kids ski day dates in the official price table (Jan 17, 18, 24, 25, Mar 7, 8 and others) differ from the text above it, the PDF price table and asoview!, and look like last season's; this page uses the 2027 dates that the text, PDF and asoview! agree on",
+  "WAmazing Snow's price couldn't be read, and its Q&A still says this season is being prepared, which doesn't match the official site's Nov 1 sale date",
+  "The Monster Pass price and extras couldn't be read (the asoview! page needs JavaScript to display them)",
+  "Whether opening-period (to Dec 18) and post-Apr 1 tickets can be bought online: asoview! only sells Dec 19 to Mar 31",
+  "The official site doesn't mention an IC card deposit or say whether preschool children ride free",
+  "The resort's official site doesn't give the bus fare from Yamagata Station to Zao Onsen, and Yamako Bus's site wouldn't open from Taiwan",
+  "The Lawson Ticket search page wouldn't open from Taiwan"
+ ],
+ "ov": {
+  "price": "¥4,800 (window in the opening period and from April); peak ¥8,800 (online) / ¥9,000 (window)",
+  "how": "Dec 19 to Mar 31, buy on asoview!, linked from the official site, ¥200 cheaper; at the start and end of the season, ¥4,800 at the window",
+  "plat": "No lift tickets found (rentals and a bus from Narita)"
+ },
+ "faq": [
+  [
+   "Where are Zao Onsen lift tickets cheapest?",
+   "From Dec 19 to Mar 31, buy on asoview!, linked from the official site: a 1-day ticket is ¥7,800 in the regular period, ¥8,800 in peak season and ¥6,800 from Mar 15, each ¥200 less than the window. From opening to Dec 18 and from Apr 1 it's only ¥4,800 at the window, but conditions depend on the snow."
+  ],
+  [
+   "How do I get from Sendai to Zao Onsen Ski Resort?",
+   "An express bus runs from stop 76 at Sendai Station east exit direct to Zao Onsen, about 1 hr 25 min, ¥2,800 one way, booking required; it runs Dec 19, 2026 to Mar 14, 2027. You can also take the JR Senzan line to Yamagata Station and a bus from there, about 40 minutes."
+  ],
+  [
+   "When is peak season at Zao Onsen in 2026-27, and how much is a 1-day ticket?",
+   "Peak season is Dec 26, 2026 to Jan 3, 2027 and Jan 30 to Feb 28, when an adult 1-day ticket is ¥9,000 at the window; it's ¥8,000 in the regular period (Dec 19 to 25, Jan 4 to 29 and Mar 1 to 14) and ¥7,000 from Mar 15 to 31."
+  ]
+ ],
+ "_h": "58a1f27d"
+}

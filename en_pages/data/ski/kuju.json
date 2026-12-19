@@ -1,0 +1,174 @@
+{
+ "name": "Kuju Ski Resort (Kokonoe Forest Park Ski Resort)",
+ "desc": "Kuju Ski Resort lift tickets for the 2026-27 season: 8-hour set ticket ¥6,500 on weekdays and ¥7,000 at weekends, with a ¥500 IC card deposit included and refunded when you return the card; online sales are new this season and still in preparation, each with a link to the official source.",
+ "lede": "Kuju Ski Resort is in the mountains of Kokonoe town, Oita, one of the largest ski areas in Kyushu, relying on snowmaking machines for artificial snow, about 2 hours' drive from Fukuoka or Kumamoto and about 1 hour from Oita. Tickets are 'chairlift + admission' sets priced by the hour, ¥500 cheaper on weekdays than at weekends, and the price includes a ¥500 deposit refunded when you return the card.",
+ "answer": "Weekdays are cheapest: 8-hour set ticket ¥6,500 (weekends ¥7,000), so ¥6,000 net after the ¥500 card refund; online sales are only starting this season and weren't on sale yet on Dec 4.",
+ "season": {
+  "text": "Originally planned to open Dec 11, 2026, the official site announced on Dec 1 a delay to Friday Dec 18; operating until about the end of March, open every day. Night skiing only on Saturdays, Sundays and public holidays in January and February, until 8 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Saturdays, Sundays and public holidays"
+  }
+ ],
+ "day_note": "The official site has no ticket called a '1-day ticket'; the closest is the '8-hour set ticket' ([ja:8時間セット券], chairlift + admission, 8 hours from first entry). Prices include a ¥500 IC ticket card deposit, refunded when you return the card at the service counter on the way home. On weekend days with night skiing there's also an all-day ticket.",
+ "other_tickets": [
+  {
+   "name": "All-day long set ticket ([ja:終日ロングセット券], only sold on Saturdays, Sundays and public holidays with night skiing)",
+   "price": "¥7,500"
+  },
+  {
+   "name": "4-hour set ticket ([ja:4時間セット券])",
+   "price": "Weekdays ¥5,500; Saturdays, Sundays and public holidays ¥6,000"
+  },
+  {
+   "name": "Admission ticket (entry only, with the snow escalator for practice)",
+   "price": "¥2,500; preschool children free with a parent"
+  },
+  {
+   "name": "Single chairlift ride (loaded onto the admission ticket)",
+   "price": "¥500; unused rides not refunded"
+  },
+  {
+   "name": "2026-27 season pass (adults 18 and over)",
+   "price": "Dec 12 to 31 ¥55,000; from Jan 1 ¥50,000 (the ¥50,000 early-bird closed on Nov 30)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on a weekday",
+   "detail": "8-hour set ticket ¥6,500 on weekdays, ¥7,000 on Saturdays, Sundays and public holidays; 4-hour set ticket ¥5,500 on weekdays, ¥6,000 at weekends."
+  },
+  {
+   "way": "Half a day? Buy the 4-hour ticket",
+   "detail": "¥5,500 on weekdays, ¥1,000 less than the 8-hour set ticket. Upgrading a 4-hour ticket to 8 hours or all day means paying the difference plus a ¥500 fee, with validity still counted from first entry."
+  },
+  {
+   "way": "Remember to return the IC card",
+   "detail": "The price includes a ¥500 deposit, refunded when you return the card at the service counter in the center building; instead of the cash, you can exchange it at a discount for soft-serve ice cream or yogurt drink."
+  },
+  {
+   "way": "Official online tickets (new this season)",
+   "detail": "The official site says from this season you can buy online in advance and collect at a dedicated ticket machine on site, but on Dec 4 the ticket page still said 'in preparation', and the official site doesn't give the online price or sales start date."
+  }
+ ],
+ "deposit": {
+  "text": "The ¥500 IC ticket card deposit is included in the price and refunded when you return the card at the service counter in the center building."
+ },
+ "kids_senior": {
+  "text": "8-hour set ticket: seniors (60 and over) ¥6,000 on weekdays, ¥6,500 at weekends; elementary school ¥3,500 on weekdays, ¥4,000 at weekends; preschool ¥2,500. Weekend all-day ticket: seniors ¥7,000, elementary school ¥5,000, preschool ¥3,500. Adult prices apply from junior high school age. Senior tickets require ID showing date of birth."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or similar international passes."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official site says online sales start this season, but the ticket page showed 'in preparation' on Dec 4."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 product results for both the kana spelling and [ja:九重]."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "No lift ticket pages for this ski area were found, and the official site doesn't mention these two channels."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be opened from the connection used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Fukuoka (by car)",
+   "how": "Kokonoe IC on the Oita Expressway, up via the Shikisai Road and Sujiyu Onsen",
+   "time": "About 2 hours",
+   "price": "Not listed on the official site; parking free (about 1,500 spaces)",
+   "reserve": "Not needed; carry chains or winter tyres"
+  },
+  {
+   "from": "Hakata Station (train)",
+   "how": "JR limited express 'Yufu 1' direct to Bungo-Nakamura Station (leaves Hakata 7:43, arrives 9:45), then the ski area's free shuttle bus",
+   "time": "About 2 hours by train",
+   "price": "Train fare not on the official site; shuttle free",
+   "reserve": "The shuttle is reservation only, one bus a day at 9:45, until full; the official site says the 2026-27 booking form opens in early December"
+  },
+  {
+   "from": "Oita Station or Yufuin Station (train)",
+   "how": "From Oita, limited express 'Yufu 2' at 8:20, arriving Bungo-Nakamura 9:24; from Yufuin, the 9:24 local train arriving 9:42, then the free shuttle bus",
+   "time": "About 1 hour from Oita, about 18 min from Yufuin",
+   "price": "Not listed on the official site",
+   "reserve": "Shuttle booking required"
+  },
+  {
+   "from": "Oita or Yufuin (by car)",
+   "how": "Yufuin IC on the Oita Expressway, then the Yamanami Highway to Sujiyu Onsen",
+   "time": "About 1 hour from Oita",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Kumamoto (by car)",
+   "how": "Route 57 then the Yamanami Highway via Senomoto",
+   "time": "About 2 hours",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The price includes a ¥500 IC card deposit, so remember to return the card at the service counter before leaving, or you effectively pay ¥500 more."
+  },
+  {
+   "text": "This season's opening was pushed back from Dec 11 to Dec 18; the ski area relies on artificial snow, and in early December the official site showed 0 cm of snow, so check the official announcements before going in mid to late December."
+  },
+  {
+   "text": "The free shuttle has only one bus a day, at 9:45, booking required and closing when full; if coming by train, book as early as possible."
+  },
+  {
+   "text": "Driving up requires chains; if you forget them, the official site says the Makinoto Pass rest house sells and fits them on site."
+  },
+  {
+   "text": "The ¥7,500 weekend all-day ticket is only sold on night skiing days (Saturdays, Sundays and public holidays in January and February), and chairlift 2 doesn't run during night skiing."
+  }
+ ],
+ "unverified": [
+  "The official price table doesn't state the season year (the season pass on the same page says 2026-2027); 8-hour and 4-hour set ticket prices are as on the page on Dec 4",
+  "The official site doesn't give the online price or sales start date, and on Dec 4 the ticket page said 'in preparation'",
+  "The official site doesn't state the free shuttle's pick-up point (the train services all go to Bungo-Nakamura Station)",
+  "Train times are from the ski area's official site and weren't checked against the JR Kyushu timetable; the official site doesn't give train fares",
+  "Window season pass sales start: the price page says Dec 12, the season pass page Dec 11, and opening was later delayed to Dec 18",
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't give public transport from Fukuoka Airport or Beppu",
+  "No sales pages were found on asoview! or jalan; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥6,500 (weekday window) / ¥7,000 (weekends)",
+  "how": "Go on a weekday, and get ¥500 back when you return the card",
+  "plat": "KKday and Klook have bus day trips"
+ },
+ "faq": [
+  [
+   "How much are Kuju Ski Resort lift tickets?",
+   "For 2026-27, the adult 8-hour set ticket (chairlift + admission) is ¥6,500 on weekdays and ¥7,000 on Saturdays, Sundays and public holidays, and the 4-hour ticket is ¥5,500 on weekdays. Prices include a ¥500 IC card deposit, refunded when you return the card."
+  ],
+  [
+   "When does Kuju Ski Resort open?",
+   "Originally Dec 11, 2026, the official site announced on Dec 1 a delay to Friday Dec 18, operating until about the end of March. Night skiing is only on Saturdays, Sundays and public holidays in January and February, until 8 pm."
+  ],
+  [
+   "How do I get from Hakata to Kuju Ski Resort by train?",
+   "Take the JR limited express 'Yufu 1' from Hakata at 7:43, arriving at Bungo-Nakamura Station at 9:45, then the ski area's free shuttle bus. The shuttle has only one bus a day at 9:45, reservation only, and the official site says the 2026-27 booking form opens in early December."
+  ]
+ ],
+ "_h": "7a234cf6"
+}

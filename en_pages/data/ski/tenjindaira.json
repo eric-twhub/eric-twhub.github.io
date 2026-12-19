@@ -1,0 +1,165 @@
+{
+ "name": "Tanigawadake Tenjindaira (Mt.T by Hoshino Resorts)",
+ "desc": "Tanigawadake Tenjindaira (Mt.T) lift tickets for the 2026-27 season: skiing from Dec 19, ¥9,000 for a 1-day ticket at the window and ¥6,000 for the spring ticket from Mar 10; from Jan 9 to Feb 28 only a limited, reservation-only ¥14,000 ticket, 150 a day. With the direct bus from Jomo-Kogen Station and links to the official source.",
+ "lede": "Tanigawadake Tenjindaira is now run by Hoshino Resorts and renamed 'Mt.T': the ropeway takes you up to about 1,500 m, and the official site gives 1,500 cm of annual snowfall and slopes of 15 to 38 degrees, aimed at intermediate and advanced skiers after powder. From Tokyo, take the Joetsu Shinkansen to Jomo-Kogen Station and the morning direct bus, about 2 hours at fastest. Prices aren't about online discounts but about choosing dates: in January and February it's limited to 150 people a day at ¥14,000 for a 1-day ticket, while the spring ticket from Mar 10 is only ¥6,000.",
+ "answer": "There's no online discount: a window 1-day ticket is ¥9,000 from Dec 19 to Jan 8 and Mar 1 to 9, and the spring ticket from Mar 10 to Apr 4 is cheapest at ¥6,000; from Jan 9 to Feb 28 there's only the 'Ultimate 1Day Pass' at ¥14,000, booked in advance on Webket (150 people a day).",
+ "season": {
+  "text": "Ski area Dec 19, 2026 to Apr 4, 2027; the ropeway runs for sightseeing from Dec 5"
+ },
+ "tax": "Neither the Mt.T price page, the season announcement nor the Webket ticket page says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Dec 19 to Jan 8, Mar 1 to 9"
+  },
+  {
+   "period": "Jan 9 to Feb 28 (Ultimate 1Day Pass, 150 a day, reservation required)"
+  },
+  {
+   "period": "Spring, Mar 10 to Apr 4 (spring ticket)"
+  }
+ ],
+ "day_note": "1-day ticket covering the ropeway and chairlifts. Webket currently only sells the Ultimate 1Day Pass for Jan 9 to Feb 28, and the official site says other dates are bought on site. Anyone taking skis or a board up on the ropeway needs a lift ticket from here, whether or not they ski in the ski area; sightseeing ropeway tickets can't be used.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (Dec 19 to Apr 4)",
+   "price": "¥6,000"
+  },
+  {
+   "name": "Elementary school 1-day ticket (all season)",
+   "price": "¥2,000; reservation required Jan 9 to Feb 28"
+  },
+  {
+   "name": "Season pass (150 only)",
+   "price": "¥100,000; holders need no reservation Jan 9 to Feb 28, with perks at TOMAMU and NEKOMA"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go from Mar 10",
+   "detail": "From Mar 10 to Apr 4 the spring ticket is ¥6,000, ¥3,000 less than the ¥9,000 1-day ticket in December and early March, and ¥8,000 less than ¥14,000 in January and February."
+  },
+  {
+   "way": "Afternoons only",
+   "detail": "The ¥6,000 afternoon ticket is available all season (Dec 19 to Apr 4), and even in January and February it's much cheaper than the ¥14,000 1-day ticket. The official site doesn't say what time afternoon tickets start."
+  },
+  {
+   "way": "Avoid Jan 9 to Feb 28",
+   "detail": "In this period only the ¥14,000 Ultimate 1Day Pass is sold, 150 a day, booked in advance on Webket (account required, VISA, Mastercard and JCB credit cards only). From Dec 19 to Jan 8 and Mar 1 to 9 a 1-day ticket is ¥9,000 with no booking."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the season announcement mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥2,000, the same all season, with reservation required Jan 9 to Feb 28 (the official English site says ages 7 to 12). The official site doesn't say what applies to preschool children or whether there's a senior ticket."
+ },
+ "passes": {
+  "text": "The official English site says Ikon Pass holders need no reservation Jan 9 to Feb 28; it doesn't say how many days or how to redeem, and the Japanese pages don't mention it. The Epic Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "Webket (online tickets linked from the official site)",
+   "status": "On sale",
+   "price": "Ultimate 1Day Pass ¥14,000 (Jan 9 to Feb 28)",
+   "cond": "Only this ticket; other dates on site. Register a Webket account first, VISA, Mastercard and JCB credit cards only, and collect the ticket from the ticket machines on site. Cancellation is allowed until the day of use, and if the lifts stop or the weather is bad you can cancel by noon on the day."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "No products for [ja:谷川], [ja:天神平] or Mt.T."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "The Tanigawadake Joch asoview! page only has season pass applications, afternoon tea ropeway plans and the like, no 1-day tickets."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The 'Tanigawadake Joch by Hoshino Resorts' page says there are no bookable plans."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "This ski area isn't on JR SKISKI's resort list or day-trip pages."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from this machine, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Jomo-Kogen Station, then the Kanetsu Kotsu direct bus (one bus in the morning, outbound only)",
+   "time": "About 75 min by Shinkansen; the bus leaves 7:58 and arrives 8:33 (official example: leave Tokyo 6:36)",
+   "price": "Bus ¥2,000 one way for adults, ¥1,000 for children; Shinkansen fare not on the official site",
+   "reserve": "The official site doesn't say whether the bus needs booking; runs Dec 5 to Apr 4"
+  },
+  {
+   "from": "Jomo-Kogen Station (regular local bus)",
+   "how": "Kanetsu Kotsu Minakami line, via Minakami Station, to the [ja:谷川岳 Joch] stop",
+   "time": "About 45 min (for example, leaves 9:30, arrives 10:15)",
+   "price": "¥1,600 (fare table of Oct 1, 2025)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Minakami Station",
+   "how": "Kanetsu Kotsu local bus to the [ja:谷川岳 Joch] stop",
+   "time": "About 20 min",
+   "price": "¥900 (fare table of Oct 1, 2025)",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Return",
+   "how": "Local bus from the Tanigawadake Joch stop back to Minakami and Jomo-Kogen stations",
+   "time": "Last bus 17:05, arriving at Jomo-Kogen Station 17:55; the one before at 16:13",
+   "price": "Same as outbound",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "From Jan 9 to Feb 28 only 150 1-day tickets are sold a day, and you must book the ¥14,000 ticket on Webket first; if you can't get one, change your date or go in December or March."
+  },
+  {
+   "text": "The 7:58 direct bus from Jomo-Kogen Station is ¥2,000 and outbound only; for the return take the local bus, the last one leaving the ski area at 17:05."
+  },
+  {
+   "text": "If you take a board or skis up the ropeway you must buy a ski lift ticket, not a sightseeing ticket; during the ski season sightseers can't ride the chairlifts up top either."
+  },
+  {
+   "text": "From Dec 5 to 18 the ropeway runs for sightseeing only; skiing starts on Dec 19."
+  }
+ ],
+ "unverified": [
+  "Whether the ¥14,000 ticket for Jan 9 to Feb 28 can be bought at the window on site (the official site only says reservation required, 150 people)",
+  "The season announcement's price table has no afternoon ticket, but the resort home page and English page do (¥6,000); the official site doesn't say what time afternoon tickets start",
+  "The official site doesn't say whether prices include tax or mention an IC ticket card deposit, preschool children or senior tickets",
+  "The Ikon Pass is only mentioned on the English page as 'no reservation needed', without the number of days or how to redeem",
+  "Local bus fares from Jomo-Kogen and Minakami stations are taken from Kanetsu Kotsu's Oct 1, 2025 fare table PDF, read off the table by hand; whether the direct bus needs booking isn't stated",
+  "The route map on the official access page is an image and couldn't be read",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥6,000 (spring ticket from Mar 10) / ¥9,000 (Dec 19 to Jan 8, Mar 1 to 9)",
+  "how": "Buy at the window on site; Jan 9 to Feb 28 only by Webket reservation at ¥14,000",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much are Tanigawadake Tenjindaira (Mt.T) lift tickets, and where do I buy them?",
+   "2026-27 1-day tickets: ¥9,000 on site from Dec 19 to Jan 8 and Mar 1 to 9; from Jan 9 to Feb 28 only a limited ¥14,000 ticket, 150 a day, booked first on Webket; the spring ticket from Mar 10 to Apr 4 is ¥6,000. There's also a ¥6,000 afternoon ticket valid all season."
+  ],
+  [
+   "How do I get from Tokyo to ski at Tanigawadake Tenjindaira?",
+   "Take the Joetsu Shinkansen to Jomo-Kogen Station (about 75 minutes), then the 7:58 direct bus, arriving at the ski area at 8:33, ¥2,000 one way, running Dec 5 to Apr 4. If you miss it, the Kanetsu Kotsu local bus takes about 45 minutes, ¥1,600."
+  ],
+  [
+   "Do I need to book for Tanigawadake Tenjindaira in January and February?",
+   "Yes. The official site says 1-day tickets for Jan 9 to Feb 28, 2027 are limited to 150 people a day and need a reservation, at ¥14,000; elementary school tickets also need a reservation in this period. Season pass holders don't need to book."
+  ]
+ ],
+ "_h": "70749e0b"
+}

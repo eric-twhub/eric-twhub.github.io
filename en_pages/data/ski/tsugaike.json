@@ -1,0 +1,188 @@
+{
+ "name": "Tsugaike Mountain Resort (Tsugaike Kogen)",
+ "desc": "Tsugaike Kogen lift tickets for the 2026-27 season: the early-bird closed on Nov 30, the early-season window price is ¥8,000 until Dec 11 and ¥9,800 from Dec 12; plus the online meal-voucher set, the Hakuba Valley shared ticket and the bus from Nagano Station.",
+ "lede": "Tsugaike Kogen is on the north side of the Hakuba valley: ride the Eve gondola up and you can ski about 3,000 m all the way back to the base, which has wide gentle beginner areas, and the season runs from Dec 1, 2026 to May 5, 2027. This year it's harder to buy cheaply: the early-bird ended on Nov 30, and the official online discount, the 'My Number discount' ([ja:マイナ割]), is only sold to Japanese residents.",
+ "answer": "For overseas visitors going before Dec 11, the ¥8,000 early-season window 1-day ticket is cheapest; from Dec 12 to Mar 22 it's ¥9,800 at the window, there's no standalone online discount for overseas visitors, and the online set with a ¥1,200 meal voucher at ¥10,800 only saves ¥200.",
+ "season": {
+  "text": "Dec 1, 2026 to May 5, 2027; no night skiing this season"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the 'My Number discount' announcement says all prices include tax, and the SURF&SNOW product page also says tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Dec 1 to 11, 2026), spring (Mar 23 to May 5, 2027)"
+  },
+  {
+   "period": "Regular (Dec 12, 2026 to Mar 22, 2027)"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up. The 'WEB charge' ([ja:WEBチャージ]) column in the official price table is empty, so the official site doesn't list an online standalone 1-day ticket price available to overseas visitors; online there's only the 'My Number discount' (¥7,000), which needs a Japanese My Number card, and the set with a meal voucher (¥10,800). The ¥6,500 early-bird closed on Nov 30, 2026.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket (2 consecutive days)",
+   "price": "Window ¥17,400"
+  },
+  {
+   "name": "Morning ticket (opening to 1 pm), afternoon ticket (from 12 pm)",
+   "price": "Window ¥7,800"
+  },
+  {
+   "name": "Area-limited beginner 1-day ticket (the [ja:親の原], [ja:からまつ] and [ja:鐘の鳴る丘] areas)",
+   "price": "Window ¥5,900"
+  },
+  {
+   "name": "Point ticket (40 points; the full Eve gondola is 17 points)",
+   "price": "¥6,800"
+  },
+  {
+   "name": "Online lunch set 1-day ticket (with ¥1,200 meal voucher)",
+   "price": "¥10,800 (online only, Dec 12 to Mar 22)"
+  },
+  {
+   "name": "Eve gondola return (no skiing)",
+   "price": "¥5,200"
+  },
+  {
+   "name": "Hakuba Valley all-mountain shared 1-day ticket (valid at 10 Hakuba ski areas)",
+   "price": "¥11,100 (tax included)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go before Dec 11 or from Mar 23",
+   "detail": "The early-season and spring discount 1-day ticket is ¥8,000, ¥1,800 less than ¥9,800 in the regular period. From Dec 2 only the Eve gondola and the [ja:ハンの木高速ペアリフト] (high-speed double chairlift) are running, and the official site warns that some sections have thin snow with rocks and bushes showing."
+  },
+  {
+   "way": "Eating lunch on the mountain? Buy the online meal-voucher set",
+   "detail": "The online 'meal-included 1-day ticket' ([ja:食事付1日券]) ¥10,800 includes a 1-day ticket and a ¥1,200 meal voucher, against a reference price of ¥11,000 on the official site; that works out ¥200 cheaper than a ¥9,800 window ticket plus food. After buying, scan the QR code at a SKIOSK ticket machine; 3D Secure credit card required, non-refundable."
+  },
+  {
+   "way": "Only practising at the base? Buy the beginner ticket",
+   "detail": "Area-limited beginner 1-day ticket ¥5,900, valid only on the chairlifts in the three base areas ([ja:親の原], [ja:からまつ], [ja:鐘の鳴る丘])."
+  },
+  {
+   "way": "Switching ski areas? Buy the Hakuba Valley shared ticket",
+   "detail": "1-day ticket ¥11,100, valid at all 10 Hakuba ski areas, with free rides on the inter-resort shuttle buses that day; if you only ski Tsugaike, the ¥9,800 window ticket is cheaper."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page only says a ¥500 deposit is paid when exchanging a season pass (refunded on return); the IC card deposit for 1-day tickets isn't clearly stated, and the online ticket notes only mention that preschool children are free but 'the deposit is separate'."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket (regular period): children (elementary school) ¥7,000, junior and senior high school ('Youth', show a student card) ¥8,000, seniors 60 and over ¥8,000 (bring ID); early-season and spring children ¥5,600. Each adult can bring one preschool child free."
+ },
+ "passes": {
+  "text": "Epic Pass holders (including Epic Local and Epic Australia) can claim one free Hakuba Valley shared 5-consecutive-day ticket in 2026-27, Tsugaike included, exchanged at the Tsugaike gondola ticket center. The Ikon Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online shop (Nippon Ski Resort Development)",
+   "status": "On sale",
+   "price": "Meal-voucher set 1-day ¥10,800; My Number discount 1-day ¥7,000 (Japanese residents only)",
+   "cond": "Account and 3D Secure credit card required; the My Number discount needs a Japanese My Number card linked through xID; non-refundable."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "The early-bird 1-day ticket at ¥6,500 (tax included) was on sale Sep 14 to Nov 30, 2026 and has closed; no regular-period products were seen on Dec 4."
+  },
+  {
+   "channel": "GoNagano Smart Pass ([ja:スマートパス])",
+   "status": "Not found",
+   "cond": "The Tsugaike page said 'no tickets currently on sale' on Dec 4."
+  },
+  {
+   "channel": "Hakuba Valley official online shop",
+   "status": "On sale",
+   "price": "All-mountain shared 1-day ¥11,100",
+   "cond": "Valid at 10 Hakuba ski areas, no deposit; collect at a ski area ticket office or SKIOSK."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Tsugaike isn't on the nationwide ski lift ticket list."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No Tsugaike lift ticket plans found in search."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from the connection used for this check, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagano Station",
+   "how": "Alpico express bus Nagano - Hakuba line from the east exit (buses going to Tsugaike)",
+   "time": "About 1 hr 35 min (for example, leaves 8:25, arrives 10:00)",
+   "price": "Winter fare ¥3,800 one way",
+   "reserve": "Reservation only in winter (Dec 12 to Mar 26, 2027), booked on Highway Bus.com, opening 2 months before travel"
+  },
+  {
+   "from": "Tokyo (Shinjuku)",
+   "how": "Alpico / Keio highway bus Shinjuku - Hakuba line to Hakuba Happo bus terminal, then transfer to Tsugaike (winter buses don't stop at Tsugaike)",
+   "time": "For example, bus Shinjuku 7:35 to Hakuba Happo 12:48",
+   "price": "Winter fixed fares ¥6,400 to ¥7,800 (by weekday and peak days), online variable fares from ¥6,600",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Hakuba Happo or Hakuba Iwatake",
+   "how": "Free inter-resort shuttle bus (loop through Happo, Iwatake and Tsugaike)",
+   "time": "The official timetable PDF has no year",
+   "price": "Free, only for people skiing Happo, Iwatake or Tsugaike that day",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Osaka or Kyoto",
+   "how": "Alpico overnight highway bus Osaka - Hakuba line, direct to Tsugaike Kogen",
+   "time": "Osaka (Hankyu Sanbangai) 22:40 to Tsugaike Kogen 7:20; daily Dec 18, 2026 to Mar 6, 2027",
+   "price": "¥9,500 to ¥14,000 (five levels, S to D, by date)",
+   "reserve": "Booking required, opening 2 months before travel"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official cheapest 'My Number discount' (1-day ticket ¥7,000) needs a Japanese My Number card plus xID app verification and is only for people living in Japan, so overseas visitors can't buy it."
+  },
+  {
+   "text": "In winter the highway bus from Shinjuku, Tokyo only goes to Hakuba Happo bus terminal and doesn't stop at Tsugaike; to go direct, take the express bus from Nagano Station, booked in advance in winter."
+  },
+  {
+   "text": "Tsugaike Kogen has no ATM and no 24-hour convenience store; the nearest 7-Eleven is about 10 minutes' drive; the ticket offices take cards, Suica, PayPay and UnionPay."
+  },
+  {
+   "text": "This season the [ja:栂池第1ペアリフト] and [ja:つが第1ペアリフト] chairlifts aren't running, and there's no night skiing; check the official lift status before planning your route."
+  }
+ ],
+ "unverified": [
+  "The 'WEB charge' 1-day ticket price in the official price table is blank (it says it will be updated), so an online standalone price available to overseas visitors can't be found at the moment",
+  "The official site doesn't clearly state the IC card deposit for 1-day tickets",
+  "The 'My Number discount' announcement gives the regular period as Dec 12, 2026 to May 5, 2027, which conflicts with the ¥8,000 spring discount from Mar 23 in the price table",
+  "Fixed fares for the Shinjuku and Osaka highway buses and the Hakuba Happo to Tsugaike section aren't listed in the official fare table for sections within Hakuba",
+  "The free shuttle timetable PDF has no year, and the buses weren't checked",
+  "The official site doesn't give Shinkansen times or fares from Tokyo to Nagano",
+  "The official site says the Tsugaike Ropeway ([ja:栂池ロープウェイ]) fare is 'to be decided'"
+ ],
+ "ov": {
+  "price": "¥8,000 (window, before Dec 11 and from Mar 23) / ¥9,800 (window, regular period)",
+  "how": "Overseas visitors buy at the window; if eating lunch on the mountain, the online meal-voucher set at ¥10,800",
+  "plat": "KKday and Klook both have lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Tsugaike Kogen lift tickets cheapest?",
+   "The early-bird (¥6,500) closed on Nov 30, 2026. For overseas visitors going before Dec 11 or from Mar 23, 2027, the early-season and spring window 1-day ticket is ¥8,000; from Dec 12 to Mar 22 it's ¥9,800 at the window. The official ¥7,000 My Number discount is only for residents with a Japanese My Number card."
+  ],
+  [
+   "How do I get from Nagano Station to Tsugaike Kogen?",
+   "Take the Alpico express bus Nagano - Hakuba line from the east exit, on a bus going to Tsugaike, about 1 hour 35 minutes, ¥3,800 one way in winter; from Dec 12, 2026 to Mar 26, 2027 it's reservation only, so book on Highway Bus.com first."
+  ],
+  [
+   "Can I use the Hakuba Valley shared ticket or Epic Pass at Tsugaike?",
+   "Yes. The Hakuba Valley all-mountain shared 1-day ticket is ¥11,100, valid at 10 Hakuba ski areas; 2026-27 Epic Pass holders can claim one free Hakuba Valley shared 5-consecutive-day ticket. If you only ski Tsugaike, the ¥9,800 window 1-day ticket is cheaper."
+  ]
+ ],
+ "_h": "0791342a"
+}

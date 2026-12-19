@@ -1,0 +1,208 @@
+{
+ "name": "Ishiuchi Maruyama Ski Resort",
+ "desc": "Ishiuchi Maruyama lift tickets for the 2026-27 season: the official online price open to overseas visitors is ¥7,900 for a 1-day ticket, ¥8,500 at the window; for two or more days, loading an IC card on asoview! is only ¥5,700, each with a link to the official source.",
+ "lede": "Ishiuchi Maruyama is about 10 minutes from Echigo-Yuzawa Station by free shuttle bus, with over 20 runs facing the Uonuma plain; the official site calls its night skiing among the largest in Japan, and after skiing you can have a coffee at The Veranda viewing deck. There are three price levels: the window price, the general online price anyone can buy, and an online price limited to people living in Japan, so visitors need to check which one they can buy.",
+ "answer": "Overseas visitors will usually use the official general online price, ¥7,900 for a 1-day ticket, ¥600 less than ¥8,500 at the window; for two or more days, buy a ¥500 hard IC card at the window on day one, then load 1-day tickets on asoview! a day ahead for ¥5,700, saving another ¥2,200 a day.",
+ "season": {
+  "text": "Dec 18, 2026 to Apr 4, 2027, 8:30 am to 5 pm (North entrance planned to Mar 28); night skiing every day Dec 26 to Feb 27, and in March on Fridays, Saturdays and days before holidays, 4 pm to 8 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the official asoview! top-up ticket page and the SURF&SNOW product page say tax included.",
+ "day_adult": [
+  {
+   "period": "All season (Flex 1-day ticket, 8.5 hours from the first gate)"
+  },
+  {
+   "period": "All season (full-day ticket, 8:30 am to 8 pm)"
+  }
+ ],
+ "day_note": "The online price is the official site's 'advance web (general)' ([ja:事前WEB(一般)]), bought through the KKday Japanese site linked from the official site; buy by the day before use, and collect at the ticket machines on site by scanning the QR code. There's also an 'advance web (domestic)' ([ja:事前WEB(国内)]) variable-price Flex 1-day ticket at ¥5,200 to ¥6,800, which the official site says is only for people living in Japan.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥6,500"
+  },
+  {
+   "name": "2-day / 3-day ticket",
+   "price": "Window ¥15,300 / ¥21,600; general online ¥14,500 / ¥20,500"
+  },
+  {
+   "name": "4-day / 5-day ticket",
+   "price": "Window ¥28,800 / ¥36,000; general online ¥27,300 / ¥34,000"
+  },
+  {
+   "name": "Night ticket (4 pm to 8 pm)",
+   "price": "Window ¥3,800; general online ¥3,600"
+  },
+  {
+   "name": "Hatsukaishi area ticket (4 chairlifts only)",
+   "price": "Window 1-day ¥5,500, 2-day ¥9,800, night ¥2,000"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥600 (the Sunrise Express gondola takes 3)"
+  },
+  {
+   "name": "Sunrise Express gondola return (sightseeing)",
+   "price": "¥3,500"
+  },
+  {
+   "name": "Yuzawa Snow Link three-resort shared 1-day ticket (Ishiuchi Maruyama, GALA Yuzawa, Yuzawa Kogen)",
+   "price": "Window ¥10,300, online ¥9,300 (online sales in preparation); upgrade a single-resort 1-day ticket at the window for ¥3,000; Dec 24 to Mar 22"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official general online price",
+   "detail": "Flex 1-day ticket ¥7,900 (window ¥8,500), full-day ticket ¥8,800 (window ¥9,400). The official site says tickets can't be exchanged on the day of purchase, so buy by the day before use."
+  },
+  {
+   "way": "Hard IC card top-up (asoview!)",
+   "detail": "Flex 1-day ticket ¥5,700, the same price as the official general online link. You need an Ishiuchi Maruyama hard IC card first (only sold at the window at the Central entrance resort center, ¥500), enter the card number when buying, buy at least a day ahead, and allow about a day for the system to update; no cancellations or refunds. Good for two or more days."
+  },
+  {
+   "way": "JR East Shinkansen day-trip package",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + 1-day ticket, ¥13,600 departing Dec 18; there's also an early-booking plan 25 days ahead, ¥17,800 departing Jan 5 (both variable prices as of Dec 3)."
+  },
+  {
+   "way": "Only skiing at Hatsukaishi: area ticket",
+   "detail": "Window 1-day ¥5,500, valid on the 4 chairlifts at the Hatsukaishi entrance only, not the Central or North entrance chairlifts."
+  },
+  {
+   "way": "Early-bird (Japanese resellers)",
+   "detail": "Flex 1-day ticket ¥5,800 (list price ¥8,500), with a physical IC ticket card posted to a Japanese address. Sold out on SURF&SNOW; WINTER PLUS says on sale until Dec 14."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention a deposit for regular IC ticket cards. The hard IC card for top-ups is sold at the window for ¥500; the official site doesn't say whether it's refundable."
+ },
+ "kids_senior": {
+  "text": "Elementary and junior high school (age 6 to 15) Flex 1-day ticket ¥4,200 at the window, ¥4,000 general online; preschool (age 4 to 6) ¥1,500; seniors 65 and over ¥6,800 at the window (no senior price online); each adult can bring one child aged 3 or under free."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page, FAQ nor home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (KKday Japanese site)",
+   "status": "On sale (price couldn't be read)",
+   "price": "The official site lists the general online Flex 1-day ticket at ¥7,900",
+   "cond": "The official site's ticket link; KKday's product page price is calculated in the browser and couldn't be read. The product page says vouchers are valid until Mar 28, 2027."
+  },
+  {
+   "channel": "asoview! (official top-up tickets)",
+   "status": "On sale",
+   "price": "Flex 1-day ¥5,700 (tax included)",
+   "cond": "Needs an Ishiuchi Maruyama hard IC card and its card number, bought a day ahead, no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "price": "Early-bird Flex 1-day ¥5,800 (tax included)",
+   "cond": "On Dec 4 the product page showed sold out; physical tickets posted, not overseas."
+  },
+  {
+   "channel": "WINTER PLUS",
+   "status": "On sale",
+   "price": "Early-bird Flex 1-day ¥5,800",
+   "cond": "On sale until Dec 14; physical IC ticket card sent by Japan Post."
+  },
+  {
+   "channel": "Fuyu Spo! ([ja:冬スポ！])",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Listed as an early-bird channel on the official site; the product page says ¥2,700 cheaper than on site, with a physical IC ticket card posted."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥13,600",
+   "cond": "See the ways to buy above; variable pricing."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Ishiuchi Maruyama plan list shows no bookable plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for the keyword."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then the free shuttle bus or a taxi",
+   "time": "About 80 min by Shinkansen at fastest, about 10 min by shuttle bus",
+   "price": "Shinkansen fare not on the official site; shuttle bus free",
+   "reserve": "Reserve Shinkansen seats separately; see packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "Free shuttle bus from the east exit bus terminal (direct between Echigo-Yuzawa Station and the resort)",
+   "time": "About 10 min",
+   "price": "Free; a taxi is about ¥3,000 to ¥4,000",
+   "reserve": "No booking (and none possible); extra buses run when full, but times aren't guaranteed; the official 2026-27 timetable is in preparation"
+  },
+  {
+   "from": "GALA Yuzawa or Yuzawa Kogen",
+   "how": "During Snow Link, the connecting chairlift at the top links to GALA Yuzawa; at other times take the shuttle bus at the base",
+   "time": "Not listed on the official site",
+   "price": "See other tickets for the three-resort shared ticket",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "About 5 min from Shiozawa-Ishiuchi IC on the Kan-etsu Expressway; about 12 min from Yuzawa IC",
+   "time": "About 5 min",
+   "price": "Parking free on weekdays, ¥1,000 a day for cars at weekends, on holidays and over New Year",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The 'advance web (domestic)' price from ¥5,200 in the official price table is only for people living in Japan; overseas visitors should look at 'advance web (general)', ¥7,900."
+  },
+  {
+   "text": "Online tickets must be bought by the day before use, and the official site says they can't be exchanged on the day of purchase; on site, scan the QR code at a ticket machine and skip the window queue."
+  },
+  {
+   "text": "For two or more days: buy a ¥500 hard IC card at the window at the Central entrance resort center on day one, then load a ¥5,700 1-day ticket on asoview! ahead of each day; allow about a day for the system to update, so buy during the day before."
+  },
+  {
+   "text": "The Flex 1-day ticket runs 8.5 hours from the first gate, so arriving in the afternoon you can ski all the way to 8 pm in the night session; night skiing runs every day Dec 26 to Feb 27 and on Fridays, Saturdays and days before holidays in March."
+  },
+  {
+   "text": "To switch between three ski areas, the Yuzawa Snow Link three-resort shared ticket runs Dec 24 to Mar 22, or upgrade an Ishiuchi Maruyama 1-day ticket at the window for ¥3,000."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax (the asoview! and SURF&SNOW pages say tax included)",
+  "The official price table only lists top-up tickets under 'advance web (domestic)', but the asoview! page linked from 'advance web (general)' is also ¥5,700; the official site doesn't make clear whether overseas visitors can use it",
+  "The official site says online tickets can't be exchanged on the day of purchase, but the KKday product description has a 'same-day purchase 1-day ticket' option",
+  "The price on KKday's general online product page couldn't be read; ¥7,900 is from the official price table",
+  "KKday's product page says vouchers are valid until Mar 28, 2027, while the official season runs to Apr 4",
+  "Two official pages give different weekdays for the Dec 18 opening (Friday / Saturday); the Snow Link page says Ishiuchi Maruyama is open to Apr 5, while Ishiuchi Maruyama's site says Apr 4",
+  "The official 2026-27 timetable for the Echigo-Yuzawa Station shuttle bus is still in preparation",
+  "The official site doesn't say whether the ¥500 hard IC card is refundable or whether regular ticket cards have a deposit"
+ ],
+ "ov": {
+  "price": "¥5,700 (IC card top-up) / ¥7,900 (online) / ¥8,500 (window)",
+  "how": "Buy online on the official site by the day before; for two or more days, top up an IC card",
+  "plat": "KKday has lift tickets and bus packages"
+ },
+ "faq": [
+  [
+   "Where are Ishiuchi Maruyama lift tickets cheapest?",
+   "At official prices available to overseas visitors: the general online Flex 1-day ticket at ¥7,900 (window ¥8,500), bought by the day before. For two or more days, buy a ¥500 hard IC card at the window on day one, then load 1-day tickets on asoview! for ¥5,700. The official 'domestic resident price' from ¥5,200 is only for people living in Japan."
+  ],
+  [
+   "How do I get from Tokyo to Ishiuchi Maruyama?",
+   "Take the Joetsu Shinkansen to Echigo-Yuzawa Station, about 80 minutes at fastest, then the free shuttle bus from the east exit, about 10 minutes with no booking; a taxi is about ¥3,000 to ¥4,000. JR East has a day-trip package with a return Shinkansen and a 1-day ticket, ¥13,600 departing Dec 18 (variable price as of Dec 3)."
+  ],
+  [
+   "When is Ishiuchi Maruyama open in 2026-27, and is there night skiing?",
+   "The official site says Dec 18, 2026 to Apr 4, 2027, 8:30 am to 5 pm. Night skiing runs every day Dec 26 to Feb 27, and in March on Fridays, Saturdays and days before holidays, 4 pm to 8 pm."
+  ]
+ ],
+ "_h": "60b5a47d"
+}

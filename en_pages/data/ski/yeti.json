@@ -1,0 +1,192 @@
+{
+ "name": "Snow Park Yeti",
+ "desc": "Yeti (Mt. Fuji 2nd station) admission tickets for the 2026-27 season: ¥4,300 on weekdays at the window, ¥300 less on the official Fujiyama Connect site; a bus package from Gotemba saves more, with links to the official source.",
+ "lede": "Yeti is at the 2nd station of Mt. Fuji in Susono, Shizuoka, and opened on Oct 23 for the 2026-27 season; Fujikyu calls it the earliest-opening ski area in Japan. Tickets are for admission, and the entrance is at the top of the slope, so after warming up you can ski straight down without a chairlift. It suits first-time skiers and children playing in the snow; prices differ between weekdays and weekends and holidays by ¥1,000.",
+ "answer": "The official online platform Fujiyama Connect is cheapest: a 1-day ticket is ¥4,000 on weekdays (window ¥4,300) and ¥5,000 on weekends and holidays (window ¥5,300); from Gotemba Station by bus, Fujikyu Travel's 'local bus + ski ticket' package at ¥5,800 is ¥2,000 or more cheaper than buying separately.",
+ "season": {
+  "text": "Opened Oct 23, 2026, planned to run until Mar 28, 2027; mostly 9 am to 10 pm on weekdays and weekends (including night sessions), only until 6 pm with no night sessions from Mar 7"
+ },
+ "tax": "The official price page doesn't say whether prices include tax, and neither do the Fujiyama Connect product pages.",
+ "day_adult": [
+  {
+   "period": "Weekdays (Monday to Friday)"
+  },
+  {
+   "period": "Weekends, public holidays and Dec 28, 2026 to Jan 4, 2027"
+  }
+ ],
+ "day_note": "Tickets are for admission; the 1-day admission and skiing ticket is valid until 10 pm on the day, with unlimited chairlift rides. The online price is what Fujikyu's official ticket platform Fujiyama Connect showed on its calendar on Dec 4 (¥300 off each ticket); you can buy for dates within 31 days, up to 5 pm on the day, and cancel free until the day (done yourself).",
+ "other_tickets": [
+  {
+   "name": "Night ticket (valid from 5 pm, on sale from 3:30 pm)",
+   "price": "Window: ¥3,200 Friday to Sunday and holidays, ¥2,900 Monday to Thursday; ¥300 off online (¥2,900 shown for Friday Dec 4)"
+  },
+  {
+   "name": "Spectator ticket (snow play, sledging, accompanying; no skiing)",
+   "price": "Adults ¥1,700, children and seniors ¥1,200"
+  },
+  {
+   "name": "1-day ticket + board or skis and boots rental (online)",
+   "price": "¥9,800 (weekday price on Dec 4, list price ¥10,100)"
+  },
+  {
+   "name": "1-day ticket + board or skis, boots and ski wear rental (online)",
+   "price": "¥14,400 (weekday price on Dec 4, list price ¥14,700)"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥46,000 (the season pass page also lists two conditional prices, ¥38,500 and ¥32,500); online only from 2026-27"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online platform Fujiyama Connect",
+   "detail": "1-day ticket ¥4,000 on weekdays and ¥5,000 on weekends and holidays, ¥300 less than the window each; night tickets also ¥300 off. Buy for dates within 31 days, up to 5 pm on the day, and cancel free yourself until the day."
+  },
+  {
+   "way": "Gotemba Station local bus + ski ticket package",
+   "detail": "Fujikyu Travel's package: adults ¥5,800 (return local bus and 1-day ticket; junior and senior high school ¥4,700, age 3 to elementary school ¥3,600). Bought separately it's ¥1,840 × 2 for the bus + ¥4,300 at the window on a weekday = ¥7,980, or ¥8,980 at weekends. No cancellations after boarding the outbound bus. Fujiyama Connect has a package with the same contents, showing ¥6,300 on Dec 4."
+  },
+  {
+   "way": "Mishima Station highway bus (Fugaku Liner) + ski ticket package",
+   "detail": "Fujikyu Travel's package: adults ¥6,000 (junior and senior high school ¥5,000, age 3 to elementary school ¥4,000), choosing the bus when booking. Bought separately it's ¥2,150 × 2 one way from Mishima + ¥4,300 at the window on a weekday = ¥8,600."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "A 1-day ticket is ¥4,300 at the window on weekdays and ¥5,300 on weekends and holidays; Dec 28 to Jan 4 is charged at weekend and holiday prices."
+  },
+  {
+   "way": "Newsletter membership",
+   "detail": "The official site says joining the free newsletter gives ¥400 off admission and skiing, not combinable with other discounts; it doesn't say whether it applies to the window or online price, or how to show it."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit. Tickets are for admission, and the official site doesn't explain in detail how online tickets are used."
+ },
+ "kids_senior": {
+  "text": "Children (age 3 to elementary school) and seniors (60 and over, proof needed) pay the same: 1-day ticket ¥3,300 at the window on weekdays and ¥4,300 on weekends and holidays, ¥3,000 online on weekdays; night ticket ¥2,700 Friday to Sunday and holidays, ¥2,400 Monday to Thursday. Adults are junior high school age and up. The official site doesn't cover under 3."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Fujiyama Connect (Fujikyu official)",
+   "status": "On sale",
+   "price": "1-day ¥4,000 on weekdays, ¥5,000 on weekends and holidays",
+   "cond": "¥300 less than the window; dates within 31 days, bookable until 5 pm on the day; rental sets and bus packages too."
+  },
+  {
+   "channel": "Fujikyu Travel (bus packages)",
+   "status": "On sale",
+   "price": "Gotemba Station local bus + 1-day ticket ¥5,800; Mishima Station Fugaku Liner + 1-day ticket ¥6,000; Shinjuku direct bus + 1-day ticket ¥12,000",
+   "cond": "No cancellations after boarding the outbound bus; the Shinjuku direct bus needs at least 20 passengers."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 site search results for [ja:イエティ]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "An official announcement says asoview! sells season passes; no 1-day ticket product page was found."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the connection used for checking."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Shinjuku)",
+   "how": "Yeti direct bus (Yeti Snow Liner): leaves JR Shinjuku Station west exit (in front of Kogakuin University) at 7:30, arriving about 10:00; returns from Yeti at 15:30, reaching Shinjuku about 17:20",
+   "time": "About 2 hr 30 min",
+   "price": "1-day ticket + return bus: adults ¥12,000 (junior and senior high school ¥11,500, age 3 to elementary school ¥11,000)",
+   "reserve": "Booking required by the day before; departs on designated days only, and as of Dec 4 the only confirmed departure on the page was Dec 6; runs with at least 20 passengers"
+  },
+  {
+   "from": "JR Gotemba Station",
+   "how": "Fujikyu local bus, direct at 9:00 (arriving 9:57) and at 15:00 (changing at Jurigi, arriving 16:10); returning from Yeti at 10:18, 16:23 and 18:08",
+   "time": "About 1 hour to 1 hr 15 min",
+   "price": "¥1,840 one way; for packages see above",
+   "reserve": "Not needed for the regular local bus; packages must be bought online in advance"
+  },
+  {
+   "from": "JR Mishima Station",
+   "how": "From the south exit at 7:35 (via Susono Station), 9:10 and 10:10; returning from Yeti at 13:08, 16:08 and 17:58",
+   "time": "About 1 hr 8 min to 1 hr 14 min",
+   "price": "¥2,150 one way from Mishima, ¥1,910 from Susono",
+   "reserve": "The 9:10 and 10:10 are the Fugaku Liner highway bus (advance booking only); the 7:35 and 17:58 are local buses"
+  },
+  {
+   "from": "JR Fuji Station",
+   "how": "From stop 1 at the north exit at 8:45 (via Yoshiwara-Chuo Station), arriving 10:10; returning from Yeti at 16:35, arriving at Fuji Station 17:55",
+   "time": "About 1 hr 25 min",
+   "price": "¥2,200 one way (¥2,000 from Yoshiwara-Chuo)",
+   "reserve": "Weekends and holidays only; no service Dec 31 or Jan 1"
+  },
+  {
+   "from": "Tokyo to Gotemba or Mishima Station",
+   "how": "Not listed on the official site",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Weekday and weekend 1-day tickets differ by ¥1,000, and Dec 28 to Jan 4 is also charged at weekend prices; if your plans are flexible, go on a weekday."
+  },
+  {
+   "text": "If you're taking the bus from Gotemba or Mishima, buy the bus + ski ticket package online first, which is ¥2,000 or more cheaper than buying separately on the day; but it's non-refundable once you board the outbound bus."
+  },
+  {
+   "text": "From Mar 7 it's only open until 6 pm every day with no night sessions, and the season is planned to end on Mar 28, so set off early in March."
+  },
+  {
+   "text": "Tickets are for admission, so if you only want to play in the snow or sledge, a ¥1,700 spectator ticket is enough; but spectator tickets don't allow boards or skis, or renting gear."
+  },
+  {
+   "text": "The Shinjuku direct bus needs at least 20 passengers, and the page only lists confirmed departure dates, so check the calendar before booking."
+  }
+ ],
+ "unverified": [
+  "Neither the official site nor Fujiyama Connect says whether prices include tax",
+  "Fujiyama Connect online prices were only seen for the December 2026 calendar; January 2027 onward can only be seen once sales open (within 31 days)",
+  "Gotemba Station bus package: ¥5,800 on Fujikyu Travel and ¥6,300 on Fujiyama Connect; the two official channels differ, with no reason given",
+  "The Fujiyama Connect product page says 'Sat Dec 27 to Sun Jan 4' counts as weekend pricing, weekdays that don't match 2026; the official site says Mon Dec 28 to Mon Jan 4, and the calendar already shows weekend prices from Dec 26",
+  "A news headline on Fujikyu Travel's site says '2026.10.13 to 2027.3.28', while the official operating calendar has opening on Oct 23",
+  "The Fujiyama Connect Mishima package says the return leaves at 16:08 and arrives in Mishima at 16:00, which doesn't match the 17:30 arrival in the official timetable",
+  "The official site doesn't say how the ¥400 newsletter member discount is used (window or online, how to show it)",
+  "The conditions for the three prices on the season pass page weren't read clearly, and the page still has old text from March 2026",
+  "The official site doesn't give train times or fares from Tokyo to Gotemba or Mishima station",
+  "The official site doesn't mention an IC ticket card deposit or whether under-3s are free",
+  "jalan activities wasn't checked; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥4,000 (weekday online) / ¥4,300 (weekday window); weekends ¥5,000 / ¥5,300",
+  "how": "Buy on Fujiyama Connect and go on a weekday; by bus, buy the local bus package",
+  "plat": "KKday and Klook have bus day tours"
+ },
+ "faq": [
+  [
+   "Where are Yeti tickets cheapest?",
+   "Fujikyu's official online platform Fujiyama Connect: for 2026-27 a 1-day ticket is ¥4,000 on weekdays and ¥5,000 on weekends and holidays, ¥300 less than ¥4,300 and ¥5,300 at the window, and can be bought up to 5 pm on the day."
+  ],
+  [
+   "How do I get from Tokyo to Yeti on Mt. Fuji?",
+   "There's a direct bus from Shinjuku, leaving JR Shinjuku Station west exit at 7:30 and arriving about 10:00; a 1-day ticket plus return bus is ¥12,000 for adults, departing on designated days only with at least 20 passengers. Or go to JR Gotemba or Mishima station first and take a bus of about 1 hour."
+  ],
+  [
+   "When can I ski at Yeti? Is there night skiing?",
+   "The 2026-27 season opened on Oct 23, 2026 and is planned to run until Mar 28, 2027. It's normally open until 10 pm, with night tickets valid from 5 pm (¥2,900 to ¥3,200 at the window); from Mar 7 it closes at 6 pm with no night sessions."
+  ]
+ ],
+ "_h": "4724178a"
+}

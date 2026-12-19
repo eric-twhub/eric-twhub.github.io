@@ -1,0 +1,197 @@
+{
+ "name": "Hachimantai Resort (Panorama and Shimokura)",
+ "desc": "Hachimantai lift tickets for the 2026-27 season: the Panorama and Shimokura shared 1-day ticket is ¥6,000 at the window; if you're coming by bus from Morioka, Iwate Kenpoku Bus's return ticket + 1-day ticket package for ¥7,500 is the best value. Official online presale tickets are for Japan residents only. Each item with a link to the official source.",
+ "lede": "Hachimantai Resort in Iwate is made up of Panorama, a gently sloping ski area connected to the hotel, and Shimokura, known for powder in the trees; one ticket covers both, with a free shuttle between them. It's about 50 to 90 minutes by bus from Morioka Station, and a 1-day ticket is ¥6,000 at the window. The official site's online presale tickets, 4-ticket set and season passes are only for Japan residents, so visitors should look at the window price and the bus package.",
+ "answer": "Coming by bus from Morioka, Iwate Kenpoku Bus's ¥7,500 package (return bus from Morioka + 1-day ticket) is the best value; with the winter direct shuttle at ¥1,340 one way, buying separately comes to ¥8,680, so you save about ¥1,180. If you drive, buy a ¥6,000 1-day ticket at the window.",
+ "season": {
+  "text": "Saturday Dec 19, 2026 to Monday Mar 22, 2027 (holiday), both ski areas open, 8:40 am to 4 pm"
+ },
+ "tax": "Neither the official price page, the online presale information nor the application form says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "All season (Dec 19, 2026 to Mar 22, 2027)"
+  }
+ ],
+ "day_note": "Panorama and Shimokura shared 1-day ticket; adults are high school age to 59. The 'web presale' 1-day ticket the official site links to on KKday says 'from ¥4,900', but the product is marked 'Tickets for only Japan resident' ([ja:国内にお住まいの方限定]) and can't be used on the day of purchase, so it isn't listed as an online price.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (from purchase)",
+   "price": "Adults ¥5,500; with an hour or more left, exchange it at the ticket office for a discount voucher for next time"
+  },
+  {
+   "name": "2-day ticket (8:40 am to closing the next day)",
+   "price": "Adults ¥9,100"
+  },
+  {
+   "name": "Chairlift single ride (both areas)",
+   "price": "¥800"
+  },
+  {
+   "name": "Quad chairlift single ride (Panorama only)",
+   "price": "¥1,300"
+  },
+  {
+   "name": "Panorama return ticket (sightseeing, Chuo quad chair up and down)",
+   "price": "¥1,900"
+  },
+  {
+   "name": "Parent and child 1-day ticket (one adult and one child)",
+   "price": "¥7,700; each extra adult ¥4,900, child ¥2,600"
+  },
+  {
+   "name": "Grandparent and grandchild 1-day ticket (one senior and one child)",
+   "price": "¥6,500; each extra senior ¥3,700, child ¥2,600"
+  },
+  {
+   "name": "Presale shared 4-ticket set (for adults or seniors, Japan residents only)",
+   "price": "¥17,000 (4 tickets at list price ¥24,000), until Dec 13, 500 sets"
+  },
+  {
+   "name": "Season pass (Japan residents only)",
+   "price": "Adult early-bird ¥46,000 (until Dec 13); list price ¥73,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Iwate Kenpoku Bus 'ski & snowboard package'",
+   "detail": "¥7,500 for a return local bus between Morioka Bus Center (stop 4), Morioka Station (east exit stop 3) and Hachimantai Mountain Hotel plus a 1-day ticket voucher; adult price only, valid Dec 18, 2026 to Mar 22, 2027, and you can stay overnight before returning. Buy paper tickets at the bus information offices at Morioka Station east exit and Morioka Bus Center or the Morioka office, or an e-ticket in the RYDE app. Separately, a ¥6,000 window 1-day ticket plus the return bus (winter direct shuttle ¥1,340 one way, ¥2,680 return) comes to about ¥8,680."
+  },
+  {
+   "way": "With children or grandparents: parent and child or grandparent tickets",
+   "detail": "The parent and child 1-day ticket is ¥7,700, ¥1,700 less than adult ¥6,000 + child ¥3,400 separately; the grandparent and grandchild 1-day ticket is ¥6,500, ¥1,600 less than senior ¥4,700 + child ¥3,400."
+  },
+  {
+   "way": "Kids ski day, the 3rd Sunday of each month from December to March",
+   "detail": "Elementary and junior high school students' chairlift tickets are ¥1,500 (normally ¥3,400 for a 1-day ticket)."
+  },
+  {
+   "way": "Stay at Hachimantai Mountain Hotel",
+   "detail": "The official site says hotel guests can buy chairlift tickets at a discount at the hotel front desk; the amount isn't given. The hotel is closed Nov 23 to Dec 18 and opens on Dec 19."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: adults (high school age to 59) ¥6,000, seniors (60 and over, ID needed) ¥4,700, children (elementary to junior high school) ¥3,400; infant ticket (age 3 to preschool) ¥1,300. The official site doesn't say what applies under 3."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page doesn't mention the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Iwate Kenpoku Bus (bus + 1-day ticket package)",
+   "status": "On sale",
+   "price": "¥7,500",
+   "cond": "See the ways to buy above; also sold in the English notice, with no residency restriction mentioned."
+  },
+  {
+   "channel": "KKday Japan (the official web presale)",
+   "status": "On sale",
+   "price": "1-day from ¥4,900, 5-hour from ¥4,600",
+   "cond": "Japan residents only; can't be used on the day of purchase, no cancellations. The product description still contains 2022-23 season text and says the season ends Mar 27, which doesn't match the official Mar 22."
+  },
+  {
+   "channel": "JR East (JR SKISKI 'Winter Resort Iwate')",
+   "status": "On sale (price couldn't be read)",
+   "cond": "JR + Morioka or Kitakami hotel + lift ticket packages, with Hachimantai Panorama & Shimokura on the list of resorts; the page doesn't give this package's price."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results in the online shop for [ja:八幡平] or [ja:下倉]."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No Hachimantai Resort chairlift ticket plans on sale found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Morioka Station west exit (winter direct shuttle)",
+   "how": "Iwate Kenpoku Bus 'Hachimantai and APPI Kogen shuttle bus' on the Tohoku Expressway, from Morioka Station west exit at 7:40, arriving at Hachimantai Mountain Hotel at 8:30; returning from the Mountain Hotel at 10:30 and 17:05",
+   "time": "About 50 min",
+   "price": "¥1,340 one way (children ¥670)",
+   "reserve": "The official site doesn't say a booking is needed; daily Jan 3 to Mar 7, 2027, then weekends and holidays only Mar 8 to 22"
+  },
+  {
+   "from": "Morioka Station east exit (local bus)",
+   "how": "Iwate Kenpoku Bus local bus to Hachimantai Mountain Hotel, from stop 3 at Morioka Station east exit",
+   "time": "About 90 min",
+   "price": "The official fare table's layout couldn't be read clearly; the ¥7,500 bus package includes the return trip",
+   "reserve": "The official site doesn't say a booking is needed; the timetable from Dec 1, 2026 is in the Kenpoku Bus PDF"
+  },
+  {
+   "from": "Iwate Hanamaki Airport",
+   "how": "Bus to Morioka Station, then one of the buses above",
+   "time": "About 45 min to Morioka Station",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "By car",
+   "how": "Tohoku Expressway Matsuo-Hachimantai IC, then prefectural road 45",
+   "time": "About 15 min",
+   "reserve": "The official site says there's no free shuttle between Morioka Station and the hotel"
+  },
+  {
+   "from": "APPI Kogen",
+   "how": "The same winter shuttle links Hachimantai and APPI",
+   "time": "Listed in the official timetable",
+   "price": "¥700 one way",
+   "reserve": "The official site doesn't say a booking is needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The official web presale 1-day ticket (from ¥4,900), the ¥17,000 4-ticket set and season passes are for Japan residents only, so visitors should look at the window price or the Kenpoku Bus package."
+  },
+  {
+   "text": "Panorama and Shimokura share one ticket, with a free shuttle between them; the timetable on the official site is an image."
+  },
+  {
+   "text": "From Mar 8 the Morioka direct shuttle only runs on weekends and holidays, so on weekdays you'll need the local bus."
+  },
+  {
+   "text": "If a 5-hour ticket has an hour or more left, exchange it at the ticket office for a discount voucher for next time (the voucher can only be used when buying a full-price ticket)."
+  },
+  {
+   "text": "Hachimantai Mountain Hotel is closed Nov 23 to Dec 18 and opens on Dec 19, the same day as the ski areas."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't say whether prices include tax or mention an IC ticket card deposit",
+  "For the KKday web presale 1-day ticket only 'from ¥4,900' was seen, and per-date prices couldn't be read; the product page still contains 2022-23 season text and says the season ends Mar 27",
+  "Iwate Kenpoku Bus's local bus timetable and the one-way fare from Morioka Station to the Mountain Hotel are in a PDF whose layout couldn't be read clearly, so they weren't checked",
+  "The official site doesn't say whether the winter direct shuttle needs a booking",
+  "The free shuttle timetable between the two ski areas is an image and couldn't be read",
+  "The official site doesn't give the hotel guest discount amount or say what applies under 3",
+  "The JR SKISKI 'Winter Resort Iwate' price couldn't be read"
+ ],
+ "ov": {
+  "price": "¥6,000 (window); online from ¥4,900 for Japan residents only",
+  "how": "Coming by bus from Morioka, buy the ¥7,500 Kenpoku Bus return + 1-day ticket package",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much are Hachimantai lift tickets, and where are they cheapest?",
+   "For 2026-27, the Panorama and Shimokura shared adult 1-day ticket is ¥6,000 at the window. If you're coming by bus from Morioka, Iwate Kenpoku Bus's ¥7,500 package includes the return bus from Morioka and a 1-day ticket, saving about ¥1,180 against the ¥1,340 one-way direct shuttle."
+  ],
+  [
+   "How do I get from Morioka to Hachimantai?",
+   "In winter (Jan 3 to Mar 22, 2027) a direct shuttle leaves Morioka Station west exit at 7:40, arriving at Hachimantai Mountain Hotel at 8:30, ¥1,340 one way; from Mar 8 it only runs on weekends and holidays. There's also a regular local bus from stop 3 at Morioka Station east exit, about 90 minutes."
+  ],
+  [
+   "Can overseas visitors buy Hachimantai's online discount tickets?",
+   "The web presale 1-day ticket the official site links to on KKday (from ¥4,900) is marked Japan residents only, and so are the ¥17,000 4-ticket set and season passes. Visitors can buy a 1-day ticket at the window for ¥6,000, or Iwate Kenpoku Bus's bus + 1-day ticket package for ¥7,500."
+  ]
+ ],
+ "_h": "502149ac"
+}

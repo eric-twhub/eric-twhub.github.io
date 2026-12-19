@@ -1,0 +1,198 @@
+{
+ "name": "Sapporo Moiwayama",
+ "desc": "Sapporo Moiwayama lift tickets for the 2026-27 season: ¥7,200 for a 1-day ticket through the online shop the official site links to, ¥300 less than the ¥7,500 window price; the Makomanai Station shuttle return + 5-hour ticket for ¥8,000, and night skiing with a view of Sapporo, each with a link to the official source.",
+ "lede": "Moiwayama is in Sapporo's Minami ward, about 15 minutes by shuttle bus from Makomanai subway station, and at night you can ski with Sapporo's city lights below. Since the 2025-26 season every run is open to snowboarders. In 2026-27 it's only open Dec 20 to Mar 14, shorter than the bigger resorts outside the city, so there's no skiing after mid-March.",
+ "answer": "Buying online through WAmazing Snow, linked from the official site, is cheapest: a 1-day ticket is ¥7,200, saving ¥300 on the ¥7,500 window price. If you're taking the Makomanai shuttle, the 'return bus + 5-hour ticket' is ¥8,000, another ¥200 less than buying separately (¥6,200 online 5-hour ticket + ¥2,000 return bus).",
+ "season": {
+  "text": "Dec 20, 2026 to Mar 14, 2027; daytime 9 am to 4 pm, night skiing 4 pm to 9 pm (no night skiing on Dec 31 and Jan 1)"
+ },
+ "tax": "The official price page says all prices include tax ([ja:表記の価格は全て税込]).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "Adults are 16 to 64. The online price is bought on WAmazing Snow, linked from the official web booking page; after buying, use the QR code at the resort's ticket machine to get an IC ticket card and go straight through the gate. There's also a Hokkaido resident 1-day ticket ([ja:どうみん割]) at ¥4,700, for Hokkaido residents only with ID.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "Window ¥6,500; online ¥6,200"
+  },
+  {
+   "name": "3-hour ticket",
+   "price": "Window ¥5,500; online ¥5,200"
+  },
+  {
+   "name": "Night ticket, 4 pm to 9 pm",
+   "price": "Window ¥3,300; online ¥3,000"
+  },
+  {
+   "name": "Night ticket, 6 pm to 9 pm",
+   "price": "Window ¥2,800; online ¥2,500"
+  },
+  {
+   "name": "20-hour ticket (counted by the hour, remaining hours usable all season)",
+   "price": "Window ¥24,000; online ¥23,700"
+  },
+  {
+   "name": "1-day ticket + ¥1,000 meal voucher",
+   "price": "¥8,400"
+  },
+  {
+   "name": "12-ride ticket / single ride",
+   "price": "¥6,000 / ¥600"
+  },
+  {
+   "name": "Group (10 or more) 1-day ticket",
+   "price": "¥7,200"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Online through the official site's link (WAmazing Snow)",
+   "detail": "1-day ticket ¥7,200, saving ¥300 on the window; 5-hour, 3-hour and night tickets are also ¥300 cheaper. The official site says you can buy up to the day itself; credit card only. The WAmazing product page says free cancellation until Mar 14, 2027, but the official price page says tickets aren't refunded, so the two disagree."
+  },
+  {
+   "way": "Makomanai shuttle bus + 5-hour ticket package",
+   "detail": "WAmazing sells a 'return shuttle bus from Makomanai Station + 5-hour ticket' for ¥8,000; separately it's ¥6,200 for an online 5-hour ticket plus ¥2,000 for the return bus, ¥8,200, or ¥8,500 at the window."
+  },
+  {
+   "way": "Night skiing only: buy a night ticket",
+   "detail": "4 pm to 9 pm ¥3,000 online, 6 pm to 9 pm ¥2,500 online, with a view of Sapporo's night lights from the runs."
+  },
+  {
+   "way": "Parents and children: the [ja:ゴーゴーパック]",
+   "detail": "One adult and one child 5-hour ticket for ¥10,000, ¥1,000 less than separately (¥6,500 + ¥4,500); 1 adult + 2 children is ¥14,500, 2 adults + 1 child ¥16,500."
+  },
+  {
+   "way": "Skiing 2 or 3 days: 20-hour ticket",
+   "detail": "¥23,700 online. An hour is deducted when you go through the gate, and any number of rides within 60 minutes counts the same; breaks for meals aren't deducted, and unused hours are good all season."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit; children under 4 are free but still need an IC card to ride the chairlift."
+ },
+ "kids_senior": {
+  "text": "Children 4 to 15: 1-day ¥5,500 at the window, ¥5,200 online; seniors 65 and over ¥6,500 at the window, ¥6,200 online; both need ID showing age (a passport is fine). Free for 3 and under, who must ride the chairlift with an adult."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page, web booking page and FAQ don't mention the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing Snow (the general ticket link on the official web booking page)",
+   "status": "On sale",
+   "price": "1-day ¥7,200 (window ¥7,500); return shuttle bus + 5-hour ticket ¥8,000",
+   "cond": "After buying, use the QR code at the resort's ticket machine to get an IC ticket card."
+  },
+  {
+   "channel": "Official web shop (Hokkaido resident tickets only)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "Only sells the Hokkaido resident discount, which doesn't apply to visitors; the shop page wasn't read."
+  },
+  {
+   "channel": "Sapporo Ski Shuttle (JTB, bus + lift ticket)",
+   "status": "On sale",
+   "price": "One-way bus + 1-day ticket ¥9,200",
+   "cond": "Outbound buses leave central hotels at 11:15 and 14:30 and arrive at 12:25 and 15:40, with a 1-day ticket included; not cheaper than the online price."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results in the shop for [ja:藻岩] or the kana spelling."
+  },
+  {
+   "channel": "asoview! and jalan activities",
+   "status": "Not found",
+   "cond": "No Moiwayama lift ticket listing found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Not checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Central Sapporo (to the north slope)",
+   "how": "Namboku subway line to Makomanai Station, then the Moiwayama shuttle bus from the Makomanai junior high school stop; from Makomanai at 8:30, 9:30, 10:30, 11:30, 14:30, 15:30, 17:00 and 18:30, from the resort at 9:00, 10:00, 11:00, 14:00, 15:00, 16:30, 18:00 and 19:30",
+   "time": "About 15 min by bus",
+   "price": "Bus ¥1,000 one way (free under 6); subway fare not listed on the official site",
+   "reserve": "Not needed; pay cash on board or show your online purchase screen; runs daily during the season"
+  },
+  {
+   "from": "Central Sapporo (to the south slope)",
+   "how": "From stop 6 at Makomanai subway station, take bus [ja:南98] bound for [ja:道路管理事務所] to the last stop",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed; no rentals on the south slope"
+  },
+  {
+   "from": "Central Sapporo hotels",
+   "how": "Sapporo Ski Shuttle: from Sapporo Hotel by Granbell at 11:15 / 14:30, Mercure Sapporo at 11:30 / 14:45 and ibis Styles Sapporo at 11:45 / 15:00, arriving 12:25 / 15:40; returning from the resort at 16:30 and 20:30",
+   "time": "40 min to 1 hr 10 min",
+   "price": "¥2,000 one way",
+   "reserve": "Book online; if seats are left, until 7 am on the day. Runs Dec 26, 2026 to Feb 28, 2027"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "JR Rapid Airport to Sapporo Station, the Namboku subway line to Makomanai Station, then the shuttle bus",
+   "time": "Not listed on the official site",
+   "price": "The official site only gives the ¥1,000 shuttle bus fare",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Makomanai Station (taxi)",
+   "how": "Taxi",
+   "time": "About 10 to 15 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "If you need rentals, enter from the north slope: the south slope only has a ticket office and a small shop, and the two sides are on opposite sides of the mountain with no walking route between them."
+  },
+  {
+   "text": "The season only runs until Mar 14, 2027, so if you're in Sapporo after mid-March you can't ski here."
+  },
+  {
+   "text": "There's no night skiing on Dec 31 and Jan 1, so pick another night if you want to ski in the evening around New Year."
+  },
+  {
+   "text": "Since the 2025-26 season every run is open to snowboarders, but the resort's partner school doesn't currently teach snowboarding."
+  },
+  {
+   "text": "The last shuttle bus leaves the resort at 19:30; if you're skiing until 9 pm, take the 20:30 Sapporo Ski Shuttle (Dec 26 to Feb 28) or a taxi."
+  }
+ ],
+ "unverified": [
+  "The WAmazing product page says free cancellation until Mar 14, 2027, but the official price page says 'no refunds for any reason after purchase'",
+  "How hour tickets are counted: the price page explanation says by the hour with breaks not deducted, but note 4 on the same page says time runs continuously from the first gate",
+  "The WAmazing product's validity starts Dec 19, 2026, while the official season starts Dec 20 (Dec 19 is an event day)",
+  "The official site doesn't mention an IC ticket card deposit",
+  "Times and fares for the [ja:南98] bus and the subway aren't on the official site",
+  "The official web shop (Hokkaido resident tickets only) wasn't read",
+  "asoview!'s site search can't filter by keyword, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥7,200 (online) / ¥7,500 (window)",
+  "how": "Buy online through WAmazing Snow, linked from the official site; with the shuttle bus, buy the ¥8,000 bus + 5-hour ticket",
+  "plat": "Klook has day tours (with transfers)"
+ },
+ "faq": [
+  [
+   "Where are Sapporo Moiwayama lift tickets cheapest?",
+   "On WAmazing Snow, linked from the official web booking page: a 1-day ticket is ¥7,200, ¥300 less than ¥7,500 at the window. If you're taking the Makomanai shuttle bus, the return bus + 5-hour ticket package at ¥8,000 is at least ¥200 cheaper than buying separately."
+  ],
+  [
+   "How do I get from central Sapporo to Moiwayama?",
+   "Take the Namboku subway line to Makomanai Station, then the Moiwayama shuttle bus, about 15 minutes, ¥1,000 one way, 8 buses a day. From Dec 26, 2026 to Feb 28, 2027 you can also take the Sapporo Ski Shuttle from central hotels, ¥2,000 one way, booked online."
+  ],
+  [
+   "Can I snowboard at Moiwayama?",
+   "Yes. The official site says every run has been open to snowboarders since the 2025-26 season; the 2026-27 season runs Dec 20, 2026 to Mar 14, 2027."
+  ]
+ ],
+ "_h": "91c11a3d"
+}

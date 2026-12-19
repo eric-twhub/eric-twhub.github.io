@@ -1,0 +1,191 @@
+{
+ "name": "Asarigawa Onsen",
+ "desc": "Asarigawa Onsen lift tickets for the 2026-27 season: ¥6,500 for a 1-day ticket at the window and ¥6,300 online on the official site, the same on JTB; the ¥11,000 lift + rental package saves ¥2,000 or more, and it's about 15 minutes by Chuo Bus from Otaru, each with a link to the official source.",
+ "lede": "Asarigawa Onsen Ski Resort is in a hot spring village next to central Otaru, about 15 minutes by bus from Otaru-Chikko and about 40 minutes' drive from Sapporo, and you can see the Sea of Japan from the chairlifts. It's small (9 runs, summit 660 m), and at ¥6,500 for a 1-day ticket it's one of the cheaper resorts in this part of Hokkaido. It suits people staying in Otaru who want to ski for half a day or a day, then soak in a hot spring or stroll along the canal.",
+ "answer": "Buy a 1-day ticket online on the official site (Webket) or JTB for ¥6,300, ¥200 less than ¥6,500 at the window. If you need rentals, the lift + rental package at ¥11,000 saves ¥2,000 to ¥2,500 on buying separately.",
+ "season": {
+  "text": "Opening planned for Saturday Dec 12, 2026; the JTB product page says closing is planned for Apr 4, 2027, but the official site doesn't give a closing date"
+ },
+ "tax": "The official price table says prices include tax ([ja:料金は税込金額です]).",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't split periods)"
+  }
+ ],
+ "day_note": "Adults are 19 to 59. The online price is on the Webket ticket system the official site links to (2026-2027 season products); you need a Webket account, credit card only (VISA, Master, JCB), and no cancellations. The table also lists a Hokkaido resident discount ([ja:道民割]; 1-day ¥5,500, ¥5,300 online) for Hokkaido residents with ID only, which visitors can't use.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥5,500; online ¥5,300"
+  },
+  {
+   "name": "After 14 (valid from 2 pm)",
+   "price": "¥4,000 (on-site only)"
+  },
+  {
+   "name": "2-day ticket",
+   "price": "Window ¥12,500; online ¥12,300"
+  },
+  {
+   "name": "3-day ticket",
+   "price": "Window ¥18,500; online ¥18,300"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,000"
+  },
+  {
+   "name": "Parent and child set A (1 adult + 1 elementary school child, 1-day)",
+   "price": "¥8,000 (online ¥7,800); ¥10,500 separately"
+  },
+  {
+   "name": "Parent and child set B (2 adults + 1 elementary school child, 1-day)",
+   "price": "¥12,000 (online ¥11,800); ¥17,000 separately"
+  },
+  {
+   "name": "Lift 1-day ticket + basic ski or snowboard rental set",
+   "price": "Adults ¥11,000; After 14 version ¥9,000"
+  },
+  {
+   "name": "Lift 1-day ticket + full rental (including wear and goggles)",
+   "price": "Adults ¥15,000; After 14 version ¥12,000"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥90,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online price (Webket)",
+   "detail": "1-day ticket ¥6,300, saving ¥200 on the ¥6,500 window price; 4-hour, 2-day and 3-day tickets are also ¥200 cheaper. On sale until Apr 3, 2027; you need a Webket account, and only VISA, Master and JCB credit cards are accepted (no debit cards). No cancellations."
+  },
+  {
+   "way": "JTB e-ticket",
+   "detail": "The 1-day ticket is also ¥6,300 (JTB 2026-2027 season product), usable on the day you buy it; show the QR code from your confirmation email at the window to exchange it. No cancellations or refunds."
+  },
+  {
+   "way": "Need rentals? Buy a rental package",
+   "detail": "Lift 1-day ticket + ski set (skis, boots, poles) or snowboard set (board, boots) for ¥11,000; separately it's ¥6,500 + ¥7,000 for skis = ¥13,500, or ¥6,500 for a snowboard set = ¥13,000, saving ¥2,000 to ¥2,500. The full set (plus wear and goggles) is ¥15,000, against ¥18,500 separately, saving ¥3,500. Same price on the official site, Webket and JTB."
+  },
+  {
+   "way": "Afternoon only: After 14",
+   "detail": "Valid from 2 pm for ¥4,000, cheaper than a ¥5,300 online 4-hour ticket; on-site only."
+  },
+  {
+   "way": "With an elementary school child: the parent and child set",
+   "detail": "1 adult + 1 elementary school child 1-day for ¥8,000 (online ¥7,800), against ¥10,500 separately; each extra adult +¥4,000 and each extra elementary school child +¥2,000 (adding children is on-site only)."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price table nor the Webket product page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "1-day ticket, window / online: seniors (60 and over) ¥5,500 / ¥5,300, junior and senior high school students (13 to 18) ¥4,500 / ¥4,300, elementary school children ¥4,000 / ¥3,800. Seniors need ID showing their age. Preschool children with an adult are free; without an adult they pay the elementary school price."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online (Webket)",
+   "status": "On sale",
+   "price": "1-day ¥6,300 (window ¥6,500)",
+   "cond": "Needs a Webket account, credit card only, no cancellations; on sale until Apr 3, 2027."
+  },
+  {
+   "channel": "JTB (leisure tickets)",
+   "status": "On sale",
+   "price": "1-day ¥6,300; rental package ¥11,000, full set ¥15,000",
+   "cond": "Same as the official online price; exchange the QR code at the window, no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:朝里] in the site search."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "There's an attraction page for the resort, but no plans on sale, and the prices shown are old."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's activity plan page shows an error page."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from where this was checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "JR Rapid Airport to Otaru-Chikko Station, then Hokkaido Chuo Bus no. 13 Asarigawa Onsen line to [ja:温泉南], then a 5-minute walk",
+   "time": "About 65 + 30 min by train, about 15 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Sapporo",
+   "how": "JR to Otaru-Chikko Station (about 30 min), then the Chuo Bus Asarigawa Onsen line, about 15 min to [ja:温泉南]; by car about 40 min via the Sasson Expressway",
+   "time": "About 1 hour",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Otaru Station",
+   "how": "Chuo Bus no. 13 Asarigawa Onsen line from in front of Otaru Station to [ja:温泉南], then a 5-minute walk; from the Dec 11, 2026 winter timetable a new A13 route also stops at central hotels such as the Otaru Canal terminal and OMO5 Otaru",
+   "time": "About 30 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online is only ¥200 cheaper than the window, needs a Webket account and can't be cancelled. If the weather is uncertain, buying at the window on the day makes little difference."
+  },
+  {
+   "text": "If you didn't bring gear, the rental package is the best deal: a 1-day ticket + 3-piece ski set for ¥11,000 saves ¥2,500 on buying separately."
+  },
+  {
+   "text": "Chuo Bus's Dec 11, 2026 winter timetable adds an A13 route from hotels around the Otaru Canal (OMO5 Otaru, the Otaru Canal terminal and others) straight to Asarigawa Onsen, so if you're staying by the canal you don't need to walk to Otaru Station first."
+  },
+  {
+   "text": "Visitors can't use the Hokkaido resident discount ([ja:道民割]): it's for Hokkaido residents only, and you may have to show a driving licence or residence certificate."
+  },
+  {
+   "text": "The ticket window takes cash, credit cards and QR payments; card payments must be in one lump sum and can't be split across two cards."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give the 2026-27 closing date; Apr 4, 2027 comes from the JTB product page",
+  "The official site doesn't give lift hours; the JTB page says 9 am to 5 pm on weekdays, 8:30 am to 5:30 pm at weekends and 9 am to 4 pm in December and March, but the 'open every day' period on the same page is Dec 13, 2025 to Apr 5, 2026 (last season), so follow the official notices",
+  "Bus fares from Otaru-Chikko or Otaru Station to [ja:温泉南]: Chuo Bus's fare search page was blocked (403) from where this was checked",
+  "How online Webket tickets are exchanged on site: the product page only says Hokkaido resident tickets are exchanged at the window, and doesn't cover regular tickets",
+  "The buy buttons on the official English, Korean and Chinese pages link to Trip.com; those prices weren't checked",
+  "Lawson Ticket couldn't be reached, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥6,300 (online) / ¥6,500 (window)",
+  "how": "Buy online on the official Webket or JTB; if you need rentals, buy the rental package",
+  "plat": "KKday and Klook have lessons and day tours"
+ },
+ "faq": [
+  [
+   "Where are Asarigawa Onsen lift tickets cheapest?",
+   "For 2026-27, a 1-day ticket is ¥6,500 at the window and ¥6,300 online on Webket (linked from the official site) and JTB, ¥200 cheaper; on sale until Apr 3, 2027, no cancellations. If you only ski in the afternoon, the After 14 ticket, valid from 2 pm, is ¥4,000 (on-site only)."
+  ],
+  [
+   "How do I get from Otaru to Asarigawa Onsen Ski Resort?",
+   "Take Hokkaido Chuo Bus no. 13 Asarigawa Onsen line, about 30 minutes from in front of Otaru Station or about 15 minutes from Otaru-Chikko Station, get off at [ja:温泉南] and walk 5 minutes. From Dec 11, 2026 a new A13 route also passes hotels around the Otaru Canal."
+  ],
+  [
+   "How much is rental plus a lift ticket at Asarigawa Onsen?",
+   "A lift 1-day ticket plus a basic ski or snowboard rental set is ¥11,000 for adults, and the full set with wear and goggles is ¥15,000, saving ¥2,000 to ¥3,500 on buying separately. Same price on the official site, Webket and JTB."
+  ]
+ ],
+ "_h": "b3dd7745"
+}

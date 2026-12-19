@@ -1,0 +1,145 @@
+{
+ "name": "Hoshino Resorts Tomamu",
+ "desc": "Hoshino Resorts Tomamu lift tickets for the 2026-27 season: ¥5,000 1-day tickets at the start and end of the season, online only ¥300 cheaper (the official site suggests buying on the day), bus + lift packages from Sapporo and New Chitose, and hotel guest tickets, each with a link to the official source.",
+ "lede": "Tomamu is a Hoshino Resorts resort where many people stay and ski for several days. Online is only ¥300 cheaper than the window, and the official site even suggests buying on the day; the real savings come from timing and the bus package.",
+ "answer": "Go between Dec 1 and Dec 20 or from Mar 29 and a 1-day ticket is only ¥5,000 (¥9,500 normally). For a day trip from Sapporo or New Chitose, the bus + 1-day ticket package is ¥9,800, just ¥300 more than a 1-day ticket alone.",
+ "season": {
+  "text": "Dec 1, 2026 to Apr 5, 2027 (only some lifts run Apr 1 to 5)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the official online ticket page says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Dec 1 to 20, 2026)"
+  },
+  {
+   "period": "Regular (dates not given on the official site)"
+  },
+  {
+   "period": "Spring (Mar 29 to Apr 5, 2027)"
+  }
+ ],
+ "day_note": "Online, adults are 12 and over; at the window, adults are 12 to 59 and there's a separate senior price. Tickets for 2 days or more are sold at the window and cost the 1-day price times the number of days.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (Dec 21 to Mar 28)",
+   "price": "Window ¥7,500; online ¥7,200"
+  },
+  {
+   "name": "After 3 pm ticket (3 pm to 6 pm, Dec 26 to Mar 28)",
+   "price": "Window ¥5,500"
+  },
+  {
+   "name": "Gondola return ticket (sightseeing)",
+   "price": "Window ¥2,500"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "Dec 1 to 20 and Mar 29 to Apr 5, a 1-day ticket is ¥5,000, about half the regular price; but from Apr 1 only some lifts run."
+  },
+  {
+   "way": "Day-trip bus + lift package",
+   "detail": "Return bus between Sapporo or New Chitose Airport and Tomamu plus a 1-day ticket: adults ¥9,800, elementary school children ¥8,200. One bus a day, Dec 2 to Mar 30; book online by 6 pm the day before. A departure with no bookings 9 days before is cancelled. Day trips only."
+  },
+  {
+   "way": "Hotel guest tickets",
+   "detail": "Guests at Tomamu The Tower or RISONARE Tomamu can buy discounted tickets at the window: adults ¥9,000, children ¥7,000, seniors ¥8,500; adults ¥4,500 in early season."
+  },
+  {
+   "way": "Buy online on the official site",
+   "detail": "1-day ¥9,200 (¥9,500 at the window). The official site says online prices don't change and suggests buying on the day; tickets can't be refunded, cancelled or changed. Payment is handled by asoview!, and on Dec 4 only the early-season 1-day ticket was listed."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says the ticket card has no deposit and you can take it home."
+ },
+ "kids_senior": {
+  "text": "Children 7 to 11: 1-day ¥7,500 at the window, ¥7,200 online, ¥2,500 at the start and end of the season. Free for 6 and under (bring the child to the service desk to apply). Seniors 60 and over ¥9,000 at the window; there's no senior price online, and you need ID to buy."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (the official online ticket shop)",
+   "status": "On sale",
+   "price": "Early-season 1-day ¥5,000",
+   "cond": "The official 'buy online' link goes here; on Dec 4 only the early-season 1-day ticket and season passes were listed, and the regular ¥9,200 ticket wasn't up yet."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift tickets in the results for [ja:トマム]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:トマム]."
+  }
+ ],
+ "access": [
+  {
+   "from": "New Chitose Airport",
+   "how": "Tomamu Bus Liner (Hokkaido Access Network), from the domestic terminal at 10:00, 12:20, 14:20, 16:20 and 19:30",
+   "time": "About 2 hours (leaves 10:00, arrives at The Tower 12:00)",
+   "price": "One way: adults ¥6,000, children ¥5,000",
+   "reserve": "Book online by 6 pm the day before; departures with no bookings 9 days before are cancelled; runs Dec 1 to Mar 30"
+  },
+  {
+   "from": "Sapporo",
+   "how": "The same bus, from central Sapporo at 7:50 and 18:10; also the family-priority Fami Fami Bus (Dec 11 to Mar 31, leaves 9:10)",
+   "time": "About 3 hours (leaves 7:50, arrives at The Tower 10:55)",
+   "price": "One way: adults ¥7,000, children ¥6,000",
+   "reserve": "Same as above"
+  },
+  {
+   "from": "JR",
+   "how": "JR to Tomamu Station, then the hotel shuttle bus (about 5 min to The Tower, about 10 min to RISONARE)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Buy your JR ticket in advance"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online is only ¥300 cheaper, and the official site says the price won't change and suggests buying on the day. If the weather looks unsettled, just buy when you get there."
+  },
+  {
+   "text": "The day-trip bus package costs less than a one-way bus ticket, but there's only one bus and it's cancelled if no one books 9 days ahead, so book early."
+  },
+  {
+   "text": "¥5,000 in early season is cheap, but in early December not many runs may be open: check the run status on the official site before you go."
+  }
+ ],
+ "unverified": [
+  "The official site's source code has a hidden notice (Nov 27) saying online ticket sales were suspended because the system provider was hacked. It isn't shown on the page, but on Dec 4 the regular-period 1-day ticket still wasn't listed online, so whether online sales have fully resumed needs checking again",
+  "The official site doesn't say which dates the ¥9,200 online 1-day ticket covers",
+  "Whether official stay packages include lift tickets (the booking page wasn't opened)"
+ ],
+ "ov": {
+  "price": "¥5,000 to ¥9,500",
+  "how": "Go before Dec 20 or after Mar 29; for a day trip, buy the bus package",
+  "plat": "Klook has lift + bus packages"
+ },
+ "faq": [
+  [
+   "How much are Hoshino Resorts Tomamu lift tickets?",
+   "An adult 1-day ticket is ¥9,500 at the window and ¥9,200 online in the regular period, and ¥5,000 from Dec 1 to 20, 2026 and Mar 29 to Apr 5, 2027."
+  ],
+  [
+   "Are Tomamu lift tickets cheaper online?",
+   "Only by ¥300. The official site says online prices don't change and suggests buying on the day; online tickets can't be refunded."
+  ],
+  [
+   "Is there a day-trip package from Sapporo to Tomamu?",
+   "Yes. A return bus from Sapporo or New Chitose Airport plus a 1-day ticket: adults ¥9,800, elementary school children ¥8,200. One bus a day; book online by 6 pm the day before."
+  ]
+ ],
+ "_h": "8738aa61"
+}

@@ -1,0 +1,206 @@
+{
+ "name": "Hakuba Cortina Ski Resort",
+ "desc": "Hakuba Cortina lift tickets for the 2026-27 season: one ticket shared with Hakuba Norikura Onsen, ¥6,500 for a window 1-day ticket and ¥6,100 online, only ¥5,500 for the early-bird before Dec 11; express bus from Nagano Station and direct overnight buses from Tokyo and Osaka, each with a link to the official source.",
+ "lede": "Hakuba Cortina is in Otari village at the far north of the Hakuba valley, one of Japan's heaviest snowfall areas, known for natural powder, with the Hotel Green Plaza Hakuba right at the base for ski-in / ski-out. From 2026-27 it and neighbouring Hakuba Norikura Onsen are together called 'HAKUBA NORTH', one ticket covers both, and a ¥6,500 1-day ticket is cheap for the Hakuba valley.",
+ "answer": "Before Dec 11, 2026, the early-bird 1-day ticket on WAmazing or SURF&SNOW at ¥5,500 is cheapest (window ¥6,500, saving ¥1,000); after that the official online price is ¥6,100, ¥400 less than the window.",
+ "season": {
+  "text": "Opening planned Dec 12, 2026; early-season prices Dec 12 to 18, and spring prices to Mar 29, 2027 (no separate closing date on the official site)"
+ },
+ "tax": "The HAKUBA NORTH official price table doesn't say whether prices include tax; the SURF&SNOW product page says tax included; the Hakuba Valley all-mountain shared ticket says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Early season (Dec 12 to 18, 2026)"
+  },
+  {
+   "period": "Regular (start and end not on the official site, between early season and spring)"
+  },
+  {
+   "period": "Spring (Mar 15 to 29, 2027)"
+  }
+ ],
+ "day_note": "All tickets are Hakuba Cortina + Hakuba Norikura Onsen shared tickets; the official site has no Cortina-only ticket. The ¥6,100 online price is the 'WEB shared 1-day ticket (exchange)': after buying, take the QR code to a ticket machine; those who already have an IC ticket card from these two ski areas can top up for only ¥5,800 by entering the 21-digit code on the card. The official site also has 'My Number discount' ([ja:マイナ割]) online tickets (from ¥5,800), only for holders of a Japanese My Number card.",
+ "other_tickets": [
+  {
+   "name": "Shared 4-hour ticket (from the first gate, not valid for night skiing)",
+   "price": "Window ¥5,800"
+  },
+  {
+   "name": "Non-consecutive day ticket (within the same season, unit price × days; use this for 2 days)",
+   "price": "¥6,000 a day"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,500"
+  },
+  {
+   "name": "WEB shared 1-day ticket (top-up, needs an existing IC ticket card)",
+   "price": "¥5,800"
+  },
+  {
+   "name": "Hakuba Valley all-mountain shared 1-day ticket (valid at 10 Hakuba ski areas, including Cortina)",
+   "price": "¥11,100 (tax included)"
+  },
+  {
+   "name": "Season pass",
+   "price": "Adults ¥73,000 (the ¥60,000 early-bird closed on Nov 30)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird 1-day ticket before Dec 11",
+   "detail": "The official site announced an online early-bird 1-day ticket at ¥5,500 (regular ¥6,500), closing Dec 11. The official ticket link goes to WAmazing: on sale until Dec 11, 2026, valid Dec 19, 2026 to Apr 4, 2027, age 13 and up, no cancellations or refunds, exchanged on the day by scanning the QR code at a ticket machine or window."
+  },
+  {
+   "way": "Official online price",
+   "detail": "WEB shared 1-day ticket ¥6,100, ¥400 less than ¥6,500 at the window; top-up with an existing IC ticket card ¥5,800."
+  },
+  {
+   "way": "Two or more days? Buy the non-consecutive day ticket",
+   "detail": "¥6,000 a day, need not be consecutive within the same season, ¥500 a day less than buying a window 1-day ticket each day."
+  },
+  {
+   "way": "Go in early season or spring",
+   "detail": "Dec 12 to 18 and Mar 15 to 29, 2027, window 1-day ticket ¥5,500."
+  },
+  {
+   "way": "Visiting other Hakuba ski areas? Buy the Hakuba Valley all-mountain shared ticket",
+   "detail": "1-day ticket ¥11,100, valid at all 10 ski areas, with free rides on the Hakuba Valley inter-resort shuttle that day; if you only ski Cortina and Norikura, the ¥6,500 shared ticket is much cheaper."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the HAKUBA NORTH official site nor the WAmazing product page mentions an IC ticket card deposit. The Hakuba Valley all-mountain shared ticket has no deposit."
+ },
+ "kids_senior": {
+  "text": "Children's 1-day ticket ¥3,800 at the window, ¥3,600 online, ¥3,300 in early season and spring; early-bird ¥2,800 (WAmazing, where children are 6 to 12 and adults 13 and over). The official site doesn't mention senior tickets or whether preschool children are free."
+ },
+ "passes": {
+  "text": "Epic Pass holders (including Epic Local and Epic Australia) can claim one free Hakuba Valley shared 5-consecutive-day ticket in 2026-27, Cortina included, at the Cortina ticket office ([ja:コルチナチケット売場]). The Ikon Pass and Mountain Collective aren't mentioned on the official site."
+ },
+ "jp_channels": [
+  {
+   "channel": "WAmazing Snow (official ticket link)",
+   "status": "On sale",
+   "price": "Early-bird shared 1-day ¥5,500 (children ¥2,800)",
+   "cond": "On sale until Dec 11, 2026; multilingual pages; no cancellations; not valid for night skiing."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Cortina / Norikura shared early-bird 1-day ¥5,500 (list price ¥6,500)",
+   "cond": "On sale until Dec 11, 2026, valid from Dec 15 to the end of the season, junior high school age and up; a posted physical ticket, not sent overseas, account required."
+  },
+  {
+   "channel": "asoview!, jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the environment used for this check."
+  }
+ ],
+ "access": [
+  {
+   "from": "Nagano Station",
+   "how": "Alpico express bus Nagano - Hakuba line from the east exit, one bus a day to Hakuba Cortina (Hotel Metropolitan Nagano 9:25, Nagano Station east exit 9:40)",
+   "time": "Nagano Station east exit 9:40 to Hakuba Cortina 11:30; return Cortina 15:15 to Nagano Station east exit 17:20",
+   "price": "Winter fare ¥3,800 one way",
+   "reserve": "Reservation only in winter (Dec 12, 2026 to Mar 26, 2027), booked on Highway Bus.com, opening 2 months before travel"
+  },
+  {
+   "from": "Tokyo, Yokohama, Narita Airport, Haneda Airport",
+   "how": "Overnight highway bus SNOW LINER SL131 (to Hakuba), terminating at Hotel Green Plaza Hakuba",
+   "time": "Leaves Tokyo Yaesu 23:40 (Yokohama YCAT 21:50), arriving at Hakuba Cortina 6:35 the next day",
+   "price": "The official list gives adults ¥10,500 to ¥13,500 (by date and boarding point)",
+   "reserve": "Booking required; runs Dec 18, 2026 to Mar 27, 2027"
+  },
+  {
+   "from": "Nagoya or Chubu Airport",
+   "how": "Overnight highway bus SNOW LINER SL331 (to Hakuba)",
+   "time": "Leaves Nagoya Station west exit 0:00, arriving at Hakuba Cortina 6:25",
+   "price": "Adults ¥9,500",
+   "reserve": "Booking required; runs Dec 18, 2026 to Mar 27, 2027"
+  },
+  {
+   "from": "Osaka or Kyoto",
+   "how": "Alpico overnight highway bus Osaka - Hakuba line, terminating at Hakuba Cortina",
+   "time": "Leaves Osaka (Hankyu Sanbangai) 22:40 and Kyoto Station Hachijo exit 23:55, arriving at Hakuba Cortina 7:30; Dec 18, 2026 to Mar 6, 2027",
+   "price": "¥9,500 to ¥14,000 (graded by date)",
+   "reserve": "Booking required, on Highway Bus.com"
+  },
+  {
+   "from": "JR Hakuba Station or Hakuba Happo",
+   "how": "Hakuba Valley shuttle bus Line V2 (Cortina to Hakuba Goryu), via Happo, Tsugaike and Hakuba Norikura to Cortina",
+   "time": "Frequent buses, see the timetable PDF; full service Dec 23, 2026 to Mar 8, 2027, partial service Dec 14 to 22 and Mar 9 to 26",
+   "price": "The timetable PDF says adults ¥1,000, children ¥500, no cash on board (online or contactless payment); free that day with a Hakuba Valley all-mountain shared ticket",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ¥5,500 early-bird 1-day ticket closed on Dec 11; the official ticket site is WAmazing, with multilingual pages, the easiest for overseas visitors; SURF&SNOW has the same price but posts physical tickets and doesn't send overseas."
+  },
+  {
+   "text": "One ticket covers Cortina and neighbouring Hakuba Norikura Onsen; if you only ski these two, you don't need the ¥11,100 Hakuba Valley all-mountain shared ticket."
+  },
+  {
+   "text": "The express bus from Nagano Station direct to Cortina runs only once a day (leaving 9:40), with one return at 15:15, booked in advance on Highway Bus.com in winter; if you miss it, go to Hakuba Happo first and change to the shuttle bus."
+  },
+  {
+   "text": "For two or more days, the non-consecutive day ticket is ¥6,000 a day and need not be used on consecutive days, so you can rest on a day with poor snow."
+  },
+  {
+   "text": "The ski area's original official site (Hotel Green Plaza) was under maintenance on Dec 4, so check the HAKUBA NORTH official site for prices and snow conditions."
+  }
+ ],
+ "unverified": [
+  "The ski area's official site hakubacortina.jp wouldn't open due to a certificate error, and Hotel Green Plaza's ski area page was under maintenance on Dec 4, so the HAKUBA NORTH official site was used instead",
+  "The official site gives no separate closing date: spring prices run to Mar 29, but WAmazing's early-bird is valid to Apr 4, 2027; WAmazing's early-bird is valid from Dec 19 and SURF&SNOW's from Dec 15, while the official opening is Dec 12",
+  "The official price table doesn't say whether prices include tax, the age divisions for adults and children, the IC ticket card deposit, or senior tickets",
+  "The Hakuba Valley online shop lists a 'Hakuba Cortina lift ticket', but the HAKUBA NORTH price table only has two-resort shared tickets, so whether there's a Cortina-only ticket couldn't be found",
+  "Hakuba Valley shuttle fares: the web page says adults ¥800, the 2026-27 timetable PDF ¥1,000, so the PDF is used here",
+  "The Alpico winter fare table PDF is titled 'revised Dec 13, 2025', but the web page lists it as the 2026-27 winter fares",
+  "SNOW LINER's ¥10,500 to ¥13,500 is the range for the whole route; the exact fare to Cortina is on the booking page",
+  "After the early-bird, the WAmazing product page for regular-price online tickets (¥6,100) wasn't listed yet",
+  "asoview! and jalan activities weren't checked"
+ ],
+ "ov": {
+  "price": "¥5,500 (early-bird, until Dec 11) / ¥6,100 (online) / ¥6,500 (window)",
+  "how": "Buy the early-bird on WAmazing before Dec 11, then official online tickets",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "Where are Hakuba Cortina lift tickets cheapest?",
+   "Before Dec 11, 2026, the early-bird 1-day ticket on WAmazing, linked from the official site (or SURF&SNOW), at ¥5,500 is cheapest, against ¥6,500 at the window. After the early-bird the official online price is ¥6,100; for two or more days, the non-consecutive day ticket is ¥6,000 a day."
+  ],
+  [
+   "Can I use the same lift ticket at Hakuba Cortina and Hakuba Norikura?",
+   "Yes. From 2026-27 the two are together called HAKUBA NORTH, and 1-day tickets are shared between them: ¥6,500 at the window, ¥6,100 online. To also visit other Hakuba ski areas such as Happo or Goryu, you need the Hakuba Valley all-mountain shared 1-day ticket at ¥11,100."
+  ],
+  [
+   "How do I get from Nagano Station to Hakuba Cortina?",
+   "An Alpico express bus runs direct from Nagano Station's east exit, once a day in winter, leaving 9:40 and arriving 11:30, ¥3,800 one way, booked in advance on Highway Bus.com in winter (Dec 12, 2026 to Mar 26, 2027). The return leaves Cortina at 15:15."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-12",
+   "ov": {
+    "price": "¥5,500 (early-season window, until Dec 18) / ¥6,100 (online) / ¥6,500 (window)",
+    "how": "Go before Dec 18 for the early-season window price; after that, official online tickets"
+   },
+   "answer": "The early-bird closed on Dec 11; in the early-season period to Dec 18 the window 1-day ticket at ¥5,500 is cheapest, then the official online price is ¥6,100, ¥400 less than ¥6,500 at the window, also valid at Hakuba Norikura Onsen."
+  },
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥6,100 (online) / ¥6,500 (window)",
+    "how": "Official online tickets, shared with Hakuba Norikura Onsen"
+   },
+   "answer": "The official online 1-day ticket at ¥6,100 is cheapest, ¥400 less than ¥6,500 at the window, also valid at Hakuba Norikura Onsen."
+  }
+ ],
+ "_h": "7a40cc9c"
+}

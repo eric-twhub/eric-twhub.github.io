@@ -1,0 +1,202 @@
+{
+ "name": "JAM Fukui Katsuyama Mountain Resort (formerly Ski Jam Katsuyama)",
+ "desc": "Katsuyama (JAM Fukui Katsuyama, formerly Ski Jam Katsuyama) lift tickets for the 2026-27 season: window 1-day tickets at four day types from ¥4,500 to ¥6,500; the official early-bird until Dec 18 is ¥4,000 for weekdays and ¥4,500 for any day, cheaper than SURF&SNOW and asoview!, each with a link to the official source.",
+ "lede": "Katsuyama is one of the largest ski areas in western Japan, 610 to 1,320 m in altitude, with a longest run of 5,800 m and a steepest pitch of 37 degrees, with terrain from beginner to advanced. Renamed JAM Fukui Katsuyama, it's still the same ski area, with a direct bus of about 54 minutes from Fukui Station on the Hokuriku Shinkansen, so day trips work from both Osaka and Nagoya. Prices come in four levels by day type, highest at weekends and on designated days, and the official early-bird is this year's cheapest way to buy.",
+ "answer": "Before Dec 18, the official early-bird (Webket or LINE) is cheapest: weekday ticket ¥4,000 (window ¥5,500) and any-day ticket ¥4,500 (weekend window ¥6,200, designated days ¥6,500), saving up to ¥2,000; SURF&SNOW and asoview! are both ¥100 more than the official site.",
+ "season": {
+  "text": "Dec 19, 2026 to Apr 4, 2027 (planned)"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Start and end of season (Dec 19 to 25, 2026 and Mar 29 to Apr 4, 2027)"
+  },
+  {
+   "period": "Weekdays (outside the start and end of season)"
+  },
+  {
+   "period": "Weekends and holidays (including Dec 29 to 31 and Jan 1)"
+  },
+  {
+   "period": "Designated days (Jan 2, Jan 3, Jan 9, Jan 10, Feb 13)"
+  }
+ ],
+ "day_note": "Adults are junior high school age and up. The online price is the official early-bird (bought on Webket or LINE, same price), only sold until 11:59 pm on Dec 18, 2026: the ¥4,000 weekday ticket is weekdays only, and the ¥4,500 any-day ticket can be used on any day; the window price at the start and end of the season is already ¥4,500, so the any-day early-bird saves nothing then. The official site says regular prices apply once the early-bird ends. Plus a ¥500 IC card deposit.",
+ "other_tickets": [
+  {
+   "name": "Single ride",
+   "price": "¥1,000 (all days)"
+  },
+  {
+   "name": "Variety area ticket ([ja:バラエティエリア券]: only the Variety quad, Variety pair and Fantasy pair lifts, including kids' park admission)",
+   "price": "Adults ¥5,200; children ¥2,800 (all days)"
+  },
+  {
+   "name": "Multi-day tickets",
+   "price": "The official site doesn't give window multi-day prices; early-birds can be bought for 2 to 5 days at once, need not be consecutive, at the same per-day early-bird price"
+  },
+  {
+   "name": "Kids' park Bikids Park ([ja:ビキッズパーク]) admission",
+   "price": "¥1,500 (charged from age 2; lift tickets don't give entry)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official early-bird (Webket or LINE)",
+   "detail": "Sold until 11:59 pm on Dec 18, 2026: adult any-day ticket ¥4,500 (up to 31% off), adult weekday ticket ¥4,000, child any-day ticket ¥2,000. Pay by credit card; the QR code arrives by email (Webket) or in a LINE chat, and you scan it at the on-site ticket machines to collect the card without queuing at the window. No date changes, cancellations or refunds after purchase; up to 5 days can be bought at once and need not be consecutive. Webket requires member registration and login."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "Weekday window ¥5,500, cheaper than ¥6,200 at weekends and ¥6,500 on designated days; the ¥4,000 weekday early-bird is also ¥500 less than the any-day early-bird."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "Dec 19 to 25 and Mar 29 to Apr 4, the window 1-day ticket is ¥4,500 and seniors ¥4,000, with no need to chase the early-bird."
+  },
+  {
+   "way": "Ski only the Variety area",
+   "detail": "The Variety area ticket (three designated lifts only) is ¥5,200 for adults, less than the ¥6,200 weekend all-area 1-day ticket, and includes kids' park admission; on weekdays it's only ¥300 less than the ¥5,500 all-area ticket."
+  }
+ ],
+ "deposit": {
+  "text": "A ¥500 IC card deposit is paid with the ticket and refunded when you return the card; not refunded if the card is bent or the chip damaged."
+ },
+ "kids_senior": {
+  "text": "Children (elementary school) 1-day ticket ¥2,900 all days (early-bird ¥2,000). Seniors (60 and over, with ID): start and end of season ¥4,000, weekdays ¥5,000, weekends ¥5,700, designated days ¥6,000, no early-bird. Preschool children are free, but need a separate preschool gate ticket with the ¥500 IC deposit. Disability certificate holders get half-price 1-day tickets (themselves and one companion)."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket / LINE",
+   "status": "On sale",
+   "price": "Early-bird weekday ticket ¥4,000; any-day ticket ¥4,500; children ¥2,000",
+   "cond": "See how to buy above; closes Dec 18."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird weekday 1-day ¥4,100; any-day 1-day ¥4,600",
+   "cond": "¥100 more than the official early-bird; sold until Dec 18; junior high school age and up; physical tickets posted, not overseas, so inconvenient for overseas visitors."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Early-bird 1-day valid on holidays ¥5,100 (including ¥500 deposit); weekday-only from ¥4,600 (including deposit)",
+   "cond": "Excluding the deposit that's ¥4,600 and ¥4,100, ¥100 more than the official early-bird; sold until Dec 18; no cancellations or refunds."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Only attraction and accommodation pages were found, no lift-ticket-only plans."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Fukui Station (Hokuriku Shinkansen)",
+   "how": "Keifuku Bus JAM Fukui Katsuyama direct bus from stop 1 at Fukui Station east exit, leaving 8:20 and 9:40; returning from the ski area 16:30",
+   "time": "About 54 min (arriving 9:14 and 10:34)",
+   "price": "Adults ¥2,600, children ¥1,300 one way",
+   "reserve": "Booking required, sold on the day only if seats remain; runs at weekends and on holidays Dec 19, 2026 to Mar 14, 2027, and daily Dec 28 to Jan 3 and in February"
+  },
+  {
+   "from": "Katsuyama Station (Echizen Railway)",
+   "how": "Free ski area shuttle bus, open to anyone (also stops at the Dinosaur Museum)",
+   "time": "The official site says it's on the booking page",
+   "price": "Free",
+   "reserve": "Online booking required (Dec 18, 2026 to Apr 4, 2027)"
+  },
+  {
+   "from": "Fukui Station (hotel guests)",
+   "how": "Free shuttle for guests of the ski area hotel",
+   "time": "Not listed on the official site",
+   "price": "Free",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Osaka",
+   "how": "The official site links to ski bus tours from Osaka (Quickliner); by rail it only gives the Hokuriku Shinkansen to Fukui Station",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Bus tours must be booked"
+  },
+  {
+   "from": "Nagoya",
+   "how": "The official site links to ski bus tours from Nagoya (Orion Tour)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Bus tours must be booked"
+  },
+  {
+   "from": "By car",
+   "how": "About 20 min from Katsuyama IC on the Chubu Jukan Expressway",
+   "time": "About 20 min (from Katsuyama IC)",
+   "price": "Car park snow-clearing contribution ¥1,000 per car (in season)",
+   "reserve": "Not needed for general parking; reserved parking near the facilities must be paid in advance"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The early-bird closes at 11:59 pm on Dec 18, after which the official site sells at regular prices; weekends show the biggest gap, the ¥4,500 any-day early-bird against ¥6,200 to ¥6,500 at the window."
+  },
+  {
+   "text": "SURF&SNOW posts physical cards and doesn't send overseas, and asoview! and SURF&SNOW are both ¥100 more than the official early-bird, so for overseas visitors the official Webket is simplest."
+  },
+  {
+   "text": "The direct bus from Fukui Station only runs at weekends, on holidays, over New Year and daily in February; on weekdays take the Echizen Railway to Katsuyama Station and change to the free shuttle (booking required)."
+  },
+  {
+   "text": "Jan 2, Jan 3, Jan 9, Jan 10 and Feb 13 are designated days, with the most expensive window 1-day ticket at ¥6,500."
+  },
+  {
+   "text": "The kids' park Bikids Park needs a separate ¥1,500 admission ticket (age 2 and over); lift tickets don't give entry."
+  }
+ ],
+ "unverified": [
+  "Sources disagree on when the weekday early-bird can't be used: the official image says not Dec 20 to Jan 1, Webket says weekends, holidays and Dec 29 to Jan 1, and SURF&SNOW's weekday ticket says it's valid on Dec 19, Dec 20, Apr 3 and Apr 4",
+  "The Webket page gives the closing date as 'Saturday Dec 18', but Dec 18, 2026 is a Friday; the official site says Friday Dec 18 at 11:59 pm",
+  "The Katsuyama Station free shuttle times and booking page couldn't be read",
+  "The official site only says regular prices apply once the early-bird ends, without saying whether online tickets are still discounted",
+  "The official price page doesn't say whether prices include tax",
+  "The official site doesn't give window multi-day ticket prices",
+  "The SURF&SNOW product says no night skiing, while the official price page doesn't say whether there's night skiing",
+  "Prices and times of bus tours from Osaka and Nagoya weren't checked",
+  "Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥4,000 (official early-bird weekday) / ¥4,500 (early-bird any day) / ¥4,500 to ¥6,500 (window)",
+  "how": "Buy the early-bird on the official Webket before Dec 18",
+  "plat": "Klook has bus day trips"
+ },
+ "faq": [
+  [
+   "Where are Katsuyama (Ski Jam Katsuyama) lift tickets cheapest?",
+   "For 2026-27, the early-bird on the official Webket or LINE is cheapest, closing Dec 18: weekday ticket ¥4,000, any-day ticket ¥4,500. The window weekend 1-day ticket is ¥6,200 and designated days ¥6,500. SURF&SNOW and asoview! are both ¥100 more than the official site."
+  ],
+  [
+   "How do I get from Fukui Station to Katsuyama?",
+   "Take the Keifuku Bus direct bus, leaving Fukui Station east exit at 8:20 and 9:40, about 54 minutes, ¥2,600 one way, booking required; it runs at weekends and on holidays Dec 19, 2026 to Mar 14, 2027, and daily Dec 28 to Jan 3 and in February."
+  ],
+  [
+   "Has Ski Jam Katsuyama changed its name?",
+   "The official site now calls it 'JAM Fukui Katsuyama Mountain Resort' ([ja:JAM福井勝山マウンテンリゾート]), labelled as the former Ski Jam Katsuyama; it's the same ski area. The 2026-27 season is planned for Dec 19, 2026 to Apr 4, 2027."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥4,500 to ¥6,500 (window, four day types)",
+    "how": "Go at the start or end of the season or on a weekday, and buy at the window"
+   },
+   "answer": "The official early-bird closed on Dec 18; now window 1-day tickets come in four day types: ¥4,500 at the start and end of the season is cheapest, then ¥5,500 on weekdays, ¥6,200 at weekends and on holidays, and ¥6,500 on designated days."
+  }
+ ],
+ "_h": "3f9a2978"
+}

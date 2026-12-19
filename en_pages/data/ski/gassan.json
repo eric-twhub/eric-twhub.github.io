@@ -1,0 +1,168 @@
+{
+ "name": "Gassan Ski Resort",
+ "desc": "Gassan Ski Resort lift tickets for the 2026-27 season (opening April 2027): 2027 prices aren't on the official site yet; in 2026 a 1-day ticket was ¥5,800 at the window and ¥5,000 in opening week, and for just a few rides, single or 7-ride tickets save more; with bus connections from Sendai and Yamagata, each with a link to the official source.",
+ "lede": "Gassan is a spring and summer ski area: it opens just as other resorts start closing in April, and the season runs into June, with natural terrain and moguls and just one pair chairlift plus a T-bar. There's no permanent rental shop, and it's about 2.5 hours from Sendai by highway bus and town bus, so it suits people who can already ski and want one more trip in spring. Tickets aren't expensive; what matters is choosing by how many chairlift rides you'll take.",
+ "answer": "2027 prices aren't on the official site yet. At 2026 prices, the opening-week 1-day ticket (Apr 10 to 17) at ¥5,000 was cheapest, ¥800 less than the usual ¥5,800; if you'll ride 4 times or fewer in a day, single tickets (¥1,200 a ride) cost less than a 1-day ticket.",
+ "season": {
+  "text": "The 2027 season dates aren't on the official site yet (the latest news on Dec 4 had no opening announcement). For 2026 the official site gave the ski season as Apr 10 to Jun 14, after which only single and return tickets were sold; Nishikawa Town's site gave the 2026 operating period as Apr 10 to Jul 12."
+ },
+ "tax": "Neither the official price page, Nishikawa Town's site nor the 2026 brochure says whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "2027 season (not yet on the official site)"
+  }
+ ],
+ "day_note": "2027 prices aren't on the official site yet. In 2026 (last season) an adult 1-day ticket was ¥5,800 at the window, and a morning ticket (to 1 pm) or afternoon ticket (from noon) ¥4,600. The official site doesn't mention online sales, and 2026 prices were window prices only.",
+ "other_tickets": [
+  {
+   "name": "Single ride (2026)",
+   "price": "Adults ¥1,200"
+  },
+  {
+   "name": "Return (2026; ride the chairlift up and down, valid without skiing)",
+   "price": "Adults ¥1,800"
+  },
+  {
+   "name": "7-ride ticket (2026)",
+   "price": "Adults ¥5,300"
+  },
+  {
+   "name": "Morning / afternoon ticket (2026)",
+   "price": "Adults ¥4,600"
+  },
+  {
+   "name": "T-bar (2026)",
+   "price": "¥200 a ride, paid in cash when riding"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Choose by number of chairlift rides (2026 prices)",
+   "detail": "Single rides are ¥1,200: 4 rides cost ¥4,800, ¥1,000 less than a ¥5,800 1-day ticket; the 7-ride ticket is ¥5,300, so for 5 to 7 rides it saves ¥500 against a 1-day ticket; only from 8 rides is a 1-day ticket better value."
+  },
+  {
+   "way": "Opening-week 1-day ticket (2026 prices)",
+   "detail": "In 2026, opening week (Apr 10 to 17) adult 1-day tickets were ¥5,000 and elementary school ¥2,500. Whether there'll be one in 2027, and when, isn't on the official site yet."
+  },
+  {
+   "way": "Wednesday and Thursday discount (2026 prices)",
+   "detail": "In 2026, from May 7 to the end of the ski season, on Wednesdays and Thursdays other than public holidays, adult 1-day tickets were ¥5,400 and elementary school ¥2,500."
+  },
+  {
+   "way": "Senior 1-day ticket for 60 and over (2026 prices)",
+   "detail": "In 2026, from Apr 18 to the end of the ski season, adults 60 and over paid ¥5,400 for a 1-day ticket, with proof of age."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "2026 prices: children (elementary school) 1-day ticket ¥3,500, single ride ¥600, 7-ride ticket ¥3,000; the official site says preschool children are free (Nishikawa Town's site gives the child price as 'elementary school and under', so the two differ). From Apr 18, 60 and over paid ¥5,400 for a 1-day ticket, with proof of age. 2027 prices aren't on the official site yet."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The official operating information page only lists window prices, with no mention of online sales."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 product results for [ja:月山]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Yamagata's resort list only has an attraction page for Gassan, with no bookable lift ticket plans."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No resort page found for the keyword [ja:月山スキー場]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Lawson Ticket couldn't be reached from this machine."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sendai Station",
+   "how": "Highway bus (Sendai to Tsuruoka and Sakata line) to Nishikawa bus stop, walk to Nishikawa IC and change to the Nishikawa town bus to Ubazawa car park",
+   "time": "For example, leaves 9:00, arrives 11:35; on weekends and holidays also leaves 7:05, arrives 9:39 (the official timetable shows no year)",
+   "price": "Town bus to Ubazawa ¥500; highway bus fare not on the official site",
+   "reserve": "The highway bus is reserved-seat only, bookable from 1 month before travel; the official site doesn't say the town bus needs booking"
+  },
+  {
+   "from": "Yamagata Station",
+   "how": "Highway bus (Yamagata to Tsuruoka and Sakata line) to Nishikawa bus stop, then the Nishikawa town bus to Ubazawa car park",
+   "time": "For example, leaves 7:23, arrives 9:39; leaves 10:28, arrives 12:25",
+   "price": "Town bus to Ubazawa ¥500; highway bus fare not on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Tokyo",
+   "how": "Yamagata Shinkansen to Yamagata Station, then the buses above",
+   "time": "About 2 hr 50 min by Shinkansen (2026 brochure)",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "Yamagata Expressway Gassan IC",
+   "time": "About 20 min",
+   "price": "Ubazawa car park contribution ¥1,000 per car per day",
+   "reserve": "Not needed; Ubazawa car park holds about 300 cars, and when full, park at Shizu car park, with a free shuttle"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Gassan has no permanent ski rental shop, and the brochure suggests booking in advance with a rental shop in Yamagata city or Shonai."
+  },
+  {
+   "text": "It's about a 15-minute walk from the car park to the chairlift base; until late in the season you can ski straight back down to the car park."
+  },
+  {
+   "text": "The T-bar is charged separately at ¥200 a ride in cash when riding, so bring coins."
+  },
+  {
+   "text": "Before early May and from October the road can be icy, and while it is, the road from Shizu Onsen to Ubazawa is closed from 7 pm to 7 am, so don't leave coming down too late."
+  },
+  {
+   "text": "After the ski season ends only single and return tickets are sold and the chairlift is for hikers, so go during the ski season if you want to ski."
+  }
+ ],
+ "unverified": [
+  "The 2027 season dates and prices aren't on the official site yet; all prices on this page are from 2026 (last season)",
+  "The 2026 operating period differs between two sources: the Gassan official site gives the ski season as Apr 10 to Jun 14, Nishikawa Town's site gives operations as Apr 10 to Jul 12 (possibly including the period after the ski season when only single and return tickets are sold)",
+  "The child age range: the Gassan site says elementary school with preschool free; Nishikawa Town's site says 'elementary school and under'",
+  "The official site doesn't say whether prices include tax or explain whether there are online sales",
+  "Highway bus fare: the fare table in Shonai Kotsu's timetable PDF is a matrix layout, and the fare to Nishikawa bus stop couldn't be read",
+  "The timetable on the official access page shows no year, and one return row has the bus leaving Ubazawa at 12:35 and arriving at Nishikawa bus stop also at 12:35, which doesn't add up",
+  "Lawson Ticket couldn't be reached from this machine; jalan had no attraction page for Gassan ski area"
+ ],
+ "ov": {
+  "price": "2027 not yet on the official site (2026 window ¥5,800)",
+  "how": "For a few rides, buy single or 7-ride tickets; 2026 opening-week 1-day ticket ¥5,000",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much are Gassan lift tickets?",
+   "2027 prices aren't on the official site yet. In 2026 an adult 1-day ticket was ¥5,800 at the window, a single ride ¥1,200 and a 7-ride ticket ¥5,300; opening week (Apr 10 to 17) 1-day tickets were ¥5,000. The T-bar costs ¥200 a ride extra, in cash."
+  ],
+  [
+   "When does Gassan open? Can you ski there in summer?",
+   "Gassan is a spring and summer ski area; the 2026 ski season was Apr 10 to Jun 14, after which only single and return tickets were sold. The 2027 opening date isn't on the official site yet."
+  ],
+  [
+   "How do I get from Sendai to Gassan?",
+   "From Sendai Station take the highway bus (Sendai to Tsuruoka and Sakata line, booking required) to Nishikawa bus stop, walk to Nishikawa IC and change to the Nishikawa town bus (¥500 to Ubazawa); for example, leave Sendai at 9:00 and arrive at Ubazawa car park at 11:35."
+  ]
+ ],
+ "_h": "815a3233"
+}

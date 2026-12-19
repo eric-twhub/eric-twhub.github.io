@@ -1,0 +1,144 @@
+{
+ "name": "Kiroro Resort",
+ "desc": "Kiroro lift tickets for the 2026-27 season: 5% cheaper in the official webstore with no fixed date, asoview! and JTB prices, bus + lift packages from Sapporo, and the ¥500 ticket card deposit, each with a link to the official source.",
+ "lede": "Kiroro is in the mountains between Otaru and Sapporo, close enough for a day trip by bus from Sapporo. Prices come in two periods, the official webstore is the cheapest place to buy, and webstore 1-day tickets don't need a fixed date.",
+ "answer": "The official webstore is cheapest: ¥8,740 for a peak 1-day ticket (¥9,200 at the window), with no fixed date. For a day trip from Sapporo, the bus + 6-hour lift ticket package is ¥9,800.",
+ "season": {
+  "text": "Nov 28, 2026 to May 5, 2027 (planned); peak season Dec 12 to Apr 11"
+ },
+ "tax": "The price page doesn't say whether prices include tax; the official webstore says tax included, and its full price is the same as the window price.",
+ "day_adult": [
+  {
+   "period": "Peak (Dec 12, 2026 to Apr 11, 2027)"
+  },
+  {
+   "period": "Early season and spring (Nov 28 to Dec 11 and Apr 12 to May 5, planned)"
+  }
+ ],
+ "day_note": "The online price is the official webstore price; adults are 19 to 64. Online 1-day tickets don't need a fixed date and can be used on any day in the period.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (peak)",
+   "price": "Window ¥7,800; online ¥7,410"
+  },
+  {
+   "name": "2-day ticket (peak, days don't need to be consecutive)",
+   "price": "Window ¥18,400; online ¥17,480"
+  },
+  {
+   "name": "Night ticket",
+   "price": "Window ¥3,000; online ¥2,850"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official webstore",
+   "detail": "The official site says the webstore is 5% cheaper than the regular price (season passes excepted). 1-day tickets don't need a fixed date. Card only, and no cancellations except in cases set out in the terms, such as all lifts stopping for weather."
+  },
+  {
+   "way": "Bus + lift package from Sapporo",
+   "detail": "Hokkaido Access Network's package: return bus from central Sapporo plus a 6-hour lift ticket, adults ¥9,800, children ¥6,500, valid only on the day you ride, Dec 10, 2026 to Apr 11, 2027. The version from central Otaru runs Dec 19 to Mar 14, adults ¥9,000."
+  },
+  {
+   "way": "Go at the start or end of the season",
+   "detail": "Before Dec 11 and from Apr 12, a 1-day ticket is ¥5,800 at the window, about 60% of the peak price."
+  }
+ ],
+ "deposit": {
+  "text": "The official site says every ticket needs a ¥500 ticket card deposit, refunded when you return the card. Children 5 and under ride free but also need a card and the deposit."
+ },
+ "kids_senior": {
+  "text": "Peak 1-day: seniors 65 and over and ages 13 to 18 ¥8,000 (online ¥7,600), children 6 to 12 ¥5,500. Early season and spring: seniors and ages 13 to 18 ¥5,400, children ¥3,800. Free for 5 and under with a parent."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. There's a Powder Alliance logo in the footer, but no pass-holder discount is listed."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "Peak 1-day ¥9,000 (full price ¥9,200); early season and spring ¥5,600",
+   "cond": "More than the official webstore's ¥8,740."
+  },
+  {
+   "channel": "JTB e-ticket",
+   "status": "On sale",
+   "price": "Peak 1-day ¥9,200",
+   "cond": "Same as the window, no discount; needs a smartphone, exchanged at the window, no cancellations."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "Kiroro isn't in its list of Hokkaido resorts."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "No lift tickets on the first page of results for [ja:キロロ]."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "0 results for [ja:キロロ]."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo",
+   "how": "Kiroro Sapporo Liner (Hokkaido Access Network), daily Dec 10, 2026 to Apr 11, 2027",
+   "time": "Not in the official site's text (the timetable is an image)",
+   "price": "Adults ¥2,800, children ¥1,900 (outbound and return booked separately)",
+   "reserve": "Reservations only; book online by 6 pm the day before if seats are left"
+  },
+  {
+   "from": "Otaru",
+   "how": "Kiroro Liner, Otaru to Kiroro (Dec 1 to Mar 14)",
+   "time": "Not in the official site's text",
+   "price": "Adults ¥2,200, children ¥1,600",
+   "reserve": "Reservations only"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "The official site only says take the JR rapid train to Otaru-Chikko Station, then a taxi or rental car; no direct airport bus is listed",
+   "time": "Not listed on the official site",
+   "price": "Taxi from central Otaru to Kiroro from about ¥12,000, about 40 min",
+   "reserve": "There's no taxi rank at the resort, so book your return taxi in advance"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The same peak 1-day ticket costs ¥9,200 at the window, ¥9,000 on asoview! and ¥8,740 in the official webstore. The official webstore is cheapest and doesn't need a fixed date."
+  },
+  {
+   "text": "The bus + lift package costs only ¥600 more than a 1-day ticket at the window and includes the return bus, but the lift ticket is 6 hours and valid only on the day you ride."
+  },
+  {
+   "text": "Every ticket needs a ¥500 card deposit: remember to return the card before you leave."
+  }
+ ],
+ "unverified": [
+  "Whether the ¥2,800 Sapporo to Kiroro bus fare is one way or return isn't stated (outbound and return are booked separately, so probably one way)",
+  "The bus timetable is an image, so travel times couldn't be read",
+  "Whether webstore tickets need the ¥500 card deposit: two pages of the official site say different things"
+ ],
+ "ov": {
+  "price": "¥5,800 to ¥9,200",
+  "how": "Official webstore, 5% off with no fixed date",
+  "plat": "On both KKday and Klook"
+ },
+ "faq": [
+  [
+   "Where are Kiroro lift tickets cheapest?",
+   "In the official webstore: an adult peak 1-day ticket is ¥8,740, against ¥9,200 at the window and ¥9,000 on asoview!. Webstore 1-day tickets don't need a fixed date."
+  ],
+  [
+   "Is there a day-trip package from Sapporo to Kiroro?",
+   "Hokkaido Access Network sells a return bus from central Sapporo plus a 6-hour lift ticket, adults ¥9,800, Dec 10, 2026 to Apr 11, 2027, valid only on the day you ride."
+  ],
+  [
+   "Does the Kiroro ticket card need a deposit?",
+   "The official site says every lift ticket needs a ¥500 ticket card deposit, refunded when you return the card. Children 5 and under ride free but also need a card."
+  ]
+ ],
+ "_h": "862bfd1a"
+}

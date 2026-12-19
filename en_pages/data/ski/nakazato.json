@@ -1,0 +1,186 @@
+{
+ "name": "Yuzawa Nakazato Snow Resort",
+ "desc": "Yuzawa Nakazato lift tickets for the 2026-27 season: ¥6,700 for a window 1-day ticket all season, the official early-bird ¥4,300 until Dec 18, then SURF&SNOW at ¥5,700 on weekdays; with JR packages and the shuttle bus.",
+ "lede": "Yuzawa Nakazato is about 10 minutes from Echigo-Yuzawa Station on the JR Joetsu line, and from the platform at Echigo-Nakazato Station a connecting passage leads straight to the resort center; there's also a free shuttle bus from Echigo-Yuzawa Station's west exit. The official site focuses on beginners and families, with the beginner-only Angel slope and a kids' snow park; a window 1-day ticket is ¥6,700 all season, with no weekday or holiday difference.",
+ "answer": "Before Dec 18, buy the early-bird 1-day ticket on the official Smile Ticket or SURF&SNOW for ¥4,300, ¥2,400 less than ¥6,700 at the window and valid all season; if you miss it, SURF&SNOW at ¥5,700 on weekdays and ¥6,000 at weekends is still cheaper than the window.",
+ "season": {
+  "text": "Dec 19, 2026 to Mar 28, 2027 (planned), lifts 8:30 am to 4:30 pm"
+ },
+ "tax": "Neither the official price page nor the Smile Ticket product page says whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (no weekday or holiday difference at the window)"
+  }
+ ],
+ "day_note": "The ¥4,300 online price is the official Smile Ticket early-bird ([ja:【早割】]) 1-day ticket, only sold until Dec 18, 2026 and valid all 2026-27 season, with no cancellations, date changes or refunds. Whether the official ticket system has a regular online price after Dec 18 isn't listed on the product page at the moment.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "Adults ¥5,400; junior and senior high school ¥4,400; elementary school ¥2,600"
+  },
+  {
+   "name": "Ride tickets",
+   "price": "¥650 a ride, any number, valid all season"
+  },
+  {
+   "name": "Angel beginner slope conveyor ticket ([ja:エンゼルゲレンデスノーエスカレーター券])",
+   "price": "¥2,500 (10 am to 4 pm)"
+  },
+  {
+   "name": "Smile Resort shared 10-day ticket (valid at Maiko, Yuzawa Nakazato and Muikamachi Muica, 10 consecutive days)",
+   "price": "Adults ¥45,000; elementary school ¥25,000 (official Smile Ticket)"
+  },
+  {
+   "name": "Smile Resort five-resort shared 1-day ticket (SURF&SNOW, any one of five)",
+   "price": "¥4,700 (list price ¥7,300, any age, on sale until Dec 18)"
+  },
+  {
+   "name": "Kids' snow park ([ja:スマイルキッズパーク]) admission",
+   "price": "¥1,500 (age 2 and up, same for adults and children, charged even with a lift ticket)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Buy the early-bird 1-day ticket before Dec 18",
+   "detail": "Official Smile Ticket: adults ¥4,300, elementary school ¥2,000, saving ¥2,400 / ¥1,400 against ¥6,700 / ¥3,400 at the window, valid all season. On site, scan the QR code at a ticket machine; the confirmation email has no QR code, so check 'my tickets' ([ja:myチケット]) on your Smile Ticket member page. No cancellations, date changes or refunds."
+  },
+  {
+   "way": "SURF&SNOW advance tickets (if you miss the early-bird)",
+   "detail": "Weekdays ¥5,700 (on sale from Dec 21, valid to Mar 19), weekends and public holidays ¥6,000 (on sale from Dec 19, valid to Mar 22), ¥1,000 / ¥700 less than ¥6,700 at the window. 18 and over, with a SURF&SNOW account first, verified and exchanged at the window."
+  },
+  {
+   "way": "JR East Shinkansen + lift ticket day-trip package",
+   "detail": "Return Shinkansen Tokyo Station to Echigo-Yuzawa Station + Yuzawa Nakazato 1-day ticket, ¥14,200 departing Dec 23 (adult price as of Dec 3, 2026, varying by day), with plans that include rentals."
+  },
+  {
+   "way": "Skiing many days? Look at the Smile Resort 10-day ticket",
+   "detail": "¥45,000 for 10 consecutive days at Maiko, Yuzawa Nakazato and Muikamachi Muica, ¥4,500 a day on average; the 10 days run consecutively from the first day of use."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't mention an IC ticket card deposit. The SURF&SNOW early-bird product page says to drop the IC card in the collection boxes on site after use."
+ },
+ "kids_senior": {
+  "text": "Window 1-day ticket: junior and senior high school ¥5,500 (show photo ID such as a student card), elementary school ¥3,400; early-bird elementary school ¥2,000. Each ticketed parent can bring one preschool child free, riding the lifts together; pick up the free ticket at the ticket office. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "The official site doesn't mention international passes such as the Ikon Pass or Epic Pass (neither the home page nor the price page)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Smile Ticket",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,300",
+   "cond": "On sale until Dec 18; sales stopped Nov 24 to Dec 1 after an attack on the server and resumed at noon on Dec 1, after which only name and email are collected."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird ¥4,300; advance weekdays ¥5,700, weekends ¥6,000",
+   "cond": "Early-bird at the same price as the official site; advance tickets are 18 and over and verified and exchanged at the window. There's also an early-bird version that goes straight through the gates with no exchange (same price)."
+  },
+  {
+   "channel": "WAmazing (the official multilingual ticket entry)",
+   "status": "On sale",
+   "price": "Early-bird adults NT$882 (shown on the Traditional Chinese page on Dec 4)",
+   "cond": "The official site's Traditional Chinese ticket link goes to WAmazing, which also has weekday and weekend lift + rental sets. Prices in local currency change with exchange rates."
+  },
+  {
+   "channel": "JR East (JR SKISKI day trips)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥14,200",
+   "cond": "Variable pricing; see the ways to buy above."
+  },
+  {
+   "channel": "asoview!, jalan activities, Lawson Ticket",
+   "status": "Not found",
+   "cond": "No Yuzawa Nakazato lift ticket product page was found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then the free shuttle bus or the JR Joetsu line",
+   "time": "About 70 min by Shinkansen at fastest",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately; see JR packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station (west exit)",
+   "how": "Free shuttle bus, boarding at the Angel Grandia ([ja:エンゼルグランディア]) shuttle bus counter at the west exit",
+   "time": "About 15 min; every 20 minutes from 8:10 to 16:30, returning from the resort 10:00 to 17:20",
+   "price": "Free",
+   "reserve": "Not needed; extra buses at peak times"
+  },
+  {
+   "from": "Echigo-Yuzawa Station (JR Joetsu line)",
+   "how": "Ride to Echigo-Nakazato Station, where a connecting passage from the platform leads straight to the Nakazato ski center",
+   "time": "About 10 min",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Niigata",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station",
+   "time": "About 45 min at fastest",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The shuttle bus leaves from Echigo-Yuzawa Station's west exit, the opposite side from the east exit shuttles for Kandatsu, GALA and other ski areas, so don't take the wrong exit."
+  },
+  {
+   "text": "On the JR Joetsu line to Echigo-Nakazato Station, the connecting passage from the platform takes you to the ski center with no further transfer; check train times via the timetable link on the official site before you go."
+  },
+  {
+   "text": "Early-bird tickets are non-refundable, even in poor snow; the confirmation email has no QR code, so you need to log in to your Smile Ticket member page to see it."
+  },
+  {
+   "text": "For small children playing in the snow, kids' snow park admission is ¥1,500 including sledges and snow tubes, charged even if you have a lift ticket."
+  },
+  {
+   "text": "Driving, parking is free on weekdays and ¥500 a day at weekends and on public holidays (Dec 29 to 31 count as holidays); this year it switches to number-plate recognition, paid by app or the machines on site."
+  }
+ ],
+ "unverified": [
+  "Neither the official price page nor Smile Ticket says whether prices include tax",
+  "Whether the official Smile Ticket will sell regular online 1-day tickets after the early-bird ends on Dec 18, and at what price, isn't on the product page at the moment",
+  "The shuttle bus page gives the period as 'Dec 19, 2026 to Mar 28, 2026'; the end year should be 2027",
+  "The official site only links to a timetable for the JR Joetsu line from Echigo-Yuzawa to Echigo-Nakazato, without giving fares and times on the page",
+  "The official price page doesn't mention an IC ticket card deposit",
+  "No product pages were actually found on asoview! or jalan; Lawson Ticket wasn't checked",
+  "The Smile Resort shared 10-day ticket product page says cancellation is possible, subject to Article 7 of the Smile Ticket terms, which weren't read"
+ ],
+ "ov": {
+  "price": "¥4,300 (early-bird, until Dec 18) / ¥6,700 (window)",
+  "how": "Buy the early-bird on the official Smile Ticket before Dec 18",
+  "plat": "KKday and Klook both have lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Yuzawa Nakazato lift tickets cheapest?",
+   "Before Dec 18, 2026, the early-bird 1-day ticket on the official Smile Ticket or SURF&SNOW at ¥4,300, ¥2,400 less than ¥6,700 at the window and valid all 2026-27 season. If you miss it, SURF&SNOW advance tickets are ¥5,700 on weekdays and ¥6,000 at weekends."
+  ],
+  [
+   "How do I get from Tokyo to Yuzawa Nakazato?",
+   "Take the Joetsu Shinkansen to Echigo-Yuzawa Station (about 70 minutes at fastest), then the free shuttle bus from the west exit, about 15 minutes, or change to the JR Joetsu line for Echigo-Nakazato Station, about 10 minutes, with the platform connected to the ski area. JR East also has a package with a return Shinkansen and a 1-day ticket, ¥14,200 departing Dec 23 (as of Dec 3, 2026)."
+  ],
+  [
+   "When is Yuzawa Nakazato open in 2026-27?",
+   "The official site plans Dec 19, 2026 to Mar 28, 2027, lifts 8:30 am to 4:30 pm. A window 1-day ticket is ¥6,700 all season, with no weekday or holiday difference."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-19",
+   "ov": {
+    "price": "¥5,700 (SURF&SNOW weekdays) / ¥6,000 (weekends) / ¥6,700 (window)",
+    "how": "SURF&SNOW advance tickets, ¥1,000 less than the window on weekdays"
+   },
+   "answer": "The early-bird closed on Dec 18; SURF&SNOW advance tickets are now ¥5,700 on weekdays and ¥6,000 at weekends, cheaper than ¥6,700 at the window all season; check the official site for whether Smile Ticket will sell regular online tickets."
+  }
+ ],
+ "_h": "0fa10140"
+}

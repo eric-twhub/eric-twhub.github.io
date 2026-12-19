@@ -1,0 +1,183 @@
+{
+ "name": "White World Oze-Iwakura",
+ "desc": "Oze-Iwakura lift tickets for the 2026-27 season: a weekday 1-day ticket is ¥5,800 online and ¥6,000 at the window, with ¥100 extra per online order; the direct bus from Shinjuku, 5-hour tickets, ladies' days and the five-resort shared hourly ticket, with links to the official source.",
+ "lede": "Oze-Iwakura in Katashina, Gunma is one of the largest ski areas in the Kanto region, with 16 runs and a steep race course, plus a fenced kids' area. Prices come in three levels, weekdays, weekends and holidays, and designated days, with online only ¥200 cheaper than the window at each level. A seasonal direct bus runs from Shinjuku, but it arrives close to noon, so a 5-hour ticket suits it better.",
+ "answer": "On weekdays the official online 1-day ticket at ¥5,800 is cheapest (window ¥6,000), but each order costs ¥100 extra as a system fee and online sales only open in mid-December, so you actually save ¥100; on ladies' days women pay less still, ¥5,000 with a LINE coupon.",
+ "season": {
+  "text": "Dec 12, 2026 to Apr 4, 2027 (8:30 am to 4:45 pm, last ride 4:30 pm); night skiing only on 11 days, Dec 31, Jan 2, 9, 10, 16, 23 and 30, and Feb 6, 13, 20 and 27, until 8 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax.",
+ "day_adult": [
+  {
+   "period": "Weekdays"
+  },
+  {
+   "period": "Weekends and public holidays (other than designated days)"
+  },
+  {
+   "period": "Designated days (Dec 29, 30 and 31, Jan 1, 2, 9, 10, 16, 23 and 30, Feb 6, 13, 20 and 27)"
+  }
+ ],
+ "day_note": "Adult 1-day ticket, valid until 4:30 pm on the day. The online price is from the official Webket ticket system, with a ¥100 system fee per checkout; the Webket page says sales open in mid-December 2026. The price page doesn't show a year, but its designated days and night skiing dates match the 2026-27 operating period page.",
+ "other_tickets": [
+  {
+   "name": "5 consecutive hours ticket (used continuously on the day of purchase)",
+   "price": "Online ¥5,400 on weekdays / ¥5,900 on weekends and holidays / ¥6,400 on designated days; ¥200 more each at the window"
+  },
+  {
+   "name": "10-hour ticket (deducted by the hour, the rest usable all season)",
+   "price": "¥13,000, online only"
+  },
+  {
+   "name": "20-hour ticket",
+   "price": "¥24,500 (same online and at the window)"
+  },
+  {
+   "name": "Night ticket (on sale from 4:15 pm, valid from 4:30 pm to the end of night skiing)",
+   "price": "Window ¥2,500"
+  },
+  {
+   "name": "Gondola return (no skiing)",
+   "price": "Window ¥3,000; one way ¥1,800"
+  },
+  {
+   "name": "Beginner chairlift ticket (No. 2 and No. 3 chairlifts only)",
+   "price": "Window ¥3,400"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online price (Webket)",
+   "detail": "¥200 less than the window at every level (¥5,800 on weekdays), but each checkout costs a ¥100 system fee, so one person only saves ¥100; it's better value when several people check out together. Card only; no cancellations, date changes or refunds, whatever the weather or snow. You can buy on the day, but can only go through the gate 10 minutes after buying. The Webket page says sales open in mid-December 2026."
+  },
+  {
+   "way": "Ladies' day (LINE coupon)",
+   "detail": "Add the official LINE account: coupons go out around 5:30 pm every Monday, and the next day you show it at the gondola station ticket window for a women's 1-day ticket at ¥5,000 (¥4,800 in spring), also ¥5,000 for women 60 and over. Not valid on Dec 29 or Feb 23; convenience store and online tickets aren't discounted. Only starts once regular operations begin."
+  },
+  {
+   "way": "Family membership 'Iwaklub Family'",
+   "detail": "One adult with children from elementary to high school: register free online first, then show the registration screen and ID at the window to buy 1-day tickets at the online price at the window (adults ¥5,800 on weekdays), or ¥5,500 for adults in spring, Mar 16 to Apr 5; not valid Dec 29 to Jan 2. 1-day tickets only. Also ¥500 off rentals."
+  },
+  {
+   "way": "On the direct bus from Shinjuku, buy a 5-hour ticket",
+   "detail": "The Katashina Snow Express only reaches the roadside station at 11:15, then you change to a shuttle; a 5 consecutive hours ticket online is ¥5,400 on weekdays, ¥400 less than a ¥5,800 1-day ticket, which only lasts until 4:30 pm anyway."
+  },
+  {
+   "way": "POWDER5 Gunma shared 10-hour ticket",
+   "detail": "¥16,500 (plus a ¥500 IC card deposit), valid at five resorts, Oze-Iwakura, Kawaba, Marunuma Kogen, Hodaigi and Ogna Hotaka, deducted by the hour, with the rest usable on another day or at another resort. If you're only skiing Oze-Iwakura, the resort's own ¥13,000 online 10-hour ticket is cheaper."
+  }
+ ],
+ "deposit": {
+  "text": "IC card lift tickets have a ¥500 deposit each, refunded when you return the card at the restaurant, Iwakura House, the information desk, the ticket office or the automatic return machine at car park 2; same season only, and not refunded if damaged or lost. Preschool children ride free but also pay the ¥500 deposit for a card."
+ },
+ "kids_senior": {
+  "text": "Online 1-day ticket (weekdays / weekends and holidays / designated days): junior and senior high school ¥4,800 / ¥5,500 / ¥6,000, elementary school ¥3,800 / ¥4,500 / ¥5,000, 60 and over ¥5,300 / ¥6,000 / ¥6,500, 75 and over ¥4,800 / ¥5,500 / ¥6,000; ¥200 more each at the window. Seniors need proof of age, or pay the adult price. Preschool children ride free with an adult, but pay the ¥500 deposit for an IC card."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or other international passes. Season pass holders can buy discounted 1-day tickets at the 12 member resorts of Gunma North Mountain Resort; for the POWDER5 Gunma shared ticket see the ways to buy above."
+ },
+ "jp_channels": [
+  {
+   "channel": "WINTER PLUS (POWDER5 Gunma shared hourly ticket)",
+   "status": "On sale",
+   "price": "Shared 10-hour ticket ¥16,500, 20-hour ticket ¥30,000",
+   "cond": "The early-bird prices of ¥13,500 / ¥25,000 before Nov 30 have ended; shared across five resorts, plus a ¥500 IC card deposit."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "No products for the keyword [ja:岩鞍]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Only a resort information page (still with last season's dates), no lift ticket plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort's activity plan page showed an error."
+  },
+  {
+   "channel": "Lawson Ticket and other convenience stores",
+   "status": "Not found",
+   "cond": "The official ladies' day page mentions that 'convenience store tickets' can't be discounted, but doesn't say where they're sold or for how much; the Lawson Ticket page couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo (Busta Shinjuku)",
+   "how": "Kanetsu Kotsu highway bus 'Katashina Snow Express' to Michi-no-Eki Oze Katashina, then a free shuttle to the resort. Leaves Shinjuku 7:35, arrives 11:15; returns 16:00, arriving in Shinjuku 19:45",
+   "time": "About 3 hr 40 min (including breaks) + shuttle",
+   "price": "¥4,500 one way, ¥8,000 return (children half price); shuttle free",
+   "reserve": "Booking required through WILLER TRAVEL by 3 pm the day before; the shuttle is reservation only, booked under 'options' when you buy the bus ticket, once each way. Runs Dec 19, 2026 to Mar 28, 2027"
+  },
+  {
+   "from": "Tokyo (Shinkansen)",
+   "how": "Joetsu Shinkansen to Jomo-Kogen Station, then a Kanetsu Kotsu local bus",
+   "time": "About 75 min by Shinkansen + about 70 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "The official site doesn't give the bus stop name"
+  },
+  {
+   "from": "Tokyo (conventional trains)",
+   "how": "JR Takasaki and Joetsu lines to Numata Station, then a local bus",
+   "time": "About 180 min by train + about 50 min by bus",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Tokyo (driving)",
+   "how": "Kan-etsu Expressway Numata IC, then about 32 km on Routes 120 and 401",
+   "time": "About 2 hr 30 min",
+   "price": "Parking: ¥1,000 per car on weekends, holidays and Dec 29 to Jan 3, free on weekdays; free for cars with 4 or more people; free every day from Mar 15",
+   "reserve": "Snow tires needed on winter roads"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online tickets are only ¥200 cheaper per level, with a ¥100 system fee per order, and they're non-refundable; on days with unsettled weather, buying at the window only costs ¥100 more."
+  },
+  {
+   "text": "The direct bus from Shinjuku only arrives at 11:15 and heads back at 16:00, so after the shuttle you only get half a day; a 5 consecutive hours ticket saves ¥400 or more against a 1-day ticket."
+  },
+  {
+   "text": "You only get the ¥500 IC card deposit back by returning the card, in the same season, so remember to return it at the information desk or a return machine before leaving."
+  },
+  {
+   "text": "There's no official 'Katashina shared lift ticket' to be found for the village's ski areas; to try two or three resorts, look at the POWDER5 Gunma shared hourly ticket (Oze-Iwakura, Marunuma Kogen and Ogna Hotaka are all in Katashina)."
+  },
+  {
+   "text": "Women going on a weekday: the Tuesday ladies' day LINE coupon gives a ¥5,000 1-day ticket, ¥800 less even than the weekday online price."
+  }
+ ],
+ "unverified": [
+  "The official price page doesn't say whether prices include tax",
+  "The Webket ticket page says sales open in mid-December 2026, so cart prices can't be seen yet",
+  "The ladies' day page only says coupons go out 'on the Monday before', without stating the day directly (which works out as Tuesday)",
+  "The official site doesn't give this season's timetable for the free shuttle between Michi-no-Eki Oze Katashina and the resort (hidden last-season information on the page says the return leaves from in front of Iwakura Resort Hotel at 15:00)",
+  "The resort's official site doesn't give the bus stop name or fares for the local buses from Jomo-Kogen and Numata stations",
+  "Shared lift tickets for the Katashina area: neither the resort's official site nor Kanetsu Kotsu mentions one, only the POWDER5 Gunma five-resort shared hourly ticket",
+  "The official site doesn't say where convenience store tickets are sold or for how much"
+ ],
+ "ov": {
+  "price": "¥5,800 (online, weekdays) / ¥6,000 (window, weekdays)",
+  "how": "On weekdays buy online on the official site, ¥100 extra per order",
+  "plat": "KKday has shared lift tickets"
+ },
+ "faq": [
+  [
+   "Where are Oze-Iwakura lift tickets cheapest?",
+   "The official online price is ¥200 less than the window: for 2026-27 a weekday 1-day ticket is ¥5,800 (window ¥6,000), but each order costs ¥100 extra as a system fee, and online sales only open in mid-December. Women on ladies' days pay ¥5,000 with a LINE coupon."
+  ],
+  [
+   "How do I get from Tokyo to Oze-Iwakura?",
+   "From Shinjuku there's Kanetsu Kotsu's 'Katashina Snow Express', running Dec 19, 2026 to Mar 28, 2027, leaving at 7:35 and arriving at Michi-no-Eki Oze Katashina at 11:15, ¥8,000 return, then a free shuttle that must be booked. You can also take the Joetsu Shinkansen to Jomo-Kogen Station and a local bus, about 70 minutes."
+  ],
+  [
+   "Is there a shared lift ticket for the Katashina ski areas?",
+   "The resort's official site doesn't mention a shared ticket just for Katashina. The POWDER5 Gunma shared 10-hour ticket is ¥16,500, valid at five resorts, Oze-Iwakura, Marunuma Kogen, Ogna Hotaka, Kawaba and Hodaigi, plus a ¥500 IC card deposit."
+  ]
+ ],
+ "_h": "fef57d09"
+}

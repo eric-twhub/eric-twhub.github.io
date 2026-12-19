@@ -1,0 +1,208 @@
+{
+ "name": "NASPA Ski Garden",
+ "desc": "NASPA Ski Garden lift tickets for the 2026-27 season: skiers only, no snowboarding; the online early-bird 1-day ticket is ¥4,800 before Dec 23 (window ¥7,000), and NASPA Day every Wednesday from January to March is ¥4,500, each with a link to the official source.",
+ "lede": "NASPA Ski Garden is a small ski area beside Echigo-Yuzawa Station, connected to the NASPA New Otani hotel; the official site states it's for skiers only, with no snowboarding, so there are no snowboarders sitting on the slopes, which suits beginner skiers and families. There are 8 runs, about 40% beginner, and the H run into the F run gives 2.2 km all the way down; guests at NASPA New Otani get free lift tickets.",
+ "answer": "Before Dec 23, the online early-bird 1-day ticket is best value: ¥4,800, ¥2,200 less than ¥7,000 at the window; if you miss it, NASPA Day every Wednesday from Jan 13 to Mar 17, 2027 is even cheaper at ¥4,500 for a window 1-day ticket.",
+ "season": {
+  "text": "The official site doesn't state the opening date; the official asoview! early-bird ticket is valid Dec 24, 2026 to Mar 28, 2027, and the official spring-snow offer runs to Mar 28. Lifts 8:30 am to 5 pm"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the official asoview! early-bird product page and the SURF&SNOW product page say tax included.",
+ "day_adult": [
+  {
+   "period": "Regular period (1-day ticket, 8:30 am to 5 pm)"
+  },
+  {
+   "period": "NASPA Day (every Wednesday, Jan 13 to Mar 17, 2027)"
+  },
+  {
+   "period": "Spring snow (Mar 23 to 28, 2027)"
+  }
+ ],
+ "day_note": "The ¥4,800 online price is the early-bird, which the official site says is sold online only (Webket, asoview! and WAmazing) until 11:59 pm on Dec 23, with no changes or refunds. The ¥4,300 super early-bird closed on Sep 30. The official price page gives no year, but the offer period is Dec 24, 2026 to Mar 28, 2027, so these are taken as 2026-27 season prices.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket (5 hours 15 minutes from purchase)",
+   "price": "¥5,800"
+  },
+  {
+   "name": "2-day ticket (two consecutive days, 8:30 am to 5 pm)",
+   "price": "¥10,000"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥700"
+  },
+  {
+   "name": "Night First Track ticket (6 pm to 7:30 pm, on sale from 5:45 pm)",
+   "price": "¥2,000"
+  },
+  {
+   "name": "Kids' snow park ([ja:キッズガーデン]) 1-day ticket",
+   "price": "¥2,000 to ¥2,500 (1-day ¥2,500, 3.5-hour ¥2,000, charged from age 2)"
+  },
+  {
+   "name": "Season pass (Full Season)",
+   "price": "Adults ¥55,000; children ¥40,000; 60 and over ¥48,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Online early-bird 1-day ticket",
+   "detail": "Adults ¥4,800 (window ¥7,000), children ¥3,200 (window ¥4,800), on sale until 11:59 pm on Dec 23, 2026, valid Dec 24 to Mar 28. The official site lists three places to buy: Webket, asoview! and WAmazing (in English and Chinese). No cancellations or refunds, even if the resort closes for lack of snow. At the resort, show the purchase screen at the service counter in the ski center to exchange it."
+  },
+  {
+   "way": "Wednesday NASPA Day",
+   "detail": "Every Wednesday from Jan 13 to Mar 17, 2027, adult 1-day ticket ¥4,500 (normally ¥7,000), ¥300 less than the early-bird, and available even if you missed the early-bird."
+  },
+  {
+   "way": "Stay at NASPA New Otani",
+   "detail": "The official site says hotel guests get free lift tickets with nothing extra to buy; only Night First Track must be bought separately."
+  },
+  {
+   "way": "SURF&SNOW in-season discount ticket",
+   "detail": "After the early-bird ends, the SURF&SNOW [ja:スマリフ] phone ticket discount 1-day ticket is ¥6,500 (tax included; window ¥7,000), on sale and valid Dec 24 to Mar 22."
+  },
+  {
+   "way": "JR day-trip package from Tokyo",
+   "detail": "JR East day trip 'NASPA Ski Garden': return Shinkansen Tokyo Station to Echigo-Yuzawa Station + 1-day lift ticket, ¥16,400 departing Dec 24; early-booking plan 25 days ahead ¥18,300 departing Jan 12 (both variable prices as of Dec 3)."
+  }
+ ],
+ "deposit": {
+  "text": "The official price page doesn't say what form the ticket card takes or whether there's a deposit."
+ },
+ "kids_senior": {
+  "text": "Junior high school age and up count as adults. Children (elementary school and under) 1-day ticket ¥4,800, online early-bird ¥3,200, 5-hour ticket ¥3,800; on the third Sunday of each month from January to March, 'kids' ski day', children's 1-day tickets are free. The official site doesn't say up to what age children are free. There's no senior 1-day price; only the season pass has a price for 60 and over."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (the price page and resort home page don't mention the Ikon Pass, Epic Pass or Mountain Collective). NASPA season pass holders themselves can buy 1-day tickets for ¥3,000 at GALA Yuzawa, Yuzawa Kogen, Joetsu Kokusai and Iwappara (an official season pass perk)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Webket (linked from the official site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,800",
+   "cond": "On sale until Dec 23; Webket account required; non-refundable. Season passes are only sold on Webket."
+  },
+  {
+   "channel": "asoview! (linked from the official site)",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,800 (tax included)",
+   "cond": "On sale until Dec 23, valid Dec 24 to Mar 28; card or PayPay; no cancellations or refunds; exchange at the ticket office."
+  },
+  {
+   "channel": "WAmazing (linked from the official site)",
+   "status": "On sale (price couldn't be read)",
+   "cond": "The official site says you can buy in English and Chinese; products and prices on the linked page couldn't be read."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "Early-bird 1-day ¥4,900 (tax included); in-season discount 1-day ¥6,500",
+   "cond": "The early-bird is ¥100 more than the official online ¥4,800, on sale until Dec 23; the regular version posts a physical ticket, not overseas; the [ja:スマリフ] phone ticket is verified and exchanged at the window. The discount 1-day ticket is [ja:スマリフ] only, Dec 24 to Mar 22."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥16,400",
+   "cond": "See the ways to buy above; variable pricing. JR + hotel plans also available."
+  },
+  {
+   "channel": "7-Eleven tickets ([ja:セブンチケット])",
+   "status": "Not found",
+   "cond": "The official home page links to it, but the page content couldn't be read."
+  },
+  {
+   "channel": "Lawson Ticket, jalan activities",
+   "status": "Not found",
+   "cond": "No NASPA sales page was found."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen to Echigo-Yuzawa Station, then a bus",
+   "time": "Shinkansen journey time not on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve Shinkansen seats separately; see JR day-trip packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "Four-resort shared paid shuttle bus (NASPA, Yuzawa Kogen, GALA Yuzawa, Ishiuchi Maruyama) from stop 5 at the east exit; charged from this season",
+   "time": "JR East's page says about 3 min by bus from Echigo-Yuzawa Station",
+   "price": "¥100 per person (elementary school and up, preschool children free); ¥100 for a day ticket bought online in advance, or ¥100 a ride paid by tapping a card on board; credit cards and barcode payments accepted, not e-money",
+   "reserve": "No booking needed; runs Dec 24, 2026 to Mar 22, 2027"
+  },
+  {
+   "from": "Ikebukuro, Tokyo",
+   "how": "Highway bus",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not listed on the official site"
+  },
+  {
+   "from": "Driving",
+   "how": "Kan-etsu Expressway Yuzawa IC",
+   "time": "Not listed on the official site",
+   "price": "Car park for 2,000 cars, free all day",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The NASPA official site states it's for skiers only, with no snowboarding; if anyone in your group snowboards, go to another area such as Yuzawa Kogen or GALA Yuzawa, which you can reach on the four-resort shared shuttle bus."
+  },
+  {
+   "text": "The ¥4,800 early-bird is only sold online until Dec 23, after which the window 1-day ticket goes back to ¥7,000; on a Wednesday from January to March, NASPA Day at ¥4,500 is cheaper."
+  },
+  {
+   "text": "The four-resort shared shuttle bus from Echigo-Yuzawa Station is charged from this season, ¥100 per person; tapping a card on board works, but not e-money such as Suica."
+  },
+  {
+   "text": "Children's plastic skis can only ride chairlift 4 and only use the F run."
+  },
+  {
+   "text": "Staying at NASPA New Otani gets you free lift tickets, so a night there can be worth it compared with buying tickets on a day trip; Night First Track (6 pm to 7:30 pm) must be bought separately even by guests."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't state the 2026-27 opening and closing dates, so they're estimated from the asoview! early-bird validity (Dec 24 to Mar 28) and the official spring-snow offer",
+  "The official price page doesn't say whether prices include tax",
+  "The official price page doesn't say whether the ticket card is an IC card or whether there's a deposit",
+  "The official site doesn't say up to what age children are free",
+  "The SURF&SNOW product description still says 'free shuttle bus from Echigo-Yuzawa Station, about 3 minutes', which conflicts with the official site's ¥100 charge from this season; the official site is used here",
+  "WAmazing and 7-Eleven tickets products and prices couldn't be read",
+  "The shuttle bus time from Echigo-Yuzawa Station to NASPA couldn't be clearly matched in the official timetable PDF, so JR East's 'about 3 minutes' is used",
+  "The official site doesn't give the operator, times or fares of the highway bus from Ikebukuro",
+  "The official site doesn't say whether the official online shops (Webket, asoview!) have any other online price after the early-bird ends"
+ ],
+ "ov": {
+  "price": "¥4,800 (online early-bird, until Dec 23) / ¥7,000 (window)",
+  "how": "Buy the early-bird online before Dec 23; NASPA Day on Wednesdays from January to March is ¥4,500",
+  "plat": "No lift tickets found (lessons available)"
+ },
+ "faq": [
+  [
+   "Can I snowboard at NASPA?",
+   "No. The official site states that NASPA Ski Garden is for skiers only and snowboards can't be used. To snowboard, take the four-resort shared shuttle bus from Echigo-Yuzawa Station to Yuzawa Kogen, GALA Yuzawa or Ishiuchi Maruyama."
+  ],
+  [
+   "Where are NASPA lift tickets cheapest?",
+   "Before Dec 23, 2026, the online early-bird 1-day ticket (Webket, asoview! or WAmazing) at ¥4,800, ¥2,200 less than ¥7,000 at the window, non-refundable. NASPA Day every Wednesday from Jan 13 to Mar 17, 2027 is even cheaper at ¥4,500 for a 1-day ticket."
+  ],
+  [
+   "How do I get from Echigo-Yuzawa Station to NASPA?",
+   "Take the four-resort shared shuttle bus from stop 5 at the east exit, running Dec 24, 2026 to Mar 22, 2027; from this season it's ¥100 per person (elementary school and up), paid with a day ticket bought online in advance or by tapping a card on board."
+  ]
+ ],
+ "after": [
+  {
+   "from": "2026-12-24",
+   "ov": {
+    "price": "¥4,500 (NASPA Day) / ¥7,000 (window)",
+    "how": "Go on a Wednesday from Jan 13 to Mar 17 for the window NASPA Day 1-day ticket"
+   },
+   "answer": "The online early-bird closed on Dec 23; NASPA Day every Wednesday from Jan 13 to Mar 17, 2027 is cheapest at ¥4,500 for a window 1-day ticket, ¥2,500 less than the regular ¥7,000; guests at NASPA New Otani get free lift tickets."
+  }
+ ],
+ "_h": "e868ef5c"
+}

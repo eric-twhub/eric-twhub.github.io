@@ -1,0 +1,186 @@
+{
+ "name": "Shirakaba Kogen Kokusai Ski Resort",
+ "desc": "Shirakaba Kogen Kokusai lift tickets for the 2026-27 season: shared with Shirakaba 2in1, the official online holiday 1-day ticket is ¥6,080 and weekday ¥5,470; from the second day, online IC card top-ups are cheaper again; plus the bus from Chino Station and the ski area loop bus, each with a link to the official source.",
+ "lede": "Shirakaba Kogen Kokusai is in Tateshina town, Nagano, run by the same company as nearby Shirakaba 2in1, so one lift ticket covers both ski areas, linked by a ski area loop bus. Prices come in holiday and weekday versions, with five age bands: adults are 23 and over, and 13 to 22 get a cheaper youth ticket. Around Lake Shirakaba there are other ski areas such as Shirakabako Royal Hill and Ikenotaira Snow Park, each with separate tickets.",
+ "answer": "The official members' online shop is cheapest: holiday 1-day ticket ¥6,080, weekday ¥5,470 (window ¥6,400 / ¥5,760); if you already have a ski area IC card, online top-ups are cheaper still (holiday ¥5,760, weekday ¥5,180). The official site says regular-period online tickets go on sale around Dec 10.",
+ "season": {
+  "text": "Shirakaba Kogen Kokusai opens Dec 12, 2026 (planned), with the regular period to Mar 28, 2027; Shirakaba 2in1 already opened on Nov 27, 2026, with only the Pleasure course ([ja:プレジャーコース]) open before Dec 11 (9 am to 3 pm), and spring prices from Mar 29"
+ },
+ "tax": "The official price table doesn't say whether prices include tax; the asoview! plan says consumption tax included.",
+ "day_adult": [
+  {
+   "period": "Holidays (Saturdays, Sundays, public holidays and Dec 29 to Jan 3), Dec 12, 2026 to Mar 28, 2027"
+  },
+  {
+   "period": "Weekdays, Dec 12, 2026 to Mar 28, 2027"
+  },
+  {
+   "period": "Early season (Shirakaba 2in1 opening to Dec 11, 2026, only Shirakaba 2in1's Pleasure course)"
+  },
+  {
+   "period": "Spring (Mar 29, 2027 to closing, only the Pleasure course)"
+  }
+ ],
+ "day_note": "1-day tickets shared between Shirakaba Kogen Kokusai and Shirakaba 2in1. Adults are 23 to 59. The online price is the official members' shop 'web discount' ([ja:web割]); those who already have a ski area IC card can top up with the 'web top-up discount' ([ja:webチャージ割]), holiday ¥5,760, weekday ¥5,180. The official site says regular-period online tickets go on sale around Dec 10; on Dec 4 the shop only had early-season tickets and season passes.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (4 hours from the first gate)",
+   "price": "Window ¥5,760; online ¥5,470; top-up ¥5,180"
+  },
+  {
+   "name": "Afternoon B ticket (daily from 2 pm)",
+   "price": "Window ¥4,160; online ¥3,950; top-up ¥3,740"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥1,100"
+  },
+  {
+   "name": "1-day ticket with meal voucher (including ¥1,200 meal voucher, adults only, window only)",
+   "price": "Holidays ¥7,400; weekdays ¥6,800"
+  },
+  {
+   "name": "Regular season pass (Dec 12 to Mar 28)",
+   "price": "Window ¥80,000; online ¥76,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official members' online shop (web discount)",
+   "detail": "Holiday 1-day ticket ¥6,080, weekday ¥5,470, about 5% less than the window. Register as a member first (free); after buying you get a QR code, exchanged for an IC card at the ski area's ticket machines or ticket office. Regular-period tickets go on sale around Dec 10."
+  },
+  {
+   "way": "Two or more days: keep the IC card and top it up online (web top-up discount)",
+   "detail": "Don't return the IC card from day one; tickets bought online after that are written straight to the card, so you can ride the chairlifts without exchanging; holiday ¥5,760, weekday ¥5,180, about 10% less than the window. The ¥500 IC card deposit is only refunded when you return the card."
+  },
+  {
+   "way": "Ages 13 to 22: buy the youth ticket ([ja:ユース])",
+   "detail": "Holiday 1-day ticket ¥5,570 at the window, ¥5,290 online, ¥830 less than adults; weekday window ¥5,010, ¥750 less."
+  },
+  {
+   "way": "Adults with preschool children (infant pack, [ja:幼児パック])",
+   "detail": "An adult buying a 1-day or 4-hour ticket can bring one preschool child free; the children's price applies from the second."
+  },
+  {
+   "way": "Go on a weekday",
+   "detail": "Weekday 1-day ticket ¥5,760 at the window, ¥640 less than ¥6,400 on holidays; Dec 29 to Jan 3 is charged at holiday prices."
+  }
+ ],
+ "deposit": {
+  "text": "A ¥500 IC card deposit is paid when buying, refunded when you return the card; the same for season passes."
+ },
+ "kids_senior": {
+  "text": "Children (12 and under) holiday 1-day ticket ¥3,520 at the window, ¥3,340 online; weekdays ¥3,160 / ¥3,000. Ages 60 to 69 ('middle') holidays ¥5,760, weekdays ¥5,180; 70 and over ('senior') holidays ¥4,800, weekdays ¥4,320. Each adult can bring one preschool child free."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (no Ikon Pass, Epic Pass or Mountain Collective on the price table, web ticket explanation or ski area pages)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official members' online shop (axess)",
+   "status": "On sale",
+   "price": "Early-season ticket ¥3,800; regular-period holidays ¥6,080, weekdays ¥5,470 (official price table)",
+   "cond": "Membership required; regular-period 1-day tickets go on sale around Dec 10, and on Dec 4 only early-season tickets and season passes were seen; reading with curl is blocked by Cloudflare, but it opens in a browser."
+  },
+  {
+   "channel": "asoview!",
+   "status": "On sale",
+   "price": "1-day ticket with meal voucher: holidays ¥7,300, weekdays ¥6,700",
+   "cond": "Includes a ¥1,400 meal voucher (the official window version has a ¥1,200 meal voucher at ¥7,400 on holidays); plus a ¥500 IC card deposit; sold until Mar 22, 2027; non-refundable. Only the meal voucher plan, no plain 1-day ticket."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "4 results for [ja:白樺], only Shirakabako Royal Hill and other ski areas, not Shirakaba Kogen Kokusai."
+  },
+  {
+   "channel": "Go NAGANO Smart Pass ([ja:スマートパス])",
+   "status": "Not found",
+   "cond": "Shirakaba Kogen Kokusai isn't on the home page ski area list."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The Shirakaba Kogen Kokusai plan page showed an error page."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "The JR + accommodation + lift ticket list only has Ikenotaira Hotel (Ikenotaira Snow Park) around Lake Shirakaba."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "l-tike.com couldn't be reached from the connection used for this check, so it wasn't confirmed."
+  }
+ ],
+ "access": [
+  {
+   "from": "Chino Station",
+   "how": "Alpico Kotsu Shirakaba Lake / Kurumayama Kogen line (west exit, stop 3) to [ja:東白樺湖], then walk to the adjacent Shirakabako Lakeside Plaza and change to the ski area loop bus to [ja:白樺高原国際スキー場前]. Weekdays from Chino Station at 9:35 and 13:35; extra 10:35 and 15:25 at weekends, on holidays and Dec 29 to Jan 4",
+   "time": "Route bus about 42 min, loop bus about 8 min (plus waiting time)",
+   "price": "Route bus adults ¥2,000 one way (cash only on board, or buy a web ticket); loop bus see below",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Lake Shirakaba shore or Shirakaba 2in1",
+   "how": "Ski area loop bus ([ja:スキー場巡回バス]), circling Shirakabako Lakeside Plaza, Shirakaba Kogen Kokusai, Shirakaba 2in1 and the Ikenotaira Hotel area",
+   "time": "About 8 min from Lakeside Plaza to Shirakaba Kogen Kokusai",
+   "price": "Unlimited day pass ¥1,000 age 13 and up, ¥500 age 3 to 12; free that day with a shared 1-day ticket",
+   "reserve": "Not needed; tickets sold at the lift ticket office; runs daily Dec 19, 2026 to Mar 28, 2027"
+  },
+  {
+   "from": "Tokyo",
+   "how": "The ski area's official site doesn't say how to get there by rail; by car take the Chuo Expressway, then the Daimon Kaido from the Chino direction",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Adult tickets are for ages 23 to 59; ages 13 to 22 buy the youth ticket ([ja:ユース]), ¥5,570 at the holiday window, ¥830 less than adults."
+  },
+  {
+   "text": "Skiing two or more days, don't return the day-one IC card; from day two top it up on the official site with the 'web top-up discount', ¥5,760 on holidays, ¥640 less than the window; return the card when you've finished for the ¥500 deposit."
+  },
+  {
+   "text": "Before Dec 11 only Shirakaba 2in1 has one run open, the Pleasure course (9 am to 3 pm), and Shirakaba Kogen Kokusai only opens on Dec 12, so be prepared if you go in early December."
+  },
+  {
+   "text": "On weekdays there are only two route buses from Chino Station, 9:35 and 13:35, and the last weekday return from Higashi-Shirakabako is 15:08; a same-day return by bus leaves little skiing time."
+  },
+  {
+   "text": "There are other ski areas around Lake Shirakaba with separate tickets: Shirakabako Royal Hill (Chino city) is the only one in the area with night skiing every day, with a SURF&SNOW early-bird 1-day ticket at ¥5,000 sold until Dec 11 and a regular asoview! 1-day ticket at ¥6,000."
+  }
+ ],
+ "unverified": [
+  "The official site says regular-period (from Dec 12) online 1-day tickets go on sale around Dec 10; on Dec 4 they weren't in the official shop yet, so the cart price wasn't seen, and the online price is from the official price table",
+  "The official price table doesn't say whether prices include tax",
+  "asoview!'s meal voucher plan says a ¥1,400 voucher and a list price of ¥7,800; the official window meal voucher ticket says a ¥1,200 voucher and ¥7,400 on holidays, so the two don't match",
+  "The 'kids' ski day' (12 and under free on the third Sunday) in the official web ticket explanation refers to the 2025-26 season, and the official site hasn't been updated for this season",
+  "The official price table's URL says 2023-24, but its content is 2026-27 prices",
+  "The ski area's official site doesn't give the JR time or fare from Tokyo to Chino Station; the official access page is mostly images",
+  "No official page with 2026-27 prices was found for Shirakabako Royal Hill; prices are from SURF&SNOW and asoview!",
+  "Lawson Ticket wasn't found"
+ ],
+ "ov": {
+  "price": "¥5,470 (weekday online) to ¥6,400 (holiday window)",
+  "how": "Buy on the official members' site; for several days, IC card top-ups are cheaper",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Shirakaba Kogen Kokusai lift tickets cheapest?",
+   "The official members' online shop: holiday 1-day ticket ¥6,080, weekday ¥5,470, against ¥6,400 and ¥5,760 at the window. If you already have a ski area IC card, online top-ups are ¥5,760 on holidays and ¥5,180 on weekdays. The official site says regular-period online tickets go on sale around Dec 10."
+  ],
+  [
+   "How do I get from Chino Station to Shirakaba Kogen Kokusai?",
+   "Take the Alpico Kotsu Shirakaba Lake / Kurumayama Kogen line to Higashi-Shirakabako (about 42 minutes, adults ¥2,000), then change at the adjacent Shirakabako Lakeside Plaza to the ski area loop bus, about 8 minutes to Shirakaba Kogen Kokusai. The loop bus runs daily Dec 19 to Mar 28 and is free that day with a shared 1-day ticket."
+  ],
+  [
+   "Can I use the same ticket at Shirakaba Kogen Kokusai and Shirakaba 2in1?",
+   "Yes. In 2026-27 the two ski areas share lift tickets, linked by a loop bus. Before Dec 11 only Shirakaba 2in1 has one run open, the Pleasure course, with early-season 1-day tickets at ¥4,000 at the window and ¥3,800 online; Shirakaba Kogen Kokusai opens Dec 12."
+  ]
+ ],
+ "_h": "bdfc7727"
+}

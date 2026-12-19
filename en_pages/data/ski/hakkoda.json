@@ -1,0 +1,176 @@
+{
+ "name": "Hakkoda (Hakkoda Ropeway)",
+ "desc": "Hakkoda lift tickets for the 2026-27 season: the Hakkoda Ropeway has no 1-day ticket; you ride once per run, at ¥1,550 one way, and for 5 runs or more the ¥7,050 6-ride ticket is better value. With JR bus times from Aomori Station and prices at the neighboring Hakkoda International Ski Area, each with a link to the official source.",
+ "lede": "Hakkoda isn't a regular chairlift resort: the ropeway takes about 10 minutes up to Sancho Koen Station, then you ski 3.5 to 5 km of ungroomed runs through snow monsters and beech forest back to the base, both runs intermediate to advanced. In winter it's about an hour by JR bus from Aomori Station to the ropeway station. Ropeway tickets are per ride, with no 1-day ticket, so buy according to how many runs you plan.",
+ "answer": "The official price table has no 1-day ticket, so buy by the number of runs: up to 4 runs, single tickets (¥1,550 a run); 5 runs or more, the ¥7,050 6-ride ticket (about ¥1,175 a run), ¥700 less than 5 single tickets.",
+ "season": {
+  "text": "The 2026-27 run opening date isn't on the official site yet. The official site says you can usually ski from early December to early May (the Q&A page says to mid-May), and the season pass is valid Dec 1, 2026 to May 5, 2027. From mid-November to February the ropeway's first car is 9:00 and the last car up 15:40."
+ },
+ "tax": "The ropeway price table says all prices include tax ([ja:表記の料金はすべて税込価格]). The neighboring Hakkoda International Ski Area's price page doesn't say.",
+ "day_adult": [
+  {
+   "period": "All season (the ropeway has no 1-day ticket)"
+  }
+ ],
+ "day_note": "The Hakkoda Ropeway price table only has one-way, return, 6-ride, 11-ride, group, 1-month and season tickets, with no 1-day ticket. One way is ¥1,550 for adults (junior high school age and up) and return ¥2,500 (prices after the Aug 1, 2026 increase). The official site doesn't mention online sales.",
+ "other_tickets": [
+  {
+   "name": "One way (one run)",
+   "price": "Adults ¥1,550"
+  },
+  {
+   "name": "Return (sightseeing, no skiing)",
+   "price": "Adults ¥2,500"
+  },
+  {
+   "name": "6-ride ticket (6 one-way rides, buyer only)",
+   "price": "Adults ¥7,050"
+  },
+  {
+   "name": "11-ride ticket (11 one-way rides, buyer only)",
+   "price": "Adults ¥12,000"
+  },
+  {
+   "name": "1-month ticket (ski season only)",
+   "price": "Adults ¥40,000"
+  },
+  {
+   "name": "Season pass (Dec 1, 2026 to May 5, 2027)",
+   "price": "Adults ¥72,500; needs a photo, taken on site for ¥200 (cash only); on sale at the base station window from Nov 21"
+  },
+  {
+   "name": "Neighboring Hakkoda International Ski Area chairlift 1-day ticket (a separate resort, ropeway not included)",
+   "price": "Adults ¥5,000; 4-hour ticket ¥4,000; single ride ¥500"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Single tickets or a 6-ride ticket, by number of runs",
+   "detail": "Each run means one one-way ropeway ride at ¥1,550. 4 runs cost ¥6,200, less than a ¥7,050 6-ride ticket; 5 single tickets cost ¥7,750, so a 6-ride ticket saves ¥700. In winter the ropeway's first car is 9:00 and the last car up 15:40, every 15 to 20 minutes, about 10 minutes one way."
+  },
+  {
+   "way": "10 runs or more: the 11-ride ticket",
+   "detail": "¥12,000, about ¥1,091 a run; a 6-ride ticket plus 4 single tickets would be ¥13,250. The official site doesn't give the ride tickets' validity or say whether they can be used over several days, so check at the window before buying."
+  },
+  {
+   "way": "Want groomed runs? Go next door to Hakkoda International Ski Area",
+   "detail": "The ropeway's two runs are both ungroomed intermediate to advanced; Hakkoda International Ski Area beside the base station has groomed runs, with an adult chairlift 1-day ticket at ¥5,000 and a 4-hour ticket at ¥4,000 (December 2026 to May 2027). It's run by a different company, and tickets aren't interchangeable."
+  },
+  {
+   "way": "Ride the bus on a JR EAST PASS or JAPAN RAIL PASS",
+   "detail": "The JR bus 'Hakkoda-go' ([ja:はっこうだ號]) from Aomori and Shin-Aomori stations to the ropeway station is ¥1,290 one way, and JR Bus Tohoku's site says the JR EAST PASS (Tohoku area) and JAPAN RAIL PASS are valid; but boarding at Aomori or Shin-Aomori still needs an online booking, with a ¥300 reservation fee per seat."
+  }
+ ],
+ "deposit": {
+  "text": "The ropeway's official site doesn't mention an IC ticket card deposit. The season pass needs a photo, taken on site for ¥200."
+ },
+ "kids_senior": {
+  "text": "For regular tickets, junior high school age and up count as adults; elementary school children ¥450 one way and ¥700 return, preschool children free. Ride tickets also have student prices: 6-ride ticket ¥3,800 for high school, ¥3,400 for junior high and ¥2,150 for elementary school students; 11-ride ticket ¥6,200, ¥5,000 and ¥3,000. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the Japanese nor English price page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets",
+   "status": "Not found",
+   "cond": "The ropeway's official site doesn't mention online sales, and says season passes must be bought at the base station window."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:八甲田] in the online shop."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "Not found",
+   "cond": "JR SKISKI's resort list only has Aomori Spring for Aomori prefecture, not Hakkoda."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No Hakkoda Ropeway plans on sale found."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The site couldn't be reached, so it wasn't checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Aomori Station",
+   "how": "JR Bus Tohoku 'Hakkoda-go' (Aomori to Sukayu Onsen line), from stop 11 at Aomori Station east exit at 8:10, 9:20 and 10:50, arriving at [ja:ロープウェー駅前] at 9:10, 10:45 and 12:15",
+   "time": "About 60 to 85 min",
+   "price": "¥1,290 one way (cash or transit IC card, paid when getting off)",
+   "reserve": "Boarding at Aomori or Shin-Aomori needs an online booking, ¥300 per seat, opening 3 months before the travel date; runs Nov 12, 2026 to Mar 31, 2027"
+  },
+  {
+   "from": "Shin-Aomori Station (Tohoku Shinkansen)",
+   "how": "The same 'Hakkoda-go', from stop 1 at Shin-Aomori Station east exit at 9:40 and 11:10 (the 8:10 bus doesn't go via Shin-Aomori)",
+   "time": "About 65 min",
+   "price": "¥1,290 one way",
+   "reserve": "Online booking required, ¥300 per seat"
+  },
+  {
+   "from": "Ropeway station back to Aomori and Shin-Aomori",
+   "how": "From [ja:ロープウェー駅前] at 11:08, 13:43 and 15:03, arriving at Aomori Station at 12:03, 14:38 and 15:58, and Shin-Aomori Station at 12:18, 14:53 and 16:13",
+   "time": "About 55 to 70 min",
+   "price": "¥1,290 one way",
+   "reserve": "No booking needed; board in queue order"
+  },
+  {
+   "from": "Central Aomori and Aomori Airport (by car)",
+   "how": "Route 103 (the Hakkoda-Towada Gold Line), about 24 km from central Aomori; Aomori taxi companies also offer zone-based fixed-fare taxis",
+   "time": "Hakkoda International Ski Area's site says about 40 min by car from central Aomori and under an hour from Aomori Airport",
+   "price": "The fixed taxi fare isn't on the ropeway's site",
+   "reserve": "Snow tires needed November to April; there are no taxis waiting at the ropeway station"
+  }
+ ],
+ "tips": [
+  {
+   "text": "The ropeway's runs are all ungroomed intermediate to advanced (Direct 3.5 km, Forest 5 km), and the ropeway station has no rentals or lessons; beginners and anyone needing rentals should go to Hakkoda International Ski Area next door."
+  },
+  {
+   "text": "The last JR bus back to Aomori leaves the ropeway station at 15:03, earlier than the last ropeway up at 15:40, so if you're taking the bus, plan your last run backwards from it."
+  },
+  {
+   "text": "The ropeway stops when winds reach 25 m/s or the weather is bad, which is common in winter; check the operating status on the official home page before you go."
+  },
+  {
+   "text": "The Tour Routes (backcountry routes to Sukayu Onsen and elsewhere) are outside the managed area, only open from early March or early April, and can't be entered alone; for accidents or rescues outside the managed area, search costs are charged to you."
+  },
+  {
+   "text": "The Q&A page still shows the old prices (return ¥2,200, one way ¥1,400); from Aug 1, 2026 the price page's ¥2,500 and ¥1,550 apply."
+  }
+ ],
+ "unverified": [
+  "The 2026-27 run opening date isn't on the official site yet; the runs page says skiing usually lasts until early May, the Q&A page says mid-May",
+  "The official site doesn't mention online sales or an IC ticket card deposit",
+  "The official site doesn't give the 6- and 11-ride tickets' validity or say whether they can be used over several days",
+  "Season pass sale date: the price change notice says Nov 20 (Sun), but Nov 20, 2026 is a Friday; the season pass sales notice says Nov 21",
+  "The Q&A page still shows prices from before the increase",
+  "Hakkoda International Ski Area's price page doesn't say whether tax is included, and old notices from previous years are mixed in on the page",
+  "jalan activities wasn't checked"
+ ],
+ "ov": {
+  "price": "No 1-day ticket (one way ¥1,550 / 6-ride ticket ¥7,050)",
+  "how": "For 5 runs or more, buy a 6-ride ticket at the base station window",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Does the Hakkoda Ropeway have a 1-day ticket? What should I buy?",
+   "The official price table has no 1-day ticket; you buy per ride. One way is ¥1,550 for adults (from Aug 1, 2026), a 6-ride ticket ¥7,050 and an 11-ride ticket ¥12,000. For 5 runs or more, a 6-ride ticket is cheaper than single tickets, saving ¥700 on 5 runs."
+  ],
+  [
+   "How do I get from Aomori Station to Hakkoda?",
+   "Take the JR bus 'Hakkoda-go', leaving Aomori Station at 8:10, 9:20 and 10:50 and arriving at the ropeway station at 9:10, 10:45 and 12:15, ¥1,290 one way. From Nov 12, 2026 to Mar 31, 2027, boarding at Aomori or Shin-Aomori needs an online booking first, ¥300 per seat. The last bus back leaves the ropeway station at 15:03."
+  ],
+  [
+   "Is Hakkoda suitable for beginners?",
+   "The ropeway's two runs, Direct (3.5 km) and Forest (5 km), are both ungroomed intermediate to advanced. Beginners can go to Hakkoda International Ski Area beside the base station, which has groomed runs and an adult chairlift 1-day ticket at ¥5,000."
+  ]
+ ],
+ "_h": "488a823f"
+}

@@ -1,0 +1,188 @@
+{
+ "name": "Sapporo Kokusai",
+ "desc": "Sapporo Kokusai lift tickets for the 2026-27 season: ¥6,700 for a 1-day ticket online, ¥300 less than the window, plus a refundable ¥500 IC card deposit; the Chuo Bus return bus + 1-day ticket package for ¥9,800, Sapporo Ski Shuttle and getting there from Jozankei, each with a link to the official source.",
+ "lede": "Sapporo Kokusai is in Sapporo's Minami ward, further into the mountains past Jozankei Onsen: about 1 hr 37 min by ski bus from Sapporo Station, and only 30 min from Jozankei. It suits people staying in Jozankei or wanting to ski and soak in a hot spring on the same day. The main lift is the 8-seat Sky Cabin gondola, and the season runs until May 5, 2027. There are only two 1-day prices all season, regular and spring, and online is just ¥300 cheaper, so how you get there matters more.",
+ "answer": "Buy a 1-day ticket online on the official site for ¥6,700 (¥7,000 at the window). For a day trip by bus from central Sapporo, buy Chuo Bus's return bus + 1-day ticket package for ¥9,800, ¥1,600 less than buying separately (¥2,200 × 2 + ¥7,000 at the window = ¥11,400).",
+ "season": {
+  "text": "The official site says opening is planned for Nov 20, 2026; regular period until Mar 31, 2027 (9 am to 5 pm, until 3 pm on Dec 31 and Jan 1); spring Apr 1 to May 5 (9 am to 4 pm)"
+ },
+ "tax": "The official site says all prices include tax.",
+ "day_adult": [
+  {
+   "period": "Regular (Nov 20, 2026 to Mar 31, 2027)"
+  },
+  {
+   "period": "Spring (Apr 1 to May 5, 2027)"
+  }
+ ],
+ "day_note": "The official 'general' 1-day ticket price (the site doesn't give the age range for 'general'; there's a separate senior price for 60 and over). The first time you're issued a card you also pay a ¥500 IC ticket card deposit, refunded in cash when you return the card. The online price is the advance price on the official Webket shop; after buying, take the QR code to the dedicated machine next to the service desk on the 1st floor of the ski center to get your card.",
+ "other_tickets": [
+  {
+   "name": "4-hour ticket (4 consecutive hours from the first gate)",
+   "price": "Regular period: window ¥6,500, online ¥6,200; spring: window ¥6,000, online ¥5,700"
+  },
+  {
+   "name": "Lunch pack (1-day ticket + ¥1,200 meal voucher, new cards only)",
+   "price": "Regular period ¥7,600; spring ¥7,200 (sold online)"
+  },
+  {
+   "name": "Parent and child pack (one general and one elementary school 1-day ticket, new cards only)",
+   "price": "Regular period: list price ¥8,800, online ¥8,000; spring: list price ¥8,300, online ¥7,500"
+  },
+  {
+   "name": "Sky Cabin gondola return ticket (sightseers who don't ski can ride too)",
+   "price": "Adults ¥3,200; elementary school children ¥2,500 (not sold online)"
+  },
+  {
+   "name": "Paid beginner area entry (with a magic carpet, from late December)",
+   "price": "Elementary school age and up ¥2,800; ¥2,800 for a preschool child and a parent together"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Chuo Bus ski bus pack ([ja:スキーバスパック])",
+   "detail": "Adults ¥9,800 for a return ski bus plus a 1-day ticket (seniors 60 and over ¥9,000, junior and senior high school students ¥7,500, elementary school children ¥4,500). Bought separately from central Sapporo, it's ¥2,200 × 2 one way plus ¥7,000 for a window 1-day ticket, ¥11,400. Booking required: online bookings can be paid by card, phone bookings only in cash on the bus. You pay the ¥500 deposit separately when you exchange for your ticket."
+  },
+  {
+   "way": "Buy in advance on the official website (Webket)",
+   "detail": "1-day ticket ¥6,700, saving ¥300 on the window; 4-hour tickets and the parent and child pack also have online prices. Credit card only (VISA, Master, JCB; no debit cards), and new cards add the ¥500 deposit. Regular-period tickets are on sale until 3 pm on Mar 31, 2027."
+  },
+  {
+   "way": "With an elementary school child, buy the parent and child pack",
+   "detail": "¥8,000 online; bought separately online it's ¥6,700 general + ¥2,500 elementary school = ¥9,200."
+  },
+  {
+   "way": "Lunch pack",
+   "detail": "¥7,600 for a 1-day ticket plus a ¥1,200 meal voucher; separately, a window 1-day ticket at ¥7,000 plus ¥1,200 for lunch is ¥8,200."
+  },
+  {
+   "way": "Go in spring",
+   "detail": "Apr 1 to May 5, an online 1-day ticket is ¥6,200 (¥6,500 at the window)."
+  }
+ ],
+ "deposit": {
+  "text": "The IC ticket card deposit is ¥500, paid together with the ticket and refunded when you return the card. With the bus package, you pay the ¥500 in cash when you exchange for your ticket at the resort."
+ },
+ "kids_senior": {
+  "text": "1-day ticket, window / online: seniors (60 and over) ¥6,000 / ¥5,700, 65 and over ¥5,700 / ¥5,400, junior and senior high school students ¥4,000 / ¥3,700, elementary school children ¥2,800 / ¥2,500. Preschool children are free but need the IC card deposit. Seniors and students need ID. The official site says that from the 2027-28 season seniors will be 65 and over."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official Webket",
+   "status": "On sale (price couldn't be read)",
+   "price": "Official price table: 1-day ¥6,700",
+   "cond": "The Webket shop has a queueing system, so the product page couldn't be read; prices are as in the official online price table."
+  },
+  {
+   "channel": "Hokkaido Chuo Bus (ski bus pack)",
+   "status": "On sale",
+   "price": "Return bus + 1-day ticket ¥9,800",
+   "cond": "See the ways to buy above; booking required."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "On Dec 4 the Sapporo Kokusai lift ticket page said no lift tickets were on sale."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "Only an attraction page with old prices, no plans on sale."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The bus + 1-day ticket tour found was for last season (Dec 21, 2025 to Mar 8, 2026)."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "The search page wouldn't load, so this couldn't be checked."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sapporo",
+   "how": "Kokusai ski resort line ski bus ([ja:国際スキー場線]) run by the Hokkaido Chuo Bus group and Jotetsu Bus, boarding between the Keio Plaza Hotel and Sapporo Tokyu REI Hotel",
+   "time": "About 1 hr 37 min from Sapporo Station; about 1 hour from Makomanai subway station",
+   "price": "Adults ¥2,200 one way (¥1,900 from Makomanai); no return tickets; for the package, see above",
+   "reserve": "Booking required: online until 5 pm the day before, by phone until 6 pm the day before. Runs Nov 20, 2026 to May 5, 2027; unreserved seating"
+  },
+  {
+   "from": "Jozankei Onsen",
+   "how": "The same ski bus, boarding between Jozankei Shrine and Jozankei Daiichi Hotel",
+   "time": "About 30 min",
+   "price": "Adults ¥1,400 one way",
+   "reserve": "Booking required"
+  },
+  {
+   "from": "Central Sapporo hotels",
+   "how": "Sapporo Ski Shuttle (JTB), from Fairfield by Marriott at 8:00 and ibis Styles at 8:15, via Fu's and Jozankei, arriving 9:50; returning 15:40",
+   "time": "30 min to 1 hr 50 min (depending on where you board)",
+   "price": "¥4,000 one way",
+   "reserve": "Book online; if seats are left, until 7 am on the day. Runs Dec 19, 2026 to Feb 28, 2027"
+  },
+  {
+   "from": "Central Sapporo hotels (other operators)",
+   "how": "Hokkaido Resort Liner, Sapporo Kokusai line (from 6 hotels, Dec 2 to Mar 31); Kokusai ski resort direct bus (from ANA Crowne Plaza, about 80 min, late December to early March)",
+   "time": "Direct bus about 80 min; Resort Liner not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Booking required; on Dec 4 online booking for the direct bus said 'in preparation'"
+  },
+  {
+   "from": "New Chitose Airport",
+   "how": "The official site lists no direct public transport from the airport: go to Sapporo first and change to the ski bus. About 100 min by car",
+   "time": "About 100 min by car",
+   "price": "Not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Book the return trip too: the official site warns that without a return booking you may not get on if the bus is full."
+  },
+  {
+   "text": "If you're staying in Jozankei, you don't need the bus package: ¥1,400 × 2 one way from Jozankei plus an online 1-day ticket at ¥6,700 is ¥9,500, less than the ¥9,800 package. Chuo Bus's own site also notes that buying for your section separately may be cheaper."
+  },
+  {
+   "text": "The Chuo Bus ski bus is ¥2,200 one way, cheaper than the Sapporo Ski Shuttle at ¥4,000. Only cash is accepted on board; to pay by card, pay online when you book."
+  },
+  {
+   "text": "The official multi-day [ja:じもとくパス] is for Hokkaido residents only and needs ID with a Hokkaido address, so visitors can't buy it."
+  },
+  {
+   "text": "Return your IC ticket card to the service desk before you leave to get the ¥500 deposit back."
+  }
+ ],
+ "unverified": [
+  "The actual opening day: the official season page and home page say opening is planned for Nov 20, 2026, but the English and Chinese paragraphs of a Nov 30 notice say it opens at 9 am on Sunday Nov 22",
+  "The Webket shop sends connections from Taiwan to a queueing page first, so the cart price wasn't seen",
+  "The official online ticket page says both 'no changes, cancellations or refunds after purchase' and 'you can cancel on My Page (until the end of the season)', which contradict each other",
+  "The Chuo Bus ski bus timetable couldn't be read on the web page; from Dec 1 the return departures changed to fit the gondola's new operating hours",
+  "Fares and times for Hokkaido Resort Liner, the Kokusai ski resort direct bus and the Otaru Liner aren't on the official site",
+  "The official site doesn't give the age range for 'general' tickets",
+  "The Lawson Ticket search page wouldn't load, so it wasn't checked"
+ ],
+ "ov": {
+  "price": "¥6,700 (online) / ¥7,000 (window)",
+  "how": "Buy online on the official site; for a day trip by bus from Sapporo, buy the ¥9,800 Chuo Bus package",
+  "plat": "Klook has lift + rental and bus packages"
+ },
+ "faq": [
+  [
+   "Where are Sapporo Kokusai lift tickets cheapest?",
+   "Online on the official site: a 1-day ticket is ¥6,700, ¥300 less than ¥7,000 at the window (Nov 20, 2026 to Mar 31, 2027); from Apr 1 it's ¥6,200 online. The first card also needs a ¥500 deposit, refunded when you return it. If you're going by bus from central Sapporo, Chuo Bus's return bus + 1-day ticket package at ¥9,800 is better value."
+  ],
+  [
+   "How do I get from Sapporo to Sapporo Kokusai?",
+   "Take the Hokkaido Chuo Bus ski bus (Kokusai ski resort line): about 1 hr 37 min from around Sapporo Station, ¥2,200 one way, book online by 5 pm the day before; runs Nov 20, 2026 to May 5, 2027. The Sapporo Ski Shuttle also runs direct from central hotels for ¥4,000 one way, Dec 19 to Feb 28."
+  ],
+  [
+   "How long does it take from Jozankei Onsen to Sapporo Kokusai?",
+   "About 30 minutes on the Chuo Bus ski bus: ¥1,400 one way from Jozankei Shrine, booking required. A return trip plus an online 1-day ticket comes to about ¥9,500, less than the ¥9,800 bus package."
+  ]
+ ],
+ "_h": "7e547fc0"
+}

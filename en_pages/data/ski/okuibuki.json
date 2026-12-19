@@ -1,0 +1,181 @@
+{
+ "name": "Gran Snow Okuibuki (Okuibuki Ski Resort)",
+ "desc": "Okuibuki (Gran Snow Okuibuki) lift tickets for the 2026-27 season: four date-based price levels A to D, with the cheapest weekday 1-day ticket at ¥4,200, and official online booking at the same price as the window; bus + lift ticket packages from Osaka, Kyoto and Nagoya and the Maibara Station shuttle, each with a link to the official source.",
+ "lede": "Okuibuki is in Maibara, Shiga, about 50 minutes' drive from Nagoya and 80 from Kyoto, a popular same-day ski area for people from Kansai and Nagoya, with snowmaking that lets it open in mid-November. Prices fall into four levels, A to D, by date, with a big gap between weekdays and holidays; from Osaka or Kyoto, a direct bus tour including lift tickets is simpler than the Shinkansen plus shuttle.",
+ "answer": "Weekdays at level A are cheapest (1-day ticket ¥4,200, against ¥7,000 on level D peak Sundays); official online booking has no discount and costs the same as the window, and from Osaka, Kyoto or Nagoya, bus + lift ticket packages start at ¥8,800.",
+ "season": {
+  "text": "Official price calendar: operating from Nov 13, 2026, planned to Apr 11, 2027 (adjusted to snow)"
+ },
+ "tax": "The official price page states all prices in the table include tax.",
+ "day_adult": [
+  {
+   "period": "Level A (weekdays in Nov 2026, Dec 1 to 4, Dec 7 to 11, weekdays Mar 29 to Apr 9, 2027)"
+  },
+  {
+   "period": "Level B (weekends in November and the first half of December, Dec 14 to 18, Dec 21 to 25, most weekdays January to March, Apr 3 to 4, Apr 10 to 11)"
+  },
+  {
+   "period": "Level C (weekends from Dec 19, Dec 26 to Jan 3, most weekends January to March)"
+  },
+  {
+   "period": "Level D (Jan 10, Feb 11, Feb 21, Feb 23, 2027)"
+  }
+ ],
+ "day_note": "Adult 1-day ticket; which level, A to D, each day belongs to is on the official price calendar. Plus a ¥500 IC ticket card deposit, refunded when you return the card. The official site has online booking (member registration, VISA, Mastercard and JCB only), but the price is the same as on site; the advantage is collecting the ticket at a machine by QR code without queuing at the window, with payment only taken when you collect on the day and no charge if you don't.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (on sale from 11:30)",
+   "price": "A ¥3,200, B ¥4,200, C ¥5,500, D ¥6,000"
+  },
+  {
+   "name": "10-ride ticket",
+   "price": "¥4,500 (not sold on level D days; quad lifts use 2 rides)"
+  },
+  {
+   "name": "Single ride",
+   "price": "¥500 (quad lifts need 2 rides)"
+  },
+  {
+   "name": "Kids' land + tunnel conveyor (no chairlifts)",
+   "price": "A and B ¥1,500; C and D ¥2,000 (included with a 1-day or afternoon ticket)"
+  },
+  {
+   "name": "Season pass",
+   "price": "Full season ¥75,000; from Dec 15 ¥65,000 (weekdays only ¥45,000); January to February ¥55,000"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Go on level A or B days",
+   "detail": "The same adult 1-day ticket is ¥4,200 at level A, ¥5,200 at B, ¥6,500 at C and ¥7,000 at D. Weekdays in the first half of December and after Mar 29 are level A; the weekends of Dec 5, 6, 12 and 13 are only level B."
+  },
+  {
+   "way": "¥2,500 1-day tickets on ski area event days",
+   "detail": "Official event calendar: Friday Dec 18 ladies' day, women's 1-day ticket ¥2,500; Tuesday Dec 22 men's day, men's 1-day ticket ¥2,500; Monday Feb 15, 2027 couples' day, ¥2,500 each when a man and woman buy together. The official site also mentions weeks in spring break with ¥2,500 1-day tickets for high school age and under and 60 and over; see the event calendar for dates."
+  },
+  {
+   "way": "Bus + lift ticket packages from Osaka, Kyoto and Nagoya (Orion Tour)",
+   "detail": "The official direct bus page links to Orion Tour day trips, including an IC lift 1-day ticket handed out by the tour leader on the day, with no queuing. Adult prices found on Dec 4: from Osaka Umeda ¥9,300 to ¥13,900, from Kyoto ¥9,000 to ¥13,600, from Nagoya ¥8,800 to ¥10,900, varying by departure date, and tours don't run every day."
+  },
+  {
+   "way": "Free shuttle days",
+   "detail": "The Maibara Station shuttle is normally ¥1,000 one way (¥2,000 return); the official event calendar says it's free daily until Dec 11 and on Dec 14 and Dec 25 (booking still required)."
+  }
+ ],
+ "deposit": {
+  "text": "Lift tickets are IC cards with a separate ¥500 deposit, refunded when you insert the card into the return machine after skiing; not refunded if lost or damaged. If you forget to return it, you can still get the refund on your next visit within the season."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: junior and senior high school A and B ¥3,500, C and D ¥4,000 (student card required); elementary school and under A and B ¥3,000, C and D ¥3,500, ¥500 less each from the second child in a group, up to the fifth; seniors 60 and over A ¥3,700, B ¥4,700, C ¥6,000, D ¥6,500 (proof of age required). The official site doesn't say whether preschool children are free; the children's column covers up to elementary school."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective. Season pass holders can join Snow Birds Club member ski area offers, but that's for season passes."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online booking",
+   "status": "On sale",
+   "price": "Same as the window (A ¥4,200 to D ¥7,000)",
+   "cond": "Free member registration, VISA, Mastercard and JCB only; payment only taken when you collect the ticket by QR code at a machine on the day, no charge if you don't go."
+  },
+  {
+   "channel": "Orion Tour bus + lift ticket",
+   "status": "On sale",
+   "price": "From Osaka Umeda ¥9,300, Kyoto ¥9,000, Nagoya ¥8,800",
+   "cond": "See how to buy above; tours run on some days only, with variable prices."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 results for [ja:奥伊吹]."
+  },
+  {
+   "channel": "asoview!",
+   "status": "Not found",
+   "cond": "No Okuibuki plans on the Shiga lift ticket list or the ski area page."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The plan page showed a busy-connection error page, so its content wasn't read."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached."
+  }
+ ],
+ "access": [
+  {
+   "from": "Osaka or Kyoto",
+   "how": "Tokaido Shinkansen to JR Maibara Station (about 35 min from Shin-Osaka, about 20 min from Kyoto), then the ski area shuttle; shuttles leave Maibara Station at 8:15 and 11:05",
+   "time": "Shinkansen + shuttle; the official site doesn't give the shuttle journey time",
+   "price": "Shuttle ¥1,000 one way (elementary school and under ¥500); Shinkansen fare not on the official site",
+   "reserve": "The shuttle is reservation only, booked online on the official site, credit cards only; cancellable on your member page until 7 am on the day"
+  },
+  {
+   "from": "Nagoya",
+   "how": "Shinkansen to Maibara Station, about 25 min, then the same shuttle",
+   "time": "The 7:37 Shinkansen from Nagoya connects with the 8:15 shuttle",
+   "price": "Shuttle ¥1,000 one way",
+   "reserve": "The shuttle must be booked"
+  },
+  {
+   "from": "Osaka Umeda, Kyoto, Nagoya (bus tour)",
+   "how": "Orion Tour day-trip bus: leaves Umeda 7:30 arriving 10:30, Kyoto 8:00 arriving 10:30, Nagoya 7:30 arriving 9:30; return leaves 16:30 (Nagoya line 17:00)",
+   "time": "About 3 hours from Osaka, about 2 hours from Nagoya",
+   "price": "Including lift 1-day ticket from ¥8,800 (see above)",
+   "reserve": "Book in advance with Orion Tour; tours run on some days only"
+  },
+  {
+   "from": "By car",
+   "how": "About 100 min from Osaka and about 80 min from Kyoto (Maibara IC); about 50 min from Nagoya (Sekigahara IC)",
+   "time": "As left",
+   "price": "Parking ¥1,000 for a standard car",
+   "reserve": "Not needed; snow tyres or chains required"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Official online booking isn't cheaper; it's the same as the window, the only benefit being that you scan and collect at a ticket machine on arrival, skipping a queue on holidays."
+  },
+  {
+   "text": "The Maibara Station shuttle has only two buses a day, 8:15 and 11:05, and won't wait if you miss it, even if your train is late; and it must be booked on the official site first."
+  },
+  {
+   "text": "A 1-day or afternoon ticket already includes the kids' land and tunnel conveyor, so parents with children don't need the separate ¥1,500 kids' land ticket."
+  },
+  {
+   "text": "No night skiing; lifts run 8 am to 5 pm. On holidays queues are at most about 10 minutes, and the official site says there's no queue on weekdays."
+  }
+ ],
+ "unverified": [
+  "The official price table says 'weekends and holidays from ¥6,500', but the calendar marks weekends such as Dec 5, 6, 12 and 13 as level B (¥5,200); the calendar is used here",
+  "The official site doesn't give the shuttle's return times or journey time",
+  "The official site doesn't give the Shinkansen fare to Maibara Station",
+  "The actual dates of the spring break ¥2,500 weeks for high school age and under and seniors aren't on the event calendar yet",
+  "Orion Tour's event days (ladies' days Jan 14, Feb 1, Mar 2; men's days Jan 18, Feb 9, Mar 9) differ from the dates on the ski area's event calendar, which may not be complete yet",
+  "The jalan plan page couldn't be read due to a busy connection; Lawson Ticket couldn't be reached",
+  "The official site doesn't say whether preschool children are free"
+ ],
+ "ov": {
+  "price": "¥4,200 to ¥7,000 (by date, same price at the window and online)",
+  "how": "Pick a level A weekday; from Osaka, Kyoto or Nagoya, buy a bus + lift ticket package",
+  "plat": "KKday and Klook have bus day trips"
+ },
+ "faq": [
+  [
+   "Where are Okuibuki lift tickets cheapest?",
+   "Official online booking costs the same as the window, so it depends on the date: for 2026-27 an adult 1-day ticket is ¥4,200 at level A, ¥5,200 at B, ¥6,500 at C and ¥7,000 at D, plus a ¥500 IC card deposit (refundable). Weekdays in the first half of December and after Mar 29, 2027 are level A."
+  ],
+  [
+   "How do I get from Osaka or Kyoto to Okuibuki?",
+   "Take the Shinkansen to JR Maibara Station (about 35 minutes from Shin-Osaka, about 20 from Kyoto), then the ski area shuttle, leaving at 8:15 and 11:05, ¥1,000 one way, booked on the official site first. You can also join an Orion Tour day-trip bus including a lift 1-day ticket, from ¥9,300 from Osaka Umeda and ¥9,000 from Kyoto (as of Dec 4)."
+  ],
+  [
+   "When does Okuibuki open in 2026-27?",
+   "The official price calendar starts operation on Nov 13, 2026 and plans to run until Apr 11, 2027, adjusted to snow. There's no night skiing, and hours are 8 am to 5 pm."
+  ]
+ ],
+ "_h": "41eea1ac"
+}

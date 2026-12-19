@@ -1,0 +1,159 @@
+{
+ "name": "Sayama Ski Resort",
+ "desc": "Sayama Ski Resort (indoor slope in Tokorozawa) for the 2026-27 season: 1-day ticket ¥4,000, ¥4,800 on designated days; online and window prices are the same, SEIBU PRINCE CLUB members get 5% off, and a night ticket is ¥2,500, with links to the official source.",
+ "lede": "Sayama is the Seibu group's indoor ski slope in Tokorozawa, Saitama, about a 3-minute walk from Seibu-Kyujo-mae Station, reached from Ikebukuro on the Seibu lines, with no weather to worry about and no mountain to climb. The slope is 300 m long with an average gradient of 7 degrees, good for a first try at skiing or practice before heading to the mountains. There are only two price levels all season, regular and designated days, and a night ticket after 5 pm is just ¥2,500.",
+ "answer": "The official online shop (asoview!) and the window cost the same: a 1-day ticket is ¥4,000 on regular days and ¥4,800 on designated days; SEIBU PRINCE CLUB members get 5% off at the window (¥3,800 / ¥4,560), and for just a few hours, buy a ¥2,500 night ticket after 5 pm.",
+ "season": {
+  "text": "Oct 30, 2026 to Mar 28, 2027, normally 10 am to 9 pm; only until 5 pm on Oct 30, Dec 31, Jan 1 and Mar 28, and from 2 pm on Jan 23"
+ },
+ "tax": "The official site says all prices include tax.",
+ "day_adult": [
+  {
+   "period": "Regular days (October to November, Dec 1 to 25, weekdays in January and February, all of March)"
+  },
+  {
+   "period": "Designated days (Dec 26, 2026 to Jan 3, 2027; weekends and public holidays in January and February)"
+  }
+ ],
+ "day_note": "One Day Ticket, for junior high school age and up, valid 10 am to 9 pm. The official online tickets are sold on asoview!, at the same price as the window; the advantage is skipping the ticket queue on site and going straight to exchange. Designated days follow the official calendar.",
+ "other_tickets": [
+  {
+   "name": "Afternoon ticket (2 pm to 9 pm)",
+   "price": "¥3,000 on regular days, ¥3,800 on designated days"
+  },
+  {
+   "name": "Night ticket (5 pm to 9 pm)",
+   "price": "¥2,500 on regular days, ¥3,000 on designated days; not sold on days that close at 5 pm"
+  },
+  {
+   "name": "Admission ticket (no skiing, snow play area)",
+   "price": "¥1,200"
+  },
+  {
+   "name": "Season pass",
+   "price": "¥68,000 (Oct 30, 2026 to Mar 28, 2027)"
+  },
+  {
+   "name": "Gear rental",
+   "price": "Full set with ski wear ¥5,500, full set without ski wear ¥4,500, ski wear ¥3,000; no reservations, rent on the day"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Avoid designated days",
+   "detail": "A 1-day ticket is ¥4,000 on regular days and ¥4,800 on designated days. December weekends up to Dec 25 aren't designated days, and there are none at all in March."
+  },
+  {
+   "way": "Night or afternoon ticket",
+   "detail": "Night ticket 5 pm to 9 pm ¥2,500 (¥3,000 on designated days), afternoon ticket from 2 pm ¥3,000 (¥3,800 on designated days)."
+  },
+  {
+   "way": "SEIBU PRINCE CLUB members 5% off",
+   "detail": "Show your membership at the window: 1-day ticket ¥3,800 (¥4,560 on designated days), afternoon ticket ¥2,850 (¥3,610 on designated days); one membership card covers 2 people. The official site says the app can also be used as the membership card."
+  },
+  {
+   "way": "Official online tickets (asoview!)",
+   "detail": "Same price as the window, so no cheaper, but you can buy in advance and exchange on arrival."
+  }
+ ],
+ "deposit": {
+  "text": "The official site doesn't mention an IC ticket card deposit; you go through the gate with the QR code on your ticket. Lockers cost ¥400 to ¥600 (cash or PASMO), and losing the key costs ¥7,000."
+ },
+ "kids_senior": {
+  "text": "Age 3 to elementary school buy a ¥1,000 children's ticket (10 am to 9 pm, same on regular and designated days); 0 to 2 free. Elementary school age and under must ski with an adult 18 or over (high school students don't count), and the adult also needs a 1-day, afternoon or night ticket; under-18s can't enter alone. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or Mountain Collective."
+ },
+ "jp_channels": [
+  {
+   "channel": "asoview! (official online tickets)",
+   "status": "On sale",
+   "price": "1-day ¥4,000 on regular days, ¥4,800 on designated days",
+   "cond": "Same as the window; the official 'buy tickets in advance' link goes here."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "0 site search results for [ja:狭山]."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "Not checked."
+  },
+  {
+   "channel": "Lawson Ticket",
+   "status": "Not found",
+   "cond": "Couldn't be reached from the connection used for checking."
+  }
+ ],
+ "access": [
+  {
+   "from": "Ikebukuro",
+   "how": "Seibu Ikebukuro line to Nishi-Tokorozawa Station, change to the Seibu Sayama line to the terminus, Seibu-Kyujo-mae Station; the entrance is up the stairs straight ahead from the station (about a 3-minute walk)",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Seibu Shinjuku line",
+   "how": "Change at Kodaira or Hagiyama Station to the Tamako line to Tamako Station, then the Yamaguchi line (Leo Liner) to Seibu-Kyujo-mae Station",
+   "time": "Not listed on the official site",
+   "price": "Not listed on the official site",
+   "reserve": "Not needed"
+  },
+  {
+   "from": "Driving",
+   "how": "About 12 km from Tokorozawa IC on the Kan-etsu Expressway (usually about 30 min); there's no dedicated car park, so use nearby car parks",
+   "time": "About 30 min",
+   "price": "Car park fees not listed on the official site"
+  }
+ ],
+ "tips": [
+  {
+   "text": "People with tattoos (including stickers) aren't admitted, and if noticed after entry you'll be asked to leave with no refund."
+  },
+  {
+   "text": "Gloves and rain boots aren't rented, so bring waterproof gloves; for lessons, also bring a beanie or helmet."
+  },
+  {
+   "text": "It's 4 to 5 degrees colder inside than outside; the slope is 300 m long with a maximum gradient of 15 degrees, suited to beginners, and more advanced skiers will find it short."
+  },
+  {
+   "text": "Gear rental can't be reserved, so rent on the day; a full set with ski wear is ¥5,500."
+  },
+  {
+   "text": "There's no dedicated car park, so taking the Seibu lines to Seibu-Kyujo-mae Station is easiest."
+  }
+ ],
+ "unverified": [
+  "The official site doesn't give train times or fares from Ikebukuro or Shinjuku",
+  "The official site says prices for the all-night sessions on the third Saturday of December, January and February will be announced later",
+  "The heading of the operating calendar on the official home page says '2025 2026', but the dates inside are Oct 30, 2026 to Mar 28, 2027 (and the weekdays match 2026-27)",
+  "The asoview! product description has several wrong dates and weekdays (for example the 1-day ticket says Fri Oct 31 and the afternoon ticket Fri Dec 31), while the official site says Fri Oct 30 and Thu Dec 31",
+  "The official site only links to SEIBU PRINCE CLUB without saying how to join or whether overseas visitors can",
+  "The official site doesn't mention an IC ticket card deposit",
+  "jalan activities wasn't checked; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥4,000 (regular days) / ¥4,800 (designated days), same at the window and online",
+  "how": "Avoid designated days; for evenings only, buy a ¥2,500 night ticket",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "How much are Sayama tickets, and is it cheaper online?",
+   "For 2026-27 a 1-day ticket is ¥4,000 on regular days and ¥4,800 on designated days (Dec 26 to Jan 3, and weekends and holidays in January and February). Official online tickets are sold on asoview! at the same price as the window; SEIBU PRINCE CLUB members get 5% off at the window by showing their membership."
+  ],
+  [
+   "How do I get from Tokyo to Sayama Ski Resort?",
+   "From Ikebukuro take the Seibu Ikebukuro line to Nishi-Tokorozawa Station, change to the Sayama line to the terminus, Seibu-Kyujo-mae Station, and it's about a 3-minute walk, right next to Belluna Dome. There's no dedicated car park."
+  ],
+  [
+   "What are Sayama's hours? Is there a night session?",
+   "Every day from Oct 30, 2026 to Mar 28, 2027, 10 am to 9 pm, last entry 8 pm; only until 5 pm on Oct 30, Dec 31, Jan 1 and Mar 28. The night ticket from 5 pm is ¥2,500 on regular days and ¥3,000 on designated days."
+  ]
+ ],
+ "_h": "2ae2cfdf"
+}

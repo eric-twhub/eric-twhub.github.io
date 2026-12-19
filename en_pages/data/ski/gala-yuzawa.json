@@ -1,0 +1,140 @@
+{
+ "name": "GALA Yuzawa",
+ "desc": "GALA Yuzawa lift tickets for the 2026-27 season: the official online price of ¥7,000 is ¥1,000 less than the window and can be bought on the day; SURF&SNOW actually costs more; and JR's Shinkansen + lift ticket day-trip package, each with a link to the official source.",
+ "lede": "GALA Yuzawa has its own Shinkansen station inside the ski area, about 71 minutes from Tokyo at fastest, which makes it easy to fit a ski day into a Tokyo trip. There's one price all season, so what matters is where you buy.",
+ "answer": "Buying online on the official site is cheapest: a 1-day ticket is ¥7,000 (window ¥8,000), and you can still buy up to 15 minutes before collecting on the day.",
+ "season": {
+  "text": "Dec 12 to 18, 2026, only the sightseeing gondola runs, no skiing; skiing from Dec 19 to May 5, 2027"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the SURF&SNOW product page says tax included.",
+ "day_adult": [
+  {
+   "period": "All season (the official site doesn't divide it into periods)"
+  }
+ ],
+ "day_note": "A 1-day ticket valid on the gondola and chairlifts. The online price is the official ticket system's price; after buying, exchange it at the machines on site.",
+ "other_tickets": [
+  {
+   "name": "2-day ticket",
+   "price": "Window ¥15,000; online ¥12,500"
+  },
+  {
+   "name": "4-hour ticket",
+   "price": "Window ¥7,500; online ¥6,000"
+  },
+  {
+   "name": "Sightseeing gondola ticket (no skiing)",
+   "price": "Window ¥6,500; online ¥5,500"
+  },
+  {
+   "name": "Night ticket (only Jan 15, 16, 29 and 30, and Feb 12, 13, 26 and 27)",
+   "price": "The official site doesn't give a standalone price"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online price",
+   "detail": "1-day ticket ¥7,000, ¥1,000 less than the window; 2-day ticket ¥2,500 less. You can buy up to 15 minutes before collecting on the day, and exchange at the machines on site. The official price page doesn't give refund rules."
+  },
+  {
+   "way": "JR Shinkansen + lift ticket day-trip package",
+   "detail": "JR East 'One Day GALA' ([ja:ワンデーGALA]): return Shinkansen from Tokyo Station + 1-day ticket ¥18,700; ¥18,200 departing on a Tuesday or Wednesday and booked 25 days ahead (both variable prices as of Dec 3). Bookable on the day until the outbound train leaves, with tickets collected from reserved-seat ticket machines."
+  },
+  {
+   "way": "Season pass",
+   "detail": "Adults ¥70,000; ¥35,000 from Mar 1."
+  }
+ ],
+ "deposit": {
+  "text": "Neither the official price page nor the tickets page mentions an IC ticket card deposit."
+ },
+ "kids_senior": {
+  "text": "Elementary school 1-day ticket ¥4,000 at the window, ¥3,000 online; each adult can bring 2 preschool children free, and from the third child the elementary school price applies. There's no senior ticket on the official site."
+ },
+ "passes": {
+  "text": "Not mentioned on the official site (neither the price page, the tickets page nor the English home page mentions the Ikon Pass, Epic Pass or Mountain Collective)."
+ },
+ "jp_channels": [
+  {
+   "channel": "SURF&SNOW",
+   "status": "On sale",
+   "price": "1-day ¥7,500 (list price ¥8,000)",
+   "cond": "¥500 more than the ¥7,000 official online price; junior high school age and up, verified and exchanged at the window."
+  },
+  {
+   "channel": "JR East (JR SKISKI)",
+   "status": "On sale",
+   "price": "Return Shinkansen + 1-day ticket from ¥18,700",
+   "cond": "See the ways to buy above; variable pricing."
+  },
+  {
+   "channel": "JRE MALL",
+   "status": "On sale (couldn't be read)",
+   "cond": "The official site says lift tickets can be bought on JRE MALL, earning JRE POINT; the product page was blocked from Taiwan, so prices couldn't be read."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The plans found were last season's, and clicking through showed 'not found'."
+  },
+  {
+   "channel": "Lawson Ticket, 7-Eleven and other convenience stores",
+   "status": "Not found",
+   "cond": "A search for [ja:リフト券] found nothing for GALA."
+  }
+ ],
+ "access": [
+  {
+   "from": "Tokyo",
+   "how": "Joetsu Shinkansen direct to GALA Yuzawa Station (the station connects to the resort's center building)",
+   "time": "About 71 min at fastest",
+   "price": "Not listed on the official site",
+   "reserve": "Reserve seats separately; see packages above"
+  },
+  {
+   "from": "Echigo-Yuzawa Station",
+   "how": "Shuttle bus to GALA from the east exit",
+   "time": "About 10 min",
+   "price": "¥100 a ride Dec 24 to Mar 22, free at other times",
+   "reserve": "Not needed"
+  }
+ ],
+ "tips": [
+  {
+   "text": "SURF&SNOW's ¥7,500 is more than the ¥7,000 official online price, so don't assume resellers are cheaper."
+  },
+  {
+   "text": "From Dec 12 to 18 the resort is open for sightseeing only: you can ride the gondola up, but not ski."
+  },
+  {
+   "text": "If your train goes to Echigo-Yuzawa Station instead, there's a shuttle bus to GALA from the east exit, about 10 minutes, ¥100 a ride Dec 24 to Mar 22."
+  }
+ ],
+ "unverified": [
+  "Some rows in the official operating period table have no year and contradict the May 5 closing date, possibly left over from last season",
+  "The official price page doesn't say whether prices include tax or give refund rules for online tickets",
+  "The official site doesn't give a standalone night ticket price",
+  "The JRE MALL product page was blocked from Taiwan, so prices couldn't be read",
+  "Whether asoview! sells GALA products wasn't checked"
+ ],
+ "ov": {
+  "price": "¥7,000 (online) / ¥8,000 (window)",
+  "how": "Buy online on the official site, even on the day",
+  "plat": "KKday and Klook both have them"
+ },
+ "faq": [
+  [
+   "Where are GALA Yuzawa lift tickets cheapest?",
+   "The official online price for a 1-day ticket is ¥7,000, ¥1,000 less than ¥8,000 at the window, and you can still buy up to 15 minutes before collecting on the day. SURF&SNOW's ¥7,500 is actually more than the official online price."
+  ],
+  [
+   "Is there a day-trip package from Tokyo to GALA Yuzawa?",
+   "JR East has 'One Day GALA', a return Shinkansen from Tokyo Station plus a 1-day ticket, from ¥18,700 as of Dec 3, 2026; it's variable pricing and can be booked on the day of travel."
+  ],
+  [
+   "When can I start skiing at GALA Yuzawa in December?",
+   "The official site says Dec 12 to 18, 2026 is sightseeing only, with the gondola running but no skiing; skiing starts on Dec 19."
+  ]
+ ],
+ "_h": "b040544e"
+}

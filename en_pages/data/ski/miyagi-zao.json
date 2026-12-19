@@ -1,0 +1,183 @@
+{
+ "name": "Miyagi Zao Eboshi Resort",
+ "desc": "Miyagi Zao EBOSHI lift tickets for the 2026-27 season: an official online 1-day ticket is ¥5,300 at weekends, ¥900 less than ¥6,200 at the window; the Shirokuma-go bus from Sendai + 6-hour ticket package is ¥8,800, each with a link to the official source.",
+ "lede": "Miyagi Zao EBOSHI is on the Miyagi side of the Zao range and one of the largest ski areas in Miyagi prefecture, with a gondola and a longest run of 4,300 m, and on clear days you can see the Pacific. It's about 60 minutes by car from Sendai, and in winter a reservation-only direct bus runs, so it suits people staying in Sendai who want a day trip. Prices differ between weekdays and weekends, and buying online saves ¥900 a ticket.",
+ "answer": "Buying online is cheapest: 1-day tickets ¥5,300 at weekends and ¥5,000 on weekdays (¥6,200 / ¥5,900 at the window); if you're taking the bus from Sendai, the Shirokuma-go return bus + 6-hour ticket package at ¥8,800 is better value.",
+ "season": {
+  "text": "Dec 1, 2026 to Mar 28, 2027 (skiing may not be possible depending on snow); weekdays 9 am to 5 pm, weekends and public holidays 8:30 am to 5 pm, until 10 pm on night skiing days"
+ },
+ "tax": "The official price page doesn't say whether prices include tax; the shared season pass says tax included, and the SURF&SNOW early-bird product page says tax included.",
+ "day_adult": [
+  {
+   "period": "Weekends, public holidays and New Year"
+  },
+  {
+   "period": "Weekdays"
+  }
+ ],
+ "day_note": "At the window you also pay a ¥500 IC ticket card deposit (refunded when you return the card). The online price is the official web ticket ([ja:Webチケット]) price; take the QR code to the ticket machines (Skiosk) on the ground floor of the gondola station. On Dec 4 the online shop's 1-day ticket page still showed no products.",
+ "other_tickets": [
+  {
+   "name": "5-hour ticket",
+   "price": "Window ¥5,500 at weekends, ¥5,200 on weekdays; online ¥5,000 at weekends, ¥4,700 on weekdays"
+  },
+  {
+   "name": "2-day / 3-day ticket",
+   "price": "¥10,540 / ¥15,810 (official price page; the brochure says to enquire)"
+  },
+  {
+   "name": "Night ticket (from 4 pm)",
+   "price": "¥3,300"
+  },
+  {
+   "name": "Gondola single ride (free going down)",
+   "price": "¥2,700"
+  },
+  {
+   "name": "Family ticket (1-day tickets for 2 adults + 1 elementary or junior high school child)",
+   "price": "¥12,300; +¥2,300 for each extra child"
+  },
+  {
+   "name": "EBOSHI + Spring Valley Sendai Izumi shared season pass",
+   "price": "¥100,000 (tax included, on sale until Feb 28, 2027)"
+  }
+ ],
+ "cheap_ways": [
+  {
+   "way": "Official online tickets",
+   "detail": "1-day ticket ¥5,300 at weekends (window ¥6,200) and ¥5,000 on weekdays (window ¥5,900), saving ¥900 a ticket; 5-hour tickets are ¥500 less too. You need to register a free account first, only VISA, Mastercard and JCB are accepted, and tickets can't be changed, cancelled or refunded."
+  },
+  {
+   "way": "Shirokuma-go bus package from Sendai",
+   "detail": "Return bus + 6-hour ticket: adults ¥8,800 (junior high school ¥6,200, elementary school ¥4,700), plus ¥1,000 off rentals. Bought separately it's the ¥4,800 bus + a ¥5,300 online weekend 1-day ticket = ¥10,100. Reservation only, day trips only, runs only with at least 15 passengers, Dec 19, 2026 to Mar 14, 2027."
+  },
+  {
+   "way": "Family ticket",
+   "detail": "1-day tickets for 2 adults + 1 child for ¥12,300, against ¥15,300 bought separately at weekends, saving ¥3,000; can't be combined with other discounts."
+  },
+  {
+   "way": "Kids ski days",
+   "detail": "Elementary and junior high school 1-day tickets ¥1,500 (normally ¥2,900), with ¥1,000 off rentals and ski school lessons. 2026-27 dates: Dec 19 and 20, Jan 16 and 17, Feb 13 and 14, Mar 13 and 14."
+  }
+ ],
+ "deposit": {
+  "text": "The ¥500 IC ticket card deposit is extra and refunded at the ticket office on the ground floor of the gondola station when you return the card; not refunded if the card is damaged or lost."
+ },
+ "kids_senior": {
+  "text": "1-day ticket: elementary and junior high school ¥2,900 (same on weekdays; online ¥2,500); high school, university and vocational school students ¥5,200 at weekends and ¥4,900 on weekdays (student ID needed); seniors 65 and over ¥5,500 at weekends and ¥5,200 on weekdays (ID needed). Preschool children are free; pick up a free ticket at the ticket office."
+ },
+ "passes": {
+  "text": "The official site doesn't mention the Ikon Pass, Epic Pass or other international passes. The resort is a partner of the Nippon Ski Resort Development group, and the NSD shared 25-hour ticket sold on SURF&SNOW can be used here."
+ },
+ "jp_channels": [
+  {
+   "channel": "Official online tickets (web ticket)",
+   "status": "Not found",
+   "cond": "The official site gives online prices of ¥5,300 at weekends and ¥5,000 on weekdays, but on Dec 4 the online shop's 1-day and 5-hour ticket pages showed no products, so they may not be listed yet."
+  },
+  {
+   "channel": "SURF&SNOW",
+   "status": "Not found",
+   "cond": "The early-bird 1-day ticket at ¥4,400 (list price ¥6,200) was only sold until Nov 30, 2026 and has closed; on Dec 4 a search for [ja:えぼし] found no other 1-day tickets."
+  },
+  {
+   "channel": "SURF&SNOW (NSD shared ticket)",
+   "status": "On sale",
+   "price": "Shared 25-hour ticket ¥30,000",
+   "cond": "Shared across 10 Nippon Ski Resort Development resorts, deducted by time skied; night skiing can only be used at EBOSHI. A posted physical ticket, non-refundable."
+  },
+  {
+   "channel": "Miyako Kanko Service (Shirokuma-go package)",
+   "status": "On sale",
+   "price": "Return bus + 6-hour ticket ¥8,800",
+   "cond": "Book by phone on 022-298-7765 (weekdays 9:20 to 17:40) or online; on Dec 4 the online booking site was under maintenance."
+  },
+  {
+   "channel": "jalan activities",
+   "status": "Not found",
+   "cond": "The resort page says there are no bookable plans at the moment."
+  },
+  {
+   "channel": "asoview! and Lawson Ticket",
+   "status": "Not found",
+   "cond": "The official site doesn't mention either; no sales page was found on asoview!, and Lawson Ticket wouldn't open from this connection."
+  }
+ ],
+ "access": [
+  {
+   "from": "Sendai Station",
+   "how": "Reservation-only direct bus Shirokuma-go: leaves Sendai Station east exit 7:30 and Nagamachi-Minami subway station 8:00, arriving about 9:30; returns 16:30, back in Sendai about 18:30. Extra Saturday bus at 9:00 (returning 18:00)",
+   "time": "About 2 hours",
+   "price": "Return: adults ¥4,800, children ¥2,800 (¥8,800 package with a 6-hour ticket)",
+   "reserve": "Reservation only, runs with at least 15 passengers; Dec 19, 2026 to Mar 14, 2027"
+  },
+  {
+   "from": "Sendai Station (route bus)",
+   "how": "Miyagi Kotsu highway bus to Togatta (stop 33, in front of the former Sakuranoya), leaving 9:08 and arriving at Togatta Onsen 10:10; at weekends and on holidays change to the free town shuttle (leaves the Togatta Onsen tourist information office 10:20, arriving about 10:40); on weekdays book a hotel's free shuttle or take a taxi, about 10 min",
+   "time": "About 1 hr 30 min",
+   "price": "Highway bus ¥1,400 one way (transit IC cards accepted); shuttle free",
+   "reserve": "Not needed for the highway bus; the weekday free shuttle needs booking"
+  },
+  {
+   "from": "Sendai or Sendai Airport (driving)",
+   "how": "About 30 min from Tohoku Expressway Murata IC",
+   "time": "About 60 min each from Sendai Station and Sendai Airport",
+   "price": "Parking ¥1,000 on weekends, public holidays and New Year; free on weekdays",
+   "reserve": "Not needed; winter tires required"
+  },
+  {
+   "from": "Ogawara Station",
+   "how": "Reservation-only bus Shirokuma Sennan-go: leaves the west exit 8:50, arrives 9:30; returns 16:00",
+   "time": "About 40 min",
+   "price": "Return: adults ¥4,000, children ¥2,400; ¥8,000 package with a 6-hour ticket",
+   "reserve": "Reservation only, runs with at least 4 passengers"
+  }
+ ],
+ "tips": [
+  {
+   "text": "Online tickets are ¥900 cheaper each but non-refundable; if the weather is unsettled or your plans aren't fixed, you can buy on site."
+  },
+  {
+   "text": "For a day trip from Sendai, the ¥8,800 Shirokuma-go package covers the return bus and a 6-hour ticket and costs less than buying separately; but it only runs with at least 15 passengers, so check before booking."
+  },
+  {
+   "text": "If you'd rather not book, take the Miyagi Kotsu highway bus to Togatta Onsen (¥1,400) and change to the free town shuttle at weekends; the shuttle is a minibus, so if it's busy you may not get on."
+  },
+  {
+   "text": "If you rent a car and drive at weekends, parking is ¥1,000; free on weekdays."
+  },
+  {
+   "text": "The ¥4,400 early-bird 1-day ticket on SURF&SNOW and the official site closed on Nov 30, 2026, so only the online and window prices are left."
+  }
+ ],
+ "unverified": [
+  "On Dec 4 the official online shop's 1-day and 5-hour ticket pages showed no products; online prices were only seen on the official price page, not confirmed in the cart",
+  "Bus package price: the price page says 'from ¥6,300', the access page gives ¥8,800 from Sendai and ¥8,000 from Ogawara; the package's 6-hour ticket isn't in the price table",
+  "2- and 3-day tickets: the price page lists prices, the brochure says to enquire",
+  "The official price page doesn't say whether prices include tax",
+  "On Dec 4 the official site hadn't announced whether skiing had actually started from Dec 1",
+  "The Shirokuma-go online booking site was under maintenance on Dec 4",
+  "The official site doesn't say how to get there by public transport from Sendai Airport",
+  "No sales page found on asoview!; Lawson Ticket couldn't be reached"
+ ],
+ "ov": {
+  "price": "¥5,300 (online) / ¥6,200 (window, weekends)",
+  "how": "Buy online on the official site; from Sendai, buy the bus package",
+  "plat": "No lift tickets found"
+ },
+ "faq": [
+  [
+   "Where are Miyagi Zao EBOSHI lift tickets cheapest?",
+   "Online on the official site: for 2026-27 a 1-day ticket is ¥5,300 at weekends and ¥5,000 on weekdays, ¥900 less than ¥6,200 / ¥5,900 at the window. At the window you also pay a ¥500 IC card deposit, refunded when you return the card."
+  ],
+  [
+   "How do I get from Sendai to Miyagi Zao EBOSHI?",
+   "In winter the reservation-only direct bus Shirokuma-go leaves Sendai Station east exit at 7:30 and arrives about 9:30, ¥4,800 return, or ¥8,800 with a 6-hour ticket, running Dec 19, 2026 to Mar 14, 2027. You can also take the Miyagi Kotsu highway bus to Togatta Onsen (¥1,400) and change to the free shuttle at weekends."
+  ],
+  [
+   "Does Miyagi Zao EBOSHI have family tickets?",
+   "The family ticket covers 1-day tickets for 2 adults plus 1 elementary or junior high school child for ¥12,300, saving ¥3,000 against buying separately at weekends; on the monthly kids ski days, elementary and junior high school 1-day tickets are only ¥1,500."
+  ]
+ ],
+ "_h": "e0aad721"
+}
