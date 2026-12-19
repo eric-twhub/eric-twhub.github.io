@@ -5,7 +5,7 @@
 # 票價表、挑法、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。
 # KKday 123906（新豐洲）、533823（芝公園）是中文頁本來就放的官方網路票，英文頁改連 kkday.com/en。
 if 'TXM' in globals():
-    _ETX_OF = 'd0ba698b'   # 12/13：中文只多了新豐洲 12/7～12/11 免費入場（promo，12/11 已過），英文不補
+    _ETX_OF = '72204d73'   # 12/19：上野延長到 12/27、時段改官網新值（中英同步）
     _etx_src = {k: v for k, v in TXM.items() if not k.startswith('_') and k != 'checked'}
     _etx_h = hashlib.sha1(json.dumps(_etx_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _etx_h != _ETX_OF:
@@ -29,10 +29,10 @@ if 'TXM' in globals():
               'desc': "In the Sky Arena on the 4th floor of Tokyo Skytree Town. This is its 11th year, and the theme is 'a Christmas market from a picture book'."},
      '上野': {'short': 'Ueno', 'name': 'Tokyo Christmas Advent, Ueno Park',
             'where': 'Hakama-goshi Plaza (next to Keisei Ueno Station) and Shinobazu Pond',
-            'hours': ('Hakama-goshi Plaza 12:00 to 23:00; Shinobazu Pond from Nov 18, Monday to Thursday 15:00 to 22:00, '
-                      'Friday to Sunday and holidays 12:00 to 22:00'),
+            'hours': ('Hakama-goshi Plaza 12:00 to 23:00 (until 20:00 on Dec 27); Shinobazu Pond from Nov 18, 15:00 to 22:00 on Dec 21 and Dec 22, '
+                      '12:00 to 22:00 on other days (until 20:00 on Dec 27)'),
             'desc': ('Ueno Park has two areas: Hakama-goshi Plaza, next to Keisei Ueno Station, opens on Nov 6 and stays open until 11 pm; '
-                     'the Shinobazu Pond area only opens on Nov 18. Hot drinks come in mugs made for the market, switching to paper cups only once the mugs run out.')},
+                     'the Shinobazu Pond area only opens on Nov 18. Both areas run until Dec 27. Hot drinks come in mugs made for the market, switching to paper cups only once the mugs run out.')},
      '六本木之丘': {'short': 'Roppongi Hills', 'name': 'Roppongi Hills Christmas Market',
                'where': 'O-yane Plaza, Roppongi Hills; Roppongi Station',
                'hours': '11:00 to 21:00',

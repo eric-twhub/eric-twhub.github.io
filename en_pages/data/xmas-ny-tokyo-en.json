@@ -2,7 +2,7 @@
  "name": "Tokyo",
  "pages": {
   "xmas": {
-   "_of": "b9899885",
+   "_of": "665b6246",
    "crumb": "Christmas",
    "navt": "🎄 Tokyo Christmas Lights",
    "title": "Tokyo Christmas 2026: Illuminations, Blue Cave and Market Dates",
@@ -52,7 +52,7 @@
     ],
     [
      "Where is the Ueno Christmas market, and does it cost money?",
-     "It is in Ueno Park: the Hakamagoshi Plaza area runs Nov 6 to Dec 25, 12:00 to 23:00, and the Shinobazu Pond area from Nov 18. Entry is free; the circus show costs extra."
+     "It is in Ueno Park: the Hakamagoshi Plaza area runs Nov 6 to Dec 27, 12:00 to 23:00 (until 20:00 on the last day), and the Shinobazu Pond area from Nov 18. Entry is free; the circus show costs extra."
     ]
    ],
    "unverified": [
@@ -596,11 +596,11 @@
    "note": "A real fir tree decorated with mirror balls and a heart-shaped mirror photo spot, smaller than the big light shows of past years."
   },
   "上野聖誕市集": {
-   "_of": "63e2c116",
+   "_of": "e167e061",
    "name": "Ueno Christmas Market",
    "short": "Ueno market",
    "where": "Hakamagoshi Plaza (below the Saigo Takamori statue) and the Shinobazu Pond area in Ueno Park; about 1 min walk from Keisei Ueno Station, about 3 min from JR Ueno Station",
-   "hours": "Hakamagoshi Plaza 12:00 to 23:00; Shinobazu Pond area from Nov 18, Mon to Thu 15:00 to 22:00, Fri to Sun and holidays 12:00 to 22:00",
+   "hours": "Hakamagoshi Plaza 12:00 to 23:00 (until 20:00 on Dec 27); Shinobazu Pond area from Nov 18, 15:00 to 22:00 on Dec 21 and Dec 22, 12:00 to 22:00 on other days (until 20:00 on Dec 27)",
    "fee": "Free entry (circus show costs extra)",
    "note": "The Tokyo edition of a popular Fukuoka Christmas market. Drinks come in a venue-only mug you can take home."
   },
