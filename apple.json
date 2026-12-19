@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "rate": {
-    "jpy_twd": 0.2081,
-    "jpy_twd_mid": 0.204826,
+    "jpy_twd": 0.208,
+    "jpy_twd_mid": 0.204711,
     "spread": 0.016,
     "source": "open.er-api.com 中間匯率，加計約 1.6% 換匯成本",
-    "quoted_at": "Fri, 18 Dec 2026 00:02:31 +0000",
-    "fetched_on": "2026-12-19"
+    "quoted_at": "Sat, 19 Dec 2026 00:02:31 +0000",
+    "fetched_on": "2026-12-20"
   },
   "tax": {
     "jp_consumption": 0.1,
