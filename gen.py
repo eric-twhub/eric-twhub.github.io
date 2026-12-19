@@ -43723,6 +43723,17 @@ def _fd_bus(slug, st):
             + f'<p class="disc">時刻與票價是 {B["checked"]} 各巴士公司官網上的值，會改點；塞車會晚到，趕飛機請抓寬一點，出發前再看一次官網。</p>')
 
 
+# 車站美食頁「附近泡湯」段：station-food.json 各站的 bath（官網查證，checked 超過 120 天整段不出現）。
+def _fd_bath(F, st):
+    B = F.get('bath')
+    if not B or (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(B['checked'])).days > 120:
+        return ''
+    return (f'<h2 id="bath">{html.escape(st)}站附近泡湯：{html.escape(B["name"])}</h2>'
+            f'<p>{html.escape(B["text"])}（{_alp_lk(B["src"], B["name"] + "官網")}）</p>'
+            f'<p class="disc">價格與營業時間是 {B["checked"]} 官網上的值。其他刺青可以泡的地方整理在'
+            f'<a href="{U("/japan-tattoo-onsen/")}">刺青泡湯</a>。</p>')
+
+
 def _fd_hotels(F, slug, checked, city):
     track = f'ad_{city}_{slug}-food_hotel'
     _aff = '&'.join(f'{k}={v}' for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
@@ -43836,6 +43847,7 @@ for _fd_slug, F in FD['stations'].items():
       + '<ul class="xl">' + ''.join(_fd_li(r, _st, _FD_PREF.get(_city, _city)) for r in _main) + '</ul>'
       + _fd_hotels(F, _fd_slug, _ck, _city)
       + _fd_bus(_fd_slug, _st)
+      + _fd_bath(F, _st)
       + f'<h2>甜點、麵包、咖啡 {len(_sw)} 家</h2>'
       + '<ul class="xl">' + ''.join(_fd_li(r, _st, _FD_PREF.get(_city, _city)) for r in _sw) + '</ul>'
       + '<h2>怎麼挑的</h2><ul class="pick">'

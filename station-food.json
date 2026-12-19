@@ -62,6 +62,7 @@
    "station": "錦糸町",
    "station_ja": "錦糸町駅",
    "lines": "JR 總武線、半藏門線",
+   "bath": {"name": "黃金湯", "checked": "2026-12-19", "src": "https://koganeyu.com/tokyo", "text": "錢湯，從 JR 錦糸町站北口走 6 分鐘。大人 600 日圓、可以泡 90 分鐘；三溫暖另外加價，平日女性 350、男性 550 日圓，週末假日女性 400、男性 600 日圓（2 小時）。營業時間 6:00～9:00、11:00～24:30，每月第二、第四個星期一公休。官網寫有刺青也可以入浴。入浴和三溫暖只收現金與 PayPay，毛巾要另外租（200 日圓）。"},
    "rank": "https://tabelog.com/tw/tokyo/A1312/A131201/R3373/rstLst/?SrtT=rt",
    "hotel_list": "https://tw.trip.com/hotels/list?cityId=228&countryId=78&searchType=MT&optionId=6750&searchWord=%E5%9C%B0%E4%B8%8B%E9%89%84%E9%8C%A6%E7%B3%B8%E7%94%BA%E9%A7%85&destName=%E5%9C%B0%E4%B8%8B%E9%89%84%E9%8C%A6%E7%B3%B8%E7%94%BA%E9%A7%85&searchValue=11%7C6750*11*35.696779%7C139.8139718%7C%E5%9C%B0%E4%B8%8B%E9%89%84%E9%8C%A6%E7%B3%B8%E7%94%BA%E9%A7%85%7C6750%7C0%7C1*1&crn=1&adult=2&curr=TWD&locale=zh-TW",
    "hotels": [
