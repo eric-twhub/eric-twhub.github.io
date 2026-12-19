@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-19-kaohsiung-tokyo",
- "generated": "2026-12-19 05:26",
+ "generated": "2026-12-19 11:26",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH2712NRT30121?t=GK17983584001798373400000190KHHNRT17986227001798635600000275NRTKHH_253d4b3171a0ee3351f6095971c9a190_23930&search_date=15122026&expected_price_uuid=01a27724-ad1b-8031-2317-5a68dc485985&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RaidziJI0WupUu64qHLA6Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9518&marker=775639"
  },
  "reasons": [
-  "12 月出發的票，每天最便宜的平均要 NT$11,248（13 天有紀錄），這張低 15%"
+  "12 月出發的票，每天最便宜的平均要 NT$11,346（13 天有紀錄），這張低 16%"
  ],
- "med": 14675,
- "n_rt": 198,
+ "med": 14543,
+ "n_rt": 183,
  "others": [
   {
    "o": "KHH",
@@ -71,7 +71,7 @@
    "air": "GK",
    "airname": "捷星日本",
    "cls": "lcc",
-   "price": 9357,
+   "price": 9358,
    "dep": "2026-12-30",
    "ret": "2027-01-06",
    "dept": "14:00",
@@ -81,7 +81,7 @@
    "dur": 485,
    "dur_to": 210,
    "gate": "Aviakassa",
-   "url": "https://www.aviasales.com/search/KHH3012NRT06011?t=GK17986392001798655400000210KHHNRT17992275001799240400000275NRTKHH_b3017078c9e4664dcc7cff8c0ebb9f54_23592&search_date=18122026&expected_price_uuid=01a28733-24fb-8030-a2e3-f2a0a377014b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PtjMkGitjDYX2DDS5OR8Ng&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9357&marker=775639"
+   "url": "https://www.aviasales.com/search/KHH3012NRT06011?t=GK17986392001798655400000210KHHNRT17992275001799240400000275NRTKHH_b3017078c9e4664dcc7cff8c0ebb9f54_23592&search_date=18122026&expected_price_uuid=01a28733-24fb-8030-a2e3-f2a0a377014b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PtjMkGitjDYX2DDS5OR8Ng&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9358&marker=775639"
   }
  ]
 }
