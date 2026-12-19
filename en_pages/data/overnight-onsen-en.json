@@ -1,0 +1,190 @@
+{
+  "_說明": "英文東京泡湯過夜頁（en_pages/tokyo-overnight-onsen.py）用。_of 是翻譯當時 overnight-onsen.json（去掉 _note）的雜湊，中文改了英文頁先不放。facilities、rows 的順序和長度要和中文一樣；plan／notice 的 until 沿用中文。",
+  "_of": "50916a5a",
+  "checked": "2026-12-19",
+  "title": "Overnight Onsen in Tokyo: 5 Spas Where You Can Stay Until Morning (Women Included), Plus Haneda and Narita",
+  "desc": "Tokyo spas where you can pay a late-night fee and stay until morning: Thermae-yu Shinjuku, Spa LaQua, Manyo Club Toyosu and Manyo-no-Yu Machida all have women-only rest areas; Rakutenchi Spa is men only. Admission, late-night surcharges and tattoo rules for each, plus options at Haneda and Narita (checked against official sites on 2026-12-19).",
+  "h1": "Overnight onsen in Tokyo: which ones let you stay until morning, and can women stay too",
+  "why": "Missed the last train, landing before dawn, or every hotel is full? A few Tokyo spas let you pay a late-night fee and stay until morning. The differences are whether women can stay overnight, how much the late-night fee adds, and whether tattoos are allowed. Everything below comes from each spa's official site.",
+  "headline": {
+    "q": "Where in Tokyo can I stay at an onsen until morning?",
+    "a": "Four spas let women stay overnight too: Thermae-yu Shinjuku, Spa LaQua at Korakuen, Manyo Club Toyosu and Manyo-no-Yu Machida",
+    "sub": "Rakutenchi Spa in Kinshicho is men only. Izumi Tenku no Yu, connected to Haneda Terminal 3, is open 24 hours, but its official site says it is not a place to stay overnight."
+  },
+  "compare_title": "All 5 at a glance",
+  "compare_cols": ["Spa", "Women overnight", "Admission (adult)", "Late-night fee", "Tattoos"],
+  "compare_note": "Prices are in yen, tax included, paid on site. Add the admission and the late-night fee together.",
+  "pick_title": "How to choose",
+  "each_title": "Each spa in detail",
+  "women_label": "Women overnight",
+  "facilities": [
+    {
+      "name": "Thermae-yu Shinjuku (テルマー湯)",
+      "area": "Shinjuku, Kabukicho",
+      "women": "Yes",
+      "women_how": "The 3rd-floor Venus Lounge is for women only, at no extra charge, and is closed only 10:30–11:00 for cleaning",
+      "fee_short": "¥3,100–3,200",
+      "night_short": "+¥2,000–2,300 if inside 0:00–6:00",
+      "tattoo_short": "Men: foreign tourists only, with a cover sticker",
+      "rows": [
+        ["Hours", "24 hours. The baths close 3:00–6:00 for cleaning"],
+        ["Admission (non-member)", "Mon–Thu ¥3,100; Fri–Sun, holidays and the day before a holiday ¥3,200. Covers up to 18 hours between 6:00 and 0:00"],
+        ["Late-night fee", "Charged if you are inside between 0:00 and 6:00: Mon–Thu +¥2,000, Fri–Sun and holidays +¥2,300. You can stay up to 24 hours from entry"],
+        ["Rest areas", "Full-recline seats with TVs on B2F, a 24-bed relaxation space with power outlets on B1F, and the women-only Venus Lounge on 3F"],
+        ["Age", "Ages 13–17 need photo ID and a parent or guardian, and can stay only until 20:00. Under 13 not admitted"],
+        ["Tattoos", "Not allowed for Japanese men or men living in Japan. Male foreign tourists can enter with one of the spa's cover stickers (¥330) plus a passport or air ticket, within 90 days of arrival. Fashion tattoos on women are allowed on a trial basis; a single tattoo larger than 30×30 cm needs a sticker"],
+        ["Other", "You cannot go out and come back in"],
+        ["Getting there", "About 2 minutes' walk from Exit E1 of Shinjuku-sanchome Station"]
+      ]
+    },
+    {
+      "name": "Spa LaQua (Tokyo Dome natural hot spring)",
+      "area": "Korakuen, Suidobashi",
+      "women": "Yes",
+      "women_how": "The 5th-floor Ladies Lounge is for women only and opens straight off the women's locker room",
+      "fee_short": "¥3,500–4,700 (depends on the date)",
+      "night_short": "+¥2,500 if inside 1:00–6:00",
+      "tattoo_short": "No (stickers not allowed either)",
+      "rows": [
+        ["Hours", "11:00 to 9:00 the next morning. Last entry 8:00; baths until 8:30, outdoor bath until 7:30"],
+        ["Admission (18 and over)", "Four price levels by date: ¥3,500 / 3,800 / 4,400 / 4,700. Night price after 19:00: ¥2,500–3,700"],
+        ["Late-night fee", "+¥2,500 if you are inside between 1:00 and 6:00"],
+        ["Rest areas", "Recliners with TVs, flat seats with blankets, and the women-only Ladies Lounge"],
+        ["Age", "Under 6 not admitted. Ages 6–17 must be with a parent or guardian and can stay only until 18:00, so overnight stays are 18 and over only"],
+        ["Tattoos", "Tattoos, body paint and tattoo stickers are not admitted"],
+        ["Getting there", "Korakuen Station (Tokyo Metro), Kasuga Station (Toei), Suidobashi Station (JR)"]
+      ]
+    },
+    {
+      "name": "Manyo Club Toyosu (東京豊洲 万葉倶楽部)",
+      "area": "Toyosu, Shijo-mae",
+      "women": "Yes",
+      "women_how": "The official site says you can stay until morning by paying the late-night fee; about 500 recliners, including a women-only room",
+      "fee_short": "¥3,850 + ¥150 bathing tax",
+      "night_short": "+¥3,000 if inside after 3:00",
+      "tattoo_short": "OK if 2 of the spa's stickers cover it",
+      "rows": [
+        ["Hours", "24 hours, including New Year. Main baths close 3:00–5:00 for cleaning"],
+        ["Admission", "Adults (junior high school age and up) ¥3,850, plus ¥150 bathing tax. Covers 10:00 to 3:00"],
+        ["Late-night fee", "+¥3,000 if you are still inside after 3:00; you can stay until 9:00. After 9:00, +¥400 per hour"],
+        ["Rest areas", "About 500 recliners with TVs, blankets, power outlets and USB ports, including a women-only room. No reservation needed for a regular overnight stay"],
+        ["Age", "Under 18 must be with a parent or guardian"],
+        ["Tattoos", "Allowed if up to 2 of the spa's cover stickers (max 11×20 cm) cover them; keep them covered everywhere in the building"],
+        ["Getting there", "Connected by deck to Shijo-mae Station on the Yurikamome line. Highway buses run from Michi-no-Terrace Toyosu next door: Haneda about 35 minutes (3 round trips a day), Narita about 70 minutes (1 round trip a day)"]
+      ],
+      "notice": "Closed on Wednesday, January 13, 2027.",
+      "plan": "You can reserve a recliner in advance (リクライナー事前予約プラン): ¥7,400 without breakfast (launch price, normally ¥8,050), with a breakfast version too, plus ¥150 bathing tax. Enter from 10:00, your own seat from 15:00, stay until 12:00 the next day; you can go out and come back, and the front desk can keep large luggage. Online booking and prepayment only. Dates currently open: December 14–25."
+    },
+    {
+      "name": "Manyo-no-Yu Machida (東京・湯河原温泉 万葉の湯 町田)",
+      "area": "Machida",
+      "women": "Yes",
+      "women_how": "The official site says you can spend the night in a recliner if you miss the last train; 22 of the 129 recliners are in a women-only room",
+      "fee_short": "¥2,950",
+      "night_short": "+¥2,200 if inside 3:00–9:00",
+      "tattoo_short": "OK if 2 of the spa's stickers cover it",
+      "rows": [
+        ["Hours", "24 hours. Main baths close 3:30–5:00 for cleaning"],
+        ["Admission", "Adults (junior high school age and up) ¥2,950, covering 10:00 to 3:00"],
+        ["Late-night fee", "+¥2,200 if you are inside after 3:00; you can stay until 9:00. After 9:00, +¥260 per hour"],
+        ["Rest areas", "129 recliners with TVs, 22 of them in a women-only room"],
+        ["Tattoos", "Allowed if up to 2 of the spa's cover stickers (max 11×20 cm) cover them; keep them covered everywhere in the building"],
+        ["Getting there", "Free shuttle bus from Machida Station (also stops at Minami-machida Grandberry Park Station)"]
+      ]
+    },
+    {
+      "name": "Rakutenchi Spa (Kinshicho)",
+      "area": "Kinshicho",
+      "women": "No (men only)",
+      "women_how": "The official site says women cannot use it",
+      "fee_short": "¥2,850",
+      "night_short": "+¥1,500 for entry or stays 0:00–5:00",
+      "tattoo_short": "No",
+      "rows": [
+        ["Hours", "24 hours, except it closes at 23:00 on Sunday and reopens at 10:00 on Monday. Some baths close 8:30–10:00 for cleaning"],
+        ["Admission", "¥2,850 (bathing tax included). +¥350 on weekends, holidays and busy periods"],
+        ["Late-night fee", "+¥1,500 if you enter or stay between 0:00 and 5:00"],
+        ["Rest areas", "A recliner room with TVs and a quiet room with full-flat couches; the official site says you can nap there"],
+        ["Age", "Men aged 12 and over"],
+        ["Tattoos", "Tattoos, body paint and tattoo stickers are not admitted"],
+        ["Luggage", "Bags too big for the lockers can be left at the front desk"],
+        ["Other", "No reservations; you cannot go out and come back in"],
+        ["Getting there", "Directly connected to Exit 2 of Kinshicho Station (Hanzomon line); 1 minute from the south exit of JR Kinshicho Station"]
+      ]
+    }
+  ],
+  "airport": {
+    "title": "At or next to the airports",
+    "haneda": {
+      "name": "Izumi Tenku no Yu, Haneda Airport (泉天空の湯)",
+      "lede": "Connected to Haneda Terminal 3 and open 24 hours, so you can be inside late at night. But the official site says it has a rest area and no accommodation facilities, and it has no women-only rest area. It suits people who want a bath and a seat before an early flight.",
+      "rows": [
+        ["Hours", "24 hours. Baths closed 10:00–12:30 for cleaning; you cannot pay or check out 1:00–1:30"],
+        ["Admission", "Adults (junior high school age and up) ¥4,800, including towels, loungewear, the hot stone bath and bathing tax"],
+        ["Late-night fee", "+¥4,000 if inside between 1:00 and 5:00 (not charged to guests of the Villa Fontaine hotels next door)"],
+        ["Morning price", "Weekdays, enter from 5:00 and leave by 10:00: ¥1,000"],
+        ["Age", "Under 18 must be with a parent or guardian after 23:00"],
+        ["Tattoos", "Allowed if covered with the spa's stickers (¥200 / ¥300 sizes)"],
+        ["Luggage", "Suitcases with wheels are not allowed inside; leave them at the 2F service center or in a coin locker"],
+        ["Reservations", "Not needed"]
+      ]
+    },
+    "narita": {
+      "name": "Narita Airport Onsen Sora no Yu (成田空港温泉 空の湯, Chiba)",
+      "lede": "We could not find a 24-hour spa near Narita. Sora no Yu's baths are open until 23:45; to stay the night you need its attached capsule hotel (17:00 to 9:00 the next morning, separate for men and women; guests can use the morning bath 5:00–7:45). People with tattoos cannot use the 3rd-floor baths. The free shuttle bus stops at Terminals 2 and 3 only, not Terminal 1; by train it is 3 minutes' walk from Shibayama-chiyoda Station, which does not accept Suica."
+    },
+    "hostel": "Haneda Terminal 3 itself is open 24 hours. Free places to sleep there and paid showers are covered on our cheap Tokyo stays page:",
+    "hostel_link": "See cheap places to stay in Tokyo"
+  },
+  "capsule": {
+    "title": "Capsule hotels with a large bath",
+    "lede": "If you want to lie flat, a capsule hotel is another option. Treat it separately from the spas above.",
+    "items": [
+      ["Sauna & Capsule Hotel Hokuou (Ueno)", "Men only, 1 minute from JR Ueno Station; tattoos not allowed. For the sauna alone, booking is required 12:00–23:00 and not needed 22:00–10:00; a 3-hour online booking is ¥2,000, with a late-night fee after midnight. Baths close 10:00–12:00 and 4:00–5:00 for cleaning."]
+    ]
+  },
+  "pick": [
+    "Women travelling alone: Thermae-yu, LaQua, Toyosu and Machida all have women-only rest areas.",
+    "Heading to Haneda or Narita the next day: Toyosu has highway buses to both airports right next door, but only a few a day, so check the times first.",
+    "Worried about not getting a seat: Toyosu lets you reserve a recliner; at the others you find a seat when you arrive.",
+    "Tattoos: not at LaQua or Rakutenchi Spa. Toyosu, Machida and Izumi Tenku no Yu at Haneda accept them under the spa's cover stickers. At Thermae-yu, men must be foreign tourists.",
+    "Cost: admission plus the late-night fee comes to roughly ¥4,400–7,200 per person (lowest at Rakutenchi Spa, highest at LaQua on its priciest dates). Compare that with a hostel bed; the advantage of a spa is that there is no check-in time, so you can walk in at 2 a.m."
+  ],
+  "unverified": [
+    "Koganeyu Shinjuku: an official notice dated August 22, 2026 says it began all-night opening on August 26 (12:30 to 9:30 the next morning), but we could not find whether you can rest or sleep inside until morning. The original Koganeyu in Kinshicho is closed 0:30–6:00, so you cannot stay overnight there.",
+    "Times Spa RESTA Ikebukuro and Heiwajima Onsen: we could not get current details from their official sites, so they are not included.",
+    "Izumi Tenku no Yu, Haneda: the official site does not say clearly whether women can stay in the rest area until morning.",
+    "Thermae-yu, LaQua and Manyo-no-Yu Machida: ask the spa before you go whether you can book ahead and whether they can keep large luggage."
+  ],
+  "faq": [
+    ["Which onsen in Tokyo let you stay until morning?", "According to each spa's official site (checked 2026-12-19): Thermae-yu Shinjuku, Spa LaQua at Korakuen, Manyo Club Toyosu, Manyo-no-Yu Machida and Rakutenchi Spa in Kinshicho (men only) all let you pay a late-night fee and stay until morning. Izumi Tenku no Yu, connected to Haneda Terminal 3, is also open 24 hours, but its official site says it has no accommodation facilities."],
+    ["Can a woman travelling alone stay overnight at a Tokyo spa?", "Yes. Thermae-yu Shinjuku has the women-only Venus Lounge, LaQua has the Ladies Lounge, and Manyo Club Toyosu and Manyo-no-Yu Machida both have women-only rest rooms. Rakutenchi Spa in Kinshicho is men only."],
+    ["How much is the late-night fee?", "Thermae-yu: +¥2,000–2,300 if inside 0:00–6:00. LaQua: +¥2,500 for 1:00–6:00. Manyo Club Toyosu: +¥3,000 after 3:00. Manyo-no-Yu Machida: +¥2,200 after 3:00. Rakutenchi Spa: +¥1,500 for 0:00–5:00. Izumi Tenku no Yu at Haneda: +¥4,000 for 1:00–5:00. Admission is on top in every case."],
+    ["Where can I stay overnight with tattoos?", "Manyo Club Toyosu, Manyo-no-Yu Machida and Izumi Tenku no Yu at Haneda accept tattoos covered with their stickers. At Thermae-yu, men must be foreign tourists with a sticker, and fashion tattoos on women are allowed on a trial basis. LaQua and Rakutenchi Spa do not admit tattoos."],
+    ["Is there a 24-hour onsen near Narita Airport?", "We could not find one. Sora no Yu's baths close at 23:45; to stay the night you need its attached capsule hotel."]
+  ],
+  "sources": [
+    ["Thermae-yu Shinjuku: user guide (prices, late-night fee, tattoos)", "https://thermae-yu.jp/user-guide/"],
+    ["Thermae-yu Shinjuku: facilities (Venus Lounge)", "https://thermae-yu.jp/facility/"],
+    ["Thermae-yu Shinjuku: FAQ (age, rest areas)", "https://thermae-yu.jp/faq/"],
+    ["Spa LaQua: hours and prices", "https://www.tokyo-dome.co.jp/spa/schedule-price/"],
+    ["Spa LaQua: before your first visit (age, tattoos)", "https://www.tokyo-dome.co.jp/spa/first/"],
+    ["Spa LaQua: rest areas (Ladies Lounge)", "https://www.tokyo-dome.co.jp/spa/area/relaxation-space/"],
+    ["Manyo Club Toyosu: prices", "https://tokyo-toyosu.manyo.co.jp/price/"],
+    ["Manyo Club Toyosu: overnight stays (women-only room, no reservation)", "https://tokyo-toyosu.manyo.co.jp/plan_enjoy-till-morning/"],
+    ["Manyo Club Toyosu: recliner reservation plan", "https://tokyo-toyosu.manyo.co.jp/reclinerreservationplan/"],
+    ["Manyo Club Toyosu: tattoo rules", "https://tokyo-toyosu.manyo.co.jp/tatoo-info/"],
+    ["Manyo Club Toyosu: access", "https://tokyo-toyosu.manyo.co.jp/access/"],
+    ["Manyo-no-Yu Machida: prices", "https://manyo.co.jp/machida/price/"],
+    ["Manyo-no-Yu Machida: staying overnight (22 women-only seats)", "https://manyo.co.jp/machida/higaerionsen/"],
+    ["Manyo-no-Yu Machida: tattoo rules", "https://manyo.co.jp/machida/tatoorules/"],
+    ["Rakutenchi Spa: guide and prices", "https://www.rakutenchi-oasis.com/raku_spa/guide/index.html"],
+    ["Rakutenchi Spa: FAQ", "https://www.rakutenchi-oasis.com/raku_spa/faq/index.html"],
+    ["Izumi Tenku no Yu, Haneda: hours and prices", "https://www.shopping-sumitomo-rd.com/haneda/spa-izumi/userguide.html"],
+    ["Izumi Tenku no Yu, Haneda: FAQ", "https://www.shopping-sumitomo-rd.com/haneda/spa-izumi/faq.html"],
+    ["Narita Airport Onsen Sora no Yu: guide", "https://soranoyu.com/guide"],
+    ["Narita Airport Onsen Sora no Yu: access", "https://soranoyu.com/access/"],
+    ["Sauna & Capsule Hotel Hokuou", "https://www.saunahokuou.com/"],
+    ["Koganeyu Shinjuku: all-night opening notice", "https://koganeyu.com/posts/20260822"]
+  ]
+}
