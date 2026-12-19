@@ -2650,6 +2650,7 @@ def topnav(cur=''):
             + '<hr><b>訂房與交通</b>'
             + link('/hotel-price-check/', '🏨 訂房比價')
             + link('/japan-airport-last-train/', '🚉 機場末班車')
+            + (link('/tokyo/overnight-onsen/', '♨️ 東京泡湯過夜') if os.path.exists('overnight-onsen.json') else '')
             + link('/tokyo/narita-airport-to-city/', '🚆 成田機場到市區怎麼選')
             + link('/tokyo/haneda-airport-to-city/', '🚆 羽田機場到市區怎麼選')
             + link('/osaka/kansai-airport-to-city/', '🚆 關西機場到大阪、京都怎麼選')
@@ -2959,6 +2960,8 @@ _AD_SKIP = ('deals/', 'cards/', 'posts/',
 _NO_AD_OK = {'/japan-hotel-check/', '/kawaguchiko-hotel-case/',
              # 床蝨頁：版位商品是接送與行程，和這頁無關，要訂房的人導到訂房比價頁
              '/japan-hotel-bedbugs/',
+             # 泡湯過夜頁：館方沒有可掛的平台商品，要住宿的人導去東京平價住宿頁
+             '/tokyo/overnight-onsen/',
              '/tokyo/teamlab/',
              # 關於本站講的是分潤關係本身，再掛版位就自相矛盾
              '/about/',
@@ -4388,7 +4391,7 @@ _STK_PREFIX = sorted({
     '/japan-zao-juhyo/': 'st/juhyo', '/japan-tomamu-ice-village/': 'st/snowman', '/japan-snow-monkey/': 'st/rotenburo', '/miyazaki/takachiho-gorge/': 'st/gorge', '/ishigaki/ferry/': 'st/ferry', '/nagoya/nabana-no-sato/': 'st/lights', '/tokyo/teamlab/': 'st/teamlab',
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
-    '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk',
+    '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk', '/tokyo/overnight-onsen/': 'st/rotenburo',
     '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse', '/japan-hotel-bedbugs/': 'st/hotel',
     '/japan-medicine-limit/': 'st/medicine', '/threads-japan/': 'st/speech', '/tokyo/street-fashion/': 'st/shirt',
     '/tokyo/worth-flying-for/': 'st/shop', '/japan-worth-buying/': 'st/shop', '/search/': 'st/search', '/about/': 'st/notebook',
@@ -33300,6 +33303,100 @@ if os.path.exists('bedbugs.json'):
       + foot())
     pages.append(('/japan-hotel-bedbugs/', 0.7))
 
+# ---------- 東京可以泡湯過夜的地方 ----------
+# 2026-12-19 社群線轉來 Threads 討論（錯過末班車、紅眼班機前去哪裡過夜），使用者選「做成新頁」。
+# 資料在 overnight-onsen.json，只收官網或館方公告寫明的；女性能不能待整晚每家都要有根據，
+# 查不到的放 unverified，不寫成「不行」。facility 的 plan／notice 有 until，過了自動不顯示。
+# 不掛版位：館方沒有可以掛的平台商品，要住宿的人導去東京平價住宿頁。
+if os.path.exists('overnight-onsen.json'):
+    ON = json.load(open('overnight-onsen.json', encoding='utf-8'))
+    _onh = ON['headline']
+
+    def _on_kv(rows):
+        return ('<div class="tw"><table class="kv"><tbody>'
+                + ''.join(f'<tr><td><b>{html.escape(a)}</b></td><td>{html.escape(b)}</td></tr>'
+                          for a, b in rows)
+                + '</tbody></table></div>')
+
+    _on_cmp = ''.join(
+        f'<tr><td><a href="#{f["id"]}"><b>{html.escape(f["name"])}</b></a><br><small>{html.escape(f["area"])}</small></td>'
+        f'<td>{html.escape(f["women"])}</td><td>{html.escape(f["fee_short"])}</td>'
+        f'<td>{html.escape(f["night_short"])}</td><td>{html.escape(f["tattoo_short"])}</td></tr>'
+        for f in ON['facilities'])
+    _on_fac = ''
+    for f in ON['facilities']:
+        _on_fac += (f'<h3 id="{f["id"]}">{html.escape(f["name"])}</h3>'
+                    f'<p class="lede"><b>女性待整晚：{html.escape(f["women"])}。</b>{html.escape(f["women_how"])}。</p>'
+                    + _on_kv(f['rows']))
+        _n = f.get('notice')
+        if _n and TODAY <= _n['until']:
+            _on_fac += f'<p class="disc">{html.escape(_n["text"])}</p>'
+        _p = f.get('plan')
+        if _p and TODAY <= _p['until']:
+            _on_fac += f'<div class="tldr"><ul><li>{html.escape(_p["text"])}</li></ul></div>'
+    _ONA = ON['airport']
+    _on_cap = ''.join(f'<li><b>{html.escape(a)}</b>：{html.escape(b)}</li>' for a, b in ON['capsule']['items'])
+    _on_pick = ''.join(f'<li>{html.escape(x)}</li>' for x in ON['pick']['items'])
+    _on_unv = ''.join(f'<li>{html.escape(x)}</li>' for x in ON['unverified'])
+    _on_src = ''.join(f'<li><a href="{html.escape(u)}" rel="nofollow noopener" target="_blank">'
+                      f'{html.escape(t)}</a></li>' for t, u in ON['sources'])
+    _on_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ON['faq']]},
+        ensure_ascii=False)
+    write('tokyo/overnight-onsen/index.html',
+      head('東京泡湯過夜｜末班車後、紅眼班機前，女生也能待到早上的 4 家',
+           '東京可以付深夜費待到早上的泡湯設施：Thermae-yu 新宿、Spa LaQua、豐洲萬葉俱樂部、'
+           '町田萬葉之湯都有女性專用休息室，樂天地 Spa 只收男性。每家的入館費、深夜加價、'
+           '刺青規定，加上羽田、成田機場旁邊的選擇（' + ON['checked'] + ' 照官網查證）。',
+           'tokyo/overnight-onsen/',
+           '<script type="application/ld+json">' + _on_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('東京機票', '/tokyo/'), ('東京泡湯過夜', None)])
+      + '<h1>東京泡湯過夜：哪幾家能待到早上，女生可不可以</h1>'
+      + f'<p class="lede">{html.escape(ON["why"])}</p>'
+      + f'<div class="today"><div class="tday">查證於 {ON["checked"]}</div>'
+        f'<div class="tans">{html.escape(_onh["a"])}</div>'
+        f'<div class="tsub">{html.escape(_onh["q"])}　{html.escape(_onh["sub"])}</div></div>'
+
+      + '<h2 id="compare">5 家一次比</h2>'
+      + '<div class="tw"><table><thead><tr>'
+      + ''.join(f'<th>{html.escape(c)}</th>' for c in ON['compare_cols'])
+      + '</tr></thead><tbody>' + _on_cmp + '</tbody></table></div>'
+      + '<p class="disc">價格是日圓含稅、現場付；入館費和深夜加價要相加。</p>'
+
+      + f'<h2 id="{_hid(ON["pick"]["title"])}">{html.escape(ON["pick"]["title"])}</h2>'
+      + f'<div class="tldr"><ul>{_on_pick}</ul></div>'
+
+      + '<h2 id="each">每一家的細節</h2>' + _on_fac
+
+      + f'<h2 id="airport">{html.escape(_ONA["title"])}</h2>'
+      + f'<h3 id="haneda">{html.escape(_ONA["haneda"]["name"])}</h3>'
+      + f'<p class="lede">{html.escape(_ONA["haneda"]["lede"])}</p>'
+      + _on_kv(_ONA['haneda']['rows'])
+      + f'<h3 id="narita">{html.escape(_ONA["narita"]["name"])}</h3>'
+      + f'<p class="lede">{html.escape(_ONA["narita"]["lede"])}</p>'
+      + f'<p class="lede">{html.escape(_ONA["hostel_link"])}'
+        f'<a href="{U("/tokyo/hostel/")}">去看東京平價住宿</a>。</p>'
+
+      + f'<h2 id="capsule">{html.escape(ON["capsule"]["title"])}</h2>'
+      + f'<p class="lede">{html.escape(ON["capsule"]["lede"])}</p>'
+      + f'<div class="tldr"><ul>{_on_cap}</ul></div>'
+
+      + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _on_unv + '</ul></div>'
+      + '<h2>出處</h2><div class="tldr"><ul>' + _on_src + '</ul></div>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/tokyo/hostel/")}"><b>🛏️ 東京平價住宿</b>'
+        f'<s>膠囊、床位房的實查價格，羽田 T3 過夜</s></a>'
+      + f'<a class="ct" href="{U("/japan-airport-last-train/")}"><b>🚉 機場末班車</b>'
+        f'<s>落地太晚進不了市區的時間表</s></a>'
+      + f'<a class="ct" href="{U("/japan-tattoo-onsen/")}"><b>♨️ 有刺青能泡的溫泉</b>'
+        f'<s>各館刺青規定照官網整理</s></a></div>'
+      + faq_visible(ON['faq'])
+      + f'<p class="disc">本頁查證於 {ON["checked"]}。營業時間、價格與規定以各館官網為準，'
+        f'出發前請再確認一次。</p>'
+      + foot())
+    pages.append(('/tokyo/overnight-onsen/', 0.7))
+
 # ---------- 山梨飯店事件：報導整理 ----------
 # 偵查中的事件，所以這一頁的規矩比別頁嚴：每一列都標出是哪一家報導、哪一天，
 # 報導之間矛盾的地方原樣並列不做調和，沒有人被追訴的罪名就不用那個詞。
@@ -45913,6 +46010,7 @@ SEARCH_SYN = [
     ['通宵', '終夜運転', '跨夜', '末班車延長'],
     ['銀山溫泉', 'ginzan'],
     ['溫泉', 'onsen'],
+    ['泡湯過夜', '溫泉過夜', '溫泉設施過夜', '過夜溫泉', '深夜溫泉', '24小時溫泉', '24 小時溫泉', '24h溫泉', '健康樂園', '健康ランド', 'スーパー銭湯', '超級錢湯', '錯過末班車', '終電', '紅眼班機', '紅眼航班', '早班機過夜', '仮眠', '深夜料金', 'overnight onsen'],
     ['鶴之湯', '鶴の湯', 'tsurunoyu'],
     ['白川鄉', '合掌村', 'shirakawago', 'shirakawa-go'],
     ['高千穗', 'takachiho'],
