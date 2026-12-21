@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-22-taipei-fukuoka",
- "generated": "2026-12-22 06:48",
+ "generated": "2026-12-22 07:57",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5365,
+  "price": 5820,
   "dep": "2026-12-28",
   "ret": "2027-01-01",
   "dept": "06:45",
@@ -27,7 +27,7 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 16154,
+ "med": 16858,
  "n_rt": 6,
  "others": [
   {
@@ -36,7 +36,7 @@
    "air": "AK",
    "airname": "馬來西亞亞航",
    "cls": "lcc",
-   "price": 7401,
+   "price": 7398,
    "dep": "2027-01-05",
    "ret": "2027-01-10",
    "dept": "11:45",
@@ -46,7 +46,7 @@
    "dur": 310,
    "dur_to": 145,
    "gate": "Tickets",
-   "url": "https://www.aviasales.com/search/TPE0501FUK10011?t=IT17991495001799161800000145TPEFUK17995785001799584800000165FUKTPE_6b4066e29d1242d831a052159d9e59f9_18637&search_date=21122026&expected_price_uuid=01a29896-c7ae-8040-6dcd-b5f182a96706&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QJa1nXFdzbCqA72Oho8wg&expected_price_source=share&expected_price_currency=twd&expected_price=7401&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE0501FUK10011?t=IT17991495001799161800000145TPEFUK17995785001799584800000165FUKTPE_6b4066e29d1242d831a052159d9e59f9_18637&search_date=21122026&expected_price_uuid=01a29896-c7ae-8040-6dcd-b5f182a96706&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QJa1nXFdzbCqA72Oho8wg&expected_price_source=share&expected_price_currency=twd&expected_price=7398&marker=775639"
   },
   {
    "o": "TPE",
@@ -54,7 +54,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 10185,
+   "price": 11601,
    "dep": "2027-01-01",
    "ret": "2027-01-31",
    "dept": "06:45",
@@ -63,9 +63,8 @@
    "tr": 1,
    "dur": 545,
    "dur_to": 135,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-01&inbound=FUK-TPE&returnDate=2027-01-31&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
+   "gate": "Vayama",
+   "url": "https://www.aviasales.com/search/TPE0101FUK31011?t=IT17987859001798797600000135TPEFUK18014004001801421400000410FUKOKATPE_bae02268f381d513e322bf3746ea1200_29073&search_date=18122026&expected_price_uuid=01a288c5-b623-8040-2c54-95a753993dc7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-WKlJxFY9nf75xagzNPVAQ&expected_price_source=share&expected_price_currency=twd&expected_price=11601&marker=775639"
   },
   {
    "o": "TPE",
@@ -73,7 +72,7 @@
    "air": "NH",
    "airname": "全日空",
    "cls": "fsc",
-   "price": 22123,
+   "price": 22115,
    "dep": "2027-01-05",
    "ret": "2027-01-10",
    "dept": "16:50",
@@ -83,7 +82,7 @@
    "dur": 1495,
    "dur_to": 285,
    "gate": "Turna.com",
-   "url": "https://www.aviasales.com/search/TSA0501FUK10011?t=NH17991678001799225700000905TSAHNDFUK17995644001799596200000590FUKHNDTSA_0ec08b92f09ca5364a2459bc7af6ea0f_55709&search_date=21122026&expected_price_uuid=01a29896-c7ae-8040-6dcd-b5f182a96706&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=sErKr2pyArcGIP3lM23NBw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22123&marker=775639"
+   "url": "https://www.aviasales.com/search/TSA0501FUK10011?t=NH17991678001799225700000905TSAHNDFUK17995644001799596200000590FUKHNDTSA_0ec08b92f09ca5364a2459bc7af6ea0f_55709&search_date=21122026&expected_price_uuid=01a29896-c7ae-8040-6dcd-b5f182a96706&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=sErKr2pyArcGIP3lM23NBw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=twd&expected_price=22115&marker=775639"
   }
  ]
 }
