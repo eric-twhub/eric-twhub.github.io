@@ -4936,7 +4936,7 @@
   "start": null,
   "end": "2026-12-24T00:59+08:00",
   "first_seen": "2026-12-18T01:23+08:00",
-  "last_seen": "2026-12-21T15:15+08:00"
+  "last_seen": "2026-12-22T06:46+08:00"
  },
  {
   "src": "sb",
@@ -4947,7 +4947,7 @@
   "start": null,
   "end": "2026-12-24T00:59+08:00",
   "first_seen": "2026-12-18T01:23+08:00",
-  "last_seen": "2026-12-21T15:15+08:00"
+  "last_seen": "2026-12-22T06:46+08:00"
  },
  {
   "src": "sb",
@@ -5223,5 +5223,170 @@
   "end": "2026-12-21T23:59+08:00",
   "first_seen": "2026-12-21T03:30+08:00",
   "last_seen": "2026-12-21T15:15+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "飯店住宿",
+  "value": 7,
+  "base": 5,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "租車",
+  "value": 6,
+  "base": 5.5,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "火車車票（日本、韓國、中國、歐洲）",
+  "value": 5,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "當地交通,WiFi & SIM Cards",
+  "value": 5,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "景點門票&表演",
+  "value": 5,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "klook",
+  "label": "行程 體驗 郵輪",
+  "value": 5,
+  "base": 3,
+  "start": null,
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "體驗活動",
+  "value": 4,
+  "base": null,
+  "start": null,
+  "end": "2026-12-24T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "Wi-Fi & SIM 卡",
+  "value": 4,
+  "base": null,
+  "start": null,
+  "end": "2026-12-24T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "JR 日本鐵路",
+  "value": 3,
+  "base": null,
+  "start": null,
+  "end": "2026-12-24T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "機票",
+  "value": 2.5,
+  "base": null,
+  "start": null,
+  "end": "2026-12-24T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "kkday",
+  "label": "住宿",
+  "value": 2.5,
+  "base": null,
+  "start": null,
+  "end": "2026-12-24T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "rakuten-travel",
+  "label": "租車",
+  "value": 9,
+  "base": null,
+  "start": null,
+  "end": "2026-12-28T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "sb",
+  "id": "rakuten-travel",
+  "label": "日本飯店訂房",
+  "value": 9,
+  "base": 6,
+  "start": null,
+  "end": "2026-12-28T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "line",
+  "id": "4747522",
+  "label": "KKday (體驗與票券) - LINE旅遊",
+  "value": 4,
+  "base": 2,
+  "start": "2026-12-22T00:00+08:00",
+  "end": "2026-12-22T21:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
+ },
+ {
+  "src": "line",
+  "id": "4747497",
+  "label": "agoda (住宿) - LINE旅遊",
+  "value": 9,
+  "base": 3,
+  "start": "2026-12-22T00:00+08:00",
+  "end": "2026-12-22T23:59+08:00",
+  "first_seen": "2026-12-22T06:46+08:00",
+  "last_seen": "2026-12-22T06:46+08:00"
  }
 ]

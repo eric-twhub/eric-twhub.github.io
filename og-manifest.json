@@ -15,19 +15,19 @@
    "slug": "osaka",
    "url": "/osaka/",
    "h1": "台灣飛大阪機票，票價每天更新",
-   "title": "大阪機票｜台灣飛大阪最低 NT$6,215 來回含稅（2026年更新）"
+   "title": "大阪機票｜台灣飛大阪最低 NT$6,212 來回含稅（2026年更新）"
   },
   {
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,978 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$4,637 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$4,611 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$5,365 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -39,7 +39,7 @@
    "slug": "sapporo",
    "url": "/sapporo/",
    "h1": "台灣飛札幌機票，票價每天更新",
-   "title": "札幌機票｜台灣飛札幌最低 NT$11,339 來回含稅（2026年更新）"
+   "title": "札幌機票｜台灣飛札幌最低 NT$10,176 來回含稅（2026年更新）"
   },
   {
    "slug": "sendai",
@@ -135,25 +135,25 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜台灣虎航直飛，官網單程最低 NT$1,799（2026年更新）"
+   "title": "熊本機票｜台灣虎航直飛，官網單程最低 NT$2,099（2026年更新）"
   },
   {
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$2,699（2026年更新）"
+   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$2,399（2026年更新）"
   },
   {
    "slug": "miyazaki",
    "url": "/miyazaki/",
    "h1": "台灣飛宮崎機票，票價每天更新",
-   "title": "宮崎機票｜台灣虎航直飛，官網單程最低 NT$2,199（2026年更新）"
+   "title": "宮崎機票｜台灣虎航直飛，官網單程最低 NT$1,799（2026年更新）"
   },
   {
    "slug": "kagoshima",
    "url": "/kagoshima/",
    "h1": "台灣飛鹿兒島機票，票價每天更新",
-   "title": "鹿兒島機票｜台灣飛鹿兒島最低 NT$7,078 單程含稅（2026年更新）"
+   "title": "鹿兒島機票｜中華航空直飛，班次與鄰近機場轉乘方案"
   },
   {
    "slug": "nagasaki",
@@ -189,7 +189,7 @@
    "slug": "morioka",
    "url": "/morioka/",
    "h1": "台灣飛盛岡・花卷機票，票價每天更新",
-   "title": "盛岡・花卷機票｜台灣虎航直飛，官網單程最低 NT$2,699（2026年更新）"
+   "title": "盛岡・花卷機票｜台灣虎航直飛，官網單程最低 NT$3,099（2026年更新）"
   },
   {
    "slug": "fukushima",
@@ -726,46 +726,28 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-21-taipei-okinawa",
-   "url": "/deals/2026-12-21-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,978 來回含稅｜台灣虎航 01/05 出發",
-   "title": "台北飛沖繩 NT$2,978 來回含稅｜台灣虎航 01/05 出發"
+   "slug": "deals-2026-12-22-taichung-okinawa",
+   "url": "/deals/2026-12-22-taichung-okinawa/",
+   "h1": "台中飛沖繩 NT$4,895 來回含稅｜台灣虎航 01/04 出發",
+   "title": "台中飛沖繩 NT$4,895 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-21-taichung-okinawa",
-   "url": "/deals/2026-12-21-taichung-okinawa/",
-   "h1": "台中飛沖繩 NT$4,332 來回含稅｜台灣虎航 01/04 出發",
-   "title": "台中飛沖繩 NT$4,332 來回含稅｜台灣虎航 01/04 出發"
+   "slug": "deals-2026-12-22-taipei-fukuoka",
+   "url": "/deals/2026-12-22-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$5,365 來回含稅｜台灣虎航 12/28 出發",
+   "title": "台北飛福岡 NT$5,365 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-21-taipei-fukuoka",
-   "url": "/deals/2026-12-21-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$4,611 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台北飛福岡 NT$4,611 來回含稅｜台灣虎航 12/28 出發"
+   "slug": "deals-2026-12-22-taipei-okinawa",
+   "url": "/deals/2026-12-22-taipei-okinawa/",
+   "h1": "台北飛沖繩 NT$5,978 來回含稅｜樂桃航空 01/16 出發",
+   "title": "台北飛沖繩 NT$5,978 來回含稅｜樂桃航空 01/16 出發"
   },
   {
-   "slug": "deals-2026-12-21-tainan-okinawa",
-   "url": "/deals/2026-12-21-tainan-okinawa/",
-   "h1": "台南飛沖繩 NT$4,957 來回含稅｜台灣虎航 12/27 出發",
-   "title": "台南飛沖繩 NT$4,957 來回含稅｜台灣虎航 12/27 出發"
-  },
-  {
-   "slug": "deals-2026-12-21-taipei-tokyo",
-   "url": "/deals/2026-12-21-taipei-tokyo/",
+   "slug": "deals-2026-12-22-taipei-tokyo",
+   "url": "/deals/2026-12-22-taipei-tokyo/",
    "h1": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發",
    "title": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發"
-  },
-  {
-   "slug": "deals-2026-12-21-kaohsiung-tokyo",
-   "url": "/deals/2026-12-21-kaohsiung-tokyo/",
-   "h1": "高雄飛東京 NT$9,723 來回含稅｜捷星日本 12/31 出發",
-   "title": "高雄飛東京 NT$9,723 來回含稅｜捷星日本 12/31 出發"
-  },
-  {
-   "slug": "deals-2026-12-21-transfer-tokyo-sendai",
-   "url": "/deals/2026-12-21-transfer-tokyo-sendai/",
-   "h1": "飛東京轉乘去仙台，比直飛省 NT$10,821",
-   "title": "飛東京轉乘去仙台，比直飛省 NT$10,821"
   },
   {
    "slug": "apple-japan-price",
@@ -777,7 +759,7 @@
    "slug": "iphone-duo",
    "url": "/iphone-duo/",
    "h1": "iPhone Duo 在日本買划算嗎？",
-   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$6,526"
+   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$6,581"
   },
   {
    "slug": "japan-camera-price",
