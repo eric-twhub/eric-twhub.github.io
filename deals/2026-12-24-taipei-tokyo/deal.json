@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-24-taipei-tokyo",
- "generated": "2026-12-24 04:55",
+ "generated": "2026-12-24 06:26",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,9 +24,9 @@
   "url": "https://www.aviasales.com/search/TPE2812HND10011?t=IT17984166001798430400000170TPEHND17995572001799567700000235HNDTPE_debd66d95b740148f68b12d85d91583c_18874&search_date=19122026&expected_price_uuid=01a28d70-2a92-8030-285e-248a2386fd0a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6QLJ_tuIyt8qBtZvBvfVlA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7510&marker=775639"
  },
  "reasons": [
-  "這條航線平常最低落在 NT$7,906–NT$13,588，這張是近期 34 筆紀錄中第 2 低"
+  "這條航線平常最低落在 NT$7,910–NT$13,595，這張是近期 34 筆紀錄中第 2 低"
  ],
- "med": 13604,
+ "med": 13611,
  "n_rt": 34,
  "others": [
   {
@@ -53,7 +53,7 @@
    "air": "TR",
    "airname": "酷航",
    "cls": "lcc",
-   "price": 7906,
+   "price": 7910,
    "dep": "2026-12-29",
    "ret": "2027-01-05",
    "dept": "06:50",
@@ -63,7 +63,7 @@
    "dur": 445,
    "dur_to": 185,
    "gate": "Aviakassa",
-   "url": "https://www.aviasales.com/search/TPE2912NRT05011?t=MM17985270001798541700000185TPENRT17991867001799198700000260NRTTPE_043ee95e304c99ecc38b79710337a57d_19813&search_date=23122026&expected_price_uuid=01a2a3d1-4228-8030-e9da-8588d5568947&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QTtQUy67Mzq78qiODKdFA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7906&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE2912NRT05011?t=MM17985270001798541700000185TPENRT17991867001799198700000260NRTTPE_043ee95e304c99ecc38b79710337a57d_19813&search_date=23122026&expected_price_uuid=01a2a3d1-4228-8030-e9da-8588d5568947&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QTtQUy67Mzq78qiODKdFA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7910&marker=775639"
   },
   {
    "o": "TPE",

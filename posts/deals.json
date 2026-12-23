@@ -14,24 +14,24 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,130（22 天有紀錄），這張低 58%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,201（23 天有紀錄），這張低 58%"
   ],
-  "med": 10190,
+  "med": 10235,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 7286,
    "hi": 11345,
-   "days": 30
+   "days": 31
   },
   "mbase": {
-   "avg": 9130,
-   "days": 22,
+   "avg": 9201,
+   "days": 23,
    "month": 1
   },
   "rank": 1,
-  "n": 74
+  "n": 75
  },
  {
   "slug": "2026-12-24-taipei-okinawa",
@@ -80,15 +80,15 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$7,906–NT$13,588，這張是近期 34 筆紀錄中第 2 低"
+   "這條航線平常最低落在 NT$7,910–NT$13,595，這張是近期 34 筆紀錄中第 2 低"
   ],
-  "med": 13604,
+  "med": 13611,
   "url": "https://www.aviasales.com/search/TPE2812HND10011?t=IT17984166001798430400000170TPEHND17995572001799567700000235HNDTPE_debd66d95b740148f68b12d85d91583c_18874&search_date=19122026&expected_price_uuid=01a28d70-2a92-8030-285e-248a2386fd0a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6QLJ_tuIyt8qBtZvBvfVlA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7510&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 7906,
-   "hi": 13588,
+   "lo": 7910,
+   "hi": 13595,
    "days": 10
   },
   "mbase": null,
