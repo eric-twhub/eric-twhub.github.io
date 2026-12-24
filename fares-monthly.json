@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 13:33",
+ "generated": "2026-12-24 20:45",
  "origin": "TPE",
  "dests": [
   "TYO",
@@ -19,14 +19,14 @@
  "months": {
   "2026-12": {
    "n": 7,
-   "median": 10240,
+   "median": 10224,
    "low": 6682,
    "enough": false
   },
   "2027-01": {
-   "n": 25,
-   "median": 9092,
-   "low": 4594,
+   "n": 24,
+   "median": 8526,
+   "low": 4587,
    "enough": true
   },
   "2027-02": {
@@ -36,22 +36,22 @@
    "enough": true
   },
   "2027-03": {
-   "n": 9,
-   "median": 8860,
-   "low": 5405,
+   "n": 8,
+   "median": 8878,
+   "low": 5494,
    "enough": true
   },
   "2027-04": {
-   "n": 10,
-   "median": 9808,
+   "n": 11,
+   "median": 9762,
    "low": 7408,
    "enough": true
   },
   "2027-05": {
-   "n": 6,
-   "median": 8314,
+   "n": 8,
+   "median": 8550,
    "low": 5630,
-   "enough": false
+   "enough": true
   },
   "2027-06": {
    "n": 3,
@@ -66,14 +66,20 @@
    "enough": false
   },
   "2027-08": {
-   "n": 3,
-   "median": 10009,
+   "n": 4,
+   "median": 10144,
    "low": 6769,
    "enough": false
   },
+  "2027-09": {
+   "n": 1,
+   "median": 8808,
+   "low": 8808,
+   "enough": false
+  },
   "2027-10": {
-   "n": 3,
-   "median": 7422,
+   "n": 2,
+   "median": 7612,
    "low": 6007,
    "enough": false
   },
