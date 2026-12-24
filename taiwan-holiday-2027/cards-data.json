@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 06:26",
+ "generated": "2026-12-24 15:25",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -1458,9 +1458,9 @@
      }
     ],
     "fare": {
-     "n": 9,
-     "median": 10864,
-     "low": 6683,
+     "n": 8,
+     "median": 10099,
+     "low": 6682,
      "enough": true
     },
     "areas": [
@@ -1901,9 +1901,9 @@
      }
     ],
     "fare": {
-     "n": 22,
-     "median": 9561,
-     "low": 4671,
+     "n": 23,
+     "median": 9092,
+     "low": 4597,
      "enough": true
     },
     "areas": [
@@ -2305,8 +2305,8 @@
      }
     ],
     "fare": {
-     "n": 17,
-     "median": 9461,
+     "n": 20,
+     "median": 9984,
      "low": 7238,
      "enough": true
     },
@@ -3171,8 +3171,8 @@
     ],
     "fare": {
      "n": 10,
-     "median": 9310,
-     "low": 7409,
+     "median": 9811,
+     "low": 7408,
      "enough": true
     },
     "areas": [
@@ -3606,7 +3606,7 @@
     "fest": [],
     "fare": {
      "n": 6,
-     "median": 8315,
+     "median": 8314,
      "low": 5630,
      "enough": false
     },
@@ -4029,7 +4029,7 @@
     "fare": {
      "n": 3,
      "median": 8448,
-     "low": 7244,
+     "low": 7243,
      "enough": false
     },
     "areas": [
@@ -4483,7 +4483,7 @@
     "fare": {
      "n": 2,
      "median": 10964,
-     "low": 9891,
+     "low": 9889,
      "enough": false
     },
     "areas": [
@@ -4965,8 +4965,8 @@
      }
     ],
     "fare": {
-     "n": 4,
-     "median": 10165,
+     "n": 3,
+     "median": 10009,
      "low": 6769,
      "enough": false
     },
@@ -5845,8 +5845,8 @@
      }
     ],
     "fare": {
-     "n": 4,
-     "median": 7994,
+     "n": 3,
+     "median": 7422,
      "low": 6007,
      "enough": false
     },
@@ -6278,8 +6278,8 @@
      }
     ],
     "fare": {
-     "n": 5,
-     "median": 13583,
+     "n": 3,
+     "median": 11062,
      "low": 10679,
      "enough": false
     },
@@ -6826,7 +6826,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-23 22:17"
+   "generated": "2026-12-24 07:19"
   },
   "last": "2027-12-31",
   "partial": [
