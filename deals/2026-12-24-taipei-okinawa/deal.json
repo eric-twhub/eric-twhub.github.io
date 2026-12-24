@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-24-taipei-okinawa",
- "generated": "2026-12-24 15:25",
+ "generated": "2026-12-24 21:40",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -35,7 +35,7 @@
    "air": "MM",
    "airname": "樂桃航空",
    "cls": "lcc",
-   "price": 4597,
+   "price": 4594,
    "dep": "2027-01-10",
    "ret": "2027-01-15",
    "dept": "09:45",
@@ -45,7 +45,7 @@
    "dur": 200,
    "dur_to": 100,
    "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE1001OKA15011?t=MM17995743001799583900000100TPEOKA18000009001800003300000100OKATPE_ad9329f9bebfd273723aeb41af6d57a2_11503&search_date=24122026&expected_price_uuid=01a2a644-a681-8040-a101-6b2830b35181&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QJGDUBQ5fQc6knFvF5SRwQ&expected_price_source=share&expected_price_currency=twd&expected_price=4597&marker=775639"
+   "url": "https://www.aviasales.com/search/TPE1001OKA15011?t=MM17995743001799583900000100TPEOKA18000009001800003300000100OKATPE_ad9329f9bebfd273723aeb41af6d57a2_11503&search_date=24122026&expected_price_uuid=01a2a644-a681-8040-a101-6b2830b35181&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QJGDUBQ5fQc6knFvF5SRwQ&expected_price_source=share&expected_price_currency=twd&expected_price=4594&marker=775639"
   },
   {
    "o": "TPE",
