@@ -41935,7 +41935,7 @@ if os.path.exists('concert.json'):
          'ぴあ寫明沒有通話合約的手機打不出認證電話，所以只有上網功能的旅遊 eSIM 不能用。'
          '有些演出會另外開「海外居住者受付」，只收信用卡、到日本 7-11 取票，要看主辦方或藝人官網的公告。'),
         *([('搶日本演唱會門票，台新 Richart 卡要切哪個方案？',
-         '在 Weverse 結帳可以切 Chill刷，「應援追星」名單有 WEVERSE，回饋 5%（活動到 2026/12/31，條款沒寫外幣交易算不算）；'
+         '在 Weverse 結帳可以切 Chill刷，「應援追星」名單有 WEVERSE，回饋 5%（Chill刷 2.0 活動到 2027/3/31，條款沒寫外幣交易算不算）；'
          '在ぴあ、ローチケ、イープラス結帳算玩旅刷的海外消費 3.3%。兩者都要先設定台新帳戶自動扣繳，刷卡當天在 App 切好方案（每天只能切一次，隔天補切無效）。')]
           if any(x.get('end') for x in _ct_pay) else []),  # Chill刷 過期就拿掉這題
         ('抽選中了什麼時候扣款？',
@@ -44632,7 +44632,7 @@ if os.path.exists('fukubukuro.json'):
 
     def _fk_walk(s, st):
         rows = [('價格', html.escape(s['price']))] + [(k, html.escape(v)) for k, v in s['rows']]
-        links = _fk_src(s['src'], '官方公告') + (_fk_src(s['src2'], '官方 PDF') if s.get('src2') else '')
+        links = _fk_src(s['src'], '官方公告') + (_fk_src(s['src2'], s.get('src2_t', '官方 PDF')) if s.get('src2') else '')
         return (f'<section class="spot">{_fk_st(st)}<div><h3>{html.escape(s["name"])}：{html.escape(s["how"])}</h3>'
                 + (f'<p class="ap">{html.escape(s["tip"])}</p>' if s.get('tip') else '')
                 + f'<div class="memo"><b class="mt">{html.escape(s["name"])}</b><dl>'
@@ -44654,7 +44654,8 @@ if os.path.exists('fukubukuro.json'):
 
     fk_faq = [
      ('2027 日本福袋什麼時候開賣？',
-      '各家不同。到店裡買得到的：Mister Donut 12/28 起各店陸續開賣，Komeda 珈琲店 1/1～1/6，Disney Store 1/1 起。'
+      '各家不同。到店裡買得到的：Mister Donut 12/28 起各店陸續開賣，Komeda 珈琲店 1/1～1/6，Disney Store 1/1 起，'
+      '友都八喜 1/1 早上 8 點、Bic Camera 1/1 上午 10 點初賣。'
       '百貨大多 1/1 休館，伊勢丹新宿 1/2 初賣，高島屋、阪急、大丸 1/3 才開。'),
      ('觀光客在日本買得到星巴克福袋嗎？',
       '幾乎不行。星巴克 2027 福袋只在日本官方網路商店抽選、宅配，店裡不賣；抽選 11/4～11/15 已經截止。'),
@@ -44665,7 +44666,7 @@ if os.path.exists('fukubukuro.json'):
      ('日本的福袋可以免稅嗎？',
       '這篇整理的每一家官方頁都沒寫福袋能不能免稅，要以結帳時店家說明為準。'),
      ('Bic Camera、友都八喜的福袋今年什麼時候賣？',
-      '2027 年的還沒公布。去年 Bic Camera 是 1/1 元旦起開賣，友都八喜 1/1 早上 8 點初賣，今年公布後再補上。'),
+      'Bic Camera 2027/1/1 上午 10 點起各店販售福箱，網路抽選已經結束；友都八喜 1/1 早上 8 點初賣，多數店元旦就賣福箱（お年玉箱），仙台、京急上大岡是 1/2。'),
     ]
     fk_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
         "mainEntity": [{"@type": "Question", "name": q,
@@ -44680,7 +44681,7 @@ if os.path.exists('fukubukuro.json'):
       head('日本福袋 2027 開賣時間：觀光客買得到哪些？星巴克、寶可夢只能網路抽，Mister Donut、Komeda、百貨初賣日',
            '2027 日本福袋整理：Mister Donut 12/28 起、Komeda 1/1～1/6、Disney Store 1/1 起可以到店裡買；'
            '星巴克、寶可夢中心只能網路抽選且已截止；百貨 1/1 休館，伊勢丹新宿 1/2、高島屋與阪急 1/3 初賣；'
-           'Bic Camera、友都八喜去年元旦開賣。',
+           '友都八喜 1/1 8:00、Bic Camera 1/1 10:00 初賣。',
            'japan-fukubukuro/',
            '<script type="application/ld+json">' + fk_ld + '</script>')
       + topnav() + crumbs([('首頁', '/'), ('日本福袋 2027', None)])
@@ -44698,7 +44699,7 @@ if os.path.exists('fukubukuro.json'):
         '<li><a href="#pick">跨年人在日本，我會這樣排</a></li>'
         '<li><a href="#walkin">到店裡就買得到的</a></li>'
         '<li><a href="#dept">百貨公司：1/1 大多休館</a></li>'
-        '<li><a href="#elec">家電量販與 Apple（去年的做法）</a></li>'
+        '<li><a href="#elec">Apple 直營店（去年的做法）</a></li>'
         '<li><a href="#online">只能網路抽或預購的</a></li>'
         '<li><a href="#faq">常見問題</a></li></ol></nav>'
       + '<h2 id="all">先看總表</h2>' + _fk_quick
@@ -44706,8 +44707,8 @@ if os.path.exists('fukubukuro.json'):
       + '<ul class="pick">'
         '<li><b>12/28～12/31 就到日本</b>：Mister Donut 12/28 起陸續開賣，賣完為止，各店開賣日官方 12/11 公布。'
         '福袋裡的甜甜圈兌換卡全國的店都能用，旅途中隨時吃得到。</li>'
-        '<li><b>元旦當天</b>：百貨大多休館。官方寫 1/1 起賣福袋的有 Komeda、Disney Store（各店元旦營業時間還沒公布）。'
-        '去年 Bic Camera 元旦開賣、友都八喜 1/1 早上 8 點初賣，今年公布後再補。</li>'
+        '<li><b>元旦當天</b>：百貨大多休館，UNIQLO 也多數店休息。友都八喜早上 8 點、Bic Camera 上午 10 點初賣，'
+        'Komeda、Disney Store 也是 1/1 起賣福袋。</li>'
         '<li><b>1/2 想逛百貨</b>：伊勢丹新宿 10:00 初賣，是少數 1/2 就開的；高島屋、阪急、大丸都要等 1/3。</li>'
         '<li><b>只待一兩天的話</b>：Komeda 福袋裡的咖啡券只能在買的那家店用，不會再回去就別買。</li>'
         '</ul>'
@@ -44719,8 +44720,8 @@ if os.path.exists('fukubukuro.json'):
       + '<p class="ap">今年已經公布年末年始營業的百貨，1/1 全部休館。分成兩派：'
         '伊勢丹新宿 1/2 就初賣；高島屋、阪急梅田、大丸 1/1、1/2 都休，1/3 才開。</p>'
       + _fk_dept
-      + '<h2 id="elec">家電量販與 Apple（去年的做法）</h2>'
-      + '<p class="ap">這幾家 2027 年的還沒公布，下面是<mark>去年（2026 年）</mark>的做法，今年公布後再補上。</p>'
+      + '<h2 id="elec">Apple 直營店（去年的做法）</h2>'
+      + '<p class="ap">Apple 2027 年的還沒公布，下面是<mark>去年（2026 年）</mark>的做法，今年公布後再補上。</p>'
       + _fk_elec
       + '<h2 id="online">只能網路抽或預購的</h2>'
       + '<p class="ap">下面這幾家今年都只在網路賣，大多要宅配到日本地址，跨年人在日本也很難買到。</p>'

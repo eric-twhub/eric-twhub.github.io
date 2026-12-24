@@ -4,7 +4,7 @@
 # _EFK_OF 是翻譯當時 fukubukuro.json（不含 _ 開頭的註解與 checked）的雜湊：中文改了會印「英文版待更新」。
 # 一晚怎麼排、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。中文版沒有平台商品，英文版也不放。
 if 'FKB' in globals():
-    _EFK_OF = '38c56bfb'
+    _EFK_OF = 'e2bf947d'
     _efk_src = {k: v for k, v in FKB.items() if not k.startswith('_') and k != 'checked'}
     _efk_h = hashlib.sha1(json.dumps(_efk_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _efk_h != _EFK_OF:
@@ -63,12 +63,32 @@ if 'FKB' in globals():
                        'text': ("Closes at 18:00 on Dec 31, closed Jan 1 and 2, open from Jan 3. There's one way of buying that suits visitors: pay online, "
                                 'then pick up at Umaimon-dokoro in the basement on Jan 3, 15:00 to 20:00. Orders close at 10:00 on Dec 26 (Japan time). '
                                 "Orders go through the Daimaru Matsuzakaya online store; the lucky bag page doesn't say whether overseas credit cards work or whether a Japanese address is needed.")},
-     'bic': {'name': 'Bic Camera',
-             'text': ('Last year (2026), lucky boxes went on sale from Jan 1, with items and start times varying by store; popular boxes such as iPhone and iPad '
-                      'were drawn by lottery even in store. To enter the online lottery you needed a purchase history with Bic.')},
-     'yodobashi': {'name': 'Yodobashi Camera',
-                   'text': ("Last year the first sale started at 8:00 on Jan 1, with lucky boxes (officially 'dream New Year's money boxes', 夢のお年玉箱) "
-                            'on sale at the same time (Shinjuku West Exit main store: Jan 1, 8:00 to 21:00).')},
+     'bic': {'name': 'Bic Camera', 'when': 'From 10:00 on Jan 1', 'how': 'Buy in store; popular boxes may need a numbered ticket',
+             'price': 'For example ¥9,980 (Bluetooth earbuds and speaker, Gundam), ¥59,980 (Switch 2 console set), ¥129,800 (Surface Pro), all including tax',
+             'rows': [('In-store sales', 'From 10:00 on Fri, Jan 1, 2027 at each store; some stores open at a different time on New Year\'s Day, and some reopen on a different day'),
+                      ('Numbered tickets', 'Bic says it may hand out numbered tickets (整理券) for limited and popular items'),
+                      ('Online lottery', 'The lottery on Bic Camera.com has closed'),
+                      ('Jan 1 to 3 extras', 'Extra points on selected items: up to 15% on cameras, earphones, alcohol and more, up to 20% on power banks and more (including the basic 10%); up to 8% on medicine and cosmetics'),
+                      ('Hokkaido', 'On Jan 1, 9:30 to 16:00, a stand on the 1st floor of ES CON FIELD HOKKAIDO sells 20 kinds of boxes, 100 in total, cashless payment only (cards, e-money and so on)')],
+             'tip': "Each store sells a different selection of boxes, so the one you want may not be at every store; Bic says to ask the store."},
+     'yodobashi': {'name': 'Yodobashi Camera', 'when': 'From 8:00 on Jan 1', 'how': "Buy in store; most stores sell lucky boxes on New Year's Day",
+                   'price': "The announcement doesn't give prices or contents for the boxes",
+                   'rows': [("New Year's Day hours", 'Most stores, including Shinjuku West Exit main store, Akiba, Umeda, Kyoto, Sapporo and Hakata: Jan 1, 8:00 to 21:00. Chiba opens at 10:00; Keikyu Kamiooka is closed on Jan 1'),
+                            ('Lucky box day', "The boxes (officially 'New Year\'s money boxes', お年玉箱) go on sale on Jan 1 at most stores; Sendai and Keikyu Kamiooka on Jan 2"),
+                            ('Note', "Yodobashi says it may open earlier on New Year's Day depending on the situation; normal hours return on Jan 4")]},
+     'shimamura': {'name': 'Shimamura', 'when': 'HAPPY BAGs on sale now; lucky bags from the first sale', 'how': 'Buy in store',
+                   'price': '¥1,100 to ¥5,500 including tax',
+                   'rows': [('HAPPY BAG', 'On sale in store from Wed, Dec 16: clothes, socks, towels, bedding and everyday goods such as tissues'),
+                            ('Lucky bags', "The official page says they go on sale at the first sale of the year (初売り): 31 kinds for women, men, kids and underwear. "
+                                           "Character bags are only listed as 'character', without saying which characters"),
+                            ('First sale date', "Neither the official site nor the flyer gives the date yet; check the store page before you go"),
+                            ('Note', 'Shimamura says there is a per-person limit on lucky bags; details are on the first-sale flyer')]},
+     'uniqlo': {'name': 'UNIQLO (no lucky bags, a free gift instead)', 'when': 'Jan 1 to 3', 'how': 'Free gift when you spend ¥10,000 or more, first come first served each day',
+                'price': 'Not a lucky bag: spend ¥10,000 or more and get a furoshiki wrapping cloth and 2 towels',
+                'rows': [('New Year sale', 'Fri, Jan 1 to Sun, Jan 3, 2027: spend ¥10,000 or more in store and get one set, first come first served each day until that day\'s gifts run out, one set per person, no choice of pattern'),
+                         ('Year-end sale', "Dec 30 to 31: spend ¥10,000 or more for a 'cushion blanket' that works as a cushion or a blanket"),
+                         ("New Year's Day", "UNIQLO says most stores are closed on New Year's Day; check store hours on the store page")],
+                'tip': "UNIQLO's wording is '10,000円以上ご購入' and doesn't say whether that's before or after tax, or whether a tax-free checkout counts; ask at the till."},
      'apple': {'name': 'Apple Store',
                'text': ("Last year's first sale ran Jan 2 to 5, and it wasn't a lucky bag: buying selected products got you an Apple Gift Card. "
                         "This year's dates haven't been announced yet.")},
@@ -76,7 +96,7 @@ if 'FKB' in globals():
     _EFK_UNK = {
      '無印良品的福缶：2027 版還沒公布（網路商店 11/11 起停站中）': "MUJI's lucky tin (fukukan, 福缶): the 2027 version hasn't been announced (its online store has been down since Nov 11)",
      '三麗鷗：2027 版還沒公布': "Sanrio: the 2027 version hasn't been announced",
-     'UNIQLO、GU、ABC-MART、KIDDY LAND：官方查不到近年的福袋公告，不代表沒有': "UNIQLO, GU, ABC-MART and KIDDY LAND: we found no official lucky bag announcements for recent years, which doesn't mean there aren't any",
+     'GU、ABC-MART、KIDDY LAND：官方查不到近年的福袋公告，不代表沒有': "GU, ABC-MART and KIDDY LAND: we found no official lucky bag announcements for recent years, which doesn't mean there aren't any",
      '福袋能不能免稅：上面每一家的官方頁都沒寫': 'Whether lucky bags are tax-free: none of the official pages above say',
      'Mister Donut 網路預約的訪客訂單能不能用海外信用卡：官方沒寫': "Whether Mister Donut's online guest orders accept overseas credit cards: not stated",
     }
@@ -91,7 +111,8 @@ if 'FKB' in globals():
      '大丸京都「網路付款、1/3 店頭取貨」訂購 10:00 截止': "Daimaru Kyoto's 'pay online, pick up in store on Jan 3' orders close at 10:00",
      'Mister Donut 九州、沖縄、中四國開放網路預約（到 12/20）': 'Mister Donut online reservations open for Kyushu, Okinawa, Chugoku and Shikoku (until Dec 20)',
      'Mister Donut 店頭開賣（各店陸續）': 'Mister Donut in-store sales begin (store by store)',
-     'Komeda、Disney Store 店頭開賣；多數百貨休館': 'Komeda and Disney Store in-store sales begin; most department stores are closed',
+     '友都八喜 8:00、Bic Camera 10:00 初賣；Komeda、Disney Store 店頭開賣；UNIQLO 新年祭（多數店元旦休）；多數百貨休館': "First sales at Yodobashi (8:00) and Bic Camera (10:00); Komeda and Disney Store in-store sales begin; UNIQLO New Year sale (most stores closed on New Year's Day); most department stores are closed",
+     'UNIQLO 年末祭滿 10,000 円送抱枕毯（到 12/31）': 'UNIQLO year-end sale: spend ¥10,000 for a free cushion blanket (until Dec 31)',
      '伊勢丹新宿 10:00 初賣': 'Isetan Shinjuku first sale at 10:00',
      '高島屋、阪急、大丸初賣；高島屋抽選福袋店頭應募（到 1/4）': "First sales at Takashimaya, Hankyu and Daimaru; in-store entries for Takashimaya's lottery bags (until Jan 4)",
      'Komeda 福袋販售最後一天': "Last day of Komeda's lucky bag sales",
@@ -154,7 +175,7 @@ if 'FKB' in globals():
     def _efk_walk(s):
         e = _EFK[s['key']]
         rows = [('Price', html.escape(e['price']))] + [(k, html.escape(v)) for k, v in e['rows']]
-        links = _efk_lk(s['src'], 'Official notice (in Japanese)') + (_efk_lk(s['src2'], 'Official PDF (in Japanese)') if s.get('src2') else '')
+        links = _efk_lk(s['src'], 'Official notice (in Japanese)') + (_efk_lk(s['src2'], {'HAPPY BAG 頁': 'HAPPY BAG page (in Japanese)'}.get(s.get('src2_t'), 'Official PDF (in Japanese)')) if s.get('src2') else '')
         return (f'<section class="spot">{_efk_st(_EFK_STMAP.get(s["key"], "st/fukubukuro"))}<div><h3>{html.escape(e["name"])}: {html.escape(e["how"][0].lower() + e["how"][1:])}</h3>'
                 + (f'<p class="ap">{html.escape(e["tip"])}</p>' if e.get('tip') else '')
                 + f'<div class="memo"><b class="mt">{html.escape(e["name"])}</b><dl>'
@@ -171,7 +192,7 @@ if 'FKB' in globals():
     _efk_y = str(int(FKB['hide_after'][:4]))
     _efk_faq = [
      (f'When do {_efk_y} lucky bags go on sale in Japan?',
-      'It depends on the store. Ones you can buy in store: Mister Donut from Dec 28, store by store; Komeda\'s Coffee Jan 1 to 6; Disney Store from Jan 1. '
+      'It depends on the store. Ones you can buy in store: Mister Donut from Dec 28, store by store; Komeda\'s Coffee Jan 1 to 6; Disney Store from Jan 1; Yodobashi from 8:00 and Bic Camera from 10:00 on Jan 1. '
       'Most department stores are closed on Jan 1: Isetan Shinjuku\'s first sale is on Jan 2, while Takashimaya, Hankyu and Daimaru only open on Jan 3.'),
      ('Can visitors buy a Starbucks lucky bag in Japan?',
       'Hardly. The Starbucks 2027 lucky bag is only sold by lottery on the Japanese online store and delivered, not sold in stores, and the lottery (Nov 4 to 15) has closed.'),
@@ -184,8 +205,8 @@ if 'FKB' in globals():
      ('Are lucky bags tax-free?',
       'None of the official pages for the stores on this page say whether lucky bags can be bought tax-free. Go by what the store tells you at the checkout.'),
      ('When are the Bic Camera and Yodobashi Camera lucky boxes on sale this year?',
-      "The 2027 dates haven't been announced. Last year Bic Camera started on New Year's Day, and Yodobashi's first sale began at 8:00 on Jan 1. "
-      "We'll add this year's once they're announced."),
+      "Bic Camera sells its 2027 lucky boxes in store from 10:00 on Jan 1, and its online lottery has closed. Yodobashi's first sale starts at 8:00 on Jan 1, "
+      "and most stores sell their boxes (お年玉箱) that day; Sendai and Keikyu Kamiooka on Jan 2."),
     ]
     _efk_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
                           'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _efk_faq]},
@@ -210,7 +231,7 @@ if 'FKB' in globals():
       en_head(f'Japan Lucky Bags (Fukubukuro) {_efk_y}: Which Visitors Can Buy in Store, and Which Are Online Lottery Only',
               f'Japanese lucky bags (fukubukuro) for {_efk_y}: Mister Donut from Dec 28, Komeda\'s Coffee Jan 1 to 6 and Disney Store from Jan 1 can be bought in store; '
               'Starbucks and Pokémon Center are online lottery only and closed; department stores are mostly shut on Jan 1, with first sales on Jan 2 (Isetan Shinjuku) '
-              'or Jan 3 (Takashimaya, Hankyu); Bic Camera and Yodobashi started on New Year\'s Day last year.',
+              'or Jan 3 (Takashimaya, Hankyu); Yodobashi opens at 8:00 and Bic Camera at 10:00 on Jan 1.',
               '/japan-fukubukuro/', '<script type="application/ld+json">' + _efk_ld + '</script>')
       + en_topnav('/japan-fukubukuro/')
       + '<article class="art">'
@@ -228,7 +249,7 @@ if 'FKB' in globals():
         '<li><a href="#pick">In Japan for New Year? How to plan it</a></li>'
         '<li><a href="#walkin">Bags you can buy in store</a></li>'
         '<li><a href="#dept">Department stores: mostly closed on Jan 1</a></li>'
-        '<li><a href="#elec">Electronics stores and Apple (last year)</a></li>'
+        '<li><a href="#elec">Apple Store (last year)</a></li>'
         '<li><a href="#online">Online lottery or pre-order only</a></li>'
         '<li><a href="#faq">FAQ</a></li></ol></nav>'
       + '<h2 id="all">At a glance</h2>' + _efk_quick
@@ -236,8 +257,8 @@ if 'FKB' in globals():
       + '<ul class="pick">'
         '<li><b>Arriving Dec 28 to 31</b>: Mister Donut starts selling from Dec 28, store by store, while stocks last; each store\'s start date is announced on Dec 11. '
         'The donut exchange cards in the bag work at any store in Japan, so you can use them during your trip.</li>'
-        '<li><b>On New Year\'s Day</b>: most department stores are closed. Officially, Komeda\'s Coffee and Disney Store sell bags from Jan 1 (store hours for New Year\'s Day '
-        'haven\'t been announced). Last year Bic Camera started on New Year\'s Day and Yodobashi at 8:00 on Jan 1; we\'ll add this year\'s once announced.</li>'
+        '<li><b>On New Year\'s Day</b>: most department stores are closed, and so are most UNIQLO stores. Yodobashi opens at 8:00 and Bic Camera at 10:00 for their first sales, '
+        'and Komeda\'s Coffee and Disney Store also sell bags from Jan 1.</li>'
         '<li><b>Department stores on Jan 2</b>: Isetan Shinjuku\'s first sale starts at 10:00, one of the few on Jan 2; Takashimaya, Hankyu and Daimaru wait until Jan 3.</li>'
         '<li><b>Only in town for a day or two</b>: the coffee tickets in a Komeda bag only work at the store where you bought it, so skip it if you won\'t be back.</li>'
         '</ul>'
@@ -249,8 +270,8 @@ if 'FKB' in globals():
       + '<p class="ap">Every department store here that has announced its New Year hours is closed on Jan 1. They split into two groups: '
         'Isetan Shinjuku has its first sale on Jan 2, while Takashimaya, Hankyu Umeda and Daimaru are closed on Jan 1 and 2 and open on Jan 3.</p>'
       + '<div class="memos">' + ''.join(_efk_card(s) for s in _efk_DP) + '</div>'
-      + '<h2 id="elec">Electronics stores and Apple (last year)</h2>'
-      + f'<p class="ap">These haven\'t announced their {_efk_y} plans yet. Below is <mark>what they did last year</mark>; we\'ll update it once they announce.</p>'
+      + '<h2 id="elec">Apple Store (last year)</h2>'
+      + f'<p class="ap">Apple hasn\'t announced its {_efk_y} plans yet. Below is <mark>what it did last year</mark>; we\'ll update it once it announces.</p>'
       + '<div class="memos">' + ''.join(_efk_card(s) for s in _efk_EL) + '</div>'
       + '<h2 id="online">Online lottery or pre-order only</h2>'
       + '<p class="ap">These are only sold online this year, mostly with delivery to an address in Japan, so even if you are in Japan for New Year they are hard to get.</p>'
