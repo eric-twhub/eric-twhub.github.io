@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,410（23 天有紀錄），這張低 49%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,385（23 天有紀錄），這張低 49%"
   ],
   "med": 10294,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 29
   },
   "mbase": {
-   "avg": 9410,
+   "avg": 9385,
    "days": 23,
    "month": 1
   },
