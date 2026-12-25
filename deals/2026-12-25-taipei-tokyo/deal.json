@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-25-taipei-tokyo",
- "generated": "2026-12-25 06:23",
+ "generated": "2026-12-25 15:43",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/TPE2812HND10011?t=IT17984166001798430400000170TPEHND17995572001799567700000235HNDTPE_debd66d95b740148f68b12d85d91583c_18874&search_date=19122026&expected_price_uuid=01a28d70-2a92-8030-285e-248a2386fd0a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6QLJ_tuIyt8qBtZvBvfVlA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7510&marker=775639"
  },
  "reasons": [
-  "這條航線平常最低落在 NT$7,775–NT$12,071，這張是近期 38 筆紀錄中第 2 低"
+  "這條航線平常最低落在 NT$7,775–NT$12,275，這張是近期 41 筆紀錄中第 2 低"
  ],
- "med": 12691,
- "n_rt": 38,
+ "med": 12790,
+ "n_rt": 41,
  "others": [
   {
    "o": "TPE",

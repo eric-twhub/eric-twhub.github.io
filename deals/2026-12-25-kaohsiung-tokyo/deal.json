@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-25-kaohsiung-tokyo",
- "generated": "2026-12-25 06:23",
+ "generated": "2026-12-25 15:43",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639"
  },
  "reasons": [
-  "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 150 筆紀錄中第 1 低"
+  "這條航線平常最低落在 NT$9,489–NT$13,649，這張是近期 146 筆紀錄中第 1 低"
  ],
- "med": 13781,
- "n_rt": 150,
+ "med": 13733,
+ "n_rt": 146,
  "others": [
   {
    "o": "KHH",

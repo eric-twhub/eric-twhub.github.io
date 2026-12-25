@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 06:23",
+ "generated": "2026-12-25 15:43",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -1458,8 +1458,8 @@
      }
     ],
     "fare": {
-     "n": 5,
-     "median": 7775,
+     "n": 6,
+     "median": 8293,
      "low": 6682,
      "enough": false
     },
@@ -1901,8 +1901,8 @@
      }
     ],
     "fare": {
-     "n": 20,
-     "median": 10074,
+     "n": 23,
+     "median": 10030,
      "low": 4587,
      "enough": true
     },
@@ -2305,9 +2305,9 @@
      }
     ],
     "fare": {
-     "n": 19,
-     "median": 10014,
-     "low": 7238,
+     "n": 20,
+     "median": 9984,
+     "low": 5184,
      "enough": true
     },
     "areas": [
@@ -3170,8 +3170,8 @@
      }
     ],
     "fare": {
-     "n": 11,
-     "median": 9761,
+     "n": 13,
+     "median": 9969,
      "low": 7408,
      "enough": true
     },
@@ -3605,10 +3605,10 @@
     ],
     "fest": [],
     "fare": {
-     "n": 8,
+     "n": 7,
      "median": 8549,
      "low": 5630,
-     "enough": true
+     "enough": false
     },
     "areas": [
      {
@@ -4481,9 +4481,9 @@
      }
     ],
     "fare": {
-     "n": 2,
-     "median": 10964,
-     "low": 9889,
+     "n": 5,
+     "median": 9889,
+     "low": 9367,
      "enough": false
     },
     "areas": [
@@ -4965,8 +4965,8 @@
      }
     ],
     "fare": {
-     "n": 4,
-     "median": 10144,
+     "n": 5,
+     "median": 10009,
      "low": 6769,
      "enough": false
     },
@@ -5850,8 +5850,8 @@
      }
     ],
     "fare": {
-     "n": 2,
-     "median": 7612,
+     "n": 3,
+     "median": 9218,
      "low": 6007,
      "enough": false
     },
@@ -6831,7 +6831,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-24 22:17"
+   "generated": "2026-12-25 07:37"
   },
   "last": "2027-12-31",
   "partial": [
