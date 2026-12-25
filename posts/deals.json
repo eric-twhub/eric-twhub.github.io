@@ -1,6 +1,6 @@
 [
  {
-  "slug": "2026-12-25-taichung-okinawa",
+  "slug": "2026-12-26-taichung-okinawa",
   "title": "台中飛沖繩 NT$4,827 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
@@ -14,27 +14,27 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,566（25 天有紀錄），這張低 50%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,410（23 天有紀錄），這張低 49%"
   ],
   "med": 10294,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7356,
-   "hi": 11355,
-   "days": 32
+   "lo": 7286,
+   "hi": 11892,
+   "days": 29
   },
   "mbase": {
-   "avg": 9566,
-   "days": 25,
+   "avg": 9410,
+   "days": 23,
    "month": 1
   },
   "rank": 1,
-  "n": 75
+  "n": 69
  },
  {
-  "slug": "2026-12-25-taipei-tokyo",
+  "slug": "2026-12-26-taipei-tokyo",
   "title": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發",
   "o": "台北",
   "c": "東京",
@@ -63,7 +63,7 @@
   "n": 41
  },
  {
-  "slug": "2026-12-25-kaohsiung-tokyo",
+  "slug": "2026-12-26-kaohsiung-tokyo",
   "title": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發",
   "o": "高雄",
   "c": "東京",
@@ -76,16 +76,16 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$9,489–NT$13,649，這張是近期 146 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 150 筆紀錄中第 1 低"
   ],
-  "med": 13733,
+  "med": 13831,
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 9489,
+   "lo": 9215,
    "hi": 13649,
-   "days": 30
+   "days": 29
   },
   "mbase": {
    "avg": 9710,
@@ -93,6 +93,31 @@
    "month": 12
   },
   "rank": 1,
-  "n": 146
+  "n": 150
+ },
+ {
+  "slug": "2026-12-26-transfer-osaka-okayama",
+  "title": "飛大阪轉乘去岡山，比直飛省 NT$1,816",
+  "o": "台灣",
+  "c": "岡山",
+  "via": "大阪",
+  "price": 9356,
+  "air": "飛大阪再轉乘",
+  "fl_price": 6682,
+  "fl_rt": true,
+  "fl_to": "大阪",
+  "tr_twd": 1337,
+  "tr_mode": "山陽新幹線",
+  "dep": "2026-12-27",
+  "ret": "",
+  "stops": "山陽新幹線",
+  "cls": "transfer",
+  "reasons": [
+   "比直飛省 NT$1,816"
+  ],
+  "med": 11172,
+  "url": "https://www.aviasales.com/search/TPE2712KIX06011?t=AK17983557001798368000000145TPEKIX17992689001799277300000200KIXTPE_ec333f4897910aa769268e07e3e9d67e_16629&search_date=23122026&expected_price_uuid=01a2a2b1-be08-8030-eb77-8bace3650b6f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OqPicp_KT7eeXXuVbMrlTw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6682&marker=775639",
+  "hotelcity": "岡山",
+  "cslug": "okayama"
  }
 ]

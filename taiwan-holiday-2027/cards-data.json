@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 15:43",
+ "generated": "2026-12-26 04:47",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -1459,7 +1459,7 @@
     ],
     "fare": {
      "n": 6,
-     "median": 8293,
+     "median": 8364,
      "low": 6682,
      "enough": false
     },
@@ -1901,8 +1901,8 @@
      }
     ],
     "fare": {
-     "n": 23,
-     "median": 10030,
+     "n": 24,
+     "median": 9477,
      "low": 4587,
      "enough": true
     },
@@ -2305,8 +2305,8 @@
      }
     ],
     "fare": {
-     "n": 20,
-     "median": 9984,
+     "n": 22,
+     "median": 9680,
      "low": 5184,
      "enough": true
     },
@@ -2743,8 +2743,8 @@
     ],
     "fest": [],
     "fare": {
-     "n": 8,
-     "median": 8878,
+     "n": 9,
+     "median": 8860,
      "low": 5494,
      "enough": true
     },
@@ -3171,7 +3171,7 @@
     ],
     "fare": {
      "n": 13,
-     "median": 9969,
+     "median": 9761,
      "low": 7408,
      "enough": true
     },
@@ -3605,10 +3605,10 @@
     ],
     "fest": [],
     "fare": {
-     "n": 7,
-     "median": 8549,
-     "low": 5630,
-     "enough": false
+     "n": 10,
+     "median": 7918,
+     "low": 5478,
+     "enough": true
     },
     "areas": [
      {
@@ -4027,8 +4027,8 @@
     ],
     "fest": [],
     "fare": {
-     "n": 3,
-     "median": 8448,
+     "n": 2,
+     "median": 8052,
      "low": 7243,
      "enough": false
     },
@@ -4481,8 +4481,8 @@
      }
     ],
     "fare": {
-     "n": 5,
-     "median": 9889,
+     "n": 6,
+     "median": 10027,
      "low": 9367,
      "enough": false
     },
@@ -4965,8 +4965,8 @@
      }
     ],
     "fare": {
-     "n": 5,
-     "median": 10009,
+     "n": 4,
+     "median": 9612,
      "low": 6769,
      "enough": false
     },
@@ -6283,8 +6283,8 @@
      }
     ],
     "fare": {
-     "n": 3,
-     "median": 11062,
+     "n": 2,
+     "median": 12384,
      "low": 10679,
      "enough": false
     },
@@ -6831,7 +6831,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-25 07:37"
+   "generated": "2026-12-25 20:41"
   },
   "last": "2027-12-31",
   "partial": [

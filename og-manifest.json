@@ -69,7 +69,7 @@
    "slug": "toyama",
    "url": "/toyama/",
    "h1": "台灣飛富山機票，票價每天更新",
-   "title": "富山機票｜台灣飛富山最低 NT$8,184 單程含稅（2026年更新）"
+   "title": "富山機票｜中華航空直飛，班次與鄰近機場轉乘方案"
   },
   {
    "slug": "niigata",
@@ -93,7 +93,7 @@
    "slug": "okayama",
    "url": "/okayama/",
    "h1": "台灣飛岡山機票，票價每天更新",
-   "title": "岡山機票｜台灣虎航直飛，官網單程最低 NT$1,799（2026年更新）"
+   "title": "岡山機票｜直飛要 NT$11,172，飛大阪轉乘只要 NT$9,356"
   },
   {
    "slug": "yonago",
@@ -141,7 +141,7 @@
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$1,799（2026年更新）"
+   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$1,999（2026年更新）"
   },
   {
    "slug": "miyazaki",
@@ -171,7 +171,7 @@
    "slug": "miyakojima",
    "url": "/miyakojima/",
    "h1": "台灣飛宮古島機票，票價每天更新",
-   "title": "宮古島機票｜台灣飛宮古島最低 NT$4,920 單程含稅（2026年更新）"
+   "title": "宮古島機票｜星宇航空直飛，班次與鄰近機場轉乘方案"
   },
   {
    "slug": "akita",
@@ -726,22 +726,28 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-25-taichung-okinawa",
-   "url": "/deals/2026-12-25-taichung-okinawa/",
+   "slug": "deals-2026-12-26-taichung-okinawa",
+   "url": "/deals/2026-12-26-taichung-okinawa/",
    "h1": "台中飛沖繩 NT$4,827 來回含稅｜台灣虎航 01/04 出發",
    "title": "台中飛沖繩 NT$4,827 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-25-taipei-tokyo",
-   "url": "/deals/2026-12-25-taipei-tokyo/",
+   "slug": "deals-2026-12-26-taipei-tokyo",
+   "url": "/deals/2026-12-26-taipei-tokyo/",
    "h1": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發",
    "title": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發"
   },
   {
-   "slug": "deals-2026-12-25-kaohsiung-tokyo",
-   "url": "/deals/2026-12-25-kaohsiung-tokyo/",
+   "slug": "deals-2026-12-26-kaohsiung-tokyo",
+   "url": "/deals/2026-12-26-kaohsiung-tokyo/",
    "h1": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發",
    "title": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發"
+  },
+  {
+   "slug": "deals-2026-12-26-transfer-osaka-okayama",
+   "url": "/deals/2026-12-26-transfer-osaka-okayama/",
+   "h1": "飛大阪轉乘去岡山，比直飛省 NT$1,816",
+   "title": "飛大阪轉乘去岡山，比直飛省 NT$1,816"
   },
   {
    "slug": "apple-japan-price",
@@ -753,7 +759,7 @@
    "slug": "iphone-duo",
    "url": "/iphone-duo/",
    "h1": "iPhone Duo 在日本買划算嗎？",
-   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$6,691"
+   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$7,075"
   },
   {
    "slug": "japan-camera-price",
@@ -885,7 +891,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 4 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 3 組"
   },
   {
    "slug": "japan-card-register",
@@ -3117,7 +3123,7 @@
    "slug": "japan-disney-dpa",
    "url": "/japan-disney-dpa/",
    "h1": "東京迪士尼尊享卡（DPA）：多少錢、怎麼買、能不能退",
-   "title": "東京迪士尼尊享卡（DPA）多少錢、怎麼買：每次 1,000～3,500 円，入園後才能買（官網整理）"
+   "title": "東京迪士尼尊享卡（DPA）多少錢、怎麼買：每次 1,000～2,500 円，入園後才能買（官網整理）"
   },
   {
    "slug": "japan-smart-ex",
@@ -3399,7 +3405,7 @@
    "slug": "en-japan-disney-dpa",
    "url": "/en/japan-disney-dpa/",
    "h1": "Tokyo Disney Premier Access (DPA): prices, how to buy, refunds",
-   "title": "Tokyo Disney Premier Access (DPA): ¥1,000 to ¥3,500 Each Time, Only After You Enter the Park (From the Official Site)"
+   "title": "Tokyo Disney Premier Access (DPA): ¥1,000 to ¥2,500 Each Time, Only After You Enter the Park (From the Official Site)"
   },
   {
    "slug": "en-japan-driving-habits",
