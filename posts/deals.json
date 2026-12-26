@@ -1,12 +1,12 @@
 [
  {
   "slug": "2026-12-27-taichung-okinawa",
-  "title": "台中飛沖繩 NT$5,326 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台中飛沖繩 NT$4,826 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 5326,
+  "price": 4826,
   "air": "台灣虎航",
   "dep": "2027-01-04",
   "ret": "2027-01-07",
@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,446（24 天有紀錄），這張低 44%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,401（24 天有紀錄），這張低 49%"
   ],
   "med": 10353,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -26,41 +26,12 @@
    "days": 29
   },
   "mbase": {
-   "avg": 9446,
+   "avg": 9401,
    "days": 24,
    "month": 1
   },
   "rank": 1,
   "n": 66
- },
- {
-  "slug": "2026-12-27-taipei-fukuoka",
-  "title": "台北飛福岡 NT$7,555 來回含稅｜台灣虎航 01/18 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 7555,
-  "air": "台灣虎航",
-  "dep": "2027-01-18",
-  "ret": "2027-01-22",
-  "stops": "轉機 2 次",
-  "cls": "lcc",
-  "reasons": [
-   "這條航線平常最低落在 NT$8,308–NT$9,862，這張是近期 12 筆紀錄中第 1 低"
-  ],
-  "med": 13931,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-18&inbound=FUK-TPE&returnDate=2027-01-22&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 8308,
-   "hi": 9862,
-   "days": 6
-  },
-  "mbase": null,
-  "rank": 1,
-  "n": 12
  },
  {
   "slug": "2026-12-27-taipei-tokyo",
@@ -94,6 +65,35 @@
   },
   "rank": 2,
   "n": 33
+ },
+ {
+  "slug": "2026-12-27-taipei-fukuoka",
+  "title": "台北飛福岡 NT$8,008 來回含稅｜台灣虎航 01/18 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 8008,
+  "air": "台灣虎航",
+  "dep": "2027-01-18",
+  "ret": "2027-01-22",
+  "stops": "轉機 2 次",
+  "cls": "lcc",
+  "reasons": [
+   "這條航線平常最低落在 NT$8,308–NT$9,862，這張是近期 12 筆紀錄中第 1 低"
+  ],
+  "med": 13931,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-18&inbound=FUK-TPE&returnDate=2027-01-22&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 8308,
+   "hi": 9862,
+   "days": 6
+  },
+  "mbase": null,
+  "rank": 1,
+  "n": 12
  },
  {
   "slug": "2026-12-27-kaohsiung-tokyo",
