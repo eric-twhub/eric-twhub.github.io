@@ -7,7 +7,7 @@
 # 中文版的「熊本機票（高雄、台南直飛）」連結是台灣出發的資訊，英文版不放；Klook 不在文字裡點名（Agoda、Booking.com、KKday 照列）。
 # 中文版沒有商品版位，英文版也不放訂房廣告。
 if 'KO' in globals() and '_ko_f' in globals():
-    _EKO_OF = '9c04451c'
+    _EKO_OF = 'e0ad6515'
 
     _eko_md = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}'
     _eko_ymd = lambda d: f'{_EN_MONTH[d.month - 1]} {d.day}, {d.year}'
@@ -51,11 +51,12 @@ if 'KO' in globals() and '_ko_f' in globals():
      'Yukoyuko（ゆこゆこ）': ('Yukoyuko', '', 'ゆこゆこ', ''),
      'e-myholiday（スカイツアーズ）': ('e-myholiday', 'Sky Tours, ', 'スカイツアーズ', ''),
      'Jumbo Tours（ジャンボツアーズ）': ('Jumbo Tours', '', 'ジャンボツアーズ', ''),
+     'ふるなびトラベル（アイモバイル）': ('Furunavi Travel', 'i-mobile, ', 'ふるなびトラベル', ''),
      'イーウェル（企業福利 WELBOX）': ('Ewel', '', 'イーウェル', '; WELBOX, an employee-benefits service'),
      'NAVITIME（ナビタイムジャパン）': ('NAVITIME', '', 'ナビタイムジャパン', ''),
      '令和トラベル': ('Reiwa Travel', '', '令和トラベル', ''),
     }
-    _EKO_ST = {'完売': 'Sold out', '販売中': 'On sale', '販売開始前': 'Not on sale yet', '販売前': 'Not on sale yet'}
+    _EKO_ST = {'完売': 'Sold out', '販売中': 'On sale', '販売開始前': 'Not on sale yet', '販売前': 'Not on sale yet', '-': "Listed as '-'"}
     # 官方沒寫或寫法不同的事：中文原句 → 英文
     _EKO_UNK = {
      '日本媒體寫「1 晚最多 2 萬日圓」，官方特設網站寫的是「每一份旅行契約、每人」2 萬日圓。以官方為準：上限算每人每趟，住幾晚都一樣。':
