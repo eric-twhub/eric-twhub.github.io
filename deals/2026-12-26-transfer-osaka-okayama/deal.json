@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "slug": "2026-12-26-transfer-osaka-okayama",
- "generated": "2026-12-26 06:19",
+ "generated": "2026-12-26 10:46",
  "kind": "transfer",
  "city": "okayama",
  "via": "osaka",
- "own": 11172,
+ "own": 11168,
  "fare": {
   "o": "TPE",
   "d": "OSA",
@@ -35,5 +35,5 @@
  "mode": "山陽新幹線",
  "tm": "約 35–50 分",
  "total": 9356,
- "save": 1816
+ "save": 1812
 }
