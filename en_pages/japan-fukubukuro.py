@@ -4,7 +4,7 @@
 # _EFK_OF 是翻譯當時 fukubukuro.json（不含 _ 開頭的註解與 checked）的雜湊：中文改了會印「英文版待更新」。
 # 一晚怎麼排、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。中文版沒有平台商品，英文版也不放。
 if 'FKB' in globals():
-    _EFK_OF = 'e2bf947d'
+    _EFK_OF = '0ea36e52'
     _efk_src = {k: v for k, v in FKB.items() if not k.startswith('_') and k != 'checked'}
     _efk_h = hashlib.sha1(json.dumps(_efk_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _efk_h != _EFK_OF:
@@ -76,6 +76,12 @@ if 'FKB' in globals():
                    'rows': [("New Year's Day hours", 'Most stores, including Shinjuku West Exit main store, Akiba, Umeda, Kyoto, Sapporo and Hakata: Jan 1, 8:00 to 21:00. Chiba opens at 10:00; Keikyu Kamiooka is closed on Jan 1'),
                             ('Lucky box day', "The boxes (officially 'New Year\'s money boxes', お年玉箱) go on sale on Jan 1 at most stores; Sendai and Keikyu Kamiooka on Jan 2"),
                             ('Note', "Yodobashi says it may open earlier on New Year's Day depending on the situation; normal hours return on Jan 4")]},
+     'donki': {'name': 'Don Quijote', 'when': 'From Jan 1 (to Jan 7 at Don Quijote, Jan 11 at MEGA Don Quijote)', 'how': 'Buy in store, while stocks last',
+               'price': 'For example ¥3,300 (BOTANIST hair care set) and ¥165,000 (65-inch TV set), both including tax; the cheapest is a ¥1,000 (before tax) surprise bag',
+               'rows': [('Which stores', 'About 400 Don Quijote and MEGA Don Quijote stores sell about 300 kinds of bags; about 850 stores across the group open on Jan 1 (some excluded, hours vary by store)'),
+                        ('Price range', '¥1,000 to ¥1,000,000 before tax, with more than 140 kinds of electronics bags; the Louis Vuitton 7-piece set and the 65-inch TV set are order-only and limited nationwide'),
+                        ('Note', 'The BOTANIST bag is first come first served, 10 per store and one per person; some bags have purchase limits'),
+                        ('majica app', 'Buying a lucky bag as a majica app member from Jan 1 to 11 enters you in a draw for up to 12,200 points')]},
      'shimamura': {'name': 'Shimamura', 'when': 'HAPPY BAGs on sale now; lucky bags from the first sale', 'how': 'Buy in store',
                    'price': '¥1,100 to ¥5,500 including tax',
                    'rows': [('HAPPY BAG', 'On sale in store from Wed, Dec 16: clothes, socks, towels, bedding and everyday goods such as tissues'),
@@ -111,7 +117,7 @@ if 'FKB' in globals():
      '大丸京都「網路付款、1/3 店頭取貨」訂購 10:00 截止': "Daimaru Kyoto's 'pay online, pick up in store on Jan 3' orders close at 10:00",
      'Mister Donut 九州、沖縄、中四國開放網路預約（到 12/20）': 'Mister Donut online reservations open for Kyushu, Okinawa, Chugoku and Shikoku (until Dec 20)',
      'Mister Donut 店頭開賣（各店陸續）': 'Mister Donut in-store sales begin (store by store)',
-     '友都八喜 8:00、Bic Camera 10:00 初賣；Komeda、Disney Store 店頭開賣；UNIQLO 新年祭（多數店元旦休）；多數百貨休館': "First sales at Yodobashi (8:00) and Bic Camera (10:00); Komeda and Disney Store in-store sales begin; UNIQLO New Year sale (most stores closed on New Year's Day); most department stores are closed",
+     '友都八喜 8:00、Bic Camera 10:00 初賣；唐吉訶德約 400 家、Komeda、Disney Store 店頭開賣；UNIQLO 新年祭（多數店元旦休）；多數百貨休館': "First sales at Yodobashi (8:00) and Bic Camera (10:00); in-store sales begin at about 400 Don Quijote stores, Komeda and Disney Store; UNIQLO New Year sale (most stores closed on New Year's Day); most department stores are closed",
      'UNIQLO 年末祭滿 10,000 円送抱枕毯（到 12/31）': 'UNIQLO year-end sale: spend ¥10,000 for a free cushion blanket (until Dec 31)',
      '伊勢丹新宿 10:00 初賣': 'Isetan Shinjuku first sale at 10:00',
      '高島屋、阪急、大丸初賣；高島屋抽選福袋店頭應募（到 1/4）': "First sales at Takashimaya, Hankyu and Daimaru; in-store entries for Takashimaya's lottery bags (until Jan 4)",
@@ -192,7 +198,7 @@ if 'FKB' in globals():
     _efk_y = str(int(FKB['hide_after'][:4]))
     _efk_faq = [
      (f'When do {_efk_y} lucky bags go on sale in Japan?',
-      'It depends on the store. Ones you can buy in store: Mister Donut from Dec 28, store by store; Komeda\'s Coffee Jan 1 to 6; Disney Store from Jan 1; Yodobashi from 8:00 and Bic Camera from 10:00 on Jan 1. '
+      'It depends on the store. Ones you can buy in store: Mister Donut from Dec 28, store by store; Komeda\'s Coffee Jan 1 to 6; Disney Store from Jan 1; Yodobashi from 8:00 and Bic Camera from 10:00 on Jan 1; about 400 Don Quijote stores from Jan 1. '
       'Most department stores are closed on Jan 1: Isetan Shinjuku\'s first sale is on Jan 2, while Takashimaya, Hankyu and Daimaru only open on Jan 3.'),
      ('Can visitors buy a Starbucks lucky bag in Japan?',
       'Hardly. The Starbucks 2027 lucky bag is only sold by lottery on the Japanese online store and delivered, not sold in stores, and the lottery (Nov 4 to 15) has closed.'),
@@ -258,7 +264,7 @@ if 'FKB' in globals():
         '<li><b>Arriving Dec 28 to 31</b>: Mister Donut starts selling from Dec 28, store by store, while stocks last; each store\'s start date is announced on Dec 11. '
         'The donut exchange cards in the bag work at any store in Japan, so you can use them during your trip.</li>'
         '<li><b>On New Year\'s Day</b>: most department stores are closed, and so are most UNIQLO stores. Yodobashi opens at 8:00 and Bic Camera at 10:00 for their first sales, '
-        'and Komeda\'s Coffee and Disney Store also sell bags from Jan 1.</li>'
+        'and Komeda\'s Coffee, Disney Store and Don Quijote also sell bags from Jan 1.</li>'
         '<li><b>Department stores on Jan 2</b>: Isetan Shinjuku\'s first sale starts at 10:00, one of the few on Jan 2; Takashimaya, Hankyu and Daimaru wait until Jan 3.</li>'
         '<li><b>Only in town for a day or two</b>: the coffee tickets in a Komeda bag only work at the store where you bought it, so skip it if you won\'t be back.</li>'
         '</ul>'

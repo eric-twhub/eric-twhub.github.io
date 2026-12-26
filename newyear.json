@@ -77,7 +77,7 @@
    "announced": "2026-12-03",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-20",
+   "recheck": "2026-12-29",
    "summary": "1/1、1/2 全館休（含なんばダイニングメゾン）；12/31 與 1/3 時間官網還沒寫（平日 10:00～20:00）"
   },
   {
@@ -164,17 +164,18 @@
    "name": "大丸心齋橋店",
    "jp": "大丸心斎橋店",
    "city": "osaka",
-   "kind": "rule",
+   "kind": "announced",
    "days": {
+    "2026-12-31": "全館 10:00～18:00",
     "2027-01-01": "休",
-    "2027-01-02": "休"
+    "2027-01-02": "休",
+    "2027-01-03": "全館 10:00～20:00"
    },
    "src": "https://www.daimaru.co.jp/shinsaibashi/hours.html",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-24",
-   "summary": "營業時間頁常設寫「元日・1月2日を除き、休まず営業」；12/31 與 1/3 時間還沒公布"
+   "summary": "12/31 提早到 18:00 打烊，元旦、1/2 休，1/3 起全館 10:00～20:00（本館 10 樓餐廳 11:00～22:00）"
   },
   {
    "cat": "dept",
@@ -209,7 +210,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-24",
+   "recheck": "2026-12-29",
    "summary": "營業時間頁常設寫元日、1/2 以外照常營業；12/31 與 1/3 時間還沒公布"
   },
   {
@@ -563,7 +564,7 @@
    "announced": "2026-10-30",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-21",
+   "recheck": "2026-12-30",
    "summary": "不通宵；末班後只有大阪環狀線與夢咲線（往 USJ）有臨時車，其他路線沒有；詳細時刻 12/21 左右公開",
    "short": "JR 西日本"
   },
@@ -789,17 +790,16 @@
    "kind": "announced",
    "days": {
     "2026-12-30": "土休日ダイヤ",
-    "2026-12-31": "土休日ダイヤ（跨年臨時列車時刻之後公布）",
-    "2027-01-01": "土休日ダイヤ",
+    "2026-12-31": "土休日ダイヤ（末班後到元旦 2 點多有臨時車，不是通宵）",
+    "2027-01-01": "土休日ダイヤ；0 點～2 點多全線跨年臨時車 30 班",
     "2027-01-02": "土休日ダイヤ",
     "2027-01-03": "土休日ダイヤ"
    },
-   "src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/1215/0701.html",
-   "announced": "2026-12-15",
+   "src": "https://subway.city.fukuoka.lg.jp/topics/detail.php?id=2392",
+   "announced": "2026-12-21",
    "last_year_src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa7_dayori/1215/0701.html",
    "last_year_announced": "2025-12-15",
-   "recheck": "2026-12-24",
-   "summary": "12/30～1/3 跑假日班表。跨年臨時列車的時刻，市政府寫決定後會在地下鐵官網公布（去年是元旦 0～2 點加開，不是通宵）"
+   "summary": "12/30～1/3 跑假日班表，這幾天沒有深夜加開的 Midnight Train。跨年不通宵：元旦 0 點到 2 點多全線開臨時車 30 班（空港線、箱崎線 20 班，七隈線 10 班），時刻表在官網 PDF"
   },
   {
    "cat": "rail",
@@ -817,9 +817,8 @@
    "announced": "2026-12-01",
    "last_year_src": "https://www.nishitetsu.co.jp/ja/news/news20251210/main/0/link/25_090.pdf",
    "last_year_announced": "2025-12-10",
-   "recheck": "2026-12-20",
    "short": "西鐵電車",
-   "summary": "12/31 末班車後到 1/1 首班車前，天神大牟田線各站～太宰府開 29 班臨時電車，西鐵福岡（天神）～太宰府約 30 分一班。1/1～1/3 開太宰府直通急行「初詣號」，每天 29 班。12/30～1/3 的一般班表和西鐵巴士的年末年始班次，官方寫 12/17 起公布。"
+   "summary": "12/31 末班車後到 1/1 首班車前，天神大牟田線各站～太宰府開 29 班臨時電車，西鐵福岡（天神）～太宰府約 30 分一班。1/1～1/3 開太宰府直通急行「初詣號」，每天 29 班。12/17 公布的班表：天神大牟田線 12/29～31 跑假日班表、1/1～1/3 跑正月班表；福岡地區路線巴士 12/31～1/3 跑特別班表。博多、福岡機場往太宰府的巴士「旅人」1/1～1/3 全部停駛。"
   },
   {
    "cat": "subway",
@@ -873,7 +872,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-19",
+   "recheck": "2026-12-29",
    "note": "年末年始班表還沒公布"
   },
   {
@@ -915,14 +914,16 @@
    "name": "成田機場年末年始旅客推估",
    "jp": "年末年始の旅客推計について（成田国際空港）",
    "city": "tokyo",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.narita-airport.jp/ja/company/media-center/news/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-26": "國際線出境最多（推估 56,900 人）",
+    "2027-01-03": "國際線入境最多（推估 55,700 人）"
+   },
+   "src": "https://www.narita-airport.jp/files/f0cc99ba6e3b2abfd203a11d0d94a7247bf0b4259186b9b91feb0e2f049e15e0",
+   "announced": "2026-12-23",
    "last_year_src": "https://www.narita-airport.jp/files/613c0e71c8d6b46cb485a7f270b53494b4408cdbd7ccddfdeea1198d4b1a0afd",
    "last_year_announced": "2025-12-24",
-   "recheck": "2026-12-22",
-   "note": "今年的推估還沒公布。去年出境高峰是 12/28，機場呼籲搭大眾運輸、提早到"
+   "summary": "12/25～1/3 國際線出入境推估約 103 萬人，比去年同期多 1.5%。出境第二多是 12/27，入境第二多是 1/2。機場呼籲搭大眾運輸、提早到"
   },
   {
    "cat": "deck",
@@ -1058,7 +1059,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-24",
+   "recheck": "2026-12-29",
    "note": "年末年始營業時間還沒公布；1/1 清晨有要買票的初日出活動（5:50～8:30）"
   },
   {
@@ -1072,7 +1073,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-24",
+   "recheck": "2026-12-29",
    "note": "年末年始營業時間還沒公布；1/1 有初日出特別營業（要先買票）"
   },
   {
@@ -1107,7 +1108,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-24",
+   "recheck": "2026-12-29",
    "note": "官網的特別營業日還是去年的內容，今年的還沒換上"
   },
   {
@@ -1533,14 +1534,19 @@
    "name": "西武池袋本店",
    "jp": "西武池袋本店",
    "city": "tokyo",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.sogo-seibu.jp/ikebukuro/",
+   "kind": "announced",
+   "days": {
+    "2026-12-30": "10:00～20:00",
+    "2026-12-31": "10:00～19:00",
+    "2027-01-01": "休",
+    "2027-01-02": "10:00～20:00",
+    "2027-01-03": "10:00～20:00"
+   },
+   "src": "https://www.sogo-seibu.jp/ikebukuro/topics/nenmatsunenshi-2026-2027",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
-   "note": null
+   "summary": "上面是本館地下 2 樓到 8 樓、別館（含無印良品、退稅櫃檯）的時間；地下美食街 12/30 到 21:00；1/4 起恢復平常營業"
   },
   {
    "cat": "dept",
@@ -1566,17 +1572,20 @@
    "name": "京王百貨店 新宿店",
    "jp": "京王百貨店 新宿店",
    "city": "tokyo",
-   "kind": "unverified",
+   "kind": "announced",
    "days": {
     "2026-12-29": "10:00～20:30（3 樓以上 10:00～20:00）",
-    "2026-12-30": "10:00～20:30（3 樓以上 10:00～20:00）"
+    "2026-12-30": "10:00～20:30（3 樓以上 10:00～20:00）",
+    "2026-12-31": "10:00～18:00（地下食品街 9:30 開）",
+    "2027-01-01": "休",
+    "2027-01-02": "9:30～18:00",
+    "2027-01-03": "10:00～20:00"
    },
    "src": "https://www.keionet.com/info/shinjuku/hours/",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-20",
-   "note": "官網只公布到 12/30（10:00～20:30，3 樓以上到 20:00），12/31 與元旦以後還沒公布"
+   "summary": "年內不休，元旦休，1/2 早上 9:30 開；1/3 起地下 1 樓到 2 樓 10:00～20:30（週日、假日到 20:00）、3 樓以上 10:00～20:00"
   },
   {
    "cat": "dept",
@@ -1589,7 +1598,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
+   "recheck": "2026-12-29",
    "note": null
   },
   {
@@ -1659,7 +1668,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
+   "recheck": "2026-12-29",
    "note": null
   },
   {
@@ -1673,7 +1682,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
+   "recheck": "2026-12-29",
    "note": null
   },
   {
@@ -1687,7 +1696,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
+   "recheck": "2026-12-29",
    "note": "各館分開公布，年末年始時間還沒公布"
   },
   {
@@ -1716,7 +1725,7 @@
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-22",
+   "recheck": "2026-12-29",
    "note": null
   },
   {

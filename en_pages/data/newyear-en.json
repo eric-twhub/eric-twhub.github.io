@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "12b16a0a",
+ "_of": "4ad28d9a",
  "items": {
   "LUMINE": {"_h": "a8b25d42",
    "name": "LUMINE",
@@ -55,10 +55,10 @@
    "days": {"2026-12-30": "10:00 to 20:00 (B1 9:00 to 20:00)", "2026-12-31": "10:00 to 17:00 (B1 9:00 to 18:00, tax-free counter 10:00 to 18:00)", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "9:30 to 20:00"},
    "summary": "On Dec 31 the regular floors close at 17:00, an hour before the basement food floor"
   },
-  "大丸心齋橋店": {"_h": "757fdc9c",
+  "大丸心齋橋店": {"_h": "71207df4",
    "name": "Daimaru Shinsaibashi",
-   "days": {"2027-01-01": "Closed", "2027-01-02": "Closed"},
-   "summary": "The store's hours page says it is open every day except Jan 1 and 2; hours for Dec 31 and Jan 3 aren't announced yet"
+   "days": {"2026-12-31": "Whole store 10:00 to 18:00", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "Whole store 10:00 to 20:00"},
+   "summary": "Closes early at 18:00 on Dec 31, closed Jan 1 and 2, and open 10:00 to 20:00 from Jan 3 (10F restaurants 11:00 to 22:00)"
   },
   "大丸東京店": {"_h": "e4eaa422",
    "name": "Daimaru Tokyo",
@@ -222,21 +222,16 @@
    "days": {"2026-12-29": "Toden tram: holiday timetable", "2026-12-30": "Subway and Nippori-Toneri Liner: weekend/holiday timetable; Toden tram: holiday timetable", "2026-12-31": "Same as Dec 30; no all-night service, last trains not later", "2027-01-01": "Same as Dec 30", "2027-01-02": "Same as Dec 30", "2027-01-03": "Same as Dec 30"},
    "summary": "The Asakusa, Mita, Shinjuku and Oedo lines run the weekend/holiday timetable Dec 30 to Jan 3; no all-night service on New Year's Eve"
   },
-  "福岡市地下鐵": {"_h": "c4820f58",
+  "福岡市地下鐵": {"_h": "d2adf61b",
    "name": "Fukuoka City Subway",
-   "days": {"2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable (New Year's Eve extra train times to be announced)", "2027-01-01": "Weekend/holiday timetable", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable"},
-   "summary": "Weekend/holiday timetable Dec 30 to Jan 3. The city says the times of the New Year's Eve extra trains will be posted on the subway website once decided (last year they ran between 0:00 and 2:00 on Jan 1, not all night)"
+   "days": {"2026-12-30": "Weekend/holiday timetable", "2026-12-31": "Weekend/holiday timetable (extra trains after the last train until about 2:00 on Jan 1, not all night)", "2027-01-01": "Weekend/holiday timetable; 30 New Year extra trains on all lines from 0:00 to about 2:00", "2027-01-02": "Weekend/holiday timetable", "2027-01-03": "Weekend/holiday timetable"},
+   "summary": "Weekend/holiday timetable Dec 30 to Jan 3, with no late-night Midnight Trains on those days. Not all night on New Year's Eve: 30 extra trains run on all lines from 0:00 to about 2:00 on Jan 1 (20 on the Airport and Hakozaki lines, 10 on the Nanakuma line); times are in a PDF on the official site"
   },
-  "西鐵電車、西鐵巴士": {"_h": "a58f5371",
+  "西鐵電車、西鐵巴士": {"_h": "546c61c7",
    "name": "Nishitetsu trains and buses",
    "short": "Nishitetsu trains",
-   "days": {
-    "2026-12-31": "All-night extra trains: 29 trains between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu",
-    "2027-01-01": "\"Hatsumode\" through express to Dazaifu, 29 trains a day (from Nishitetsu Fukuoka (Tenjin) every 30 minutes, roughly 9:00 to 16:00)",
-    "2027-01-02": "\"Hatsumode\" express, 29 trains a day",
-    "2027-01-03": "\"Hatsumode\" express, 29 trains a day"
-   },
-   "summary": "From after the last train on Dec 31 until the first train on Jan 1, 29 extra trains run between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu. Jan 1 to 3, the \"Hatsumode\" through express to Dazaifu runs 29 trains a day. Nishitetsu says the regular Dec 30 to Jan 3 train timetable and the New Year bus schedules will be posted from Dec 17"
+   "days": {"2026-12-31": "All-night extra trains: 29 trains between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu", "2027-01-01": "\"Hatsumode\" through express to Dazaifu, 29 trains a day (from Nishitetsu Fukuoka (Tenjin) every 30 minutes, roughly 9:00 to 16:00)", "2027-01-02": "\"Hatsumode\" express, 29 trains a day", "2027-01-03": "\"Hatsumode\" express, 29 trains a day"},
+   "summary": "From after the last train on Dec 31 until the first train on Jan 1, 29 extra trains run between Tenjin Omuta Line stations and Dazaifu, about every 30 minutes between Nishitetsu Fukuoka (Tenjin) and Dazaifu. From Jan 1 to 3 the \"Hatsumode\" through express to Dazaifu runs 29 times a day. Under the timetable announced on Dec 17, the Tenjin Omuta Line runs a weekend/holiday timetable Dec 29 to 31 and a New Year timetable Jan 1 to 3; Fukuoka-area local buses run a special timetable Dec 31 to Jan 3. The \"Tabito\" bus to Dazaifu from Hakata and Fukuoka Airport doesn't run at all from Jan 1 to 3"
   },
   "橫濱市營地下鐵": {"_h": "b5d127b7",
    "name": "Yokohama Municipal Subway",
@@ -275,11 +270,11 @@
    "days": {"2026-12-29": "Tokaido Shinkansen outbound peak", "2026-12-30": "JR East Shinkansen outbound peak", "2027-01-03": "Tokaido and JR East Shinkansen return peak"},
    "summary": "Both railways published on Dec 10 (bookings as of Dec 9). Tokaido Shinkansen: outbound peak Dec 29, return peak Jan 3. Nozomi and Hikari trains leaving Tokyo on the mornings of Dec 26, 29 and 30, and arriving in Tokyo on the afternoons of Jan 2 and 3, are the busiest; most other trains still have seats. From Dec 25 to Jan 5 every Nozomi car is reserved-seat only, with no unreserved cars. JR East (Tohoku, Hokuriku, Joetsu and other Shinkansen): outbound peak Dec 30, return peak Jan 3. Outbound trains on Dec 29 and 30 are nearly full except in the evening and at night, and return trains on Jan 2 and 3 are nearly full all day"
   },
-  "成田機場年末年始旅客推估": {"_h": "17847a8f",
+  "成田機場年末年始旅客推估": {"_h": "4eba932a",
    "name": "Narita Airport New Year passenger forecast",
    "jp": "",
-   "days": {},
-   "note": "This year's forecast isn't out yet. Last year departures peaked on Dec 28, and the airport asked travellers to come by public transport and arrive early"
+   "days": {"2026-12-26": "Busiest day for international departures (forecast 56,900)", "2027-01-03": "Busiest day for international arrivals (forecast 55,700)"},
+   "summary": "About 1.03 million international passengers are forecast from Dec 25 to Jan 3, 1.5% more than last year. The second-busiest days are Dec 27 for departures and Jan 2 for arrivals. The airport asks travellers to come by public transport and arrive early"
   },
   "東京晴空塔": {"_h": "312ca7b4",
    "name": "Tokyo Skytree",
@@ -446,11 +441,15 @@
    "days": {"2026-12-29": "10:30 to 20:00", "2026-12-30": "10:30 to 20:00", "2026-12-31": "10:00 to 18:00", "2027-01-01": "Closed", "2027-01-02": "Closed", "2027-01-03": "10:00 to 19:00"},
    "summary": "Closed Jan 1 and 2, open from Jan 3; the 8th-floor restaurants also close at 18:00 on Dec 31"
   },
-  "西武池袋本店": {"_h": "a8b25d42", "name": "Seibu Ikebukuro Main Store", "days": {}},
-  "京王百貨店 新宿店": {"_h": "84ff8654",
+  "西武池袋本店": {"_h": "6da102cd",
+   "name": "Seibu Ikebukuro Main Store",
+   "days": {"2026-12-30": "10:00 to 20:00", "2026-12-31": "10:00 to 19:00", "2027-01-01": "Closed", "2027-01-02": "10:00 to 20:00", "2027-01-03": "10:00 to 20:00"},
+   "summary": "These are the hours for the main building B2 to 8F and the annex (including MUJI and the tax-free counter); the basement food hall stays open until 21:00 on Dec 30; normal hours return on Jan 4"
+  },
+  "京王百貨店 新宿店": {"_h": "cba94a24",
    "name": "Keio Department Store Shinjuku",
-   "days": {"2026-12-29": "10:00 to 20:30 (3F and up 10:00 to 20:00)", "2026-12-30": "10:00 to 20:30 (3F and up 10:00 to 20:00)"},
-   "note": "The official site only lists hours up to Dec 30 (10:00 to 20:30, 3F and up until 20:00); Dec 31 and New Year's Day onward aren't out yet"
+   "days": {"2026-12-29": "10:00 to 20:30 (3F and up 10:00 to 20:00)", "2026-12-30": "10:00 to 20:30 (3F and up 10:00 to 20:00)", "2026-12-31": "10:00 to 18:00 (basement food floor from 9:30)", "2027-01-01": "Closed", "2027-01-02": "9:30 to 18:00", "2027-01-03": "10:00 to 20:00"},
+   "summary": "Open every day through the end of the year, closed Jan 1, and open from 9:30 on Jan 2; from Jan 3, B1 to 2F 10:00 to 20:30 (20:00 on Sundays and holidays) and 3F and up 10:00 to 20:00"
   },
   "小田急百貨店 新宿店": {"_h": "aec161bf",
    "name": "Odakyu Department Store Shinjuku",
