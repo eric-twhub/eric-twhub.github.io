@@ -9,7 +9,7 @@
    "slug": "tokyo",
    "url": "/tokyo/",
    "h1": "台灣飛東京機票，票價每天更新",
-   "title": "東京機票｜台灣飛東京最低 NT$7,505 來回含稅（2026年更新）"
+   "title": "東京機票｜台灣飛東京最低 NT$7,775 來回含稅（2026年更新）"
   },
   {
    "slug": "osaka",
@@ -27,7 +27,7 @@
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$8,308 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$7,555 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -45,7 +45,7 @@
    "slug": "sendai",
    "url": "/sendai/",
    "h1": "台灣飛仙台機票，票價每天更新",
-   "title": "仙台機票｜台灣虎航直飛，官網單程最低 NT$3,999（2026年更新）"
+   "title": "仙台機票｜台灣飛仙台最低 NT$5,699 單程含稅（2026年更新）"
   },
   {
    "slug": "hakodate",
@@ -87,7 +87,7 @@
    "slug": "hiroshima",
    "url": "/hiroshima/",
    "h1": "台灣飛廣島機票，票價每天更新",
-   "title": "廣島機票｜中華航空直飛，班次與鄰近機場轉乘方案"
+   "title": "廣島機票｜台灣飛廣島最低 NT$6,793 單程含稅（2026年更新）"
   },
   {
    "slug": "okayama",
@@ -135,13 +135,13 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜台灣虎航直飛，官網單程最低 NT$2,099（2026年更新）"
+   "title": "熊本機票｜台灣虎航直飛，官網單程最低 NT$1,799（2026年更新）"
   },
   {
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$2,199（2026年更新）"
+   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$1,999（2026年更新）"
   },
   {
    "slug": "miyazaki",
@@ -726,26 +726,32 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-26-taichung-okinawa",
-   "url": "/deals/2026-12-26-taichung-okinawa/",
+   "slug": "deals-2026-12-27-taichung-okinawa",
+   "url": "/deals/2026-12-27-taichung-okinawa/",
    "h1": "台中飛沖繩 NT$5,326 來回含稅｜台灣虎航 01/04 出發",
    "title": "台中飛沖繩 NT$5,326 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-26-taipei-tokyo",
-   "url": "/deals/2026-12-26-taipei-tokyo/",
-   "h1": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發",
-   "title": "台北飛東京 NT$7,510 來回含稅｜台灣虎航 12/28 出發"
+   "slug": "deals-2026-12-27-taipei-fukuoka",
+   "url": "/deals/2026-12-27-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$7,555 來回含稅｜台灣虎航 01/18 出發",
+   "title": "台北飛福岡 NT$7,555 來回含稅｜台灣虎航 01/18 出發"
   },
   {
-   "slug": "deals-2026-12-26-kaohsiung-tokyo",
-   "url": "/deals/2026-12-26-kaohsiung-tokyo/",
+   "slug": "deals-2026-12-27-taipei-tokyo",
+   "url": "/deals/2026-12-27-taipei-tokyo/",
+   "h1": "台北飛東京 NT$7,959 來回含稅｜泰國亞洲航空 01/13 出發",
+   "title": "台北飛東京 NT$7,959 來回含稅｜泰國亞洲航空 01/13 出發"
+  },
+  {
+   "slug": "deals-2026-12-27-kaohsiung-tokyo",
+   "url": "/deals/2026-12-27-kaohsiung-tokyo/",
    "h1": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發",
    "title": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發"
   },
   {
-   "slug": "deals-2026-12-26-transfer-osaka-okayama",
-   "url": "/deals/2026-12-26-transfer-osaka-okayama/",
+   "slug": "deals-2026-12-27-transfer-osaka-okayama",
+   "url": "/deals/2026-12-27-transfer-osaka-okayama/",
    "h1": "飛大阪轉乘去岡山，比直飛省 NT$1,812",
    "title": "飛大阪轉乘去岡山，比直飛省 NT$1,812"
   },
@@ -759,7 +765,7 @@
    "slug": "iphone-duo",
    "url": "/iphone-duo/",
    "h1": "iPhone Duo 在日本買划算嗎？",
-   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$7,075"
+   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$7,020"
   },
   {
    "slug": "japan-camera-price",
@@ -2702,8 +2708,8 @@
   {
    "slug": "japan-night-observation-decks",
    "url": "/japan-night-observation-decks/",
-   "h1": "晚上開到 21 點以後的觀景台：116 處",
-   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 116 處看夜景（可以選日期）"
+   "h1": "晚上開到 21 點以後的觀景台：115 處",
+   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 115 處看夜景（可以選日期）"
   },
   {
    "slug": "osaka-nightlife",
@@ -2817,7 +2823,7 @@
    "slug": "tokyo-yakatabune",
    "url": "/tokyo/yakatabune/",
    "h1": "東京屋形船：2 個人也能坐的晚餐遊船",
-   "title": "東京屋形船怎麼訂：2 人就能坐的併船 5 家比較、每人 13,000 円起、12 月台場花火"
+   "title": "東京屋形船怎麼訂：2 人就能坐的併船 5 家比較、每人 13,000 円起"
   },
   {
    "slug": "japan-pachinko",
@@ -4556,8 +4562,8 @@
   {
    "slug": "en-japan-night-observation-decks",
    "url": "/en/japan-night-observation-decks/",
-   "h1": "Night views in Japan: 116 observation decks open after 9 pm",
-   "title": "Best Night Views in Japan: 116 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
+   "h1": "Night views in Japan: 115 observation decks open after 9 pm",
+   "title": "Best Night Views in Japan: 115 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
   },
   {
    "slug": "en-okinawa-churasun6",
@@ -4965,7 +4971,7 @@
    "slug": "en-tokyo-yakatabune",
    "url": "/en/tokyo/yakatabune/",
    "h1": "Yakatabune in Tokyo: dinner cruises you can book for two",
-   "title": "Yakatabune in Tokyo: Shared Dinner Cruises for Two, 5 Operators Compared, from ¥13,000 per Person, Plus December Odaiba Fireworks"
+   "title": "Yakatabune in Tokyo: Shared Dinner Cruises for Two, 5 Operators Compared, from ¥13,000 per Person"
   },
   {
    "slug": "en-japan-tomamu-ice-village",
