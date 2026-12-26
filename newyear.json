@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-26",
  "_說明": "日本跨年 2026～27 店家、銀行、郵局、交通、付費景點 12/29～1/4 營業與班次。kind：announced＝業者自己的 2026-27 公告或官網日曆；rule＝官網常設規則或法令；unverified＝還沒公布或讀不到，days 留空，不可拿去年的時間填。days 只放來源寫明的日期；summary 裡標「推算」的是照常規推，不是公告。announced 為頁面標示的公告日，null 表示頁面沒寫日期。範圍依 12/2 協議只含營業時間與班次，不含倒數、初詣、除夜の鐘、初日の出特別營業、燈飾。 給讀者看的文字：announced／rule 用 summary，unverified 用 note（null 就自動寫「還沒公布」加去年公布日）。recheck 是回查日，建置時過期會提醒。",
  "items": [
   {
@@ -889,7 +889,7 @@
    "announced": "2026-10-22",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-26",
+   "recheck": "2026-12-30",
    "summary": "不通宵；末班車之後首都圈 6 條路線開臨時車。各線臨時車的時刻 12/7 起可以在 JR 東日本的時刻查詢看到",
    "short": "JR 東日本"
   },
@@ -908,7 +908,6 @@
    "announced": "2026-12-10",
    "last_year_src": "https://www.jreast.co.jp/press/2025/20251216_ho01.pdf ; https://jr-central.co.jp/news/release/_pdf/000044810.pdf",
    "last_year_announced": "2025-12-16",
-   "recheck": "2026-12-26",
    "summary": "兩家都在 12/10 公布（12/9 的預約數）。東海道新幹線：下行高峰 12/29、上行高峰 1/3，東京站 12/26、29、30 上午發車與 1/2、3 下午到站的「のぞみ」「ひかり」比較擠，其他班次多半還有位子；12/25～1/5「のぞみ」全車對號座，沒有自由座。JR 東日本（東北、北陸、上越等新幹線）：下行高峰 12/30、上行高峰 1/3；12/29～30 下行除了傍晚和晚上幾乎客滿，1/2～3 上行整天幾乎客滿"
   },
   {
@@ -1238,14 +1237,13 @@
    "name": "Seven 銀行 ATM",
    "jp": "セブン銀行",
    "city": "all",
-   "kind": "unverified",
+   "kind": "announced",
    "days": {},
-   "src": "https://www.sevenbank.co.jp/personal/atm/",
-   "announced": null,
+   "src": "https://www.sevenbank.co.jp/support/info_topics174.html",
+   "announced": "2026-12-23",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-26",
-   "note": "沒有今年的專門公告；官網常設說明寫 ATM 照常運作，但能用的時段依發卡銀行而定"
+   "summary": "12/23 公告：年末年始 ATM 能用的時段和服務依發卡的金融機構而定，要問各家；公告沒寫 Seven 銀行 ATM 本身暫停"
   },
   {
    "cat": "theme",
@@ -1307,14 +1305,15 @@
    "name": "唐吉訶德",
    "jp": "ドン・キホーテ（PPIH）",
    "city": "all",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://ppih.co.jp/news/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2027-01-01": "營業（集團約 850 家，一部分店除外，時間各店不同）"
+   },
+   "src": "https://ppih.co.jp/news/pdf/news_261223_newyearsale.pdf",
+   "announced": "2026-12-23",
    "last_year_src": "https://ppih.co.jp/news/pdf/news_251224_hatsu-uri.pdf",
    "last_year_announced": "2025-12-24",
-   "recheck": "2026-12-24",
-   "note": "元旦營業店數還沒公布；去年 12/24 公布，當時約 660 家元旦營業"
+   "summary": "PPIH 集團（唐吉訶德、MEGA 唐吉訶德、APITA、PIAGO 等）約 850 家元旦營業；唐吉訶德約 400 家元旦起賣福袋（到 1/7，MEGA 唐吉訶德到 1/11）"
   },
   {
    "cat": "electronics",
@@ -1340,14 +1339,18 @@
    "name": "Yodobashi Camera",
    "jp": "ヨドバシカメラ",
    "city": "all",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.yodobashi.com/ec/store/list/",
-   "announced": null,
+   "kind": "announced",
+   "days": {
+    "2026-12-31": "9:30～21:00（上野、錦糸町、京都、博多、札幌等到 20:00）",
+    "2027-01-01": "8:00～21:00（札幌、新潟等到 20:00；千葉 10:00 開；京急上大岡休）",
+    "2027-01-02": "9:30～21:00",
+    "2027-01-03": "9:30～21:00"
+   },
+   "src": "https://www.yodobashi.com/ec/support/news/2612040033654/index.html",
+   "announced": "2026-12-17",
    "last_year_src": null,
    "last_year_announced": "2025-12-23",
-   "recheck": "2026-12-23",
-   "note": null
+   "summary": "上面是新宿西口本店、新宿東口、池袋、Akiba、橫濱、梅田、京都、博多等主要店（平常 9:30～22:00），元旦視狀況可能提早開門；1/4 起恢復平常營業"
   },
   {
    "cat": "drug",
@@ -1692,14 +1695,15 @@
    "name": "UNIQLO",
    "jp": "ユニクロ",
    "city": "all",
-   "kind": "unverified",
-   "days": {},
-   "src": "https://www.uniqlo.com/jp/ja/",
+   "kind": "announced",
+   "days": {
+    "2027-01-01": "休（多數店）"
+   },
+   "src": "https://www.uniqlo.com/jp/ja/special-feature/nenmatsu-nenshi",
    "announced": null,
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-26",
-   "note": "沒有全連鎖統一的年末年始公告，各店時間看店舖頁"
+   "summary": "官方年末祭頁寫：年末年始有些店改營業時間，元日多數店休；各店時間看店舖頁"
   },
   {
    "cat": "discount",
@@ -1744,19 +1748,18 @@
    "city": "fukuoka",
    "kind": "announced",
    "days": {
-    "2026-12-29": "營業",
-    "2026-12-30": "營業",
-    "2026-12-31": "營業",
-    "2027-01-01": "營業",
-    "2027-01-02": "營業",
-    "2027-01-03": "營業"
+    "2026-12-29": "9:30～22:00（最後入館 21:30）",
+    "2026-12-30": "9:30～22:00（最後入館 21:30）",
+    "2026-12-31": "9:30～22:00（最後入館 21:30）",
+    "2027-01-01": "9:30～22:00（最後入館 21:30）",
+    "2027-01-02": "9:30～22:00（最後入館 21:30）",
+    "2027-01-03": "9:30～22:00（最後入館 21:30）"
    },
-   "src": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/1215/0701.html",
-   "announced": "2026-12-15",
+   "src": "https://www.fukuokatower.co.jp/event/archives/286",
+   "announced": "2026-12-17",
    "last_year_src": null,
    "last_year_announced": null,
-   "recheck": "2026-12-26",
-   "summary": "福岡市 12/15 的公告把福岡塔列在年末年始照常營業的設施；福岡塔官網沒有另外公告時間，平常 9:30～22:00（最後入場 21:30）"
+   "summary": "官網 12/17 公告年末年始照常營業、沒有休館日；1/1～1/11 晚上 17:00～23:00 有新年特別點燈，元旦 0:00～0:30 塔身也點燈"
   }
  ],
  "conflicts": [

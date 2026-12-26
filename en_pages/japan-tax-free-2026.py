@@ -50,9 +50,11 @@ if 'TF_D' in globals() and os.path.exists('refund-fees.json'):
                                        'Apply on J-TaxRefund within 180 days of purchase.', 'UNIQLO official FAQ (in Japanese)')),
      'GU': ('GU', 'd26b66c8', ('About 10%', 'The refund amount', 'About ¥900', "Deducted by the refund operator (J&J). The Japanese page doesn't say what it is calculated on; the English page says it comes off the refund.",
                                'GU official FAQ (in Japanese)')),
-     '大丸・松坂屋': ('Daimaru and Matsuzakaya', '1f45b2e8', ('Up to 2.3%', 'The pre-tax purchase amount', 'At least ¥770',
+     '大丸・松坂屋': ('Daimaru and Matsuzakaya', '727d0b92', ('Up to 2.3%', 'The pre-tax purchase amount', 'At least ¥770',
                                                         'Deducted at refund. The Daimaru Tokyo, Shinsaibashi, Umeda, Kyoto, Kobe and Sapporo stores and Matsuzakaya Nagoya, Ueno and Shizuoka all use the same wording, '
-                                                        "as do the Chinese and English versions of the site for overseas visitors. In September it said 1.55%; from Nov 1 it became up to 2.3%.",
+                                                        "as do the Chinese and English versions of the site for overseas visitors. In September it said 1.55%; from Nov 1 it became up to 2.3%. "
+                                                        "For the refund itself the site lists only a credit card (noting that some cards can't be used, without saying which), UnionPay, Alipay and WeChat Pay: "
+                                                        "there's no cash option (Daimaru Tokyo, Shinsaibashi, Kyoto, Kobe and Sapporo store pages, checked Dec 26).",
                                                         'Daimaru Tokyo official site (in Japanese)')),
      '唐吉訶德': ('Don Quijote', 'a9933590', ('None', '', '¥1,000', "If you choose cash at the airport, the refund operator charges its own fee, amount not published. Register your refund method within 180 days of purchase. "
                                              "The group's press release adds that this may change without notice.", 'Don Quijote official tax-free guide (in Japanese)')),

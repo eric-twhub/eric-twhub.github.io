@@ -1,6 +1,6 @@
 {
  "_說明": "en_pages/japan-new-year-hours.py 用的英文對照，以 newyear.json 各項的中文 name（conflicts 用 item）為鍵。_of 是翻譯當時 newyear.json（不含 _ 開頭與 checked）的雜湊，中文改了建置會印「英文版待更新」。每項的 _h 是那一項 days、summary、note、kind、last_year_announced 的雜湊，對不上的那一項英文頁先不放。days 的鍵要和中文一樣；note 沒寫的 unverified 項目英文頁自動寫 Not announced yet 加去年公布日。jp 可覆寫卡片上的日文名（空字串就不顯示）；short 是清單裡用的短名；extra 是 JR 末班後臨時車那一行的說明。",
- "_of": "38dee227",
+ "_of": "12b16a0a",
  "items": {
   "LUMINE": {"_h": "a8b25d42",
    "name": "LUMINE",
@@ -363,10 +363,10 @@
    "days": {"2026-12-31": "Savings and insurance counters closed; mail counters vary by office", "2027-01-01": "Savings and insurance counters closed; mail counters vary by office", "2027-01-02": "Savings and insurance counters closed; mail counters vary by office", "2027-01-03": "Savings and insurance counters closed; mail counters vary by office"},
    "summary": "Japan Post Bank savings and insurance counters close after Dec 30 and reopen Jan 4. Which mail counters open Dec 26 to Jan 3, and their hours, are in Japan Post's prefecture-by-prefecture hours list (regular mail counters and the after-hours Yu-Yu counters keep different hours). On Jan 1 to 3, only ATMs that normally run on Sundays and holidays are available"
   },
-  "Seven 銀行 ATM": {"_h": "d8b64747",
+  "Seven 銀行 ATM": {"_h": "99d8ddec",
    "name": "Seven Bank ATMs",
    "days": {},
-   "note": "No notice for this season; the standing FAQ says the ATMs run as usual, but available hours depend on the card issuer"
+   "summary": "Seven Bank's Dec 23 notice says ATM hours and services over New Year depend on the bank that issued your card, so check with that bank; the notice doesn't say Seven Bank's own ATMs pause"
   },
   "三麗鷗彩虹樂園": {"_h": "8aa0f42c",
    "name": "Sanrio Puroland",
@@ -384,19 +384,20 @@
    "days": {},
    "summary": "The center in the Metropolitan Government Building closes over New Year (the official site doesn't give exact dates); the centers at Busta Shinjuku 3F (6:30 to 21:00), Haneda Airport Terminal 3 (24 hours) and Keisei Ueno are listed as open every day of the year"
   },
-  "唐吉訶德": {"_h": "db471070",
+  "唐吉訶德": {"_h": "3f1ac41d",
    "name": "Don Quijote",
-   "days": {},
-   "note": "The number of stores open on Jan 1 isn't announced yet; last year's notice came out on Dec 24, and about 660 stores opened on Jan 1 then"
+   "days": {"2027-01-01": "Open (about 850 group stores; some excluded, hours vary by store)"},
+   "summary": "Don Quijote's parent PPIH announced on Dec 23 that about 850 group stores (Don Quijote, MEGA Don Quijote, Apita, Piago and others) open on Jan 1, and about 400 Don Quijote stores sell lucky bags from Jan 1 (to Jan 7, or Jan 11 at MEGA Don Quijote)"
   },
   "Bic Camera": {"_h": "0f82acb5",
    "name": "Bic Camera",
    "days": {"2026-12-31": "10:00 to 19:00", "2027-01-01": "10:00 to 19:00", "2027-01-02": "10:00 to 20:00", "2027-01-03": "10:00 to 20:00"},
    "summary": "These are the Ikebukuro main store, Yurakucho, AKIBA, Shinjuku East Exit and Shibuya East Exit (usually 10:00 to 22:00). Namba stays open until 21:00 on Jan 2 and 3; Tenjin buildings 1 and 2 match the main Tokyo stores; Sapporo is open 10:00 to 18:00 on Dec 31, closed Jan 1 and 2, and open 9:30 to 19:30 on Jan 3. Stores inside department stores or station buildings (for example Nihombashi Mitsukoshi and Daimaru Shinsaibashi) are closed on New Year's Day; the official table lists every store"
   },
-  "Yodobashi Camera": {"_h": "0c19a0e6",
+  "Yodobashi Camera": {"_h": "4eba1840",
    "name": "Yodobashi Camera",
-   "days": {}
+   "days": {"2026-12-31": "9:30 to 21:00 (Ueno, Kinshicho, Kyoto, Hakata, Sapporo and some others close at 20:00)", "2027-01-01": "8:00 to 21:00 (Sapporo, Niigata and some others to 20:00; Chiba opens at 10:00; Keikyu Kamiooka closed)", "2027-01-02": "9:30 to 21:00", "2027-01-03": "9:30 to 21:00"},
+   "summary": "These are the main stores such as Shinjuku West Exit, Shinjuku East Exit, Ikebukuro, Akiba, Yokohama, Umeda, Kyoto and Hakata (usually 9:30 to 22:00); on Jan 1 they may open earlier depending on the crowd, and normal hours return on Jan 4"
   },
   "藥妝連鎖（松本清、SUNDRUG、大國、鶴羽、札幌藥妝）": {"_h": "89b87689",
    "name": "Drugstore chains: Matsumoto Kiyoshi, Sundrug, Daikoku Drug, Tsuruha, Sapporo Drug Store",
@@ -472,10 +473,10 @@
    "days": {"2026-12-30": "Main building B1 and B2 10:00 to 19:30", "2026-12-31": "10:00 to 17:00 (main building B1 and B2 9:00 to 18:00)", "2027-01-01": "Closed", "2027-01-02": "10:00 to 18:00", "2027-01-03": "Usual hours"},
    "summary": "Dec 31: main building floors 1 to 10 and the north building 10:00 to 17:00, basement floors B1 and B2 9:00 to 18:00; closed Jan 1; Jan 2 10:00 to 18:00; usual hours again from Jan 3 (normally 10:00 to 19:00, basement floors until 19:30)"
   },
-  "UNIQLO": {"_h": "7cf19e71",
+  "UNIQLO": {"_h": "5bbdba35",
    "name": "UNIQLO",
-   "days": {},
-   "note": "No chain-wide New Year notice; each store's hours are on its store page"
+   "days": {"2027-01-01": "Closed (most stores)"},
+   "summary": "UNIQLO's year-end sale page says some stores change their hours over New Year and most stores are closed on Jan 1; each store's hours are on its store page"
   },
   "無印良品": {"_h": "a8b25d42", "name": "MUJI", "days": {}},
   "日本環球影城 USJ": {"_h": "fd5a5df2",
@@ -484,10 +485,10 @@
    "days": {"2026-12-29": "8:00 to 21:30", "2026-12-30": "8:00 to 22:00", "2026-12-31": "9:00 to 17:00", "2027-01-01": "Official calendar shows 2:00 to 21:00", "2027-01-02": "9:00 to 20:00", "2027-01-03": "9:00 to 20:00", "2027-01-04": "9:00 to 20:00"},
    "summary": "Dec 31 9:00 to 17:00, an early close; for Jan 1 the official calendar shows 2:00 to 21:00, and USJ's calendar doesn't say what the early-morning opening is for; Jan 2 to 4 9:00 to 20:00. The official site says hours can change without notice"
   },
-  "福岡塔": {"_h": "f77c492a",
+  "福岡塔": {"_h": "14e2baaa",
    "name": "Fukuoka Tower",
-   "days": {"2026-12-29": "Open", "2026-12-30": "Open", "2026-12-31": "Open", "2027-01-01": "Open", "2027-01-02": "Open", "2027-01-03": "Open"},
-   "summary": "Fukuoka City's Dec 15 notice lists Fukuoka Tower among the facilities open over the New Year; the tower's own site has no separate notice of hours, and its usual hours are 9:30 to 22:00 (last entry 21:30)"
+   "days": {"2026-12-29": "9:30 to 22:00 (last entry 21:30)", "2026-12-30": "9:30 to 22:00 (last entry 21:30)", "2026-12-31": "9:30 to 22:00 (last entry 21:30)", "2027-01-01": "9:30 to 22:00 (last entry 21:30)", "2027-01-02": "9:30 to 22:00 (last entry 21:30)", "2027-01-03": "9:30 to 22:00 (last entry 21:30)"},
+   "summary": "The tower's Dec 17 notice says it keeps its usual hours over New Year with no closing days; a New Year light-up runs 17:00 to 23:00 from Jan 1 to 11, and the tower is also lit from 0:00 to 0:30 on Jan 1"
   }
  },
  "conflicts": {
