@@ -195,13 +195,13 @@
    "note": "Only until Christmas. Easy to combine with Marunouchi Naka-dori."
   },
   "六本木櫸木坂燈飾": {
-   "_of": "631c48ea",
+   "_of": "98053442",
    "name": "Roppongi Keyakizaka Illumination",
    "short": "Keyakizaka",
    "where": "About 400 m along Roppongi Keyakizaka-dori; about 3 min walk from Exit 1C of Roppongi Station (Hibiya Line)",
    "hours": "17:00 to 22:00",
    "fee": "Free",
-   "note": "White and blue lights with Tokyo Tower in the background. The nearby 66 Plaza illumination runs Nov 13 to Dec 25 until 24:00 (until 23:00 on the last day)."
+   "note": "White and blue lights with Tokyo Tower in the background. From Dec 26 it continues as the 'Winter Illumination' until Feb 14, 2027, still 17:00 to 22:00. The nearby 66 Plaza illumination runs Nov 13 to Dec 25 until 24:00 (until 23:00 on the last day)."
   },
   "東京中城聖誕燈光秀": {
    "_of": "7f80f3e9",
@@ -331,12 +331,12 @@
    "booking": "Online, only KKday sells tickets; also available at FamilyMart convenience stores. Prices, time slots and access are in the Tokyo Christmas markets guide"
   },
   "晴空塔跨年夜：展望台 22:30 關，元旦 0:00 起新年點燈": {
-   "_of": "9e9bfa8c",
+   "_of": "4a59f46e",
    "name": "Tokyo Skytree on New Year's Eve: decks close at 22:30, New Year lighting from 0:00 on Jan 1",
    "short": "Skytree New Year lighting",
    "where": "Tokyo Skytree; directly connected to Oshiage Station",
-   "hours": "Dec 29 to Dec 31 observation decks 9:00 to 22:30 (last entry 21:30); special New Year lighting on the tower Jan 1, 0:00 to 6:00; Jan 1 to Jan 2 observation decks 8:00 to 22:00",
-   "note": "You cannot be on the observation decks at midnight; you can only watch the 0:00 New Year lighting from below."
+   "hours": "Dec 29 to Dec 31 observation decks 9:00 to 22:30 (last entry 21:30); special New Year lighting on the tower Jan 1, 0:00 to 6:00; the New Year lighting returns Jan 1 and Jan 3, 17:45 to 24:00, and Jan 2, 17:45 to 24:00, is the Hokusai x Sanrio exhibition lighting (two designs alternating every 15 minutes); Jan 1 to Jan 2 observation decks 8:00 to 22:00",
+   "note": "You cannot be on the observation decks at midnight; you can only watch the 0:00 New Year lighting from below. Jan 1 to 3, the first 2,027 visitors each day on the 4F entrance floor get an original ema charm, while stocks last."
   },
   "增上寺除夜之鐘": {
    "_of": "68c1a61d",
