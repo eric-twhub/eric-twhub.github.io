@@ -1,6 +1,6 @@
 [
  {
-  "slug": "2026-12-27-taichung-okinawa",
+  "slug": "2026-12-28-taichung-okinawa",
   "title": "台中飛沖繩 NT$4,826 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
@@ -14,27 +14,60 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,323（21 天有紀錄），這張低 48%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,375（23 天有紀錄），這張低 49%"
   ],
-  "med": 10145,
+  "med": 10133,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7726,
-   "hi": 11508,
-   "days": 25
+   "lo": 6886,
+   "hi": 11773,
+   "days": 27
   },
   "mbase": {
-   "avg": 9323,
-   "days": 21,
+   "avg": 9375,
+   "days": 23,
    "month": 1
   },
   "rank": 1,
-  "n": 55
+  "n": 58
  },
  {
-  "slug": "2026-12-27-taipei-tokyo",
+  "slug": "2026-12-28-taipei-fukuoka",
+  "title": "台北飛福岡 NT$6,149 來回含稅｜台灣虎航 01/04 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 6149,
+  "air": "台灣虎航",
+  "dep": "2027-01-04",
+  "ret": "2027-01-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "1 月出發的票，每天最便宜的平均要 NT$8,454（6 天有紀錄），這張低 27%"
+  ],
+  "med": 13931,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 8308,
+   "hi": 9862,
+   "days": 8
+  },
+  "mbase": {
+   "avg": 8454,
+   "days": 6,
+   "month": 1
+  },
+  "rank": 1,
+  "n": 16
+ },
+ {
+  "slug": "2026-12-28-taipei-tokyo",
   "title": "台北飛東京 NT$7,959 來回含稅｜泰國亞洲航空 01/13 出發",
   "o": "台北",
   "c": "東京",
@@ -49,14 +82,14 @@
   "reasons": [
    "1 月出發的票，每天最便宜的平均要 NT$11,094（8 天有紀錄），這張低 28%"
   ],
-  "med": 12612,
+  "med": 12790,
   "url": "https://www.aviasales.com/search/TPE1301NRT20011?t=IT17998470001799874000000390TPEOKANRT18004500001800462300000265NRTTPE_98476deb911b475603045c354c3f0279_19983&search_date=24122026&expected_price_uuid=01a2a734-bdf3-8030-aa27-aec3b93f070c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OJnh-qB418L0_Dm9HWWY9w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7959&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 7959,
    "hi": 12275,
-   "days": 10
+   "days": 9
   },
   "mbase": {
    "avg": 11094,
@@ -64,10 +97,10 @@
    "month": 1
   },
   "rank": 2,
-  "n": 30
+  "n": 29
  },
  {
-  "slug": "2026-12-27-kaohsiung-tokyo",
+  "slug": "2026-12-28-kaohsiung-tokyo",
   "title": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發",
   "o": "高雄",
   "c": "東京",
@@ -80,23 +113,23 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 130 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 132 筆紀錄中第 1 低"
   ],
-  "med": 13891,
+  "med": 13899,
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9215,
    "hi": 13649,
-   "days": 26
+   "days": 27
   },
   "mbase": null,
   "rank": 1,
-  "n": 130
+  "n": 132
  },
  {
-  "slug": "2026-12-27-transfer-osaka-okayama",
+  "slug": "2026-12-28-transfer-osaka-okayama",
   "title": "飛大阪轉乘去岡山，比直飛省 NT$178",
   "o": "台灣",
   "c": "岡山",
