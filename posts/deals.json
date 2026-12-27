@@ -14,24 +14,24 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,492（24 天有紀錄），這張低 49%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,323（21 天有紀錄），這張低 48%"
   ],
-  "med": 10349,
+  "med": 10145,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 7726,
-   "hi": 11892,
-   "days": 29
+   "hi": 11508,
+   "days": 25
   },
   "mbase": {
-   "avg": 9492,
-   "days": 24,
+   "avg": 9323,
+   "days": 21,
    "month": 1
   },
   "rank": 1,
-  "n": 61
+  "n": 55
  },
  {
   "slug": "2026-12-27-taipei-tokyo",
@@ -47,9 +47,9 @@
   "stops": "轉機 1 次",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$10,811（8 天有紀錄），這張低 26%"
+   "1 月出發的票，每天最便宜的平均要 NT$11,094（8 天有紀錄），這張低 28%"
   ],
-  "med": 12839,
+  "med": 12612,
   "url": "https://www.aviasales.com/search/TPE1301NRT20011?t=IT17998470001799874000000390TPEOKANRT18004500001800462300000265NRTTPE_98476deb911b475603045c354c3f0279_19983&search_date=24122026&expected_price_uuid=01a2a734-bdf3-8030-aa27-aec3b93f070c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OJnh-qB418L0_Dm9HWWY9w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7959&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
@@ -59,12 +59,12 @@
    "days": 10
   },
   "mbase": {
-   "avg": 10811,
+   "avg": 11094,
    "days": 8,
    "month": 1
   },
   "rank": 2,
-  "n": 32
+  "n": 30
  },
  {
   "slug": "2026-12-27-kaohsiung-tokyo",
@@ -80,24 +80,20 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 140 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$9,215–NT$13,649，這張是近期 130 筆紀錄中第 1 低"
   ],
-  "med": 13831,
+  "med": 13891,
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9215,
    "hi": 13649,
-   "days": 29
+   "days": 26
   },
-  "mbase": {
-   "avg": 9648,
-   "days": 5,
-   "month": 12
-  },
+  "mbase": null,
   "rank": 1,
-  "n": 140
+  "n": 130
  },
  {
   "slug": "2026-12-27-transfer-osaka-okayama",

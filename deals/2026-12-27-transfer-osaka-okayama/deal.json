@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-27-transfer-osaka-okayama",
- "generated": "2026-12-27 15:09",
+ "generated": "2026-12-27 20:38",
  "kind": "transfer",
  "city": "okayama",
  "via": "osaka",
@@ -30,12 +30,7 @@
  "rate": 0.2071,
  "rate_at": "2026-12-26 08:02",
  "fare_gate": "Farera",
- "tc_alt": {
-  "price": 19687,
-  "airname": "日本航空",
-  "dep": "2026-12-27",
-  "total": 22361
- },
+ "tc_alt": null,
  "route": "新大阪 → 岡山",
  "mode": "山陽新幹線",
  "tm": "約 35–50 分",
