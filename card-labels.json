@@ -73,15 +73,15 @@
           "name": "行動支付"
         },
         {
-          "label": "前月帳單滿額加碼",
-          "name": "前月帳單滿 3 萬"
+          "label": "綁聯邦帳戶自扣加碼",
+          "name": "帳戶自扣"
         }
       ],
-      "act": "1.5% 行動支付要登錄，期間內一次即可",
-      "warn": "",
-      "pay": "1.5% 要用 Apple／Google Pay",
+      "act": "自扣、行動支付各登錄一次",
+      "warn": "自扣要先綁聯邦帳戶",
+      "pay": "2.5% 要用 Apple／Google Pay",
       "payNote": "Apple Pay 可能走 QUICPay，官方沒說",
-      "payEx": "QUICPay 不算",
+      "payEx": "",
       "warnEx": "樂園門票網路購買不算，要現場刷"
     },
     {
@@ -97,22 +97,22 @@
         {
           "label": "11 大人氣通路加碼",
           "name": "11 大通路",
-          "d": "整檔刷到 {{hit}}就滿\n三大超商・唐吉訶德・Bic Camera・迪士尼・USJ 等 11 家"
+          "d": "整檔刷到 {{hit}}就滿\n三大超商・Bic Camera・迪士尼・USJ・吉伊卡哇樂園等 11 家"
         },
         {
           "label": "行動支付加碼",
           "name": "行動支付"
         },
         {
-          "label": "前月帳單滿額加碼",
-          "name": "前月帳單滿 3 萬"
+          "label": "綁聯邦帳戶自扣加碼",
+          "name": "帳戶自扣"
         }
       ],
-      "act": "1.5% 行動支付要登錄，期間內一次即可",
-      "warn": "",
-      "pay": "1.5% 要用 Apple／Google Pay",
+      "act": "自扣、行動支付各登錄一次",
+      "warn": "自扣要先綁聯邦帳戶",
+      "pay": "2.5% 要用 Apple／Google Pay",
       "payNote": "Apple Pay 可能走 QUICPay，官方沒說",
-      "payEx": "QUICPay 不算",
+      "payEx": "",
       "warnEx": "樂園門票網路購買不算，要現場刷"
     },
     {

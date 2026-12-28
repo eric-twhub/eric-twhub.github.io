@@ -22,8 +22,8 @@
    "state": "explicit",
    "sure": ["11 大人氣通路加碼"],
    "quote": "便利商店：7-ELEVEN、FamilyMart、LAWSON",
-   "note": "11 大人氣通路 3% 點名日本三大超商，這一層確定算。但日幣一般消費 2.5% 與滿額加碼要「新增一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)」，沒寫只限台灣；LAWSON 不在括號裡。行動支付加碼的條文沒提一般消費。兩處怎麼對得起來官網沒寫",
-   "src": "https://activity.ubot.com.tw/2026JiHoCard/index.htm"
+   "note": "11 大人氣通路 3% 點名日本三大超商，這一層確定算。但日幣一般消費 2.5% 與帳戶自扣 1% 要「新增一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)」，沒寫只限台灣；LAWSON 不在括號裡。行動支付加碼的條文沒提一般消費。兩處怎麼對得起來官網沒寫",
+   "src": "https://activity.ubot.com.tw/2027JiHoCard/japan.htm"
   },
   "hsbc-liveplus": {
    "state": "no_excl",
