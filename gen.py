@@ -20079,6 +20079,21 @@ if os.path.exists('toyo-show.json'):
       + foot())
     pages.append(('/osaka/toyo-show/', 0.6))
 
+# ---------- 歌舞伎町拉客提醒（新宿站美食頁、武士餐廳頁共用） ----------
+# 出處：警視廳新宿署「安心して新宿の繁華街を楽しむために」、共同通信 2026-11-12（引警視廳保安課）。
+# 網路流傳的「3 億 4,000 萬日圓」查不到出處；共同通信的 3 億 9,000 萬是新宿署轄區全部受害者（約 340 件）的總額，不是只有外國人，不要混寫。
+def _kabuki_touts(h='h2'):
+    _lk = lambda u, t: f'<a href="{html.escape(u)}" target="_blank" rel="nofollow noopener">{html.escape(t)}</a>'
+    return (f'<{h} id="touts">歌舞伎町被拉客，不要跟去</{h}>'
+            '<p>新宿警察署提醒，歌舞伎町一帶被酒吧拉客帶進店、結帳被敲竹槓的受害在增加。新宿區禁止在路上拉客，'
+            '被搭訕帶位不要跟去。用喝到飽之前先問清楚哪些酒有包含，選店前先上網看評論。'
+            '遇到糾紛打 110，不能打電話就到最近的派出所（交番）。'
+            f'（{_lk("https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shinjuku/about_ps/safe_drinking.html", "新宿警察署")}）</p>'
+            '<p>共同通信 2026 年 11 月 12 日報導，警視廳說今年 1～10 月新宿署接到訪日旅客的敲竹槓諮詢約 240 件，'
+            '大約是去年同期的 3 倍。很多人是被拉客帶進店，結帳時沒經同意就被刷了高額信用卡，最嚴重的一件約 960 萬日圓。'
+            f'（{_lk("https://kumanichi.com/articles/2057063", "共同通信，熊本日日新聞轉載")}）</p>')
+
+
 # ---------- 新宿歌舞伎町 SAMURAI RESTAURANT ----------
 # 讀者搜「武士餐廳」「samurai restaurant 時間」。官網 samurai-restaurant.tokyo；逐日價格來自官網訂位系統
 # （samurai.json 的 periods，每月初重抓）。官網沒提到機器人餐廳，頁面不說兩者有關係。
@@ -20300,6 +20315,7 @@ if os.path.exists('samurai.json'):
         f'<li><b>營業。</b>{SR["hours"]}</li>'
         '</ul></div>'
 
+      + _kabuki_touts()
       + '<h2>還沒確定的事</h2><div class="tldr"><ul>' + _sr_un + '</ul></div>'
 
       + '<h2>常見問題</h2>' + ''.join('<details class="faq"><summary>' + html.escape(q)
@@ -43946,6 +43962,7 @@ for _fd_slug, F in FD['stations'].items():
       + _fd_hotels(F, _fd_slug, _ck, _city)
       + _fd_bus(_fd_slug, _st)
       + _fd_bath(F, _st)
+      + (_kabuki_touts() if _fd_slug == 'shinjuku' else '')
       + f'<h2>甜點、麵包、咖啡 {len(_sw)} 家</h2>'
       + '<ul class="xl">' + ''.join(_fd_li(r, _st, _FD_PREF.get(_city, _city)) for r in _sw) + '</ul>'
       + '<h2>怎麼挑的</h2><ul class="pick">'
