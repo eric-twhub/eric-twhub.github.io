@@ -2665,6 +2665,7 @@ def topnav(cur=''):
             + link('/osaka/osaka-to-kyoto/', '🚃 大阪到京都怎麼去')
             + link('/osaka/kyoto-osaka-to-nara/', '🦌 京都、大阪到奈良怎麼去')
             + link('/tokyo/tokyo-to-kawaguchiko/', '🗻 東京到河口湖怎麼去')
+            + (link('/kawaguchiko-hotels/', '🏨 河口湖住宿') if os.path.exists('kawaguchiko-hotels.json') else '')
             + link('/tokyo/tokyo-to-nikko/', '⛩️ 東京到日光怎麼去')
             + link('/tokyo/tokyo-to-karuizawa/', '🌲 東京到輕井澤怎麼去')
             + link('/tokyo/tokyo-to-kamakura/', '🌊 東京到鎌倉、江之島怎麼去')
@@ -2958,6 +2959,8 @@ _AD_SKIP = ('deals/', 'cards/', 'posts/',
 # 列在這裡是為了和「新頁面忘了加進 _AD_MAP」區分開，否則建置時的提醒會一直跳，
 # 跳久了就會被當成雜訊，真的漏掉的時候反而看不見。
 _NO_AD_OK = {'/japan-hotel-check/', '/kawaguchiko-hotel-case/',
+             # 河口湖住宿頁：整頁就是 Trip.com 住宿清單，再掛版位會重複
+             '/kawaguchiko-hotels/',
              # 床蝨頁：版位商品是接送與行程，和這頁無關，要訂房的人導到訂房比價頁
              '/japan-hotel-bedbugs/',
              # 泡湯過夜頁：館方沒有可掛的平台商品，要住宿的人導去東京平價住宿頁
@@ -4392,7 +4395,7 @@ _STK_PREFIX = sorted({
     '/japan-autumn-leaves/': 'st/maple', '/kyoto/autumn-leaves/': 'st/maple', '/tokyo/autumn-leaves/': 'st/maple',
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
     '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk', '/tokyo/overnight-onsen/': 'st/rotenburo',
-    '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse', '/japan-hotel-bedbugs/': 'st/hotel',
+    '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/kawaguchiko-hotels/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse', '/japan-hotel-bedbugs/': 'st/hotel',
     '/japan-medicine-limit/': 'st/medicine', '/threads-japan/': 'st/speech', '/tokyo/street-fashion/': 'st/shirt',
     '/tokyo/worth-flying-for/': 'st/shop', '/japan-worth-buying/': 'st/shop', '/search/': 'st/search', '/about/': 'st/notebook',
     '/japan-credit-card/': 'st/card', '/japan-airline-card/': 'st/card', '/japan-card-': 'st/card', '/iphone-card/': 'st/card',
@@ -33543,6 +33546,130 @@ if os.path.exists('hotelcase.json'):
         f'偵查進行中，罪名與死因都可能變動，最新狀況請以各報導與警方發表為準。</p>'
       + foot())
     pages.append(('/kawaguchiko-hotel-case/', 0.7))
+
+# ---------- 河口湖住宿：離河口湖站多遠、哪幾家有山景房 ----------
+# 2026-12-29 社群線回 Threads 富士山獨旅住宿提問時發現站上沒有河口湖住宿清單（那篇 26 則留言、有人同問），
+# 使用者要求做一頁。資料在 kawaguchiko-hotels.json：Trip.com 河口湖站為中心、直線距離排序，
+# 2.6 公里內、8.8 分以上、評論 100 則以上全收，兩個平日聯集。mv 是 Trip.com「山景房」篩選有沒有出現（兩態以上：
+# 沒出現不等於沒有）。不寫價格。整頁就是住宿清單，所以不另掛版位（列在 _NO_AD_OK）。
+if os.path.exists('kawaguchiko-hotels.json'):
+    KWG = json.load(open('kawaguchiko-hotels.json', encoding='utf-8'))
+    _kwg_h = KWG['hotels']
+    _kwg_aff = {k: v for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(P['hotel']['template']).query)
+                if k in ('Allianceid', 'SID', 'trip_sub3')}
+    _kwg_st = KWG['station']
+
+    def _kwg_list(filters, adult, sub):
+        q = {'cityId': KWG['city_id'], 'countryId': 78, 'searchType': _kwg_st['type'], 'optionId': _kwg_st['id'],
+             'searchWord': _kwg_st['ja'], 'destName': _kwg_st['ja'],
+             'searchValue': f'10|{_kwg_st["id"]}*10*{_kwg_st["lat"]}|{_kwg_st["lon"]}|{_kwg_st["ja"]}|{_kwg_st["id"]}|hcz|1',
+             'listFilters': filters, 'crn': 1, 'adult': adult, 'curr': 'TWD', 'locale': 'zh-TW'}
+        q.update(_kwg_aff)
+        q['trip_sub1'] = sub
+        return 'https://tw.trip.com/hotels/list?' + urllib.parse.urlencode(q)
+
+    def _kwg_one(hid):
+        q = {'hotelId': hid, 'cityId': KWG['city_id'], 'adult': 2, 'crn': 1, 'curr': 'TWD', 'locale': 'zh-TW'}
+        q.update(_kwg_aff)
+        q['trip_sub1'] = f'h{hid}'
+        return 'https://tw.trip.com/hotels/detail/?' + urllib.parse.urlencode(q)
+
+    def _kwg_d(m):
+        return f'{m} 公尺' if m < 1000 else f'{m / 1000:.1f} 公里'.replace('.0 ', ' ')
+
+    def _kwg_a(h):
+        return (f'<a href="{html.escape(_kwg_one(h["id"]))}" target="_blank" rel="nofollow noopener sponsored">'
+                f'{html.escape(h["zh"])}</a>')
+
+    _kwg_n = len(_kwg_h)
+    _kwg_500 = [h for h in _kwg_h if h['d'] <= 500]
+    _kwg_mv = [h for h in _kwg_h if h['mv']]
+    _kwg_mv500 = [h for h in _kwg_mv if h['d'] <= 500]
+    _kwg_spa = [h for h in _kwg_h if '溫泉' in h['tags'] or '湯' in h['tags']]
+    _kwg_spa_in = [h for h in _kwg_spa if h['d'] <= 1000]
+    _kwg_solo = [h for h in _kwg_h if re.search(r'青年旅館|膠囊|Hostel|Capsule', h['zh'] + h['en'])]
+    _kwg_park = [h for h in _kwg_h if '鄰近遊樂園' in h['tags']]
+    _kwg_ck = KWG['checked']
+    _kwg_dt = '、'.join(f'{int(d[5:7])}/{int(d[8:10])}' for d in KWG['dates'])
+    _kwg_y = KWG['dates'][0][:4]
+
+    _kwg_rows = ''.join(
+        f'<tr><td>{_kwg_a(h)}' + (f'<br><small>{html.escape(h["en"])}</small>' if h['en'] else '') + '</td>'
+        f'<td>{_kwg_d(h["d"])}</td><td>★ {h["sc"]}（{h["rv"]:,} 則）</td>'
+        f'<td>{"有" if h["mv"] else "沒出現"}</td></tr>' for h in _kwg_h)
+
+    _kwg_u_all = _kwg_list('17~5*17*5', 2, 'all')
+    _kwg_u_mv = _kwg_list('17~5*17*5,81~1062*81*1062', 2, 'mountainview')
+    _kwg_u_solo = _kwg_list('17~3*17*3', 1, 'solo')
+
+    def _kwg_cta(u, icon, b, s):
+        return (f'<a class="cta" href="{html.escape(u)}" target="_blank" rel="nofollow noopener sponsored">'
+                f'<span class="ci">{icon}</span><span class="ct"><b>{b}</b><s>{s}</s></span><span class="ca">→</span></a>')
+
+    _kwg_names = lambda xs: '、'.join(_kwg_a(h) + f'（{_kwg_d(h["d"])}）' for h in xs)
+    _kwg_faq = [
+        ('河口湖住車站附近還是湖邊？',
+         f'離河口湖站直線距離 500 公尺內有 {len(_kwg_500)} 家，拖行李走過去最省事，搭富士回遊或高速巴士到站就能進房；'
+         f'其中 {len(_kwg_mv500)} 家在 Trip.com 有山景房。Trip.com 標了溫泉的 {len(_kwg_spa)} 家裡，'
+         f'1 公里內只有 {len(_kwg_spa_in)} 家，其他都在 1 公里外，要泡溫泉就得離車站遠一點。'),
+        ('河口湖哪幾家看得到富士山？',
+         f'這份清單的 {_kwg_n} 家裡，{_kwg_y} 年 {_kwg_dt} 兩天在 Trip.com 套「山景房」篩選有出現的是 {len(_kwg_mv)} 家。'
+         'Trip.com 的山景房沒有分是哪座山、從房間看得到多少，訂之前點進房型看說明和照片；'
+         '同一家飯店常常有看得到和看不到的房型，房型名稱會寫。'),
+        ('一個人住河口湖，有便宜一點的嗎？',
+         f'名稱寫明是青年旅館或膠囊旅館的有 {len(_kwg_solo)} 家：'
+         + '、'.join(f'{h["zh"]}（{_kwg_d(h["d"])}）' for h in _kwg_solo)
+         + '。也可以用頁面上「一個人住」的按鈕，直接看 1 位成人、價格由低到高的排序。'),
+    ]
+    _kwg_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                       for q, a in _kwg_faq]}, ensure_ascii=False)
+
+    write('kawaguchiko-hotels/index.html',
+      head(f'河口湖住宿：離河口湖站多遠、哪幾家有山景房（{_kwg_n} 家）',
+           f'河口湖站 2.6 公里內、Trip.com 評分 8.8 以上、評論超過 100 則的 {_kwg_n} 家住宿，依離車站的直線距離排，'
+           f'標出哪幾家有山景房（{len(_kwg_mv)} 家）、哪幾家是青年旅館或膠囊，一個人住、要去富士急樂園的怎麼挑。',
+           'kawaguchiko-hotels/',
+           '<script type="application/ld+json">' + _kwg_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('東京機票', '/tokyo/'), ('東京到河口湖', '/tokyo/tokyo-to-kawaguchiko/'), ('河口湖住宿', None)])
+      + '<h1>河口湖住哪裡：離車站多遠、哪幾家有山景房</h1>'
+      + '<p class="lede">從新宿搭富士回遊或高速巴士，都會到河口湖站。下面是 Trip.com 上河口湖站 2.6 公里內、'
+        f'評分 8.8 以上、評論超過 100 則的 {_kwg_n} 家，依離車站的直線距離由近到遠排。'
+        '（廣告：住宿名稱和按鈕連到 Trip.com，是聯盟連結）</p>'
+      + '<div class="tldr"><ul>'
+      + f'<li><b>500 公尺內 {len(_kwg_500)} 家</b>：拖著行李走過去就到，不用再轉車。</li>'
+      + f'<li><b>有山景房的 {len(_kwg_mv)} 家</b>：{_kwg_y} 年 {_kwg_dt} 在 Trip.com 套「山景房」篩選有出現的，表格標「有」。'
+        f'離車站最近的是{_kwg_names(_kwg_mv[:3])}。</li>'
+      + (f'<li><b>一個人住</b>：名稱寫明是青年旅館或膠囊旅館的 {len(_kwg_solo)} 家，{_kwg_names(_kwg_solo)}；'
+         '其他的用下面「一個人住」的按鈕看最便宜的。</li>' if _kwg_solo else '')
+      + (f'<li><b>要去富士急樂園</b>：Trip.com 標「鄰近遊樂園」的是{_kwg_names(_kwg_park)}。</li>' if _kwg_park else '')
+      + '</ul></div>'
+      + _kwg_cta(_kwg_u_mv, '🗻', '只看有山景房的', 'Trip.com 河口湖站周邊，套好「山景房」篩選、依距離排，日期進去再選')
+      + _kwg_cta(_kwg_u_solo, '🧳', '一個人住', 'Trip.com 河口湖站周邊，1 位成人、價格由低到高，日期進去再選')
+      + _kwg_cta(_kwg_u_all, '🏨', '河口湖站周邊全部的住宿', 'Trip.com 依離河口湖站的直線距離由近到遠排')
+      + f'<h2 id="list">全部 {_kwg_n} 家</h2>'
+      + f'<p class="lede">距離是 Trip.com 算的直線距離，不是走路距離。評分和評論數是 {_kwg_ck} 的值。</p>'
+      + '<div class="tw"><table><thead><tr><th>住宿</th><th>離河口湖站</th><th>Trip.com 評分</th><th>山景房</th></tr></thead>'
+        '<tbody>' + _kwg_rows + '</tbody></table></div>'
+      + '<h2>這份清單怎麼看</h2><div class="tldr"><ul>'
+        f'<li><b>「沒出現」不是「沒有」</b>：山景房那一欄是 {_kwg_dt} 兩天套篩選的結果，那兩天山景房被訂光的飯店就不會出現。'
+        '你要住的日期可能不一樣，用上面「只看有山景房的」按鈕再查一次。</li>'
+        '<li><b>山景房不一定是正對富士山</b>：Trip.com 的山景房沒有分是哪座山、看得到多少，房型名稱和照片寫得比較清楚。</li>'
+        '<li><b>沒寫價格</b>：同一家的價格隨日期變很多，週末和連假常常是平日的好幾倍，以 Trip.com 結帳頁為準。</li>'
+        '<li><b>沒收的</b>：評分 8.8 以下、評論 100 則以下，或 2.6 公里外的住宿不在這份清單裡，按「全部的住宿」可以看到。</li>'
+        '</ul></div>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/tokyo/tokyo-to-kawaguchiko/")}"><b>🗻 東京到河口湖怎麼去</b><s>高速巴士、富士回遊的車資與末班車</s></a>'
+      + f'<a class="ct" href="{U("/japan-fuji-q/")}"><b>🎢 富士急樂園門票</b><s>怎麼買、要不要先買</s></a>'
+      + (f'<a class="ct" href="{U("/koshin/observation-decks/")}"><b>🔭 富士五湖觀景台</b><s>河口湖看富士山的展望台</s></a>'
+         if os.path.exists('koshin-decks.json') else '')
+      + f'<a class="ct" href="{U("/hotel-price-check/")}"><b>🏨 訂房比價</b><s>同一間房跨平台的實測價差</s></a></div>'
+      + faq_visible(_kwg_faq)
+      + f'<p class="disc">住宿名稱、距離、評分與評論數來自 Trip.com，查證於 {_kwg_ck}（用 {_kwg_y} 年 {_kwg_dt} 兩個日期的列表）。'
+        '價格與空房每天在變，訂房以 Trip.com 頁面為準。'
+        '頁面上的 Trip.com 連結是聯盟連結，經由連結訂房本站可能獲得分潤，不影響你的價格。</p>'
+      + foot())
+    pages.append(('/kawaguchiko-hotels/', 0.8))
 
 # ---------- 雪場官網現場價 vs 早鳥票通路價 ----------
 # 雪票早鳥頁的折扣率是用通路標的「希望小売価格」算的，而那個數字是雪場官網價目表

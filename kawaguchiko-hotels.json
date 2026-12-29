@@ -1,0 +1,538 @@
+{
+ "_說明": "河口湖住宿清單（/kawaguchiko-hotels/）：Trip.com 以河口湖站（富士急行線）為中心、依直線距離由近到遠的列表，2.6 公里內、評分 8.8 以上、評論 100 則以上的全部收。用 2027-01-13 與 2027-02-17 兩個平日各抓一次取聯集（只帶一個日期，客滿的飯店會從列表消失）。mv＝那兩天套 Trip.com「山景房」篩選（listFilters 81~1062）時有出現；false 只代表那兩天沒出現，不代表沒有山景房。不寫價格。tags 是 Trip.com 卡片上的標籤原文。抓法同 station-food.json（內建瀏覽器，body 是捲動容器，捲到底並點載入更多）。每月回查。",
+ "checked": "2026-12-29",
+ "dates": [
+  "2027-01-13",
+  "2027-02-17"
+ ],
+ "city_id": 50160,
+ "station": {
+  "type": "T",
+  "id": 10623339,
+  "lat": "35.4982362",
+  "lon": "138.7688409",
+  "ja": "河口湖駅"
+ },
+ "hotels": [
+  {
+   "id": "706382",
+   "zh": "河口湖站旅館",
+   "en": "Kawaguchiko Station Inn",
+   "d": 100,
+   "sc": 9.4,
+   "rv": 377,
+   "tags": "頂樓泡池桌球室洗衣間",
+   "mv": false
+  },
+  {
+   "id": "706377",
+   "zh": "河口湖廣場假日飯店",
+   "en": "Plaza Inn Kawaguchiko",
+   "d": 110,
+   "sc": 8.9,
+   "rv": 354,
+   "tags": "復古風情山景免費停車",
+   "mv": true
+  },
+  {
+   "id": "65188884",
+   "zh": "風雅 A",
+   "en": "Fuga-A",
+   "d": 170,
+   "sc": 9.0,
+   "rv": 170,
+   "tags": "自助入住免費停車自炊設施",
+   "mv": false
+  },
+  {
+   "id": "18090690",
+   "zh": "夢富士花之宿旅館 【僅限成人入住】",
+   "en": "Hana no Yado Yumefuji 【Adults only】",
+   "d": 240,
+   "sc": 9.5,
+   "rv": 230,
+   "tags": "玫瑰花田景觀花園山林靜修",
+   "mv": false
+  },
+  {
+   "id": "47456951",
+   "zh": "河口湖 Id 住宿飯店",
+   "en": "ID Stay Kawaguchiko",
+   "d": 270,
+   "sc": 9.0,
+   "rv": 173,
+   "tags": "私人別墅私人停車場",
+   "mv": false
+  },
+  {
+   "id": "69273224",
+   "zh": "富士山框景飯店",
+   "en": "Frame View Mt.Fuji -West-",
+   "d": 380,
+   "sc": 8.8,
+   "rv": 119,
+   "tags": "山景浴缸自助入住",
+   "mv": true
+  },
+  {
+   "id": "82304812",
+   "zh": "樂天住宿富士河口湖站",
+   "en": "Rakuten STAY Fuji Kawaguchiko Station",
+   "d": 410,
+   "sc": 9.3,
+   "rv": 117,
+   "tags": "山景燒烤",
+   "mv": true
+  },
+  {
+   "id": "59483344",
+   "zh": "富士織物旅館",
+   "en": "Fuji-Ori Enn",
+   "d": 420,
+   "sc": 9.2,
+   "rv": 181,
+   "tags": "私人停車場免費客房 Wi-Fi私人別墅",
+   "mv": false
+  },
+  {
+   "id": "5633127",
+   "zh": "富士山河口湖Kagelow青年旅館",
+   "en": "Kagelow Mt.Fuji Hostel Kawaguchiko",
+   "d": 450,
+   "sc": 8.9,
+   "rv": 105,
+   "tags": "酒吧山林靜修花園",
+   "mv": true
+  },
+  {
+   "id": "64992763",
+   "zh": "富士庫拉蘇希比基飯店",
+   "en": "Fuji Kurasu Hibiki",
+   "d": 470,
+   "sc": 8.9,
+   "rv": 155,
+   "tags": "自助入住免費停車自炊設施",
+   "mv": false
+  },
+  {
+   "id": "11915359",
+   "zh": "富士屋度假村",
+   "en": "Fujinokura Village",
+   "d": 480,
+   "sc": 9.2,
+   "rv": 274,
+   "tags": "山林靜修自助入住私人別墅",
+   "mv": false
+  },
+  {
+   "id": "109495491",
+   "zh": "Stella House Gemini",
+   "en": "",
+   "d": 550,
+   "sc": 9.1,
+   "rv": 185,
+   "tags": "自助入住花園洗衣服務",
+   "mv": false
+  },
+  {
+   "id": "114935772",
+   "zh": "凱諾薩託",
+   "en": "Kainosato",
+   "d": 550,
+   "sc": 8.9,
+   "rv": 358,
+   "tags": "山林靜修自助入住私人停車場",
+   "mv": false
+  },
+  {
+   "id": "2559479",
+   "zh": "花水庭飯店",
+   "en": "Kasuitei Ooya",
+   "d": 560,
+   "sc": 9.3,
+   "rv": 294,
+   "tags": "特色溫泉湖畔夜景湖景",
+   "mv": true
+  },
+  {
+   "id": "47540048",
+   "zh": "哈納薩庫別墅",
+   "en": "Villa Hanasaku Fujikawaguchiko A",
+   "d": 570,
+   "sc": 9.1,
+   "rv": 140,
+   "tags": "4臥別墅",
+   "mv": false
+  },
+  {
+   "id": "59472401",
+   "zh": "Villa Hanasaku Fujikawaguchiko",
+   "en": "",
+   "d": 570,
+   "sc": 9.0,
+   "rv": 122,
+   "tags": "私人別墅免費客房 Wi-Fi自助入住",
+   "mv": false
+  },
+  {
+   "id": "706401",
+   "zh": "富士河口湖溫泉鄉.湖南荘",
+   "en": "Fuji Kawaguchiko Onsen Hotel Konansou",
+   "d": 600,
+   "sc": 9.2,
+   "rv": 289,
+   "tags": "特色溫泉湖景湖畔夜景",
+   "mv": false
+  },
+  {
+   "id": "706306",
+   "zh": "河口湖SAWA商務度假飯店",
+   "en": "Sawa Hotel",
+   "d": 610,
+   "sc": 8.8,
+   "rv": 634,
+   "tags": "絕佳景觀烘衣機免費停車",
+   "mv": false
+  },
+  {
+   "id": "704371",
+   "zh": "富士湖飯店",
+   "en": "Fuji Lake Hotel",
+   "d": 680,
+   "sc": 9.4,
+   "rv": 1089,
+   "tags": "特色溫泉湖景湖畔夜景",
+   "mv": true
+  },
+  {
+   "id": "120599112",
+   "zh": "THE TOKI FujiKawaguchiko",
+   "en": "",
+   "d": 690,
+   "sc": 9.6,
+   "rv": 300,
+   "tags": "山景免費接駁車燒烤",
+   "mv": true
+  },
+  {
+   "id": "48250524",
+   "zh": "Yumeyado Sanndaimemaefuji",
+   "en": "",
+   "d": 710,
+   "sc": 9.3,
+   "rv": 122,
+   "tags": "絕佳景觀鄰近遊樂園",
+   "mv": true
+  },
+  {
+   "id": "129262345",
+   "zh": "道龍之屋",
+   "en": "douryu house",
+   "d": 760,
+   "sc": 9.7,
+   "rv": 149,
+   "tags": "地暖山景洗衣間",
+   "mv": true
+  },
+  {
+   "id": "34987559",
+   "zh": "富士河口湖度假飯店",
+   "en": "Fujikawaguchiko Resort Hotel",
+   "d": 780,
+   "sc": 9.1,
+   "rv": 583,
+   "tags": "特色溫泉山景餐廳禪式園景",
+   "mv": false
+  },
+  {
+   "id": "704398",
+   "zh": "河口湖飯店",
+   "en": "Kawaguchiko Hotel",
+   "d": 850,
+   "sc": 9.2,
+   "rv": 179,
+   "tags": "特色溫泉復古風情湖畔夜景",
+   "mv": true
+  },
+  {
+   "id": "53867549",
+   "zh": "好住宿飯店",
+   "en": "Haostay",
+   "d": 960,
+   "sc": 9.1,
+   "rv": 362,
+   "tags": "山景日式早餐頂層觀景台",
+   "mv": true
+  },
+  {
+   "id": "706395",
+   "zh": "富士之宿溫泉旅館 大池飯店",
+   "en": "Mt. Fuji View Onsen Ooike Hotel",
+   "d": 1000,
+   "sc": 9.1,
+   "rv": 1381,
+   "tags": "特色溫泉山景懷石料理",
+   "mv": true
+  },
+  {
+   "id": "54764593",
+   "zh": "舒適度假住宿 富士河口湖",
+   "en": "Cozy Vacation Stay Fuji Kawaguchiko",
+   "d": 1000,
+   "sc": 9.2,
+   "rv": 113,
+   "tags": "自助入住陽台免費客房 Wi-Fi",
+   "mv": false
+  },
+  {
+   "id": "76325560",
+   "zh": "SUPER HOTEL 富士河口湖天然溫泉",
+   "en": "SUPER HOTEL Fujikawaguchiko Natural Hot Spring",
+   "d": 1000,
+   "sc": 9.2,
+   "rv": 661,
+   "tags": "特色溫泉安靜房間自助早餐",
+   "mv": false
+  },
+  {
+   "id": "704384",
+   "zh": "河口湖瑞吉娜飯店",
+   "en": "Hotel Regina Kawaguchiko",
+   "d": 1100,
+   "sc": 9.2,
+   "rv": 816,
+   "tags": "日式料理特色溫泉山景",
+   "mv": true
+  },
+  {
+   "id": "706356",
+   "zh": "富士山K's之家",
+   "en": "K's House Mt.Fuji",
+   "d": 1100,
+   "sc": 8.9,
+   "rv": 216,
+   "tags": "自助入住自炊設施花園",
+   "mv": false
+  },
+  {
+   "id": "21854658",
+   "zh": "藏之宿松屋",
+   "en": "Kuranoyado Matsuya",
+   "d": 1100,
+   "sc": 9.7,
+   "rv": 134,
+   "tags": "私人別墅燒烤山景",
+   "mv": true
+  },
+  {
+   "id": "29772899",
+   "zh": "富士河口湖大橋東橫 INN",
+   "en": "Toyoko Inn Fuji Kawaguchiko Ohashi",
+   "d": 1100,
+   "sc": 9.3,
+   "rv": 2029,
+   "tags": "安靜房間豐盛早餐免費行李寄存",
+   "mv": false
+  },
+  {
+   "id": "67228405",
+   "zh": "富士格蘭別墅-TOKI-",
+   "en": "Fuji Granvilla -TOKI-",
+   "d": 1100,
+   "sc": 9.2,
+   "rv": 637,
+   "tags": "山景別墅免費接駁車免費行李寄存",
+   "mv": true
+  },
+  {
+   "id": "706360",
+   "zh": "河口湖溫泉寺露天風呂之宿夢殿",
+   "en": "Fuji Onsenji Yumedono",
+   "d": 1200,
+   "sc": 9.7,
+   "rv": 120,
+   "tags": "特色溫泉侘寂風情懷石料理",
+   "mv": true
+  },
+  {
+   "id": "846385",
+   "zh": "富士山四季之宿",
+   "en": "Shiki-No-Yado Fujisan",
+   "d": 1200,
+   "sc": 9.0,
+   "rv": 137,
+   "tags": "特色溫泉免費車站接駁免費接駁車",
+   "mv": false
+  },
+  {
+   "id": "5859418",
+   "zh": "MYSTAYS富士山展望溫泉飯店",
+   "en": "HOTEL MYSTAYS Fuji Onsen Resort",
+   "d": 1200,
+   "sc": 9.1,
+   "rv": 1358,
+   "tags": "特色溫泉景觀餐廳山景",
+   "mv": true
+  },
+  {
+   "id": "110605288",
+   "zh": "AWAUMI富士河口湖度假村",
+   "en": "Awaumi Fujikawaguchiko Resort",
+   "d": 1200,
+   "sc": 9.2,
+   "rv": 145,
+   "tags": "溫泉私人桑拿絕佳景觀",
+   "mv": false
+  },
+  {
+   "id": "107927194",
+   "zh": "藍鳥飯店",
+   "en": "Bluebird Hotel",
+   "d": 1400,
+   "sc": 9.0,
+   "rv": 672,
+   "tags": "自助入住免費停車徒步旅行",
+   "mv": false
+  },
+  {
+   "id": "1649211",
+   "zh": "湖龍飯店",
+   "en": "Hotel Koryu",
+   "d": 1400,
+   "sc": 8.9,
+   "rv": 182,
+   "tags": "露天溫泉免費車站接駁湖濱悠閒",
+   "mv": false
+  },
+  {
+   "id": "6705286",
+   "zh": "高原樂園站膠囊旅館&Lounge",
+   "en": "Mt.Fuji Cabin & Lounge Highland Station Inn (Capsule Hotel)",
+   "d": 1500,
+   "sc": 9.3,
+   "rv": 215,
+   "tags": "自助入住烘衣機鄰近遊樂園",
+   "mv": false
+  },
+  {
+   "id": "39030878",
+   "zh": "音樂小屋",
+   "en": "Cottage di Musica",
+   "d": 1500,
+   "sc": 8.9,
+   "rv": 141,
+   "tags": "山景滑雪燒烤",
+   "mv": true
+  },
+  {
+   "id": "704380",
+   "zh": "露櫻飯店河口湖店",
+   "en": "Hotel Route-Inn Kawaguchiko",
+   "d": 1700,
+   "sc": 9.1,
+   "rv": 329,
+   "tags": "特色溫泉山景湖畔夜景",
+   "mv": true
+  },
+  {
+   "id": "704403",
+   "zh": "富之湖飯店",
+   "en": "Tominoko Hotel",
+   "d": 1700,
+   "sc": 8.8,
+   "rv": 508,
+   "tags": "特色溫泉山景湖畔夜景",
+   "mv": true
+  },
+  {
+   "id": "704683",
+   "zh": "海蘭德水療度假飯店",
+   "en": "Highland Resort Hotel & Spa",
+   "d": 1700,
+   "sc": 9.3,
+   "rv": 1484,
+   "tags": "山景餐廳日式料理山林靜修",
+   "mv": true
+  },
+  {
+   "id": "1642076",
+   "zh": "湖樂御宿富士吟景",
+   "en": "Fuji Ginkei",
+   "d": 1700,
+   "sc": 9.4,
+   "rv": 768,
+   "tags": "露天溫泉山景湖畔夜景",
+   "mv": true
+  },
+  {
+   "id": "1589904",
+   "zh": "富士河口湖溫泉新世紀飯店",
+   "en": "Hotel New Century",
+   "d": 1700,
+   "sc": 9.4,
+   "rv": 393,
+   "tags": "特色溫泉山景復古風情",
+   "mv": false
+  },
+  {
+   "id": "2864344",
+   "zh": "Mizunosato湖邊飯店",
+   "en": "Lakeland Hotel Mizunosato",
+   "d": 1800,
+   "sc": 9.0,
+   "rv": 248,
+   "tags": "特色溫泉山景免費停車",
+   "mv": true
+  },
+  {
+   "id": "6447930",
+   "zh": "富士龍丘飯店",
+   "en": "Hotel Fuji Tatsugaoka",
+   "d": 2000,
+   "sc": 9.4,
+   "rv": 110,
+   "tags": "戶外湯池",
+   "mv": false
+  },
+  {
+   "id": "1589847",
+   "zh": "若草之宿丸榮旅館",
+   "en": "Maruei",
+   "d": 2200,
+   "sc": 9.1,
+   "rv": 137,
+   "tags": "特色溫泉湖景頂層觀景台",
+   "mv": false
+  },
+  {
+   "id": "31344353",
+   "zh": "富士山悠公寓飯店",
+   "en": "Fujisan You Apartment",
+   "d": 2400,
+   "sc": 9.1,
+   "rv": 300,
+   "tags": "絕佳景觀自助入住烘衣機",
+   "mv": true
+  },
+  {
+   "id": "10143570",
+   "zh": "富士松山基地民宿",
+   "en": "Hostel Fuji Matsuyama Base",
+   "d": 2500,
+   "sc": 9.0,
+   "rv": 701,
+   "tags": "陽台烘衣機花園",
+   "mv": false
+  },
+  {
+   "id": "3158016",
+   "zh": "芙蓉度假飯店河口湖國米店",
+   "en": "Resort Inn Fuyo",
+   "d": 2600,
+   "sc": 8.8,
+   "rv": 569,
+   "tags": "特色溫泉山景自助早餐",
+   "mv": true
+  }
+ ]
+}
