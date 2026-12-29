@@ -9,7 +9,7 @@
    "slug": "tokyo",
    "url": "/tokyo/",
    "h1": "台灣飛東京機票，票價每天更新",
-   "title": "東京機票｜台灣飛東京最低 NT$7,775 來回含稅（2026年更新）"
+   "title": "東京機票｜台灣飛東京最低 NT$7,959 來回含稅（2026年更新）"
   },
   {
    "slug": "osaka",
@@ -21,13 +21,13 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$4,671 來回含稅（2026年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$4,730 來回含稅（2026年更新）"
   },
   {
    "slug": "fukuoka",
    "url": "/fukuoka/",
    "h1": "台灣飛福岡機票，票價每天更新",
-   "title": "福岡機票｜台灣飛福岡最低 NT$5,325 來回含稅（2026年更新）"
+   "title": "福岡機票｜台灣飛福岡最低 NT$6,148 來回含稅（2026年更新）"
   },
   {
    "slug": "nagoya",
@@ -39,7 +39,7 @@
    "slug": "sapporo",
    "url": "/sapporo/",
    "h1": "台灣飛札幌機票，票價每天更新",
-   "title": "札幌機票｜台灣飛札幌最低 NT$11,636 來回含稅（2026年更新）"
+   "title": "札幌機票｜台灣飛札幌最低 NT$11,643 來回含稅（2026年更新）"
   },
   {
    "slug": "sendai",
@@ -51,7 +51,7 @@
    "slug": "hakodate",
    "url": "/hakodate/",
    "h1": "台灣飛函館機票，票價每天更新",
-   "title": "函館機票｜台灣虎航直飛，官網單程最低 NT$4,499（2026年更新）"
+   "title": "函館機票｜台灣虎航直飛，官網單程最低 NT$5,099（2026年更新）"
   },
   {
    "slug": "kobe",
@@ -141,7 +141,7 @@
    "slug": "oita",
    "url": "/oita/",
    "h1": "台灣飛大分・別府機票，票價每天更新",
-   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$1,999（2026年更新）"
+   "title": "大分・別府機票｜台灣虎航直飛，官網單程最低 NT$2,199（2026年更新）"
   },
   {
    "slug": "miyazaki",
@@ -272,8 +272,8 @@
   {
    "slug": "tokyo-market",
    "url": "/tokyo/market/",
-   "h1": "東京市集：12 月、1 月、2 月哪天有市集",
-   "title": "東京市集 2026～2027 12 月、1 月、2 月：古董市、跳蚤市場、手作市集日期"
+   "h1": "東京市集：1 月、2 月哪天有市集",
+   "title": "東京市集 2027 1 月、2 月：古董市、跳蚤市場、手作市集日期"
   },
   {
    "slug": "kyoto-market",
@@ -726,32 +726,26 @@
    "title": "日本上網：原號漫遊還是 eSIM 便宜？中華、台哥大、遠傳漫遊方案和 eSIM 逐天比價"
   },
   {
-   "slug": "deals-2026-12-28-taichung-okinawa",
-   "url": "/deals/2026-12-28-taichung-okinawa/",
+   "slug": "deals-2026-12-29-taichung-okinawa",
+   "url": "/deals/2026-12-29-taichung-okinawa/",
    "h1": "台中飛沖繩 NT$4,872 來回含稅｜台灣虎航 01/04 出發",
    "title": "台中飛沖繩 NT$4,872 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-28-taipei-fukuoka",
-   "url": "/deals/2026-12-28-taipei-fukuoka/",
-   "h1": "台北飛福岡 NT$5,325 來回含稅｜台灣虎航 01/04 出發",
-   "title": "台北飛福岡 NT$5,325 來回含稅｜台灣虎航 01/04 出發"
+   "slug": "deals-2026-12-29-taipei-fukuoka",
+   "url": "/deals/2026-12-29-taipei-fukuoka/",
+   "h1": "台北飛福岡 NT$6,148 來回含稅｜台灣虎航 01/04 出發",
+   "title": "台北飛福岡 NT$6,148 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2026-12-28-taipei-okinawa",
-   "url": "/deals/2026-12-28-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$5,945 來回含稅｜台灣虎航 01/29 出發",
-   "title": "台北飛沖繩 NT$5,945 來回含稅｜台灣虎航 01/29 出發"
-  },
-  {
-   "slug": "deals-2026-12-28-taipei-tokyo",
-   "url": "/deals/2026-12-28-taipei-tokyo/",
+   "slug": "deals-2026-12-29-taipei-tokyo",
+   "url": "/deals/2026-12-29-taipei-tokyo/",
    "h1": "台北飛東京 NT$7,959 來回含稅｜泰國亞洲航空 01/13 出發",
    "title": "台北飛東京 NT$7,959 來回含稅｜泰國亞洲航空 01/13 出發"
   },
   {
-   "slug": "deals-2026-12-28-kaohsiung-tokyo",
-   "url": "/deals/2026-12-28-kaohsiung-tokyo/",
+   "slug": "deals-2026-12-29-kaohsiung-tokyo",
+   "url": "/deals/2026-12-29-kaohsiung-tokyo/",
    "h1": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發",
    "title": "高雄飛東京 NT$9,141 來回含稅｜泰國亞洲航空 12/31 出發"
   },
@@ -765,7 +759,7 @@
    "slug": "iphone-duo",
    "url": "/iphone-duo/",
    "h1": "iPhone Duo 在日本買划算嗎？",
-   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$7,020"
+   "title": "iPhone Duo 日本買划算嗎？四種容量實算，扣掉入境補稅還省 NT$7,239"
   },
   {
    "slug": "japan-camera-price",
@@ -2708,8 +2702,8 @@
   {
    "slug": "japan-night-observation-decks",
    "url": "/japan-night-observation-decks/",
-   "h1": "晚上開到 21 點以後的觀景台：114 處",
-   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 114 處看夜景（可以選日期）"
+   "h1": "晚上開到 21 點以後的觀景台：112 處",
+   "title": "晚上開到 21 點以後的觀景台：東京、首都圈、北關東、東北、仙台、新潟、富士五湖・甲信、靜岡、名古屋、金澤、關西、山陰、廣島、山口、四國・岡山、九州、沖繩、石垣・宮古、北海道 112 處看夜景（可以選日期）"
   },
   {
    "slug": "osaka-nightlife",
@@ -4334,8 +4328,8 @@
   {
    "slug": "en-tokyo-market",
    "url": "/en/tokyo/market/",
-   "h1": "Tokyo markets: which days have a market in December, January and February",
-   "title": "Tokyo Markets 2026-2027, December, January and February: Antique, Flea and Handmade Market Dates"
+   "h1": "Tokyo markets: which days have a market in January and February",
+   "title": "Tokyo Markets 2027, January and February: Antique, Flea and Handmade Market Dates"
   },
   {
    "slug": "en-kyoto-market",
@@ -4562,8 +4556,8 @@
   {
    "slug": "en-japan-night-observation-decks",
    "url": "/en/japan-night-observation-decks/",
-   "h1": "Night views in Japan: 114 observation decks open after 9 pm",
-   "title": "Best Night Views in Japan: 114 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
+   "h1": "Night views in Japan: 112 observation decks open after 9 pm",
+   "title": "Best Night Views in Japan: 112 Observation Decks Open After 9 pm in Tokyo, Osaka and More (Pick a Date)"
   },
   {
    "slug": "en-okinawa-churasun6",
