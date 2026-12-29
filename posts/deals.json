@@ -44,24 +44,49 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,651（27 天有紀錄），這張低 50%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,727（27 天有紀錄），這張低 50%"
   ],
-  "med": 10600,
+  "med": 10520,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 7726,
-   "hi": 11596,
+   "hi": 11773,
    "days": 29
   },
   "mbase": {
-   "avg": 9651,
+   "avg": 9727,
    "days": 27,
    "month": 1
   },
   "rank": 1,
-  "n": 58
+  "n": 55
+ },
+ {
+  "slug": "2026-12-29-kaohsiung-fukuoka",
+  "title": "高雄飛福岡 NT$5,639 來回含稅｜台灣虎航 01/01 出發",
+  "o": "高雄",
+  "c": "福岡",
+  "_oiata": "KHH",
+  "_diata": "FUK",
+  "price": 5639,
+  "air": "台灣虎航",
+  "dep": "2027-01-01",
+  "ret": "2027-01-06",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 5639,
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2027-01-01&inbound=FUK-KHH&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 1
  },
  {
   "slug": "2026-12-29-taipei-fukuoka",
@@ -78,19 +103,19 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$8,092（6 天有紀錄），這張低 28%"
+   "1 月出發的票，每天最便宜的平均要 NT$8,176（6 天有紀錄），這張低 29%"
   ],
   "med": 13931,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 7041,
+   "lo": 7541,
    "hi": 9862,
    "days": 7
   },
   "mbase": {
-   "avg": 8092,
+   "avg": 8176,
    "days": 6,
    "month": 1
   },
@@ -111,24 +136,24 @@
   "stops": "轉機 1 次",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$11,324（7 天有紀錄），這張低 30%"
+   "1 月出發的票，每天最便宜的平均要 NT$11,614（8 天有紀錄），這張低 31%"
   ],
-  "med": 12790,
+  "med": 13632,
   "url": "https://www.aviasales.com/search/TPE1301NRT20011?t=IT17998470001799874000000390TPEOKANRT18004500001800462300000265NRTTPE_98476deb911b475603045c354c3f0279_19983&search_date=24122026&expected_price_uuid=01a2a734-bdf3-8030-aa27-aec3b93f070c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OJnh-qB418L0_Dm9HWWY9w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7959&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 10117,
-   "hi": 12546,
+   "hi": 13592,
    "days": 8
   },
   "mbase": {
-   "avg": 11324,
-   "days": 7,
+   "avg": 11614,
+   "days": 8,
    "month": 1
   },
   "rank": 1,
-  "n": 23
+  "n": 26
  },
  {
   "slug": "2026-12-29-kaohsiung-tokyo",
@@ -144,19 +169,19 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$9,489–NT$13,940，這張是近期 122 筆紀錄中第 2 低"
+   "這條航線平常最低落在 NT$9,489–NT$13,213，這張是近期 120 筆紀錄中第 2 低"
   ],
-  "med": 13899,
+  "med": 13838,
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9489,
-   "hi": 13940,
-   "days": 28
+   "hi": 13213,
+   "days": 27
   },
   "mbase": null,
   "rank": 2,
-  "n": 122
+  "n": 120
  }
 ]

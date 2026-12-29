@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-29-kaohsiung-tokyo",
- "generated": "2026-12-29 19:49",
+ "generated": "2026-12-29 21:13",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,10 +24,10 @@
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639"
  },
  "reasons": [
-  "這條航線平常最低落在 NT$9,489–NT$13,940，這張是近期 122 筆紀錄中第 2 低"
+  "這條航線平常最低落在 NT$9,489–NT$13,213，這張是近期 120 筆紀錄中第 2 低"
  ],
- "med": 13899,
- "n_rt": 122,
+ "med": 13838,
+ "n_rt": 120,
  "others": [
   {
    "o": "KHH",
@@ -35,7 +35,7 @@
    "air": "FD",
    "airname": "泰國亞洲航空",
    "cls": "lcc",
-   "price": 8922,
+   "price": 8928,
    "dep": "2026-12-30",
    "ret": "2027-01-06",
    "dept": "08:15",
@@ -45,7 +45,7 @@
    "dur": 465,
    "dur_to": 195,
    "gate": "Kiwi.com",
-   "url": "https://www.aviasales.com/search/KHH3012NRT06011?t=FD17986185001798633800000195KHHNRT17992422001799254800000270NRTKHH_8d20dec0a007701d410c04dc01d90903_22150&search_date=29122026&expected_price_uuid=01a2c12b-83c6-8030-ad91-4ffa1a1b1351&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sFx9p4mhak2VC6ULNsgetw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8922&marker=775639"
+   "url": "https://www.aviasales.com/search/KHH3012NRT06011?t=FD17986185001798633800000195KHHNRT17992422001799254800000270NRTKHH_8d20dec0a007701d410c04dc01d90903_22150&search_date=29122026&expected_price_uuid=01a2c12b-83c6-8030-ad91-4ffa1a1b1351&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sFx9p4mhak2VC6ULNsgetw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8928&marker=775639"
   },
   {
    "o": "KHH",
