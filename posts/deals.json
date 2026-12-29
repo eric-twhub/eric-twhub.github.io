@@ -1,19 +1,20 @@
 [
  {
   "slug": "2026-12-30-taipei-okinawa",
-  "title": "台北飛沖繩 NT$4,817 來回含稅｜台灣虎航 01/31 出發",
+  "title": "台北飛沖繩 NT$4,317 來回含稅｜台灣虎航 01/31 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 4817,
+  "price": 4317,
   "air": "台灣虎航",
   "dep": "2027-01-31",
   "ret": "2027-02-06",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "廉航低於 NT$6,000"
+   "廉航低於 NT$6,000",
+   "1 月出發的票，每天最便宜的平均要 NT$4,887（5 天有紀錄），這張低 12%"
   ],
   "med": 11948,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-31&inbound=OKA-TPE&returnDate=2027-02-06&type=return&adult=1&language=zh-TW",
@@ -21,11 +22,11 @@
   "cslug": "okinawa",
   "usual": null,
   "mbase": {
-   "avg": 5087,
+   "avg": 4887,
    "days": 5,
    "month": 1
   },
-  "rank": 2,
+  "rank": 1,
   "n": 10
  },
  {
@@ -43,7 +44,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,584（25 天有紀錄），這張低 49%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,587（26 天有紀錄），這張低 49%"
   ],
   "med": 10600,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -52,15 +53,49 @@
   "usual": {
    "lo": 7726,
    "hi": 11596,
-   "days": 27
+   "days": 28
   },
   "mbase": {
-   "avg": 9584,
-   "days": 25,
+   "avg": 9587,
+   "days": 26,
    "month": 1
   },
   "rank": 1,
   "n": 52
+ },
+ {
+  "slug": "2026-12-30-taipei-fukuoka",
+  "title": "台北飛福岡 NT$5,317 來回含稅｜台灣虎航 01/04 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 5317,
+  "air": "台灣虎航",
+  "dep": "2027-01-04",
+  "ret": "2027-01-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000",
+   "1 月出發的票，每天最便宜的平均要 NT$8,009（6 天有紀錄），這張低 34%"
+  ],
+  "med": 13931,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 7041,
+   "hi": 9862,
+   "days": 7
+  },
+  "mbase": {
+   "avg": 8009,
+   "days": 6,
+   "month": 1
+  },
+  "rank": 1,
+  "n": 14
  },
  {
   "slug": "2026-12-30-kaohsiung-fukuoka",
@@ -86,40 +121,6 @@
   "mbase": null,
   "rank": 1,
   "n": 1
- },
- {
-  "slug": "2026-12-30-taipei-fukuoka",
-  "title": "台北飛福岡 NT$5,817 來回含稅｜台灣虎航 01/04 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 5817,
-  "air": "台灣虎航",
-  "dep": "2027-01-04",
-  "ret": "2027-01-07",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$8,334（6 天有紀錄），這張低 30%"
-  ],
-  "med": 13931,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 8308,
-   "hi": 9862,
-   "days": 7
-  },
-  "mbase": {
-   "avg": 8334,
-   "days": 6,
-   "month": 1
-  },
-  "rank": 1,
-  "n": 14
  },
  {
   "slug": "2026-12-30-taipei-tokyo",
@@ -182,5 +183,30 @@
   "mbase": null,
   "rank": 2,
   "n": 114
+ },
+ {
+  "slug": "2026-12-30-transfer-osaka-okayama",
+  "title": "飛大阪轉乘去岡山，比直飛省 NT$159",
+  "o": "台灣",
+  "c": "岡山",
+  "via": "大阪",
+  "price": 10986,
+  "air": "飛大阪再轉乘",
+  "fl_price": 8316,
+  "fl_rt": true,
+  "fl_to": "大阪",
+  "tr_twd": 1335,
+  "tr_mode": "山陽新幹線",
+  "dep": "2027-01-15",
+  "ret": "",
+  "stops": "山陽新幹線",
+  "cls": "transfer",
+  "reasons": [
+   "比直飛省 NT$159"
+  ],
+  "med": 11145,
+  "url": "https://www.aviasales.com/search/TPE1501KIX20011?t=MM18000276001800041400000170TPEKIX18004293001800438300000210KIXTPE_201a01cb6015d4509d8708dd68106c4c_20665&search_date=25122026&expected_price_uuid=01a2abd6-f51e-8040-2c6d-60aa130e2840&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oNw9Y6ahgE1OYfUZIk0U8Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8316&marker=775639",
+  "hotelcity": "岡山",
+  "cslug": "okayama"
  }
 ]
