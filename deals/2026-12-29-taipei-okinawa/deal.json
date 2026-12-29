@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-29-taipei-okinawa",
- "generated": "2026-12-29 16:12",
+ "generated": "2026-12-29 19:49",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -26,30 +26,11 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "1 月出發的票，每天最便宜的平均要 NT$4,617（5 天有紀錄），這張低 16%"
+  "1 月出發的票，每天最便宜的平均要 NT$4,717（5 天有紀錄），這張低 18%"
  ],
  "med": 11722,
  "n_rt": 10,
  "others": [
-  {
-   "o": "TPE",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 4366,
-   "dep": "2027-01-29",
-   "ret": "2027-02-06",
-   "dept": "18:20",
-   "rett": "09:45",
-   "rt": true,
-   "tr": 0,
-   "dur": 175,
-   "dur_to": 80,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-29&inbound=OKA-TPE&returnDate=2027-02-06&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
   {
    "o": "TPE",
    "d": "OKA",
@@ -85,6 +66,25 @@
    "dur_to": 90,
    "gate": "Ubfly",
    "url": "https://www.aviasales.com/search/TPE1001OKA15011?t=VZ17995923001799601300000090TPEOKA18000369001800039000000095OKATPE_dde9dd0a9aaf01232bc449a34ebecca0_12037&search_date=27122026&expected_price_uuid=01a2b4de-14b3-8040-261c-fdd7bbb315c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dGhutcFV55GbFKggZMQWSg&expected_price_source=share&expected_price_currency=twd&expected_price=4856&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 4866,
+   "dep": "2027-01-29",
+   "ret": "2027-02-06",
+   "dept": "18:20",
+   "rett": "09:45",
+   "rt": true,
+   "tr": 0,
+   "dur": 175,
+   "dur_to": 80,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-29&inbound=OKA-TPE&returnDate=2027-02-06&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   }
  ]
 }
