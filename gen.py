@@ -342,7 +342,7 @@ def kkf_hint(key, s2):
     more = (f'　<a href="{U("/japan-bogo/")}#kkday-flash">日本商品的開搶時間表</a>'
             if any(s['at'][:10] >= _KKF_TODAY for s in _KKF.get('slots', [])) else '')
     return ('<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(x["text"])}</li>' for x in xs)
-            + f'</ul><p class="xo">廣告・<a href="{h}" rel="nofollow noopener sponsored" target="_blank">KKday 會員日活動頁 →</a>{more}</p></div>')
+            + f'</ul><p class="xo">廣告・<a href="{h}" rel="nofollow noopener sponsored" target="_blank">{html.escape(_KKF.get("page", "KKday 會員日活動頁"))} →</a>{more}</p></div>')
 
 
 def _monetise(u, s1='', s2=''):
@@ -10538,17 +10538,17 @@ if os.path.exists('bogo.json'):
                     + ''.join(_kf_row(d, [i for i in s['items'] if i[0] == d]) for d in ds) + '</li>')
         _kf_h = html.escape(kkday(_KKF['src'], 'flash', 'page'))
         _kf_html = (f'<h2 id="kkday-flash">{html.escape(_KKF["name"])}</h2>'
-            f'<p class="lede">KKday 每個月有一次會員日，這次到 {_kf_md(_KKF["slots"][-1]["at"])}。下面只列日本商品，時間都是台灣時間，數量有限。（廣告：商品連結是聯盟連結）</p>'
+            '<p class="lede">' + html.escape(_KKF.get('lede') or f'KKday 每個月有一次會員日，這次到 {_kf_md(_KKF["slots"][-1]["at"])}。下面只列日本商品，時間都是台灣時間，數量有限。') + '（廣告：商品連結是聯盟連結）</p>'
             '<ul class="xl">' + ''.join(_kf_li(s) for s in _kf_slots) + '</ul>'
             f'<p>{html.escape(_KKF["every"])}</p>'
             '<h3>要輸入的折扣碼</h3><ul class="xl">' + ''.join(
                 f'<li><div class="xh"><span class="xn">{html.escape(c["name"])}</span>'
-                f'<span class="xbadge">{_kf_md(c["at"])} {c["at"][11:]} 開搶</span></div>'
+                f'<span class="xbadge">{html.escape(c["badge"]) if c.get("badge") else _kf_md(c["at"]) + " " + c["at"][11:] + " 開搶"}</span></div>'
                 f'<div class="xt"><code>{c["code"]}</code>　{html.escape(c["rule"])}</div></li>' for c in _kf_codes) + '</ul>'
             '<div class="tldr"><ul>' + ''.join(f'<li>{html.escape(r)}</li>' for r in _KKF['rules']) + '</ul></div>'
             f'<a class="cta" href="{_kf_h}" target="_blank" rel="nofollow noopener sponsored"><span class="ci">🎁</span>'
-            '<span class="ct"><b>到 KKday 會員日活動頁領券</b><s>廣告・折扣與剩餘數量以 KKday 頁面為準</s></span><span class="ca">→</span></a>'
-            f'<p class="disc">查證於 {_KKF["checked"]}，場次與條款來自 KKday 會員日活動頁。這一段的 KKday 連結是聯盟連結，本站可能獲得分潤，不影響你的價格。</p>'
+            f'<span class="ct"><b>到 {html.escape(_KKF.get("page", "KKday 會員日活動頁"))}領券</b><s>廣告・折扣與剩餘數量以 KKday 頁面為準</s></span><span class="ca">→</span></a>'
+            f'<p class="disc">查證於 {_KKF["checked"]}，場次與條款來自 {html.escape(_KKF.get("page", "KKday 會員日活動頁"))}。這一段的 KKday 連結是聯盟連結，本站可能獲得分潤，不影響你的價格。</p>'
             "<script>document.querySelectorAll('[data-kf]').forEach(function(e){var o=Date.now()>=Date.parse(e.dataset.kf);"
             "e.textContent=o?'已開搶':'還沒開搶';if(!o)e.classList.add('on')})</script>")
     write('japan-bogo/index.html',
