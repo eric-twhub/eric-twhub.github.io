@@ -28861,6 +28861,9 @@ if os.path.exists('cards.json'):
             # until：這張小抄適用到哪天（含），過了就不產出，例如 CUBE 秋日遊 11/30 結束
             if L.get('until') and L['until'] < TODAY:
                 continue
+            # from：這張小抄從哪天起才適用（含），例如一銀 iLEO 2027/1/1 起新戶改核卡後 60 天
+            if L.get('from') and L['from'] > TODAY:
+                continue
             # 活動期間已結束的卡（CD['lapsed']）不印小抄：小抄會被印出來帶著用，不能放上一期的數字
             if any(x['slug'] == L['slug'] for x in CD['lapsed']):
                 continue
