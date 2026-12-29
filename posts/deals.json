@@ -1,12 +1,12 @@
 [
  {
   "slug": "2026-12-29-taichung-okinawa",
-  "title": "台中飛沖繩 NT$4,872 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台中飛沖繩 NT$4,866 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 4872,
+  "price": 4866,
   "air": "台灣虎航",
   "dep": "2027-01-04",
   "ret": "2027-01-07",
@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,516（25 天有紀錄），這張低 49%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,515（25 天有紀錄），這張低 49%"
   ],
   "med": 10198,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -26,7 +26,7 @@
    "days": 28
   },
   "mbase": {
-   "avg": 9516,
+   "avg": 9515,
    "days": 25,
    "month": 1
   },
@@ -35,31 +35,31 @@
  },
  {
   "slug": "2026-12-29-taipei-fukuoka",
-  "title": "台北飛福岡 NT$6,148 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台北飛福岡 NT$6,139 來回含稅｜台灣虎航 01/04 出發",
   "o": "台北",
   "c": "福岡",
   "_oiata": "TPE",
   "_diata": "FUK",
-  "price": 6148,
+  "price": 6139,
   "air": "台灣虎航",
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$8,316（6 天有紀錄），這張低 26%"
+   "1 月出發的票，每天最便宜的平均要 NT$8,313（6 天有紀錄），這張低 26%"
   ],
   "med": 13931,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
-   "lo": 8053,
+   "lo": 8041,
    "hi": 9862,
    "days": 7
   },
   "mbase": {
-   "avg": 8316,
+   "avg": 8313,
    "days": 6,
    "month": 1
   },
@@ -113,19 +113,19 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$9,166–NT$13,940，這張是近期 124 筆紀錄中第 2 低"
+   "這條航線平常最低落在 NT$9,489–NT$14,006，這張是近期 120 筆紀錄中第 1 低"
   ],
-  "med": 13973,
+  "med": 14016,
   "url": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 9166,
-   "hi": 13940,
+   "lo": 9489,
+   "hi": 14006,
    "days": 27
   },
   "mbase": null,
-  "rank": 2,
-  "n": 124
+  "rank": 1,
+  "n": 120
  }
 ]

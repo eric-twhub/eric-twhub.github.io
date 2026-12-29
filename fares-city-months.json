@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 00:19",
+ "generated": "2026-12-29 01:21",
  "origins": [
   "TPE",
   "RMQ",
@@ -493,7 +493,17 @@
   "takamatsu": {},
   "matsuyama": {},
   "kochi": {},
-  "kitakyushu": {},
+  "kitakyushu": {
+   "2027-04": {
+    "price": 9170,
+    "o": "TPE",
+    "d": "KKJ",
+    "dep": "2027-04-28",
+    "ret": "2027-05-09",
+    "tr": 0,
+    "air": "7G"
+   }
+  },
   "saga": {},
   "kumamoto": {
    "2027-03": {
