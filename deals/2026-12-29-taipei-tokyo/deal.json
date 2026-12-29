@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-29-taipei-tokyo",
- "generated": "2026-12-29 10:14",
+ "generated": "2026-12-29 16:12",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -26,27 +26,9 @@
  "reasons": [
   "1 月出發的票，每天最便宜的平均要 NT$11,324（7 天有紀錄），這張低 30%"
  ],
- "med": 12790,
- "n_rt": 25,
+ "med": 13191,
+ "n_rt": 24,
  "others": [
-  {
-   "o": "TPE",
-   "d": "TYO",
-   "air": "SL",
-   "airname": "泰國獅子航空",
-   "cls": "lcc",
-   "price": 8422,
-   "dep": "2026-12-29",
-   "ret": "2027-01-05",
-   "dept": "12:10",
-   "rett": "22:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 455,
-   "dur_to": 195,
-   "gate": "Trip.com",
-   "url": "https://www.aviasales.com/search/TPE2912NRT05011?t=MM17985462001798561500000195TPENRT17991867001799198700000260NRTTPE_5f5030df71524534b9ba9c6777b8d10a_20931&search_date=28122026&expected_price_uuid=01a2bccd-db23-8030-e283-463641168c96&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4qKWWbzCDGIHTj9nYt74IQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8422&marker=775639"
-  },
   {
    "o": "TPE",
    "d": "TYO",
@@ -82,6 +64,24 @@
    "dur_to": 220,
    "gate": "Trip.com",
    "url": "https://www.aviasales.com/search/TPE1101HND18011?t=IT17996916001799794500001655TPEOKAHND18002484001800258900000235HNDTPE_25b66e81254cf35a95ece7173ebb8837_25251&search_date=22122026&expected_price_uuid=01a29f84-c8f3-8030-a2b9-9bf0796ce22e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qDxiPcJRtZPelSnVCJonYA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=10117&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "TYO",
+   "air": "HB",
+   "airname": "大灣區航空",
+   "cls": "lcc",
+   "price": 10459,
+   "dep": "2027-01-11",
+   "ret": "2027-01-18",
+   "dept": "11:35",
+   "rett": "08:30",
+   "rt": true,
+   "tr": 1,
+   "dur": 1795,
+   "dur_to": 370,
+   "gate": "Trip.com",
+   "url": "https://www.aviasales.com/search/TPE1101NRT18011?t=GK17996673001799763000001535TPEHKGNRT18002610001800273000000260NRTTPE_f41525ea80b7598386ac34df3ee33076_26103&search_date=22122026&expected_price_uuid=01a29f84-c8f3-8030-a2b9-9bf0796ce22e&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Zqxl337OmLboWeMkQfMOZw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=10459&marker=775639"
   }
  ]
 }
