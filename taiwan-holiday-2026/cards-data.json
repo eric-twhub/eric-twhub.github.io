@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 15:58",
+ "generated": "2026-12-31 21:33",
  "year": "2026",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -596,12 +596,7 @@
       "est": false
      }
     ],
-    "fare": {
-     "n": 1,
-     "median": 9485,
-     "low": 9485,
-     "enough": false
-    },
+    "fare": null,
     "areas": [
      {
       "area": "hokkaido",
@@ -635,7 +630,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2026-12-31 07:52"
+   "generated": "2026-12-31 13:27"
   },
   "last": "2026-12-31",
   "partial": [],

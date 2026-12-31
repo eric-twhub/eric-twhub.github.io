@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-31-taipei-okinawa",
- "generated": "2026-12-31 11:52",
+ "generated": "2026-12-31 21:33",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -27,8 +27,8 @@
  "reasons": [
   "廉航低於 NT$6,000"
  ],
- "med": 13406,
- "n_rt": 14,
+ "med": 14492,
+ "n_rt": 18,
  "others": [
   {
    "o": "TPE",
@@ -69,20 +69,20 @@
   {
    "o": "TPE",
    "d": "OKA",
-   "air": "FD",
-   "airname": "泰國亞洲航空",
+   "air": "MM",
+   "airname": "樂桃航空",
    "cls": "lcc",
-   "price": 5732,
-   "dep": "2027-01-10",
-   "ret": "2027-01-11",
-   "dept": "13:30",
-   "rett": "16:55",
+   "price": 5433,
+   "dep": "2027-01-12",
+   "ret": "2027-01-17",
+   "dept": "18:20",
+   "rett": "09:45",
    "rt": true,
    "tr": 0,
    "dur": 185,
-   "dur_to": 85,
-   "gate": "Wowtickets",
-   "url": "https://www.aviasales.com/search/TPE1001OKA11011?t=FD17995878001799596500000085TPEOKA17996865001799688900000100OKATPE_9d3e3373a2a68c060e0c11d062bad3d1_14219&search_date=30122026&expected_price_uuid=01a2c71e-7eee-8040-a41b-ca109836a4dc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-NuRGkI6XaqCgU7qGT9rwA&expected_price_source=share&expected_price_currency=twd&expected_price=5732&marker=775639"
+   "dur_to": 90,
+   "gate": "Tickets",
+   "url": "https://www.aviasales.com/search/TPE1201OKA17011?t=IT17997780001799787000000090TPEOKA18001791001800181200000095OKATPE_5a79517b97f5c174702ef9c2fe12bf8d_13612&search_date=31122026&expected_price_uuid=01a2cb55-35ee-8040-adbb-88a55e11695d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ebw8sIIJbs84hcCbRmAxFA&expected_price_source=share&expected_price_currency=twd&expected_price=5433&marker=775639"
   }
  ]
 }
