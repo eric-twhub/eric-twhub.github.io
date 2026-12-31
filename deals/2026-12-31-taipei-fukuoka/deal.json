@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-31-taipei-fukuoka",
- "generated": "2026-12-31 08:02",
+ "generated": "2026-12-31 11:52",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6316,
+  "price": 6323,
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "dept": "06:45",
@@ -25,7 +25,7 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$8,752（7 天有紀錄），這張低 28%"
+  "1 月出發的票，每天最便宜的平均要 NT$8,809（7 天有紀錄），這張低 28%"
  ],
  "med": 14012,
  "n_rt": 16,
@@ -51,25 +51,6 @@
   {
    "o": "TPE",
    "d": "FUK",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 8490,
-   "dep": "2027-01-18",
-   "ret": "2027-01-22",
-   "dept": "18:20",
-   "rett": "14:00",
-   "rt": true,
-   "tr": 2,
-   "dur": 2340,
-   "dur_to": 190,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-18&inbound=FUK-TPE&returnDate=2027-01-22&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "TPE",
-   "d": "FUK",
    "air": "HB",
    "airname": "大灣區航空",
    "cls": "lcc",
@@ -84,6 +65,24 @@
    "dur_to": 320,
    "gate": "Farera",
    "url": "https://www.aviasales.com/search/TPE1401FUK18011?t=HB17999265001800018000001465TPEHKGFUK18002892001800295800000170FUKTPE_fcd7bbd175fef317132b96c7cb7295bb_21268&search_date=27122026&expected_price_uuid=01a2b787-9592-8040-a1ea-e4455f1a1bb5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xrtOBj3uQqY4ifhiD3tnug&expected_price_source=share&expected_price_currency=twd&expected_price=8583&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 8879,
+   "dep": "2027-01-18",
+   "ret": "2027-01-22",
+   "dept": "18:20",
+   "rett": "14:00",
+   "rt": true,
+   "tr": 2,
+   "dur": 2340,
+   "dur_to": 190,
+   "gate": "Trip.com",
+   "url": "https://www.aviasales.com/search/TPE1801FUK22011?t=MM18002964001800363600001060TPEOKAFUK18006264001800699600001280FUKOKATPE_192c007ae0be97af448f59a345b83d84_22065&search_date=25122026&expected_price_uuid=01a2ab4b-436d-8040-a1e7-087d5fa7c016&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I6ZC9MQm0t7QjvIaWePseg&expected_price_source=share&expected_price_currency=twd&expected_price=8879&marker=775639"
   }
  ]
 }

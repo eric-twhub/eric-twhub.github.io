@@ -1,19 +1,77 @@
 [
  {
+  "slug": "2026-12-31-kaohsiung-fukuoka",
+  "title": "高雄飛福岡 NT$5,646 來回含稅｜台灣虎航 01/01 出發",
+  "o": "高雄",
+  "c": "福岡",
+  "_oiata": "KHH",
+  "_diata": "FUK",
+  "price": 5646,
+  "air": "台灣虎航",
+  "dep": "2027-01-01",
+  "ret": "2027-01-06",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 5646,
+  "url": "https://booking.tigerairtw.com/?outbound=KHH-FUK&departureDate=2027-01-01&inbound=FUK-KHH&returnDate=2027-01-06&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": null,
+  "mbase": null,
+  "rank": 1,
+  "n": 1
+ },
+ {
+  "slug": "2026-12-31-taipei-okinawa",
+  "title": "台北飛沖繩 NT$5,883 來回含稅｜台灣虎航 01/29 出發",
+  "o": "台北",
+  "c": "沖繩",
+  "_oiata": "TPE",
+  "_diata": "OKA",
+  "price": 5883,
+  "air": "台灣虎航",
+  "dep": "2027-01-29",
+  "ret": "2027-02-06",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "廉航低於 NT$6,000"
+  ],
+  "med": 13406,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-01-29&inbound=OKA-TPE&returnDate=2027-02-06&type=return&adult=1&language=zh-TW",
+  "hotelcity": "那霸",
+  "cslug": "okinawa",
+  "usual": {
+   "lo": 5091,
+   "hi": 6676,
+   "days": 6
+  },
+  "mbase": {
+   "avg": 5973,
+   "days": 6,
+   "month": 1
+  },
+  "rank": 4,
+  "n": 14
+ },
+ {
   "slug": "2026-12-31-taipei-fukuoka",
-  "title": "台北飛福岡 NT$6,316 來回含稅｜台灣虎航 01/04 出發",
+  "title": "台北飛福岡 NT$6,323 來回含稅｜台灣虎航 01/04 出發",
   "o": "台北",
   "c": "福岡",
   "_oiata": "TPE",
   "_diata": "FUK",
-  "price": 6316,
+  "price": 6323,
   "air": "台灣虎航",
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$8,752（7 天有紀錄），這張低 28%"
+   "1 月出發的票，每天最便宜的平均要 NT$8,809（7 天有紀錄），這張低 28%"
   ],
   "med": 14012,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
@@ -25,7 +83,7 @@
    "days": 8
   },
   "mbase": {
-   "avg": 8752,
+   "avg": 8809,
    "days": 7,
    "month": 1
   },
@@ -34,36 +92,36 @@
  },
  {
   "slug": "2026-12-31-taichung-okinawa",
-  "title": "台中飛沖繩 NT$6,990 來回含稅｜台灣虎航 01/11 出發",
+  "title": "台中飛沖繩 NT$6,502 來回含稅｜台灣虎航 01/11 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 6990,
+  "price": 6502,
   "air": "台灣虎航",
   "dep": "2027-01-11",
   "ret": "2027-01-14",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$9,860（27 天有紀錄），這張低 29%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,840（30 天有紀錄），這張低 34%"
   ],
-  "med": 10600,
+  "med": 10734,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-11&inbound=OKA-RMQ&returnDate=2027-01-14&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7959,
-   "hi": 11596,
-   "days": 28
+   "lo": 8010,
+   "hi": 11690,
+   "days": 31
   },
   "mbase": {
-   "avg": 9860,
-   "days": 27,
+   "avg": 9840,
+   "days": 30,
    "month": 1
   },
   "rank": 1,
-  "n": 54
+  "n": 62
  },
  {
   "slug": "2026-12-31-taipei-tokyo",
@@ -112,23 +170,23 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$11,250（25 天有紀錄），這張低 16%"
+   "1 月出發的票，每天最便宜的平均要 NT$11,264（26 天有紀錄），這張低 16%"
   ],
-  "med": 13867,
+  "med": 13778,
   "url": "https://www.aviasales.com/search/KHH0801NRT11011?t=IT17994210001799437200000210KHHNRT17996667001799679900000280NRTKHH_8a0891550e95ef5a887449684f5da96b_23822&search_date=24122026&expected_price_uuid=01a2a747-6529-8030-a1fc-641d8c2520e7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PcIaRSaZEas_B4J-jp5lzw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9489&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9695,
    "hi": 13763,
-   "days": 26
+   "days": 27
   },
   "mbase": {
-   "avg": 11250,
-   "days": 25,
+   "avg": 11264,
+   "days": 26,
    "month": 1
   },
-  "rank": 1,
-  "n": 114
+  "rank": 3,
+  "n": 120
  }
 ]

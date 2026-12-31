@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-31-taichung-okinawa",
- "generated": "2026-12-31 08:02",
+ "generated": "2026-12-31 11:52",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6990,
+  "price": 6502,
   "dep": "2027-01-11",
   "ret": "2027-01-14",
   "dept": "07:10",
@@ -25,10 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$9,860（27 天有紀錄），這張低 29%"
+  "1 月出發的票，每天最便宜的平均要 NT$9,840（30 天有紀錄），這張低 34%"
  ],
- "med": 10600,
- "n_rt": 54,
+ "med": 10734,
+ "n_rt": 62,
  "others": [
   {
    "o": "RMQ",
@@ -36,7 +36,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 7587,
+   "price": 7385,
    "dep": "2027-01-18",
    "ret": "2027-01-21",
    "dept": "07:10",
@@ -45,8 +45,9 @@
    "tr": 0,
    "dur": 180,
    "dur_to": 90,
-   "gate": "Trip.com",
-   "url": "https://www.aviasales.com/search/RMQ1801OKA21011?t=IT18002562001800265200000090RMQOKA18005655001800567300000090OKARMQ_994b179b90dd3096e94f526b3392fe3f_18808&search_date=26122026&expected_price_uuid=01a2b0a4-a060-8030-245e-b575544c3c33&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7587&marker=775639"
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-18&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
   },
   {
    "o": "RMQ",
