@@ -44814,7 +44814,8 @@ if os.path.exists('fukubukuro.json'):
     else:
         _fk_now = ''
 
-    _W = FKB['walkin']
+    # until 是該店活動最後一天，過了就整列不出現
+    _W = [s for s in FKB['walkin'] if s.get('until', '9999') >= _fk_iso]
     _fk_quick = ('<div class="tw qk"><table><thead><tr><th>店家</th><th>時間</th><th>怎麼買</th></tr></thead><tbody>'
         + ''.join(f'<tr><td>{html.escape(s["name"])}</td><td>{html.escape(s["when"])}</td>'
                   f'<td>{html.escape(s["how"])}</td></tr>' for s in _W)
