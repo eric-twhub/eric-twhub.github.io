@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-31-taichung-okinawa",
- "generated": "2026-12-31 11:52",
+ "generated": "2026-12-31 15:58",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -25,7 +25,7 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$9,840（30 天有紀錄），這張低 34%"
+  "1 月出發的票，每天最便宜的平均要 NT$9,779（30 天有紀錄），這張低 34%"
  ],
  "med": 10734,
  "n_rt": 62,

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2026-12-31-taipei-fukuoka",
- "generated": "2026-12-31 11:52",
+ "generated": "2026-12-31 15:58",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6323,
+  "price": 6823,
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "dept": "06:45",
@@ -25,10 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$8,809（7 天有紀錄），這張低 28%"
+  "1 月出發的票，每天最便宜的平均要 NT$8,880（7 天有紀錄），這張低 23%"
  ],
  "med": 14012,
- "n_rt": 16,
+ "n_rt": 14,
  "others": [
   {
    "o": "TPE",
