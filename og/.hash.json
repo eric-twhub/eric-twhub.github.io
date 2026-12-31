@@ -1,7 +1,4 @@
 {
- "deals-2027-01-01-taipei-fukuoka": "c6fc37ce56f0fe69",
- "deals-2027-01-01-taichung-okinawa": "aa18c149768c6c8b",
- "deals-2027-01-01-kaohsiung-tokyo": "2afa2dc6dc847507",
  "tokyo": "2a73e0c1f7c7c1ef",
  "osaka": "bca7c00eebc76831",
  "okinawa": "85d603536618900c",
@@ -121,6 +118,9 @@
  "taiwan-holiday-2027": "cddf3b4a2d92b007",
  "japan-card-insurance": "7c2a8520b9a01efa",
  "japan-esim": "e735d5ca1e0035ca",
+ "deals-2027-01-01-taipei-fukuoka": "c6fc37ce56f0fe69",
+ "deals-2027-01-01-taichung-okinawa": "aa18c149768c6c8b",
+ "deals-2027-01-01-kaohsiung-tokyo": "2afa2dc6dc847507",
  "apple-japan-price": "cccc3d3b98e86d86",
  "iphone-duo": "f668d5e125ec2733",
  "japan-camera-price": "f6b265349b3f83a3",
