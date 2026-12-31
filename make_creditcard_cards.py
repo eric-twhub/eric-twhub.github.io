@@ -584,9 +584,13 @@ def build(CD, mid, fee, rate_note):
         ex += ('<div class="grp">'
                f'<b>{E(c["name"])} {rate_txt(r)}<i>{lim}</i></b>'
                f'<s>{E(names)}<br>'
-               f'{rate_txt(r)}還是低於{E(six[0]["name"])}的 '
-               f'{rate_txt(gen_rate(six[0]))}，所以先把那張刷到上限，'
-               f'之後在這幾家才換過來</s></div>')
+               + (f'這幾家先刷這張，{rate_txt(r)} 高過{E(six[0]["name"])}的 '
+                  f'{rate_txt(gen_rate(six[0]))}，刷滿再照上面的順序'
+                  if r > gen_rate(six[0]) else
+                  f'{rate_txt(r)}沒有高過{E(six[0]["name"])}的 '
+                  f'{rate_txt(gen_rate(six[0]))}，所以先把那張刷到上限，'
+                  f'之後在這幾家才換過來')
+               + '</s></div>')
 
     # 交通卡儲值是另一個 scope，上限也是分開的
     tr = ''
