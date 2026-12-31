@@ -4,7 +4,7 @@
 # _EFK_OF 是翻譯當時 fukubukuro.json（不含 _ 開頭的註解與 checked）的雜湊：中文改了會印「英文版待更新」。
 # 一晚怎麼排、FAQ 是中文頁 gen.py 裡寫死的段落，照翻；改了中文那段要記得一起改。中文版沒有平台商品，英文版也不放。
 if 'FKB' in globals():
-    _EFK_OF = '0ea36e52'
+    _EFK_OF = '9b824b8e'
     _efk_src = {k: v for k, v in FKB.items() if not k.startswith('_') and k != 'checked'}
     _efk_h = hashlib.sha1(json.dumps(_efk_src, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()[:8]
     if _efk_h != _EFK_OF:
@@ -89,6 +89,11 @@ if 'FKB' in globals():
                                            "Character bags are only listed as 'character', without saying which characters"),
                             ('First sale date', "Neither the official site nor the flyer gives the date yet; check the store page before you go"),
                             ('Note', 'Shimamura says there is a per-person limit on lucky bags; details are on the first-sale flyer')]},
+     '3coins-hatsuuri': {'name': '3COINS (no lucky bags in store, 20% off selected items)', 'when': 'Jan 1 to 3', 'how': 'Buy selected items in store; not a storewide sale',
+                         'price': 'Examples, tax included: umbrella sleeve, USB-C cable, hair-drying cap or mini spray bottle ¥264; mini toy camera ¥2,200',
+                         'rows': [('First sale', 'Fri, Jan 1 to Sun, Jan 3, 2027: 20% off selected best sellers, both in store and on the official online store'),
+                                  ('Online-only coupon', 'Dec 30 to Jan 3: ¥500 off ¥3,000 or more (tax included), only on the official online store PAL CLOSET, not in stores'),
+                                  ('Good to know', "Stock, opening days and hours vary by store. For a shop inside a department store or mall, check that building's notice first")]},
      'uniqlo': {'name': 'UNIQLO (no lucky bags, a free gift instead)', 'when': 'Jan 1 to 3', 'how': 'Free gift when you spend ¥10,000 or more, first come first served each day',
                 'price': 'Not a lucky bag: spend ¥10,000 or more and get a furoshiki wrapping cloth and 2 towels',
                 'rows': [('New Year sale', 'Fri, Jan 1 to Sun, Jan 3, 2027: spend ¥10,000 or more in store and get one set, first come first served each day until that day\'s gifts run out, one set per person, no choice of pattern'),
@@ -117,7 +122,7 @@ if 'FKB' in globals():
      '大丸京都「網路付款、1/3 店頭取貨」訂購 10:00 截止': "Daimaru Kyoto's 'pay online, pick up in store on Jan 3' orders close at 10:00",
      'Mister Donut 九州、沖縄、中四國開放網路預約（到 12/20）': 'Mister Donut online reservations open for Kyushu, Okinawa, Chugoku and Shikoku (until Dec 20)',
      'Mister Donut 店頭開賣（各店陸續）': 'Mister Donut in-store sales begin (store by store)',
-     '友都八喜 8:00、Bic Camera 10:00 初賣；唐吉訶德約 400 家、Komeda、Disney Store 店頭開賣；UNIQLO 新年祭（多數店元旦休）；多數百貨休館': "First sales at Yodobashi (8:00) and Bic Camera (10:00); in-store sales begin at about 400 Don Quijote stores, Komeda and Disney Store; UNIQLO New Year sale (most stores closed on New Year's Day); most department stores are closed",
+     '友都八喜 8:00、Bic Camera 10:00 初賣；唐吉訶德約 400 家、Komeda、Disney Store 店頭開賣；UNIQLO 新年祭（多數店元旦休）；3COINS 指定商品 8 折（到 1/3）；多數百貨休館': "First sales at Yodobashi (8:00) and Bic Camera (10:00); in-store sales begin at about 400 Don Quijote stores, Komeda and Disney Store; UNIQLO New Year sale (most stores closed on New Year's Day); 20% off selected items at 3COINS (until Jan 3); most department stores are closed",
      'UNIQLO 年末祭滿 10,000 円送抱枕毯（到 12/31）': 'UNIQLO year-end sale: spend ¥10,000 for a free cushion blanket (until Dec 31)',
      '伊勢丹新宿 10:00 初賣': 'Isetan Shinjuku first sale at 10:00',
      '高島屋、阪急、大丸初賣；高島屋抽選福袋店頭應募（到 1/4）': "First sales at Takashimaya, Hankyu and Daimaru; in-store entries for Takashimaya's lottery bags (until Jan 4)",
