@@ -7736,9 +7736,7 @@ if os.path.exists('parking.json'):
       '那是日曆日上限、過午夜重新起算，不是停幾天都只收 150。'),
      ('哪張信用卡有免費機場停車？',
       f'本站追蹤的 {_N_CARDS} 張卡裡有 {len(PK["cards"]["have"])} 張確定有：'
-      + '、'.join(n for n, *_ in PK['cards']['have']
-                 if n != '台新 Richart 卡')
-      + '，以及台新 Richart 卡的原三商美邦御璽卡那一版。'
+      + '、'.join(n for n, *_ in PK['cards']['have']) + '。'
       '門檻多半要把當次機票或團費刷在那張卡上，單筆 2 萬到 3 萬元；'
       '聯邦三張（吉鶴卡、M 卡、賴點卡）看的是一年期的一般消費累積 10 萬元，'
       '上海商銀小小兵回饋卡看的是取車前 3 個月累積消費 3 萬元。'),
@@ -28136,6 +28134,8 @@ if os.path.exists('cards.json'):
         tr = _maxrate(c, 'transit') if _tiers(c, 'transit') else 0
         _old = _oldrate(c)
         _nb = _newbie_tier(c)
+        _nolim = (f'{money(int(c["base_cap"] / (c["base"] / 100)))}{SMALL}沒有加碼，基本回饋到這裡就滿</small>'
+                  if c.get('base_cap') else '無加碼上限')
         _crows += (f'<tr><td><a href="{U("/japan-credit-card/"+c["slug"]+"/")}">'
                    f'<b>{html.escape(c["name"])}</b></a>{SMALL}{html.escape(c["plan"])}'
                    + ('　⚠ ' + html.escape(c['reg_short'])
@@ -28165,7 +28165,7 @@ if os.path.exists('cards.json'):
                    + (f'<td class="warn"><b>{_old:g}%</b>{SMALL}'
                       f'扣掉新戶加碼 {_nb["rate"]:g}%</small></td>'
                       if _nb else f'<td><b>{_old:g}%</b>{SMALL}與左欄相同</small></td>')
-                   + f'<td>{(money(hit) + SMALL + "超過只剩 " + f"{_rest:g}" + "%</small>") if hit else "無加碼上限"}</td>'
+                   + f'<td>{(money(hit) + SMALL + "超過只剩 " + f"{_rest:g}" + "%</small>") if hit else _nolim}</td>'
                    f'<td>{(str(tr) + "%") if tr else "—"}</td>'
                    f'<td>{html.escape(c["period"])}</td></tr>')
 
@@ -29363,7 +29363,9 @@ if os.path.exists('cards.json'):
         # 不是為了換而換。覆寫的理由寫在 cards.json 的 seo_why 裡。
         t_ = f'{c["name"]}日本回饋怎麼算？最高 {c["total"]}% 的上限與登錄方式'
         de = (f'{c["name"]}（{c["plan"]}）日本消費最高 {c["total"]}%，'
-              + (f'加碼刷到約 {money(hit)} 到頂。' if hit else '無加碼上限。')
+              + (f'加碼刷到約 {money(hit)} 到頂。' if hit else
+                 f'基本回饋刷到約 {money(int(c["base_cap"] / (c["base"] / 100)))} 就滿。' if c.get('base_cap')
+                 else '無加碼上限。')
               + '含各金額實拿試算、加碼層級、登錄時間與不適用情況。')
         if c.get('seo_title'):
             t_ = c['seo_title'].format(total=c['total'], hit=money(hit) if hit else '')
@@ -29387,7 +29389,9 @@ if os.path.exists('cards.json'):
           + f'<div class="today"><div class="tday">條件查證於 {_cchk(c)}'
             f'　·　匯率 {_MIDC} 每日更新</div>'
             f'<div class="tans">實體消費最高 {c["total"]}%'
-            + (f'，加碼刷到 {money(hit)} 就到頂' if hit else '，無加碼上限') + '</div>'
+            + (f'，加碼刷到 {money(hit)} 就到頂' if hit else
+               f'，刷到 {money(int(c["base_cap"] / (c["base"] / 100)))} 就滿' if c.get('base_cap')
+               else '，無加碼上限') + '</div>'
             + ((f'<div class="tbuf"><b class="warn">⚠ 現在實際只拿得到 '
                 f'{nowmax(c)}%</b>：'
                 + '、'.join(html.escape(t['label']) for t in soldout(c))
@@ -29433,6 +29437,12 @@ if os.path.exists('cards.json'):
              f'<a href="{U("/japan-card-tracker/")}">信用卡回饋記錄</a>'
              f'可以記每張卡已經刷多少，依剩餘額度算出下一筆該刷哪張。</li></ul></div>'
              if hit else
+             # 沒有加碼、但基本回饋本身有上限：不能說「不會刷到一半掉回」
+             f'<div class="tldr"><ul><li><b>刷到約 {money(int(c["base_cap"] / (c["base"] / 100)))} '
+             f'之後連基本回饋都沒了，剩下的該換別張。</b>'
+             f'<a href="{U("/japan-card-tracker/")}">信用卡回饋記錄</a>'
+             f'可以記每張卡已經刷多少，依剩餘額度算出下一筆該刷哪張。</li></ul></div>'
+             if c.get('base_cap') else
              f'<div class="tldr"><ul><li><b>這張沒有加碼上限，不會刷到一半掉回基本回饋。</b>'
              f'但你手上其他卡多半有，它們的加碼用完之後順序就會變，'
              f'到時候該不該換到這張要比的是各卡的基本回饋，不是帳面最高。'
@@ -29466,7 +29476,7 @@ if os.path.exists('cards.json'):
                  f'<p class="lede">這張卡<b>{html.escape(_p["status"])}</b>。'
                  f'{html.escape(_p["why"])}</p>')
               + f'<p class="disc">出處：<a href="{_p["src"]}" rel="nofollow noopener" '
-                f'target="_blank">發卡行官方頁</a>，查證於 {PK_CHK}。'
+                f'target="_blank">發卡行官方頁</a>，查證於 {_p.get("checked") or PK_CHK}。'
                 f'四個機場的停車場費率、哪幾家民營業者有官網，以及機捷轉乘的實際條件，'
                 f'整理在<a href="{U("/taiwan-airport-parking/")}">機場停車</a>那一頁。</p>')
              )(c['parking']) if c.get('parking') else '')

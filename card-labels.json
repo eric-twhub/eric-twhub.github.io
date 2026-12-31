@@ -233,7 +233,18 @@
       "warn": "",
       "pay": "官方沒寫限實體卡還是行動支付",
       "warnEx": "百貨與車站櫃位，帳單名稱認不出就不算",
-      "from": "2027-01-01"
+      "from": "2027-01-01",
+      "until": "2027-03-31"
+    },
+    {
+      "slug": "esun-kumamon",
+      "baseNote": "日本一般消費，無上限",
+      "tiers": [],
+      "act": "免登錄，刷下去就算",
+      "warn": "",
+      "pay": "官方沒寫限實體卡還是行動支付",
+      "warnEx": "",
+      "from": "2027-04-01"
     },
     {
       "slug": "sinopac-dual",
@@ -272,7 +283,18 @@
       "pay": "7% 交通卡要用 Apple Pay；3% 要面對面刷",
       "payNote": "交通卡那筆限 iPhone 8 以上",
       "baseEx": "沒辦自動扣繳或電子帳單只有 0.5%",
-      "warnEx": "日韓泰明文排除儲值，兩層不會疊在同一筆"
+      "warnEx": "日韓泰明文排除儲值，兩層不會疊在同一筆",
+      "until": "2027-03-31"
+    },
+    {
+      "slug": "fubon-j",
+      "baseNote": "日韓泰一般消費，無上限",
+      "tiers": [],
+      "act": "免登錄；要自動扣繳或電子帳單",
+      "warn": "沒辦自動扣繳或電子帳單只有 0.5%",
+      "pay": "官網沒限實體卡或行動支付",
+      "warnEx": "超商可能不算",
+      "from": "2027-04-01"
     },
     {
       "slug": "sinopac-dawho",
@@ -579,24 +601,11 @@
     {
       "slug": "scsb-minions",
       "baseNote": "國外，每期上限 1,000 元（含國內）",
-      "tiers": [
-        {
-          "label": "日本韓國 Apple Pay 加碼",
-          "name": "日韓 Apple Pay"
-        }
-      ],
-      "rows": [
-        {
-          "label": "日本交通卡 Apple Pay 加碼（Suica／ICOCA／PASMO）",
-          "t": "Suica 儲值 +{{rate}}%",
-          "d": "每月刷到 {{hit}}就滿・Apple 錢包"
-        }
-      ],
-      "act": "Apple Pay 加碼要登錄，期間內一次",
-      "warn": "基本回饋國外約刷 4.5 萬就到頂",
-      "pay": "5% 只限 Apple Pay，一次付清",
-      "payEx": "Google Pay、實體卡、JCB 卡不算",
-      "warnEx": "分期卡（BeeDo）不適用"
+      "tiers": [],
+      "act": "免登錄，刷下去就算",
+      "warn": "國外約刷 4.5 萬就到頂",
+      "pay": "官網沒限實體卡或行動支付",
+      "warnEx": "分期卡（BeeDo）國外只有 1.5%"
     },
     {
       "slug": "mega-lido",

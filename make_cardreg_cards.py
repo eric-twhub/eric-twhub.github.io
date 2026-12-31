@@ -244,19 +244,26 @@ def build(d):
                     f'<small>{E(rest.rstrip("）"))}<br>上限 {E(e["cap_txt"])}</small>'
                     '</div></div>')
         _nm = '、'.join(multi)
+        # 檔數與日期照當期資料寫：2027/1/1 起富邦 J 的亞洲精選結束，只剩兩檔
+        _k = max(len(v) for v in multi.values())
+        _K = '兩三四五'[_k - 2] if 2 <= _k <= 5 else str(_k)
+        _ds = '、'.join(f'{x} 日' for x in sorted({e['day'] for v in multi.values()
+                                                 for e in v if e.get('day')}))
+        _asia = any('亞洲精選' in e['what'] for v in multi.values() for e in v)
         _pd = next(iter(next(iter(multi.values()))))['period']
-        inner = ('<div class="kick">連著幾天開放，規則卻不一樣</div>'
-                 f'<h1>同一張卡<br><em>三檔三種規則</em></h1>'
-                 f'<div class="sub">{E(_nm)}。開放日差一天，但登錄週期、'
-                 f'回饋上限與適用地區都不同，最容易記錯的是這裡。</div>'
+        inner = ('<div class="kick">日期很近，規則卻不一樣</div>'
+                 f'<h1>同一張卡<br><em>{_K}檔{_K}種規則</em></h1>'
+                 f'<div class="sub">{E(_nm)}。開放日分別是每月 {_ds}，'
+                 f'名額與回饋上限也不同，最容易記錯的是這裡。</div>'
                  f'<div class="list r5">{blocks}</div>'
                  f'<div class="note">使用期間（消費要落在這段）：{E(_pd)}。'
-                 f'三檔的登錄都到月底 23:59。亞洲精選的適用地區是中港澳星馬越，'
-                 f'不含日本。</div>'
+                 f'{_K}檔的登錄都到月底 23:59。'
+                 + ('亞洲精選的適用地區是中港澳星馬越，不含日本。' if _asia else '')
+                 + '</div>'
                  + K.foot(pg, n, note))
         fn = f'reg-{pg:02}.png'
         out.append((fn, K.page(inner, extra_css=CSS)))
-        LB.append((fn, '同一張卡三檔三種規則', '開放日差一天，規則全不同'))
+        LB.append((fn, f'同一張卡{_K}檔{_K}種規則', '開放日與上限都不同'))
     return out
 
 

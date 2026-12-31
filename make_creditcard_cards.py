@@ -356,6 +356,9 @@ def build(CD, mid, fee, rate_note):
         for j, c in enumerate(items, start):
             v, capped = plain_back(c)
             h = plain_hit(c)
+            # 沒有加碼、但基本回饋本身有上限的卡（上海商銀小小兵）不能寫「無上限」
+            if not h and c.get('base_cap'):
+                h = int(c['base_cap'] / (c['base'] / 100))
             nb = round(maxrate(c, 'shop') - maxrate(c, 'shop', newbie=False), 2)
             # 卡名底下那行改放條件。原本放的是方案名稱（日本旅遊祭之類），
             # 那是裝飾；小抄上有，這裡的空間要留給「拿不到的理由」。
@@ -377,7 +380,10 @@ def build(CD, mid, fee, rate_note):
                 f'走進任何一家日本實體店就拿得到的數字。</div>'
                 '<div class="legend">只在指定店家或指定消費類別成立的加碼不算'
                 '進來，那幾張在卡名下面標出「在哪裡才有幾％」。「加碼到頂」是'
-                '加碼額度用完的台幣帳單金額，超過之後只剩基本回饋。</div>'
+                '加碼額度用完的台幣帳單金額，超過之後只剩基本回饋。'
+                + ''.join(f'{E(c["name"])}沒有加碼，那個金額是基本回饋的上限。'
+                          for c in items if c.get('base_cap') and not plain_hit(c))
+                + '</div>'
                 f'<div class="list">{rows}</div>' + foot(idx, n))
 
     # 兩張排行圖平分全部的卡（前段多一張），超過 8 張就密排
