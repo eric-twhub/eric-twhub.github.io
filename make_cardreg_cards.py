@@ -8,6 +8,7 @@
 """
 import sys, json, calendar, datetime
 import cardkit as K
+from cards_asof import asof, today as _today
 
 E = K.E
 WD = ['一', '二', '三', '四', '五', '六', '日']
@@ -74,7 +75,8 @@ def when(e):
 
 
 def build(d):
-    today = datetime.date.today()
+    d = asof(d)
+    today = _today()
     y, m = today.year, today.month
     ev = events(d)
     note = f'登錄時間查證於 {d["checked"]}'
@@ -126,7 +128,10 @@ def build(d):
              f'<span>張卡<br>逐張查證</span></div></div>'
              f'<div class="note">每月固定的日子：'
              + '、'.join(f'{x} 號' for x in days)
-             + '。另有每週二開放的，以及每季才一次的。</div>'
+             + '。'
+             + ('另有每週固定開放的。' if any(e['cycle'] == 'weekly' for c, e in ev) else '')
+             + ('另有每季才一次的。' if any(e['cycle'] == 'quarterly' for c, e in ev) else '')
+             + '</div>'
              + K.foot(1, n, note))
     out.append(('reg-01.png', K.page(cover, 'cover')))
 
@@ -260,6 +265,7 @@ LB = []
 
 
 def payload(d):
+    d = asof(d)
     return [[c['name'], c.get('reg_events')] for c in d['cards']
             if c.get('reg_events')] + [d['checked']]
 

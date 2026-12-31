@@ -61,19 +61,17 @@ CTBC = {
     'card': '中信 LINE Pay 卡',
     'url': ('https://www.ctbcbank.com/content/dam/minisite/long/'
             'creditcard/LINEPay/page_travel.html'),
+    # 2027/1/1 起三檔都改成每月固定號數的中午 12:00；國外實體一個月放兩次（2、20 號）。
     'sections': [
-        {'what': '不限國別國外實體店 5%', 'anchor': '不限國別國外實體店',
-         'weekday': 1, 'time': '00:00'},
-        {'what': 'Trip.com 5%、Airbnb 5%（限 Visa 卡）', 'anchor': 'Trip.com享',
-         'day': 6, 'time': '10:00'},
-        {'what': '台灣虎航 10%（限 JCB 卡）', 'anchor': '台灣虎航享',
-         'day': 6, 'time': '13:00'},
+        {'what': '不限國別國外實體店 5%（每月 2 號場）', 'anchor': '不限國別國外實體店'},
+        {'what': 'Trip.com 5%、Airbnb 5%（限 Visa 卡）', 'anchor': 'Trip.com享'},
+        {'what': '台灣虎航 10%（限 JCB 卡）', 'anchor': '台灣虎航享'},
     ],
 }
 
 CTBC_WEEK = re.compile(r'每週([一二三四五六日])開放([\d,]+)名')
 CTBC_MONTH = re.compile(
-    r'每月(\d{1,2})號\s*(上午|下午)?\s*(\d{1,2}):(\d{2})\s*開放登錄')
+    r'每月(\d{1,2})號(?:、\d{1,2}號)*\s*(上午|中午|下午)?\s*(\d{1,2}):(\d{2})\s*開放登錄')
 WD = '一二三四五六日'
 
 # 永豐是每季一次，日期逐季列在頁面上，格式和前兩家都不一樣。
@@ -252,6 +250,10 @@ def check_sinopac(card):
 
 def main():
     cards = json.load(open('cards.json', encoding='utf-8'))
+    # 已經排好下一期的欄位（_from）先套上再比對，不然會拿舊的一期去對官網
+    for _c in cards['cards']:
+        for _f in sorted(_c.get('_from', []), key=lambda x: x['date']):
+            _c.update(_f['set'])
     today = datetime.date.today()
     bad_period, warn_period = check_periods(cards, today)
     by_name = {c['name']: c for c in cards['cards']}

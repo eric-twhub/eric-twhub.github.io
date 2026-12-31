@@ -178,7 +178,30 @@
       "warn": "5% 下次 2027/3/25 10:00 開放登錄",
       "pay": "5% 要面對面刷；3% 網購也算",
       "payEx": "5% 走第三方支付不算",
-      "warnEx": "2026 第四季已額滿"
+      "warnEx": "2026 第四季已額滿",
+      "until": "2026-12-31"
+    },
+    {
+      "slug": "sinopac-jcb",
+      "baseNote": "國外消費，無上限",
+      "tiers": [
+        {
+          "label": "日韓泰季度加碼",
+          "name": "日韓泰季加碼",
+          "d": "每季要先刷滿 20,000 元才有，而刷到 {{hit}}剛好到頂"
+        },
+        {
+          "label": "日本加碼",
+          "name": "日本加碼",
+          "extra": "上限和網購共用"
+        }
+      ],
+      "act": "5% 季末搶登錄限 5,000 名；3% 要電子帳單加自動扣繳",
+      "warn": "5% 登錄日：2027/3/25、6/25 的 10:00",
+      "pay": "5% 要面對面刷；3% 網購也算",
+      "payEx": "5% 走第三方支付不算",
+      "warnEx": "先刷滿再登錄，沒搶到就沒有",
+      "from": "2027-01-01"
     },
     {
       "slug": "esun-kumamon",
@@ -341,7 +364,23 @@
       "act": "免登錄，但消費當日要在 App 切到「趣旅行」，一天只能切一次",
       "warn": "嫌 {{lv:l1}}% 太低可改切固定回饋 {{lv:fixed}}%，到 2026/12/31",
       "pay": "限日本實體消費",
-      "payNote": "官方沒寫行動支付算不算"
+      "payNote": "官方沒寫行動支付算不算",
+      "until": "2026-12-31"
+    },
+    {
+      "slug": "cathay-cube",
+      "key": "l1",
+      "variant": "trip-l1",
+      "end": "趣旅行期限依國泰世華公告",
+      "who": "趣旅行・Level 1",
+      "topNote": "看權益等級",
+      "baseNote": "日本實體消費，這個方案看權益等級",
+      "tiers": [],
+      "act": "免登錄，但消費當日要在 App 切到「趣旅行」，一天只能切一次",
+      "warn": "嫌 {{lv:l1}}% 太低可改切固定回饋 {{lv:fixed}}%，到 2027/6/30",
+      "pay": "限日本實體消費",
+      "payNote": "官方沒寫行動支付算不算",
+      "from": "2027-01-01"
     },
     {
       "slug": "ctbc-linepay",
@@ -358,7 +397,26 @@
       "warn": "",
       "pay": "實體卡、Apple／Google／Samsung Pay 都算",
       "payEx": "條碼與第三方支付不算",
-      "warnEx": "網購不算；簽帳金融卡完全不適用"
+      "warnEx": "網購不算；簽帳金融卡完全不適用",
+      "until": "2026-12-31"
+    },
+    {
+      "slug": "ctbc-linepay",
+      "endPrefix": "加碼到 ",
+      "baseNote": "國外實體商店",
+      "tiers": [
+        {
+          "label": "國外實體加碼",
+          "name": "國外實體",
+          "extra": "不是每月重算"
+        }
+      ],
+      "act": "2.2% 要登錄，每月 2、20 號 12:00 各放 8,000 名，登一次到 3/31 有效",
+      "warn": "",
+      "pay": "實體卡、Apple／Google／Samsung Pay 都算",
+      "payEx": "條碼與第三方支付不算",
+      "warnEx": "網購不算；簽帳金融卡完全不適用",
+      "from": "2027-01-01"
     },
     {
       "slug": "dbs-eco",
@@ -475,7 +533,21 @@
       "warn": "Mastercard 日本店家滿額回饋要先到 Mastercard 網站註冊",
       "pay": "實體卡、Apple／Google Pay 都算",
       "payEx": "Klook、航空等訂票平台另計 6%，月刷 5,000 後只剩 1%",
-      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算"
+      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算",
+      "until": "2026-12-31"
+    },
+    {
+      "slug": "ubot-m",
+      "baseNote": "外幣請款，無上限",
+      "tiers": [],
+      "rows": [],
+      "act": "免登錄；要先辦電子化帳單",
+      "actEx": "沒辦只有 1.5%",
+      "warn": "Mastercard 日本店家滿額回饋要先到 Mastercard 網站註冊",
+      "pay": "實體卡、Apple／Google Pay 都算",
+      "payEx": "航空、Agoda 等訂票平台另計 6%，月刷 5,000 後國外 3%、國內 1%",
+      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算",
+      "from": "2027-01-01"
     },
     {
       "slug": "ubot-laidian",
@@ -491,7 +563,20 @@
       "actEx": "沒綁沒有點數",
       "warn": "點數 180 天沒新進帳整批過期；退稅依比例扣點",
       "pay": "綁 LINE Pay 是條件，實體卡刷也算",
-      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算"
+      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算",
+      "until": "2026-12-31"
+    },
+    {
+      "slug": "ubot-laidian",
+      "baseNote": "外幣請款，LINE POINTS，無上限",
+      "tiers": [],
+      "rows": [],
+      "act": "免登錄；要電子化帳單＋綁台灣 LINE 帳號的 LINE Pay",
+      "actEx": "沒綁沒有點數",
+      "warn": "點數 180 天沒新進帳整批過期；退稅依比例扣點",
+      "pay": "綁 LINE Pay 是條件，實體卡刷也算",
+      "warnEx": "Suica 等交通卡儲值明文不給；超商可能不算",
+      "from": "2027-01-01"
     },
     {
       "slug": "scsb-minions",

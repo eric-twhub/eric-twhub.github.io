@@ -4887,6 +4887,12 @@ def money(n): return f'NT${n:,}'
 def soldout(c):
     return [t for t in c['tiers'] if t.get('sold_out')]
 
+def so_why(c_or_t, full='名額已滿'):
+    """這一層現在拿不到的原因。多半是額滿；還沒開放登錄的層在 cards.json 用 so_txt 寫清楚
+    （永豐 JCB 日韓泰 5% 2027 年改季末才開放登錄，說成「額滿」是錯的）。"""
+    ts = soldout(c_or_t) if 'tiers' in c_or_t else [c_or_t]
+    return '、'.join(dict.fromkeys(t.get('so_txt') or full for t in ts))
+
 def nowmax(c):
     # 扣掉這一期已經額滿、現在登錄不到的加碼之後，實際還拿得到的上限。
     return round(c['total'] - sum(t['rate'] for t in soldout(c)), 1)
@@ -27867,7 +27873,6 @@ if os.path.exists('cards.json'):
     # 「查證於」等於宣稱所有卡都是那天查的。從逐卡算出來，差一天也看得出來。
     _chks = sorted({c.get('checked') or CD['checked'] for c in CD['cards']})
     _CDCHK = _chks[-1] if len(_chks) == 1 else f'{_chks[0]} 到 {_chks[-1]}'
-    _CDYR = _chks[-1][:4]
     if CD['checked'] != _chks[0]:
         print(f'   ⚠ cards.json 的全域 checked 是 {CD["checked"]}，'
               f'但逐卡最舊的是 {_chks[0]}。make_card*_cards.py 那幾支圖卡程式'
@@ -27922,6 +27927,21 @@ if os.path.exists('cards.json'):
             return 'yes'
         return 'unknown' if 'unknown' in sts else 'no'
     _fx = CD['fx_fee']
+    from cards_asof import ease as _card_ease
+    # 每月／每週限量登錄的卡與時間，從 reg_events 算，不寫死（寫死的吉鶴 15 日、
+    # 富邦 J 18／20 日在 2027/1/1 之後都不成立）。
+    _race_by = {}
+    for _c in CD['cards']:
+        for _e in _c.get('reg_events') or []:
+            if _e.get('quota') and _e['cycle'] in ('monthly', 'weekly'):
+                _race_by.setdefault(_c['name'], []).append(
+                    (1, _e['day']) if _e['cycle'] == 'monthly' else (0, _e['weekday']))
+    _race_txt = '、'.join(
+        n + '（' + '，'.join(x for x in (
+            '、'.join(f'每週{"一二三四五六日"[d]}' for k, d in sorted(set(v)) if k == 0),
+            ('每月 ' + '、'.join(str(d) for k, d in sorted(set(v)) if k) + ' 號')
+            if any(k for k, _ in v) else '') if x) + '）'
+        for n, v in _race_by.items())
     _ap = json.load(open('apple.json', encoding='utf-8')) if os.path.exists('apple.json') else {}
     _MIDC = (_ap.get('rate', {}).get('jpy_twd_mid')
              or _ap.get('rate', {}).get('jpy_twd') or 0.205)
@@ -28133,11 +28153,11 @@ if os.path.exists('cards.json'):
                       if (c.get('parking') or {}).get('has') else '')
                    + (f'<br><b class="warn">⚠ 現在只拿得到 {nowmax(c)}%</b>，'
                       + '、'.join(html.escape(t['label']) for t in soldout(c))
-                      + '這一期名額已滿'
+                      + '：' + html.escape(so_why(c, '這一期名額已滿'))
                       if soldout(c) else '')
                    + '</small></td>'
                    + (f'<td><b class="warn">{nowmax(c)}%</b>{SMALL}'
-                      f'官方算式 {c["total"]}%，扣掉已額滿的那層<br>基本 {c["base"]}%'
+                      f'官方算式 {c["total"]}%，扣掉現在拿不到的那層<br>基本 {c["base"]}%'
                       if soldout(c) else
                       f'<td><b>{c["total"]}%</b>{SMALL}基本 {c["base"]}%')
                    + (f' ＋ {len(_tiers(c,"shop"))} 層加碼' if _tiers(c, 'shop') else '')
@@ -28227,8 +28247,8 @@ if os.path.exists('cards.json'):
       '行動支付、指定通路、新戶四層加碼疊出來的，每層各有條件與上限，'
       '一般人不會全部同時符合。看本站每張卡頁的逐金額試算會比較準。'),
      ('限量登錄是什麼意思？',
-      '部分銀行的加碼採每月限量登錄，額滿為止。聯邦吉鶴卡每月 15 日 10:00 開放、限量 10,000 名；'
-      '台北富邦 J 卡的日韓泰加碼每月 20 日 16:00、交通卡加碼每月 18 日 16:00 開放。'
+      '部分銀行的加碼採每月限量登錄，額滿為止。'
+      + (f'目前定期開放的有{_race_txt}。' if _race_txt else '') +
       '沒搶到就只有基本回饋。出國前要先確認自己這個月登錄了沒。'),
      ('回饋上限怎麼看？',
       '看「刷到多少就到頂」。加碼 6% 上限 500 元，代表台幣帳單刷到約 8,333 元加碼就滿了。'
@@ -28564,8 +28584,9 @@ if os.path.exists('cards.json'):
           ('限量的搶得到嗎？',
            '看名額大小。永豐現金回饋 JCB 卡每季 5,000 名，'
            '2026 第三季開放當天中午 12:37 額滿、第四季當天下午 17:49 額滿，'
-           '兩次都在開放當天就沒了。台北富邦 J 卡每月 20,000 名，'
-           '官方沒有公布額滿時間。'),
+           '兩次都在開放當天就沒了。'
+           + ('台北富邦 J 卡每月 20,000 名，官方沒有公布額滿時間。'
+              if any(c['slug'] == 'fubon-j' for c in CD['cards']) else '')),
           ('這一頁會自己更新嗎？',
            '日曆與「下一次」會跟著日期走，每天重新算。'
            '但活動本身的規則是人工查證的，銀行改規則不會自動反映，'
@@ -28723,7 +28744,7 @@ if os.path.exists('cards.json'):
 
     _best = max(CD['cards'], key=lambda c: c['total'])
     _race = [c['name'] for c in CD['cards'] if c.get('reg_race')]
-    cc_title = f'旅日信用卡怎麼挑？{_CDYR} 下半年 {len(CD["cards"])} 張卡回饋與上限整理'
+    cc_title = f'旅日信用卡怎麼挑？{TODAY[:4]} {"上" if TODAY[5:7] < "07" else "下"}半年 {len(CD["cards"])} 張卡回饋與上限整理'
     cc_desc = (f'{len(CD["cards"])} 張旅日信用卡比較：回饋率、加碼上限換算成刷多少到頂、'
                f'限量登錄時間' + (f'（{len(_race)} 張要搶名額）' if _race else '')
                + '、國外交易手續費與 DCC 陷阱。輸入日幣金額即可試算，每張卡另有專頁寫條件與官方出處。')
@@ -28764,8 +28785,10 @@ if os.path.exists('cards.json'):
       + fare_cta('tokyo', '卡選好了，機票呢')
       + '<h2>怎麼確實拿到這些回饋</h2>'
       + '<div class="tldr"><ul>'
-        '<li><b>先確認這個月登錄了沒。</b>聯邦吉鶴卡每月 15 日 10:00、台北富邦 J 卡每月 18 日與 '
-        '20 日 16:00 開放登錄，都有名額上限，額滿為止。</li>'
+        '<li><b>先確認登錄了沒。</b>'
+        + (f'定期開放而且限量的有{_race_txt}，額滿為止。幾點開放看'
+           f'<a href="{U("/japan-card-register/")}">登錄日曆</a>。' if _race_txt else '沒登錄就只有基本回饋。')
+        + '</li>'
         '<li><b>該切換的要切換。</b>台新與國泰是在 App 切換權益方案，而且是<b>消費當日</b>'
         '要在切換狀態，事後補切沒有用。</li>'
         '<li><b>結帳一律選日圓。</b>選台幣是 DCC，匯率通常差 3–5%，而且多數銀行的海外加碼'
@@ -28922,7 +28945,7 @@ if os.path.exists('cards.json'):
                 # 這一層還是要列出來（它是真的加碼，只是這一期搶不到），
                 # 但要標出來，否則上面的「最高％」會跟下面幾層加不起來。
                 if t.get('sold_out'):
-                    title = f'{title}（名額已滿）'
+                    title = f'{title}（{so_why(t)}）'
                 if spec.get('d'):
                     detail = tok(spec['d'], hit, t['rate'])
                 else:
@@ -29262,7 +29285,7 @@ if os.path.exists('cards.json'):
 
         trows = ''.join(
             f'<tr><td><b>{html.escape(t["label"])}</b>'
-            + ('<b class="warn">（名額已滿，現在登錄不到）</b>' if t.get('sold_out') else '')
+            + (f'<b class="warn">（{html.escape(so_why(t, "名額已滿，現在登錄不到"))}）</b>' if t.get('sold_out') else '')
             + f'{SMALL}{html.escape(t["cond"])}</small></td>'
             f'<td>+{t["rate"]}%</td>'
             f'<td>{(t["cap_unit"] + " " + capv(t)) if t["cap"] else "未標示"}</td>'
@@ -29298,7 +29321,7 @@ if os.path.exists('cards.json'):
         # 並把名額的實際狀況（過去幾個月是否都額滿）列在下一行
         trows += ''.join(
             f'<tr><td><b>{html.escape(t["label"])}</b>'
-            + ('<b class="warn">（名額已滿，現在登錄不到）</b>' if t.get('sold_out') else '')
+            + (f'<b class="warn">（{html.escape(so_why(t, "名額已滿，現在登錄不到"))}）</b>' if t.get('sold_out') else '')
             + f'{SMALL}{html.escape(t["cond"])}</small></td>'
             f'<td>+{t["rate"]}%{SMALL}只算超過 {money(t["over_ntd"])} 的部分</small></td>'
             f'<td>{(t["cap_unit"] + " " + capv(t)) if t["cap"] else "未標示"}</td>'
@@ -29311,7 +29334,7 @@ if os.path.exists('cards.json'):
         others = ''.join(
             f'<tr><td><a href="{U("/japan-credit-card/"+o["slug"]+"/")}">{html.escape(o["name"])}</a></td>'
             + (f'<td><b class="warn">{nowmax(o)}%</b>{SMALL}官方 {o["total"]}%，'
-               f'有一層已額滿</small></td>' if soldout(o) else f'<td>{o["total"]}%</td>')
+               f'有一層現在拿不到</small></td>' if soldout(o) else f'<td>{o["total"]}%</td>')
             + f'<td>{money(round(_back(o, 100000, "shop")[0]))}</td></tr>'
             for o in sorted(CD['cards'], key=lambda x: -x['total']) if o['slug'] != c['slug'])
 
@@ -29368,8 +29391,9 @@ if os.path.exists('cards.json'):
             + ((f'<div class="tbuf"><b class="warn">⚠ 現在實際只拿得到 '
                 f'{nowmax(c)}%</b>：'
                 + '、'.join(html.escape(t['label']) for t in soldout(c))
-                + f'這一期名額已滿，現在登錄不到，上面的 {c["total"]}% 要等下一期'
-                  f'開放登錄才拿得到。</div>')
+                + (html.escape(so_why(c)) + '，'
+                   if any(t.get('so_txt') for t in soldout(c)) else '這一期名額已滿，現在登錄不到，')
+                + f'上面的 {c["total"]}% 要等開放登錄才拿得到。</div>')
                if soldout(c) else '')
             + f'<div class="tsub">{html.escape(c["base_note"].rstrip("。"))}。'
             + (f'另有 {len(c["tiers"])} 層加碼，各有條件與上限，需同時符合才疊得上去。'
@@ -29475,7 +29499,7 @@ if os.path.exists('cards.json'):
             '<th>¥100,000 實拿</th></tr></thead><tbody>'
           + f'<tr><td><b>{html.escape(c["name"])}</b>（本頁）</td>'
           + (f'<td><b class="warn">{nowmax(c)}%</b>{SMALL}官方 {c["total"]}%，'
-             f'有一層已額滿</small></td>' if soldout(c) else f'<td>{c["total"]}%</td>')
+             f'有一層現在拿不到</small></td>' if soldout(c) else f'<td>{c["total"]}%</td>')
           + f'<td class="win"><b>{money(round(_back(c, 100000, "shop")[0]))}</b></td></tr>'
           + others + '</tbody></table></div>'
           + '<div class="cities">'
@@ -29856,7 +29880,7 @@ if os.path.exists('cards.json'):
       var out=[];
       c.tiers.forEach(function(t){
         if(inn.indexOf(t)>=0) return;
-        var why=t.sold_out?'這一期名額已滿，現在登錄不到'
+        var why=t.sold_out?(t.so_txt||'這一期名額已滿，現在登錄不到')
           :((!NEW&&jisnew(t))?'只有新戶或核卡期間內才有，勾上面的「我是新戶」才會算進去'
             :'不屬於目前選的情境，這一層算的是'+(SCN[t.scope]||t.scope));
         out.push('<li>'+esc(t.label)+' +'+t.rate+'%　<small class="nm">'+why+'</small></li>');
@@ -29917,7 +29941,7 @@ if os.path.exists('cards.json'):
           areas:c.areas||'',period:c.period||'',reg:c.reg||'',lv:c.lv||'',
           regdone:!!(S.own[slug]&&S.own[slug].reg),
         newonly:(!NEW&&jhas(c,sc)&&mine(c,sc).length===0),
-          sold:gone(c,sc).map(function(t){return t.label;}),
+          sold:gone(c,sc).map(function(t){return t.label+'」（'+(t.so_txt||'這一期名額已滿')+'）';}),
           m:marg(c,sc,bill),hr:headroom(c,sc,bill)});
       });
       (S.custom||[]).forEach(function(x){
@@ -29971,7 +29995,7 @@ if os.path.exists('cards.json'):
           }
           // 名額已滿和上面的觸頂／新戶可能同時成立，所以不併進同一條 note
           var sold=(!r.custom&&r.sold&&r.sold.length)
-            ?'<br><small class="warn">不含「'+esc(r.sold.join('、'))+'」，這一期名額已滿</small>':'';
+            ?'<br><small class="warn">不含「'+esc(r.sold.join('、「'))+'</small>':'';
           var meta='';
           if(!r.custom){
             if(r.areas) meta+='<br><small class="nm">適用：'+esc(r.areas)+'</small>';
@@ -31098,9 +31122,7 @@ if os.path.exists('cards.json'):
         # ── 刷多少，哪張卡拿最多 ──────────────────────────
         # 上面的試算要自己打金額，而且是 JS 算的，不打字就看不到答案。
         # 這一段把三個常見金額的前三名直接寫成靜態表格。名次會在金額之間
-        # 換人，因為加碼有上限：中信 uniopen 的 11% 在台幣帳單 NT$6,250
-        # 就到頂，聯邦吉鶴的 8% 要到 NT$20,000，所以小額 uniopen 贏、
-        # 大額反而是吉鶴。只寫百分比看不出這件事。
+        # 換人，因為加碼有上限：費率高的常先刷滿，小額它贏、大額換上限高的贏。只寫百分比看不出這件事。
         _RANK_Y = (10000, 30000, 50000)
 
         def _rank_at(st, jpy):
@@ -31124,7 +31146,8 @@ if os.path.exists('cards.json'):
                     'rate': round((0 if nb else c['base']) + sum(t['rate'] for t in ts), 2),
                     'basev': basev,
                 })
-            out.sort(key=lambda x: -x['v'])
+            # 回饋一樣多時，最省事的排前面（規則和圖卡共用）
+            out.sort(key=lambda x: (-round(x['v']), _card_ease(x['c'])))
             return b, out
 
         # 同一份排名做成一張圖，給想存起來或轉發的人。
@@ -31195,8 +31218,13 @@ if os.path.exists('cards.json'):
             return (
               '<h2>刷多少，哪張卡拿最多</h2>'
               f'<p class="lede">以日圓標價試算，三個金額各取前三名。'
-              f'名次在金額之間會換人，因為各卡的加碼上限不一樣，'
-              f'小額贏的那張到了大額可能已經刷滿。</p>'
+              + ('名次在金額之間會換人，因為各卡的加碼上限不一樣，'
+                 '小額贏的那張到了大額可能已經刷滿。'
+                 if len({top[0]['c']['slug'] for _, _, top in cols}) > 1 else
+                 '這家店三個金額的第一名都是同一張。')
+              + ('回饋一樣多的卡，最省事的排前面。'
+                 if any(round(top[0]['v']) == round(top[1]['v']) for _, _, top in cols) else '')
+              + '</p>'
               + head_ + body + '</tbody></table></div>'
               + '<h3>這幾張卡要做什麼</h3><div class="tldr"><ul>' + li + '</ul></div>'
               + f'<p class="disc">金額是刷在卡上的日圓金額，11/1 起是含稅價；'
@@ -31500,7 +31528,7 @@ if os.path.exists('cards.json'):
         # ── 全部店家的總表：/japan-shop-card/ ──────────────
         # 店家頁一次只講一家，讀者要比「我這幾家該帶哪張」就得開 22 個分頁。
         # 這一頁把 22 家擺在一起，三個金額各列前三名。
-        _sc_rows, _sc_pick, _sc_flip = '', {}, []
+        _sc_rows, _sc_pick, _sc_flip, _sc_top = '', {}, [], set()
         for st in CP['stores']:
             tds = ''
             firsts = []
@@ -31515,6 +31543,7 @@ if os.path.exists('cards.json'):
                            f'{SMALL}{money(round(r["v"]))}　·　{r["rate"]:g}%'
                            + ('　加碼已滿' if r['capped'] else '') + '</small><br>')
                 tds += f'<td>{li.rstrip("<br>")}</td>'
+            _sc_top.update(firsts)
             if len(set(firsts)) > 1:
                 _sc_flip.append(st['name'])
             _sc_rows += (f'<tr><td><a href="{U("/japan-coupon/" + st["slug"] + "/")}">'
@@ -31537,16 +31566,29 @@ if os.path.exists('cards.json'):
             for st in CP['stores']
             if os.path.exists(os.path.join(_RKC, f'rank-{st["slug"]}.png')))
 
+        # 舉例的卡從資料挑（加碼有上限、不限新戶與店家的層裡最快刷滿的那張），
+        # 寫死過 uniopen 的 11%，2027/1/1 降成 6% 就錯了。
+        _sc_cx = [(t['cap'] * 100 / t['rate'], c['name'], t)
+                  for c in CD['cards'] for t in c['tiers']
+                  if t.get('cap') and t['cap_unit'] == '每月' and t['scope'] in ('shop', 'any')
+                  and not t.get('sold_out') and not t.get('store_scope')
+                  and not t.get('cat_scope') and '新戶' not in t['label']]
+        _sc_cx = min(_sc_cx, key=lambda x: x[0]) if _sc_cx else None
+        _sc_capex = (f'以{_sc_cx[1]}為例，「{_sc_cx[2]["label"]}」{_sc_cx[2]["rate"]:g}% '
+                     f'在台幣帳單約 NT${round(_sc_cx[0], -2):,.0f} 就到頂，') if _sc_cx else ''
+        _sc_names = {c['name'] for c in CD['cards'] if c['slug'] in _sc_top}
         _sc_faq = [
          ('在日本購物，哪張卡最常拿第一？',
-          f'{len(CP["stores"])} 家店裡大多數的第一名都是同一張，但不是全部，'
-          f'而且同一家店換個金額也可能換人。原因是加碼都有上限：'
-          f'費率高的那張常常先刷滿，金額拉大之後反而輸給費率低、上限高的。'
-          f'逐家逐金額的答案就在上面那張表。'),
+          (f'{len(CP["stores"])} 家店裡大多數的第一名都是同一張，但不是全部。'
+           if len(_sc_top) > 1 else
+           f'{len(CP["stores"])} 家店的第一名都是{next(iter(_sc_names))}。')
+          + ('同一家店換個金額也可能換人，因為加碼都有上限，'
+             '費率高的那張先刷滿之後，會輸給費率低、上限高的。' if _sc_flip else
+             '不過前幾名的回饋常常一樣多，要看哪張的條件你做得到。')
+          + '逐家逐金額的答案就在上面那張表。'),
          ('為什麼金額不一樣，推薦的卡就不一樣？',
-          '因為加碼有上限。以中信 uniopen 聯名卡為例，11% 的加碼在台幣帳單約 '
-          'NT$6,250 就到頂，超過的部分只剩基本回饋；聯邦吉鶴卡費率低一點但上限高，'
-          '刷得多的時候總回饋反而超過。所以要先知道自己大概刷多少。'),
+          '因為加碼有上限。' + _sc_capex + '超過的部分只剩基本回饋。費率高的卡常常先刷滿，'
+          '刷得多的時候，費率低一點但上限高的卡總回饋反而會超過。所以要先知道自己大概刷多少。'),
          ('表上的百分比我一定拿得到嗎？',
           '不一定。那是把該做的事都做完的數字，例如先登錄、先設定自動扣繳、'
           '當天在 App 切到指定方案。沒做的話會掉到基本回饋，'
@@ -31578,16 +31620,19 @@ if os.path.exists('cards.json'):
           + crumbs([('首頁', '/'), ('日本購物折扣', '/japan-coupon/'),
                     ('各店刷哪張卡', None)])
           + f'<h1>日本 {len(CP["stores"])} 家店，各自刷哪張卡？</h1>'
-          + '<p class="lede">同一張卡不是每家店都最強，同一家店也不是每個金額都推薦同一張。'
-            '下面以日圓標價試算三個常見金額，各取前三名。</p>'
+          + '<p class="lede">哪張卡拿最多，要看在哪家店、刷多少。'
+            '下面以日圓標價試算三個常見金額，各取前三名。回饋一樣多的卡，最省事的排前面。</p>'
           + f'<div class="today"><div class="tday">{len(CP["stores"])} 家店'
             f'　·　{len(CD["cards"])} 張卡　·　卡片條件查證於 {_CDCHK}</div>'
-            f'<div class="tans">{len(_sc_flip)} 家店的第一名會隨金額換人</div>'
+            + (f'<div class="tans">{len(_sc_flip)} 家店的第一名會隨金額換人</div>' if _sc_flip else
+               f'<div class="tans">{len(_sc_top)} 張卡輪流當第一名，同一家店不隨金額換人</div>'
+               if len(_sc_top) > 1 else
+               '<div class="tans">每家店、三個金額的第一名都是同一張</div>')
             + (f'<div class="tsub">分別是{html.escape("、".join(_sc_flip))}。'
                f'原因是加碼有上限，費率高的那張先刷滿之後就被追過去。</div>'
                if _sc_flip else
-               '<div class="tsub">這一輪三個金額的第一名都一樣，'
-               '但二三名仍會換，刷得多的時候差距才看得出來。</div>')
+               '<div class="tsub">前幾名的回饋常常一樣多，差在加碼上限和要先做的設定。'
+               '刷更多的時候，上限高的那張才會拉開。</div>')
             + f'<div class="tbuf">金額是刷在卡上的日圓金額，11/1 起是含稅價。'
               f'券與退稅是另外兩件事，點店名進去才會一起算。</div></div>'
           + '<h2>逐家店的前三名</h2>'

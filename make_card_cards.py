@@ -7,6 +7,7 @@
 用法：python3 make_card_cards.py
 輸出：cards/card/01_fx.png … 06_end.png ＋ posts/japan-card.txt
 """
+from cards_asof import asof
 import os, sys, json, html, subprocess
 
 W, H = 1080, 1350
@@ -117,7 +118,7 @@ def head_html(css):
 
 
 def main():
-    CD = json.load(open("cards.json", encoding="utf-8"))
+    CD = asof(json.load(open("cards.json", encoding="utf-8")))
     AP = json.load(open("apple.json", encoding="utf-8"))
     site = json.load(open("partners.json", encoding="utf-8"))["site"]["url"].rstrip("/") \
            + "/japan-credit-card/"

@@ -13,6 +13,7 @@
 """
 import json, os, re, sys, subprocess, tempfile, hashlib
 import html as htm
+from cards_asof import asof, ease
 
 from make_creditcard_cards import (W, H, E, CSS, page, foot, _chrome, over_back, base_back)
 
@@ -97,7 +98,7 @@ def rank_at(CD, st, jpy, mid, fee, catmap):
         out.append({'c': c, 'v': v, 'capped': capped,
                     'rate': round((0 if nb else c['base'])
                                   + sum(t['rate'] for t in ts), 2)})
-    out.sort(key=lambda x: -x['v'])
+    out.sort(key=lambda x: (-round(x['v']), ease(x['c'])))
     return b, out
 
 
@@ -154,7 +155,11 @@ def store_card(CD, st, mid, fee, catmap, i, n, rate_note):
         lead = (f'刷 ¥{YEN[0]:,} 是{E(firsts[0]["name"])}，'
                 f'刷到 ¥{YEN[-1]:,} 要換成{E(firsts[-1]["name"])}。')
     else:
-        lead = f'{E(firsts[0]["name"])}三個金額都第一。'
+        # 同額並列要講出來，不然像只有這一張拿得到
+        same = min(sum(round(r['v']) == round(rk[0]['v']) for r in rk)
+                   for rk in (rank_at(CD, st, y, mid, fee, catmap)[1] for y in YEN))
+        lead = (f'{E(firsts[0]["name"])}三個金額都第一。' if same == 1 else
+                f'{same} 張卡回饋一樣多，{E(firsts[0]["name"])}最省事。')
 
     cond = ''
     for r in sorted(picked.values(), key=lambda x: -x['rate']):
@@ -183,6 +188,7 @@ def build(CD, CP, mid, fee, catmap, rate_note):
 
 def fingerprint(CD):
     """gen.py 的過期檢查只會餵 cards.json，店家清單自己讀。"""
+    CD = asof(CD)
     CP = json.load(open('coupons.json', encoding='utf-8'))
     pay = [[c.get(k) for k in ('name', 'slug', 'base', 'base_cap', 'reg_short', 'reg_short_shop')]
            + [[t['label'], t['rate'], t['cap'], t['scope'], t.get('sold_out'),
@@ -196,7 +202,7 @@ def fingerprint(CD):
 
 
 def main():
-    CD = json.load(open('cards.json', encoding='utf-8'))
+    CD = asof(json.load(open('cards.json', encoding='utf-8')))
     CP = json.load(open('coupons.json', encoding='utf-8'))
     ap = json.load(open('apple.json', encoding='utf-8')) if os.path.exists('apple.json') else {}
     mid = (ap.get('rate', {}).get('jpy_twd_mid')

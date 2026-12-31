@@ -14,6 +14,7 @@
 """
 import json, os, re, sys, shutil, subprocess, tempfile, hashlib
 import html as htm
+from cards_asof import asof, ease
 
 W, H = 1080, 1350
 OUT = os.path.join('japan-credit-card', 'cards')
@@ -35,6 +36,7 @@ NEW = re.compile(r'新戶|核卡')
 
 
 def fingerprint(CD):
+    CD = asof(CD)
     """圖卡真正用到的欄位的指紋。用途同 make_picks_cards.fingerprint。"""
     pay = [[c.get(k) for k in ('name', 'plan', 'base', 'total', 'reg_level',
                                'reg_monthly')]
@@ -318,12 +320,13 @@ def build(CD, mid, fee, rate_note):
     # 依「刷 DEMO_JPY 實際拿到多少」排序，而且一律以既有卡友計算。
     # 新戶加碼是核卡後一次性的，15 張裡只有 3 張有，算進去會讓整個排行偏高，
     # 而多數讀者手上的卡早就不是新辦的。新戶的數字留在第 4 張單獨講。
-    ranked = sorted(cards, key=lambda c: -plain_back(c)[0])
+    ranked = sorted(cards, key=lambda c: (-round(plain_back(c)[0]), ease(c)))
     newbie_gap = [c for c in cards if maxrate(c) != maxrate(c, newbie=False)]
 
     # ── 1 封面 ──
     top_paper = max(cards, key=facerate)
     top_real = ranked[0]
+    n_top = sum(round(plain_back(c)[0]) == round(plain_back(top_real)[0]) for c in cards)
     cover = ('<div class="kick">旅日信用卡</div>'
              f'<h1>帳面最高 {facerate(top_paper):g}%，<br><em>實際刷下去不是</em></h1>'
              f'<div class="sub">{len(cards)} 張卡逐張查發卡行官方條件。'
@@ -335,10 +338,13 @@ def build(CD, mid, fee, rate_note):
              f'<span>同一張卡<br>老客戶只有</span></div>'
              f'<div><b>{len(newbie_gap)}</b><span>張的帳面<br>含新戶限定</span></div></div>'
              f'<div class="note">既有卡友、不挑店家，實際刷 ¥{DEMO_JPY:,}'
-             f'（帳單約 NT${demo_bill:,.0f}）回饋最高的是'
-             f'<b>{E(top_real["name"])}</b>，'
-             f'拿得到 NT${plain_back(top_real)[0]:,.0f}。'
-             f'那不是帳面第一名的那張。</div>' + foot(1, n))
+             f'（帳單約 NT${demo_bill:,.0f}）'
+             + (f'回饋最高的是<b>{E(top_real["name"])}</b>，'
+                f'拿得到 NT${plain_back(top_real)[0]:,.0f}。' if n_top == 1 else
+                f'回饋最高的有 {n_top} 張，都是 NT${plain_back(top_real)[0]:,.0f}，'
+                f'其中<b>{E(top_real["name"])}</b>最省事。')
+             + ('帳面第一名不是它。' if top_real is not top_paper else '')
+             + '</div>' + foot(1, n))
     out.append(('jp-card-01.png', page(cover, 'cover')))
 
     # ── 2、3 帳面 vs 實際 ──
@@ -357,7 +363,7 @@ def build(CD, mid, fee, rate_note):
                 reg_txt(c),
                 cat_clause(c),
                 f'新戶另有 +{nb:g}%' if nb else '',
-                f'官方 {c["total"]:g}%，一層已額滿' if soldout(c) else '',
+                f'官方 {c["total"]:g}%，一層現在拿不到' if soldout(c) else '',
             ) if x]
             rows += (f'<div class="row"><div class="num">{j:02}</div>'
                      f'<div class="nm">{E(c["name"])}<s>{E("・".join(cond))}</s></div>'
@@ -406,7 +412,7 @@ def build(CD, mid, fee, rate_note):
     for y in LADDER:
         v = max(plain_back(c, y)[0] for c in cards)
         tops = [c for c in cards if round(plain_back(c, y)[0]) == round(v)]
-        best = tops[0]
+        tops.sort(key=ease)
         b = bill(y)
         # 第一名常常帶條件，不標出來會看起來像人人有獎。
         # 「含新戶加碼」這個標籤拿掉了，因為這一張現在整個以既有卡友計算。
@@ -422,7 +428,8 @@ def build(CD, mid, fee, rate_note):
                        '、'.join(re.sub(r'^\S+\s+', '', c['name']) for c in _race) + '要搶登錄')
         rows += ('<div class="row"><div class="num"></div>'
                  f'<div class="nm">¥{y:,}<s>帳單約 NT${b:,.0f}</s></div>'
-                 f'<div class="c2" style="flex-basis:330px">{"／".join(E(c["name"]) for c in tops)}'
+                 f'<div class="c2" style="flex-basis:330px">{"／".join(E(c["name"]) for c in (tops if len(tops) < 3 else tops[:1]))}'
+                 + (f'<s>同額還有 {len(tops) - 1} 張</s>' if len(tops) > 2 else '')
                  + (f'<s class="warn">{E("、".join(tag))}</s>' if tag else '')
                  + '</div>'
                  f'<div class="c3">{v / b * 100:.1f}%<small> NT${v:,.0f}</small></div></div>')
@@ -437,10 +444,14 @@ def build(CD, mid, fee, rate_note):
     out.append(('jp-card-05.png', page(inner)))
 
     # ── 6 登錄門檻 ──
-    LV = [('race', '要搶限量登錄', '每月固定時間開放，額滿為止。沒搶到就只有基本回饋。'),
+    LV = [('race', '要搶限量登錄', '每月或每季定期開放，額滿為止。沒搶到就只有基本回饋。'),
           ('reg', '要登錄，但不限量', '活動期間內登錄一次即可，不用跟人搶。'),
           ('setup', '要在 App 切換或設定', '多數是消費當日就要在正確的狀態，事後補切沒有用。'),
           ('none', '不用登錄', '直接刷就算。')]
+    # 填了清單外的值，那張卡會整張從這頁消失（2027 吉鶴填成 once 就漏過）
+    bad = [c['name'] for c in cards if c.get('reg_level') not in {k for k, _, _ in LV}]
+    if bad:
+        sys.exit(f'cards.json 的 reg_level 不在四類裡：{bad}')
     rows = ''
     for k, lab, why in LV:
         # 有 reg_monthly 的卡是「只有某一層要搶」，不是整張卡都要搶，標出來
@@ -527,8 +538,10 @@ def build(CD, mid, fee, rate_note):
         base = 0 if any(t.get('no_base') for t in ts) else c['base']
         return round(base + sum(t['rate'] for t in ts), 2)
 
-    six = [next(x for x in cards if x['slug'] == sg) for sg in SIX]
-    six.sort(key=lambda c: -gen_rate(c))
+    # 這一期已結束的卡不在 cards 裡，缺的名額用後面幾張補滿六張
+    six = [x for sg in SIX + ['sinopac-dual', 'dbs-aov', 'hsbc-liveplus']
+           for x in cards if x['slug'] == sg][:6]
+    six.sort(key=lambda c: (-gen_rate(c), ease(c)))
 
     rows = ('<div class="hd"><div class="num"></div><div class="nm">卡片</div>'
             '<div class="c1">回饋</div><div class="c2">刷到這個金額就滿</div>'
@@ -593,7 +606,7 @@ def build(CD, mid, fee, rate_note):
              '<div class="sub">金額是台幣帳單，刷到那個數字加碼就用完，該換下一張。'
              '以既有卡友、日本一般實體消費計算。</div>'
              f'<div class="list">{rows}</div>'
-             '<div class="legend">下面兩種情況跳出上面的順序。</div>'
+             + ('<div class="legend">下面的情況跳出上面的順序。</div>' if ex or tr else '')
              + f'<div class="list">{ex}{tr}</div>'
              + (f'<div class="legend">{E("；".join(ex_out))}。</div>' if ex_out else '')
              + foot(9, n, rate_note))
@@ -625,7 +638,7 @@ def check(chrome, tmp, name, src):
 
 
 def main():
-    CD = json.load(open('cards.json', encoding='utf-8'))
+    CD = asof(json.load(open('cards.json', encoding='utf-8')))
     ap = json.load(open('apple.json', encoding='utf-8')) if os.path.exists('apple.json') else {}
     mid = (ap.get('rate', {}).get('jpy_twd_mid')
            or ap.get('rate', {}).get('jpy_twd') or 0.205)
