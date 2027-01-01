@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-02-taipei-okinawa",
- "generated": "2027-01-02 05:53",
+ "generated": "2027-01-02 07:01",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 2570,
+  "price": 3022,
   "dep": "2027-02-15",
   "ret": "2027-02-19",
   "dept": "18:20",

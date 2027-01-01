@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-02-taichung-okinawa",
- "generated": "2027-01-02 05:53",
+ "generated": "2027-01-02 07:01",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -25,7 +25,7 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "2 月出發的票，每天最便宜的平均要 NT$10,405（8 天有紀錄），這張低 42%"
+  "2 月出發的票，每天最便宜的平均要 NT$10,321（8 天有紀錄），這張低 42%"
  ],
  "med": 10680,
  "n_rt": 77,
@@ -52,6 +52,25 @@
   {
    "o": "RMQ",
    "d": "OKA",
+   "air": "IT",
+   "airname": "台灣虎航",
+   "cls": "lcc",
+   "price": 6884,
+   "dep": "2027-02-01",
+   "ret": "2027-02-04",
+   "dept": "07:10",
+   "rett": "21:05",
+   "rt": true,
+   "tr": 0,
+   "dur": 180,
+   "dur_to": 90,
+   "gate": "Tigerair Taiwan",
+   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-01&inbound=OKA-RMQ&returnDate=2027-02-04&type=return&adult=1&language=zh-TW",
+   "ta_rt_sum": true
+  },
+  {
+   "o": "RMQ",
+   "d": "OKA",
    "air": "JX",
    "airname": "星宇航空",
    "cls": "fsc",
@@ -66,25 +85,6 @@
    "dur_to": 90,
    "gate": "Kiwi.com",
    "url": "https://www.aviasales.com/search/RMQ0201OKA07011?t=JX17989092001798918200000090RMQOKA17993559001799357700000090OKARMQ_7722b3ba0161fe0dd361f0d694a5a11e_18590&search_date=01012027&expected_price_uuid=01a2cf63-4c3d-8040-64ba-35f578bee18d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAs-0XheY1TNFfMST4LWOQ&expected_price_source=share&expected_price_currency=twd&expected_price=7340&marker=775639"
-  },
-  {
-   "o": "RMQ",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 7551,
-   "dep": "2027-02-01",
-   "ret": "2027-02-04",
-   "dept": "07:10",
-   "rett": "21:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 180,
-   "dur_to": 90,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-01&inbound=OKA-RMQ&returnDate=2027-02-04&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
   }
  ]
 }

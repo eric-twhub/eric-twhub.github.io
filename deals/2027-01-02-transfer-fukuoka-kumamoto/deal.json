@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "slug": "2027-01-02-transfer-fukuoka-kumamoto",
- "generated": "2027-01-02 05:53",
+ "generated": "2027-01-02 07:01",
  "kind": "transfer",
  "city": "kumamoto",
  "via": "fukuoka",
- "own": 11860,
+ "own": 11496,
  "fare": {
   "o": "TPE",
   "d": "FUK",
@@ -36,5 +36,5 @@
  "mode": "九州新幹線",
  "tm": "約 40 分",
  "total": 8841,
- "save": 3019
+ "save": 2655
 }

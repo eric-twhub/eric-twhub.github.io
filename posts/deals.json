@@ -1,12 +1,12 @@
 [
  {
   "slug": "2027-01-02-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,570 來回含稅｜台灣虎航 02/15 出發",
+  "title": "台北飛沖繩 NT$3,022 來回含稅｜台灣虎航 02/15 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2570,
+  "price": 3022,
   "air": "台灣虎航",
   "dep": "2027-02-15",
   "ret": "2027-02-19",
@@ -43,19 +43,19 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "2 月出發的票，每天最便宜的平均要 NT$10,405（8 天有紀錄），這張低 42%"
+   "2 月出發的票，每天最便宜的平均要 NT$10,321（8 天有紀錄），這張低 42%"
   ],
   "med": 10680,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-15&inbound=OKA-RMQ&returnDate=2027-02-18&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7551,
+   "lo": 7340,
    "hi": 11794,
    "days": 35
   },
   "mbase": {
-   "avg": 10405,
+   "avg": 10321,
    "days": 8,
    "month": 2
   },
@@ -126,7 +126,7 @@
  },
  {
   "slug": "2027-01-02-transfer-fukuoka-kumamoto",
-  "title": "飛福岡轉乘去熊本，比直飛省 NT$3,019",
+  "title": "飛福岡轉乘去熊本，比直飛省 NT$2,655",
   "o": "台灣",
   "c": "熊本",
   "via": "福岡",
@@ -142,9 +142,9 @@
   "stops": "九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$3,019"
+   "比直飛省 NT$2,655"
   ],
-  "med": 11860,
+  "med": 11496,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "熊本",
   "cslug": "kumamoto"
