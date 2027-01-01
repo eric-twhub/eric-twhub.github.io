@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-01-taichung-okinawa",
- "generated": "2027-01-01 13:11",
+ "generated": "2027-01-01 16:10",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 4942,
+  "price": 6432,
   "dep": "2027-02-15",
   "ret": "2027-02-18",
   "dept": "07:10",
@@ -25,11 +25,10 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "廉航低於 NT$6,000",
-  "2 月出發的票，每天最便宜的平均要 NT$10,737（7 天有紀錄），這張低 54%"
+  "2 月出發的票，每天最便宜的平均要 NT$10,974（7 天有紀錄），這張低 41%"
  ],
  "med": 10670,
- "n_rt": 80,
+ "n_rt": 78,
  "others": [
   {
    "o": "RMQ",
@@ -74,7 +73,7 @@
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 7384,
+   "price": 7551,
    "dep": "2027-02-01",
    "ret": "2027-02-04",
    "dept": "07:10",
