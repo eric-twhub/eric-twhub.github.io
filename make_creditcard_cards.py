@@ -470,12 +470,14 @@ def build(CD, mid, fee, rate_note):
     out.append(('jp-card-06.png', page(inner)))
 
     # ── 7 交通卡儲值 ──
-    tr = [(c, maxrate(c, 'transit')) for c in cards if tiers(c, 'transit')]
+    # transit_in_base：官方把儲值列在方案的指定消費裡（CUBE 趣旅行），沒有另外的加碼層，和 gen.py 同一個判準
+    tr = [(c, maxrate(c, 'transit')) for c in cards
+          if tiers(c, 'transit') or c.get('transit_in_base')]
     tr.sort(key=lambda x: -x[1])
     rows = ('<div class="hd"><div class="num"></div><div class="nm">卡片</div>'
             '<div class="c2">儲值回饋</div></div>')
     for j, (c, r) in enumerate(tr, 1):
-        lbl = '／'.join(t['label'] for t in tiers(c, 'transit'))
+        lbl = '／'.join(t['label'] for t in tiers(c, 'transit')) or c.get('reg_short_transit') or ''
         ro = maxrate(c, 'transit', newbie=False)
         # 新戶那層 scope 是 any，會被算進儲值回饋。不標出來，老客戶會以為自己也有。
         note = f'{E(lbl[:30])}' + (f'　老客戶 {rate_txt(ro)}' if ro != r else '')
@@ -483,9 +485,9 @@ def build(CD, mid, fee, rate_note):
                  f'<div class="nm">{E(c["name"])}<s>{note}</s></div>'
                  f'<div class="c2">{rate_txt(r)}</div></div>')
     inner = ('<div class="kick">Suica、PASMO、ICOCA</div>'
-             f'<h1>儲值也有加碼的<br><em>只有 {len(tr)} 張</em></h1>'
+             f'<h1>官方寫明儲值也算的<br><em>有 {len(tr)} 張</em></h1>'
              '<div class="sub">多數卡的海外加碼只認實體消費，交通卡儲值不算。'
-             '這幾張有另外列出儲值加碼。</div>'
+             '這幾張把儲值也列進回饋。</div>'
              '<div class="legend">儲值加碼多半另有單筆金額門檻與登錄限量，'
              '刷之前先看該卡的活動頁。</div>'
              f'<div class="list">{rows}</div>' + foot(7, n))

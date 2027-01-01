@@ -336,21 +336,21 @@
    "name": "國泰世華 CUBE 卡",
    "slug": "cathay-cube",
    "plan": "趣旅行",
-   "period": "趣旅行 2026/1/1 – 2026/12/31（秋日遊 11/30 已結束）",
+   "period": "趣旅行 2027/1/1 – 2027/6/30",
    "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
    "src_name": "國泰世華・CUBE 卡權益方案",
    "good": "有國泰帳戶、會用 CUBE App 繳卡費或設自動扣繳的人：切「趣旅行」海外實體消費 3% 以上，Apple 錢包裡的 Suica、PASMO、ICOCA 儲值也算。",
    "bad": "只辦卡、沒有國泰帳戶的人。權益等級只有 2%，低於台新 Richart 的 3.3%。",
    "steps": [
-    "在 CUBE App 於消費當日切換至「趣旅行」，秋日遊結束後系統會自動切到「集精選」，不切回來就不是趣旅行",
+    "在 CUBE App 於消費當日切換至「趣旅行」，沒切就只有一般消費 0.3%",
     "確認自己的權益等級：Level 1 只持卡 2%、Level 2 用 App 繳卡費或自扣 3%、Level 3 財富管理貴賓 3.3%",
     "Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 儲值，是趣旅行的指定消費",
-    "先訂後付或到店付款者，要在實際扣款當日維持切換狀態",
-    "持 CUBE JCB 卡的人 12 月另有「JCB冬日遊」可切（日本實體消費 3.5%），只有拿 JCB 那張實體卡或它的 Apple Pay 面對面刷才算，Visa、Mastercard 切了只剩 0.3%。詳見下面「其他權益」"
+    "先訂後付或到店付款者，要在實際扣款當日維持切換狀態"
    ],
    "exclude": [
     "切換方案會影響一整天，而且每正卡人每日限變更一次",
-    "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天"
+    "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天",
+    "每月算得到方案回饋的消費有上限：消費當日的信用額度加 NT$50 萬，2027/3/1 起改成加 NT$20 萬，超過的只剩一般消費 0.3%"
    ],
    "base": 3.3,
    "base_note": "切「趣旅行」，海外實體消費與 Apple 錢包指定交通卡（Suica、PASMO、ICOCA）儲值，依權益等級 2%（Level 1）／3%（Level 2）／3.3%（Level 3），無上限",
@@ -362,7 +362,7 @@
    "reg_level": "setup",
    "levels": {
     "label": "權益等級",
-    "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。這套分級適用玩數位、樂饗購、趣旅行、集精選四個方案。另有「固定回饋」方案：切換當日起至 2026/12/31 止，海外實體消費一律 2.5%，也不看等級。2026/12/1 到 12/31 另有「JCB冬日遊」，只限 CUBE JCB 卡，見下方其他權益。",
+    "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。另有「固定回饋」方案：海外實體消費一律 2.5%，不看等級，適用到 2027/6/30。切過去之後到 2027/6/30 都不能再換成其他方案，趣旅行和慶生月也切不回來。",
     "options": [
      {
       "key": "l3",
@@ -372,7 +372,7 @@
      },
      {
       "key": "l2",
-      "name": "Level 2（有臺幣帳戶並登入 App）",
+      "name": "Level 2（用 CUBE App 繳卡費或設自動扣繳）",
       "base": 3.0,
       "tiers": []
      },
@@ -384,7 +384,7 @@
      },
      {
       "key": "fixed",
-      "name": "固定回饋方案（不分等級，限 2026/12/31 前）",
+      "name": "固定回饋方案（不分等級，到 2027/6/30）",
       "base": 2.5,
       "tiers": []
      }
@@ -450,7 +450,7 @@
     "why": "停車頁兩處註記 CUBE 卡不適用，使用須知再寫一次。可改用小樹點折抵：桃園大園 135 點換一天、連統 150 點、大鵬與大程 155 點，限正卡。",
     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "areas": "不限國家",
    "areas_note": "趣旅行看的是海外實體消費，不限日本；Apple 錢包裡的 Suica、PASMO、ICOCA 儲值是指定消費",
    "_2026-11-17_複查": {
@@ -460,118 +460,29 @@
      "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html"
     ]
    },
-   "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級。持 CUBE JCB 卡的人 12/31 前切「JCB冬日遊」是 3.5%（限 Apple Pay 綁 JCB 那張儲值）",
-   "_from": [
-    {
-     "date": "2027-01-01",
-     "set": {
-      "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級",
-      "period": "趣旅行 2027/1/1 – 2027/6/30",
-      "levels": {
-       "label": "權益等級",
-       "note": "等級由持有的商品決定：Level 1 只持卡 2%；Level 2 要用 CUBE App 繳卡費或申請自動扣繳卡費（限本人國泰帳戶），3%；Level 3 需為財富管理貴賓，3.3%。另有「固定回饋」方案：海外實體消費一律 2.5%，不看等級，適用到 2027/6/30。",
-       "options": [
-        {
-         "key": "l3",
-         "name": "Level 3（財富管理貴賓）",
-         "base": 3.3,
-         "tiers": []
-        },
-        {
-         "key": "l2",
-         "name": "Level 2（有臺幣帳戶並登入 App）",
-         "base": 3.0,
-         "tiers": []
-        },
-        {
-         "key": "l1",
-         "name": "Level 1（只持卡）",
-         "base": 2.0,
-         "tiers": []
-        },
-        {
-         "key": "fixed",
-         "name": "固定回饋方案（不分等級，到 2027/6/30）",
-         "base": 2.5,
-         "tiers": []
-        }
-       ]
-      },
-      "other_perks": [
-       {
-        "what": "慶生月方案：東京迪士尼、USJ 園內消費 10%",
-        "rate": "限正卡人生日當月",
-        "where": "東京迪士尼度假區、大阪環球影城（USJ）園內商店的實體刷卡消費。不含門票、Tokyo Disney Resort App 內的消費、園外的 DISNEY STORE 與附設飯店。同一方案的 Klook 是 3.5%",
-        "how": "官方原文：「消費幣別需為日圓或消費國別為日本」，並以特店名稱「Tokyo Disney Resort」「USJ」判斷，特店名稱是 Tokyo Disney Resort (WEB) 的不適用。CUBE 每天只能用一個方案，切到慶生月的那一天，園區以外的日本消費就不是指定消費。生日次月 1 日如果還在慶生月，系統會自動切換成「集精選」。",
-        "reg": "不用登錄，在 CUBE App 切到「慶生月」；限正卡人生日當月才能切",
-        "period": "2027/1/1 – 2027/3/31（適用商店每季公告）",
-        "why_out": "只有正卡人生日那個月切得到，多數人出發的月份用不到，所以不列入上面的數字。生日剛好在旅行那個月、又會去迪士尼或 USJ 的人，園內那天可以切這個方案。",
-        "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#birthday",
-        "end": "2027-03-31"
-       },
-       {
-        "what": "童樂匯方案：東京迪士尼、USJ 5%",
-        "rate": "限符合親子開戶資格的人",
-        "where": "東京迪士尼度假區、大阪環球影城（USJ）的園內消費，以及在官網或官方 App 買的門票（旅行社、旅遊平台買的不算）。同一方案的大戶屋、YAYOI 彌生軒（限街邊店）也是 5%，但名單沒有標地區，日本門市算不算官網沒寫",
-        "how": "官方原文：「消費幣別需為『日圓』或消費國別為『日本』」。這個方案的指定消費 5% 已含一般消費 0.3%。",
-        "reg": "要本人登記為子女開戶的法定代理人，子女限 2008/12/1 以後出生，兩人都要有國泰世華帳戶。2027/1/1 到 5/20 之間，每月 20 日前符合條件，次月 1 日起才切得到",
-        "period": "2027/1/1 – 2027/6/30",
-        "why_out": "要先符合親子開戶資格，多數讀者切不到，所以不列入上面的數字。而且 5% 只比趣旅行多一點，門票在官網買才算。",
-        "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#kids",
-        "end": "2027-06-30"
-       }
-      ],
-      "parking": {
-       "has": false,
-       "status": "官網明文排除",
-       "why": "停車頁兩處註記 CUBE 卡不適用，使用須知再寫一次。可改用小樹點折抵：桃園大園 135 點換一天、連統 150 點、大鵬與大程 155 點，限正卡。",
-       "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
-      },
-      "steps": [
-       "在 CUBE App 於消費當日切換至「趣旅行」，沒切就只有一般消費 0.3%",
-       "確認自己的權益等級：Level 1 只持卡 2%、Level 2 用 App 繳卡費或自扣 3%、Level 3 財富管理貴賓 3.3%",
-       "Apple 錢包裡的 Suica、PASMO、ICOCA 綁 CUBE 儲值，是趣旅行的指定消費",
-       "先訂後付或到店付款者，要在實際扣款當日維持切換狀態"
-      ],
-      "exclude": [
-       "切換方案會影響一整天，而且每正卡人每日限變更一次",
-       "Agoda、Airbnb、Expedia 等海外訂房平台有授權時間差，建議提前切換並多留幾天",
-       "每月算得到方案回饋的消費有上限：消費當日的信用額度加 NT$50 萬，2027/3/1 起改成加 NT$20 萬，超過的只剩一般消費 0.3%"
-      ]
-     }
-    }
-   ],
+   "reg_short_transit": "切趣旅行；2%／3%／3.3% 看等級",
    "other_perks": [
-    {
-     "what": "JCB冬日遊：日本實體消費 3.5%（只限 CUBE JCB 卡）",
-     "rate": "日本實體消費 3.5%；四大機場指定免稅店 4%；UNIQLO、Loft、ABC-MART、3COINS、Alpen、寶可夢中心、SANRIO、KIDDY LAND 與 Tabelog、TableCheck、OMAKASE 5%；Apple 錢包的 Suica、PASMO、ICOCA 儲值與 GO Taxi App 3.5%；Klook 日本指定商品 5%（要直接輸入 CUBE JCB 卡號，全站其他商品 3%）。愛電王、大丸福岡天神店、MITSUI OUTLET PARK、台場 DiverCity 先在 CUBE App 領券另有加碼（最高 10.2%、8%、5.2%、5.2%），領券後的消費才算",
-     "where": "官方原文「限使用實體CUBE JCB信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay消費，且須為面對面交易，儲值不列入計算)」，商店國別要是日本或幣別是日圓。排除百貨專櫃、期間限定快閃店、禮品卡、第三方支付與線上購物。交通卡儲值另列在「遊日必備」通路，官方原文「Apple錢包指定交通卡儲值僅限Apple Pay綁定CUBE JCB信用卡之交易」，回饋 3.5%。",
-     "how": "CUBE 每天只能用一個方案。持 Visa 或 Mastercard 的 CUBE 卡切到這個方案，官方寫「僅適用原一般消費0.3%回饋」。已經切到「固定回饋」的人到 12/31 前都切不過來。",
-     "reg": "不用登錄，在 CUBE App 切到「JCB冬日遊」",
-     "period": "2026/12/1 – 2026/12/31",
-     "why_out": "只有卡別是 JCB 的 CUBE 卡才拿得到，多數 CUBE 卡友是 Visa 或 Mastercard，所以上面的數字用的是人人可切的「趣旅行」。手上剛好是 CUBE JCB、12 月在日本的人，切這個比趣旅行 Level 3 的 3.3% 還高。",
-     "src": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/jcbjprewards/index.html",
-     "end": "2026-12-31"
-    },
     {
      "what": "慶生月方案：東京迪士尼、USJ 園內消費 10%",
      "rate": "限正卡人生日當月",
      "where": "東京迪士尼度假區、大阪環球影城（USJ）園內商店的實體刷卡消費。不含門票、Tokyo Disney Resort App 內的消費、園外的 DISNEY STORE 與附設飯店。同一方案的 Klook 是 3.5%",
      "how": "官方原文：「消費幣別需為日圓或消費國別為日本」，並以特店名稱「Tokyo Disney Resort」「USJ」判斷，特店名稱是 Tokyo Disney Resort (WEB) 的不適用。CUBE 每天只能用一個方案，切到慶生月的那一天，園區以外的日本消費就不是指定消費。生日次月 1 日如果還在慶生月，系統會自動切換成「集精選」。",
      "reg": "不用登錄，在 CUBE App 切到「慶生月」；限正卡人生日當月才能切",
-     "period": "2026/10/1 – 2026/12/31（適用商店每季公告）",
+     "period": "2027/1/1 – 2027/3/31（適用商店每季公告）",
      "why_out": "只有正卡人生日那個月切得到，多數人出發的月份用不到，所以不列入上面的數字。生日剛好在旅行那個月、又會去迪士尼或 USJ 的人，園內那天可以切這個方案。",
-     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#birthday"
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#birthday",
+     "end": "2027-03-31"
     },
     {
      "what": "童樂匯方案：東京迪士尼、USJ 5%",
      "rate": "限符合親子開戶資格的人",
      "where": "東京迪士尼度假區、大阪環球影城（USJ）的園內消費，以及在官網或官方 App 買的門票（旅行社、旅遊平台買的不算）。同一方案的大戶屋、YAYOI 彌生軒（限街邊店）也是 5%，但名單沒有標地區，日本門市算不算官網沒寫",
      "how": "官方原文：「消費幣別需為『日圓』或消費國別為『日本』」。這個方案的指定消費 5% 已含一般消費 0.3%。",
-     "reg": "要本人登記為子女開戶的法定代理人，子女限 2008/6/1 以後出生，兩人都要有國泰世華帳戶。2026/11/21 以後才符合資格的人不適用這個方案",
-     "period": "2026/7/1 – 2026/12/31",
+     "reg": "要本人登記為子女開戶的法定代理人，子女限 2008/12/1 以後出生，兩人都要有國泰世華帳戶。2027/1/1 到 5/20 之間，每月 20 日前符合條件，次月 1 日起才切得到",
+     "period": "2027/1/1 – 2027/6/30",
      "why_out": "要先符合親子開戶資格，多數讀者切不到，所以不列入上面的數字。而且 5% 只比趣旅行多一點，門票在官網買才算。",
-     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#kids"
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#kids",
+     "end": "2027-06-30"
     }
    ],
    "transit_in_base": true,
@@ -579,6 +490,16 @@
     "查了什麼": "秋日遊 11/30 結束，排程 cube-autumn-ends-1201 用 Chrome 開 CUBE 卡頁與權益方案頁核對 12 月狀態。",
     "結論": "權益分級頁 Level 1／2／3 的趣旅行仍是 2%／3%／3.3%；趣旅行指定海外消費含「海外實體消費(含國外餐飲、飯店到店付款等)」與 Apple錢包指定交通卡（SUICA、PASMO、ICOCA），適用期間 2026/1/1~2026/12/31。固定回饋仍在，適用期間 2026/8/3~2026/12/31，一般消費 1.2%、海外實體 2.5%，期間內可變更一次，切了到 12/31 不得再切其他方案。權益方案頁的秋日遊區塊還在但寫適用期間 2026/10/1~2026/11/30。新出現「JCB冬日遊」2026/12/1~2026/12/31，只限 CUBE JCB 卡，內容與秋日遊相同（日本實體 3.5%、機場免稅 4%、愛店 5%），Visa／Mastercard 切了只有 0.3%，放進 other_perks 不算進主數字。",
     "改了什麼": "原本 _from 2026-12-01 的內容寫進主欄位並刪掉 _from；levels 拿掉 autumn；card-labels.json 拿掉三張秋日遊標籤。",
+    "來源": [
+     "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube",
+     "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list"
+    ]
+   },
+   "_2027-01-01_複查_權益": {
+    "查了什麼": "趣旅行、固定回饋、JCB冬日遊、慶生月 2026/12/31 到期，排程 cube-yearend-0101 用 Chrome 重讀 CUBE 卡頁與權益方案頁。",
+    "結論": "趣旅行適用期間 2027/1/1~2027/06/30，Level 1／2／3 仍是 2%／3%／3.3%，指定消費仍含「海外實體消費(含國外餐飲、國外飯店到店付款等)」與「Apple錢包指定交通卡 (SUICA 、PASMO、ICOCA)」。等級條件不變：Level 2「以CUBE App繳納信用卡費或申請自動扣繳信用卡費」，Level 3「成為本行財富管理貴賓」。固定回饋續辦到 2027/6/30，一般 1.2%、海外實體 2.5%，切了到 6/30 不得再切換其他方案。慶生月 2027/1/1~2027/3/31，東京迪士尼、USJ 10%。童樂匯 2027/1/1~2027/6/30，迪士尼、USJ 5%。兩頁都沒有 JCB冬日遊，也沒有新的日本限定方案。",
+    "行動支付": "共通注意事項寫「限直接使用CUBE卡刷卡或使用該卡加入Apple Pay /Samsung Pay/Google Pay/Garmin Pay消費」，LINE Pay、街口等第三方不算。小抄原本寫「官方沒寫行動支付算不算」是錯的，已改。",
+    "改了什麼": "12/31 預排的 _from 2027-01-01 寫進主欄位並刪掉 _from（費率沒有變動），JCB冬日遊一併移除；levels.note 補固定回饋切了不能換回來；Level 2 的名稱改成官方條件；card-labels.json 刪掉 12/31 到期的 trip-l1 舊版，三張補到期日與可用的付款方式。",
     "來源": [
      "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube",
      "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list"
