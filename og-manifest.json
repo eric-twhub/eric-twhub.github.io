@@ -9,7 +9,7 @@
    "slug": "tokyo",
    "url": "/tokyo/",
    "h1": "台灣飛東京機票，票價每天更新",
-   "title": "東京機票｜台灣飛東京最低 NT$7,934 來回含稅（2027年更新）"
+   "title": "東京機票｜台灣飛東京最低 NT$8,534 來回含稅（2027年更新）"
   },
   {
    "slug": "osaka",
@@ -21,7 +21,7 @@
    "slug": "okinawa",
    "url": "/okinawa/",
    "h1": "台灣飛沖繩機票，票價每天更新",
-   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,970 來回含稅（2027年更新）"
+   "title": "沖繩機票｜台灣飛沖繩最低 NT$2,570 來回含稅（2027年更新）"
   },
   {
    "slug": "fukuoka",
@@ -93,7 +93,7 @@
    "slug": "okayama",
    "url": "/okayama/",
    "h1": "台灣飛岡山機票，票價每天更新",
-   "title": "岡山機票｜直飛要 NT$11,159，飛大阪轉乘只要 NT$10,159"
+   "title": "岡山機票｜台灣虎航直飛，官網單程最低 NT$1,799（2027年更新）"
   },
   {
    "slug": "yonago",
@@ -135,7 +135,7 @@
    "slug": "kumamoto",
    "url": "/kumamoto/",
    "h1": "台灣飛熊本機票，票價每天更新",
-   "title": "熊本機票｜台灣虎航直飛，官網單程最低 NT$2,099（2027年更新）"
+   "title": "熊本機票｜直飛要 NT$11,860，飛福岡轉乘只要 NT$8,841"
   },
   {
    "slug": "oita",
@@ -171,7 +171,7 @@
    "slug": "miyakojima",
    "url": "/miyakojima/",
    "h1": "台灣飛宮古島機票，票價每天更新",
-   "title": "宮古島機票｜台灣飛宮古島最低 NT$4,964 單程含稅（2027年更新）"
+   "title": "宮古島機票｜台灣飛宮古島最低 NT$14,276 來回含稅（2027年更新）"
   },
   {
    "slug": "akita",
@@ -720,40 +720,40 @@
    "title": "日本 eSIM 怎麼選：Klook、Trip.com 25 個商品的每日單價比較（含吃到飽的真相）"
   },
   {
-   "slug": "deals-2027-01-01-taipei-okinawa",
-   "url": "/deals/2027-01-01-taipei-okinawa/",
-   "h1": "台北飛沖繩 NT$2,970 來回含稅｜台灣虎航 02/15 出發",
-   "title": "台北飛沖繩 NT$2,970 來回含稅｜台灣虎航 02/15 出發"
+   "slug": "deals-2027-01-02-taipei-okinawa",
+   "url": "/deals/2027-01-02-taipei-okinawa/",
+   "h1": "台北飛沖繩 NT$2,570 來回含稅｜台灣虎航 02/15 出發",
+   "title": "台北飛沖繩 NT$2,570 來回含稅｜台灣虎航 02/15 出發"
   },
   {
-   "slug": "deals-2027-01-01-taichung-okinawa",
-   "url": "/deals/2027-01-01-taichung-okinawa/",
+   "slug": "deals-2027-01-02-taichung-okinawa",
+   "url": "/deals/2027-01-02-taichung-okinawa/",
    "h1": "台中飛沖繩 NT$6,001 來回含稅｜台灣虎航 02/15 出發",
    "title": "台中飛沖繩 NT$6,001 來回含稅｜台灣虎航 02/15 出發"
   },
   {
-   "slug": "deals-2027-01-01-taipei-fukuoka",
-   "url": "/deals/2027-01-01-taipei-fukuoka/",
+   "slug": "deals-2027-01-02-taipei-fukuoka",
+   "url": "/deals/2027-01-02-taipei-fukuoka/",
    "h1": "台北飛福岡 NT$6,645 來回含稅｜台灣虎航 01/04 出發",
    "title": "台北飛福岡 NT$6,645 來回含稅｜台灣虎航 01/04 出發"
   },
   {
-   "slug": "deals-2027-01-01-kaohsiung-tokyo",
-   "url": "/deals/2027-01-01-kaohsiung-tokyo/",
+   "slug": "deals-2027-01-02-kaohsiung-tokyo",
+   "url": "/deals/2027-01-02-kaohsiung-tokyo/",
    "h1": "高雄飛東京 NT$9,626 來回含稅｜捷星日本 01/08 出發",
    "title": "高雄飛東京 NT$9,626 來回含稅｜捷星日本 01/08 出發"
   },
   {
-   "slug": "deals-2027-01-01-transfer-osaka-okayama",
-   "url": "/deals/2027-01-01-transfer-osaka-okayama/",
-   "h1": "飛大阪轉乘去岡山，比直飛省 NT$1,000",
-   "title": "飛大阪轉乘去岡山，比直飛省 NT$1,000"
+   "slug": "deals-2027-01-02-transfer-fukuoka-kumamoto",
+   "url": "/deals/2027-01-02-transfer-fukuoka-kumamoto/",
+   "h1": "飛福岡轉乘去熊本，比直飛省 NT$3,019",
+   "title": "飛福岡轉乘去熊本，比直飛省 NT$3,019"
   },
   {
    "slug": "apple-japan-price",
    "url": "/apple-japan-price/",
    "h1": "日本買 iPhone 比較便宜嗎？",
-   "title": "日本買 iPhone 比較便宜嗎？2026 台日 Apple 價格全表（含退稅試算）"
+   "title": "日本買 iPhone 比較便宜嗎？2027 台日 Apple 價格全表（含退稅試算）"
   },
   {
    "slug": "iphone-duo",
@@ -891,7 +891,7 @@
    "slug": "japan-flight-good-times",
    "url": "/japan-flight-good-times/",
    "h1": "不浪費假期的日本機票",
-   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 6 組"
+   "title": "早去晚回的日本機票｜不浪費假期的班次，目前 5 組"
   },
   {
    "slug": "japan-card-register",

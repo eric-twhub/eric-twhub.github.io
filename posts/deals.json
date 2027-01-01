@@ -1,12 +1,12 @@
 [
  {
-  "slug": "2027-01-01-taipei-okinawa",
-  "title": "台北飛沖繩 NT$2,970 來回含稅｜台灣虎航 02/15 出發",
+  "slug": "2027-01-02-taipei-okinawa",
+  "title": "台北飛沖繩 NT$2,570 來回含稅｜台灣虎航 02/15 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 2970,
+  "price": 2570,
   "air": "台灣虎航",
   "dep": "2027-02-15",
   "ret": "2027-02-19",
@@ -14,14 +14,14 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$4,856–NT$7,048，這張是近期 20 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$5,091–NT$7,048，這張是近期 20 筆紀錄中第 1 低"
   ],
   "med": 13430,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-02-15&inbound=OKA-TPE&returnDate=2027-02-19&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 4856,
+   "lo": 5091,
    "hi": 7048,
    "days": 9
   },
@@ -30,7 +30,7 @@
   "n": 20
  },
  {
-  "slug": "2027-01-01-taichung-okinawa",
+  "slug": "2027-01-02-taichung-okinawa",
   "title": "台中飛沖繩 NT$6,001 來回含稅｜台灣虎航 02/15 出發",
   "o": "台中",
   "c": "沖繩",
@@ -43,27 +43,27 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "2 月出發的票，每天最便宜的平均要 NT$11,007（7 天有紀錄），這張低 45%"
+   "2 月出發的票，每天最便宜的平均要 NT$10,405（8 天有紀錄），這張低 42%"
   ],
-  "med": 10718,
+  "med": 10680,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-15&inbound=OKA-RMQ&returnDate=2027-02-18&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7587,
+   "lo": 7551,
    "hi": 11794,
-   "days": 34
+   "days": 35
   },
   "mbase": {
-   "avg": 11007,
-   "days": 7,
+   "avg": 10405,
+   "days": 8,
    "month": 2
   },
   "rank": 1,
-  "n": 76
+  "n": 77
  },
  {
-  "slug": "2027-01-01-taipei-fukuoka",
+  "slug": "2027-01-02-taipei-fukuoka",
   "title": "台北飛福岡 NT$6,645 來回含稅｜台灣虎航 01/04 出發",
   "o": "台北",
   "c": "福岡",
@@ -76,15 +76,15 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "這條航線平常最低落在 NT$8,583–NT$10,718，這張是近期 12 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$8,583–NT$10,744，這張是近期 12 筆紀錄中第 1 低"
   ],
-  "med": 14937,
+  "med": 14947,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "福岡",
   "cslug": "fukuoka",
   "usual": {
    "lo": 8583,
-   "hi": 10718,
+   "hi": 10744,
    "days": 6
   },
   "mbase": null,
@@ -92,7 +92,7 @@
   "n": 12
  },
  {
-  "slug": "2027-01-01-kaohsiung-tokyo",
+  "slug": "2027-01-02-kaohsiung-tokyo",
   "title": "高雄飛東京 NT$9,626 來回含稅｜捷星日本 01/08 出發",
   "o": "高雄",
   "c": "東京",
@@ -125,28 +125,28 @@
   "n": 152
  },
  {
-  "slug": "2027-01-01-transfer-osaka-okayama",
-  "title": "飛大阪轉乘去岡山，比直飛省 NT$1,000",
+  "slug": "2027-01-02-transfer-fukuoka-kumamoto",
+  "title": "飛福岡轉乘去熊本，比直飛省 NT$3,019",
   "o": "台灣",
-  "c": "岡山",
-  "via": "大阪",
-  "price": 10159,
-  "air": "飛大阪再轉乘",
-  "fl_price": 7487,
+  "c": "熊本",
+  "via": "福岡",
+  "price": 8841,
+  "air": "飛福岡再轉乘",
+  "fl_price": 6645,
   "fl_rt": true,
-  "fl_to": "大阪",
-  "tr_twd": 1336,
-  "tr_mode": "山陽新幹線",
-  "dep": "2027-01-08",
+  "fl_to": "福岡",
+  "tr_twd": 1098,
+  "tr_mode": "九州新幹線",
+  "dep": "2027-01-04",
   "ret": "",
-  "stops": "山陽新幹線",
+  "stops": "九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$1,000"
+   "比直飛省 NT$3,019"
   ],
-  "med": 11159,
-  "url": "https://www.aviasales.com/search/TPE0801KIX10011?t=VZ17993922001799404500000145TPEKIX17995824001799590800000200KIXTPE_837f347fe27c22fe9d545bbfec6bda83_18962&search_date=01012027&expected_price_uuid=01a2cf8c-d907-8040-a1ae-e01c352df762&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XmtE0QTOOjYlbqP2AmZohw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7487&marker=775639",
-  "hotelcity": "岡山",
-  "cslug": "okayama"
+  "med": 11860,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "熊本",
+  "cslug": "kumamoto"
  }
 ]
