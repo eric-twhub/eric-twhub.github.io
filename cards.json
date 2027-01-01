@@ -435,10 +435,19 @@
      "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
     ]
    },
+   "_2027-01-01_複查": {
+    "查了什麼": "2027/1/1 小樹點兌換比率換版，核對機場外圍停車點數並更新站上數字。",
+    "結論": "站上改成大園 135 點、連統 150 點、大程／大鵬 155 點（155 不變）。今天公告頁已讀不到（導到「找不到此頁面」，2026 年那份也一樣），找不到新網址；依據是 2026-10-27 與 2026-11-12 兩次直接讀公告的結果，加上今天搜尋引擎索引到的公告內容，三者一致。",
+    "待辦": "機場停車權益頁今天仍是 2026 年度版（大園 130 點、連統 145 點、大鵬／大程 155 點，期間 2026/1/1～2026/12/31），等它換成 2027 年度版再核對一次。",
+    "來源": [
+     "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/discount/2027/pointannounceInfo/index.html（今天讀不到）",
+     "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
+    ]
+   },
    "parking": {
     "has": false,
     "status": "官網明文排除",
-    "why": "停車頁兩處註記 CUBE 卡不適用，使用須知再寫一次。可改用小樹點折抵：桃園大園 130 點換一天、連統 145 點、大鵬與大程 155 點，限正卡。",
+    "why": "停車頁兩處註記 CUBE 卡不適用，使用須知再寫一次。可改用小樹點折抵：桃園大園 135 點換一天、連統 150 點、大鵬與大程 155 點，限正卡。",
     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/rights/airportparking"
    },
    "checked": "2026-12-31",
