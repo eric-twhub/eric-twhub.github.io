@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-01-taipei-fukuoka",
- "generated": "2027-01-01 16:10",
+ "generated": "2027-01-01 22:54",
  "kind": "fare",
  "origin": "taipei",
  "city": "fukuoka",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 6322,
+  "price": 6645,
   "dep": "2027-01-04",
   "ret": "2027-01-07",
   "dept": "06:45",
@@ -25,29 +25,11 @@
   "ta_rt_sum": true
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$8,797（6 天有紀錄），這張低 28%"
+  "這條航線平常最低落在 NT$8,583–NT$10,718，這張是近期 12 筆紀錄中第 1 低"
  ],
- "med": 14012,
- "n_rt": 16,
+ "med": 14937,
+ "n_rt": 12,
  "others": [
-  {
-   "o": "TPE",
-   "d": "FUK",
-   "air": "TW",
-   "airname": "德威航空",
-   "cls": "lcc",
-   "price": 8308,
-   "dep": "2027-01-10",
-   "ret": "2027-01-12",
-   "dept": "14:40",
-   "rett": "10:55",
-   "rt": true,
-   "tr": 1,
-   "dur": 1490,
-   "dur_to": 180,
-   "gate": "Vayama",
-   "url": "https://www.aviasales.com/search/TPE1001FUK12011?t=IT17995920001799675100001325TPECJUFUK17997513001799757600000165FUKTPE_ddf35ba75db8ccaa1b4b585a3e407fc6_20646&search_date=25122026&expected_price_uuid=01a2ada9-70d9-8040-a04f-908a9911c3ba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BzPRNvQ53fVRwE0atDXggw&expected_price_source=share&expected_price_currency=twd&expected_price=8308&marker=775639"
-  },
   {
    "o": "TPE",
    "d": "FUK",
@@ -83,6 +65,24 @@
    "dur_to": 145,
    "gate": "Farera",
    "url": "https://www.aviasales.com/search/TPE0501FUK10011?t=IT17991495001799161800000145TPEFUK17995785001799584800000165FUKTPE_6b4066e29d1242d831a052159d9e59f9_22169&search_date=26122026&expected_price_uuid=01a2b0d3-0036-8040-64a2-105d346615d3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9QJa1nXFdzbCqA72Oho8wg&expected_price_source=share&expected_price_currency=twd&expected_price=8943&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "FUK",
+   "air": "AK",
+   "airname": "馬來西亞亞航",
+   "cls": "lcc",
+   "price": 9058,
+   "dep": "2027-02-21",
+   "ret": "2027-02-26",
+   "dept": "12:00",
+   "rett": "10:55",
+   "rt": true,
+   "tr": 0,
+   "dur": 305,
+   "dur_to": 140,
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/TPE2102FUK26021?t=IT18032112001803223200000140TPEFUK18036393001803645600000165FUKTPE_210dc4cfab5d5de6eb20539a81edd5ce_22810&search_date=30122026&expected_price_uuid=01a2c734-4890-8040-a287-c21deb350914&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n1vbf0ZkEV5GPxJ9U8X6Rg&expected_price_source=share&expected_price_currency=twd&expected_price=9058&marker=775639"
   }
  ]
 }

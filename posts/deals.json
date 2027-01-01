@@ -1,12 +1,12 @@
 [
  {
   "slug": "2027-01-01-taipei-okinawa",
-  "title": "台北飛沖繩 NT$3,422 來回含稅｜台灣虎航 02/15 出發",
+  "title": "台北飛沖繩 NT$2,970 來回含稅｜台灣虎航 02/15 出發",
   "o": "台北",
   "c": "沖繩",
   "_oiata": "TPE",
   "_diata": "OKA",
-  "price": 3422,
+  "price": 2970,
   "air": "台灣虎航",
   "dep": "2027-02-15",
   "ret": "2027-02-19",
@@ -14,86 +14,82 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$4,856–NT$7,136，這張是近期 23 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$4,856–NT$7,048，這張是近期 20 筆紀錄中第 1 低"
   ],
-  "med": 10734,
+  "med": 13430,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-02-15&inbound=OKA-TPE&returnDate=2027-02-19&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 4856,
-   "hi": 7136,
-   "days": 11
+   "hi": 7048,
+   "days": 9
   },
   "mbase": null,
   "rank": 1,
-  "n": 23
- },
- {
-  "slug": "2027-01-01-taipei-fukuoka",
-  "title": "台北飛福岡 NT$6,322 來回含稅｜台灣虎航 01/04 出發",
-  "o": "台北",
-  "c": "福岡",
-  "_oiata": "TPE",
-  "_diata": "FUK",
-  "price": 6322,
-  "air": "台灣虎航",
-  "dep": "2027-01-04",
-  "ret": "2027-01-07",
-  "stops": "直飛",
-  "cls": "lcc",
-  "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$8,797（6 天有紀錄），這張低 28%"
-  ],
-  "med": 14012,
-  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
-  "hotelcity": "福岡",
-  "cslug": "fukuoka",
-  "usual": {
-   "lo": 8308,
-   "hi": 10744,
-   "days": 8
-  },
-  "mbase": {
-   "avg": 8797,
-   "days": 6,
-   "month": 1
-  },
-  "rank": 1,
-  "n": 16
+  "n": 20
  },
  {
   "slug": "2027-01-01-taichung-okinawa",
-  "title": "台中飛沖繩 NT$6,432 來回含稅｜台灣虎航 02/15 出發",
+  "title": "台中飛沖繩 NT$6,001 來回含稅｜台灣虎航 02/15 出發",
   "o": "台中",
   "c": "沖繩",
   "_oiata": "RMQ",
   "_diata": "OKA",
-  "price": 6432,
+  "price": 6001,
   "air": "台灣虎航",
   "dep": "2027-02-15",
   "ret": "2027-02-18",
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "2 月出發的票，每天最便宜的平均要 NT$10,974（7 天有紀錄），這張低 41%"
+   "2 月出發的票，每天最便宜的平均要 NT$11,007（7 天有紀錄），這張低 45%"
   ],
-  "med": 10670,
+  "med": 10718,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-15&inbound=OKA-RMQ&returnDate=2027-02-18&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 7551,
+   "lo": 7587,
    "hi": 11794,
-   "days": 35
+   "days": 34
   },
   "mbase": {
-   "avg": 10974,
+   "avg": 11007,
    "days": 7,
    "month": 2
   },
   "rank": 1,
-  "n": 78
+  "n": 76
+ },
+ {
+  "slug": "2027-01-01-taipei-fukuoka",
+  "title": "台北飛福岡 NT$6,645 來回含稅｜台灣虎航 01/04 出發",
+  "o": "台北",
+  "c": "福岡",
+  "_oiata": "TPE",
+  "_diata": "FUK",
+  "price": 6645,
+  "air": "台灣虎航",
+  "dep": "2027-01-04",
+  "ret": "2027-01-07",
+  "stops": "直飛",
+  "cls": "lcc",
+  "reasons": [
+   "這條航線平常最低落在 NT$8,583–NT$10,718，這張是近期 12 筆紀錄中第 1 低"
+  ],
+  "med": 14937,
+  "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
+  "hotelcity": "福岡",
+  "cslug": "fukuoka",
+  "usual": {
+   "lo": 8583,
+   "hi": 10718,
+   "days": 6
+  },
+  "mbase": null,
+  "rank": 1,
+  "n": 12
  },
  {
   "slug": "2027-01-01-kaohsiung-tokyo",
@@ -109,28 +105,28 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$11,246（27 天有紀錄），這張低 14%"
+   "1 月出發的票，每天最便宜的平均要 NT$11,167（25 天有紀錄），這張低 14%"
   ],
-  "med": 12888,
+  "med": 12830,
   "url": "https://www.aviasales.com/search/KHH0801NRT11011?t=FD17994210001799437200000210KHHNRT17996742001799686800000270NRTKHH_5b4f201944818b5fd9a3d7ebb6948a9d_24378&search_date=01012027&expected_price_uuid=01a2cebf-90f7-8040-27cc-1746851d29e1&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NHZGHaBwYTlXr6HuMyceLQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9626&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9906,
    "hi": 12778,
-   "days": 35
+   "days": 33
   },
   "mbase": {
-   "avg": 11246,
-   "days": 27,
+   "avg": 11167,
+   "days": 25,
    "month": 1
   },
   "rank": 2,
-  "n": 160
+  "n": 152
  },
  {
   "slug": "2027-01-01-transfer-osaka-okayama",
-  "title": "飛大阪轉乘去岡山，比直飛省 NT$500",
+  "title": "飛大阪轉乘去岡山，比直飛省 NT$1,000",
   "o": "台灣",
   "c": "岡山",
   "via": "大阪",
@@ -146,9 +142,9 @@
   "stops": "山陽新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$500"
+   "比直飛省 NT$1,000"
   ],
-  "med": 10659,
+  "med": 11159,
   "url": "https://www.aviasales.com/search/TPE0801KIX10011?t=VZ17993922001799404500000145TPEKIX17995824001799590800000200KIXTPE_837f347fe27c22fe9d545bbfec6bda83_18962&search_date=01012027&expected_price_uuid=01a2cf8c-d907-8040-a1ae-e01c352df762&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XmtE0QTOOjYlbqP2AmZohw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7487&marker=775639",
   "hotelcity": "岡山",
   "cslug": "okayama"
