@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-01-taichung-okinawa",
- "generated": "2027-01-01 10:12",
+ "generated": "2027-01-01 13:11",
  "kind": "fare",
  "origin": "taichung",
  "city": "okinawa",
@@ -11,7 +11,7 @@
   "air": "IT",
   "airname": "台灣虎航",
   "cls": "lcc",
-  "price": 5442,
+  "price": 4942,
   "dep": "2027-02-15",
   "ret": "2027-02-18",
   "dept": "07:10",
@@ -26,10 +26,10 @@
  },
  "reasons": [
   "廉航低於 NT$6,000",
-  "2 月出發的票，每天最便宜的平均要 NT$11,048（7 天有紀錄），這張低 51%"
+  "2 月出發的票，每天最便宜的平均要 NT$10,737（7 天有紀錄），這張低 54%"
  ],
- "med": 11123,
- "n_rt": 72,
+ "med": 10670,
+ "n_rt": 80,
  "others": [
   {
    "o": "RMQ",
@@ -53,10 +53,28 @@
   {
    "o": "RMQ",
    "d": "OKA",
+   "air": "JX",
+   "airname": "星宇航空",
+   "cls": "fsc",
+   "price": 7340,
+   "dep": "2027-01-02",
+   "ret": "2027-01-07",
+   "dept": "17:00",
+   "rett": "21:05",
+   "rt": true,
+   "tr": 0,
+   "dur": 180,
+   "dur_to": 90,
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/RMQ0201OKA07011?t=JX17989092001798918200000090RMQOKA17993559001799357700000090OKARMQ_7722b3ba0161fe0dd361f0d694a5a11e_18590&search_date=01012027&expected_price_uuid=01a2cf63-4c3d-8040-64ba-35f578bee18d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAs-0XheY1TNFfMST4LWOQ&expected_price_source=share&expected_price_currency=twd&expected_price=7340&marker=775639"
+  },
+  {
+   "o": "RMQ",
+   "d": "OKA",
    "air": "IT",
    "airname": "台灣虎航",
    "cls": "lcc",
-   "price": 6884,
+   "price": 7384,
    "dep": "2027-02-01",
    "ret": "2027-02-04",
    "dept": "07:10",
@@ -67,25 +85,6 @@
    "dur_to": 90,
    "gate": "Tigerair Taiwan",
    "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-02-01&inbound=OKA-RMQ&returnDate=2027-02-04&type=return&adult=1&language=zh-TW",
-   "ta_rt_sum": true
-  },
-  {
-   "o": "RMQ",
-   "d": "OKA",
-   "air": "IT",
-   "airname": "台灣虎航",
-   "cls": "lcc",
-   "price": 7384,
-   "dep": "2027-01-18",
-   "ret": "2027-01-21",
-   "dept": "07:10",
-   "rett": "21:05",
-   "rt": true,
-   "tr": 0,
-   "dur": 180,
-   "dur_to": 90,
-   "gate": "Tigerair Taiwan",
-   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-18&inbound=OKA-RMQ&returnDate=2027-01-21&type=return&adult=1&language=zh-TW",
    "ta_rt_sum": true
   }
  ]

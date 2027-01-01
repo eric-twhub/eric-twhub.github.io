@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-01-kaohsiung-tokyo",
- "generated": "2027-01-01 10:12",
+ "generated": "2027-01-01 13:11",
  "kind": "fare",
  "origin": "kaohsiung",
  "city": "tokyo",
@@ -24,11 +24,29 @@
   "url": "https://www.aviasales.com/search/KHH0801NRT11011?t=FD17994210001799437200000210KHHNRT17996742001799686800000270NRTKHH_5b4f201944818b5fd9a3d7ebb6948a9d_24378&search_date=01012027&expected_price_uuid=01a2cebf-90f7-8040-27cc-1746851d29e1&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NHZGHaBwYTlXr6HuMyceLQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9626&marker=775639"
  },
  "reasons": [
-  "1 月出發的票，每天最便宜的平均要 NT$11,252（26 天有紀錄），這張低 14%"
+  "1 月出發的票，每天最便宜的平均要 NT$11,260（26 天有紀錄），這張低 15%"
  ],
- "med": 12789,
- "n_rt": 152,
+ "med": 12733,
+ "n_rt": 150,
  "others": [
+  {
+   "o": "KHH",
+   "d": "TYO",
+   "air": "GK",
+   "airname": "捷星日本",
+   "cls": "lcc",
+   "price": 9549,
+   "dep": "2027-01-13",
+   "ret": "2027-01-18",
+   "dept": "14:35",
+   "rett": "09:25",
+   "rt": true,
+   "tr": 1,
+   "dur": 685,
+   "dur_to": 240,
+   "gate": "City.Travel",
+   "url": "https://www.aviasales.com/search/KHH1301NRT18011?t=GK17998509001799879100000410KHHOKANRT18002643001800277200000275NRTKHH_7c3cdfb85f89ed86b19e95cd6d35b22c_24184&search_date=01012027&expected_price_uuid=01a2cf1c-a888-8030-e04c-7c5bd90544bf&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SBAYTYVdbytaf_AtKH0hVg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9549&marker=775639"
+  },
   {
    "o": "KHH",
    "d": "TYO",
@@ -46,24 +64,6 @@
    "dur_to": 240,
    "gate": "City.Travel",
    "url": "https://www.aviasales.com/search/KHH0801NRT13011?t=GK17994189001799447100000410KHHOKANRT17998323001799845200000275NRTKHH_cb96bdc6add73d6968e18b54e47456ab_24524&search_date=01012027&expected_price_uuid=01a2cef1-0599-8031-629f-a33476099ecf&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SBAYTYVdbytaf_AtKH0hVg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9683&marker=775639"
-  },
-  {
-   "o": "KHH",
-   "d": "TYO",
-   "air": "GK",
-   "airname": "捷星日本",
-   "cls": "lcc",
-   "price": 9695,
-   "dep": "2027-01-02",
-   "ret": "2027-01-09",
-   "dept": "14:00",
-   "rett": "11:25",
-   "rt": true,
-   "tr": 0,
-   "dur": 490,
-   "dur_to": 210,
-   "gate": "Trip.com",
-   "url": "https://www.aviasales.com/search/KHH0201NRT09011?t=IT17988984001798914600000210KHHNRT17994939001799507100000280NRTKHH_de49baaaa315c5e0a5c5b1ebb5ad2fd9_24033&search_date=26122026&expected_price_uuid=01a2b148-7e65-8031-21c4-f61ba5849d8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sAwRoqznB1XKsHwhzz6kgg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9695&marker=775639"
   },
   {
    "o": "KHH",

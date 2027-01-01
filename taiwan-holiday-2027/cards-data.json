@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 10:12",
+ "generated": "2027-01-01 13:11",
  "year": "2027",
  "checked": "2026-09-26",
  "fest_checked": "2026-09-29",
@@ -1458,8 +1458,8 @@
      }
     ],
     "fare": {
-     "n": 26,
-     "median": 8848,
+     "n": 25,
+     "median": 8583,
      "low": 4856,
      "enough": true
     },
@@ -2727,8 +2727,8 @@
      }
     ],
     "fare": {
-     "n": 12,
-     "median": 10646,
+     "n": 11,
+     "median": 10107,
      "low": 6879,
      "enough": true
     },
@@ -4038,8 +4038,8 @@
      }
     ],
     "fare": {
-     "n": 12,
-     "median": 9710,
+     "n": 9,
+     "median": 9640,
      "low": 9110,
      "enough": true
     },
@@ -4522,8 +4522,8 @@
      }
     ],
     "fare": {
-     "n": 18,
-     "median": 9392,
+     "n": 17,
+     "median": 9408,
      "low": 7388,
      "enough": true
     },
@@ -5401,12 +5401,7 @@
       "est": false
      }
     ],
-    "fare": {
-     "n": 1,
-     "median": 12702,
-     "low": 12702,
-     "enough": false
-    },
+    "fare": null,
     "areas": [
      {
       "area": "kyushu",
@@ -6284,9 +6279,9 @@
      }
     ],
     "fare": {
-     "n": 2,
-     "median": 14038,
-     "low": 13954,
+     "n": 1,
+     "median": 14122,
+     "low": 14122,
      "enough": false
     },
     "areas": [
@@ -6388,7 +6383,7 @@
     "福岡",
     "沖繩"
    ],
-   "generated": "2027-01-01 02:05"
+   "generated": "2027-01-01 05:05"
   },
   "last": "2027-12-31",
   "partial": [
