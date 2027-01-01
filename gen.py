@@ -10504,7 +10504,7 @@ if os.path.exists('bogo.json'):
         return (f'<div class="card"><h3>{it["icon"]} {html.escape(it["name"])}</h3>'
                 f'<p class="lede">{html.escape(it["where"])}</p><ul>'
                 f'<li><b>送什麼：</b>{html.escape(it["what"])}</li>'
-                f'<li><b>行程與寄送：</b>{html.escape(it["how"])}</li>'
+                f'<li><b>{"怎麼選方案" if it["cat"] == "門票" else "行程與寄送"}：</b>{html.escape(it["how"])}</li>'
                 f'<li><b>要注意：</b>{html.escape(it["watch"])}</li>'
                 + (f'<li><b>活動期間：</b>到 {html.escape(it["until"])}</li>' if it.get('until') else '')
                 + f'<li><b>查證日期：</b>{html.escape(it["checked"])}</li></ul>'
@@ -10515,7 +10515,10 @@ if os.path.exists('bogo.json'):
                 f'<span class="ca">→</span></a></div>')
 
     _bg_body = ''
-    for _cat, _h2 in (('行程', '一日遊行程'), ('網卡', '網卡與 eSIM')):
+    _bg_cats = [(c, h2) for c, h2 in (('門票', '樂園門票'), ('行程', '一日遊行程'), ('網卡', '網卡與 eSIM'))
+                if any(x['cat'] == c for x in _bg_live)]
+    _bg_kinds = '、'.join(h2 for _, h2 in _bg_cats) or '一日遊與網卡'
+    for _cat, _h2 in _bg_cats:
         _xs = [x for x in _bg_live if x['cat'] == _cat]
         if _xs:
             _bg_body += f'<h2>{_h2}</h2>' + ''.join(_bg_card(x) for x in _xs)
@@ -10560,15 +10563,15 @@ if os.path.exists('bogo.json'):
             "e.textContent=o?'已開搶':'還沒開搶';if(!o)e.classList.add('on')})</script>")
     write('japan-bogo/index.html',
       head('日本旅遊的買一送一：KKday 上現在有哪些、送的是什麼',
-           f'KKday 上標「買一送一」的日本一日遊與網卡 {_bg_n} 項，各自送的是什麼'
+           f'KKday 上標「買一送一」的日本{_bg_kinds} {_bg_n} 項，各自送的是什麼'
            '（兩人同行還是多一張）、要怎麼買才算數、有哪些限制與適用日期。每一項附查證日期。',
            'japan-bogo/')
       + topnav() + crumbs([('首頁', '/'), ('日本旅遊的買一送一', None)])
       + '<h1>日本旅遊的買一送一</h1>'
       + '<p class="lede">KKday 上標「買一送一」的日本商品，實際上是把兩人份（或兩張）'
-        '綁成一組，一組的價格等於原本一個人（或一張）的價格。'
-        '所以要兩個人同行、或一次要用兩張才划算，一個人買等於沒有折扣。</p>'
-      + (f'<div class="tldr"><ul><li><b>目前列出 {_bg_n} 項</b>，分成一日遊行程與網卡兩類，'
+        '綁成一組賣，多數一組的價格等於原本一個人（或一張）的價格，不是的會在那一項寫明。'
+        '所以要兩個人同行、或一次要用兩張才划算。</p>'
+      + (f'<div class="tldr"><ul><li><b>目前列出 {_bg_n} 項</b>：{_bg_kinds}。'
          '每一項都寫了送什麼、怎麼買、要注意什麼。</li>'
          '<li><b>一組通常就是兩人或兩張</b>，一個人用不到第二份的話，'
          '直接比單人方案的價格比較準。</li>'
@@ -10581,7 +10584,7 @@ if os.path.exists('bogo.json'):
         '同一筆訂單加第三個人要另外計價。</li>'
         '<li><b>時間來不來得及。</b>實體 SIM 卡從台灣寄出要幾天，'
         'eSIM 則要在訂購後一段期間內使用，太早買可能過期。</li>'
-        '<li><b>成團與取消規定。</b>一日遊有最低成團人數，未成團會改期；'
+        '<li><b>成團與取消規定。</b>樂園門票的買一送一買了就不能取消或改日期。一日遊有最低成團人數，未成團會改期；'
         '免費取消的期限各團不同，出發前太接近就不能退。</li></ol>'
       + '<p class="disc">活動內容、價格與名額以 KKday 商品頁顯示為準，'
         '每一項寫的日期是查證那天，之後可能已經改變。</p>'
