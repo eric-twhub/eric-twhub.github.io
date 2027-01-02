@@ -6975,12 +6975,21 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
     _dg_r = _dg_rt['jpy_twd']
     _dg_e = html.escape
     _dg_dt = '{}/{}/{}'.format(*(int(v) for v in DGP['checked'].split('-')))
+    # DHC 台灣價在限時折扣期間用折後價，結束後自動改用原價
+    _dg_sl = DGP.get('dhc_sale') or {}
+    _dg_on = bool(_dg_sl) and TODAY <= _dg_sl['end']
+    _dg_end = '{}/{}'.format(*(int(v) for v in _dg_sl['end'].split('-')[1:])) if _dg_sl else ''
+    _dg_list = _dg_sl.get('list', {})
     for _x in DGP['dhc']:
+        _full = min(_dg_list.get(p[3], p[1]) / p[2] for p in _x['tw'])
+        if _dg_sl and not _dg_on:
+            _x['tw'] = [[p[0], _dg_list.get(p[3], p[1])] + p[2:] for p in _x['tw']]
         _x['j'] = min(_x['jp'], key=lambda p: p[1] / p[2])
         _x['t'] = min(_x['tw'], key=lambda p: p[1] / p[2])
         _x['j30'] = round(_x['j'][1] * _dg_r / _x['j'][2] * 30)
         _x['t30'] = round(_x['t'][1] / _x['t'][2] * 30)
         _x['d'] = _x['t30'] - _x['j30']
+        _x['df'] = round(_full * 30) - _x['j30']   # 台灣恢復原價後的差距
 
     def _dg_nm(x):
         s = f'<b>{_dg_e(x["n"])}</b>'
@@ -7002,7 +7011,8 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
                     f'<td>¥{x["j"][1]:,}／{x["j"][2]} 日<br><small>{_dg_e(x["j"][0])}</small></td>'
                     f'<td>{money(x["j30"])}</td>'
                     f'<td>{money(x["t30"])}<br><small><a href="https://24h.pchome.com.tw/prod/{x["t"][3]}" target="_blank" '
-                    f'rel="nofollow noopener">{x["t"][2]} 日份 {money(x["t"][1])}</a></small></td>'
+                    f'rel="nofollow noopener">{x["t"][2]} 日份 {money(x["t"][1])}</a>'
+                    + (f'<br>原價 {money(_dg_list[x["t"][3]])}' if _dg_on and x["t"][3] in _dg_list else '') + '</small></td>'
                     + _dg_diff(x['d'])
                     + f'<td class="nm">{_dg_e(x["note"])}</td></tr>' for x in xs)
                 + '</tbody></table></div>')
@@ -7044,6 +7054,12 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
     _dg_all = all(x['d'] > 0 for x in _dg_ok)
     _dg_head = (f'含量相同的 {len(_dg_ok)} 款 DHC，日本每 30 天份便宜 {money(_dg_lo)}～{money(_dg_hi)}' if _dg_all
                 else f'含量相同的 {len(_dg_ok)} 款 DHC，有 {sum(x["d"] > 0 for x in _dg_ok)} 款日本比較便宜')
+    _dg_sale = ''
+    if _dg_on:
+        _dg_sale = (f'DHC 的台灣價是 {_dg_sl["name"]}後的價格，到 {_dg_end}。恢復原價後，同樣這 {len(_dg_ok)} 款的差距是每 30 天份 '
+                    f'{money(min(x["df"] for x in _dg_ok))}～{money(max(x["df"] for x in _dg_ok))}。')
+    elif _dg_sl:
+        _dg_sale = 'DHC 的台灣價用 PChome 原價計算。PChome 有時會打折，打折時差距會縮小。'
     # 利尻各款結論不同（碳酸慕斯買多件仍是日本低），逐款判斷、寫出品名
     _dg_rl = [r for r in _dg_hr if r[0]['n'].startswith('利尻昆布')]
     _dg_short = lambda r: r[0]['n'].split(' ')[1]
@@ -7057,7 +7073,7 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
         ('DHC 在日本買比台灣便宜多少？',
          f'以維他命 C（台灣叫維他命 C+B2）來說，日本 60 日份 {_dg_c["j"][1]} 円，換算每 30 天約 {money(_dg_c["j30"])}，'
          f'台灣 PChome 30 日份 {money(_dg_c["t"][1])}。維他命 B 群日本每 30 天約 {money(_dg_b["j30"])}，'
-         f'台灣買 {_dg_b["t"][2]} 日份，每 30 天 {money(_dg_b["t30"])}。這是 {_dg_dt} 整理的價格，台灣通路常有折扣，會變動。'),
+         f'台灣買 {_dg_b["t"][2]} 日份，每 30 天 {money(_dg_b["t30"])}。這是 {_dg_dt} 整理的價格，會變動。' + _dg_sale),
         ('日本的 DHC 和台灣賣的一樣嗎？',
          '不一定。維他命 C、B 群、鋅、持續型維他命 C 的每日含量相同；維他命 E 日本是台灣的兩倍，藍莓、速攻藍莓、輔酶 Q10 的配方或粒數不同。'
          '平常吃台灣版的人，換日本版之前先看包裝背面的每日含量。'),
@@ -7083,7 +7099,7 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
       + '<p class="lede">日本的 DHC 一包多半是 20 日或 60 日份，台灣一包是 30 日份，直接比標價會看錯。'
         '下面都換成每 30 天份，含量不同的另外列。日本價來自 Sugi 藥局（スギ薬局）和 Bic Camera 的貨架價牌，台灣價來自 PChome 和 momo。</p>'
       + f'<div class="today"><div class="tday">{_dg_dt} 整理</div><div class="tans">{_dg_head}</div>'
-        f'<div class="tsub">{_dg_hs}</div></div>'
+        f'<div class="tsub">{_dg_sale}{_dg_hs}</div></div>'
       + '<h2>DHC：含量相同</h2>'
       + _dg_dhc(('same',))
       + '<p class="disc">含量比對的是 DHC 日本官網的營養成分表，和台灣商品頁的標示。同一款有好幾種包裝時，兩邊都取單價最低的那一種。</p>'

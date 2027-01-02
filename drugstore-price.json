@@ -1,6 +1,7 @@
 {
  "_說明": "日本藥妝店台日價差。日本價讀自 2027-01-02 使用者提供的店頭價牌照片（スギ薬局、Bic Camera，含稅）；台灣價是同日 PChome 24h、momo 搜尋結果頁的售價。fit：same＝兩邊標示的每日含量對過相同；pack＝包裝與每日粒數相同、台灣標示沒找到；diff＝含量或配方不同。jp/tw 的每筆是 [店, 價格, 天數或件數]。回查時整份重抓並改 checked。",
  "checked": "2027-01-02",
+ "dhc_sale": {"_說明": "DHC 的 tw 價是 PChome 新年 7 折後的售價，list 是同日 API 的原價。end 過了頁面自動改用原價算，回查時整份重抓、沒有折扣就拿掉這個欄位。", "name": "PChome 新年 7 折", "end": "2027-01-10", "list": {"DDBT4H-A900858C1": 480, "DDBT4H-A900858C3": 180, "DDBT4H-A900858C5": 680, "DDBT4H-A90085NW3": 790, "DDBT4H-A90085PEX": 490, "DDBT52-A900I8A2L": 200, "DDBT56-1900IJGKX": 250, "DDBT56-1900IW29N": 450, "DDBT5B-A900JJ9ZY": 980, "DDBT5T-A900ICZCK": 990, "DDBT7B-A900DYUMU": 180, "DDBT7B-A900FO15L": 150, "DDBT7B-A900HI49H": 180, "DDBT7B-A900HJJOY": 300, "DDBT7B-A900HL887": 780, "DDBT7B-A900HLJZQ": 260, "DDBT7B-A900HQDCK": 380, "DDBT7H-A900K63G5": 120, "DDBT7T-A900KEJJG": 490}},
  "dhc": [
   {"n": "維他命 C（硬膠囊）", "tn": "維他命 C+B2", "ja": "ビタミンC ハードカプセル", "fit": "same", "jp": [["Sugi 藥局", 529, 60]], "tw": [["PChome", 126, 30, "DDBT7B-A900HI49H"]], "note": "每天 C 1,000mg、B2 2mg，兩邊一樣。名字不同，是同一款。"},
   {"n": "維他命 B 群", "ja": "ビタミンBミックス", "fit": "same", "jp": [["Sugi 藥局", 507, 60]], "tw": [["PChome", 126, 30, "DDBT7B-A900DYUMU"], ["PChome", 315, 90, "DDBT56-1900IW29N"]], "note": "9 種成分的含量逐項相同。"},
