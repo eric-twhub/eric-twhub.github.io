@@ -2708,6 +2708,7 @@ def topnav(cur=''):
             + link('/japan-tax-free-2026/', '🧾 11/1 免稅新制'))
 
     shop = (link('/japan-worth-buying/', '💰 買什麼划算')
+            + (link('/japan-drugstore-price/', '💊 藥妝店台日價差') if os.path.exists('drugstore-price.json') else '')
             + link('/japan-store-points/', '🎴 不退稅改拿點數')
             + link('/japan-secondhand-shop/', '♻️ 日本二手店怎麼買')
             + (link('/tokyo/market/', '🧺 東京、京都、大阪的市集') if os.path.exists('markets.json') else '')
@@ -2863,6 +2864,7 @@ _AD_MAP = [
     ('tokyo/street-fashion', 'activity2'), ('tokyo/hostel', 'transfer'),
     ('tokyo/budget-hotel', 'transfer'),
     ('japan-worth-buying', 'esim'),
+    ('japan-drugstore-price', 'esim'),
     ('japan-store-points', 'esim'),
     ('japan-medicine-limit', 'esim'),
     ('japan-coupon', 'esim'), ('japan-bic-points', 'esim'),
@@ -4396,7 +4398,7 @@ _STK_PREFIX = sorted({
     '/tokyo/ginkgo/': 'st/ginkgo', '/japan-seasonal-event/': 'st/seasonal',
     '/tokyo/budget-hotel/': 'st/bunk', '/tokyo/hostel/': 'st/bunk', '/tokyo/overnight-onsen/': 'st/rotenburo',
     '/hotel-price-check/': 'st/hotel', '/kawaguchiko-hotel-case/': 'st/hotel', '/kawaguchiko-hotels/': 'st/hotel', '/japan-hotel-check/': 'st/ghosthouse', '/japan-hotel-bedbugs/': 'st/hotel',
-    '/japan-medicine-limit/': 'st/medicine', '/threads-japan/': 'st/speech', '/tokyo/street-fashion/': 'st/shirt',
+    '/japan-medicine-limit/': 'st/medicine', '/japan-drugstore-price/': 'st/medicine', '/threads-japan/': 'st/speech', '/tokyo/street-fashion/': 'st/shirt',
     '/tokyo/worth-flying-for/': 'st/shop', '/japan-worth-buying/': 'st/shop', '/search/': 'st/search', '/about/': 'st/notebook',
     '/japan-credit-card/': 'st/card', '/japan-airline-card/': 'st/card', '/japan-card-': 'st/card', '/iphone-card/': 'st/card',
     '/japan-shop-card/': 'st/card',
@@ -6679,13 +6681,13 @@ if all(os.path.exists(f) for f in
     wb_title = '去日本買什麼划算：只看算得出價差的'
     wb_desc = (f'本站逐項對過官方通路定價的 {len(_wb)} 項商品，'
                f'日本比較便宜的有 {len(_wb_jp)} 項。按免稅後的實際價差排序，'
-               f'並標出哪些超過入境免稅額度。不列藥妝與零食，因為那些沒有可比的官方定價。')
+               f'並標出哪些超過入境免稅額度。藥妝另外有一頁對照。')
 
     wb_faq = [
-     ('為什麼這頁沒有藥妝、零食、伴手禮？',
-      '因為算不出價差。本站比價的做法是兩邊都取官方通路的定價，再換算免稅後的金額。'
-      '藥妝與零食在台灣多半沒有對應的官方定價可比，同一支商品在不同通路的價格差很多，'
-      '規格與容量也常常不同。與其列一份沒有數字的清單，不如先空著。'),
+     ('藥妝、零食、伴手禮划算嗎？',
+      '這一頁兩邊都取官方定價，藥妝和零食在不同通路價格差很多，所以沒有排進來。'
+      'DHC、利尻昆布染髮、PRIOR 另外拿日本藥妝店的價牌和台灣 PChome、momo 對過，在「藥妝店台日價差」那一頁。'
+      '零食與伴手禮的規格常常不同，沒有列。'),
      ('省最多的是哪一項？',
       f'以絕對金額算是 {html.escape(_wb_best_abs[2]) if _wb_best_abs else "—"}，'
       f'但那一項的百分比只有 {round(_wb_best_abs[0] / _wb_best_abs[4] * 100) if _wb_best_abs else 0}%，'
@@ -6771,10 +6773,11 @@ if all(os.path.exists(f) for f in
       + '<p class="lede">價差只是帳面上的數字。下面這些條件會把它吃掉一部分，'
         '或者讓兩邊根本不是同一個東西。</p>'
       + _wb_cav
-      + '<h2>為什麼不列藥妝與零食</h2>'
+      + '<h2>藥妝另外看，零食沒有列</h2>'
       + '<div class="tldr"><ul>'
-        '<li><b>不列藥妝、零食與伴手禮。</b>那些在台灣多半沒有對應的官方定價可比，'
-        '同一支商品在不同通路差很多，規格容量也常不同，算不出可以負責的價差。</li>'
+        f'<li><b>藥妝看<a href="{U("/japan-drugstore-price/")}">藥妝店台日價差</a>。</b>DHC、利尻染髮、PRIOR 用店頭價牌對台灣購物網站，'
+        '和這一頁的官方定價比法不同，所以分開。</li>'
+        '<li><b>不列零食與伴手禮。</b>規格容量常不同，算不出可以負責的價差。</li>'
         '<li><b>不代替你算稅。</b>只標示哪些超過免稅額度。各品類的關稅率本站沒有逐項查過，'
         '只有手機那一頁算到稅後淨值。</li>'
         '<li><b>不收水貨與第三方賣家。</b>兩邊都只取品牌官方商城或官方授權的實體連鎖，'
@@ -6923,6 +6926,8 @@ if os.path.exists('medicine.json'):
         '查不到不等於沒有限制。</p>'
       + '<div class="tldr"><ul>' + _md_unver + '</ul></div>'
       + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-drugstore-price/")}"><b>💊 藥妝店台日價差</b>'
+        f'<s>DHC、利尻染髮、PRIOR</s></a>'
       + f'<a class="ct" href="{U("/japan-worth-buying/")}"><b>💰 買什麼划算</b>'
         f'<s>算得出價差的那些</s></a>'
       + f'<a class="ct" href="{U("/japan-tax-free-2026/")}"><b>🧾 免稅新制</b>'
@@ -6935,6 +6940,154 @@ if os.path.exists('medicine.json'):
         f'實際通關以海關現場認定為準，有疑慮請走紅線申報。</p>'
       + foot())
     pages.append(('/japan-medicine-limit/', 0.7))
+
+# ---------- 日本藥妝店台日價差（/japan-drugstore-price/） ----------
+# 2027-01-02 使用者給五張店頭價牌照片，要整理和台灣的價差。資料在 drugstore-price.json，結論全部當場算。
+# 比法：日本一包 20／60 日、台灣一包 30 日，所以一律換成每 30 天份；含量不同的（fit=diff）另外放一張表，不混在一起比。
+if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
+    DGP = json.load(open('drugstore-price.json', encoding='utf-8'))
+    _dg_rt = json.load(open('apple.json', encoding='utf-8'))['rate']
+    _dg_r = _dg_rt['jpy_twd']
+    _dg_e = html.escape
+    _dg_dt = '{}/{}/{}'.format(*(int(v) for v in DGP['checked'].split('-')))
+    for _x in DGP['dhc']:
+        _x['j'] = min(_x['jp'], key=lambda p: p[1] / p[2])
+        _x['t'] = min(_x['tw'], key=lambda p: p[1] / p[2])
+        _x['j30'] = round(_x['j'][1] * _dg_r / _x['j'][2] * 30)
+        _x['t30'] = round(_x['t'][1] / _x['t'][2] * 30)
+        _x['d'] = _x['t30'] - _x['j30']
+
+    def _dg_nm(x):
+        s = f'<b>{_dg_e(x["n"])}</b>'
+        if x.get('tn'):
+            s += f'<br><small>台灣叫「{_dg_e(x["tn"])}」</small>'
+        return s + (f'<br><small>{_dg_e(x["ja"])}</small>' if x.get('ja') else '')
+
+    def _dg_diff(d):
+        if d > 0:
+            return f'<td class="win">日本便宜 {money(d)}</td>'
+        return f'<td class="lose">台灣便宜 {money(-d)}</td>' if d < 0 else '<td>一樣</td>'
+
+    def _dg_dhc(fits):
+        xs = sorted((x for x in DGP['dhc'] if x['fit'] in fits), key=lambda x: -x['d'])
+        return ('<div class="tw"><table><thead><tr><th>品項</th><th>日本價牌（含稅）</th><th>日本每 30 天</th>'
+                '<th>台灣每 30 天</th><th>差多少</th><th>內容</th></tr></thead><tbody>'
+                + ''.join(
+                    f'<tr><td class="nm">{_dg_nm(x)}</td>'
+                    f'<td>¥{x["j"][1]:,}／{x["j"][2]} 日<br><small>{_dg_e(x["j"][0])}</small></td>'
+                    f'<td>{money(x["j30"])}</td>'
+                    f'<td>{money(x["t30"])}<br><small><a href="https://24h.pchome.com.tw/prod/{x["t"][3]}" target="_blank" '
+                    f'rel="nofollow noopener">{x["t"][2]} 日份 {money(x["t"][1])}</a></small></td>'
+                    + _dg_diff(x['d'])
+                    + f'<td class="nm">{_dg_e(x["note"])}</td></tr>' for x in xs)
+                + '</tbody></table></div>')
+
+    _dg_hr = []
+    for _x in DGP['hair']:
+        _j = round(_x['jp'][1] * _dg_r)
+        _one = min((p for p in _x['tw'] if p[2] == 1), key=lambda p: p[1])
+        _best = min(_x['tw'], key=lambda p: p[1] / p[2])
+        _dg_hr.append((_x, _j, _one, _best, round(_best[1] / _best[2])))
+
+    def _dg_shop(p, t):
+        return (f'<a href="{p[3]}" target="_blank" rel="nofollow noopener">{_dg_e(t)}</a>' if p[3] else _dg_e(t))
+    _dg_hair = ('<div class="tw"><table><thead><tr><th>品項</th><th>日本價牌（含稅）</th><th>台灣買 1 件</th>'
+                '<th>台灣多件組，每件</th><th>買 1 件比</th><th>備註</th></tr></thead><tbody>'
+                + ''.join(
+                    f'<tr><td class="nm">{_dg_nm(x)}</td><td>¥{x["jp"][1]:,}<br><small>約 {money(j)}</small></td>'
+                    f'<td>{money(o[1])}<br><small>{_dg_shop(o, o[0])}</small></td>'
+                    + (f'<td{" class=" + chr(34) + "win" + chr(34) if bu < j else ""}>{money(bu)}<br><small>{b[0]} {b[2]} 入 {money(b[1])}</small></td>'
+                       if b[2] > 1 else '<td>沒看到</td>')
+                    + _dg_diff(o[1] - j) + f'<td class="nm">{_dg_e(x["note"])}</td></tr>'
+                    for x, j, o, b, bu in _dg_hr)
+                + '</tbody></table></div>')
+    _dg_twwin = [x for x, j, o, b, bu in _dg_hr if bu < j]
+
+    _dg_med = ('<div class="tw"><table><thead><tr><th>品項</th><th>含稅</th><th>免稅價</th><th>免稅價約台幣</th></tr></thead><tbody>'
+               + ''.join(f'<tr><td class="nm">{_dg_nm(x)}</td><td>¥{x["inc"]:,}</td><td>¥{x["free"]:,}</td>'
+                         f'<td>{money(round(x["free"] * _dg_r))}</td></tr>' for x in DGP['med'])
+               + '</tbody></table></div>')
+    _dg_only = ''.join(f'<h3>{_dg_e(g["k"])}</h3><ul class="pick">'
+                       + ''.join(f'<li>{_dg_e(n)}：¥{y:,}（約 {money(round(y * _dg_r))}）</li>' for n, y in g['xs']) + '</ul>'
+                       for g in DGP['jponly'])
+
+    _dg_ok = sorted((x for x in DGP['dhc'] if x['fit'] == 'same'), key=lambda x: -x['d'])
+    _dg_lo, _dg_hi = min(x['d'] for x in _dg_ok), max(x['d'] for x in _dg_ok)
+    _dg_c = next(x for x in DGP['dhc'] if x['n'].startswith('維他命 C（'))
+    _dg_b = next(x for x in DGP['dhc'] if x['n'] == '維他命 B 群')
+    _dg_rs = _dg_hr[0]
+    _dg_all = all(x['d'] > 0 for x in _dg_ok)
+    _dg_head = (f'含量相同的 {len(_dg_ok)} 款 DHC，日本每 30 天份便宜 {money(_dg_lo)}～{money(_dg_hi)}' if _dg_all
+                else f'含量相同的 {len(_dg_ok)} 款 DHC，有 {sum(x["d"] > 0 for x in _dg_ok)} 款日本比較便宜')
+    _dg_hs = (f'利尻昆布染髮買 1 件是日本便宜，但台灣買 {_dg_rs[3][2]} 入組，每件 {money(_dg_rs[4])}，比日本的 {money(_dg_rs[1])} 低。'
+              if _dg_rs[4] < _dg_rs[1] <= _dg_rs[2][1] else
+              f'利尻昆布染髮日本一件約 {money(_dg_rs[1])}，台灣最低每件 {money(_dg_rs[4])}。')
+
+    _dg_faq = [
+        ('DHC 在日本買比台灣便宜多少？',
+         f'以維他命 C（台灣叫維他命 C+B2）來說，日本 60 日份 {_dg_c["j"][1]} 円，換算每 30 天約 {money(_dg_c["j30"])}，'
+         f'台灣 PChome 30 日份 {money(_dg_c["t"][1])}。維他命 B 群日本每 30 天約 {money(_dg_b["j30"])}，'
+         f'台灣買 {_dg_b["t"][2]} 日份，每 30 天 {money(_dg_b["t30"])}。這是 {_dg_dt} 整理的價格，台灣通路常有折扣，會變動。'),
+        ('日本的 DHC 和台灣賣的一樣嗎？',
+         '不一定。維他命 C、B 群、鋅、持續型維他命 C 的每日含量相同；維他命 E 日本是台灣的兩倍，藍莓、速攻藍莓、輔酶 Q10 的配方或粒數不同。'
+         '平常吃台灣版的人，換日本版之前先看包裝背面的每日含量。'),
+        ('利尻昆布染髮要在日本買嗎？',
+         _dg_hs + '只想買一件試用，在日本買；會固定用，台灣的多件組不用佔行李。'),
+        ('保健食品可以帶幾包回台灣？',
+         '錠狀、膠囊狀食品每種最多 12 包（瓶、盒），合計不超過 36 包，以原包裝為限。非處方藥也是每種 12、合計 36。'),
+        ('這些價格可以再退稅嗎？',
+         '表裡除了藥品的免稅價，都是含稅價。同一天同一家店未稅滿 5,000 円可以辦退稅，食品稅率 8%、染髮用品和藥品 10%，'
+         '部分店家會扣手續費。2026/11/1 起是結帳先付含稅價，出境時海關確認後才退。'),
+    ]
+    _dg_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage',
+                         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _dg_faq]},
+                        ensure_ascii=False)
+    write('japan-drugstore-price/index.html',
+      head('日本藥妝店必買台日價差：DHC、利尻昆布染髮、PRIOR 差多少',
+           f'日本藥妝店的 DHC 維他命 C、B 群、葉黃素、蝦紅素，利尻昆布染髮、PRIOR 遮白髮粉餅，和台灣 PChome、momo 的價格對照。'
+           f'換算成每 30 天份，並標出含量不同的品項。{_dg_dt} 查價。',
+           'japan-drugstore-price/',
+           '<script type="application/ld+json">' + _dg_ld + '</script>')
+      + topnav() + crumbs([('首頁', '/'), ('買什麼划算', '/japan-worth-buying/'), ('藥妝店價差', None)])
+      + '<h1>日本藥妝店台日價差：DHC、利尻染髮、PRIOR</h1>'
+      + '<p class="lede">日本的 DHC 一包多半是 20 日或 60 日份，台灣一包是 30 日份，直接比標價會看錯。'
+        '下面都換成每 30 天份，含量不同的另外列。日本價來自 Sugi 藥局（スギ薬局）和 Bic Camera 的貨架價牌，台灣價來自 PChome 和 momo。</p>'
+      + f'<div class="today"><div class="tday">{_dg_dt} 整理</div><div class="tans">{_dg_head}</div>'
+        f'<div class="tsub">{_dg_hs}</div></div>'
+      + '<h2>DHC：含量相同</h2>'
+      + _dg_dhc(('same',))
+      + '<p class="disc">含量比對的是 DHC 日本官網的營養成分表，和台灣商品頁的標示。同一款有好幾種包裝時，兩邊都取單價最低的那一種。</p>'
+      + '<h2>DHC：包裝相同，台灣含量沒查到</h2>'
+      + _dg_dhc(('pack',))
+      + '<h2>DHC：含量不同，不能只看價格</h2>'
+        '<p>名字一樣，吃進去的量不一樣。這幾款先看內容再決定。</p>'
+      + _dg_dhc(('diff',))
+      + '<h2>染髮與遮白髮</h2>'
+      + _dg_hair
+      + '<p class="disc">日本價都是 Sugi 藥局的價牌。台灣多件組是活動價，結束後會變；商品名稱沒寫是新版還是舊版，下單前先看清楚。</p>'
+      + '<h2>腸胃藥與便祕藥</h2>'
+        '<p>這幾款只有日本價，台灣沒有找到可以直接對照的同款。Bic Camera 的價牌同時寫含稅和免稅價，'
+        '現在要先付含稅價，出境後才退。藥品有禁忌和交互作用，正在吃藥或懷孕的人，先問醫師或藥師。</p>'
+      + _dg_med
+      + '<h2>只有日本價的</h2>'
+        '<p>這些沒找到台灣同款的價格，不代表台灣買不到。全部是含稅價。</p>'
+      + _dg_only
+      + '<p class="disc">大豆雌馬酚的價格是 Sugi 藥局到 1/11 的特價，Salon de PRO 泡沫染是到 2/1 的特價。</p>'
+      + '<h2>買之前看兩件事</h2><ul class="pick">'
+        f'<li><b>數量有上限。</b>保健食品每種 12 包、合計 36 包，成藥也是 12 與 36。維他命含量太高會被當成藥品，'
+        f'細節看<a href="{U("/japan-medicine-limit/")}">帶藥妝回台灣的上限</a>。</li>'
+        f'<li><b>不同分店價格會不一樣。</b>這裡是兩家店貨架上的價格，其他分店、唐吉訶德、松本清可能更高或更低。'
+        f'結帳前先看<a href="{U("/japan-coupon/")}">各店折價券</a>。</li></ul>'
+      + '<h2>順便看看</h2><div class="cities">'
+      + f'<a class="ct" href="{U("/japan-medicine-limit/")}"><b>💊 藥妝能帶多少</b><s>12 包與 36 包怎麼算</s></a>'
+      + f'<a class="ct" href="{U("/japan-tax-free-2026/")}"><b>🧾 免稅新制</b><s>先付含稅，出境再退</s></a>'
+      + f'<a class="ct" href="{U("/japan-shop-card/")}"><b>💳 各店刷哪張卡</b><s>藥妝店回饋比一比</s></a></div>'
+      + faq_visible(_dg_faq)
+      + f'<p class="disc">匯率用 1 円 = NT${_dg_r}（含約 {_dg_rt["spread"] * 100:.1f}% 換匯成本）。'
+        f'台灣價是 {_dg_dt} 查的，日本價是同一天整理的店頭價牌，買之前以當下標價為準。這一頁只比價格和標示含量，不代表推薦服用。</p>'
+      + foot())
+    pages.append(('/japan-drugstore-price/', 0.7))
+    print('   藥妝價差頁：DHC', len(DGP['dhc']), '款、染髮', len(_dg_hr), '款；多件組台灣較便宜', len(_dg_twwin), '款')
 
 # ---------- 店家集點與免稅 ----------
 # 做這頁的理由：11/1 退稅改成先付後退，變麻煩了，所以要問店家集點能不能補上。
@@ -45948,6 +46101,9 @@ SEARCH_SYN = [
     ['札幌藥妝', 'sapporo drug', 'サツドラ'],
     ['3coins', '3 coins', 'スリーコインズ'],
     ['藥妝', '藥妝店', 'ドラッグストア', 'drugstore', 'drug store'],
+    ['表飛鳴', '表飛明', 'ビオフェルミン', 'biofermin'], ['利尻昆布', '利尻', 'rishiri', 'sastty'],
+    ['維他命', '維生素', 'ビタミン', 'vitamin'], ['染髮', '染髮劑', '白髮染', '蓋白髮', '遮白髮'],
+    ['スギ薬局', 'sugi', '杉藥局', 'SUGI 藥局'], ['價差', '比價', '價格差'],
     # 景點與門票
     ['晴空塔', '天空樹', '東京晴空塔', 'skytree', 'sky tree', 'スカイツリー'],
     ['東京鐵塔', 'tokyo tower', '東京タワー'],
