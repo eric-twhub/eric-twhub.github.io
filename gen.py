@@ -6412,6 +6412,30 @@ if os.path.exists('pay.json'):
           f'<div class="tldr"><ul><li><b>改用 Apple Pay 或 Google Pay。</b>{html.escape(_LP["alt"])}</li></ul></div>'
           f'<p class="disc">LINE Pay 的部分查證於 {_LP["checked"]}。</p>')
 
+    # 全支付這一期的日本回饋（pay.json 的 pxpay），過期的列自動拿掉
+    _PX = PY.get('pxpay') or {}
+    _pxr = [x for x in _PX.get('rows', []) if x['end'] >= TODAY]
+    _py_px = ''
+    if _pxr:
+        _pxd = lambda d: '{}/{}'.format(*(int(v) for v in d.split('-')[1:]))
+        _pxu = 'https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId='
+        _pxb = [x for x in _pxr if x['n'] in ('基本', '登錄加碼')]
+        _pxs = min((x for x in _pxb), key=lambda x: x['one'] / x['rate']) if _pxb else None
+        _py_px = ('<h2 id="pxpay">全支付掃 PayPay，這一期的回饋</h2>'
+          '<p class="lede">全支付在日本的 PayPay 合作店家掃碼，回饋分成幾層，各有上限。給的是全點，1 點折 1 元，只能在下次用全支付付款時折抵。</p>'
+          '<div class="tw"><table><thead><tr><th>項目</th><th>回饋</th><th>怎麼拿</th><th>上限</th><th>期間</th><th>來源</th></tr></thead><tbody>'
+          + ''.join(f'<tr><td><b>{html.escape(x["n"])}</b></td><td class="win">{x["rate"]:g}%</td><td class="nm">{html.escape(x["who"])}</td>'
+                    f'<td>{"單筆 " + str(x["one"]) + " 點、" if x["one"] else ""}{x["per"]} {x["cap"]} 點</td>'
+                    f'<td>{_pxd(x["start"])}～{_pxd(x["end"])}</td>'
+                    f'<td><a href="{_pxu}{x["src"]}" rel="nofollow noopener" target="_blank">官方</a></td></tr>' for x in _pxr)
+          + '</tbody></table></div><div class="tldr"><ul>'
+          + (f'<li><b>適合小額，不適合大筆。</b>登錄加碼單筆最多 {_pxs["one"]} 點，一筆超過約 NT${round(_pxs["one"] / _pxs["rate"] * 100):,} 的部分就沒有加碼。</li>' if _pxs else '')
+          + '<li><b>先登錄再付款。</b>登錄前的消費不算。每一層的總點數都有限量，送完就沒有，要看 App 的額滿公告。</li>'
+            '<li><b>付款方式要選對。</b>基本與登錄加碼寫的是用全支付帳戶，或連結的合作銀行帳戶付款；想拿指定付款那 5%，要直接選國泰或將來，先儲值到全支付帳戶再付不算。</li>'
+            '<li><b>匯率用日圓現金賣出價。</b>通常比即期差，看回饋時要一起算，見下面的匯率表。</li>'
+            '</ul></div>'
+          f'<p class="disc">查證於 {_PX["checked"]}。活動頁沒寫登錄加碼要不要每個月重登，付款前在 App 的「已登錄」確認一次。</p>')
+
     py_faq = [
      ('台灣的 LINE Pay 在日本可以用嗎？',
       (f'實體店家不能用。LINE Pay 台灣的官方問答寫「{_LP["faq_quote"]}」。'
@@ -6476,6 +6500,7 @@ if os.path.exists('pay.json'):
       + f'<p class="disc">出處：<a href="{_pyw["okinawa_src"]}" rel="nofollow noopener" '
         f'target="_blank">悠遊卡公司官方問答</a>。</p>'
       + _py_lp
+      + _py_px
       + f'<h2>{html.escape(PY["rates"]["title"])}</h2>'
       + f'<p class="lede">{html.escape(PY["rates"]["intro"])}</p>'
       + '<div class="tw"><table><thead><tr><th>業者</th><th>參考銀行</th><th>時點</th>'
@@ -16915,6 +16940,16 @@ if INS:
       + '<h2>「旅平險」其實是三層</h2>' + _in_layers
       + f'<h2>{html.escape(_mx["title"])}</h2>' + _in_mx
       + _in_ic + _in_nhi
+      + '<h2 id="in-japan">到了日本才買得到的旅遊保險</h2>'
+        '<p class="lede">東京海上日動有一款給訪日旅客的保險，叫 TOKIO OMOTENASHI POLICY，只能在日本境內上網投保。'
+        '從台灣打開投保頁，會看到「不能在日本國外加入本商品，請在日本國內再次登入並申請加入」。</p>'
+        '<div class="tldr"><ul>'
+        '<li><b>不要拿它代替出發前的旅平險。</b>人還在台灣買不到，從出門到投保完成之間也沒有保障。</li>'
+        '<li><b>網路上說的條件，先不要當真。</b>入境幾天內要買、隔天才生效、滑雪受傷會不會賠，各種說法不一致。'
+        '條款從台灣打不開，要到日本投保時自己看清楚，再決定買不買。</li>'
+        '<li><b>從哪裡進去：</b><a href="https://tokyo-haneda.com/zh-CHT/hoken/index.html" rel="nofollow noopener" target="_blank">'
+        '羽田機場的保險頁</a>有連結，找 Japan Travel Insurance。</li>'
+        '</ul></div><p class="disc">查證於 2027-01-02。</p>'
       + _insg_cards
       + '<h2>還沒確定的事</h2>'
       + f'<ul class="lede">{_in_un}</ul>'
@@ -28430,6 +28465,26 @@ if os.path.exists('cards.json'):
     # 但電支的換匯用的是各行牌告賣出價，本身就含價差。把兩邊都
     # 換算成「相對即期中價的成本」才比得出來，省下的遠比想像中少。
     MP = CD.get('mpay') or {}
+    # 富邦 Costco 聯名卡：好多金不是現金，不進比較表，單獨一段（cards.json 的 costco）
+    _CO = CD.get('costco') or {}
+    _CO_BLOCK = ''
+    if _CO and _CO['end'] >= TODAY:
+        _cot = _CO['base'] + _CO['bonus']
+        _coe = '{}/{}'.format(*(int(v) for v in _CO['end'].split('-')[1:]))
+        _CO_BLOCK = (
+          f'<h2 id="costco">富邦 Costco 聯名卡：國外實體店 {_cot:g}%，但給的是好多金</h2>'
+          '<p class="lede">這張卡沒有排進上面的比較表。它的回饋只能折抵台灣好市多的會費或店內消費，'
+          '平常有在逛好市多的人才用得到。</p><div class="tldr"><ul>'
+          f'<li><b>{_cot:g}% 怎麼來：</b>基本 {_CO["base"]:g}% 沒有上限，登錄後再加 {_CO["bonus"]:g}%，到 {_coe}。</li>'
+          f'<li><b>加碼上限：</b>每戶每月 {_CO["cap"]} 元好多金，在國外刷約 NT${round(_CO["cap"] / _CO["bonus"] * 100):,} 就滿。'
+          '用這張卡在 Agoda、Trip.com、Booking.com 訂房，也算在同一個上限裡。</li>'
+          f'<li><b>每個月都要登錄：</b>每月 1 日 00:00 開放，每月 {_CO["quota"] // 10000} 萬名，只能用正卡人資料登錄，額滿不能補。</li>'
+          '<li><b>不算的付款方式：</b>LINE Pay、街口、Alipay 與掃碼付款。Apple Pay、Google Pay 在日本感應算不算，活動頁沒有寫。</li>'
+          '<li><b>會過期：</b>每年 3/31，前一年 2 月到當年 1 月累積、還沒用掉的好多金會歸零。什麼時候能折抵，看好市多公告。</li>'
+          '<li><b>日本超商：</b>基本回饋的條款排除便利商店消費，沒有寫只限台灣。</li>'
+          '</ul></div>'
+          f'<p class="disc">國外刷卡另有國外交易手續費。查證於 {_CO["checked"]}，'
+          f'<a href="{_CO["src"]}" rel="nofollow noopener" target="_blank">富邦官方卡片頁</a>。</p>')
     _MP_BLOCK = ''
     if MP:
         _b = MP['bot']
@@ -28960,6 +29015,7 @@ if os.path.exists('cards.json'):
           '<p class="lede">上面說海外加碼多半不算訂房平台與網購，'
           '下面是例外：這幾張卡把訂票平台列進了加碼名單。</p>'
           '<div class="lbpw">' + ''.join(_cp_list) + '</div>') if _cp_list else '')
+      + _CO_BLOCK
       + _MP_BLOCK
       + _TF_BLOCK
       + '<h2>每張卡的細節</h2><div class="cities">'
