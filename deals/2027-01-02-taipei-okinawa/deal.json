@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-02-taipei-okinawa",
- "generated": "2027-01-02 23:15",
+ "generated": "2027-01-02 23:28",
  "kind": "fare",
  "origin": "taipei",
  "city": "okinawa",
@@ -28,7 +28,7 @@
   "廉航低於 NT$6,000",
   "這條航線平常最低落在 NT$5,036–NT$7,096，這張是近期 24 筆紀錄中第 1 低"
  ],
- "med": 17437,
+ "med": 17784,
  "n_rt": 24,
  "others": [
   {
