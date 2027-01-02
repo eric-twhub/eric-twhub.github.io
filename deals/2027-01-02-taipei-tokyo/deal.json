@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "slug": "2027-01-02-taipei-tokyo",
- "generated": "2027-01-02 16:00",
+ "generated": "2027-01-02 23:15",
  "kind": "fare",
  "origin": "taipei",
  "city": "tokyo",
@@ -32,24 +32,6 @@
   {
    "o": "TPE",
    "d": "TYO",
-   "air": "TR",
-   "airname": "酷航",
-   "cls": "lcc",
-   "price": 8534,
-   "dep": "2027-02-22",
-   "ret": "2027-03-22",
-   "dept": "06:50",
-   "rett": "22:25",
-   "rt": true,
-   "tr": 0,
-   "dur": 430,
-   "dur_to": 185,
-   "gate": "Farera",
-   "url": "https://www.aviasales.com/search/TPE2202NRT22031?t=GK18032790001803293700000185TPENRT18057543001805765400000245NRTTPE_36b92b34cb84156bbd0f75f9f3af9015_21155&search_date=28122026&expected_price_uuid=01a2bea2-095f-8040-2845-82a618d56d98&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B_svznpuapsBgOlIDiWhzw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8534&marker=775639"
-  },
-  {
-   "o": "TPE",
-   "d": "TYO",
    "air": "GK",
    "airname": "捷星日本",
    "cls": "lcc",
@@ -64,6 +46,24 @@
    "dur_to": 190,
    "gate": "Kiwi.com",
    "url": "https://www.aviasales.com/search/TPE1802NRT14031?t=TR18029691001802984100000190TPENRT18050262001805037000000240NRTTPE_d3884f9a8afd9475b5b16e80a1913bd7_21740&search_date=29122026&expected_price_uuid=01a2c002-4403-8030-ae44-6f0161a346d9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6_V86w1H4XLDjL0BtDEaUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8730&marker=775639"
+  },
+  {
+   "o": "TPE",
+   "d": "TYO",
+   "air": "GK",
+   "airname": "捷星日本",
+   "cls": "lcc",
+   "price": 8814,
+   "dep": "2027-02-22",
+   "ret": "2027-03-22",
+   "dept": "02:30",
+   "rett": "22:25",
+   "rt": true,
+   "tr": 0,
+   "dur": 430,
+   "dur_to": 185,
+   "gate": "Kiwi.com",
+   "url": "https://www.aviasales.com/search/TPE2202NRT22031?t=GK18032634001803278100000185TPENRT18057543001805765400000245NRTTPE_aee4c9958b4ae638ffb6f97eeb16edda_22297&search_date=02012027&expected_price_uuid=01a2d6c9-4f2c-8040-26ca-b1e006348d64&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y09a3DZrANcj5CMnLWWySw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8814&marker=775639"
   },
   {
    "o": "TPE",

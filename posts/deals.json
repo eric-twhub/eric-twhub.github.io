@@ -14,7 +14,7 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$5,036–NT$7,432，這張是近期 24 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$5,036–NT$7,096，這張是近期 24 筆紀錄中第 1 低"
   ],
   "med": 17437,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-02-15&inbound=OKA-TPE&returnDate=2027-02-19&type=return&adult=1&language=zh-TW",
@@ -22,7 +22,7 @@
   "cslug": "okinawa",
   "usual": {
    "lo": 5036,
-   "hi": 7432,
+   "hi": 7096,
    "days": 11
   },
   "mbase": null,
@@ -44,24 +44,24 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "1 月出發的票，每天最便宜的平均要 NT$9,562（28 天有紀錄），這張低 60%"
+   "1 月出發的票，每天最便宜的平均要 NT$9,562（26 天有紀錄），這張低 60%"
   ],
-  "med": 10734,
+  "med": 10908,
   "url": "https://booking.tigerairtw.com/?outbound=RMQ-OKA&departureDate=2027-01-04&inbound=OKA-RMQ&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
-   "lo": 6884,
+   "lo": 7551,
    "hi": 11794,
-   "days": 36
+   "days": 34
   },
   "mbase": {
    "avg": 9562,
-   "days": 28,
+   "days": 26,
    "month": 1
   },
   "rank": 1,
-  "n": 88
+  "n": 84
  },
  {
   "slug": "2027-01-02-kaohsiung-tokyo",
@@ -77,24 +77,24 @@
   "stops": "直飛",
   "cls": "lcc",
   "reasons": [
-   "1 月出發的票，每天最便宜的平均要 NT$11,282（26 天有紀錄），這張低 15%"
+   "1 月出發的票，每天最便宜的平均要 NT$11,244（24 天有紀錄），這張低 14%"
   ],
-  "med": 13154,
+  "med": 13137,
   "url": "https://www.aviasales.com/search/KHH0801NRT11011?t=FD17994210001799437200000210KHHNRT17996742001799686800000270NRTKHH_5b4f201944818b5fd9a3d7ebb6948a9d_24378&search_date=01012027&expected_price_uuid=01a2cebf-90f7-8040-27cc-1746851d29e1&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NHZGHaBwYTlXr6HuMyceLQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9626&marker=775639",
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
    "lo": 9803,
-   "hi": 12849,
-   "days": 35
+   "hi": 12806,
+   "days": 33
   },
   "mbase": {
-   "avg": 11282,
-   "days": 26,
+   "avg": 11244,
+   "days": 24,
    "month": 1
   },
   "rank": 3,
-  "n": 170
+  "n": 160
  },
  {
   "slug": "2027-01-02-taipei-tokyo",
@@ -117,7 +117,7 @@
   "hotelcity": "東京",
   "cslug": "tokyo",
   "usual": {
-   "lo": 8730,
+   "lo": 8814,
    "hi": 12788,
    "days": 13
   },
