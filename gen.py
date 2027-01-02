@@ -7044,9 +7044,14 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
     _dg_all = all(x['d'] > 0 for x in _dg_ok)
     _dg_head = (f'含量相同的 {len(_dg_ok)} 款 DHC，日本每 30 天份便宜 {money(_dg_lo)}～{money(_dg_hi)}' if _dg_all
                 else f'含量相同的 {len(_dg_ok)} 款 DHC，有 {sum(x["d"] > 0 for x in _dg_ok)} 款日本比較便宜')
-    _dg_hs = (f'利尻昆布染髮買 1 件是日本便宜，但台灣買 {_dg_rs[3][2]} 入組，每件 {money(_dg_rs[4])}，比日本的 {money(_dg_rs[1])} 低。'
-              if _dg_rs[4] < _dg_rs[1] <= _dg_rs[2][1] else
-              f'利尻昆布染髮日本一件約 {money(_dg_rs[1])}，台灣最低每件 {money(_dg_rs[4])}。')
+    # 利尻各款結論不同（碳酸慕斯買多件仍是日本低），逐款判斷、寫出品名
+    _dg_rl = [r for r in _dg_hr if r[0]['n'].startswith('利尻昆布')]
+    _dg_short = lambda r: r[0]['n'].split(' ')[1]
+    _dg_low = [r for r in _dg_rl if r[4] < r[1]]
+    _dg_high = [r for r in _dg_rl if r[4] >= r[1]]
+    _dg_hs = ('利尻昆布染髮' + ('買 1 件都是日本便宜。' if all(r[2][1] > r[1] for r in _dg_rl) else '各款不同，看下面的表。')
+              + (''.join(f'{_dg_short(r)}在台灣買 {r[3][2]} 入組，每件 {money(r[4])}，比日本的 {money(r[1])} 低。' for r in _dg_low))
+              + (('、'.join(_dg_short(r) for r in _dg_high) + '買多件組還是日本低。') if _dg_high else ''))
 
     _dg_faq = [
         ('DHC 在日本買比台灣便宜多少？',
@@ -7057,7 +7062,7 @@ if os.path.exists('drugstore-price.json') and os.path.exists('apple.json'):
          '不一定。維他命 C、B 群、鋅、持續型維他命 C 的每日含量相同；維他命 E 日本是台灣的兩倍，藍莓、速攻藍莓、輔酶 Q10 的配方或粒數不同。'
          '平常吃台灣版的人，換日本版之前先看包裝背面的每日含量。'),
         ('利尻昆布染髮要在日本買嗎？',
-         _dg_hs + '只想買一件試用，在日本買；會固定用，台灣的多件組不用佔行李。'),
+         _dg_hs + '多件組是活動價，也沒寫是新版還是舊版，下單前先確認。'),
         ('保健食品可以帶幾包回台灣？',
          '錠狀、膠囊狀食品每種最多 12 包（瓶、盒），合計不超過 36 包，以原包裝為限。非處方藥也是每種 12、合計 36。'),
         ('這些價格可以再退稅嗎？',
