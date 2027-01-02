@@ -1,6 +1,6 @@
 [
  {
-  "slug": "2027-01-02-taipei-okinawa",
+  "slug": "2027-01-03-taipei-okinawa",
   "title": "台北飛沖繩 NT$3,422 來回含稅｜台灣虎航 02/15 出發",
   "o": "台北",
   "c": "沖繩",
@@ -14,15 +14,15 @@
   "cls": "lcc",
   "reasons": [
    "廉航低於 NT$6,000",
-   "這條航線平常最低落在 NT$5,036–NT$7,096，這張是近期 24 筆紀錄中第 1 低"
+   "這條航線平常最低落在 NT$5,036–NT$7,432，這張是近期 24 筆紀錄中第 1 低"
   ],
-  "med": 17784,
+  "med": 17437,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-OKA&departureDate=2027-02-15&inbound=OKA-TPE&returnDate=2027-02-19&type=return&adult=1&language=zh-TW",
   "hotelcity": "那霸",
   "cslug": "okinawa",
   "usual": {
    "lo": 5036,
-   "hi": 7096,
+   "hi": 7432,
    "days": 11
   },
   "mbase": null,
@@ -30,7 +30,7 @@
   "n": 24
  },
  {
-  "slug": "2027-01-02-taichung-okinawa",
+  "slug": "2027-01-03-taichung-okinawa",
   "title": "台中飛沖繩 NT$3,870 來回含稅｜台灣虎航 01/04 出發",
   "o": "台中",
   "c": "沖繩",
@@ -64,7 +64,7 @@
   "n": 84
  },
  {
-  "slug": "2027-01-02-kaohsiung-tokyo",
+  "slug": "2027-01-03-kaohsiung-tokyo",
   "title": "高雄飛東京 NT$9,626 來回含稅｜捷星日本 01/08 出發",
   "o": "高雄",
   "c": "東京",
@@ -97,7 +97,7 @@
   "n": 160
  },
  {
-  "slug": "2027-01-02-taipei-tokyo",
+  "slug": "2027-01-03-taipei-tokyo",
   "title": "台北飛東京 NT$10,469 來回含稅｜泰越捷航空 01/13 出發",
   "o": "台北",
   "c": "東京",
@@ -130,24 +130,24 @@
   "n": 46
  },
  {
-  "slug": "2027-01-02-transfer-fukuoka-kumamoto",
-  "title": "飛福岡轉乘去熊本，比直飛省 NT$3,155",
+  "slug": "2027-01-03-transfer-fukuoka-kumamoto",
+  "title": "飛福岡轉乘去熊本，比直飛省 NT$2,657",
   "o": "台灣",
   "c": "熊本",
   "via": "福岡",
-  "price": 8341,
+  "price": 8839,
   "air": "飛福岡再轉乘",
-  "fl_price": 6145,
+  "fl_price": 6645,
   "fl_rt": true,
   "fl_to": "福岡",
-  "tr_twd": 1098,
+  "tr_twd": 1097,
   "tr_mode": "九州新幹線",
   "dep": "2027-01-04",
   "ret": "",
   "stops": "九州新幹線",
   "cls": "transfer",
   "reasons": [
-   "比直飛省 NT$3,155"
+   "比直飛省 NT$2,657"
   ],
   "med": 11496,
   "url": "https://booking.tigerairtw.com/?outbound=TPE-FUK&departureDate=2027-01-04&inbound=FUK-TPE&returnDate=2027-01-07&type=return&adult=1&language=zh-TW",
